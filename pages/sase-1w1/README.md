@@ -21,8 +21,8 @@ An unchanged failure pages once instead of every hour, a fail-closed retention p
 | [sase-1w1.4](sase-1w1.4.md) | Turn silent sidecar connect and sync failures into one actionable row each | ◐ in_progress | medium | 2026-11-29 | 1 | 0 |
 | [sase-1w1.5](sase-1w1.5.md) | Make a gated project create record and report a pending init | ✓ closed | medium | 2026-11-29 | 1 | 0 |
 | [sase-1w1.6](sase-1w1.6.md) | Stop remote-attention echoes of bead gates and honor delivery rules for remote rows | ◐ in_progress | large | 2026-11-29 | 1 | 0 |
-| [sase-1w1.7](sase-1w1.7.md) | Compare notification tab timestamps as instants | ✓ closed | small | 2026-11-29 | 1 | 1 |
-| [sase-1w1.8](sase-1w1.8.md) | Give the Telegram network\_degraded notice a grace window | ◐ in_progress | small | 2026-11-29 | 1 | 0 |
+| [sase-1w1.7](sase-1w1.7.md) | Compare notification tab timestamps as instants | ✓ closed | small | 2026-11-29 | 1 | 0 |
+| [sase-1w1.8](sase-1w1.8.md) | Give the Telegram network\_degraded notice a grace window | ✓ closed | small | 2026-11-29 | 1 | 1 |
 
 ## Lineage
 
@@ -42,7 +42,7 @@ flowchart TD
     n11["sase-1w1.6.1.4: Apply semantic deduplication and delivery rules to direct toasts [in_progress]"]
     n12["sase-1w1.6.1.5: Verify upgrade orders and document remote notification delivery [in_progress]"]
     n13["sase-1w1.7: Compare notification tab timestamps as instants [closed]"]
-    n14["sase-1w1.8: Give the Telegram network_degraded notice a grace window [in_progress]"]
+    n14["sase-1w1.8: Give the Telegram network_degraded notice a grace window [closed]"]
     n0 --> n1
     n0 --> n2
     n0 --> n3
@@ -79,8 +79,8 @@ flowchart TD
 | [bbugyi200.athena.sase-1w1.6.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.6.1.4/README.md) | [sase-1w1.6.1.4](sase-1w1.6.1.4.md) | 0 |
 | [bbugyi200.athena.sase-1w1.6.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.6.1.5/README.md) | [sase-1w1.6.1.5](sase-1w1.6.1.5.md) | 0 |
 | [bbugyi200.athena.sase-1w1.6.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.6.1.land/README.md) | [sase-1w1.6.1](sase-1w1.6.1.md) | 0 |
-| [bbugyi200.athena.sase-1w1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.7/README.md) | [sase-1w1.7](sase-1w1.7.md) | 1 |
-| [bbugyi200.athena.sase-1w1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.8/README.md) | [sase-1w1.8](sase-1w1.8.md) | 0 |
+| [bbugyi200.athena.sase-1w1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.7/README.md) | [sase-1w1.7](sase-1w1.7.md) | 0 |
+| [bbugyi200.athena.sase-1w1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.8/README.md) | [sase-1w1.8](sase-1w1.8.md) | 1 |
 | [bbugyi200.athena.sase-1w1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.land/README.md) | [sase-1w1](README.md) | 0 |
 
 ## Commits
@@ -89,7 +89,7 @@ flowchart TD
 |---|---|---|---|---|
 | sase | [`1994dfa`](https://github.com/sase-org/sase/commit/1994dfaa0b92cd0a29c155efb21f95d486150a7c) | feat(housekeeping): keep artifact\_run\_prune protection pauses out of the error digest | [sase-1w1.1](sase-1w1.1.md) | 2026-11-29 14:50:35 EST |
 | sase-core | [`sase-core@b0aadc0`](https://github.com/sase-org/sase-core/commit/b0aadc06393e88a7ece134949921e92ce51ffde2) | feat(publication)!: add standing alert opening grace | [sase-1w1.3](sase-1w1.3.md) | 2026-11-29 15:04:09 EST |
-| sase-core | [`sase-core@b30da07`](https://github.com/sase-org/sase-core/commit/b30da07cdf6b1bf3c0d5740f4731a5d49e4dba05) | fix(notifications): compare tab timestamps as instants | [sase-1w1.7](sase-1w1.7.md) | 2026-11-29 15:35:07 EST |
+| sase-telegram | [`sase-telegram@171ce24`](https://github.com/sase-org/sase-telegram/commit/171ce24cb8566f436d940ffac35fa94fc0726e4e) | fix(telegram): grace network\_degraded notices for 120s | [sase-1w1.8](sase-1w1.8.md) | 2026-11-29 15:53:48 EST |
 
 <!-- sase:referenced-by:start -->
 
