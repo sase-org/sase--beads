@@ -32,3 +32,15 @@ context_contract: add the Rust context contract, projection and comparison polic
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@9da4431`](https://github.com/sase-org/sase-core/commit/9da4431884045eae4301dd61785b175902416cd7) | feat(fleet-attention): add bead identity and semantic context contract | [sase-1w1.6.1.1](sase-1w1.6.1.1.md) | 2026-11-29 16:44:51 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1w1.6.1.1][1] | Need notes, decisions, and remaining work before planning | 3 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.6.1.1/README.md
+
+<!-- sase:referenced-by:end -->

@@ -23,7 +23,13 @@ onboarding_init: a non-interactive `sase project create --setup` that leaves ini
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1w1.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1w1.5.md) | [sase-1w1.5](sase-1w1.5.md) | 0 |
+| [bbugyi200.athena.sase-1w1.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1w1.5.md) | [sase-1w1.5](sase-1w1.5.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`01487da`](https://github.com/sase-org/sase/commit/01487dadaf45b54e6c1b0333b278acf4d54969ab) | feat(project): record and report pending init on gated create | [sase-1w1.5](sase-1w1.5.md) | 2026-11-29 16:21:42 EST |
 
 <!-- sase:referenced-by:start -->
 
