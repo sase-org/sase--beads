@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-1w1](README.md) / sase-1w1.4
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.1i2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.1i2.md) · **Assignee:** `sase-1w1.4` · **Size:** medium
-**Created:** 2026-11-29 14:32:03 EST
+**Created:** 2026-11-29 14:32:03 EST · **Closed:** 2026-11-29 15:53:24 EST
 **Plan:** [202611/athena\_notification\_storm\_fixes.md](https://github.com/sase-org/sase--plans/blob/main/202611/athena_notification_storm_fixes.md)
 
 ## Description
@@ -16,6 +16,10 @@ sidecar_alerts: the connect leg records a typed repo-missing reason with its rem
 [2026-11-29T19:52:14Z · sase-1w1.4] MEASURE: sidecar_auto_sync_schedule.json before-counters — 30 entries; roost:__connect__ failures=98 (legacy, no last_reason); bob-cli:plans failures=96; sase:plans failures=1531; announced_connect=0 announced_skip=0. New last_reason/last_status fields are empty on live entries until the next chop tick writes them.
 
 [2026-11-29T19:52:20Z · sase-1w1.4] SCAN: enabled-project primary plans clones have one untracked *.plan-decisions.json: sase sase/repos/plans/202610/closed_bead_launch_attach.plan-decisions.json (mtime 2026-10-16 13:03, older than sase-1rg.4 2026-11-06). No sheet newer than sase-1rg.4. Gate will add/commit/push that one file. Hands off bob-cli (sase-1vu).
+
+[2026-11-29T20:53:16Z · sase-1w1.4] PROPOSED FOLLOW-UP: scoped check 122 NEW publication tests fail on clean HEAD with unsupported publication recovery wire schema_version 1 after sase-core-rs 0.45.1 rebuild — not sidecar_alerts. Reproduced stash-clean: test_drain_timing_error_class_derives_from_error and test_select_publication_drain_no_match_is_empty. Lint/fmt/mypy/symvision passed. A couple drain nodes also cite sase-1u4 / sase-1va.
+
+[2026-11-29T20:53:24Z · sase-1w1.4] Typed SddSidecarRepoMissingError on not_found, schedule last_reason/missing/first_failed_at, standing sidecar-auto-sync rows (connect + 6h role streak, +1 on missing-set change, never resurface), repo_missing protection label, read-only porcelain. Tests: auto_init, schedule round-trip, alerts, chop persist/open/dismiss, label. Docs: scheduler-default-routines, notification-types, sdd-storage. Measure: roost connect 98, bob-cli:plans 96, sase:plans 1531. Scan: only untracked plan-decisions is the Oct 16 closed_bead_launch_attach sheet (older than sase-1rg.4). sase tool run check lint green; 122 NEW publication schema_version failures reproduce on clean HEAD (see note).
 
 ## Agents
 

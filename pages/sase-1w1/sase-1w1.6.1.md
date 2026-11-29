@@ -7,6 +7,18 @@
 **Created:** 2026-11-29 15:04:44 EST
 **Plan:** [202611/remote\_attention\_delivery.md](https://github.com/sase-org/sase--plans/blob/main/202611/remote_attention_delivery.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202611/remote_attention_delivery.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202611/remote_attention_delivery.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Suppress remote echoes of locally covered bead gates, apply beads delivery rules, and refresh corroboration quietly without breaking mixed-version hosts.

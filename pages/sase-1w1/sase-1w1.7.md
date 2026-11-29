@@ -22,3 +22,15 @@ tab_times: sase-core notifications/tabs.rs parses RFC3339 timestamps to instants
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-1w1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.7/README.md) | [sase-1w1.7](sase-1w1.7.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1w1.7][1] | Need the phase scope, design file, and prior notes before completing this assigned bead | 3 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.7/README.md
+
+<!-- sase:referenced-by:end -->
