@@ -13,7 +13,7 @@ context_transport: add a bounded optional context read to the gateway and federa
 
 ## Dependencies
 
-- **Depends on:** [sase-1w1.6.1.1](sase-1w1.6.1.1.md) ◐ · ⧖ 2026-11-29
+- **Depends on:** [sase-1w1.6.1.1](sase-1w1.6.1.1.md) ✓ · ⧖ 2026-11-29
 - **Blocks:** [sase-1w1.6.1.3](sase-1w1.6.1.3.md) ◐ · ⧖ 2026-11-29
 
 ## Agents

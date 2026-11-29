@@ -24,3 +24,15 @@ onboarding_init: a non-interactive `sase project create --setup` that leaves ini
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-1w1.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1w1.5.md) | [sase-1w1.5](sase-1w1.5.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1w1.5--1][1] | Check closed bead status after timed-out verify monitor | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1w1.5.md
+
+<!-- sase:referenced-by:end -->
