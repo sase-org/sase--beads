@@ -15,4 +15,4 @@ remote_attention: remote bead-gate rows stop duplicating local gates, classify i
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1w1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.6/README.md) | [sase-1w1.6](sase-1w1.6.md) | 0 |
+| [bbugyi200.athena.sase-1w1.6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1w1.6.md) | [sase-1w1.6](sase-1w1.6.md) | 0 |

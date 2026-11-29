@@ -11,6 +11,12 @@
 
 sidecar_alerts: the connect leg records a typed repo-missing reason with its remedy, the protection label shows that remedy, and connect or role-sync streaks raise one standing row each that clears on recovery.
 
+## Notes
+
+[2026-11-29T19:52:14Z · sase-1w1.4] MEASURE: sidecar_auto_sync_schedule.json before-counters — 30 entries; roost:__connect__ failures=98 (legacy, no last_reason); bob-cli:plans failures=96; sase:plans failures=1531; announced_connect=0 announced_skip=0. New last_reason/last_status fields are empty on live entries until the next chop tick writes them.
+
+[2026-11-29T19:52:20Z · sase-1w1.4] SCAN: enabled-project primary plans clones have one untracked *.plan-decisions.json: sase sase/repos/plans/202610/closed_bead_launch_attach.plan-decisions.json (mtime 2026-10-16 13:03, older than sase-1rg.4 2026-11-06). No sheet newer than sase-1rg.4. Gate will add/commit/push that one file. Hands off bob-cli (sase-1vu).
+
 ## Agents
 
 | Agent | Bead | Commits |

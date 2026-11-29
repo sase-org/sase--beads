@@ -15,9 +15,9 @@ An unchanged failure pages once instead of every hour, a fail-closed retention p
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [sase-1w1.1](sase-1w1.1.md) | Stop artifact\_run\_prune from feeding the error digest while its paused preview is live | ✓ closed | small | 2026-11-29 | 1 | 1 |
+| [sase-1w1.1](sase-1w1.1.md) | Stop artifact\_run\_prune from feeding the error digest while its paused preview is live | ✓ closed | small | 2026-11-29 | 1 | 0 |
 | [sase-1w1.2](sase-1w1.2.md) | Give axe error digests standing-cause memory | ◐ in_progress | medium | 2026-11-29 | 1 | 0 |
-| [sase-1w1.3](sase-1w1.3.md) | Settle publication standing alerts on clear and stop double-announcing them | ◐ in_progress | medium | 2026-11-29 | 1 | 0 |
+| [sase-1w1.3](sase-1w1.3.md) | Settle publication standing alerts on clear and stop double-announcing them | ◐ in_progress | medium | 2026-11-29 | 1 | 1 |
 | [sase-1w1.4](sase-1w1.4.md) | Turn silent sidecar connect and sync failures into one actionable row each | ◐ in_progress | medium | 2026-11-29 | 1 | 0 |
 | [sase-1w1.5](sase-1w1.5.md) | Make a gated project create record and report a pending init | ◐ in_progress | medium | 2026-11-29 | 1 | 0 |
 | [sase-1w1.6](sase-1w1.6.md) | Stop remote-attention echoes of bead gates and honor delivery rules for remote rows | ◐ in_progress | large | 2026-11-29 | 1 | 0 |
@@ -51,12 +51,12 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1w1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.1/README.md) | [sase-1w1.1](sase-1w1.1.md) | 1 |
+| [bbugyi200.athena.sase-1w1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.1/README.md) | [sase-1w1.1](sase-1w1.1.md) | 0 |
 | [bbugyi200.athena.sase-1w1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.2/README.md) | [sase-1w1.2](sase-1w1.2.md) | 0 |
-| [bbugyi200.athena.sase-1w1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.3/README.md) | [sase-1w1.3](sase-1w1.3.md) | 0 |
+| [bbugyi200.athena.sase-1w1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1w1.3.md) | [sase-1w1.3](sase-1w1.3.md) | 1 |
 | [bbugyi200.athena.sase-1w1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.4/README.md) | [sase-1w1.4](sase-1w1.4.md) | 0 |
 | [bbugyi200.athena.sase-1w1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.5/README.md) | [sase-1w1.5](sase-1w1.5.md) | 0 |
-| [bbugyi200.athena.sase-1w1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.6/README.md) | [sase-1w1.6](sase-1w1.6.md) | 0 |
+| [bbugyi200.athena.sase-1w1.6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1w1.6.md) | [sase-1w1.6](sase-1w1.6.md) | 0 |
 | [bbugyi200.athena.sase-1w1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.7/README.md) | [sase-1w1.7](sase-1w1.7.md) | 0 |
 | [bbugyi200.athena.sase-1w1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.8/README.md) | [sase-1w1.8](sase-1w1.8.md) | 0 |
 | [bbugyi200.athena.sase-1w1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.land/README.md) | [sase-1w1](README.md) | 0 |
@@ -65,4 +65,16 @@ flowchart TD
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`1994dfa`](https://github.com/sase-org/sase/commit/1994dfaa0b92cd0a29c155efb21f95d486150a7c) | feat(housekeeping): keep artifact\_run\_prune protection pauses out of the error digest | [sase-1w1.1](sase-1w1.1.md) | 2026-11-29 14:50:35 EST |
+| sase-core | [`sase-core@b0aadc0`](https://github.com/sase-org/sase-core/commit/b0aadc06393e88a7ece134949921e92ce51ffde2) | feat(publication)!: add standing alert opening grace | [sase-1w1.3](sase-1w1.3.md) | 2026-11-29 15:04:09 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1w1.1][1] | need epic plan context | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.1/README.md
+
+<!-- sase:referenced-by:end -->
