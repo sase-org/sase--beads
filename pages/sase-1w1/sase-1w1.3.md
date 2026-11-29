@@ -17,11 +17,13 @@ pub_alerts: a cleared publication standing alert is dismissed, an alert opens on
 
 [2026-11-29T19:58:49Z · sase-1w1.3] BEFORE: The Nov. 27–28 review found 3 first-attempt publication races (lock_busy/charged_item_error) that cleared within 10 minutes; one charged_item_error row cleared in 7 minutes but remained undismissed for 22 hours. AFTER INSTALL: Run `sase notify list -j --all` on athena; confirm sub-grace failures create no standing row and cleared publication rows are dismissed.
 
+[2026-11-29T22:23:51Z · sase-1w1.3--1] PROPOSED FOLLOW-UP: Corroborate existing sase-1vv timing flake — core full check measured identical_revalidate_is_cheaper_than_cold_decode at 528ms warm versus 202ms cold under load; isolated rerun passed in 0.35s.
+
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1w1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1w1.3.md) | [sase-1w1.3](sase-1w1.3.md) | 2 |
+| [bbugyi200.athena.sase-1w1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1w1.3.md) | [sase-1w1.3](sase-1w1.3.md) | 3 |
 
 ## Commits
 
@@ -29,3 +31,4 @@ pub_alerts: a cleared publication standing alert is dismissed, an alert opens on
 |---|---|---|---|---|
 | sase-core | [`sase-core@b0aadc0`](https://github.com/sase-org/sase-core/commit/b0aadc06393e88a7ece134949921e92ce51ffde2) | feat(publication)!: add standing alert opening grace | [sase-1w1.3](sase-1w1.3.md) | 2026-11-29 15:04:09 EST |
 | sase | [`e53e844`](https://github.com/sase-org/sase/commit/e53e8443c597118603e98fcc76996b67fbec85b3) | fix(publication): settle cleared standing alerts | [sase-1w1.3](sase-1w1.3.md) | 2026-11-29 15:06:52 EST |
+| sase-core | [`sase-core@1c6ba90`](https://github.com/sase-org/sase-core/commit/1c6ba90361290b42ff80feed19e772c6db52c672) | test(publication): use current recovery schema fixtures | [sase-1w1.3](sase-1w1.3.md) | 2026-11-29 17:39:24 EST |
