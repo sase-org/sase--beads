@@ -13,7 +13,7 @@ inbox_policy: apply Rust identity and semantic change decisions to the durable i
 
 ## Dependencies
 
-- **Depends on:** [sase-1w1.6.1.2](sase-1w1.6.1.2.md) ◐ · ⧖ 2026-11-29
+- **Depends on:** [sase-1w1.6.1.2](sase-1w1.6.1.2.md) ✓ · ⧖ 2026-11-29
 - **Blocks:** [sase-1w1.6.1.4](sase-1w1.6.1.4.md) ◐ · ⧖ 2026-11-29
 
 ## Agents

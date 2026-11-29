@@ -19,7 +19,7 @@ context_contract: add the Rust context contract, projection and comparison polic
 
 ## Dependencies
 
-- **Blocks:** [sase-1w1.6.1.2](sase-1w1.6.1.2.md) ◐ · ⧖ 2026-11-29
+- **Blocks:** [sase-1w1.6.1.2](sase-1w1.6.1.2.md) ✓ · ⧖ 2026-11-29
 
 ## Agents
 
