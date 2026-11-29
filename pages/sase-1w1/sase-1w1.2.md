@@ -19,13 +19,14 @@ digest_standing: a sase-core decider tracks each (routine, job, signature) cause
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1w1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.2/README.md) | [sase-1w1.2](sase-1w1.2.md) | 1 |
+| [bbugyi200.athena.sase-1w1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.2/README.md) | [sase-1w1.2](sase-1w1.2.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@bee95f8`](https://github.com/sase-org/sase-core/commit/bee95f815b316faa215c4ea265d1a63b3e4bc1c7) | feat(axe-error): add pure decide\_axe\_error\_digest\_standing decider | [sase-1w1.2](sase-1w1.2.md) | 2026-11-29 16:24:57 EST |
+| sase | [`c579bd3`](https://github.com/sase-org/sase/commit/c579bd3c570e2a411def82dd268160a530c843cf) | feat(axe): route error digest notifications through standing memory | [sase-1w1.2](sase-1w1.2.md) | 2026-11-29 17:32:26 EST |
 
 <!-- sase:referenced-by:start -->
 
