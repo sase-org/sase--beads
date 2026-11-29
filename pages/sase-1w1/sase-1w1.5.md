@@ -2,17 +2,23 @@
 
 [Bead Pages](../README.md) / [sase-1w1](README.md) / sase-1w1.5
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.1i2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.1i2.md) · **Assignee:** `sase-1w1.5` · **Size:** medium
-**Created:** 2026-11-29 14:32:03 EST
+**Created:** 2026-11-29 14:32:03 EST · **Closed:** 2026-11-29 15:15:00 EST
 **Plan:** [202611/athena\_notification\_storm\_fixes.md](https://github.com/sase-org/sase--plans/blob/main/202611/athena_notification_storm_fixes.md)
 
 ## Description
 
 onboarding_init: a non-interactive `sase project create --setup` that leaves init undone records init_pending, says so in its human and JSON output, and the project skill tells agents to hand the init to the user.
 
+## Notes
+
+[2026-11-29T20:09:17Z · sase-1w1.5] Implemented init_pending: journal flag + result field, new pending message, project show (human+JSON), skill and docs updates, tests/test_init_pending.py (5 passed). Lint gates pass (ruff/mypy/symvision/docs). Full just check staged as verify monitor dj7cpj (prepared file:explicit:bd48f9f1ae0302b98e4b1e9f).
+
+[2026-11-29T20:15:00Z · sase-1w1.5] Implemented init_pending: journal flag recorded on ok-with-pending-init, JSON init_pending + new pending message, project show human+JSON, sase_project skill + docs updated, tests/project_onboarding/test_init_pending.py 5 passed. Verified: sase tool run check 7d5423946d5ef0c928011e826a52bbea green (all lint + test scoped 17m56s, triage pass); epic-symbols clean.
+
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1w1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.5/README.md) | [sase-1w1.5](sase-1w1.5.md) | 0 |
+| [bbugyi200.athena.sase-1w1.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1w1.5.md) | [sase-1w1.5](sase-1w1.5.md) | 0 |
