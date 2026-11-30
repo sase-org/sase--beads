@@ -58,7 +58,7 @@ flowchart TD
     n9["sase-1w1.6.1.2: Transport attention context through an additive fleet endpoint [closed]"]
     n10["sase-1w1.6.1.3: Suppress local echoes and reconcile semantic changes atomically [closed]"]
     n11["sase-1w1.6.1.4: Apply semantic deduplication and delivery rules to direct toasts [closed]"]
-    n12["sase-1w1.6.1.5: Verify upgrade orders and document remote notification delivery [in_progress]"]
+    n12["sase-1w1.6.1.5: Verify upgrade orders and document remote notification delivery [closed]"]
     n13["sase-1w1.7: Compare notification tab timestamps as instants [closed]"]
     n14["sase-1w1.8: Give the Telegram network_degraded notice a grace window [closed]"]
     n0 --> n1
@@ -95,7 +95,7 @@ flowchart TD
 | [bbugyi200.athena.sase-1w1.6.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.6.1.2/README.md) | [sase-1w1.6.1.2](sase-1w1.6.1.2.md) | 2 |
 | [bbugyi200.athena.sase-1w1.6.1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1w1.6.1.3.md) | [sase-1w1.6.1.3](sase-1w1.6.1.3.md) | 2 |
 | [bbugyi200.athena.sase-1w1.6.1.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1w1.6.1.4.md) | [sase-1w1.6.1.4](sase-1w1.6.1.4.md) | 1 |
-| [bbugyi200.athena.sase-1w1.6.1.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1w1.6.1.5.md) | [sase-1w1.6.1.5](sase-1w1.6.1.5.md) | 1 |
+| [bbugyi200.athena.sase-1w1.6.1.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1w1.6.1.5.md) | [sase-1w1.6.1.5](sase-1w1.6.1.5.md) | 2 |
 | [bbugyi200.athena.sase-1w1.6.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.6.1.land/README.md) | [sase-1w1.6.1](sase-1w1.6.1.md) | 0 |
 | [bbugyi200.athena.sase-1w1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.7/README.md) | [sase-1w1.7](sase-1w1.7.md) | 1 |
 | [bbugyi200.athena.sase-1w1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.8/README.md) | [sase-1w1.8](sase-1w1.8.md) | 1 |
@@ -124,6 +124,7 @@ flowchart TD
 | sase | [`b2d84f8`](https://github.com/sase-org/sase/commit/b2d84f855d8de7c46d153391c502b77bff9ea607) | feat(sidecar): raise standing alerts for missing and skipped sidecars | [sase-1w1.4](sase-1w1.4.md) | 2026-11-29 21:13:17 EST |
 | sase | [`f82fbf5`](https://github.com/sase-org/sase/commit/f82fbf5cb0ad4d95b618570dce07cca52570c803) | feat(dispatch): resolve direct remote toasts through inbox projection and rules | [sase-1w1.6.1.4](sase-1w1.6.1.4.md) | 2026-11-29 22:13:41 EST |
 | sase | [`30de410`](https://github.com/sase-org/sase/commit/30de41072d99039019e23d2d6af470fe88dc8c48) | feat(dispatch): verify remote attention acceptance | [sase-1w1.6.1.5](sase-1w1.6.1.5.md) | 2026-11-30 08:06:11 EST |
+| sase-telegram | [`sase-telegram@a528aae`](https://github.com/sase-org/sase-telegram/commit/a528aaebe09407e6d3006b3d181d460114c1b91b) | test(telegram): cover remote attention eligibility | [sase-1w1.6.1.5](sase-1w1.6.1.5.md) | 2026-11-30 08:07:12 EST |
 
 <!-- sase:referenced-by:start -->
 
