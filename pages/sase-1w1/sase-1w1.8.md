@@ -27,7 +27,13 @@ print(sum(1 for n in rows if n.get(\"dedup_key\")==\"telegram-degraded:receiver:
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1w1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.8/README.md) | [sase-1w1.8](sase-1w1.8.md) | 0 |
+| [bbugyi200.athena.sase-1w1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.8/README.md) | [sase-1w1.8](sase-1w1.8.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-telegram | [`sase-telegram@171ce24`](https://github.com/sase-org/sase-telegram/commit/171ce24cb8566f436d940ffac35fa94fc0726e4e) | fix(telegram): grace network\_degraded notices for 120s | [sase-1w1.8](sase-1w1.8.md) | 2026-11-29 15:53:48 EST |
 
 <!-- sase:referenced-by:start -->
 

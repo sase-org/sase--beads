@@ -11,12 +11,34 @@
 
 acceptance: add cross-layer acceptance coverage, verify Telegram eligibility, update references, and record read-only baseline and post-install measurement commands.
 
+## Notes
+
+[2026-11-30T13:04:09Z · sase-1w1.6.1.5--1] PROPOSED FOLLOW-UP: Align test_artifact_run_prune_real_store_protection_warning_deduplicates with the deliberate no_op status for a successfully published protection-only pause; it still expects check_error. The full check and isolated rerun both fail identically, while the test and pruning implementation are unchanged from HEAD. No existing tracking bead was found.
+
 ## Dependencies
 
-- **Depends on:** [sase-1w1.6.1.4](sase-1w1.6.1.4.md) ◐ · ⧖ 2026-11-29
+- **Depends on:** [sase-1w1.6.1.4](sase-1w1.6.1.4.md) ✓ · ⧖ 2026-11-29
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1w1.6.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.6.1.5/README.md) | [sase-1w1.6.1.5](sase-1w1.6.1.5.md) | 0 |
+| [bbugyi200.athena.sase-1w1.6.1.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1w1.6.1.5.md) | [sase-1w1.6.1.5](sase-1w1.6.1.5.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`30de410`](https://github.com/sase-org/sase/commit/30de41072d99039019e23d2d6af470fe88dc8c48) | feat(dispatch): verify remote attention acceptance | [sase-1w1.6.1.5](sase-1w1.6.1.5.md) | 2026-11-30 08:06:11 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1w1.6.1.4--1][1] | Confirm re-key target still open before leaving handoff note | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1w1.6.1.4.md
+
+<!-- sase:referenced-by:end -->

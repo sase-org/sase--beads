@@ -21,11 +21,17 @@ sidecar_alerts: the connect leg records a typed repo-missing reason with its rem
 
 [2026-11-29T20:53:24Z · sase-1w1.4] Typed SddSidecarRepoMissingError on not_found, schedule last_reason/missing/first_failed_at, standing sidecar-auto-sync rows (connect + 6h role streak, +1 on missing-set change, never resurface), repo_missing protection label, read-only porcelain. Tests: auto_init, schedule round-trip, alerts, chop persist/open/dismiss, label. Docs: scheduler-default-routines, notification-types, sdd-storage. Measure: roost connect 98, bob-cli:plans 96, sase:plans 1531. Scan: only untracked plan-decisions is the Oct 16 closed_bead_launch_attach sheet (older than sase-1rg.4). sase tool run check lint green; 122 NEW publication schema_version failures reproduce on clean HEAD (see note).
 
+[2026-11-30T11:50:15Z · sase-1w1.4] CLOSED-BEAD LAUNCH: agent sase-1w1.4 launched against this closed bead; status left closed.
+Launch submitted 2026-11-30T11:49:09.161639Z; run 20261130064910.
+Prior close: 2026-11-29T20:53:24Z · done.
+
+[2026-11-30T11:51:22Z · sase-1w1.4] Relaunch verification: phase work landed in b2d84f855d on master (typed SddSidecarRepoMissingError, schedule last_reason/missing fields, standing connect + 6h role-streak rows, repo_missing protection label, docs in scheduler-default-routines.md where the sidecar auto-sync section lives). Gated cleanup landed upstream as plans 2556bd453 (closed_bead_launch_attach.plan-decisions.json). 62 phase tests pass on HEAD; no epic-symbol leftovers. Nothing redone.
+
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1w1.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1w1.4.md) | [sase-1w1.4](sase-1w1.4.md) | 1 |
+| [bbugyi200.athena.sase-1w1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.4/README.md) | [sase-1w1.4](sase-1w1.4.md) | 1 |
 
 ## Commits
 
