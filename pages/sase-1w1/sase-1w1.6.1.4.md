@@ -11,6 +11,14 @@
 
 toast_policy: carry context into followed attention, migrate notice deduplication, and resolve direct remote toast delivery through the same notification projection and rules.
 
+## Notes
+
+[2026-11-30T02:27:21Z · sase-1w1.6.1.4] PROPOSED FOLLOW-UP: durable arrival toasts and direct followed toasts use separate dedupe domains (activity cursor vs notice ledger), so a brand-new unique remote gate can toast twice for one semantic event — consider suppressing durable RemoteAttention arrival toasts now that direct toasts honor delivery rules -r toast phase overlap observation from code reading
+
+[2026-11-30T03:04:31Z · sase-1w1.6.1.4--1] PROPOSED FOLLOW-UP: test_axe_chop_output_contract_retention_prune_real_store protection-warning-dedupes test fails identically on the clean base tree (verified via stash); unrelated to toast policy, no tracking task bead found -r "check triage: pre-existing check failure needs a task bead"
+
+[2026-11-30T03:09:59Z · sase-1w1.6.1.4--1] PROPOSED FOLLOW-UP: sase-1w1.6.1.4 close is refused solely by the origin/master epic-symbol row - land agent must commit this tree (Justfile re-keys project_remote_attention_notification to open sase-1w1.6.1.5) to master, then close passes; phase work is complete and verified, see prior notes -r close-blocker handoff: upstream row blocks phase close until land commits the in-tree re-key
+
 ## Dependencies
 
 - **Depends on:** [sase-1w1.6.1.3](sase-1w1.6.1.3.md) ✓ · ⧖ 2026-11-29
@@ -20,4 +28,10 @@ toast_policy: carry context into followed attention, migrate notice deduplicatio
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1w1.6.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.6.1.4/README.md) | [sase-1w1.6.1.4](sase-1w1.6.1.4.md) | 0 |
+| [bbugyi200.athena.sase-1w1.6.1.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1w1.6.1.4.md) | [sase-1w1.6.1.4](sase-1w1.6.1.4.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`f82fbf5`](https://github.com/sase-org/sase/commit/f82fbf5cb0ad4d95b618570dce07cca52570c803) | feat(dispatch): resolve direct remote toasts through inbox projection and rules | [sase-1w1.6.1.4](sase-1w1.6.1.4.md) | 2026-11-29 22:13:41 EST |

@@ -27,7 +27,7 @@ pub_alerts: a cleared publication standing alert is dismissed, an alert opens on
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1w1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1w1.3.md) | [sase-1w1.3](sase-1w1.3.md) | 4 |
+| [bbugyi200.athena.sase-1w1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1w1.3.md) | [sase-1w1.3](sase-1w1.3.md) | 5 |
 
 ## Commits
 
@@ -35,6 +35,7 @@ pub_alerts: a cleared publication standing alert is dismissed, an alert opens on
 |---|---|---|---|---|
 | sase-core | [`sase-core@b0aadc0`](https://github.com/sase-org/sase-core/commit/b0aadc06393e88a7ece134949921e92ce51ffde2) | feat(publication)!: add standing alert opening grace | [sase-1w1.3](sase-1w1.3.md) | 2026-11-29 15:04:09 EST |
 | sase | [`e53e844`](https://github.com/sase-org/sase/commit/e53e8443c597118603e98fcc76996b67fbec85b3) | fix(publication): settle cleared standing alerts | [sase-1w1.3](sase-1w1.3.md) | 2026-11-29 15:06:52 EST |
+| sase-core | [`sase-core@1c6ba90`](https://github.com/sase-org/sase-core/commit/1c6ba90361290b42ff80feed19e772c6db52c672) | test(publication): use current recovery schema fixtures | [sase-1w1.3](sase-1w1.3.md) | 2026-11-29 17:39:24 EST |
 | sase | [`3d2ea76`](https://github.com/sase-org/sase/commit/3d2ea76228c342df6d3a8c05fc85d9010098776c) | fix(publication): honor grace period in pending alert counts | [sase-1w1.3](sase-1w1.3.md) | 2026-11-29 17:41:09 EST |
 | sase | [`514a3f6`](https://github.com/sase-org/sase/commit/514a3f69629e86acb9384825fbafa350135050b3) | test(agents\_sync): align publication tests with retry grace | [sase-1w1.3](sase-1w1.3.md) | 2026-11-29 19:37:14 EST |
 
@@ -46,7 +47,9 @@ pub_alerts: a cleared publication standing alert is dismissed, an alert opens on
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1w1.3--1][1] | Need phase scope, recorded work, and design before verifying completion | 1 |
 | read-by | [agent:sase-1w1.3--2][1] | Inspect the newly recorded post-install verification note before phase close | 5 |
+| read-by | [agent:sase-1w1.4][2] | Need closed publication-standing phase scope before routing the NEW test as an epic-caused discovered issue | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1w1.3.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1w1.4.md
 
 <!-- sase:referenced-by:end -->
