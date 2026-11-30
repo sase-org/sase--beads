@@ -15,6 +15,8 @@ inbox_policy: apply Rust identity and semantic change decisions to the durable i
 
 [2026-11-30T00:31:16Z · sase-1w1.6.1.3] Verified: unique remote bead gates classify as panel beads; covered echoes never create and existing echoes auto-dismiss with marker; unregistered/disabled/mixed/incomplete/failed coverage retain as beads; +1 Quiet preserves browsing; semantic edit resurfaces once; quiet baseline on gaining context; tab: beads delivery rules hold independently. sase-core sase tool run check passed; Python policy + existing inbox + fleet contract + wire tests passed; epic-symbols clean. sase just check is the remaining host-completion gate.
 
+[2026-11-30T01:38:21Z · sase-1w1.6.1.3--3] PROPOSED FOLLOW-UP: no-new prepared completion cannot cover a dirty linked sase-core — sase check fingerprint.repos is empty so the receipt only names the main project; host completion then refuses with no_new_incomplete_coverage:sase-core. Include sase-core in the check fingerprint or document that dual-repo no-new must use the inline submit fallback.
+
 ## Dependencies
 
 - **Depends on:** [sase-1w1.6.1.2](sase-1w1.6.1.2.md) ✓ · ⧖ 2026-11-29
@@ -24,4 +26,10 @@ inbox_policy: apply Rust identity and semantic change decisions to the durable i
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1w1.6.1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1w1.6.1.3.md) | [sase-1w1.6.1.3](sase-1w1.6.1.3.md) | 0 |
+| [bbugyi200.athena.sase-1w1.6.1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1w1.6.1.3.md) | [sase-1w1.6.1.3](sase-1w1.6.1.3.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@8d21883`](https://github.com/sase-org/sase-core/commit/8d2188317ea36dbfd386d9352986a78164877f8a) | feat(inbox): decide remote bead-gate inbox policy in core | [sase-1w1.6.1.3](sase-1w1.6.1.3.md) | 2026-11-29 20:40:11 EST |
