@@ -31,7 +31,7 @@ An unchanged failure pages once instead of every hour, a fail-closed retention p
 |---|---|---|---|---|---:|---:|
 | [sase-1w1.1](sase-1w1.1.md) | Stop artifact\_run\_prune from feeding the error digest while its paused preview is live | ✓ closed | small | 2026-11-29 | 1 | 1 |
 | [sase-1w1.2](sase-1w1.2.md) | Give axe error digests standing-cause memory | ✓ closed | medium | 2026-11-29 | 1 | 2 |
-| [sase-1w1.3](sase-1w1.3.md) | Settle publication standing alerts on clear and stop double-announcing them | ◐ in_progress | medium | 2026-11-29 | 1 | 4 |
+| [sase-1w1.3](sase-1w1.3.md) | Settle publication standing alerts on clear and stop double-announcing them | ✓ closed | medium | 2026-11-29 | 1 | 5 |
 | [sase-1w1.4](sase-1w1.4.md) | Turn silent sidecar connect and sync failures into one actionable row each | ✓ closed | medium | 2026-11-29 | 1 | 0 |
 | [sase-1w1.5](sase-1w1.5.md) | Make a gated project create record and report a pending init | ✓ closed | medium | 2026-11-29 | 1 | 1 |
 | [sase-1w1.6](sase-1w1.6.md) | Stop remote-attention echoes of bead gates and honor delivery rules for remote rows | ◐ in_progress | large | 2026-11-29 | 1 | 0 |
@@ -45,7 +45,7 @@ flowchart TD
     n0["sase-1w1: Stop athena's hourly notification storms and surface the faults behind them [in_progress]"]
     n1["sase-1w1.1: Stop artifact_run_prune from feeding the error digest while its paused preview is live [closed]"]
     n2["sase-1w1.2: Give axe error digests standing-cause memory [closed]"]
-    n3["sase-1w1.3: Settle publication standing alerts on clear and stop double-announcing them [in_progress]"]
+    n3["sase-1w1.3: Settle publication standing alerts on clear and stop double-announcing them [closed]"]
     n4["sase-1w1.4: Turn silent sidecar connect and sync failures into one actionable row each [closed]"]
     n5["sase-1w1.5: Make a gated project create record and report a pending init [closed]"]
     n6["sase-1w1.6: Stop remote-attention echoes of bead gates and honor delivery rules for remote rows [in_progress]"]
@@ -83,13 +83,13 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.sase-1w1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.1/README.md) | [sase-1w1.1](sase-1w1.1.md) | 1 |
 | [bbugyi200.athena.sase-1w1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.2/README.md) | [sase-1w1.2](sase-1w1.2.md) | 2 |
-| [bbugyi200.athena.sase-1w1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1w1.3.md) | [sase-1w1.3](sase-1w1.3.md) | 4 |
+| [bbugyi200.athena.sase-1w1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1w1.3.md) | [sase-1w1.3](sase-1w1.3.md) | 5 |
 | [bbugyi200.athena.sase-1w1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.4/README.md) | [sase-1w1.4](sase-1w1.4.md) | 0 |
 | [bbugyi200.athena.sase-1w1.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1w1.5.md) | [sase-1w1.5](sase-1w1.5.md) | 1 |
 | [bbugyi200.athena.sase-1w1.6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1w1.6.md) | [sase-1w1.6](sase-1w1.6.md) | 0 |
 | [bbugyi200.athena.sase-1w1.6.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.6.1.1/README.md) | [sase-1w1.6.1.1](sase-1w1.6.1.1.md) | 1 |
 | [bbugyi200.athena.sase-1w1.6.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.6.1.2/README.md) | [sase-1w1.6.1.2](sase-1w1.6.1.2.md) | 2 |
-| [bbugyi200.athena.sase-1w1.6.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.6.1.3/README.md) | [sase-1w1.6.1.3](sase-1w1.6.1.3.md) | 0 |
+| [bbugyi200.athena.sase-1w1.6.1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1w1.6.1.3.md) | [sase-1w1.6.1.3](sase-1w1.6.1.3.md) | 0 |
 | [bbugyi200.athena.sase-1w1.6.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.6.1.4/README.md) | [sase-1w1.6.1.4](sase-1w1.6.1.4.md) | 0 |
 | [bbugyi200.athena.sase-1w1.6.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.6.1.5/README.md) | [sase-1w1.6.1.5](sase-1w1.6.1.5.md) | 0 |
 | [bbugyi200.athena.sase-1w1.6.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.6.1.land/README.md) | [sase-1w1.6.1](sase-1w1.6.1.md) | 0 |
@@ -113,6 +113,7 @@ flowchart TD
 | sase | [`3d2ea76`](https://github.com/sase-org/sase/commit/3d2ea76228c342df6d3a8c05fc85d9010098776c) | fix(publication): honor grace period in pending alert counts | [sase-1w1.3](sase-1w1.3.md) | 2026-11-29 17:41:09 EST |
 | sase-core | [`sase-core@85bcf85`](https://github.com/sase-org/sase-core/commit/85bcf85ec46b8bc989a86155e185ee0c459b468f) | feat(fleet): add additive attention context endpoint | [sase-1w1.6.1.2](sase-1w1.6.1.2.md) | 2026-11-29 18:21:51 EST |
 | sase | [`edda833`](https://github.com/sase-org/sase/commit/edda833d67f42915f6bf33fcf9b13e9568821faf) | feat(mobile): transport fleet attention context | [sase-1w1.6.1.2](sase-1w1.6.1.2.md) | 2026-11-29 18:23:07 EST |
+| sase | [`514a3f6`](https://github.com/sase-org/sase/commit/514a3f69629e86acb9384825fbafa350135050b3) | test(agents\_sync): align publication tests with retry grace | [sase-1w1.3](sase-1w1.3.md) | 2026-11-29 19:37:14 EST |
 
 <!-- sase:referenced-by:start -->
 

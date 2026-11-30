@@ -36,3 +36,15 @@ context_transport: add a bounded optional context read to the gateway and federa
 |---|---|---|---|---|
 | sase-core | [`sase-core@85bcf85`](https://github.com/sase-org/sase-core/commit/85bcf85ec46b8bc989a86155e185ee0c459b468f) | feat(fleet): add additive attention context endpoint | [sase-1w1.6.1.2](sase-1w1.6.1.2.md) | 2026-11-29 18:21:51 EST |
 | sase | [`edda833`](https://github.com/sase-org/sase/commit/edda833d67f42915f6bf33fcf9b13e9568821faf) | feat(mobile): transport fleet attention context | [sase-1w1.6.1.2](sase-1w1.6.1.2.md) | 2026-11-29 18:23:07 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1w1.6.1.2][1] | Confirm phase scope and governing decisions before closing | 3 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.6.1.2/README.md
+
+<!-- sase:referenced-by:end -->
