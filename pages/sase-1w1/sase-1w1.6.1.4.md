@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | related | [bead:sase-1w2][1] | Proposing phase: toast_policy made both remote toast paths honor delivery rules but left them separately deduped |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1w2/README.md
 
@@ -59,7 +59,9 @@ toast_policy: carry context into followed attention, migrate notice deduplicatio
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1w1.6.1.4--1][1] | Need full phase scope, DECISIONS, and design file to finish verification | 2 |
+| read-by | [agent:sase-1w1.6.1.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1w1.6.1.4.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.6.1.land/README.md
 
 <!-- sase:referenced-by:end -->
