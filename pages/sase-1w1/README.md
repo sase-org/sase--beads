@@ -29,6 +29,8 @@ An unchanged failure pages once instead of every hour, a fail-closed retention p
 
 [2026-11-30T02:10:35Z · sase-1w1.4] DISCOVERED ISSUE: tests/agents_sync/test_publication_job.py::test_fenced_conversion_failure_quarantines_without_re_ring fails deterministically on e53e8443c5 (sase-1w1.3 onto) with AssertionError at tests/agents_sync/_publication_job_referenced_by.py:186: assert summary.errors == 1. Isolated rerun: 1 failed in 0.04s call. Publication sources are unchanged by sase-1w1.4; sase-1w1.3 closed saying standing transitions stop counting as agent_publication errors and that 42 focused publication tests passed, but this referenced-by quarantine node was not in that focused set. Sidecar alert tests pass. Do not fold a publication assertion fix into the sase-1w1.4 sidecar-alerts stitch.
 
+[2026-11-30T13:22:19Z · sase-1w1.6.1.land] DISCOVERED ISSUE: tests/test_axe_chop_output_contract_retention_prune_real_store.py::test_artifact_run_prune_real_store_protection_warning_deduplicates fails deterministically on master 30de41072d (isolated rerun: AssertionError at line 214, assert 'no_op' == 'check_error'). Cause: sase-1w1.1 commit 1994dfaa0b made a successfully published protection-only pause return status no_op (_protection_pause_only in src/sase/scripts/sase_chop_artifact_run_prune.py) but did not update this real-store test, which still expects check_error for both runs. Independently reported by sase-1w1.6.1.4 (PROPOSED FOLLOW-UP #2) and sase-1w1.6.1.5 (PROPOSED FOLLOW-UP #1); recorded here by the sase-1w1.6.1 land agent instead of a task because sase-1w1.1 is a phase of this active epic. It reds sase just check for every agent.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -38,7 +40,7 @@ An unchanged failure pages once instead of every hour, a fail-closed retention p
 | [sase-1w1.3](sase-1w1.3.md) | Settle publication standing alerts on clear and stop double-announcing them | ✓ closed | medium | 2026-11-29 | 1 | 5 |
 | [sase-1w1.4](sase-1w1.4.md) | Turn silent sidecar connect and sync failures into one actionable row each | ✓ closed | medium | 2026-11-29 | 1 | 1 |
 | [sase-1w1.5](sase-1w1.5.md) | Make a gated project create record and report a pending init | ✓ closed | medium | 2026-11-29 | 1 | 1 |
-| [sase-1w1.6](sase-1w1.6.md) | Stop remote-attention echoes of bead gates and honor delivery rules for remote rows | ◐ in_progress | large | 2026-11-29 | 1 | 0 |
+| [sase-1w1.6](sase-1w1.6.md) | Stop remote-attention echoes of bead gates and honor delivery rules for remote rows | ✓ closed | large | 2026-11-29 | 1 | 0 |
 | [sase-1w1.7](sase-1w1.7.md) | Compare notification tab timestamps as instants | ✓ closed | small | 2026-11-29 | 1 | 1 |
 | [sase-1w1.8](sase-1w1.8.md) | Give the Telegram network\_degraded notice a grace window | ✓ closed | small | 2026-11-29 | 1 | 1 |
 
@@ -52,8 +54,8 @@ flowchart TD
     n3["sase-1w1.3: Settle publication standing alerts on clear and stop double-announcing them [closed]"]
     n4["sase-1w1.4: Turn silent sidecar connect and sync failures into one actionable row each [closed]"]
     n5["sase-1w1.5: Make a gated project create record and report a pending init [closed]"]
-    n6["sase-1w1.6: Stop remote-attention echoes of bead gates and honor delivery rules for remote rows [in_progress]"]
-    n7["sase-1w1.6.1: Keep unique remote bead gates without duplicate alerts [in_progress]"]
+    n6["sase-1w1.6: Stop remote-attention echoes of bead gates and honor delivery rules for remote rows [closed]"]
+    n7["sase-1w1.6.1: Keep unique remote bead gates without duplicate alerts [closed]"]
     n8["sase-1w1.6.1.1: Define safe bead identity and semantic attention fingerprints [closed]"]
     n9["sase-1w1.6.1.2: Transport attention context through an additive fleet endpoint [closed]"]
     n10["sase-1w1.6.1.3: Suppress local echoes and reconcile semantic changes atomically [closed]"]
@@ -96,7 +98,7 @@ flowchart TD
 | [bbugyi200.athena.sase-1w1.6.1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1w1.6.1.3.md) | [sase-1w1.6.1.3](sase-1w1.6.1.3.md) | 2 |
 | [bbugyi200.athena.sase-1w1.6.1.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1w1.6.1.4.md) | [sase-1w1.6.1.4](sase-1w1.6.1.4.md) | 1 |
 | [bbugyi200.athena.sase-1w1.6.1.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1w1.6.1.5.md) | [sase-1w1.6.1.5](sase-1w1.6.1.5.md) | 2 |
-| [bbugyi200.athena.sase-1w1.6.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.6.1.land/README.md) | [sase-1w1.6.1](sase-1w1.6.1.md) | 0 |
+| [bbugyi200.athena.sase-1w1.6.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.6.1.land/README.md) | [sase-1w1.6.1](sase-1w1.6.1.md) | 1 |
 | [bbugyi200.athena.sase-1w1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.7/README.md) | [sase-1w1.7](sase-1w1.7.md) | 1 |
 | [bbugyi200.athena.sase-1w1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.8/README.md) | [sase-1w1.8](sase-1w1.8.md) | 1 |
 | [bbugyi200.athena.sase-1w1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.land/README.md) | [sase-1w1](README.md) | 0 |
@@ -125,6 +127,7 @@ flowchart TD
 | sase | [`f82fbf5`](https://github.com/sase-org/sase/commit/f82fbf5cb0ad4d95b618570dce07cca52570c803) | feat(dispatch): resolve direct remote toasts through inbox projection and rules | [sase-1w1.6.1.4](sase-1w1.6.1.4.md) | 2026-11-29 22:13:41 EST |
 | sase | [`30de410`](https://github.com/sase-org/sase/commit/30de41072d99039019e23d2d6af470fe88dc8c48) | feat(dispatch): verify remote attention acceptance | [sase-1w1.6.1.5](sase-1w1.6.1.5.md) | 2026-11-30 08:06:11 EST |
 | sase-telegram | [`sase-telegram@a528aae`](https://github.com/sase-org/sase-telegram/commit/a528aaebe09407e6d3006b3d181d460114c1b91b) | test(telegram): cover remote attention eligibility | [sase-1w1.6.1.5](sase-1w1.6.1.5.md) | 2026-11-30 08:07:12 EST |
+| sase--plans | [`sase--plans@1c47b34`](https://github.com/sase-org/sase--plans/commit/1c47b34b8adbc0b091f4499bcba59305ad851791) | chore(plans): mark remote\_attention\_delivery epic plan done | [sase-1w1.6.1](sase-1w1.6.1.md) | 2026-11-30 08:24:46 EST |
 
 <!-- sase:referenced-by:start -->
 

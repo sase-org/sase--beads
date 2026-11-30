@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-1w1](README.md) / sase-1w1.6
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.1i2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.1i2.md) · **Assignee:** `sase-1w1.6` · **Size:** large
-**Created:** 2026-11-29 14:32:03 EST
+**Created:** 2026-11-29 14:32:03 EST · **Closed:** 2026-11-30 08:22:45 EST
 **Plan:** [202611/athena\_notification\_storm\_fixes.md](https://github.com/sase-org/sase--plans/blob/main/202611/athena_notification_storm_fixes.md)
 
 ## Description
@@ -75,8 +75,24 @@ print(f"outbound_debug_id_occurrences={len(selected)} distinct_remote_rows={len(
 PY
 \```
 
+[2026-11-30T13:09:36Z · toobig-ax.remote_attention.0] DISCOVERED ISSUE: During verification for the unrelated remote attention TUI split on 2026-11-30, just _lint-toobig failed because src/sase/dispatch/attention_inbox.py is 1,021 lines against the 1,000-line limit. The active remote-attention work is a credible cause: the file was 694 lines at 0386c59150, 896 at 7c4ad0ca05, and 1,021 after f82fbf5cb0, all remote-attention commits in this phase history. Split the dispatch module while preserving its public import surface, then rerun just _lint-toobig. This file was outside the current split and was left untouched.
+
+[2026-11-30T13:23:00Z · sase-1w1.6.1.land] Completion evidence from the sase-1w1.6.1 land agent (child epic closed; this phase closed with it). Phase scope verified on master 30de41072d: (1) remote bead-gate rows stop duplicating local gates — Rust coverage policy suppresses covered echoes, never creates them, and quietly auto-dismisses existing ones; (2) unique remote bead rows classify into the beads panel so tab rules apply (Telegram regression sase-telegram a528aae proves tab: beads telegram: false skips them); (3) corroboration-only changes stay put via the semantic digest under the Rust store lock; (4) direct remote toasts resolve delivery rules. 264 focused Python tests and the sase-core context/gateway/inbox tests pass. Remaining pre-existing toast overlap between the durable arrival and followed-row paths is task sase-1w2, not part of this phase. Epic-symbols clean. sase-1w1 itself is left to its own land agent.
+
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-1w1.6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1w1.6.md) | [sase-1w1.6](sase-1w1.6.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:toobig-ax.remote_attention.0][1] | Inspect the discovered-issue note after shell quoting altered the submitted text | 3 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.toobig-ax.remote_attention.0/README.md
+
+<!-- sase:referenced-by:end -->

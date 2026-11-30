@@ -7,6 +7,20 @@
 **Created:** 2026-11-29 15:04:47 EST · **Closed:** 2026-11-30 06:43:36 EST
 **Plan:** [202611/remote\_attention\_delivery.md](https://github.com/sase-org/sase--plans/blob/main/202611/remote_attention_delivery.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:sase-1w2][1] | Proposing phase: toast_policy made both remote toast paths honor delivery rules but left them separately deduped |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1w2/README.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 toast_policy: carry context into followed attention, migrate notice deduplication, and resolve direct remote toast delivery through the same notification projection and rules.

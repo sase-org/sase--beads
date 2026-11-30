@@ -41,7 +41,9 @@ acceptance: add cross-layer acceptance coverage, verify Telegram eligibility, up
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1w1.6.1.4--1][1] | Confirm re-key target still open before leaving handoff note | 2 |
+| read-by | [agent:sase-1w1.6.1.5--1][2] | Confirm the baseline verification follow-up is recorded before closing this phase | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1w1.6.1.4.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1w1.6.1.5.md
 
 <!-- sase:referenced-by:end -->
