@@ -122,7 +122,7 @@ flowchart TD
 | [bbugyi200.athena.sase-1w1.6.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.6.1.land/README.md) | [sase-1w1.6.1](sase-1w1.6.1.md) | 1 |
 | [bbugyi200.athena.sase-1w1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.7/README.md) | [sase-1w1.7](sase-1w1.7.md) | 1 |
 | [bbugyi200.athena.sase-1w1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.8/README.md) | [sase-1w1.8](sase-1w1.8.md) | 1 |
-| [bbugyi200.athena.sase-1w1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.land/README.md) | [sase-1w1](README.md) | 1 |
+| [bbugyi200.athena.sase-1w1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.land/README.md) | [sase-1w1](README.md) | 2 |
 
 ## Commits
 
@@ -150,6 +150,7 @@ flowchart TD
 | sase-telegram | [`sase-telegram@a528aae`](https://github.com/sase-org/sase-telegram/commit/a528aaebe09407e6d3006b3d181d460114c1b91b) | test(telegram): cover remote attention eligibility | [sase-1w1.6.1.5](sase-1w1.6.1.5.md) | 2026-11-30 08:07:12 EST |
 | sase--plans | [`sase--plans@1c47b34`](https://github.com/sase-org/sase--plans/commit/1c47b34b8adbc0b091f4499bcba59305ad851791) | chore(plans): mark remote\_attention\_delivery epic plan done | [sase-1w1.6.1](sase-1w1.6.1.md) | 2026-11-30 08:24:46 EST |
 | sase | [`0977469`](https://github.com/sase-org/sase/commit/09774696f2622021255a7d79b8bfe021be43e538) | test: align sase-1w1 landing tests with prune no\_op and split remote attention notices | [sase-1w1](README.md) | 2026-11-30 09:01:15 EST |
+| sase--plans | [`sase--plans@b05c4e0`](https://github.com/sase-org/sase--plans/commit/b05c4e08f64218a60e60013e69972466d9fb54e8) | chore(plans): mark athena\_notification\_storm\_fixes done after sase-1w1 landed | [sase-1w1](README.md) | 2026-11-30 09:02:08 EST |
 
 <!-- sase:referenced-by:start -->
 
