@@ -26,10 +26,11 @@ inbox_policy: apply Rust identity and semantic change decisions to the durable i
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1w1.6.1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1w1.6.1.3.md) | [sase-1w1.6.1.3](sase-1w1.6.1.3.md) | 1 |
+| [bbugyi200.athena.sase-1w1.6.1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1w1.6.1.3.md) | [sase-1w1.6.1.3](sase-1w1.6.1.3.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@8d21883`](https://github.com/sase-org/sase-core/commit/8d2188317ea36dbfd386d9352986a78164877f8a) | feat(inbox): decide remote bead-gate inbox policy in core | [sase-1w1.6.1.3](sase-1w1.6.1.3.md) | 2026-11-29 20:40:11 EST |
+| sase | [`7c4ad0c`](https://github.com/sase-org/sase/commit/7c4ad0ca05c0b1ea625bbc19d150dcdbbd114088) | feat(inbox): apply remote bead-gate policy to the durable inbox | [sase-1w1.6.1.3](sase-1w1.6.1.3.md) | 2026-11-29 20:41:23 EST |
