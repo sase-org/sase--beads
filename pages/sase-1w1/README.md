@@ -25,14 +25,18 @@ _Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 An unchanged failure pages once instead of every hour, a fail-closed retention pause is announced only by its own row, missing-sidecar and wedged-sync faults reach one actionable notification each, remote bead-gate echoes honor the user's delivery rules, and self-healing publication and Telegram blips stop paging, all without touching the roost project that tailnet-29 still owns.
 
+## Notes
+
+[2026-11-30T02:10:35Z · sase-1w1.4] DISCOVERED ISSUE: tests/agents_sync/test_publication_job.py::test_fenced_conversion_failure_quarantines_without_re_ring fails deterministically on e53e8443c5 (sase-1w1.3 onto) with AssertionError at tests/agents_sync/_publication_job_referenced_by.py:186: assert summary.errors == 1. Isolated rerun: 1 failed in 0.04s call. Publication sources are unchanged by sase-1w1.4; sase-1w1.3 closed saying standing transitions stop counting as agent_publication errors and that 42 focused publication tests passed, but this referenced-by quarantine node was not in that focused set. Sidecar alert tests pass. Do not fold a publication assertion fix into the sase-1w1.4 sidecar-alerts stitch.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [sase-1w1.1](sase-1w1.1.md) | Stop artifact\_run\_prune from feeding the error digest while its paused preview is live | ✓ closed | small | 2026-11-29 | 1 | 1 |
 | [sase-1w1.2](sase-1w1.2.md) | Give axe error digests standing-cause memory | ✓ closed | medium | 2026-11-29 | 1 | 2 |
-| [sase-1w1.3](sase-1w1.3.md) | Settle publication standing alerts on clear and stop double-announcing them | ✓ closed | medium | 2026-11-29 | 1 | 5 |
-| [sase-1w1.4](sase-1w1.4.md) | Turn silent sidecar connect and sync failures into one actionable row each | ✓ closed | medium | 2026-11-29 | 1 | 0 |
+| [sase-1w1.3](sase-1w1.3.md) | Settle publication standing alerts on clear and stop double-announcing them | ✓ closed | medium | 2026-11-29 | 1 | 4 |
+| [sase-1w1.4](sase-1w1.4.md) | Turn silent sidecar connect and sync failures into one actionable row each | ✓ closed | medium | 2026-11-29 | 1 | 1 |
 | [sase-1w1.5](sase-1w1.5.md) | Make a gated project create record and report a pending init | ✓ closed | medium | 2026-11-29 | 1 | 1 |
 | [sase-1w1.6](sase-1w1.6.md) | Stop remote-attention echoes of bead gates and honor delivery rules for remote rows | ◐ in_progress | large | 2026-11-29 | 1 | 0 |
 | [sase-1w1.7](sase-1w1.7.md) | Compare notification tab timestamps as instants | ✓ closed | small | 2026-11-29 | 1 | 1 |
@@ -52,7 +56,7 @@ flowchart TD
     n7["sase-1w1.6.1: Keep unique remote bead gates without duplicate alerts [in_progress]"]
     n8["sase-1w1.6.1.1: Define safe bead identity and semantic attention fingerprints [closed]"]
     n9["sase-1w1.6.1.2: Transport attention context through an additive fleet endpoint [closed]"]
-    n10["sase-1w1.6.1.3: Suppress local echoes and reconcile semantic changes atomically [in_progress]"]
+    n10["sase-1w1.6.1.3: Suppress local echoes and reconcile semantic changes atomically [closed]"]
     n11["sase-1w1.6.1.4: Apply semantic deduplication and delivery rules to direct toasts [in_progress]"]
     n12["sase-1w1.6.1.5: Verify upgrade orders and document remote notification delivery [in_progress]"]
     n13["sase-1w1.7: Compare notification tab timestamps as instants [closed]"]
@@ -83,13 +87,13 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.sase-1w1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.1/README.md) | [sase-1w1.1](sase-1w1.1.md) | 1 |
 | [bbugyi200.athena.sase-1w1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.2/README.md) | [sase-1w1.2](sase-1w1.2.md) | 2 |
-| [bbugyi200.athena.sase-1w1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1w1.3.md) | [sase-1w1.3](sase-1w1.3.md) | 5 |
-| [bbugyi200.athena.sase-1w1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.4/README.md) | [sase-1w1.4](sase-1w1.4.md) | 0 |
+| [bbugyi200.athena.sase-1w1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1w1.3.md) | [sase-1w1.3](sase-1w1.3.md) | 4 |
+| [bbugyi200.athena.sase-1w1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.4/README.md) | [sase-1w1.4](sase-1w1.4.md) | 1 |
 | [bbugyi200.athena.sase-1w1.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1w1.5.md) | [sase-1w1.5](sase-1w1.5.md) | 1 |
 | [bbugyi200.athena.sase-1w1.6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1w1.6.md) | [sase-1w1.6](sase-1w1.6.md) | 0 |
 | [bbugyi200.athena.sase-1w1.6.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.6.1.1/README.md) | [sase-1w1.6.1.1](sase-1w1.6.1.1.md) | 1 |
-| [bbugyi200.athena.sase-1w1.6.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.6.1.2/README.md) | [sase-1w1.6.1.2](sase-1w1.6.1.2.md) | 2 |
-| [bbugyi200.athena.sase-1w1.6.1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1w1.6.1.3.md) | [sase-1w1.6.1.3](sase-1w1.6.1.3.md) | 2 |
+| [bbugyi200.athena.sase-1w1.6.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.6.1.2/README.md) | [sase-1w1.6.1.2](sase-1w1.6.1.2.md) | 1 |
+| [bbugyi200.athena.sase-1w1.6.1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1w1.6.1.3.md) | [sase-1w1.6.1.3](sase-1w1.6.1.3.md) | 1 |
 | [bbugyi200.athena.sase-1w1.6.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.6.1.4/README.md) | [sase-1w1.6.1.4](sase-1w1.6.1.4.md) | 0 |
 | [bbugyi200.athena.sase-1w1.6.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.6.1.5/README.md) | [sase-1w1.6.1.5](sase-1w1.6.1.5.md) | 0 |
 | [bbugyi200.athena.sase-1w1.6.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.6.1.land/README.md) | [sase-1w1.6.1](sase-1w1.6.1.md) | 0 |
@@ -109,13 +113,11 @@ flowchart TD
 | sase-core | [`sase-core@bee95f8`](https://github.com/sase-org/sase-core/commit/bee95f815b316faa215c4ea265d1a63b3e4bc1c7) | feat(axe-error): add pure decide\_axe\_error\_digest\_standing decider | [sase-1w1.2](sase-1w1.2.md) | 2026-11-29 16:24:57 EST |
 | sase-core | [`sase-core@9da4431`](https://github.com/sase-org/sase-core/commit/9da4431884045eae4301dd61785b175902416cd7) | feat(fleet-attention): add bead identity and semantic context contract | [sase-1w1.6.1.1](sase-1w1.6.1.1.md) | 2026-11-29 16:44:51 EST |
 | sase | [`c579bd3`](https://github.com/sase-org/sase/commit/c579bd3c570e2a411def82dd268160a530c843cf) | feat(axe): route error digest notifications through standing memory | [sase-1w1.2](sase-1w1.2.md) | 2026-11-29 17:32:26 EST |
-| sase-core | [`sase-core@1c6ba90`](https://github.com/sase-org/sase-core/commit/1c6ba90361290b42ff80feed19e772c6db52c672) | test(publication): use current recovery schema fixtures | [sase-1w1.3](sase-1w1.3.md) | 2026-11-29 17:39:24 EST |
 | sase | [`3d2ea76`](https://github.com/sase-org/sase/commit/3d2ea76228c342df6d3a8c05fc85d9010098776c) | fix(publication): honor grace period in pending alert counts | [sase-1w1.3](sase-1w1.3.md) | 2026-11-29 17:41:09 EST |
-| sase-core | [`sase-core@85bcf85`](https://github.com/sase-org/sase-core/commit/85bcf85ec46b8bc989a86155e185ee0c459b468f) | feat(fleet): add additive attention context endpoint | [sase-1w1.6.1.2](sase-1w1.6.1.2.md) | 2026-11-29 18:21:51 EST |
 | sase | [`edda833`](https://github.com/sase-org/sase/commit/edda833d67f42915f6bf33fcf9b13e9568821faf) | feat(mobile): transport fleet attention context | [sase-1w1.6.1.2](sase-1w1.6.1.2.md) | 2026-11-29 18:23:07 EST |
 | sase | [`514a3f6`](https://github.com/sase-org/sase/commit/514a3f69629e86acb9384825fbafa350135050b3) | test(agents\_sync): align publication tests with retry grace | [sase-1w1.3](sase-1w1.3.md) | 2026-11-29 19:37:14 EST |
-| sase-core | [`sase-core@8d21883`](https://github.com/sase-org/sase-core/commit/8d2188317ea36dbfd386d9352986a78164877f8a) | feat(inbox): decide remote bead-gate inbox policy in core | [sase-1w1.6.1.3](sase-1w1.6.1.3.md) | 2026-11-29 20:40:11 EST |
 | sase | [`7c4ad0c`](https://github.com/sase-org/sase/commit/7c4ad0ca05c0b1ea625bbc19d150dcdbbd114088) | feat(inbox): apply remote bead-gate policy to the durable inbox | [sase-1w1.6.1.3](sase-1w1.6.1.3.md) | 2026-11-29 20:41:23 EST |
+| sase | [`b2d84f8`](https://github.com/sase-org/sase/commit/b2d84f855d8de7c46d153391c502b77bff9ea607) | feat(sidecar): raise standing alerts for missing and skipped sidecars | [sase-1w1.4](sase-1w1.4.md) | 2026-11-29 21:13:17 EST |
 
 <!-- sase:referenced-by:start -->
 

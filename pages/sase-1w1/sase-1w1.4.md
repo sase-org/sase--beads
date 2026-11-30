@@ -25,4 +25,10 @@ sidecar_alerts: the connect leg records a typed repo-missing reason with its rem
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1w1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.4/README.md) | [sase-1w1.4](sase-1w1.4.md) | 0 |
+| [bbugyi200.athena.sase-1w1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.4/README.md) | [sase-1w1.4](sase-1w1.4.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`b2d84f8`](https://github.com/sase-org/sase/commit/b2d84f855d8de7c46d153391c502b77bff9ea607) | feat(sidecar): raise standing alerts for missing and skipped sidecars | [sase-1w1.4](sase-1w1.4.md) | 2026-11-29 21:13:17 EST |

@@ -13,7 +13,7 @@ toast_policy: carry context into followed attention, migrate notice deduplicatio
 
 ## Dependencies
 
-- **Depends on:** [sase-1w1.6.1.3](sase-1w1.6.1.3.md) ◐ · ⧖ 2026-11-29
+- **Depends on:** [sase-1w1.6.1.3](sase-1w1.6.1.3.md) ✓ · ⧖ 2026-11-29
 - **Blocks:** [sase-1w1.6.1.5](sase-1w1.6.1.5.md) ◐ · ⧖ 2026-11-29
 
 ## Agents
