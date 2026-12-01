@@ -101,7 +101,7 @@ flowchart TD
 | [bbugyi200.athena.sase-1w3.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w3.2/README.md) | [sase-1w3.2](sase-1w3.2.md) | 1 |
 | [bbugyi200.athena.sase-1w3.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1w3.3.md) | [sase-1w3.3](sase-1w3.3.md) | 1 |
 | [bbugyi200.athena.sase-1w3.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w3.4/README.md) | [sase-1w3.4](sase-1w3.4.md) | 1 |
-| [bbugyi200.athena.sase-1w3.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1w3.land.md) | [sase-1w3](README.md) | 1 |
+| [bbugyi200.athena.sase-1w3.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1w3.land.md) | [sase-1w3](README.md) | 2 |
 
 ## Commits
 
@@ -112,6 +112,7 @@ flowchart TD
 | sase | [`d022b4a`](https://github.com/sase-org/sase/commit/d022b4a3e5dcba63aa7daafebda1b97e3470690e) | feat(agy): add display-only thinking tail | [sase-1w3.3](sase-1w3.3.md) | 2026-12-01 16:34:56 EST |
 | sase | [`5c1291d`](https://github.com/sase-org/sase/commit/5c1291d83dffdcac990ae3d994100984f97c233e) | docs(agy): document streaming artifacts and thinking | [sase-1w3.4](sase-1w3.4.md) | 2026-12-01 16:50:03 EST |
 | sase | [`650adbf`](https://github.com/sase-org/sase/commit/650adbf3db8f2b7887a7fda2aa770d2cbb2f3984) | fix(agy): preserve salvage, usage, and decoder state through teardown | [sase-1w3](README.md) | 2026-12-01 17:42:31 EST |
+| sase--plans | [`sase--plans@4bb59a3`](https://github.com/sase-org/sase--plans/commit/4bb59a3f8a2b0f23c52ebaebd100282a5aaf5108) | docs: mark agy streaming landing plans done | [sase-1w3](README.md) | 2026-12-01 17:43:42 EST |
 
 <!-- sase:referenced-by:start -->
 
