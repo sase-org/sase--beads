@@ -28,3 +28,15 @@ chooser-alias: remove ctrl+s -> choose_all from PromptSubmitChoiceModal (Enter a
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`f761d80`](https://github.com/sase-org/sase/commit/f761d80e01a8d7fc7bc97feeb5a911f0d8ce0754) | fix(tui): retire prompt chooser Ctrl+S submit alias | [sase-1w8.2](sase-1w8.2.md) | 2026-12-01 18:03:10 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1w8.2--1][1] | Review completed verification and phase notes before closing | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1w8.2.md
+
+<!-- sase:referenced-by:end -->
