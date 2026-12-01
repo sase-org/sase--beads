@@ -39,3 +39,15 @@ docs: replace the stale agy plain-stdout and no-stream-json claims in provider a
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`5c1291d`](https://github.com/sase-org/sase/commit/5c1291d83dffdcac990ae3d994100984f97c233e) | docs(agy): document streaming artifacts and thinking | [sase-1w3.4](sase-1w3.4.md) | 2026-12-01 16:50:03 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1w3.4][1] | Need the phase scope, design file, and prior notes before completing the assigned phase | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w3.4/README.md
+
+<!-- sase:referenced-by:end -->
