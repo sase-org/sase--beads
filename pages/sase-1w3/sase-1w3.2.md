@@ -28,3 +28,15 @@ reader: replace stream_process_output's select() plus buffered readline() loop w
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`359628c`](https://github.com/sase-org/sase/commit/359628c4bbcbc3d377f9a1f6e9946091f40c47e6) | fix(llm\_provider): dispatch multi-line subprocess bursts without readline stall | [sase-1w3.2](sase-1w3.2.md) | 2026-12-01 16:04:46 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1w3.2][1] | check notes | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w3.2/README.md
+
+<!-- sase:referenced-by:end -->

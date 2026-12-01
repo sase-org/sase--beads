@@ -13,7 +13,7 @@ docs: replace the stale agy plain-stdout and no-stream-json claims in provider a
 
 ## Dependencies
 
-- **Depends on:** [sase-1w3.1](sase-1w3.1.md) ◐ · ⧖ 2026-12-01
+- **Depends on:** [sase-1w3.1](sase-1w3.1.md) ✓ · ⧖ 2026-12-01
 - **Depends on:** [sase-1w3.3](sase-1w3.3.md) ◐ · ⧖ 2026-12-01
 
 ## Agents
