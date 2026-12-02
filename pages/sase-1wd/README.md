@@ -1,0 +1,67 @@
+# Bead: sase-1wd — Capacity inspector: show each row's model
+
+[Bead Pages](../README.md) / sase-1wd
+
+**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.1iy](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.1iy.md) · **Assignee:** `sase-1wd.land`
+**Created:** 2026-12-02 07:08:44 EST
+**Plan:** [202612/capacity\_row\_models.md](https://github.com/sase-org/sase--plans/blob/main/202612/capacity_row_models.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/capacity_row_models.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202612/capacity_row_models.md
+
+<!-- sase:links:end -->
+
+## Description
+
+Every concrete agent row in the TUI capacity inspector, `sase agent load` (table and `-j`), the inspector's `y` copy, and the cap-chip tooltip shows the agent's recorded launch model, or its non-LLM role. Effort appears only when the provider honours it, unknown models read as unknown, and monitors and gates never show an inherited model. The feature adds no new I/O and changes nothing in sase-core.
+
+## Phases
+
+| Bead | Title | Status | Size | Created | Agents | Commits |
+|---|---|---|---|---|---:|---:|
+| [sase-1wd.1](sase-1wd.1.md) | Honoured-effort provider capability | ✓ closed | small | 2026-12-02 | 1 | 1 |
+| [sase-1wd.2](sase-1wd.2.md) | Model identity in the capacity report and shared view | ◐ in_progress | medium | 2026-12-02 | 1 | 0 |
+| [sase-1wd.3](sase-1wd.3.md) | Unified Model/Role column in the TUI capacity inspector | ◐ in_progress | medium | 2026-12-02 | 1 | 0 |
+| [sase-1wd.4](sase-1wd.4.md) | Model column in sase agent load and the cap-chip tooltip | ◐ in_progress | small | 2026-12-02 | 1 | 0 |
+
+## Lineage
+
+```mermaid
+flowchart TD
+    n0["sase-1wd: Capacity inspector: show each row's model [in_progress]"]
+    n1["sase-1wd.1: Honoured-effort provider capability [closed]"]
+    n2["sase-1wd.2: Model identity in the capacity report and shared view [in_progress]"]
+    n3["sase-1wd.3: Unified Model/Role column in the TUI capacity inspector [in_progress]"]
+    n4["sase-1wd.4: Model column in sase agent load and the cap-chip tooltip [in_progress]"]
+    n0 --> n1
+    n0 --> n2
+    n0 --> n3
+    n0 --> n4
+    n1 -.-> n2
+    n2 -.-> n3
+    n2 -.-> n4
+```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1wd.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1wd.1/README.md) | [sase-1wd.1](sase-1wd.1.md) | 1 |
+| [bbugyi200.athena.sase-1wd.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1wd.2/README.md) | [sase-1wd.2](sase-1wd.2.md) | 0 |
+| [bbugyi200.athena.sase-1wd.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1wd.3/README.md) | [sase-1wd.3](sase-1wd.3.md) | 0 |
+| [bbugyi200.athena.sase-1wd.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1wd.4/README.md) | [sase-1wd.4](sase-1wd.4.md) | 0 |
+| [bbugyi200.athena.sase-1wd.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1wd.land/README.md) | [sase-1wd](README.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`65e1d74`](https://github.com/sase-org/sase/commit/65e1d742a0be7586ae32e1102c9289e409675d2c) | feat(llm-provider): report honoured reasoning effort | [sase-1wd.1](sase-1wd.1.md) | 2026-12-02 08:50:56 EST |
