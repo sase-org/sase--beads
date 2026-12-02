@@ -66,7 +66,7 @@ flowchart TD
 | [bbugyi200.athena.sase-1wd.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1wd.2/README.md) | [sase-1wd.2](sase-1wd.2.md) | 1 |
 | [bbugyi200.athena.sase-1wd.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1wd.3.md) | [sase-1wd.3](sase-1wd.3.md) | 2 |
 | [bbugyi200.athena.sase-1wd.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1wd.4/README.md) | [sase-1wd.4](sase-1wd.4.md) | 1 |
-| [bbugyi200.athena.sase-1wd.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1wd.land.md) | [sase-1wd](README.md) | 1 |
+| [bbugyi200.athena.sase-1wd.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1wd.land.md) | [sase-1wd](README.md) | 2 |
 
 ## Commits
 
@@ -78,6 +78,7 @@ flowchart TD
 | sase | [`7e1664d`](https://github.com/sase-org/sase/commit/7e1664dd682432726e5d5369978d1a29efb902c1) | feat(agents): show recorded model in sase agent load and cap-chip tooltip | [sase-1wd.4](sase-1wd.4.md) | 2026-12-02 10:17:24 EST |
 | sase | [`9c3ca52`](https://github.com/sase-org/sase/commit/9c3ca52d9bcc0da3b8f6e101b8a7f782ab3ead78) | feat(ace): complete capacity inspector Model/Role layout | [sase-1wd.3](sase-1wd.3.md) | 2026-12-02 10:26:23 EST |
 | sase | [`ff65ce0`](https://github.com/sase-org/sase/commit/ff65ce0fbc233a215c4de023b1e2a02397a72c80) | fix(capacity): preserve role and provider identity | [sase-1wd](README.md) | 2026-12-02 11:00:00 EST |
+| sase | [`2e04d87`](https://github.com/sase-org/sase/commit/2e04d8775a060e286ad53ba2cc7c66fcf1296db8) | fix(capacity): fail open on provider palette lookup errors | [sase-1wd](README.md) | 2026-12-02 12:14:55 EST |
 
 <!-- sase:referenced-by:start -->
 
