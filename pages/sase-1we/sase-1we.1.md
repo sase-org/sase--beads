@@ -19,7 +19,7 @@ core_pace: in the linked sase-core repo, add ProjectStatsPaceWire (effective win
 
 ## Dependencies
 
-- **Blocks:** [sase-1we.2](sase-1we.2.md) ◐ · ⧖ 2026-12-02
+- **Blocks:** [sase-1we.2](sase-1we.2.md) ✓ · ⧖ 2026-12-02
 
 ## Agents
 
@@ -32,3 +32,15 @@ core_pace: in the linked sase-core repo, add ProjectStatsPaceWire (effective win
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@72a1479`](https://github.com/sase-org/sase-core/commit/72a1479593172d01951085990bee03c85ef92fb6) | feat(project-stats): report commit pace per output | [sase-1we.1](sase-1we.1.md) | 2026-12-02 10:50:10 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1we.1][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1we.1/README.md
+
+<!-- sase:referenced-by:end -->
