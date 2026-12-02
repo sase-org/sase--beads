@@ -17,7 +17,7 @@ panel-contract: InputCollectionModal returns a tagged PromptInputsResult (launch
 
 ## Dependencies
 
-- **Blocks:** [sase-1w8.4](sase-1w8.4.md) ◐ · ⧖ 2026-12-01
+- **Blocks:** [sase-1w8.4](sase-1w8.4.md) ✓ · ⧖ 2026-12-01
 
 ## Agents
 

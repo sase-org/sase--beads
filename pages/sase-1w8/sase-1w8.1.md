@@ -17,7 +17,7 @@ pane-lifecycle: stop g<enter> / chooser-current from removing the selected pane 
 
 ## Dependencies
 
-- **Blocks:** [sase-1w8.4](sase-1w8.4.md) ◐ · ⧖ 2026-12-01
+- **Blocks:** [sase-1w8.4](sase-1w8.4.md) ✓ · ⧖ 2026-12-01
 
 ## Agents
 
@@ -30,3 +30,15 @@ pane-lifecycle: stop g<enter> / chooser-current from removing the selected pane 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`82bb79e`](https://github.com/sase-org/sase/commit/82bb79ecb4abb445f1042aef6ec4e69067735482) | feat(tui): defer selected-pane removal until launch acceptance | [sase-1w8.1](sase-1w8.1.md) | 2026-12-01 18:36:33 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1w8.1--2][1] | Need assigned bead status and scope before host completion | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1w8.1.md
+
+<!-- sase:referenced-by:end -->

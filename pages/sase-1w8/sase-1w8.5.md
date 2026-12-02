@@ -13,7 +13,7 @@ composer-fill: add the g< / Ctrl+G < opener (per opener_key). It is availability
 
 ## Dependencies
 
-- **Depends on:** [sase-1w8.4](sase-1w8.4.md) ◐ · ⧖ 2026-12-01
+- **Depends on:** [sase-1w8.4](sase-1w8.4.md) ✓ · ⧖ 2026-12-01
 
 ## Agents
 
