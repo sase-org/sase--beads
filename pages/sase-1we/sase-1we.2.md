@@ -32,3 +32,15 @@ report_pace: decode the pace block, add a card pace row with a zero-baseline spa
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`69671d7`](https://github.com/sase-org/sase/commit/69671d7b2316bb9fa566e543bcf8232423e59251) | feat(stats): render project commit pace | [sase-1we.2](sase-1we.2.md) | 2026-12-02 11:59:15 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1we.2--1][1] | Need the phase's recorded notes before final verification | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1we.2.md
+
+<!-- sase:referenced-by:end -->
