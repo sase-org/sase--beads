@@ -60,7 +60,7 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.sase-1we.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1we.1/README.md) | [sase-1we.1](sase-1we.1.md) | 1 |
 | [bbugyi200.athena.sase-1we.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1we.2.md) | [sase-1we.2](sase-1we.2.md) | 1 |
-| [bbugyi200.athena.sase-1we.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1we.land.md) | [sase-1we](README.md) | 1 |
+| [bbugyi200.athena.sase-1we.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1we.land.md) | [sase-1we](README.md) | 2 |
 
 ## Commits
 
@@ -69,6 +69,7 @@ flowchart TD
 | sase-core | [`sase-core@72a1479`](https://github.com/sase-org/sase-core/commit/72a1479593172d01951085990bee03c85ef92fb6) | feat(project-stats): report commit pace per output | [sase-1we.1](sase-1we.1.md) | 2026-12-02 10:50:10 EST |
 | sase | [`69671d7`](https://github.com/sase-org/sase/commit/69671d7b2316bb9fa566e543bcf8232423e59251) | feat(stats): render project commit pace | [sase-1we.2](sase-1we.2.md) | 2026-12-02 11:59:15 EST |
 | sase-core | [`sase-core@616c5d5`](https://github.com/sase-org/sase-core/commit/616c5d5644fcc7bfd0c3070f2f15866bb0a8dc9a) | fix(project-stats): resolve exact local-day start at DST gaps | [sase-1we](README.md) | 2026-12-02 13:37:17 EST |
+| sase | [`f655e80`](https://github.com/sase-org/sase/commit/f655e80d16f55d70196e9ad518f6daae5f56268c) | feat(stats): bound pace sparkline years into N-year averages | [sase-1we](README.md) | 2026-12-02 13:38:25 EST |
 
 <!-- sase:referenced-by:start -->
 
