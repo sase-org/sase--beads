@@ -19,7 +19,7 @@ panel-apply: give composer-origin launches a write-back target. Apply rewrites o
 
 - **Depends on:** [sase-1w8.1](sase-1w8.1.md) ✓ · ⧖ 2026-12-01
 - **Depends on:** [sase-1w8.3](sase-1w8.3.md) ✓ · ⧖ 2026-12-01
-- **Blocks:** [sase-1w8.5](sase-1w8.5.md) ◐ · ⧖ 2026-12-01
+- **Blocks:** [sase-1w8.5](sase-1w8.5.md) ✓ · ⧖ 2026-12-01
 
 ## Agents
 

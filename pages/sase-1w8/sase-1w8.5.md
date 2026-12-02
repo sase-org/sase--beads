@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-1w8](README.md) / sase-1w8.5
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.1it](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.1it.md) · **Assignee:** `sase-1w8.5` · **Size:** medium
-**Created:** 2026-12-01 17:10:30 EST
+**Created:** 2026-12-01 17:10:30 EST · **Closed:** 2026-12-01 21:25:28 EST
 **Plan:** [202612/composer\_placeholder\_fill.md](https://github.com/sase-org/sase--plans/blob/main/202612/composer_placeholder_fill.md)
 
 ## Description
@@ -16,6 +16,8 @@ composer-fill: add the g< / Ctrl+G < opener (per opener_key). It is availability
 [2026-12-02T01:57:47Z · sase-1w8.5] composer-fill: g</Ctrl+G < opens Prompt Inputs fill mode over every agent pane; apply writes back via shared apply_placeholder_values_and_notify; collect_raw_placeholders ignored; named-key less_than_sign canonicalized; targeted fill/g-prefix/help tests passed; just check via prepared completion
 
 [2026-12-02T02:09:28Z · sase-1w8.5--1] composer-fill lint repair: dropped private _canonical_g_prefix_key import from the text-area host dispatcher (dispatch already canonicalizes); privatized unused placeholder_apply_toast; just _lint-symvision green; fill/apply/launch tests passed
+
+[2026-12-02T02:25:28Z · sase-1w8.5--mon-0] Closed by explicit `sase stitch create -B close` after create_commit landed 458090dfcd ("feat(tui): add g< opener to fill composer placeholders"). The commit author requested bead completion after verifying the bead scope. Reopen with `sase bead open sase-1w8.5` if more work remains.
 
 ## Dependencies
 
