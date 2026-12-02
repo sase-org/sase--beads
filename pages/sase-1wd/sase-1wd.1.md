@@ -17,7 +17,7 @@ effort: add an optional provider hook and registry accessor for honoured reasoni
 
 ## Dependencies
 
-- **Blocks:** [sase-1wd.2](sase-1wd.2.md) ◐ · ⧖ 2026-12-02
+- **Blocks:** [sase-1wd.2](sase-1wd.2.md) ✓ · ⧖ 2026-12-02
 
 ## Agents
 
@@ -30,3 +30,15 @@ effort: add an optional provider hook and registry accessor for honoured reasoni
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`65e1d74`](https://github.com/sase-org/sase/commit/65e1d742a0be7586ae32e1102c9289e409675d2c) | feat(llm-provider): report honoured reasoning effort | [sase-1wd.1](sase-1wd.1.md) | 2026-12-02 08:50:56 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1wd.1][1] | Need the phase scope, design file, decisions, and prior work notes before completing this assigned phase | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1wd.1/README.md
+
+<!-- sase:referenced-by:end -->

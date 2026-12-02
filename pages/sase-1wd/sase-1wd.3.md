@@ -13,7 +13,7 @@ inspector: replace the fixed-width kind column with a data-driven column plan an
 
 ## Dependencies
 
-- **Depends on:** [sase-1wd.2](sase-1wd.2.md) ◐ · ⧖ 2026-12-02
+- **Depends on:** [sase-1wd.2](sase-1wd.2.md) ✓ · ⧖ 2026-12-02
 
 ## Agents
 

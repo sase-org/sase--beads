@@ -13,7 +13,7 @@ load: add a colored MODEL column and model tokens to the sase agent load output,
 
 ## Dependencies
 
-- **Depends on:** [sase-1wd.2](sase-1wd.2.md) ◐ · ⧖ 2026-12-02
+- **Depends on:** [sase-1wd.2](sase-1wd.2.md) ✓ · ⧖ 2026-12-02
 
 ## Agents
 
