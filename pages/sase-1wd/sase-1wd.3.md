@@ -31,3 +31,15 @@ inspector: replace the fixed-width kind column with a data-driven column plan an
 |---|---|---|---|---|
 | sase | [`2ce260f`](https://github.com/sase-org/sase/commit/2ce260f14da5b3d6c3f434394b54deb6359d8d45) | feat(capacity): add model role column to inspector | [sase-1wd.3](sase-1wd.3.md) | 2026-12-02 10:02:45 EST |
 | sase | [`9c3ca52`](https://github.com/sase-org/sase/commit/9c3ca52d9bcc0da3b8f6e101b8a7f782ab3ead78) | feat(ace): complete capacity inspector Model/Role layout | [sase-1wd.3](sase-1wd.3.md) | 2026-12-02 10:26:23 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1wd.3--1][1] | Confirm phase status and closure evidence after final verification | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1wd.3.md
+
+<!-- sase:referenced-by:end -->

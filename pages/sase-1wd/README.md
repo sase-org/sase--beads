@@ -25,6 +25,12 @@ _Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 Every concrete agent row in the TUI capacity inspector, `sase agent load` (table and `-j`), the inspector's `y` copy, and the cap-chip tooltip shows the agent's recorded launch model, or its non-LLM role. Effort appears only when the provider honours it, unknown models read as unknown, and monitors and gates never show an inherited model. The feature adds no new I/O and changes nothing in sase-core.
 
+## Notes
+
+[2026-12-02T15:35:37Z · sase-1wd.land] FOLLOW-UP TRIAGE (all proposals from sase-1wd.4): note #1 accepted as new medium bug task sase-1wf, now ready, after a real isolated fallback-switch reproduction retained opus/claude/xhigh while setting the agy override. Searches across statuses and the last-week all-task sweep found no semantic duplicate; inspected active sase-n4.5/.2 and sase-1tc/.2 and found adjacent attribution/host-error guards, not causal ownership of the March fallback metadata omission. This remains explicitly outside this epic per its plan. Note #2 declined as a new task: exact-node warmup GC flake is already sase-1v2; appended the proposing bead and ToolRun 8fb9702e9391b9623b5031a2c2522ff0 there. No +1 because the phase triage already identified that owner and this lander did not independently reproduce the flake. Neither proposal blocks this landing.
+
+[2026-12-02T15:37:55Z · sase-1wd.land] LANDING AUDIT at 9c3ca52d9b: read the epic (no original notes or DECISIONS choices), all four closed children and every note, approved plan:202612/capacity_row_models.md, governing rust-core-required/size-alias-effort-ladder/project-labels-never-keys decisions, all five epic commits, and current report/view/provider/CLI/TUI code. Fresh origin/master fetch equals HEAD; 65e1d742a0^..HEAD contains only this epic commits, so there is no post-start outside change to integrate. Verified additive report JSON and y-copy serializer, suppressed monitor/gate identities, shared formatters, role classification, model collision/planned rows, column sizing, theme rebuild, and five committed inspector goldens. 106 focused tests passed in 6.64s. Closed promised fixed bugs sase-1wa and sase-1w9; sase-1wb was already closed. epic-symbols reports none. Parent link is absent. NOT READY TO CLOSE: (1) CLI queued/attention/rider non-LLM rows omit both model and role, and TUI queued/rider/member detail headings omit the role; reproduced using real renderers with verify monitor/wait monitor/gate rows. (2) _model_facts pairs a running-marker agy/gemini-3.8-flash-high model with stale meta provider claude and retains xhigh; current fallback test codifies this mixed identity instead of the approved model/provider fallback pair. (3) registry failure is caught in report building but recorded_model_value_text calls provider_cli_status_color_map again on the render path and raises; reproduced 2 registry attempts during the builder and a third raising during agy detail rendering. These are epic work, not new tasks. A medium tale will fix these bounded gaps, add regressions, verify, then close this epic and mark its original plan done in the same coding turn.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -60,7 +66,7 @@ flowchart TD
 | [bbugyi200.athena.sase-1wd.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1wd.2/README.md) | [sase-1wd.2](sase-1wd.2.md) | 1 |
 | [bbugyi200.athena.sase-1wd.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1wd.3.md) | [sase-1wd.3](sase-1wd.3.md) | 2 |
 | [bbugyi200.athena.sase-1wd.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1wd.4/README.md) | [sase-1wd.4](sase-1wd.4.md) | 1 |
-| [bbugyi200.athena.sase-1wd.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1wd.land/README.md) | [sase-1wd](README.md) | 0 |
+| [bbugyi200.athena.sase-1wd.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1wd.land.md) | [sase-1wd](README.md) | 1 |
 
 ## Commits
 
@@ -71,6 +77,7 @@ flowchart TD
 | sase | [`2ce260f`](https://github.com/sase-org/sase/commit/2ce260f14da5b3d6c3f434394b54deb6359d8d45) | feat(capacity): add model role column to inspector | [sase-1wd.3](sase-1wd.3.md) | 2026-12-02 10:02:45 EST |
 | sase | [`7e1664d`](https://github.com/sase-org/sase/commit/7e1664dd682432726e5d5369978d1a29efb902c1) | feat(agents): show recorded model in sase agent load and cap-chip tooltip | [sase-1wd.4](sase-1wd.4.md) | 2026-12-02 10:17:24 EST |
 | sase | [`9c3ca52`](https://github.com/sase-org/sase/commit/9c3ca52d9bcc0da3b8f6e101b8a7f782ab3ead78) | feat(ace): complete capacity inspector Model/Role layout | [sase-1wd.3](sase-1wd.3.md) | 2026-12-02 10:26:23 EST |
+| sase | [`ff65ce0`](https://github.com/sase-org/sase/commit/ff65ce0fbc233a215c4de023b1e2a02397a72c80) | fix(capacity): preserve role and provider identity | [sase-1wd](README.md) | 2026-12-02 11:00:00 EST |
 
 <!-- sase:referenced-by:start -->
 
