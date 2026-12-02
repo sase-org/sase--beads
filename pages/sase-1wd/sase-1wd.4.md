@@ -34,3 +34,15 @@ load: add a colored MODEL column and model tokens to the sase agent load output,
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`7e1664d`](https://github.com/sase-org/sase/commit/7e1664dd682432726e5d5369978d1a29efb902c1) | feat(agents): show recorded model in sase agent load and cap-chip tooltip | [sase-1wd.4](sase-1wd.4.md) | 2026-12-02 10:17:24 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1wd.4][1] | Need full notes, DECISIONS, and remaining work | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1wd.4/README.md
+
+<!-- sase:referenced-by:end -->

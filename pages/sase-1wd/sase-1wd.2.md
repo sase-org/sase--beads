@@ -18,7 +18,7 @@ identity: carry recorded model facts through MachineCapacityRecordInputs and the
 ## Dependencies
 
 - **Depends on:** [sase-1wd.1](sase-1wd.1.md) ✓ · ⧖ 2026-12-02
-- **Blocks:** [sase-1wd.3](sase-1wd.3.md) ◐ · ⧖ 2026-12-02
+- **Blocks:** [sase-1wd.3](sase-1wd.3.md) ✓ · ⧖ 2026-12-02
 - **Blocks:** [sase-1wd.4](sase-1wd.4.md) ✓ · ⧖ 2026-12-02
 
 ## Agents
