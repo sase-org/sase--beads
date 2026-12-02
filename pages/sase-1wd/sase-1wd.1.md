@@ -38,7 +38,9 @@ effort: add an optional provider hook and registry accessor for honoured reasoni
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1wd.1][1] | Need the phase scope, design file, decisions, and prior work notes before completing this assigned phase | 2 |
+| read-by | [agent:sase-1wd.land--1][2] | Audit every closed phase and note before landing the capacity model epic | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1wd.1/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1wd.land.md
 
 <!-- sase:referenced-by:end -->

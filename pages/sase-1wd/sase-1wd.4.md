@@ -42,7 +42,9 @@ load: add a colored MODEL column and model tokens to the sase agent load output,
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1wd.4][1] | Need full notes, DECISIONS, and remaining work | 2 |
+| read-by | [agent:sase-1wd.land--1][2] | Audit every closed phase and note before landing the capacity model epic | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1wd.4/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1wd.land.md
 
 <!-- sase:referenced-by:end -->

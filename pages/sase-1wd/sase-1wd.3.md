@@ -39,7 +39,9 @@ inspector: replace the fixed-width kind column with a data-driven column plan an
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1wd.3--1][1] | Confirm phase status and closure evidence after final verification | 2 |
+| read-by | [agent:sase-1wd.land--1][2] | Audit every closed phase and note before landing the capacity model epic | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1wd.3.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1wd.land.md
 
 <!-- sase:referenced-by:end -->
