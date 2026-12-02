@@ -32,3 +32,15 @@ identity: carry recorded model facts through MachineCapacityRecordInputs and the
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`41e7c79`](https://github.com/sase-org/sase/commit/41e7c79091a3b79022232e94c0ea2bd443136480) | feat(capacity): flow model identity from records to capacity view rows | [sase-1wd.2](sase-1wd.2.md) | 2026-12-02 09:30:36 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1wd.2][1] | Need full phase description including decisions and design references | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1wd.2/README.md
+
+<!-- sase:referenced-by:end -->

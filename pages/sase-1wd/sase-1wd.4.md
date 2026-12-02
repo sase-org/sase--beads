@@ -11,6 +11,10 @@
 
 load: add a colored MODEL column and model tokens to the sase agent load output, add holder models to the AgentLoadIndicator tooltip, and document the new output and JSON keys.
 
+## Notes
+
+[2026-12-02T14:43:55Z · sase-1wd.4] PROPOSED FOLLOW-UP: Write the fallback model identity into agent_meta at the retry switch in run_agent_exec_retry.py so named multi-step workflows stop showing the launch model until finalize.
+
 ## Dependencies
 
 - **Depends on:** [sase-1wd.2](sase-1wd.2.md) ✓ · ⧖ 2026-12-02
