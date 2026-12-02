@@ -32,3 +32,15 @@ panel-apply: give composer-origin launches a write-back target. Apply rewrites o
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`5292014`](https://github.com/sase-org/sase/commit/5292014f753242476ba93a2c65751e596a2d0359) | feat(prompt-inputs): apply placeholder values back to composer panes | [sase-1w8.4](sase-1w8.4.md) | 2026-12-01 20:41:49 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1w8.4][1] | Verify this phase was closed after its implementation and checks | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w8.4/README.md
+
+<!-- sase:referenced-by:end -->

@@ -31,7 +31,7 @@ Values typed for raw <placeholder> tags can be written back into the live compos
 | [sase-1w8.2](sase-1w8.2.md) | Retire the submit chooser's Ctrl+S Submit-all alias | ✓ closed | small | 2026-12-01 | 1 | 1 |
 | [sase-1w8.3](sase-1w8.3.md) | Prompt Inputs panel apply action, fill mode, and tagged result | ✓ closed | medium | 2026-12-01 | 1 | 1 |
 | [sase-1w8.4](sase-1w8.4.md) | Write applied values back into the composer from the submit path | ✓ closed | medium | 2026-12-01 | 1 | 1 |
-| [sase-1w8.5](sase-1w8.5.md) | Composer opener that fills placeholders across the stack | ◐ in_progress | medium | 2026-12-01 | 1 | 0 |
+| [sase-1w8.5](sase-1w8.5.md) | Composer opener that fills placeholders across the stack | ◐ in_progress | medium | 2026-12-01 | 1 | 1 |
 
 ## Lineage
 
@@ -61,7 +61,7 @@ flowchart TD
 | [bbugyi200.athena.sase-1w8.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1w8.2.md) | [sase-1w8.2](sase-1w8.2.md) | 1 |
 | [bbugyi200.athena.sase-1w8.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w8.3/README.md) | [sase-1w8.3](sase-1w8.3.md) | 1 |
 | [bbugyi200.athena.sase-1w8.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w8.4/README.md) | [sase-1w8.4](sase-1w8.4.md) | 1 |
-| [bbugyi200.athena.sase-1w8.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w8.5/README.md) | [sase-1w8.5](sase-1w8.5.md) | 0 |
+| [bbugyi200.athena.sase-1w8.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1w8.5.md) | [sase-1w8.5](sase-1w8.5.md) | 1 |
 | [bbugyi200.athena.sase-1w8.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w8.land/README.md) | [sase-1w8](README.md) | 0 |
 
 ## Commits
@@ -72,3 +72,4 @@ flowchart TD
 | sase | [`3064121`](https://github.com/sase-org/sase/commit/3064121206e25f1331d2b8f6bce21af24c971a5e) | feat(agy): prompt inputs panel apply action, fill mode, tagged result for sase-1w8.3 | [sase-1w8.3](sase-1w8.3.md) | 2026-12-01 18:03:49 EST |
 | sase | [`82bb79e`](https://github.com/sase-org/sase/commit/82bb79ecb4abb445f1042aef6ec4e69067735482) | feat(tui): defer selected-pane removal until launch acceptance | [sase-1w8.1](sase-1w8.1.md) | 2026-12-01 18:36:33 EST |
 | sase | [`5292014`](https://github.com/sase-org/sase/commit/5292014f753242476ba93a2c65751e596a2d0359) | feat(prompt-inputs): apply placeholder values back to composer panes | [sase-1w8.4](sase-1w8.4.md) | 2026-12-01 20:41:49 EST |
+| sase | [`458090d`](https://github.com/sase-org/sase/commit/458090dfcd3c0bd720a1a06e323332a8f100413a) | feat(tui): add g\< opener to fill composer placeholders | [sase-1w8.5](sase-1w8.5.md) | 2026-12-01 21:24:55 EST |
