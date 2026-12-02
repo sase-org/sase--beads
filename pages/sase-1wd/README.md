@@ -32,7 +32,7 @@ Every concrete agent row in the TUI capacity inspector, `sase agent load` (table
 | [sase-1wd.1](sase-1wd.1.md) | Honoured-effort provider capability | ✓ closed | small | 2026-12-02 | 1 | 1 |
 | [sase-1wd.2](sase-1wd.2.md) | Model identity in the capacity report and shared view | ✓ closed | medium | 2026-12-02 | 1 | 1 |
 | [sase-1wd.3](sase-1wd.3.md) | Unified Model/Role column in the TUI capacity inspector | ◐ in_progress | medium | 2026-12-02 | 1 | 1 |
-| [sase-1wd.4](sase-1wd.4.md) | Model column in sase agent load and the cap-chip tooltip | ◐ in_progress | small | 2026-12-02 | 1 | 0 |
+| [sase-1wd.4](sase-1wd.4.md) | Model column in sase agent load and the cap-chip tooltip | ✓ closed | small | 2026-12-02 | 1 | 1 |
 
 ## Lineage
 
@@ -42,7 +42,7 @@ flowchart TD
     n1["sase-1wd.1: Honoured-effort provider capability [closed]"]
     n2["sase-1wd.2: Model identity in the capacity report and shared view [closed]"]
     n3["sase-1wd.3: Unified Model/Role column in the TUI capacity inspector [in_progress]"]
-    n4["sase-1wd.4: Model column in sase agent load and the cap-chip tooltip [in_progress]"]
+    n4["sase-1wd.4: Model column in sase agent load and the cap-chip tooltip [closed]"]
     n0 --> n1
     n0 --> n2
     n0 --> n3
@@ -59,7 +59,7 @@ flowchart TD
 | [bbugyi200.athena.sase-1wd.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1wd.1/README.md) | [sase-1wd.1](sase-1wd.1.md) | 1 |
 | [bbugyi200.athena.sase-1wd.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1wd.2/README.md) | [sase-1wd.2](sase-1wd.2.md) | 1 |
 | [bbugyi200.athena.sase-1wd.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1wd.3.md) | [sase-1wd.3](sase-1wd.3.md) | 1 |
-| [bbugyi200.athena.sase-1wd.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1wd.4/README.md) | [sase-1wd.4](sase-1wd.4.md) | 0 |
+| [bbugyi200.athena.sase-1wd.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1wd.4/README.md) | [sase-1wd.4](sase-1wd.4.md) | 1 |
 | [bbugyi200.athena.sase-1wd.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1wd.land/README.md) | [sase-1wd](README.md) | 0 |
 
 ## Commits
@@ -69,6 +69,7 @@ flowchart TD
 | sase | [`65e1d74`](https://github.com/sase-org/sase/commit/65e1d742a0be7586ae32e1102c9289e409675d2c) | feat(llm-provider): report honoured reasoning effort | [sase-1wd.1](sase-1wd.1.md) | 2026-12-02 08:50:56 EST |
 | sase | [`41e7c79`](https://github.com/sase-org/sase/commit/41e7c79091a3b79022232e94c0ea2bd443136480) | feat(capacity): flow model identity from records to capacity view rows | [sase-1wd.2](sase-1wd.2.md) | 2026-12-02 09:30:36 EST |
 | sase | [`2ce260f`](https://github.com/sase-org/sase/commit/2ce260f14da5b3d6c3f434394b54deb6359d8d45) | feat(capacity): add model role column to inspector | [sase-1wd.3](sase-1wd.3.md) | 2026-12-02 10:02:45 EST |
+| sase | [`7e1664d`](https://github.com/sase-org/sase/commit/7e1664dd682432726e5d5369978d1a29efb902c1) | feat(agents): show recorded model in sase agent load and cap-chip tooltip | [sase-1wd.4](sase-1wd.4.md) | 2026-12-02 10:17:24 EST |
 
 <!-- sase:referenced-by:start -->
 
