@@ -69,7 +69,7 @@ flowchart TD
 | [bbugyi200.athena.sase-1wi.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1wi.1/README.md) | [sase-1wi.1](sase-1wi.1.md) | 1 |
 | [bbugyi200.athena.sase-1wi.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1wi.2/README.md) | [sase-1wi.2](sase-1wi.2.md) | 1 |
 | [bbugyi200.athena.sase-1wi.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1wi.3/README.md) | [sase-1wi.3](sase-1wi.3.md) | 1 |
-| [bbugyi200.athena.sase-1wi.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1wi.land.md) | [sase-1wi](README.md) | 1 |
+| [bbugyi200.athena.sase-1wi.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1wi.land.md) | [sase-1wi](README.md) | 2 |
 
 ## Commits
 
@@ -79,6 +79,7 @@ flowchart TD
 | sase | [`74494cc`](https://github.com/sase-org/sase/commit/74494cc12cc2c4f369c992b5787d77e5f0b762c4) | feat(monitor): give monitor-start ToolRun joins a real busy budget | [sase-1wi.2](sase-1wi.2.md) | 2026-12-04 08:02:19 EST |
 | sase | [`a897cb0`](https://github.com/sase-org/sase/commit/a897cb00f06a781cd375b29247a52c54af8ca100) | fix(tui): keep refused monitors from failing session lanes | [sase-1wi.3](sase-1wi.3.md) | 2026-12-04 08:05:27 EST |
 | sase | [`dc4887d`](https://github.com/sase-org/sase/commit/dc4887d32fbc40e18008b712354daf457bde077b) | fix(tui): preserve fallback plan-root status on refused monitor | [sase-1wi](README.md) | 2026-12-04 09:09:22 EST |
+| sase--plans | [`sase--plans@f98ad82`](https://github.com/sase-org/sase--plans/commit/f98ad82f825efba2822314c131a7a6f6d4099a0a) | chore(plan): mark ToolRun WAL epic complete | [sase-1wi](README.md) | 2026-12-04 09:10:23 EST |
 
 <!-- sase:referenced-by:start -->
 
