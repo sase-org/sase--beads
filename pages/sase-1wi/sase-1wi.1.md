@@ -19,7 +19,13 @@ wal_bound: In sase-core, add a best-effort post-commit wal_checkpoint(TRUNCATE) 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1wi.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1wi.1/README.md) | [sase-1wi.1](sase-1wi.1.md) | 0 |
+| [bbugyi200.athena.sase-1wi.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1wi.1/README.md) | [sase-1wi.1](sase-1wi.1.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@9311bc4`](https://github.com/sase-org/sase-core/commit/9311bc4b1bff8dad8cc013484d2d988ae19ea163) | feat(tool-run): keep the ToolRun store WAL bounded | [sase-1wi.1](sase-1wi.1.md) | 2026-12-04 07:54:11 EST |
 
 <!-- sase:referenced-by:start -->
 

@@ -28,3 +28,15 @@ monitor_join_budget: Pass a 2 s busy budget to the monitor start, adopt, and cle
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`74494cc`](https://github.com/sase-org/sase/commit/74494cc12cc2c4f369c992b5787d77e5f0b762c4) | feat(monitor): give monitor-start ToolRun joins a real busy budget | [sase-1wi.2](sase-1wi.2.md) | 2026-12-04 08:02:19 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1wi.2][1] | Need the phase scope and design file | 3 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1wi.2/README.md
+
+<!-- sase:referenced-by:end -->
