@@ -31,3 +31,15 @@ reconcile-vacated: classify launched-but-dead unacked successors as `vacated`, r
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`badb8b2`](https://github.com/sase-org/sase/commit/badb8b2a142f66a1112bc94f6dd284fd12ed85ee) | feat(hijack): restore custody for vacated successors | [sase-1wp.3](sase-1wp.3.md) | 2026-12-06 10:29:44 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1wp.3][1] | Need the phase scope, design file, notes, and governing decisions before completing this phase | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1wp.3/README.md
+
+<!-- sase:referenced-by:end -->
