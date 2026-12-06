@@ -27,8 +27,8 @@ Escalate, Continue, Instruct, and Rerun on a hijacked agent settle reliably even
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [sase-1wp.1](sase-1wp.1.md) | Liveness-aware successor confirmation in the recovery executor | ◐ in_progress | medium | 2026-12-06 | 1 | 0 |
-| [sase-1wp.2](sase-1wp.2.md) | Rust reconcile outcome for a vacated successor | ✓ closed | small | 2026-12-06 | 1 | 1 |
+| [sase-1wp.1](sase-1wp.1.md) | Liveness-aware successor confirmation in the recovery executor | ✓ closed | medium | 2026-12-06 | 1 | 1 |
+| [sase-1wp.2](sase-1wp.2.md) | Rust reconcile outcome for a vacated successor | ✓ closed | small | 2026-12-06 | 1 | 0 |
 | [sase-1wp.3](sase-1wp.3.md) | Observe vacated successors and restore custody on reconcile | ◐ in_progress | medium | 2026-12-06 | 1 | 0 |
 
 ## Lineage
@@ -36,7 +36,7 @@ Escalate, Continue, Instruct, and Rerun on a hijacked agent settle reliably even
 ```mermaid
 flowchart TD
     n0["sase-1wp: Stop hijack recovery from killing slow-booting successors [in_progress]"]
-    n1["sase-1wp.1: Liveness-aware successor confirmation in the recovery executor [in_progress]"]
+    n1["sase-1wp.1: Liveness-aware successor confirmation in the recovery executor [closed]"]
     n2["sase-1wp.2: Rust reconcile outcome for a vacated successor [closed]"]
     n3["sase-1wp.3: Observe vacated successors and restore custody on reconcile [in_progress]"]
     n0 --> n1
@@ -50,8 +50,8 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1wp.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1wp.1/README.md) | [sase-1wp.1](sase-1wp.1.md) | 0 |
-| [bbugyi200.athena.sase-1wp.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1wp.2.md) | [sase-1wp.2](sase-1wp.2.md) | 1 |
+| [bbugyi200.athena.sase-1wp.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1wp.1/README.md) | [sase-1wp.1](sase-1wp.1.md) | 1 |
+| [bbugyi200.athena.sase-1wp.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1wp.2.md) | [sase-1wp.2](sase-1wp.2.md) | 0 |
 | [bbugyi200.athena.sase-1wp.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1wp.3/README.md) | [sase-1wp.3](sase-1wp.3.md) | 0 |
 | [bbugyi200.athena.sase-1wp.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1wp.land/README.md) | [sase-1wp](README.md) | 0 |
 
@@ -59,4 +59,4 @@ flowchart TD
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase-core | [`sase-core@1958d25`](https://github.com/sase-org/sase-core/commit/1958d256e923a12512d1638fe47be33b0c537c1c) | feat(agent-hijack): add vacated successor kind returning to held | [sase-1wp.2](sase-1wp.2.md) | 2026-12-06 09:01:05 EST |
+| sase | [`eba5c78`](https://github.com/sase-org/sase/commit/eba5c7852a69111c0d243905e7515b618b6abd77) | feat(hijack): add liveness-aware successor ack-wait with retain on ceiling | [sase-1wp.1](sase-1wp.1.md) | 2026-12-06 09:06:56 EST |

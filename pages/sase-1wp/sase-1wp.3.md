@@ -13,7 +13,7 @@ reconcile-vacated: classify launched-but-dead unacked successors as `vacated`, r
 
 ## Dependencies
 
-- **Depends on:** [sase-1wp.1](sase-1wp.1.md) ◐ · ⧖ 2026-12-06
+- **Depends on:** [sase-1wp.1](sase-1wp.1.md) ✓ · ⧖ 2026-12-06
 - **Depends on:** [sase-1wp.2](sase-1wp.2.md) ✓ · ⧖ 2026-12-06
 
 ## Agents

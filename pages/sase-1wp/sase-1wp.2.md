@@ -23,10 +23,16 @@ core-vacated: add a `vacated` successor observation kind that `hijack_recovery_r
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1wp.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1wp.2.md) | [sase-1wp.2](sase-1wp.2.md) | 1 |
+| [bbugyi200.athena.sase-1wp.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1wp.2.md) | [sase-1wp.2](sase-1wp.2.md) | 0 |
 
-## Commits
+<!-- sase:referenced-by:start -->
 
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| sase-core | [`sase-core@1958d25`](https://github.com/sase-org/sase-core/commit/1958d256e923a12512d1638fe47be33b0c537c1c) | feat(agent-hijack): add vacated successor kind returning to held | [sase-1wp.2](sase-1wp.2.md) | 2026-12-06 09:01:05 EST |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1wp.2--1][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1wp.2.md
+
+<!-- sase:referenced-by:end -->
