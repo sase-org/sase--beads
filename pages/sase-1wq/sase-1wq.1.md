@@ -2,14 +2,18 @@
 
 [Bead Pages](../README.md) / [sase-1wq](README.md) / sase-1wq.1
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.1ko](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.1ko.md) · **Assignee:** `sase-1wq.1` · **Size:** medium
-**Created:** 2026-12-06 15:09:49 EST
+**Created:** 2026-12-06 15:09:49 EST · **Closed:** 2026-12-06 16:15:44 EST
 **Plan:** [202612/managed\_workspace\_origin\_loss.md](https://github.com/sase-org/sase--plans/blob/main/202612/managed_workspace_origin_loss.md)
 
 ## Description
 
 origin-restore: teach the sase-core managed-origin decision and the Python executor to re-add a missing origin from the primary's URL instead of failing; bump the core pin.
+
+## Notes
+
+[2026-12-06T21:15:44Z · sase-1wq.1] origin-restore verified: sase-core restore decision (10 managed_origin tests pass), Python restore/heal/missing-evidence paths (5 new + 30 neighboring workspace-provider tests pass), just lint clean; full just check staged as monitor 861j57 for host completion
 
 ## Dependencies
 

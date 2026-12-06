@@ -13,7 +13,7 @@ unpushed-backstop: make the commit finalizer restore or fail on a missing remote
 
 ## Dependencies
 
-- **Depends on:** [sase-1wq.1](sase-1wq.1.md) ◐ · ⧖ 2026-12-06
+- **Depends on:** [sase-1wq.1](sase-1wq.1.md) ✓ · ⧖ 2026-12-06
 
 ## Agents
 
