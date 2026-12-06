@@ -61,7 +61,7 @@ flowchart TD
 | [bbugyi200.athena.sase-1wp.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1wp.1/README.md) | [sase-1wp.1](sase-1wp.1.md) | 1 |
 | [bbugyi200.athena.sase-1wp.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1wp.2.md) | [sase-1wp.2](sase-1wp.2.md) | 1 |
 | [bbugyi200.athena.sase-1wp.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1wp.3/README.md) | [sase-1wp.3](sase-1wp.3.md) | 1 |
-| [bbugyi200.athena.sase-1wp.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1wp.land.md) | [sase-1wp](README.md) | 1 |
+| [bbugyi200.athena.sase-1wp.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1wp.land.md) | [sase-1wp](README.md) | 2 |
 
 ## Commits
 
@@ -71,6 +71,7 @@ flowchart TD
 | sase | [`eba5c78`](https://github.com/sase-org/sase/commit/eba5c7852a69111c0d243905e7515b618b6abd77) | feat(hijack): add liveness-aware successor ack-wait with retain on ceiling | [sase-1wp.1](sase-1wp.1.md) | 2026-12-06 09:06:56 EST |
 | sase | [`badb8b2`](https://github.com/sase-org/sase/commit/badb8b2a142f66a1112bc94f6dd284fd12ed85ee) | feat(hijack): restore custody for vacated successors | [sase-1wp.3](sase-1wp.3.md) | 2026-12-06 10:29:44 EST |
 | sase | [`75a18e7`](https://github.com/sase-org/sase/commit/75a18e79cd97baad580f8b9a3704eb9e07eeda53) | fix(hijack): return failed pre-ack successors to held with custody restored | [sase-1wp](README.md) | 2026-12-06 10:58:41 EST |
+| sase--plans | [`sase--plans@b435f6d`](https://github.com/sase-org/sase--plans/commit/b435f6dd16922735e65ccf83f56a95f43d1638bc) | docs(plans): mark hijack recovery epic and closeout tale done | [sase-1wp](README.md) | 2026-12-06 10:59:39 EST |
 
 <!-- sase:referenced-by:start -->
 
