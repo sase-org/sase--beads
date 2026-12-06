@@ -21,13 +21,7 @@ claim-skip-failed-slot: exclude a slot that failed materialization from later at
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1wq.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1wq.2/README.md) | [sase-1wq.2](sase-1wq.2.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| sase | [`54b6b0b`](https://github.com/sase-org/sase/commit/54b6b0b64322e5204e62fedaef7aca24b9a2cb4b) | fix(workspaces): skip slots after materialization failures | [sase-1wq.2](sase-1wq.2.md) | 2026-12-06 16:11:25 EST |
+| [bbugyi200.athena.sase-1wq.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1wq.2/README.md) | [sase-1wq.2](sase-1wq.2.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 

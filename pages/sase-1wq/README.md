@@ -27,9 +27,9 @@ A managed checkout whose origin was removed self-heals on next use, one bad slot
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [sase-1wq.1](sase-1wq.1.md) | Restore a missing origin on managed checkouts | ✓ closed | medium | 2026-12-06 | 1 | 0 |
-| [sase-1wq.2](sase-1wq.2.md) | Skip slots that fail materialization | ✓ closed | small | 2026-12-06 | 1 | 1 |
-| [sase-1wq.3](sase-1wq.3.md) | Preserve local-only commits before replacing or resetting a checkout | ✓ closed | medium | 2026-12-06 | 1 | 1 |
+| [sase-1wq.1](sase-1wq.1.md) | Restore a missing origin on managed checkouts | ✓ closed | medium | 2026-12-06 | 1 | 1 |
+| [sase-1wq.2](sase-1wq.2.md) | Skip slots that fail materialization | ✓ closed | small | 2026-12-06 | 1 | 0 |
+| [sase-1wq.3](sase-1wq.3.md) | Preserve local-only commits before replacing or resetting a checkout | ✓ closed | medium | 2026-12-06 | 1 | 0 |
 | [sase-1wq.4](sase-1wq.4.md) | Fail closed when a managed checkout has no remote baseline | ◐ in_progress | medium | 2026-12-06 | 1 | 0 |
 
 ## Lineage
@@ -52,9 +52,9 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1wq.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1wq.1.md) | [sase-1wq.1](sase-1wq.1.md) | 0 |
-| [bbugyi200.athena.sase-1wq.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1wq.2/README.md) | [sase-1wq.2](sase-1wq.2.md) | 1 |
-| [bbugyi200.athena.sase-1wq.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1wq.3/README.md) | [sase-1wq.3](sase-1wq.3.md) | 1 |
+| [bbugyi200.athena.sase-1wq.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1wq.1.md) | [sase-1wq.1](sase-1wq.1.md) | 1 |
+| [bbugyi200.athena.sase-1wq.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1wq.2/README.md) | [sase-1wq.2](sase-1wq.2.md) | 0 |
+| [bbugyi200.athena.sase-1wq.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1wq.3/README.md) | [sase-1wq.3](sase-1wq.3.md) | 0 |
 | [bbugyi200.athena.sase-1wq.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1wq.4/README.md) | [sase-1wq.4](sase-1wq.4.md) | 0 |
 | [bbugyi200.athena.sase-1wq.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1wq.land/README.md) | [sase-1wq](README.md) | 0 |
 
@@ -62,5 +62,4 @@ flowchart TD
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`54b6b0b`](https://github.com/sase-org/sase/commit/54b6b0b64322e5204e62fedaef7aca24b9a2cb4b) | fix(workspaces): skip slots after materialization failures | [sase-1wq.2](sase-1wq.2.md) | 2026-12-06 16:11:25 EST |
-| sase | [`8c836e2`](https://github.com/sase-org/sase/commit/8c836e29fdc43345cb48a2d8afe7b52e5f88c7e3) | fix(workspace): preserve local commits before checkout replacement | [sase-1wq.3](sase-1wq.3.md) | 2026-12-06 16:27:30 EST |
+| sase-core | [`sase-core@0a0f934`](https://github.com/sase-org/sase-core/commit/0a0f93414f97c48ce9c7c59115b5eecb4dd92a5f) | feat(managed-origin): restore missing origin from primary URL | [sase-1wq.1](sase-1wq.1.md) | 2026-12-06 16:52:59 EST |
