@@ -30,7 +30,7 @@ A managed checkout whose origin was removed self-heals on next use, one bad slot
 | [sase-1wq.1](sase-1wq.1.md) | Restore a missing origin on managed checkouts | ✓ closed | medium | 2026-12-06 | 1 | 2 |
 | [sase-1wq.2](sase-1wq.2.md) | Skip slots that fail materialization | ✓ closed | small | 2026-12-06 | 1 | 1 |
 | [sase-1wq.3](sase-1wq.3.md) | Preserve local-only commits before replacing or resetting a checkout | ✓ closed | medium | 2026-12-06 | 1 | 1 |
-| [sase-1wq.4](sase-1wq.4.md) | Fail closed when a managed checkout has no remote baseline | ◐ in_progress | medium | 2026-12-06 | 1 | 0 |
+| [sase-1wq.4](sase-1wq.4.md) | Fail closed when a managed checkout has no remote baseline | ◐ in_progress | medium | 2026-12-06 | 1 | 1 |
 
 ## Lineage
 
@@ -55,7 +55,7 @@ flowchart TD
 | [bbugyi200.athena.sase-1wq.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1wq.1.md) | [sase-1wq.1](sase-1wq.1.md) | 2 |
 | [bbugyi200.athena.sase-1wq.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1wq.2/README.md) | [sase-1wq.2](sase-1wq.2.md) | 1 |
 | [bbugyi200.athena.sase-1wq.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1wq.3/README.md) | [sase-1wq.3](sase-1wq.3.md) | 1 |
-| [bbugyi200.athena.sase-1wq.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1wq.4/README.md) | [sase-1wq.4](sase-1wq.4.md) | 0 |
+| [bbugyi200.athena.sase-1wq.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1wq.4.md) | [sase-1wq.4](sase-1wq.4.md) | 1 |
 | [bbugyi200.athena.sase-1wq.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1wq.land/README.md) | [sase-1wq](README.md) | 0 |
 
 ## Commits
@@ -66,3 +66,4 @@ flowchart TD
 | sase | [`8c836e2`](https://github.com/sase-org/sase/commit/8c836e29fdc43345cb48a2d8afe7b52e5f88c7e3) | fix(workspace): preserve local commits before checkout replacement | [sase-1wq.3](sase-1wq.3.md) | 2026-12-06 16:27:30 EST |
 | sase-core | [`sase-core@0a0f934`](https://github.com/sase-org/sase-core/commit/0a0f93414f97c48ce9c7c59115b5eecb4dd92a5f) | feat(managed-origin): restore missing origin from primary URL | [sase-1wq.1](sase-1wq.1.md) | 2026-12-06 16:52:59 EST |
 | sase | [`916f8cd`](https://github.com/sase-org/sase/commit/916f8cd1a33982e49fd8add69a6eca76d434f0a2) | feat(workspace): restore missing origin on managed checkouts | [sase-1wq.1](sase-1wq.1.md) | 2026-12-06 16:53:59 EST |
+| sase | [`1b704fa`](https://github.com/sase-org/sase/commit/1b704fa41f5ddda525ef05a1da0ca268da47ea30) | feat(commit): fail closed when a managed checkout has no remote baseline | [sase-1wq.4](sase-1wq.4.md) | 2026-12-06 18:40:53 EST |

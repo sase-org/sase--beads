@@ -19,4 +19,10 @@ unpushed-backstop: make the commit finalizer restore or fail on a missing remote
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1wq.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1wq.4/README.md) | [sase-1wq.4](sase-1wq.4.md) | 0 |
+| [bbugyi200.athena.sase-1wq.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1wq.4.md) | [sase-1wq.4](sase-1wq.4.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`1b704fa`](https://github.com/sase-org/sase/commit/1b704fa41f5ddda525ef05a1da0ca268da47ea30) | feat(commit): fail closed when a managed checkout has no remote baseline | [sase-1wq.4](sase-1wq.4.md) | 2026-12-06 18:40:53 EST |
