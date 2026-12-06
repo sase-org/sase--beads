@@ -17,7 +17,7 @@ ack-wait: wait for the bootstrap ack while the successor lives, retain instead o
 
 ## Dependencies
 
-- **Blocks:** [sase-1wp.3](sase-1wp.3.md) ◐ · ⧖ 2026-12-06
+- **Blocks:** [sase-1wp.3](sase-1wp.3.md) ✓ · ⧖ 2026-12-06
 
 ## Agents
 
@@ -30,3 +30,15 @@ ack-wait: wait for the bootstrap ack while the successor lives, retain instead o
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`eba5c78`](https://github.com/sase-org/sase/commit/eba5c7852a69111c0d243905e7515b618b6abd77) | feat(hijack): add liveness-aware successor ack-wait with retain on ceiling | [sase-1wp.1](sase-1wp.1.md) | 2026-12-06 09:06:56 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1wp.1][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1wp.1/README.md
+
+<!-- sase:referenced-by:end -->
