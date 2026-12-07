@@ -17,7 +17,7 @@ wire: sase-core scanner and Python wire, loaders, and Agent fields carry name-le
 
 ## Dependencies
 
-- **Blocks:** [sase-1wr.3](sase-1wr.3.md) ◐ · ⧖ 2026-12-06
+- **Blocks:** [sase-1wr.3](sase-1wr.3.md) ✓ · ⧖ 2026-12-06
 
 ## Agents
 
@@ -31,3 +31,15 @@ wire: sase-core scanner and Python wire, loaders, and Agent fields carry name-le
 |---|---|---|---|---|
 | sase-core | [`sase-core@e721d9d`](https://github.com/sase-org/sase-core/commit/e721d9d981cda2de9466fa309d05f8f8f2e3ecb9) | feat(agent-scan): add wait identity targets and bare\_wait wire | [sase-1wr.1](sase-1wr.1.md) | 2026-12-06 22:32:16 EST |
 | sase | [`c8885f4`](https://github.com/sase-org/sase/commit/c8885f42ebbfb9d36792ab81c4c63d05674153e5) | feat(agent-scan): carry wait identity targets and bare\_wait on Agent | [sase-1wr.1](sase-1wr.1.md) | 2026-12-06 22:33:28 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1wr.1][1] | Need the phase scope, design file, notes, and DECISIONS before any work | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1wr.1/README.md
+
+<!-- sase:referenced-by:end -->

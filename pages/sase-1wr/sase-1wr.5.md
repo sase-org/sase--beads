@@ -13,7 +13,7 @@ roster: a numbered WAITING ON agent-relation jump roster for WAITING agents, plu
 
 ## Dependencies
 
-- **Depends on:** [sase-1wr.3](sase-1wr.3.md) ◐ · ⧖ 2026-12-06
+- **Depends on:** [sase-1wr.3](sase-1wr.3.md) ✓ · ⧖ 2026-12-06
 
 ## Agents
 

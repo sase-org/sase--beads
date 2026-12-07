@@ -13,7 +13,7 @@ inlay: the raw prompt view renders a virtual arrow-and-name inlay after each bar
 
 ## Dependencies
 
-- **Depends on:** [sase-1wr.3](sase-1wr.3.md) ◐ · ⧖ 2026-12-06
+- **Depends on:** [sase-1wr.3](sase-1wr.3.md) ✓ · ⧖ 2026-12-06
 
 ## Agents
 
