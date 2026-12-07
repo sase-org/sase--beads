@@ -19,10 +19,16 @@ pin: the runner writes an immutable bare_wait record for both bare-wait rules an
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1wr.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1wr.2.md) | [sase-1wr.2](sase-1wr.2.md) | 1 |
+| [bbugyi200.athena.sase-1wr.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1wr.2.md) | [sase-1wr.2](sase-1wr.2.md) | 0 |
 
-## Commits
+<!-- sase:referenced-by:start -->
 
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| sase | [`2192f04`](https://github.com/sase-org/sase/commit/2192f04d28936ad7c3d94ec2c36c793dbfd9ff7b) | feat(wait): record and pin bare %wait resolution in runner | [sase-1wr.2](sase-1wr.2.md) | 2026-12-06 22:07:00 EST |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1wr.2--1][1] | Check run for bare-wait pin phase verify and close decision | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1wr.2.md
+
+<!-- sase:referenced-by:end -->
