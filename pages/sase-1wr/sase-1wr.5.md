@@ -2,14 +2,18 @@
 
 [Bead Pages](../README.md) / [sase-1wr](README.md) / sase-1wr.5
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.1ku](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.1ku.md) · **Assignee:** `sase-1wr.5` · **Size:** medium
-**Created:** 2026-12-06 21:19:31 EST
+**Created:** 2026-12-06 21:19:31 EST · **Closed:** 2026-12-07 01:35:10 EST
 **Plan:** [202612/bare\_wait\_target\_visibility.md](https://github.com/sase-org/sase--plans/blob/main/202612/bare_wait_target_visibility.md)
 
 ## Description
 
 roster: a numbered WAITING ON agent-relation jump roster for WAITING agents, plus the glossary and docs updates.
+
+## Notes
+
+[2026-12-07T06:35:10Z · sase-1wr.5--mon-1] Closed by explicit `sase stitch create -B close` after create_commit landed 4653a6811f ("feat(tui): add WAITING ON jump roster"). The commit author requested bead completion after verifying the bead scope. Reopen with `sase bead open sase-1wr.5` if more work remains.
 
 ## Dependencies
 

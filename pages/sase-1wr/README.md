@@ -25,6 +25,10 @@ _Plus 1 automatic references — see [Referenced By](#referenced-by)._
 
 A WAITING agent always shows which agent it waits on: in its row, its Wait lane, an inlay after each bare %w in its prompt, and a WAITING ON jump roster. A bare %w is resolved once, recorded with how it was resolved, and never re-resolved for display.
 
+## Notes
+
+[2026-12-07T06:41:35Z · sase-1wr.land] Land review: all five phases verified against plan and code (pin 2192f04d28; wire c8885f42eb + sase-core e721d9d9 pinned in sase-core-revision.txt, no CHANGELOG edit per release-plz; lanes 91865a9da9; inlay 2874fe9f34; roster 4653a6811f incl. reverse_roster=yes WAITED ON BY and the authorized glossary:agent-relation-jump-target edit only). Integration: only unrelated blog commits (8eedb975b7, 085c0827ba) landed since the epic started; nothing to integrate. Follow-up triage: no child recorded a PROPOSED FOLLOW-UP: entry, so no /sase_new_task filings. The plan's Out-of-scope list (composer preview, latest_named candidate rules, sase agent list/mobile labels, w-modal prefill, retry re-resolution) was deliberately not filed: those are planner scoping exclusions, not proposals or discovered defects, and filing them would make a wish list. Remaining epic work, planned as a tale: (1) raw-prompt inlay spans are computed on raw_prompt but inserted into humanized text, so a #gh:<key> ref before %w misplaces the inlay (reproduced: '#gh:widgets %w Can you  → 1kshelp me'); (2) the inlay and detached memo keys use agent_wait_target_views(agent, None), so the name-less 1kt case shows a time-only label instead of the live '1ks'; (3) the identity-target resolver and normalizers are duplicated between _agent_completion_wait_maps.py and agent_wait_targets.py. Epic symbols: none. Parent bead: none.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -33,7 +37,7 @@ A WAITING agent always shows which agent it waits on: in its row, its Wait lane,
 | [sase-1wr.2](sase-1wr.2.md) | Record and pin bare %wait resolution in the runner | ✓ closed | medium | 2026-12-06 | 1 | 1 |
 | [sase-1wr.3](sase-1wr.3.md) | Wait-target projection, row label, and Wait lane provenance | ✓ closed | medium | 2026-12-06 | 1 | 1 |
 | [sase-1wr.4](sase-1wr.4.md) | Virtual target inlay after bare %w in the raw prompt | ✓ closed | small | 2026-12-06 | 1 | 1 |
-| [sase-1wr.5](sase-1wr.5.md) | WAITING ON jump roster | ◐ in_progress | medium | 2026-12-06 | 1 | 1 |
+| [sase-1wr.5](sase-1wr.5.md) | WAITING ON jump roster | ✓ closed | medium | 2026-12-06 | 1 | 1 |
 
 ## Lineage
 
@@ -44,7 +48,7 @@ flowchart TD
     n2["sase-1wr.2: Record and pin bare %wait resolution in the runner [closed]"]
     n3["sase-1wr.3: Wait-target projection, row label, and Wait lane provenance [closed]"]
     n4["sase-1wr.4: Virtual target inlay after bare %w in the raw prompt [closed]"]
-    n5["sase-1wr.5: WAITING ON jump roster [in_progress]"]
+    n5["sase-1wr.5: WAITING ON jump roster [closed]"]
     n0 --> n1
     n0 --> n2
     n0 --> n3
@@ -64,7 +68,7 @@ flowchart TD
 | [bbugyi200.athena.sase-1wr.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1wr.3.md) | [sase-1wr.3](sase-1wr.3.md) | 1 |
 | [bbugyi200.athena.sase-1wr.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1wr.4/README.md) | [sase-1wr.4](sase-1wr.4.md) | 1 |
 | [bbugyi200.athena.sase-1wr.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1wr.5.md) | [sase-1wr.5](sase-1wr.5.md) | 1 |
-| [bbugyi200.athena.sase-1wr.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1wr.land/README.md) | [sase-1wr](README.md) | 0 |
+| [bbugyi200.athena.sase-1wr.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1wr.land.md) | [sase-1wr](README.md) | 1 |
 
 ## Commits
 
@@ -76,6 +80,7 @@ flowchart TD
 | sase | [`91865a9`](https://github.com/sase-org/sase/commit/91865a9da979a3fdec090405b485b01d42e5ddb3) | feat(tui): show wait targets and provenance | [sase-1wr.3](sase-1wr.3.md) | 2026-12-07 00:18:39 EST |
 | sase | [`2874fe9`](https://github.com/sase-org/sase/commit/2874fe9f345c8b95990d77b373f208b21c903b50) | feat(tui): show bare wait targets in raw prompts | [sase-1wr.4](sase-1wr.4.md) | 2026-12-07 00:54:23 EST |
 | sase | [`4653a68`](https://github.com/sase-org/sase/commit/4653a6811fd290cc949172f7e71f6c830cb63af6) | feat(tui): add WAITING ON jump roster | [sase-1wr.5](sase-1wr.5.md) | 2026-12-07 01:34:29 EST |
+| sase | [`c1205dd`](https://github.com/sase-org/sase/commit/c1205dd801bf5d4aece8e5a44b8b6731de120a93) | fix(ace-tui): bare-wait inlay humanized offsets, live labels, shared identity resolver | [sase-1wr](README.md) | 2026-12-07 02:00:17 EST |
 
 <!-- sase:referenced-by:start -->
 

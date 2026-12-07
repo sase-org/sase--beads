@@ -19,7 +19,7 @@ lanes: one TUI wait-target projection drives counts, the single-target row label
 
 - **Depends on:** [sase-1wr.1](sase-1wr.1.md) ✓ · ⧖ 2026-12-06
 - **Blocks:** [sase-1wr.4](sase-1wr.4.md) ✓ · ⧖ 2026-12-06
-- **Blocks:** [sase-1wr.5](sase-1wr.5.md) ◐ · ⧖ 2026-12-06
+- **Blocks:** [sase-1wr.5](sase-1wr.5.md) ✓ · ⧖ 2026-12-06
 
 ## Agents
 
