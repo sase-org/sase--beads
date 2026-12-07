@@ -17,7 +17,7 @@ origin-restore: teach the sase-core managed-origin decision and the Python execu
 
 ## Dependencies
 
-- **Blocks:** [sase-1wq.4](sase-1wq.4.md) ◐ · ⧖ 2026-12-06
+- **Blocks:** [sase-1wq.4](sase-1wq.4.md) ✓ · ⧖ 2026-12-06
 
 ## Agents
 
