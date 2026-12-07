@@ -66,7 +66,7 @@ flowchart TD
 | [bbugyi200.athena.sase-1wq.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1wq.2/README.md) | [sase-1wq.2](sase-1wq.2.md) | 1 |
 | [bbugyi200.athena.sase-1wq.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1wq.3/README.md) | [sase-1wq.3](sase-1wq.3.md) | 1 |
 | [bbugyi200.athena.sase-1wq.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1wq.4.md) | [sase-1wq.4](sase-1wq.4.md) | 1 |
-| [bbugyi200.athena.sase-1wq.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1wq.land.md) | [sase-1wq](README.md) | 1 |
+| [bbugyi200.athena.sase-1wq.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1wq.land.md) | [sase-1wq](README.md) | 2 |
 
 ## Commits
 
@@ -78,3 +78,4 @@ flowchart TD
 | sase | [`916f8cd`](https://github.com/sase-org/sase/commit/916f8cd1a33982e49fd8add69a6eca76d434f0a2) | feat(workspace): restore missing origin on managed checkouts | [sase-1wq.1](sase-1wq.1.md) | 2026-12-06 16:53:59 EST |
 | sase | [`1b704fa`](https://github.com/sase-org/sase/commit/1b704fa41f5ddda525ef05a1da0ca268da47ea30) | feat(commit): fail closed when a managed checkout has no remote baseline | [sase-1wq.4](sase-1wq.4.md) | 2026-12-06 18:40:53 EST |
 | sase | [`db3fc67`](https://github.com/sase-org/sase/commit/db3fc674f93fee3d139125ec43eb88ff70275059) | fix(workspaces): preserve history during managed repair | [sase-1wq](README.md) | 2026-12-06 20:38:48 EST |
+| sase--plans | [`sase--plans@31460d8`](https://github.com/sase-org/sase--plans/commit/31460d8b43fadc4efe9d4800a8e8dbf45d2ea624) | docs(plans): mark origin loss plans done | [sase-1wq](README.md) | 2026-12-06 20:39:50 EST |
