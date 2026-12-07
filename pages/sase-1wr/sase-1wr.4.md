@@ -30,3 +30,15 @@ inlay: the raw prompt view renders a virtual arrow-and-name inlay after each bar
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`2874fe9`](https://github.com/sase-org/sase/commit/2874fe9f345c8b95990d77b373f208b21c903b50) | feat(tui): show bare wait targets in raw prompts | [sase-1wr.4](sase-1wr.4.md) | 2026-12-07 00:54:23 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1wr.4][1] | Need the phase scope, design file, and prior work notes before continuing assigned phase | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1wr.4/README.md
+
+<!-- sase:referenced-by:end -->

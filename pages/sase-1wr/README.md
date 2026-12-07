@@ -33,7 +33,7 @@ A WAITING agent always shows which agent it waits on: in its row, its Wait lane,
 | [sase-1wr.2](sase-1wr.2.md) | Record and pin bare %wait resolution in the runner | ✓ closed | medium | 2026-12-06 | 1 | 1 |
 | [sase-1wr.3](sase-1wr.3.md) | Wait-target projection, row label, and Wait lane provenance | ✓ closed | medium | 2026-12-06 | 1 | 1 |
 | [sase-1wr.4](sase-1wr.4.md) | Virtual target inlay after bare %w in the raw prompt | ✓ closed | small | 2026-12-06 | 1 | 1 |
-| [sase-1wr.5](sase-1wr.5.md) | WAITING ON jump roster | ◐ in_progress | medium | 2026-12-06 | 1 | 0 |
+| [sase-1wr.5](sase-1wr.5.md) | WAITING ON jump roster | ◐ in_progress | medium | 2026-12-06 | 1 | 1 |
 
 ## Lineage
 
@@ -63,7 +63,7 @@ flowchart TD
 | [bbugyi200.athena.sase-1wr.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1wr.2.md) | [sase-1wr.2](sase-1wr.2.md) | 1 |
 | [bbugyi200.athena.sase-1wr.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1wr.3.md) | [sase-1wr.3](sase-1wr.3.md) | 1 |
 | [bbugyi200.athena.sase-1wr.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1wr.4/README.md) | [sase-1wr.4](sase-1wr.4.md) | 1 |
-| [bbugyi200.athena.sase-1wr.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1wr.5.md) | [sase-1wr.5](sase-1wr.5.md) | 0 |
+| [bbugyi200.athena.sase-1wr.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1wr.5.md) | [sase-1wr.5](sase-1wr.5.md) | 1 |
 | [bbugyi200.athena.sase-1wr.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1wr.land/README.md) | [sase-1wr](README.md) | 0 |
 
 ## Commits
@@ -75,6 +75,7 @@ flowchart TD
 | sase | [`c8885f4`](https://github.com/sase-org/sase/commit/c8885f42ebbfb9d36792ab81c4c63d05674153e5) | feat(agent-scan): carry wait identity targets and bare\_wait on Agent | [sase-1wr.1](sase-1wr.1.md) | 2026-12-06 22:33:28 EST |
 | sase | [`91865a9`](https://github.com/sase-org/sase/commit/91865a9da979a3fdec090405b485b01d42e5ddb3) | feat(tui): show wait targets and provenance | [sase-1wr.3](sase-1wr.3.md) | 2026-12-07 00:18:39 EST |
 | sase | [`2874fe9`](https://github.com/sase-org/sase/commit/2874fe9f345c8b95990d77b373f208b21c903b50) | feat(tui): show bare wait targets in raw prompts | [sase-1wr.4](sase-1wr.4.md) | 2026-12-07 00:54:23 EST |
+| sase | [`4653a68`](https://github.com/sase-org/sase/commit/4653a6811fd290cc949172f7e71f6c830cb63af6) | feat(tui): add WAITING ON jump roster | [sase-1wr.5](sase-1wr.5.md) | 2026-12-07 01:34:29 EST |
 
 <!-- sase:referenced-by:start -->
 
