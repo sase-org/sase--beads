@@ -68,7 +68,7 @@ flowchart TD
 | [bbugyi200.athena.sase-1wr.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1wr.3.md) | [sase-1wr.3](sase-1wr.3.md) | 1 |
 | [bbugyi200.athena.sase-1wr.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1wr.4/README.md) | [sase-1wr.4](sase-1wr.4.md) | 1 |
 | [bbugyi200.athena.sase-1wr.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1wr.5.md) | [sase-1wr.5](sase-1wr.5.md) | 1 |
-| [bbugyi200.athena.sase-1wr.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1wr.land.md) | [sase-1wr](README.md) | 1 |
+| [bbugyi200.athena.sase-1wr.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1wr.land.md) | [sase-1wr](README.md) | 2 |
 
 ## Commits
 
@@ -81,6 +81,7 @@ flowchart TD
 | sase | [`2874fe9`](https://github.com/sase-org/sase/commit/2874fe9f345c8b95990d77b373f208b21c903b50) | feat(tui): show bare wait targets in raw prompts | [sase-1wr.4](sase-1wr.4.md) | 2026-12-07 00:54:23 EST |
 | sase | [`4653a68`](https://github.com/sase-org/sase/commit/4653a6811fd290cc949172f7e71f6c830cb63af6) | feat(tui): add WAITING ON jump roster | [sase-1wr.5](sase-1wr.5.md) | 2026-12-07 01:34:29 EST |
 | sase | [`c1205dd`](https://github.com/sase-org/sase/commit/c1205dd801bf5d4aece8e5a44b8b6731de120a93) | fix(ace-tui): bare-wait inlay humanized offsets, live labels, shared identity resolver | [sase-1wr](README.md) | 2026-12-07 02:00:17 EST |
+| sase--plans | [`sase--plans@ae6bc37`](https://github.com/sase-org/sase--plans/commit/ae6bc37aa5d783235ffa989fa6f90bde3acd02e0) | docs(plans): mark bare\_wait\_target\_visibility done | [sase-1wr](README.md) | 2026-12-07 02:01:15 EST |
 
 <!-- sase:referenced-by:start -->
 
