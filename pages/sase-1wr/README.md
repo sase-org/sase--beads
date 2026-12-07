@@ -1,0 +1,71 @@
+# Bead: sase-1wr — Make the target of a bare %w obvious
+
+[Bead Pages](../README.md) / sase-1wr
+
+**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.1ku](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.1ku.md) · **Assignee:** `sase-1wr.land`
+**Created:** 2026-12-06 21:19:29 EST
+**Plan:** [202612/bare\_wait\_target\_visibility.md](https://github.com/sase-org/sase--plans/blob/main/202612/bare_wait_target_visibility.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/bare_wait_target_visibility.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202612/bare_wait_target_visibility.md
+
+<!-- sase:links:end -->
+
+## Description
+
+A WAITING agent always shows which agent it waits on: in its row, its Wait lane, an inlay after each bare %w in its prompt, and a WAITING ON jump roster. A bare %w is resolved once, recorded with how it was resolved, and never re-resolved for display.
+
+## Phases
+
+| Bead | Title | Status | Size | Created | Agents | Commits |
+|---|---|---|---|---|---:|---:|
+| [sase-1wr.1](sase-1wr.1.md) | Project wait identity targets and bare-wait provenance | ◐ in_progress | medium | 2026-12-06 | 1 | 0 |
+| [sase-1wr.2](sase-1wr.2.md) | Record and pin bare %wait resolution in the runner | ✓ closed | medium | 2026-12-06 | 1 | 1 |
+| [sase-1wr.3](sase-1wr.3.md) | Wait-target projection, row label, and Wait lane provenance | ◐ in_progress | medium | 2026-12-06 | 1 | 0 |
+| [sase-1wr.4](sase-1wr.4.md) | Virtual target inlay after bare %w in the raw prompt | ◐ in_progress | small | 2026-12-06 | 1 | 0 |
+| [sase-1wr.5](sase-1wr.5.md) | WAITING ON jump roster | ◐ in_progress | medium | 2026-12-06 | 1 | 0 |
+
+## Lineage
+
+```mermaid
+flowchart TD
+    n0["sase-1wr: Make the target of a bare %w obvious [in_progress]"]
+    n1["sase-1wr.1: Project wait identity targets and bare-wait provenance [in_progress]"]
+    n2["sase-1wr.2: Record and pin bare %wait resolution in the runner [closed]"]
+    n3["sase-1wr.3: Wait-target projection, row label, and Wait lane provenance [in_progress]"]
+    n4["sase-1wr.4: Virtual target inlay after bare %w in the raw prompt [in_progress]"]
+    n5["sase-1wr.5: WAITING ON jump roster [in_progress]"]
+    n0 --> n1
+    n0 --> n2
+    n0 --> n3
+    n0 --> n4
+    n0 --> n5
+    n1 -.-> n3
+    n3 -.-> n4
+    n3 -.-> n5
+```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1wr.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1wr.1/README.md) | [sase-1wr.1](sase-1wr.1.md) | 0 |
+| [bbugyi200.athena.sase-1wr.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1wr.2.md) | [sase-1wr.2](sase-1wr.2.md) | 1 |
+| [bbugyi200.athena.sase-1wr.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1wr.3/README.md) | [sase-1wr.3](sase-1wr.3.md) | 0 |
+| [bbugyi200.athena.sase-1wr.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1wr.4/README.md) | [sase-1wr.4](sase-1wr.4.md) | 0 |
+| [bbugyi200.athena.sase-1wr.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1wr.5/README.md) | [sase-1wr.5](sase-1wr.5.md) | 0 |
+| [bbugyi200.athena.sase-1wr.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1wr.land/README.md) | [sase-1wr](README.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`2192f04`](https://github.com/sase-org/sase/commit/2192f04d28936ad7c3d94ec2c36c793dbfd9ff7b) | feat(wait): record and pin bare %wait resolution in runner | [sase-1wr.2](sase-1wr.2.md) | 2026-12-06 22:07:00 EST |
