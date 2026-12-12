@@ -33,3 +33,15 @@ incident-reconciliation: the escalation chop settles never-adopted reserved inci
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`1daf140`](https://github.com/sase-org/sase/commit/1daf1401fac5c54b71d61c8ea521fa8553432f75) | feat(escalation): reconcile reserved, lost, and chained incidents in chop | [sase-1x4.11.3](sase-1x4.11.3.md) | 2026-12-12 04:57:52 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1x4.11.3][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.11.3/README.md
+
+<!-- sase:referenced-by:end -->

@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/escalation_floors_landing_fixes.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/escalation_floors_landing_fixes.md
 
 <!-- sase:links:end -->
@@ -28,3 +30,15 @@ Every withheld question or plan boundary from epic sase-1x4 reaches the human ex
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-1x4.11.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.11.land/README.md) | [sase-1x4.11](sase-1x4.11.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1x4.11.3][1] | need epic children status | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.11.3/README.md
+
+<!-- sase:referenced-by:end -->

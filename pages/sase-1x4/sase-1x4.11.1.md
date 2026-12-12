@@ -21,7 +21,7 @@ boundary-publisher: one non-TUI publisher that turns a failed, stopped, or never
 
 ## Dependencies
 
-- **Blocks:** [sase-1x4.11.2](sase-1x4.11.2.md) ◐ · ⧖ 2026-12-12
+- **Blocks:** [sase-1x4.11.2](sase-1x4.11.2.md) ✓ · ⧖ 2026-12-12
 - **Blocks:** [sase-1x4.11.3](sase-1x4.11.3.md) ✓ · ⧖ 2026-12-12
 
 ## Agents
