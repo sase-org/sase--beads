@@ -33,3 +33,15 @@ outcomes-report: add a read-only per-trigger outcomes report over the incident l
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`36ef1ab`](https://github.com/sase-org/sase/commit/36ef1ab1605e62ce32d39169151b699d990642a1) | feat(agent): report escalation incident outcomes | [sase-1x4.10](sase-1x4.10.md) | 2026-12-12 03:25:27 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1x4.10][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.10/README.md
+
+<!-- sase:referenced-by:end -->

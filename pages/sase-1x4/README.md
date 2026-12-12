@@ -25,6 +25,12 @@ _Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 A below-floor agent never reaches Bryan first. A question, plan proposal, or judgment strand (`kept`/`unclosed`) from an agent below its configured size floor goes to one bounded, durable, same-session successor at the floor. Bryan sees that boundary only from an at-floor agent, from the successor itself, or with a stated reason when no floor target exists. Every escalation records its outcome so the policy can be re-judged on data.
 
+## Notes
+
+[2026-12-12T08:46:37Z · sase-1x4.land] LAND FOLLOW-UP TRIAGE (sase-1x4.land): (1) sase-1x4.1 #1 (land sase-core, move pin, close sase-1x3): core 605d28a9+fae916ff are on sase-core origin/master and sase pins fae916ff (3d128d1af4); the lander verified the hijack fix (Python adapter passes top_models; opus@max/Fable now Switch) and closed sase-1x3. (2) sase-1x4.1 #2 and sase-1x4.5 #1 (write decisions:escalation-floors): done in 36ef1ab160; its missing metadata status/decided block is folded into the remaining-work plan. (3) sase-1x4.6 #1 (countdown GC flake): existing exact-node bead sase-1vx; triage note added, no +1 (no independent reproduction). (4) sase-1x4.10 #1 (ACE warmup GC test): existing exact-node bead sase-1v2; lander's isolated rerun at 36ef1ab160 passed, triage note added, no +1. (5) Lander review finding not caused by the epic: the Claude helper guard misses root-only sase commands behind wrapper prefixes (timeout/env/nice/bash -c), reproduced, filed as new bug sase-1x5 (medium, ready). Integration: no non-epic commits landed on sase or sase-core since the epic started (plan base 2cd570c338..HEAD is all epic commits), so drift is only between the epic's own phases.
+
+[2026-12-12T08:50:40Z · sase-1x4.land] LAND VERIFICATION (sase-1x4.land): all 10 phases are closed and their commits are on master (sase 3d128d1af4..36ef1ab160; sase-core 605d28a9, fae916ff pinned). Reviewer decisions honored: epic_plan floor @large, floor_alias_fallback, pinned exemption on, decisions:escalation-floors written, no glossary strand. No epic-symbol entries. But code review against the plan found epic-caused defects, so the epic is NOT closed yet: (a) the chop republishes failed/stopped question and plan boundaries only as inbox notifications (no answerable gate), and the fallback and Ask now never mark publication, so boundaries are duplicated; (b) reserved question/plan incidents are never reconciled (TUI Stop on a reserved incident and user kills lose the boundary), lost successors (dead, no done.json) are never reconciled, and crashes further down a successor chain are never seen; (c) strand successors are launched with SASE_AGENT_PLANNED_NAME, which the spawn env scrub removes, so every chop and manual-Escalate strand escalation is marked 'successor disappeared' ~120 s after launch; (d) outcome recording: a non-lineage session member can resolve an incident, plan forwards are recorded before %auto and before the handoff write, reserved replays reset pipe_depth, detached delivery skips lineage, the asker digest does not match the applied decision, voluntary -p fallback is routed to the questions path; (e) surfaces: the chip is missing on the compact load path, the ledger is read under a lock on every Agents load, voluntary incidents have no TUI routes, --esc is missing from the sase-core and TUI suffix sets, and the helper template omits sase_escalate. The remaining work was proposed as a child epic (parent_bead sase-1x4) from plan sase_plan_escalation_floors_landing_fixes.md; this epic's close, symvision, and plan status update wait for that child to land.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -47,35 +53,52 @@ flowchart TD
     n0["sase-1x4: Escalation floors for questions, plan proposals, and stranded work [in_progress]"]
     n1["sase-1x4.1: Shared capability-rung policy in sase-core (fixes sase-1x3) [closed]"]
     n2["sase-1x4.10: Escalation outcomes report [closed]"]
-    n3["sase-1x4.2: Escalation incident transitions and strand eligibility in sase-core [closed]"]
-    n4["sase-1x4.3: Python facade, escalation config section, and floor facts [closed]"]
-    n5["sase-1x4.4: Stage-time escalation for sase questions [closed]"]
-    n6["sase-1x4.5: Stage-time escalation for sase plan propose [closed]"]
-    n7["sase-1x4.6: Escalation chop for incident reconciliation and stranded recovery [closed]"]
-    n8["sase-1x4.7: Agents tab escalation chip and withheld-boundary routes [closed]"]
-    n9["sase-1x4.8: Manual Escalate action in the stranded-resolve modal [closed]"]
-    n10["sase-1x4.9: sase agent escalate CLI and /sase_escalate skill [closed]"]
+    n3["sase-1x4.11: Finish escalation floors - exactly-once boundaries, truthful outcomes, and working strand recovery [in_progress]"]
+    n4["sase-1x4.11.1: Shared exactly-once withheld-boundary publisher [in_progress]"]
+    n5["sase-1x4.11.2: Truthful incident outcomes and complete adoption delivery [in_progress]"]
+    n6["sase-1x4.11.3: Chop reconciliation of reserved, lost, and chained question and plan incidents [in_progress]"]
+    n7["sase-1x4.11.4: Working strand escalation identity, failure handling, and re-strand semantics [in_progress]"]
+    n8["sase-1x4.11.5: Agents tab chip and ledger reads, voluntary routes, esc suffix, and records [in_progress]"]
+    n9["sase-1x4.2: Escalation incident transitions and strand eligibility in sase-core [closed]"]
+    n10["sase-1x4.3: Python facade, escalation config section, and floor facts [closed]"]
+    n11["sase-1x4.4: Stage-time escalation for sase questions [closed]"]
+    n12["sase-1x4.5: Stage-time escalation for sase plan propose [closed]"]
+    n13["sase-1x4.6: Escalation chop for incident reconciliation and stranded recovery [closed]"]
+    n14["sase-1x4.7: Agents tab escalation chip and withheld-boundary routes [closed]"]
+    n15["sase-1x4.8: Manual Escalate action in the stranded-resolve modal [closed]"]
+    n16["sase-1x4.9: sase agent escalate CLI and /sase_escalate skill [closed]"]
     n0 --> n1
     n0 --> n2
     n0 --> n3
-    n0 --> n4
-    n0 --> n5
-    n0 --> n6
-    n0 --> n7
-    n0 --> n8
+    n3 --> n4
+    n3 --> n5
+    n3 --> n6
+    n3 --> n7
+    n3 --> n8
     n0 --> n9
     n0 --> n10
-    n1 -.-> n3
-    n1 -.-> n4
-    n3 -.-> n5
+    n0 --> n11
+    n0 --> n12
+    n0 --> n13
+    n0 --> n14
+    n0 --> n15
+    n0 --> n16
+    n1 -.-> n9
+    n1 -.-> n10
     n4 -.-> n5
-    n5 -.-> n6
-    n5 -.-> n7
-    n6 -.-> n2
-    n6 -.-> n8
-    n6 -.-> n10
-    n7 -.-> n2
-    n7 -.-> n9
+    n4 -.-> n6
+    n5 -.-> n8
+    n6 -.-> n7
+    n7 -.-> n8
+    n9 -.-> n11
+    n10 -.-> n11
+    n11 -.-> n12
+    n11 -.-> n13
+    n12 -.-> n2
+    n12 -.-> n14
+    n12 -.-> n16
+    n13 -.-> n2
+    n13 -.-> n15
 ```
 
 ## Agents
@@ -84,6 +107,12 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.sase-1x4.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.1/README.md) | [sase-1x4.1](sase-1x4.1.md) | 1 |
 | [bbugyi200.athena.sase-1x4.10](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.10/README.md) | [sase-1x4.10](sase-1x4.10.md) | 1 |
+| [bbugyi200.athena.sase-1x4.11.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1x4.11.1.md) | [sase-1x4.11.1](sase-1x4.11.1.md) | 1 |
+| [bbugyi200.athena.sase-1x4.11.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.11.2/README.md) | [sase-1x4.11.2](sase-1x4.11.2.md) | 0 |
+| [bbugyi200.athena.sase-1x4.11.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.11.3/README.md) | [sase-1x4.11.3](sase-1x4.11.3.md) | 0 |
+| [bbugyi200.athena.sase-1x4.11.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.11.4/README.md) | [sase-1x4.11.4](sase-1x4.11.4.md) | 0 |
+| [bbugyi200.athena.sase-1x4.11.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.11.5/README.md) | [sase-1x4.11.5](sase-1x4.11.5.md) | 0 |
+| [bbugyi200.athena.sase-1x4.11.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.11.land/README.md) | [sase-1x4.11](sase-1x4.11.md) | 0 |
 | [bbugyi200.athena.sase-1x4.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.2/README.md) | [sase-1x4.2](sase-1x4.2.md) | 1 |
 | [bbugyi200.athena.sase-1x4.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.3/README.md) | [sase-1x4.3](sase-1x4.3.md) | 1 |
 | [bbugyi200.athena.sase-1x4.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.4/README.md) | [sase-1x4.4](sase-1x4.4.md) | 1 |
@@ -92,7 +121,7 @@ flowchart TD
 | [bbugyi200.athena.sase-1x4.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.7/README.md) | [sase-1x4.7](sase-1x4.7.md) | 1 |
 | [bbugyi200.athena.sase-1x4.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.8/README.md) | [sase-1x4.8](sase-1x4.8.md) | 1 |
 | [bbugyi200.athena.sase-1x4.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.9/README.md) | [sase-1x4.9](sase-1x4.9.md) | 1 |
-| [bbugyi200.athena.sase-1x4.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.land/README.md) | [sase-1x4](README.md) | 0 |
+| [bbugyi200.athena.sase-1x4.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1x4.land.md) | [sase-1x4](README.md) | 0 |
 
 ## Commits
 
@@ -108,6 +137,7 @@ flowchart TD
 | sase | [`7856fcc`](https://github.com/sase-org/sase/commit/7856fcc6b37c3ec06f67c5346d96294b9e1feaff) | feat(tui): add Escalate to the stranded-resolve modal | [sase-1x4.8](sase-1x4.8.md) | 2026-12-12 02:39:19 EST |
 | sase | [`1dba70b`](https://github.com/sase-org/sase/commit/1dba70bc8c74db616b70200fd1fc0907319e6bae) | feat(agents): implement voluntary escalation via sase agent escalate | [sase-1x4.9](sase-1x4.9.md) | 2026-12-12 02:43:58 EST |
 | sase | [`36ef1ab`](https://github.com/sase-org/sase/commit/36ef1ab1605e62ce32d39169151b699d990642a1) | feat(agent): report escalation incident outcomes | [sase-1x4.10](sase-1x4.10.md) | 2026-12-12 03:25:27 EST |
+| sase | [`41d4103`](https://github.com/sase-org/sase/commit/41d410384f6754a8dd41a3f7c8bfdb89346d640c) | feat(agent): republish withheld escalation boundaries exactly once | [sase-1x4.11.1](sase-1x4.11.1.md) | 2026-12-12 04:36:13 EST |
 
 <!-- sase:referenced-by:start -->
 

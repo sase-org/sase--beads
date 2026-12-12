@@ -7,6 +7,20 @@
 **Created:** 2026-12-11 20:38:06 EST · **Closed:** 2026-12-12 02:10:37 EST
 **Plan:** [202612/escalation\_floors.md](https://github.com/sase-org/sase--plans/blob/main/202612/escalation_floors.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:sase-1x5][1] | sase-1x4.9 added agent escalate / sase_escalate to the same guard deny lists; the bypass applies to them |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1x5/README.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 escalate-cli-skill: add the voluntary sase agent escalate command and the /sase_escalate skill source, cross-link related skills, amend /sase_handoff's restriction, and extend the helper guard.
