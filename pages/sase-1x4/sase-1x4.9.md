@@ -30,3 +30,15 @@ escalate-cli-skill: add the voluntary sase agent escalate command and the /sase_
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`1dba70b`](https://github.com/sase-org/sase/commit/1dba70bc8c74db616b70200fd1fc0907319e6bae) | feat(agents): implement voluntary escalation via sase agent escalate | [sase-1x4.9](sase-1x4.9.md) | 2026-12-12 02:43:58 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1x4.9][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.9/README.md
+
+<!-- sase:referenced-by:end -->

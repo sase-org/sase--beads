@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/escalation_floors.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/escalation_floors.md
 
@@ -30,7 +30,7 @@ A below-floor agent never reaches Bryan first. A question, plan proposal, or jud
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [sase-1x4.1](sase-1x4.1.md) | Shared capability-rung policy in sase-core (fixes sase-1x3) | ✓ closed | medium | 2026-12-11 | 1 | 1 |
-| [sase-1x4.10](sase-1x4.10.md) | Escalation outcomes report | ◐ in_progress | small | 2026-12-11 | 1 | 0 |
+| [sase-1x4.10](sase-1x4.10.md) | Escalation outcomes report | ✓ closed | small | 2026-12-11 | 1 | 1 |
 | [sase-1x4.2](sase-1x4.2.md) | Escalation incident transitions and strand eligibility in sase-core | ✓ closed | medium | 2026-12-11 | 1 | 1 |
 | [sase-1x4.3](sase-1x4.3.md) | Python facade, escalation config section, and floor facts | ✓ closed | medium | 2026-12-11 | 1 | 1 |
 | [sase-1x4.4](sase-1x4.4.md) | Stage-time escalation for sase questions | ✓ closed | medium | 2026-12-11 | 1 | 1 |
@@ -38,7 +38,7 @@ A below-floor agent never reaches Bryan first. A question, plan proposal, or jud
 | [sase-1x4.6](sase-1x4.6.md) | Escalation chop for incident reconciliation and stranded recovery | ✓ closed | medium | 2026-12-11 | 1 | 1 |
 | [sase-1x4.7](sase-1x4.7.md) | Agents tab escalation chip and withheld-boundary routes | ✓ closed | medium | 2026-12-11 | 1 | 1 |
 | [sase-1x4.8](sase-1x4.8.md) | Manual Escalate action in the stranded-resolve modal | ✓ closed | small | 2026-12-11 | 1 | 1 |
-| [sase-1x4.9](sase-1x4.9.md) | sase agent escalate CLI and /sase\_escalate skill | ✓ closed | medium | 2026-12-11 | 1 | 0 |
+| [sase-1x4.9](sase-1x4.9.md) | sase agent escalate CLI and /sase\_escalate skill | ✓ closed | medium | 2026-12-11 | 1 | 1 |
 
 ## Lineage
 
@@ -46,7 +46,7 @@ A below-floor agent never reaches Bryan first. A question, plan proposal, or jud
 flowchart TD
     n0["sase-1x4: Escalation floors for questions, plan proposals, and stranded work [in_progress]"]
     n1["sase-1x4.1: Shared capability-rung policy in sase-core (fixes sase-1x3) [closed]"]
-    n2["sase-1x4.10: Escalation outcomes report [in_progress]"]
+    n2["sase-1x4.10: Escalation outcomes report [closed]"]
     n3["sase-1x4.2: Escalation incident transitions and strand eligibility in sase-core [closed]"]
     n4["sase-1x4.3: Python facade, escalation config section, and floor facts [closed]"]
     n5["sase-1x4.4: Stage-time escalation for sase questions [closed]"]
@@ -83,7 +83,7 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-1x4.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.1/README.md) | [sase-1x4.1](sase-1x4.1.md) | 1 |
-| [bbugyi200.athena.sase-1x4.10](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.10/README.md) | [sase-1x4.10](sase-1x4.10.md) | 0 |
+| [bbugyi200.athena.sase-1x4.10](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.10/README.md) | [sase-1x4.10](sase-1x4.10.md) | 1 |
 | [bbugyi200.athena.sase-1x4.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.2/README.md) | [sase-1x4.2](sase-1x4.2.md) | 1 |
 | [bbugyi200.athena.sase-1x4.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.3/README.md) | [sase-1x4.3](sase-1x4.3.md) | 1 |
 | [bbugyi200.athena.sase-1x4.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.4/README.md) | [sase-1x4.4](sase-1x4.4.md) | 1 |
@@ -91,7 +91,7 @@ flowchart TD
 | [bbugyi200.athena.sase-1x4.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.6/README.md) | [sase-1x4.6](sase-1x4.6.md) | 1 |
 | [bbugyi200.athena.sase-1x4.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.7/README.md) | [sase-1x4.7](sase-1x4.7.md) | 1 |
 | [bbugyi200.athena.sase-1x4.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.8/README.md) | [sase-1x4.8](sase-1x4.8.md) | 1 |
-| [bbugyi200.athena.sase-1x4.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.9/README.md) | [sase-1x4.9](sase-1x4.9.md) | 0 |
+| [bbugyi200.athena.sase-1x4.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.9/README.md) | [sase-1x4.9](sase-1x4.9.md) | 1 |
 | [bbugyi200.athena.sase-1x4.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.land/README.md) | [sase-1x4](README.md) | 0 |
 
 ## Commits
@@ -106,6 +106,8 @@ flowchart TD
 | sase | [`0bb2abe`](https://github.com/sase-org/sase/commit/0bb2abeb3903f29a20828f363a8ccd99d8d44d8a) | feat(tui): surface escalation chip and withheld-boundary routes | [sase-1x4.7](sase-1x4.7.md) | 2026-12-12 01:40:03 EST |
 | sase | [`40c461f`](https://github.com/sase-org/sase/commit/40c461f40d3f87285666b407029f953c1d1bb538) | feat(escalation): add bounded stranded recovery chop | [sase-1x4.6](sase-1x4.6.md) | 2026-12-12 02:11:36 EST |
 | sase | [`7856fcc`](https://github.com/sase-org/sase/commit/7856fcc6b37c3ec06f67c5346d96294b9e1feaff) | feat(tui): add Escalate to the stranded-resolve modal | [sase-1x4.8](sase-1x4.8.md) | 2026-12-12 02:39:19 EST |
+| sase | [`1dba70b`](https://github.com/sase-org/sase/commit/1dba70bc8c74db616b70200fd1fc0907319e6bae) | feat(agents): implement voluntary escalation via sase agent escalate | [sase-1x4.9](sase-1x4.9.md) | 2026-12-12 02:43:58 EST |
+| sase | [`36ef1ab`](https://github.com/sase-org/sase/commit/36ef1ab1605e62ce32d39169151b699d990642a1) | feat(agent): report escalation incident outcomes | [sase-1x4.10](sase-1x4.10.md) | 2026-12-12 03:25:27 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -116,9 +118,11 @@ flowchart TD
 | read-by | [agent:sase-1x4.4][1] | Need parent epic DECISIONS, notes, and overall design | 1 |
 | read-by | [agent:sase-1x4.5][2] | parent epic context for phase 1x4.5 | 1 |
 | read-by | [agent:sase-1x4.7][3] | Need parent epic scope and sibling phases | 1 |
+| read-by | [agent:sase-1x4.8][4] | Need parent epic scope, phases, and whether earlier phases landed | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.4/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.5/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.7/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.8/README.md
 
 <!-- sase:referenced-by:end -->
