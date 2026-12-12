@@ -15,7 +15,7 @@ evidence: mark features whose recording was broken with measured_from, fix the m
 
 - **Depends on:** [sase-1xa.1](sase-1xa.1.md) ✓ · ⧖ 2026-12-12
 - **Depends on:** [sase-1xa.2](sase-1xa.2.md) ◐ · ⧖ 2026-12-12
-- **Depends on:** [sase-1xa.3](sase-1xa.3.md) ◐ · ⧖ 2026-12-12
+- **Depends on:** [sase-1xa.3](sase-1xa.3.md) ✓ · ⧖ 2026-12-12
 
 ## Agents
 
