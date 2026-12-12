@@ -30,10 +30,11 @@ surfaces-and-records: show the escalation chip on the compact load path, read th
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1x4.11.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.11.5/README.md) | [sase-1x4.11.5](sase-1x4.11.5.md) | 1 |
+| [bbugyi200.athena.sase-1x4.11.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.11.5/README.md) | [sase-1x4.11.5](sase-1x4.11.5.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@89d4494`](https://github.com/sase-org/sase-core/commit/89d449472ab2c1353aa7a8bf1af3cf69ad8c691e) | feat(agent-scan): project escalation\_lineage and recognize --esc | [sase-1x4.11.5](sase-1x4.11.5.md) | 2026-12-12 08:08:49 EST |
+| sase | [`be551d1`](https://github.com/sase-org/sase/commit/be551d1898505142499c874298044f0f9f0dbe21) | feat(agents): show escalation chip, lock-free ledger reads, and --esc | [sase-1x4.11.5](sase-1x4.11.5.md) | 2026-12-12 08:10:05 EST |

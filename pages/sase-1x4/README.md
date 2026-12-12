@@ -111,7 +111,7 @@ flowchart TD
 | [bbugyi200.athena.sase-1x4.11.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.11.2/README.md) | [sase-1x4.11.2](sase-1x4.11.2.md) | 1 |
 | [bbugyi200.athena.sase-1x4.11.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.11.3/README.md) | [sase-1x4.11.3](sase-1x4.11.3.md) | 1 |
 | [bbugyi200.athena.sase-1x4.11.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.11.4/README.md) | [sase-1x4.11.4](sase-1x4.11.4.md) | 2 |
-| [bbugyi200.athena.sase-1x4.11.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.11.5/README.md) | [sase-1x4.11.5](sase-1x4.11.5.md) | 1 |
+| [bbugyi200.athena.sase-1x4.11.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.11.5/README.md) | [sase-1x4.11.5](sase-1x4.11.5.md) | 2 |
 | [bbugyi200.athena.sase-1x4.11.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.11.land/README.md) | [sase-1x4.11](sase-1x4.11.md) | 0 |
 | [bbugyi200.athena.sase-1x4.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.2/README.md) | [sase-1x4.2](sase-1x4.2.md) | 1 |
 | [bbugyi200.athena.sase-1x4.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.3/README.md) | [sase-1x4.3](sase-1x4.3.md) | 1 |
@@ -143,6 +143,7 @@ flowchart TD
 | sase-core | [`sase-core@320e117`](https://github.com/sase-org/sase-core/commit/320e1171f7c30fb6134324d3abb1a5b98ad5fe60) | feat(escalation-incident): preserve application payload fields | [sase-1x4.11.4](sase-1x4.11.4.md) | 2026-12-12 06:14:31 EST |
 | sase | [`bb33511`](https://github.com/sase-org/sase/commit/bb335110818623fc6f92cbaa5462c29d77c711b6) | feat(escalation): harden strand recovery identity and reconciliation | [sase-1x4.11.4](sase-1x4.11.4.md) | 2026-12-12 06:44:05 EST |
 | sase-core | [`sase-core@89d4494`](https://github.com/sase-org/sase-core/commit/89d449472ab2c1353aa7a8bf1af3cf69ad8c691e) | feat(agent-scan): project escalation\_lineage and recognize --esc | [sase-1x4.11.5](sase-1x4.11.5.md) | 2026-12-12 08:08:49 EST |
+| sase | [`be551d1`](https://github.com/sase-org/sase/commit/be551d1898505142499c874298044f0f9f0dbe21) | feat(agents): show escalation chip, lock-free ledger reads, and --esc | [sase-1x4.11.5](sase-1x4.11.5.md) | 2026-12-12 08:10:05 EST |
 
 <!-- sase:referenced-by:start -->
 
