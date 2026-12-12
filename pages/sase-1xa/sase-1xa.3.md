@@ -42,7 +42,9 @@ cli: make `sase footprint show <area>` render the area summary in rich and markd
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1xa.3][1] | Need the phase scope and design file | 3 |
+| read-by | [agent:sase-1xa.4][2] | Phase handoff notes for sase-1xa.4 | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xa.3/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xa.4/README.md
 
 <!-- sase:referenced-by:end -->

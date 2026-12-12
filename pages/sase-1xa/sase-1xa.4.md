@@ -48,7 +48,9 @@ evidence: mark features whose recording was broken with measured_from, fix the m
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1xa.3][1] | Verify the suggested descendants command runs | 1 |
+| read-by | [agent:sase-1xa.4][2] | Need the phase scope and design file | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xa.3/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xa.4/README.md
 
 <!-- sase:referenced-by:end -->

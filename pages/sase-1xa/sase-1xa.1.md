@@ -44,8 +44,10 @@ FOR PHASE evidence: move sase-core-revision.txt past this commit before relying 
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1xa.1][1] | Confirm the phase closed | 2 |
 | read-by | [agent:sase-1xa.3][2] | Verify the suggested descendants command runs | 1 |
+| read-by | [agent:sase-1xa.4][3] | Phase handoff notes for sase-1xa.4 | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xa.1/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xa.3/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xa.4/README.md
 
 <!-- sase:referenced-by:end -->
