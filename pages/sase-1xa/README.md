@@ -70,7 +70,7 @@ flowchart TD
 | [bbugyi200.athena.sase-1xa.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xa.2/README.md) | [sase-1xa.2](sase-1xa.2.md) | 1 |
 | [bbugyi200.athena.sase-1xa.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xa.3/README.md) | [sase-1xa.3](sase-1xa.3.md) | 1 |
 | [bbugyi200.athena.sase-1xa.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xa.4/README.md) | [sase-1xa.4](sase-1xa.4.md) | 1 |
-| [bbugyi200.athena.sase-1xa.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1xa.land.md) | [sase-1xa](README.md) | 1 |
+| [bbugyi200.athena.sase-1xa.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1xa.land.md) | [sase-1xa](README.md) | 2 |
 
 ## Commits
 
@@ -81,6 +81,7 @@ flowchart TD
 | sase | [`79ade3e`](https://github.com/sase-org/sase/commit/79ade3e406550776fc9255977bcac64c5793c180) | fix(footprint): record every TUI key under its catalog ID | [sase-1xa.2](sase-1xa.2.md) | 2026-12-12 11:21:49 EST |
 | sase | [`7216725`](https://github.com/sase-org/sase/commit/7216725c1a10ef8ed25cf5ae37d8f1e2754ae5a6) | fix(footprint): keep features with broken evidence off the deletion list | [sase-1xa.4](sase-1xa.4.md) | 2026-12-12 12:21:32 EST |
 | sase | [`5362956`](https://github.com/sase-org/sase/commit/5362956b843682de440d085ec5bd848539d593b8) | fix(footprint): record clicks, picks, and shared keys that run a command | [sase-1xa](README.md) | 2026-12-12 13:19:32 EST |
+| sase--plans | [`sase--plans@44cc17b`](https://github.com/sase-org/sase--plans/commit/44cc17b8dad96b656894877729a3c043307c2aef) | chore(plans): mark footprint\_evidence\_fixes done | [sase-1xa](README.md) | 2026-12-12 13:20:53 EST |
 
 <!-- sase:referenced-by:start -->
 
