@@ -20,7 +20,7 @@ strand-recovery-fixes: give strand successors a discoverable identity, reuse the
 ## Dependencies
 
 - **Depends on:** [sase-1x4.11.3](sase-1x4.11.3.md) ✓ · ⧖ 2026-12-12
-- **Blocks:** [sase-1x4.11.5](sase-1x4.11.5.md) ◐ · ⧖ 2026-12-12
+- **Blocks:** [sase-1x4.11.5](sase-1x4.11.5.md) ✓ · ⧖ 2026-12-12
 
 ## Agents
 

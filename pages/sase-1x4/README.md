@@ -58,7 +58,7 @@ flowchart TD
     n5["sase-1x4.11.2: Truthful incident outcomes and complete adoption delivery [closed]"]
     n6["sase-1x4.11.3: Chop reconciliation of reserved, lost, and chained question and plan incidents [closed]"]
     n7["sase-1x4.11.4: Working strand escalation identity, failure handling, and re-strand semantics [closed]"]
-    n8["sase-1x4.11.5: Agents tab chip and ledger reads, voluntary routes, esc suffix, and records [in_progress]"]
+    n8["sase-1x4.11.5: Agents tab chip and ledger reads, voluntary routes, esc suffix, and records [closed]"]
     n9["sase-1x4.2: Escalation incident transitions and strand eligibility in sase-core [closed]"]
     n10["sase-1x4.3: Python facade, escalation config section, and floor facts [closed]"]
     n11["sase-1x4.4: Stage-time escalation for sase questions [closed]"]
@@ -111,7 +111,7 @@ flowchart TD
 | [bbugyi200.athena.sase-1x4.11.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.11.2/README.md) | [sase-1x4.11.2](sase-1x4.11.2.md) | 1 |
 | [bbugyi200.athena.sase-1x4.11.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.11.3/README.md) | [sase-1x4.11.3](sase-1x4.11.3.md) | 1 |
 | [bbugyi200.athena.sase-1x4.11.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.11.4/README.md) | [sase-1x4.11.4](sase-1x4.11.4.md) | 2 |
-| [bbugyi200.athena.sase-1x4.11.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.11.5/README.md) | [sase-1x4.11.5](sase-1x4.11.5.md) | 0 |
+| [bbugyi200.athena.sase-1x4.11.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.11.5/README.md) | [sase-1x4.11.5](sase-1x4.11.5.md) | 1 |
 | [bbugyi200.athena.sase-1x4.11.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.11.land/README.md) | [sase-1x4.11](sase-1x4.11.md) | 0 |
 | [bbugyi200.athena.sase-1x4.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.2/README.md) | [sase-1x4.2](sase-1x4.2.md) | 1 |
 | [bbugyi200.athena.sase-1x4.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.3/README.md) | [sase-1x4.3](sase-1x4.3.md) | 1 |
@@ -142,6 +142,7 @@ flowchart TD
 | sase | [`c0c931a`](https://github.com/sase-org/sase/commit/c0c931ae3f21414992f1fb8e5ee7356c6e35cf67) | fix(escalation): persist truthful incident outcomes | [sase-1x4.11.2](sase-1x4.11.2.md) | 2026-12-12 05:42:26 EST |
 | sase-core | [`sase-core@320e117`](https://github.com/sase-org/sase-core/commit/320e1171f7c30fb6134324d3abb1a5b98ad5fe60) | feat(escalation-incident): preserve application payload fields | [sase-1x4.11.4](sase-1x4.11.4.md) | 2026-12-12 06:14:31 EST |
 | sase | [`bb33511`](https://github.com/sase-org/sase/commit/bb335110818623fc6f92cbaa5462c29d77c711b6) | feat(escalation): harden strand recovery identity and reconciliation | [sase-1x4.11.4](sase-1x4.11.4.md) | 2026-12-12 06:44:05 EST |
+| sase-core | [`sase-core@89d4494`](https://github.com/sase-org/sase-core/commit/89d449472ab2c1353aa7a8bf1af3cf69ad8c691e) | feat(agent-scan): project escalation\_lineage and recognize --esc | [sase-1x4.11.5](sase-1x4.11.5.md) | 2026-12-12 08:08:49 EST |
 
 <!-- sase:referenced-by:start -->
 
