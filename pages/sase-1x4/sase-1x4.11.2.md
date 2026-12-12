@@ -13,7 +13,7 @@ outcome-recording: resolve only through lineage, forward only after a human-faci
 
 ## Dependencies
 
-- **Depends on:** [sase-1x4.11.1](sase-1x4.11.1.md) ◐ · ⧖ 2026-12-12
+- **Depends on:** [sase-1x4.11.1](sase-1x4.11.1.md) ✓ · ⧖ 2026-12-12
 - **Blocks:** [sase-1x4.11.5](sase-1x4.11.5.md) ◐ · ⧖ 2026-12-12
 
 ## Agents
