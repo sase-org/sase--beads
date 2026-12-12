@@ -45,13 +45,14 @@ FOLLOW-UP TRIAGE (note 1 stands): decisions metadata = sase-1x6; pipe e2e flake 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1x4.11.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1x4.11.land.md) | [sase-1x4.11](sase-1x4.11.md) | 1 |
+| [bbugyi200.athena.sase-1x4.11.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1x4.11.land.md) | [sase-1x4.11](sase-1x4.11.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`2b60c18`](https://github.com/sase-org/sase/commit/2b60c188f3e131114174d948def1250a90d2b9b0) | fix(escalation): finish the escalation-floors landing | [sase-1x4.11](sase-1x4.11.md) | 2026-12-12 10:13:24 EST |
+| sase--plans | [`sase--plans@441c79a`](https://github.com/sase-org/sase--plans/commit/441c79a3a707d537db4363bac45305a17e7d0631) | docs(plans): mark the escalation-floors epics done | [sase-1x4.11](sase-1x4.11.md) | 2026-12-12 10:15:05 EST |
 
 <!-- sase:referenced-by:start -->
 
