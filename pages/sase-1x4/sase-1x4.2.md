@@ -31,3 +31,15 @@ incident-ledger-core: add the escalation incident wire, its pure state transitio
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@fae916f`](https://github.com/sase-org/sase-core/commit/fae916ff7420c4fbfbdf548e1e8e42b96e8bfdc7) | feat(escalation-incident): add incident transitions and strand eligibility | [sase-1x4.2](sase-1x4.2.md) | 2026-12-11 22:03:30 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1x4.2][1] | Need the phase scope and design file | 4 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.2/README.md
+
+<!-- sase:referenced-by:end -->

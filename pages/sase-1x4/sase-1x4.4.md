@@ -14,7 +14,7 @@ question-escalation: convert below-floor questions into a pipe-kind escalation h
 ## Dependencies
 
 - **Depends on:** [sase-1x4.2](sase-1x4.2.md) ✓ · ⧖ 2026-12-11
-- **Depends on:** [sase-1x4.3](sase-1x4.3.md) ◐ · ⧖ 2026-12-11
+- **Depends on:** [sase-1x4.3](sase-1x4.3.md) ✓ · ⧖ 2026-12-11
 - **Blocks:** [sase-1x4.5](sase-1x4.5.md) ◐ · ⧖ 2026-12-11
 - **Blocks:** [sase-1x4.6](sase-1x4.6.md) ◐ · ⧖ 2026-12-11
 

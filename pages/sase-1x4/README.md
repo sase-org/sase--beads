@@ -30,7 +30,7 @@ A below-floor agent never reaches Bryan first. A question, plan proposal, or jud
 | [sase-1x4.1](sase-1x4.1.md) | Shared capability-rung policy in sase-core (fixes sase-1x3) | ✓ closed | medium | 2026-12-11 | 1 | 1 |
 | [sase-1x4.10](sase-1x4.10.md) | Escalation outcomes report | ◐ in_progress | small | 2026-12-11 | 1 | 0 |
 | [sase-1x4.2](sase-1x4.2.md) | Escalation incident transitions and strand eligibility in sase-core | ✓ closed | medium | 2026-12-11 | 1 | 1 |
-| [sase-1x4.3](sase-1x4.3.md) | Python facade, escalation config section, and floor facts | ◐ in_progress | medium | 2026-12-11 | 1 | 0 |
+| [sase-1x4.3](sase-1x4.3.md) | Python facade, escalation config section, and floor facts | ✓ closed | medium | 2026-12-11 | 1 | 1 |
 | [sase-1x4.4](sase-1x4.4.md) | Stage-time escalation for sase questions | ◐ in_progress | medium | 2026-12-11 | 1 | 0 |
 | [sase-1x4.5](sase-1x4.5.md) | Stage-time escalation for sase plan propose | ◐ in_progress | medium | 2026-12-11 | 1 | 0 |
 | [sase-1x4.6](sase-1x4.6.md) | Escalation chop for incident reconciliation and stranded recovery | ◐ in_progress | medium | 2026-12-11 | 1 | 0 |
@@ -46,7 +46,7 @@ flowchart TD
     n1["sase-1x4.1: Shared capability-rung policy in sase-core (fixes sase-1x3) [closed]"]
     n2["sase-1x4.10: Escalation outcomes report [in_progress]"]
     n3["sase-1x4.2: Escalation incident transitions and strand eligibility in sase-core [closed]"]
-    n4["sase-1x4.3: Python facade, escalation config section, and floor facts [in_progress]"]
+    n4["sase-1x4.3: Python facade, escalation config section, and floor facts [closed]"]
     n5["sase-1x4.4: Stage-time escalation for sase questions [in_progress]"]
     n6["sase-1x4.5: Stage-time escalation for sase plan propose [in_progress]"]
     n7["sase-1x4.6: Escalation chop for incident reconciliation and stranded recovery [in_progress]"]
@@ -83,7 +83,7 @@ flowchart TD
 | [bbugyi200.athena.sase-1x4.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.1/README.md) | [sase-1x4.1](sase-1x4.1.md) | 1 |
 | [bbugyi200.athena.sase-1x4.10](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.10/README.md) | [sase-1x4.10](sase-1x4.10.md) | 0 |
 | [bbugyi200.athena.sase-1x4.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.2/README.md) | [sase-1x4.2](sase-1x4.2.md) | 1 |
-| [bbugyi200.athena.sase-1x4.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.3/README.md) | [sase-1x4.3](sase-1x4.3.md) | 0 |
+| [bbugyi200.athena.sase-1x4.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.3/README.md) | [sase-1x4.3](sase-1x4.3.md) | 1 |
 | [bbugyi200.athena.sase-1x4.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.4/README.md) | [sase-1x4.4](sase-1x4.4.md) | 0 |
 | [bbugyi200.athena.sase-1x4.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.5/README.md) | [sase-1x4.5](sase-1x4.5.md) | 0 |
 | [bbugyi200.athena.sase-1x4.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.6/README.md) | [sase-1x4.6](sase-1x4.6.md) | 0 |
@@ -98,3 +98,4 @@ flowchart TD
 |---|---|---|---|---|
 | sase-core | [`sase-core@605d28a`](https://github.com/sase-org/sase-core/commit/605d28a9e582991170a150e10737fc9f51ff7d3e) | feat(capability-rung): shared rung policy with typed floor decisions (fixes sase-1x3) | [sase-1x4.1](sase-1x4.1.md) | 2026-12-11 21:21:28 EST |
 | sase-core | [`sase-core@fae916f`](https://github.com/sase-org/sase-core/commit/fae916ff7420c4fbfbdf548e1e8e42b96e8bfdc7) | feat(escalation-incident): add incident transitions and strand eligibility | [sase-1x4.2](sase-1x4.2.md) | 2026-12-11 22:03:30 EST |
+| sase | [`3d128d1`](https://github.com/sase-org/sase/commit/3d128d1af4f661bcaab7fb41bf960864d1d12299) | feat(escalation): add Python floor facts and config | [sase-1x4.3](sase-1x4.3.md) | 2026-12-11 23:15:09 EST |

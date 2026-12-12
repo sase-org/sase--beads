@@ -22,7 +22,7 @@ rung-policy-core: generalize the hijack rung lookup into a shared sase-core capa
 ## Dependencies
 
 - **Blocks:** [sase-1x4.2](sase-1x4.2.md) ✓ · ⧖ 2026-12-11
-- **Blocks:** [sase-1x4.3](sase-1x4.3.md) ◐ · ⧖ 2026-12-11
+- **Blocks:** [sase-1x4.3](sase-1x4.3.md) ✓ · ⧖ 2026-12-11
 
 ## Agents
 
