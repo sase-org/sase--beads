@@ -21,7 +21,7 @@ cli: make `sase footprint show <area>` render the area summary in rich and markd
 
 ## Dependencies
 
-- **Blocks:** [sase-1xa.4](sase-1xa.4.md) ◐ · ⧖ 2026-12-12
+- **Blocks:** [sase-1xa.4](sase-1xa.4.md) ✓ · ⧖ 2026-12-12
 
 ## Agents
 

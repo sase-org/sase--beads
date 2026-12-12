@@ -22,13 +22,19 @@ FOR PHASE evidence: move sase-core-revision.txt past this commit before relying 
 
 ## Dependencies
 
-- **Blocks:** [sase-1xa.4](sase-1xa.4.md) ◐ · ⧖ 2026-12-12
+- **Blocks:** [sase-1xa.4](sase-1xa.4.md) ✓ · ⧖ 2026-12-12
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1xa.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xa.1/README.md) | [sase-1xa.1](sase-1xa.1.md) | 0 |
+| [bbugyi200.athena.sase-1xa.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xa.1/README.md) | [sase-1xa.1](sase-1xa.1.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@cb4ddab`](https://github.com/sase-org/sase-core/commit/cb4ddab19916e895865d3478b0658b64ba3e64f2) | feat(footprint): report only features whose non-use is observable | [sase-1xa.1](sase-1xa.1.md) | 2026-12-12 10:43:10 EST |
 
 <!-- sase:referenced-by:start -->
 

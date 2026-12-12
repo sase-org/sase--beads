@@ -23,7 +23,7 @@ recorder: replace class-name scope guessing with declared scopes, alias actions 
 
 ## Dependencies
 
-- **Blocks:** [sase-1xa.4](sase-1xa.4.md) ◐ · ⧖ 2026-12-12
+- **Blocks:** [sase-1xa.4](sase-1xa.4.md) ✓ · ⧖ 2026-12-12
 
 ## Agents
 
@@ -43,8 +43,10 @@ recorder: replace class-name scope guessing with declared scopes, alias actions 
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1xa.3][1] | Verify the suggested descendants command runs | 1 |
+| read-by | [agent:sase-1xa.2][1] | Confirm the phase closed | 2 |
+| read-by | [agent:sase-1xa.3][2] | Verify the suggested descendants command runs | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xa.3/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xa.2/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xa.3/README.md
 
 <!-- sase:referenced-by:end -->
