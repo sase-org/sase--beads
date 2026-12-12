@@ -13,7 +13,7 @@ helper_guard: deny root-only sase commands behind known wrappers and nested shel
 
 ## Dependencies
 
-- **Depends on:** [sase-1xe.4](sase-1xe.4.md) ◐ · ⧖ 2026-12-12
+- **Depends on:** [sase-1xe.4](sase-1xe.4.md) ✓ · ⧖ 2026-12-12
 - **Blocks:** [sase-1xe.6](sase-1xe.6.md) ◐ · ⧖ 2026-12-12
 
 ## Agents

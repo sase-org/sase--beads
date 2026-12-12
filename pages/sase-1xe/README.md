@@ -32,7 +32,7 @@ The ten ranked ready bug beads (sase-1wz, sase-11k, sase-1x5, sase-1t4, sase-1ud
 | [sase-1xe.1](sase-1xe.1.md) | Private prompt captures never reach a public sidecar (sase-1wz) | ✓ closed | large | 2026-12-12 | 1 | 2 |
 | [sase-1xe.2](sase-1xe.2.md) | Rust dev install replaces the extension atomically (sase-1ud) | ✓ closed | medium | 2026-12-12 | 1 | 1 |
 | [sase-1xe.3](sase-1xe.3.md) | Same-plan waits resolve when the producer settles (sase-11k) | ✓ closed | medium | 2026-12-12 | 1 | 2 |
-| [sase-1xe.4](sase-1xe.4.md) | Long config paths no longer fail finalizer planning (sase-1t4) | ◐ in_progress | small | 2026-12-12 | 1 | 0 |
+| [sase-1xe.4](sase-1xe.4.md) | Long config paths no longer fail finalizer planning (sase-1t4) | ✓ closed | small | 2026-12-12 | 1 | 1 |
 | [sase-1xe.5](sase-1xe.5.md) | Helper guard sees through wrapper commands (sase-1x5) | ◐ in_progress | medium | 2026-12-12 | 1 | 0 |
 | [sase-1xe.6](sase-1xe.6.md) | Dead monitors always settle exactly once (sase-1ub, sase-1so) | ◐ in_progress | large | 2026-12-12 | 1 | 0 |
 | [sase-1xe.7](sase-1xe.7.md) | Attachment stores resolve from managed workspaces (sase-1j7) | ◐ in_progress | medium | 2026-12-12 | 1 | 0 |
@@ -47,7 +47,7 @@ flowchart TD
     n1["sase-1xe.1: Private prompt captures never reach a public sidecar (sase-1wz) [closed]"]
     n2["sase-1xe.2: Rust dev install replaces the extension atomically (sase-1ud) [closed]"]
     n3["sase-1xe.3: Same-plan waits resolve when the producer settles (sase-11k) [closed]"]
-    n4["sase-1xe.4: Long config paths no longer fail finalizer planning (sase-1t4) [in_progress]"]
+    n4["sase-1xe.4: Long config paths no longer fail finalizer planning (sase-1t4) [closed]"]
     n5["sase-1xe.5: Helper guard sees through wrapper commands (sase-1x5) [in_progress]"]
     n6["sase-1xe.6: Dead monitors always settle exactly once (sase-1ub, sase-1so) [in_progress]"]
     n7["sase-1xe.7: Attachment stores resolve from managed workspaces (sase-1j7) [in_progress]"]
@@ -79,7 +79,7 @@ flowchart TD
 | [bbugyi200.athena.sase-1xe.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1xe.1.md) | [sase-1xe.1](sase-1xe.1.md) | 2 |
 | [bbugyi200.athena.sase-1xe.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xe.2/README.md) | [sase-1xe.2](sase-1xe.2.md) | 1 |
 | [bbugyi200.athena.sase-1xe.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xe.3/README.md) | [sase-1xe.3](sase-1xe.3.md) | 2 |
-| [bbugyi200.athena.sase-1xe.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xe.4/README.md) | [sase-1xe.4](sase-1xe.4.md) | 0 |
+| [bbugyi200.athena.sase-1xe.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xe.4/README.md) | [sase-1xe.4](sase-1xe.4.md) | 1 |
 | [bbugyi200.athena.sase-1xe.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xe.5/README.md) | [sase-1xe.5](sase-1xe.5.md) | 0 |
 | [bbugyi200.athena.sase-1xe.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xe.6/README.md) | [sase-1xe.6](sase-1xe.6.md) | 0 |
 | [bbugyi200.athena.sase-1xe.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xe.7/README.md) | [sase-1xe.7](sase-1xe.7.md) | 0 |
@@ -96,6 +96,7 @@ flowchart TD
 | sase | [`46a9b8e`](https://github.com/sase-org/sase/commit/46a9b8ebdd79e8d9a042fe6c9aa43f3ba9cd9c30) | fix(rust-install): swap the rebuilt extension in atomically | [sase-1xe.2](sase-1xe.2.md) | 2026-12-12 13:34:30 EST |
 | sase-core | [`sase-core@10fc781`](https://github.com/sase-org/sase-core/commit/10fc781f86d57199f018c2bd3f2124ccc6e1a0c7) | feat(agent-launch): let callers require settled same-plan waits | [sase-1xe.3](sase-1xe.3.md) | 2026-12-12 15:01:56 EST |
 | sase | [`40490f4`](https://github.com/sase-org/sase/commit/40490f4b33abb1177d7e1a7ea5071d988c7962a0) | fix(agent): resolve same-plan waits when the producer settles | [sase-1xe.3](sase-1xe.3.md) | 2026-12-12 15:03:06 EST |
+| sase-core | [`sase-core@3172167`](https://github.com/sase-org/sase-core/commit/317216717c6429cd0f66783b4a64e5a9f8c481f5) | feat(finalizer): add a bounded provenance id for config layers | [sase-1xe.4](sase-1xe.4.md) | 2026-12-12 16:13:53 EST |
 
 <!-- sase:referenced-by:start -->
 
