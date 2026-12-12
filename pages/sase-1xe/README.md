@@ -27,7 +27,7 @@ The ten ranked ready bug beads (sase-1wz, sase-11k, sase-1x5, sase-1t4, sase-1ud
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [sase-1xe.1](sase-1xe.1.md) | Private prompt captures never reach a public sidecar (sase-1wz) | ✓ closed | large | 2026-12-12 | 1 | 1 |
+| [sase-1xe.1](sase-1xe.1.md) | Private prompt captures never reach a public sidecar (sase-1wz) | ✓ closed | large | 2026-12-12 | 1 | 2 |
 | [sase-1xe.2](sase-1xe.2.md) | Rust dev install replaces the extension atomically (sase-1ud) | ◐ in_progress | medium | 2026-12-12 | 1 | 0 |
 | [sase-1xe.3](sase-1xe.3.md) | Same-plan waits resolve when the producer settles (sase-11k) | ◐ in_progress | medium | 2026-12-12 | 1 | 0 |
 | [sase-1xe.4](sase-1xe.4.md) | Long config paths no longer fail finalizer planning (sase-1t4) | ◐ in_progress | small | 2026-12-12 | 1 | 0 |
@@ -74,7 +74,7 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1xe.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1xe.1.md) | [sase-1xe.1](sase-1xe.1.md) | 1 |
+| [bbugyi200.athena.sase-1xe.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1xe.1.md) | [sase-1xe.1](sase-1xe.1.md) | 2 |
 | [bbugyi200.athena.sase-1xe.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xe.2/README.md) | [sase-1xe.2](sase-1xe.2.md) | 0 |
 | [bbugyi200.athena.sase-1xe.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xe.3/README.md) | [sase-1xe.3](sase-1xe.3.md) | 0 |
 | [bbugyi200.athena.sase-1xe.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xe.4/README.md) | [sase-1xe.4](sase-1xe.4.md) | 0 |
@@ -90,3 +90,4 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@eb22ee7`](https://github.com/sase-org/sase-core/commit/eb22ee7b9692816ac9bb0a7b0b7718606502a649) | feat(note-attachment): decide whether prompt captures may be published | [sase-1xe.1](sase-1xe.1.md) | 2026-12-12 12:20:56 EST |
+| sase | [`4420f8a`](https://github.com/sase-org/sase/commit/4420f8a9ff298fc9cb480d777de34367174d02bc) | fix(agents-sync): keep private prompt captures out of public sidecars | [sase-1xe.1](sase-1xe.1.md) | 2026-12-12 12:22:21 EST |
