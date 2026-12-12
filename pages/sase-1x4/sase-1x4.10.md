@@ -13,7 +13,7 @@ outcomes-report: add a read-only per-trigger outcomes report over the incident l
 
 ## Dependencies
 
-- **Depends on:** [sase-1x4.5](sase-1x4.5.md) ◐ · ⧖ 2026-12-11
+- **Depends on:** [sase-1x4.5](sase-1x4.5.md) ✓ · ⧖ 2026-12-11
 - **Depends on:** [sase-1x4.6](sase-1x4.6.md) ◐ · ⧖ 2026-12-11
 
 ## Agents

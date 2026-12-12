@@ -13,7 +13,7 @@ agents-tab-surfaces: show escalated successors and their withheld questions or p
 
 ## Dependencies
 
-- **Depends on:** [sase-1x4.5](sase-1x4.5.md) ◐ · ⧖ 2026-12-11
+- **Depends on:** [sase-1x4.5](sase-1x4.5.md) ✓ · ⧖ 2026-12-11
 
 ## Agents
 

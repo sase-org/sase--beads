@@ -18,7 +18,7 @@ incident-ledger-core: add the escalation incident wire, its pure state transitio
 ## Dependencies
 
 - **Depends on:** [sase-1x4.1](sase-1x4.1.md) ✓ · ⧖ 2026-12-11
-- **Blocks:** [sase-1x4.4](sase-1x4.4.md) ◐ · ⧖ 2026-12-11
+- **Blocks:** [sase-1x4.4](sase-1x4.4.md) ✓ · ⧖ 2026-12-11
 
 ## Agents
 

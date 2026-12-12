@@ -13,7 +13,7 @@ escalate-cli-skill: add the voluntary sase agent escalate command and the /sase_
 
 ## Dependencies
 
-- **Depends on:** [sase-1x4.5](sase-1x4.5.md) ◐ · ⧖ 2026-12-11
+- **Depends on:** [sase-1x4.5](sase-1x4.5.md) ✓ · ⧖ 2026-12-11
 
 ## Agents
 
