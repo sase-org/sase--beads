@@ -21,7 +21,7 @@ plan-escalation: convert below-floor tale and epic proposals before %auto, archi
 
 - **Blocks:** [sase-1x4.10](sase-1x4.10.md) ◐ · ⧖ 2026-12-11
 - **Depends on:** [sase-1x4.4](sase-1x4.4.md) ✓ · ⧖ 2026-12-11
-- **Blocks:** [sase-1x4.7](sase-1x4.7.md) ◐ · ⧖ 2026-12-11
+- **Blocks:** [sase-1x4.7](sase-1x4.7.md) ✓ · ⧖ 2026-12-11
 - **Blocks:** [sase-1x4.9](sase-1x4.9.md) ◐ · ⧖ 2026-12-11
 
 ## Agents
@@ -35,3 +35,15 @@ plan-escalation: convert below-floor tale and epic proposals before %auto, archi
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`72f29d1`](https://github.com/sase-org/sase/commit/72f29d12bd16eb35b87c759a0f82aa9cf3f9c849) | feat(plan): stage-time plan escalation to pipe successor below floor | [sase-1x4.5](sase-1x4.5.md) | 2026-12-12 00:53:25 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1x4.5][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.5/README.md
+
+<!-- sase:referenced-by:end -->

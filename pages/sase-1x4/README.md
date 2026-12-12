@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/escalation_floors.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/escalation_floors.md
 
@@ -36,7 +36,7 @@ A below-floor agent never reaches Bryan first. A question, plan proposal, or jud
 | [sase-1x4.4](sase-1x4.4.md) | Stage-time escalation for sase questions | ✓ closed | medium | 2026-12-11 | 1 | 1 |
 | [sase-1x4.5](sase-1x4.5.md) | Stage-time escalation for sase plan propose | ✓ closed | medium | 2026-12-11 | 1 | 1 |
 | [sase-1x4.6](sase-1x4.6.md) | Escalation chop for incident reconciliation and stranded recovery | ◐ in_progress | medium | 2026-12-11 | 1 | 0 |
-| [sase-1x4.7](sase-1x4.7.md) | Agents tab escalation chip and withheld-boundary routes | ◐ in_progress | medium | 2026-12-11 | 1 | 0 |
+| [sase-1x4.7](sase-1x4.7.md) | Agents tab escalation chip and withheld-boundary routes | ✓ closed | medium | 2026-12-11 | 1 | 1 |
 | [sase-1x4.8](sase-1x4.8.md) | Manual Escalate action in the stranded-resolve modal | ◐ in_progress | small | 2026-12-11 | 1 | 0 |
 | [sase-1x4.9](sase-1x4.9.md) | sase agent escalate CLI and /sase\_escalate skill | ◐ in_progress | medium | 2026-12-11 | 1 | 0 |
 
@@ -52,7 +52,7 @@ flowchart TD
     n5["sase-1x4.4: Stage-time escalation for sase questions [closed]"]
     n6["sase-1x4.5: Stage-time escalation for sase plan propose [closed]"]
     n7["sase-1x4.6: Escalation chop for incident reconciliation and stranded recovery [in_progress]"]
-    n8["sase-1x4.7: Agents tab escalation chip and withheld-boundary routes [in_progress]"]
+    n8["sase-1x4.7: Agents tab escalation chip and withheld-boundary routes [closed]"]
     n9["sase-1x4.8: Manual Escalate action in the stranded-resolve modal [in_progress]"]
     n10["sase-1x4.9: sase agent escalate CLI and /sase_escalate skill [in_progress]"]
     n0 --> n1
@@ -89,7 +89,7 @@ flowchart TD
 | [bbugyi200.athena.sase-1x4.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.4/README.md) | [sase-1x4.4](sase-1x4.4.md) | 1 |
 | [bbugyi200.athena.sase-1x4.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.5/README.md) | [sase-1x4.5](sase-1x4.5.md) | 1 |
 | [bbugyi200.athena.sase-1x4.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.6/README.md) | [sase-1x4.6](sase-1x4.6.md) | 0 |
-| [bbugyi200.athena.sase-1x4.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.7/README.md) | [sase-1x4.7](sase-1x4.7.md) | 0 |
+| [bbugyi200.athena.sase-1x4.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.7/README.md) | [sase-1x4.7](sase-1x4.7.md) | 1 |
 | [bbugyi200.athena.sase-1x4.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.8/README.md) | [sase-1x4.8](sase-1x4.8.md) | 0 |
 | [bbugyi200.athena.sase-1x4.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.9/README.md) | [sase-1x4.9](sase-1x4.9.md) | 0 |
 | [bbugyi200.athena.sase-1x4.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.land/README.md) | [sase-1x4](README.md) | 0 |
@@ -103,6 +103,7 @@ flowchart TD
 | sase | [`3d128d1`](https://github.com/sase-org/sase/commit/3d128d1af4f661bcaab7fb41bf960864d1d12299) | feat(escalation): add Python floor facts and config | [sase-1x4.3](sase-1x4.3.md) | 2026-12-11 23:15:09 EST |
 | sase | [`adbab2f`](https://github.com/sase-org/sase/commit/adbab2f65f090394a5281b0572f86e32cf792fd8) | feat(escalation): convert below-floor questions into pipe handoffs | [sase-1x4.4](sase-1x4.4.md) | 2026-12-12 00:05:07 EST |
 | sase | [`72f29d1`](https://github.com/sase-org/sase/commit/72f29d12bd16eb35b87c759a0f82aa9cf3f9c849) | feat(plan): stage-time plan escalation to pipe successor below floor | [sase-1x4.5](sase-1x4.5.md) | 2026-12-12 00:53:25 EST |
+| sase | [`0bb2abe`](https://github.com/sase-org/sase/commit/0bb2abeb3903f29a20828f363a8ccd99d8d44d8a) | feat(tui): surface escalation chip and withheld-boundary routes | [sase-1x4.7](sase-1x4.7.md) | 2026-12-12 01:40:03 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -111,7 +112,9 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1x4.4][1] | Need parent epic DECISIONS, notes, and overall design | 1 |
+| read-by | [agent:sase-1x4.5][2] | parent epic context for phase 1x4.5 | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.4/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.5/README.md
 
 <!-- sase:referenced-by:end -->
