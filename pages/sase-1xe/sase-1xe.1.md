@@ -25,7 +25,7 @@ capture_privacy: gate pooled prompt captures on source provenance and the verifi
 
 ## Dependencies
 
-- **Blocks:** [sase-1xe.2](sase-1xe.2.md) ◐ · ⧖ 2026-12-12
+- **Blocks:** [sase-1xe.2](sase-1xe.2.md) ✓ · ⧖ 2026-12-12
 
 ## Agents
 

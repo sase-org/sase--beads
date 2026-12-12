@@ -13,7 +13,7 @@ wait_settlement: make logical same-plan waits on proc and agent units resolve at
 
 ## Dependencies
 
-- **Depends on:** [sase-1xe.2](sase-1xe.2.md) ◐ · ⧖ 2026-12-12
+- **Depends on:** [sase-1xe.2](sase-1xe.2.md) ✓ · ⧖ 2026-12-12
 - **Blocks:** [sase-1xe.4](sase-1xe.4.md) ◐ · ⧖ 2026-12-12
 
 ## Agents
