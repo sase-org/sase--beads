@@ -13,7 +13,7 @@ monitor_recovery: reconcile terminal-but-unsettled monitors and PID-less running
 
 ## Dependencies
 
-- **Depends on:** [sase-1xe.5](sase-1xe.5.md) ◐ · ⧖ 2026-12-12
+- **Depends on:** [sase-1xe.5](sase-1xe.5.md) ✓ · ⧖ 2026-12-12
 - **Blocks:** [sase-1xe.7](sase-1xe.7.md) ◐ · ⧖ 2026-12-12
 
 ## Agents

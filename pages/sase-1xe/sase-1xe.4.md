@@ -20,7 +20,7 @@ provenance_id: add one core rule for a bounded, deterministic finalizer provenan
 ## Dependencies
 
 - **Depends on:** [sase-1xe.3](sase-1xe.3.md) ✓ · ⧖ 2026-12-12
-- **Blocks:** [sase-1xe.5](sase-1xe.5.md) ◐ · ⧖ 2026-12-12
+- **Blocks:** [sase-1xe.5](sase-1xe.5.md) ✓ · ⧖ 2026-12-12
 
 ## Agents
 
@@ -34,3 +34,15 @@ provenance_id: add one core rule for a bounded, deterministic finalizer provenan
 |---|---|---|---|---|
 | sase-core | [`sase-core@3172167`](https://github.com/sase-org/sase-core/commit/317216717c6429cd0f66783b4a64e5a9f8c481f5) | feat(finalizer): add a bounded provenance id for config layers | [sase-1xe.4](sase-1xe.4.md) | 2026-12-12 16:13:53 EST |
 | sase | [`cfd151b`](https://github.com/sase-org/sase/commit/cfd151bd45887eb14de0c878e8c0168d269fd3de) | fix(finalizers): let long config paths through finalizer planning | [sase-1xe.4](sase-1xe.4.md) | 2026-12-12 16:15:01 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1xe.4][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xe.4/README.md
+
+<!-- sase:referenced-by:end -->
