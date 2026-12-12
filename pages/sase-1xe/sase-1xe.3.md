@@ -34,10 +34,11 @@ wait_settlement: make logical same-plan waits on proc and agent units resolve at
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1xe.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xe.3/README.md) | [sase-1xe.3](sase-1xe.3.md) | 1 |
+| [bbugyi200.athena.sase-1xe.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xe.3/README.md) | [sase-1xe.3](sase-1xe.3.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@10fc781`](https://github.com/sase-org/sase-core/commit/10fc781f86d57199f018c2bd3f2124ccc6e1a0c7) | feat(agent-launch): let callers require settled same-plan waits | [sase-1xe.3](sase-1xe.3.md) | 2026-12-12 15:01:56 EST |
+| sase | [`40490f4`](https://github.com/sase-org/sase/commit/40490f4b33abb1177d7e1a7ea5071d988c7962a0) | fix(agent): resolve same-plan waits when the producer settles | [sase-1xe.3](sase-1xe.3.md) | 2026-12-12 15:03:06 EST |
