@@ -21,7 +21,7 @@ rung-policy-core: generalize the hijack rung lookup into a shared sase-core capa
 
 ## Dependencies
 
-- **Blocks:** [sase-1x4.2](sase-1x4.2.md) ◐ · ⧖ 2026-12-11
+- **Blocks:** [sase-1x4.2](sase-1x4.2.md) ✓ · ⧖ 2026-12-11
 - **Blocks:** [sase-1x4.3](sase-1x4.3.md) ◐ · ⧖ 2026-12-11
 
 ## Agents
@@ -35,3 +35,15 @@ rung-policy-core: generalize the hijack rung lookup into a shared sase-core capa
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@605d28a`](https://github.com/sase-org/sase-core/commit/605d28a9e582991170a150e10737fc9f51ff7d3e) | feat(capability-rung): shared rung policy with typed floor decisions (fixes sase-1x3) | [sase-1x4.1](sase-1x4.1.md) | 2026-12-11 21:21:28 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1x4.1][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.1/README.md
+
+<!-- sase:referenced-by:end -->
