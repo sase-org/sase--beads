@@ -39,3 +39,15 @@ capture_privacy: gate pooled prompt captures on source provenance and the verifi
 |---|---|---|---|---|
 | sase-core | [`sase-core@eb22ee7`](https://github.com/sase-org/sase-core/commit/eb22ee7b9692816ac9bb0a7b0b7718606502a649) | feat(note-attachment): decide whether prompt captures may be published | [sase-1xe.1](sase-1xe.1.md) | 2026-12-12 12:20:56 EST |
 | sase | [`4420f8a`](https://github.com/sase-org/sase/commit/4420f8a9ff298fc9cb480d777de34367174d02bc) | fix(agents-sync): keep private prompt captures out of public sidecars | [sase-1xe.1](sase-1xe.1.md) | 2026-12-12 12:22:21 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1xe.2][1] | Match the note format the earlier phase used | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xe.2/README.md
+
+<!-- sase:referenced-by:end -->

@@ -26,7 +26,7 @@ rust_swap: make rust-dev-install build to staging and rename sase_core_rs into p
 ## Dependencies
 
 - **Depends on:** [sase-1xe.1](sase-1xe.1.md) ✓ · ⧖ 2026-12-12
-- **Blocks:** [sase-1xe.3](sase-1xe.3.md) ◐ · ⧖ 2026-12-12
+- **Blocks:** [sase-1xe.3](sase-1xe.3.md) ✓ · ⧖ 2026-12-12
 
 ## Agents
 
@@ -39,3 +39,15 @@ rust_swap: make rust-dev-install build to staging and rename sase_core_rs into p
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`46a9b8e`](https://github.com/sase-org/sase/commit/46a9b8ebdd79e8d9a042fe6c9aa43f3ba9cd9c30) | fix(rust-install): swap the rebuilt extension in atomically | [sase-1xe.2](sase-1xe.2.md) | 2026-12-12 13:34:30 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1xe.2][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xe.2/README.md
+
+<!-- sase:referenced-by:end -->

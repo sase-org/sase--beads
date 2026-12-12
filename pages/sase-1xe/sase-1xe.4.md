@@ -13,7 +13,7 @@ provenance_id: add one core rule for a bounded, deterministic finalizer provenan
 
 ## Dependencies
 
-- **Depends on:** [sase-1xe.3](sase-1xe.3.md) ◐ · ⧖ 2026-12-12
+- **Depends on:** [sase-1xe.3](sase-1xe.3.md) ✓ · ⧖ 2026-12-12
 - **Blocks:** [sase-1xe.5](sase-1xe.5.md) ◐ · ⧖ 2026-12-12
 
 ## Agents

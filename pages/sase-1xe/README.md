@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/ready_bug_beads_sequential_fix.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/ready_bug_beads_sequential_fix.md
 
@@ -31,7 +31,7 @@ The ten ranked ready bug beads (sase-1wz, sase-11k, sase-1x5, sase-1t4, sase-1ud
 |---|---|---|---|---|---:|---:|
 | [sase-1xe.1](sase-1xe.1.md) | Private prompt captures never reach a public sidecar (sase-1wz) | ✓ closed | large | 2026-12-12 | 1 | 2 |
 | [sase-1xe.2](sase-1xe.2.md) | Rust dev install replaces the extension atomically (sase-1ud) | ✓ closed | medium | 2026-12-12 | 1 | 1 |
-| [sase-1xe.3](sase-1xe.3.md) | Same-plan waits resolve when the producer settles (sase-11k) | ◐ in_progress | medium | 2026-12-12 | 1 | 0 |
+| [sase-1xe.3](sase-1xe.3.md) | Same-plan waits resolve when the producer settles (sase-11k) | ✓ closed | medium | 2026-12-12 | 1 | 1 |
 | [sase-1xe.4](sase-1xe.4.md) | Long config paths no longer fail finalizer planning (sase-1t4) | ◐ in_progress | small | 2026-12-12 | 1 | 0 |
 | [sase-1xe.5](sase-1xe.5.md) | Helper guard sees through wrapper commands (sase-1x5) | ◐ in_progress | medium | 2026-12-12 | 1 | 0 |
 | [sase-1xe.6](sase-1xe.6.md) | Dead monitors always settle exactly once (sase-1ub, sase-1so) | ◐ in_progress | large | 2026-12-12 | 1 | 0 |
@@ -46,7 +46,7 @@ flowchart TD
     n0["sase-1xe: Ten verified bug beads, fixed one phase at a time [in_progress]"]
     n1["sase-1xe.1: Private prompt captures never reach a public sidecar (sase-1wz) [closed]"]
     n2["sase-1xe.2: Rust dev install replaces the extension atomically (sase-1ud) [closed]"]
-    n3["sase-1xe.3: Same-plan waits resolve when the producer settles (sase-11k) [in_progress]"]
+    n3["sase-1xe.3: Same-plan waits resolve when the producer settles (sase-11k) [closed]"]
     n4["sase-1xe.4: Long config paths no longer fail finalizer planning (sase-1t4) [in_progress]"]
     n5["sase-1xe.5: Helper guard sees through wrapper commands (sase-1x5) [in_progress]"]
     n6["sase-1xe.6: Dead monitors always settle exactly once (sase-1ub, sase-1so) [in_progress]"]
@@ -78,7 +78,7 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.sase-1xe.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1xe.1.md) | [sase-1xe.1](sase-1xe.1.md) | 2 |
 | [bbugyi200.athena.sase-1xe.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xe.2/README.md) | [sase-1xe.2](sase-1xe.2.md) | 1 |
-| [bbugyi200.athena.sase-1xe.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xe.3/README.md) | [sase-1xe.3](sase-1xe.3.md) | 0 |
+| [bbugyi200.athena.sase-1xe.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xe.3/README.md) | [sase-1xe.3](sase-1xe.3.md) | 1 |
 | [bbugyi200.athena.sase-1xe.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xe.4/README.md) | [sase-1xe.4](sase-1xe.4.md) | 0 |
 | [bbugyi200.athena.sase-1xe.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xe.5/README.md) | [sase-1xe.5](sase-1xe.5.md) | 0 |
 | [bbugyi200.athena.sase-1xe.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xe.6/README.md) | [sase-1xe.6](sase-1xe.6.md) | 0 |
@@ -94,6 +94,7 @@ flowchart TD
 | sase-core | [`sase-core@eb22ee7`](https://github.com/sase-org/sase-core/commit/eb22ee7b9692816ac9bb0a7b0b7718606502a649) | feat(note-attachment): decide whether prompt captures may be published | [sase-1xe.1](sase-1xe.1.md) | 2026-12-12 12:20:56 EST |
 | sase | [`4420f8a`](https://github.com/sase-org/sase/commit/4420f8a9ff298fc9cb480d777de34367174d02bc) | fix(agents-sync): keep private prompt captures out of public sidecars | [sase-1xe.1](sase-1xe.1.md) | 2026-12-12 12:22:21 EST |
 | sase | [`46a9b8e`](https://github.com/sase-org/sase/commit/46a9b8ebdd79e8d9a042fe6c9aa43f3ba9cd9c30) | fix(rust-install): swap the rebuilt extension in atomically | [sase-1xe.2](sase-1xe.2.md) | 2026-12-12 13:34:30 EST |
+| sase-core | [`sase-core@10fc781`](https://github.com/sase-org/sase-core/commit/10fc781f86d57199f018c2bd3f2124ccc6e1a0c7) | feat(agent-launch): let callers require settled same-plan waits | [sase-1xe.3](sase-1xe.3.md) | 2026-12-12 15:01:56 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -102,7 +103,9 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:1m7--code][1] | Check whether this epic owns sase-1xb before closing it | 1 |
+| read-by | [agent:toobig-b9.test_axe_chop_escalation.0--1][2] | Check whether this active epic touches tool-run admission timing | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.1m7.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.toobig-b9.test_axe_chop_escalation.0.md
 
 <!-- sase:referenced-by:end -->
