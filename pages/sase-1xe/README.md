@@ -34,7 +34,7 @@ The ten ranked ready bug beads (sase-1wz, sase-11k, sase-1x5, sase-1t4, sase-1ud
 | [sase-1xe.3](sase-1xe.3.md) | Same-plan waits resolve when the producer settles (sase-11k) | ✓ closed | medium | 2026-12-12 | 1 | 2 |
 | [sase-1xe.4](sase-1xe.4.md) | Long config paths no longer fail finalizer planning (sase-1t4) | ✓ closed | small | 2026-12-12 | 1 | 2 |
 | [sase-1xe.5](sase-1xe.5.md) | Helper guard sees through wrapper commands (sase-1x5) | ✓ closed | medium | 2026-12-12 | 1 | 1 |
-| [sase-1xe.6](sase-1xe.6.md) | Dead monitors always settle exactly once (sase-1ub, sase-1so) | ◐ in_progress | large | 2026-12-12 | 1 | 0 |
+| [sase-1xe.6](sase-1xe.6.md) | Dead monitors always settle exactly once (sase-1ub, sase-1so) | ✓ closed | large | 2026-12-12 | 1 | 1 |
 | [sase-1xe.7](sase-1xe.7.md) | Attachment stores resolve from managed workspaces (sase-1j7) | ◐ in_progress | medium | 2026-12-12 | 1 | 0 |
 | [sase-1xe.8](sase-1xe.8.md) | Sudo runs settle when output looks like a credential (sase-1nl) | ◐ in_progress | medium | 2026-12-12 | 1 | 0 |
 | [sase-1xe.9](sase-1xe.9.md) | A failed draft stash cancels the TUI restart (sase-1cg) | ◐ in_progress | small | 2026-12-12 | 1 | 0 |
@@ -49,7 +49,7 @@ flowchart TD
     n3["sase-1xe.3: Same-plan waits resolve when the producer settles (sase-11k) [closed]"]
     n4["sase-1xe.4: Long config paths no longer fail finalizer planning (sase-1t4) [closed]"]
     n5["sase-1xe.5: Helper guard sees through wrapper commands (sase-1x5) [closed]"]
-    n6["sase-1xe.6: Dead monitors always settle exactly once (sase-1ub, sase-1so) [in_progress]"]
+    n6["sase-1xe.6: Dead monitors always settle exactly once (sase-1ub, sase-1so) [closed]"]
     n7["sase-1xe.7: Attachment stores resolve from managed workspaces (sase-1j7) [in_progress]"]
     n8["sase-1xe.8: Sudo runs settle when output looks like a credential (sase-1nl) [in_progress]"]
     n9["sase-1xe.9: A failed draft stash cancels the TUI restart (sase-1cg) [in_progress]"]
@@ -81,7 +81,7 @@ flowchart TD
 | [bbugyi200.athena.sase-1xe.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xe.3/README.md) | [sase-1xe.3](sase-1xe.3.md) | 2 |
 | [bbugyi200.athena.sase-1xe.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xe.4/README.md) | [sase-1xe.4](sase-1xe.4.md) | 2 |
 | [bbugyi200.athena.sase-1xe.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xe.5/README.md) | [sase-1xe.5](sase-1xe.5.md) | 1 |
-| [bbugyi200.athena.sase-1xe.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xe.6/README.md) | [sase-1xe.6](sase-1xe.6.md) | 0 |
+| [bbugyi200.athena.sase-1xe.6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1xe.6.md) | [sase-1xe.6](sase-1xe.6.md) | 1 |
 | [bbugyi200.athena.sase-1xe.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xe.7/README.md) | [sase-1xe.7](sase-1xe.7.md) | 0 |
 | [bbugyi200.athena.sase-1xe.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xe.8/README.md) | [sase-1xe.8](sase-1xe.8.md) | 0 |
 | [bbugyi200.athena.sase-1xe.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xe.9/README.md) | [sase-1xe.9](sase-1xe.9.md) | 0 |
@@ -99,6 +99,7 @@ flowchart TD
 | sase-core | [`sase-core@3172167`](https://github.com/sase-org/sase-core/commit/317216717c6429cd0f66783b4a64e5a9f8c481f5) | feat(finalizer): add a bounded provenance id for config layers | [sase-1xe.4](sase-1xe.4.md) | 2026-12-12 16:13:53 EST |
 | sase | [`cfd151b`](https://github.com/sase-org/sase/commit/cfd151bd45887eb14de0c878e8c0168d269fd3de) | fix(finalizers): let long config paths through finalizer planning | [sase-1xe.4](sase-1xe.4.md) | 2026-12-12 16:15:01 EST |
 | sase | [`e12a3b1`](https://github.com/sase-org/sase/commit/e12a3b14ea50b527057a8eae2969fed9ea7728eb) | fix(claude): see through wrappers in the helper guard | [sase-1xe.5](sase-1xe.5.md) | 2026-12-12 17:02:43 EST |
+| sase | [`f712a4c`](https://github.com/sase-org/sase/commit/f712a4c77533de8482ce9d25de68fe3632971df4) | fix(monitor): settle dead monitors exactly once | [sase-1xe.6](sase-1xe.6.md) | 2026-12-12 18:31:26 EST |
 
 <!-- sase:referenced-by:start -->
 

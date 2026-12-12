@@ -22,7 +22,7 @@ helper_guard: deny root-only sase commands behind known wrappers and nested shel
 ## Dependencies
 
 - **Depends on:** [sase-1xe.4](sase-1xe.4.md) ✓ · ⧖ 2026-12-12
-- **Blocks:** [sase-1xe.6](sase-1xe.6.md) ◐ · ⧖ 2026-12-12
+- **Blocks:** [sase-1xe.6](sase-1xe.6.md) ✓ · ⧖ 2026-12-12
 
 ## Agents
 
@@ -35,3 +35,15 @@ helper_guard: deny root-only sase commands behind known wrappers and nested shel
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`e12a3b1`](https://github.com/sase-org/sase/commit/e12a3b14ea50b527057a8eae2969fed9ea7728eb) | fix(claude): see through wrappers in the helper guard | [sase-1xe.5](sase-1xe.5.md) | 2026-12-12 17:02:43 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1xe.5][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xe.5/README.md
+
+<!-- sase:referenced-by:end -->

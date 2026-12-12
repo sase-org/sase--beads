@@ -13,7 +13,7 @@ attachment_key: resolve the canonical project key before looking up attachment s
 
 ## Dependencies
 
-- **Depends on:** [sase-1xe.6](sase-1xe.6.md) ◐ · ⧖ 2026-12-12
+- **Depends on:** [sase-1xe.6](sase-1xe.6.md) ✓ · ⧖ 2026-12-12
 - **Blocks:** [sase-1xe.8](sase-1xe.8.md) ◐ · ⧖ 2026-12-12
 
 ## Agents
