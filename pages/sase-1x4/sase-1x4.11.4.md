@@ -26,10 +26,23 @@ strand-recovery-fixes: give strand successors a discoverable identity, reuse the
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1x4.11.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.11.4/README.md) | [sase-1x4.11.4](sase-1x4.11.4.md) | 1 |
+| [bbugyi200.athena.sase-1x4.11.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.11.4/README.md) | [sase-1x4.11.4](sase-1x4.11.4.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@320e117`](https://github.com/sase-org/sase-core/commit/320e1171f7c30fb6134324d3abb1a5b98ad5fe60) | feat(escalation-incident): preserve application payload fields | [sase-1x4.11.4](sase-1x4.11.4.md) | 2026-12-12 06:14:31 EST |
+| sase | [`bb33511`](https://github.com/sase-org/sase/commit/bb335110818623fc6f92cbaa5462c29d77c711b6) | feat(escalation): harden strand recovery identity and reconciliation | [sase-1x4.11.4](sase-1x4.11.4.md) | 2026-12-12 06:44:05 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1x4.11.4][1] | Need the phase scope, prior notes, and design file before completing this reserved phase | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.11.4/README.md
+
+<!-- sase:referenced-by:end -->
