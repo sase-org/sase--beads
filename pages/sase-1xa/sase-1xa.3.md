@@ -34,3 +34,15 @@ cli: make `sase footprint show <area>` render the area summary in rich and markd
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`eacf94d`](https://github.com/sase-org/sase/commit/eacf94d417a5937b89de9c39b9ce20f7c84307ce) | fix(footprint): render real area cards and hint invented bead verbs | [sase-1xa.3](sase-1xa.3.md) | 2026-12-12 10:48:06 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1xa.3][1] | Need the phase scope and design file | 3 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xa.3/README.md
+
+<!-- sase:referenced-by:end -->

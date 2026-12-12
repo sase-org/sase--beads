@@ -29,3 +29,17 @@ FOR PHASE evidence: move sase-core-revision.txt past this commit before relying 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-1xa.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xa.1/README.md) | [sase-1xa.1](sase-1xa.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1xa.1][1] | Confirm the phase closed | 2 |
+| read-by | [agent:sase-1xa.3][2] | Verify the suggested descendants command runs | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xa.1/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xa.3/README.md
+
+<!-- sase:referenced-by:end -->
