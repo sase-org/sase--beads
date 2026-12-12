@@ -26,10 +26,16 @@ outcome-recording: resolve only through lineage, forward only after a human-faci
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1x4.11.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.11.2/README.md) | [sase-1x4.11.2](sase-1x4.11.2.md) | 1 |
+| [bbugyi200.athena.sase-1x4.11.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.11.2/README.md) | [sase-1x4.11.2](sase-1x4.11.2.md) | 0 |
 
-## Commits
+<!-- sase:referenced-by:start -->
 
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| sase | [`c0c931a`](https://github.com/sase-org/sase/commit/c0c931ae3f21414992f1fb8e5ee7356c6e35cf67) | fix(escalation): persist truthful incident outcomes | [sase-1x4.11.2](sase-1x4.11.2.md) | 2026-12-12 05:42:26 EST |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1x4.11.2][1] | Review phase notes and recorded work before closing after the check's flaky-test result | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.11.2/README.md
+
+<!-- sase:referenced-by:end -->

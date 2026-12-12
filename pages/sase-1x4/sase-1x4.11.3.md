@@ -20,7 +20,7 @@ incident-reconciliation: the escalation chop settles never-adopted reserved inci
 ## Dependencies
 
 - **Depends on:** [sase-1x4.11.1](sase-1x4.11.1.md) ✓ · ⧖ 2026-12-12
-- **Blocks:** [sase-1x4.11.4](sase-1x4.11.4.md) ◐ · ⧖ 2026-12-12
+- **Blocks:** [sase-1x4.11.4](sase-1x4.11.4.md) ✓ · ⧖ 2026-12-12
 
 ## Agents
 

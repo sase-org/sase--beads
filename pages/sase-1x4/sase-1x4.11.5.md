@@ -14,7 +14,7 @@ surfaces-and-records: show the escalation chip on the compact load path, read th
 ## Dependencies
 
 - **Depends on:** [sase-1x4.11.2](sase-1x4.11.2.md) ✓ · ⧖ 2026-12-12
-- **Depends on:** [sase-1x4.11.4](sase-1x4.11.4.md) ◐ · ⧖ 2026-12-12
+- **Depends on:** [sase-1x4.11.4](sase-1x4.11.4.md) ✓ · ⧖ 2026-12-12
 
 ## Agents
 
