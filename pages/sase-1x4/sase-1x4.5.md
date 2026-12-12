@@ -22,7 +22,7 @@ plan-escalation: convert below-floor tale and epic proposals before %auto, archi
 - **Blocks:** [sase-1x4.10](sase-1x4.10.md) ◐ · ⧖ 2026-12-11
 - **Depends on:** [sase-1x4.4](sase-1x4.4.md) ✓ · ⧖ 2026-12-11
 - **Blocks:** [sase-1x4.7](sase-1x4.7.md) ✓ · ⧖ 2026-12-11
-- **Blocks:** [sase-1x4.9](sase-1x4.9.md) ◐ · ⧖ 2026-12-11
+- **Blocks:** [sase-1x4.9](sase-1x4.9.md) ✓ · ⧖ 2026-12-11
 
 ## Agents
 

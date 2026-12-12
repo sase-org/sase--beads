@@ -2,14 +2,18 @@
 
 [Bead Pages](../README.md) / [sase-1x4](README.md) / sase-1x4.9
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.6f.plan](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.research.6f.plan.md) · **Assignee:** `sase-1x4.9` · **Size:** medium
-**Created:** 2026-12-11 20:38:06 EST
+**Created:** 2026-12-11 20:38:06 EST · **Closed:** 2026-12-12 02:10:37 EST
 **Plan:** [202612/escalation\_floors.md](https://github.com/sase-org/sase--plans/blob/main/202612/escalation_floors.md)
 
 ## Description
 
 escalate-cli-skill: add the voluntary sase agent escalate command and the /sase_escalate skill source, cross-link related skills, amend /sase_handoff's restriction, and extend the helper guard.
+
+## Notes
+
+[2026-12-12T07:10:37Z · sase-1x4.9] Voluntary escalation landed: sase agent escalate CLI (-r required, -q/-p payloads, --json; refuses at top rung, stages one pipe via shared conversion), stage_voluntary_handoff in new escalation_voluntary.py (voluntary floor = ladder top, pinned bypass), sase_escalate skill + cross-links + handoff carve-out, helper guard deny lists, fingerprints synced. Verified: just lint exit 0; 22 new tests + 106 parser/guard/marker + 56 neighboring escalation tests pass; tool-run check lane 64667 passed with 1 failure in kind coverage for the new questions slot, fixed via completion hint + spec re-sync (kind coverage now 7/7).
 
 ## Dependencies
 

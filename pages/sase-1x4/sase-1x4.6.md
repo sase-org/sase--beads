@@ -21,7 +21,7 @@ escalation-chop: add a builtin chop that reconciles crashed incidents and, when 
 
 - **Blocks:** [sase-1x4.10](sase-1x4.10.md) ◐ · ⧖ 2026-12-11
 - **Depends on:** [sase-1x4.4](sase-1x4.4.md) ✓ · ⧖ 2026-12-11
-- **Blocks:** [sase-1x4.8](sase-1x4.8.md) ◐ · ⧖ 2026-12-11
+- **Blocks:** [sase-1x4.8](sase-1x4.8.md) ✓ · ⧖ 2026-12-11
 
 ## Agents
 
@@ -34,3 +34,15 @@ escalation-chop: add a builtin chop that reconciles crashed incidents and, when 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`40c461f`](https://github.com/sase-org/sase/commit/40c461f40d3f87285666b407029f953c1d1bb538) | feat(escalation): add bounded stranded recovery chop | [sase-1x4.6](sase-1x4.6.md) | 2026-12-12 02:11:36 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1x4.6][1] | Confirm phase scope, decisions, design reference, and notes before finalizing | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.6/README.md
+
+<!-- sase:referenced-by:end -->

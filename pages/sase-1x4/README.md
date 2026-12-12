@@ -37,8 +37,8 @@ A below-floor agent never reaches Bryan first. A question, plan proposal, or jud
 | [sase-1x4.5](sase-1x4.5.md) | Stage-time escalation for sase plan propose | ✓ closed | medium | 2026-12-11 | 1 | 1 |
 | [sase-1x4.6](sase-1x4.6.md) | Escalation chop for incident reconciliation and stranded recovery | ✓ closed | medium | 2026-12-11 | 1 | 1 |
 | [sase-1x4.7](sase-1x4.7.md) | Agents tab escalation chip and withheld-boundary routes | ✓ closed | medium | 2026-12-11 | 1 | 1 |
-| [sase-1x4.8](sase-1x4.8.md) | Manual Escalate action in the stranded-resolve modal | ◐ in_progress | small | 2026-12-11 | 1 | 0 |
-| [sase-1x4.9](sase-1x4.9.md) | sase agent escalate CLI and /sase\_escalate skill | ◐ in_progress | medium | 2026-12-11 | 1 | 0 |
+| [sase-1x4.8](sase-1x4.8.md) | Manual Escalate action in the stranded-resolve modal | ✓ closed | small | 2026-12-11 | 1 | 1 |
+| [sase-1x4.9](sase-1x4.9.md) | sase agent escalate CLI and /sase\_escalate skill | ✓ closed | medium | 2026-12-11 | 1 | 0 |
 
 ## Lineage
 
@@ -53,8 +53,8 @@ flowchart TD
     n6["sase-1x4.5: Stage-time escalation for sase plan propose [closed]"]
     n7["sase-1x4.6: Escalation chop for incident reconciliation and stranded recovery [closed]"]
     n8["sase-1x4.7: Agents tab escalation chip and withheld-boundary routes [closed]"]
-    n9["sase-1x4.8: Manual Escalate action in the stranded-resolve modal [in_progress]"]
-    n10["sase-1x4.9: sase agent escalate CLI and /sase_escalate skill [in_progress]"]
+    n9["sase-1x4.8: Manual Escalate action in the stranded-resolve modal [closed]"]
+    n10["sase-1x4.9: sase agent escalate CLI and /sase_escalate skill [closed]"]
     n0 --> n1
     n0 --> n2
     n0 --> n3
@@ -90,7 +90,7 @@ flowchart TD
 | [bbugyi200.athena.sase-1x4.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.5/README.md) | [sase-1x4.5](sase-1x4.5.md) | 1 |
 | [bbugyi200.athena.sase-1x4.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.6/README.md) | [sase-1x4.6](sase-1x4.6.md) | 1 |
 | [bbugyi200.athena.sase-1x4.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.7/README.md) | [sase-1x4.7](sase-1x4.7.md) | 1 |
-| [bbugyi200.athena.sase-1x4.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.8/README.md) | [sase-1x4.8](sase-1x4.8.md) | 0 |
+| [bbugyi200.athena.sase-1x4.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.8/README.md) | [sase-1x4.8](sase-1x4.8.md) | 1 |
 | [bbugyi200.athena.sase-1x4.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.9/README.md) | [sase-1x4.9](sase-1x4.9.md) | 0 |
 | [bbugyi200.athena.sase-1x4.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.land/README.md) | [sase-1x4](README.md) | 0 |
 
@@ -105,6 +105,7 @@ flowchart TD
 | sase | [`72f29d1`](https://github.com/sase-org/sase/commit/72f29d12bd16eb35b87c759a0f82aa9cf3f9c849) | feat(plan): stage-time plan escalation to pipe successor below floor | [sase-1x4.5](sase-1x4.5.md) | 2026-12-12 00:53:25 EST |
 | sase | [`0bb2abe`](https://github.com/sase-org/sase/commit/0bb2abeb3903f29a20828f363a8ccd99d8d44d8a) | feat(tui): surface escalation chip and withheld-boundary routes | [sase-1x4.7](sase-1x4.7.md) | 2026-12-12 01:40:03 EST |
 | sase | [`40c461f`](https://github.com/sase-org/sase/commit/40c461f40d3f87285666b407029f953c1d1bb538) | feat(escalation): add bounded stranded recovery chop | [sase-1x4.6](sase-1x4.6.md) | 2026-12-12 02:11:36 EST |
+| sase | [`7856fcc`](https://github.com/sase-org/sase/commit/7856fcc6b37c3ec06f67c5346d96294b9e1feaff) | feat(tui): add Escalate to the stranded-resolve modal | [sase-1x4.8](sase-1x4.8.md) | 2026-12-12 02:39:19 EST |
 
 <!-- sase:referenced-by:start -->
 
