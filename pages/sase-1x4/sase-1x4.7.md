@@ -30,3 +30,15 @@ agents-tab-surfaces: show escalated successors and their withheld questions or p
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`0bb2abe`](https://github.com/sase-org/sase/commit/0bb2abeb3903f29a20828f363a8ccd99d8d44d8a) | feat(tui): surface escalation chip and withheld-boundary routes | [sase-1x4.7](sase-1x4.7.md) | 2026-12-12 01:40:03 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1x4.7][1] | Need the phase scope, design file, notes, and DECISIONS | 4 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.7/README.md
+
+<!-- sase:referenced-by:end -->

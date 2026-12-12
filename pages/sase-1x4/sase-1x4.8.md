@@ -13,7 +13,7 @@ stranded-modal-escalate: add an Escalate choice for any stranded cause, backlog 
 
 ## Dependencies
 
-- **Depends on:** [sase-1x4.6](sase-1x4.6.md) ◐ · ⧖ 2026-12-11
+- **Depends on:** [sase-1x4.6](sase-1x4.6.md) ✓ · ⧖ 2026-12-11
 
 ## Agents
 
