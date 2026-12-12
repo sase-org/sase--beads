@@ -31,3 +31,15 @@ floor-facts-config: add the Python facade, the permanent escalation config secti
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`3d128d1`](https://github.com/sase-org/sase/commit/3d128d1af4f661bcaab7fb41bf960864d1d12299) | feat(escalation): add Python floor facts and config | [sase-1x4.3](sase-1x4.3.md) | 2026-12-11 23:15:09 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1x4.3][1] | Need the epic phase roster and notes to assign the staged public helpers to their intended consumer phase | 3 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.3/README.md
+
+<!-- sase:referenced-by:end -->

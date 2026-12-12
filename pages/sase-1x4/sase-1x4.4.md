@@ -22,4 +22,10 @@ question-escalation: convert below-floor questions into a pipe-kind escalation h
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1x4.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.4/README.md) | [sase-1x4.4](sase-1x4.4.md) | 0 |
+| [bbugyi200.athena.sase-1x4.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.4/README.md) | [sase-1x4.4](sase-1x4.4.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`adbab2f`](https://github.com/sase-org/sase/commit/adbab2f65f090394a5281b0572f86e32cf792fd8) | feat(escalation): convert below-floor questions into pipe handoffs | [sase-1x4.4](sase-1x4.4.md) | 2026-12-12 00:05:07 EST |
