@@ -1,0 +1,22 @@
+# Bead: sase-1xe.9 — A failed draft stash cancels the TUI restart (sase-1cg)
+
+[Bead Pages](../README.md) / [sase-1xe](README.md) / sase-1xe.9
+
+**Status:** ◐ in_progress · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.6j.plan](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.research.6j.plan.md) · **Assignee:** `sase-1xe.9` · **Size:** small
+**Created:** 2026-12-12 10:09:03 EST
+**Plan:** [202612/ready\_bug\_beads\_sequential\_fix.md](https://github.com/sase-org/sase--plans/blob/main/202612/ready_bug_beads_sequential_fix.md)
+
+## Description
+
+restart_draft: stash the open prompt before any restart side effect and cancel the restart with the existing error toast when the stash write fails (sase-1cg).
+
+## Dependencies
+
+- **Depends on:** [sase-1xe.8](sase-1xe.8.md) ◐ · ⧖ 2026-12-12
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1xe.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xe.9/README.md) | [sase-1xe.9](sase-1xe.9.md) | 0 |
