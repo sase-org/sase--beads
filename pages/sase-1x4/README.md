@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-1x4
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.6f.plan](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.research.6f.plan.md) · **Assignee:** `sase-1x4.land`
-**Created:** 2026-12-11 20:38:04 EST
+**Created:** 2026-12-11 20:38:04 EST · **Closed:** 2026-12-12 10:08:34 EST
 **Plan:** [202612/escalation\_floors.md](https://github.com/sase-org/sase--plans/blob/main/202612/escalation_floors.md)
 
 <!-- sase:links:start -->
@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/escalation_floors.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/escalation_floors.md
 
@@ -30,6 +30,12 @@ A below-floor agent never reaches Bryan first. A question, plan proposal, or jud
 [2026-12-12T08:46:37Z · sase-1x4.land] LAND FOLLOW-UP TRIAGE (sase-1x4.land): (1) sase-1x4.1 #1 (land sase-core, move pin, close sase-1x3): core 605d28a9+fae916ff are on sase-core origin/master and sase pins fae916ff (3d128d1af4); the lander verified the hijack fix (Python adapter passes top_models; opus@max/Fable now Switch) and closed sase-1x3. (2) sase-1x4.1 #2 and sase-1x4.5 #1 (write decisions:escalation-floors): done in 36ef1ab160; its missing metadata status/decided block is folded into the remaining-work plan. (3) sase-1x4.6 #1 (countdown GC flake): existing exact-node bead sase-1vx; triage note added, no +1 (no independent reproduction). (4) sase-1x4.10 #1 (ACE warmup GC test): existing exact-node bead sase-1v2; lander's isolated rerun at 36ef1ab160 passed, triage note added, no +1. (5) Lander review finding not caused by the epic: the Claude helper guard misses root-only sase commands behind wrapper prefixes (timeout/env/nice/bash -c), reproduced, filed as new bug sase-1x5 (medium, ready). Integration: no non-epic commits landed on sase or sase-core since the epic started (plan base 2cd570c338..HEAD is all epic commits), so drift is only between the epic's own phases.
 
 [2026-12-12T08:50:40Z · sase-1x4.land] LAND VERIFICATION (sase-1x4.land): all 10 phases are closed and their commits are on master (sase 3d128d1af4..36ef1ab160; sase-core 605d28a9, fae916ff pinned). Reviewer decisions honored: epic_plan floor @large, floor_alias_fallback, pinned exemption on, decisions:escalation-floors written, no glossary strand. No epic-symbol entries. But code review against the plan found epic-caused defects, so the epic is NOT closed yet: (a) the chop republishes failed/stopped question and plan boundaries only as inbox notifications (no answerable gate), and the fallback and Ask now never mark publication, so boundaries are duplicated; (b) reserved question/plan incidents are never reconciled (TUI Stop on a reserved incident and user kills lose the boundary), lost successors (dead, no done.json) are never reconciled, and crashes further down a successor chain are never seen; (c) strand successors are launched with SASE_AGENT_PLANNED_NAME, which the spawn env scrub removes, so every chop and manual-Escalate strand escalation is marked 'successor disappeared' ~120 s after launch; (d) outcome recording: a non-lineage session member can resolve an incident, plan forwards are recorded before %auto and before the handoff write, reserved replays reset pipe_depth, detached delivery skips lineage, the asker digest does not match the applied decision, voluntary -p fallback is routed to the questions path; (e) surfaces: the chip is missing on the compact load path, the ledger is read under a lock on every Agents load, voluntary incidents have no TUI routes, --esc is missing from the sase-core and TUI suffix sets, and the helper template omits sase_escalate. The remaining work was proposed as a child epic (parent_bead sase-1x4) from plan sase_plan_escalation_floors_landing_fixes.md; this epic's close, symvision, and plan status update wait for that child to land.
+
+[2026-12-12T15:08:34Z · sase-1x4.11.land] Rechecked before closing. Every child is closed, including child epic sase-1x4.11.
+LANDING DEFECTS (note 2): (a) the adoption fallback, Ask now, and the chop all publish through publish_withheld_boundary, which creates one answerable gate per incident and finds it again after a crash; (b) reserved incidents are settled by _escalation_chop_reserved, lost and chained successors by the chain-head facts in _escalation_chop_successor, and TUI Stop cancels a reserved incident; (c) strand successors use the deterministic %id(escalation-<incident>) and now launch in the bead's project; (d) only lineage-bearing agents resolve an incident, forwards follow the durable handoff and skip %auto, replays keep pipe_depth, detached delivery writes lineage, the asker digest is the applied one, and voluntary fallbacks route by payload; (e) the chip reads lineage from the compact scan wire, the Agents loader reads the ledger lock-free, voluntary incidents have TUI routes, --esc is in both suffix sets, and the helper template lists sase_escalate.
+PLAN RECHECK: floors, ladder, top_models, pinned exemption and the disabled-by-default strand chop match the reviewer decisions; the chop is registered; wait_checks holds stranded alerts for live incidents; the CLI, skill, helper guard, modal action, outcomes report and decisions:escalation-floors are in place.
+COMMITS AFTER be551d1898: 03c1357964, 300eabf72e and 7ea3c61c27 only split modules; this work was ported onto them and sase tool run check passes there (run 26408998daa96c3026ee184f0aa1350b). No epic-symbol entries.
+REMAINING, tracked separately: sase-1x6 (decision metadata), sase-1x5 (helper guard wrappers), and the failed-gate-creation bug noted on sase-1x4.11.
 
 ## Phases
 
@@ -50,10 +56,10 @@ A below-floor agent never reaches Bryan first. A question, plan proposal, or jud
 
 ```mermaid
 flowchart TD
-    n0["sase-1x4: Escalation floors for questions, plan proposals, and stranded work [in_progress]"]
+    n0["sase-1x4: Escalation floors for questions, plan proposals, and stranded work [closed]"]
     n1["sase-1x4.1: Shared capability-rung policy in sase-core (fixes sase-1x3) [closed]"]
     n2["sase-1x4.10: Escalation outcomes report [closed]"]
-    n3["sase-1x4.11: Finish escalation floors - exactly-once boundaries, truthful outcomes, and working strand recovery [in_progress]"]
+    n3["sase-1x4.11: Finish escalation floors - exactly-once boundaries, truthful outcomes, and working strand recovery [closed]"]
     n4["sase-1x4.11.1: Shared exactly-once withheld-boundary publisher [closed]"]
     n5["sase-1x4.11.2: Truthful incident outcomes and complete adoption delivery [closed]"]
     n6["sase-1x4.11.3: Chop reconciliation of reserved, lost, and chained question and plan incidents [closed]"]
@@ -112,7 +118,7 @@ flowchart TD
 | [bbugyi200.athena.sase-1x4.11.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.11.3/README.md) | [sase-1x4.11.3](sase-1x4.11.3.md) | 1 |
 | [bbugyi200.athena.sase-1x4.11.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.11.4/README.md) | [sase-1x4.11.4](sase-1x4.11.4.md) | 2 |
 | [bbugyi200.athena.sase-1x4.11.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.11.5/README.md) | [sase-1x4.11.5](sase-1x4.11.5.md) | 2 |
-| [bbugyi200.athena.sase-1x4.11.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.11.land/README.md) | [sase-1x4.11](sase-1x4.11.md) | 0 |
+| [bbugyi200.athena.sase-1x4.11.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1x4.11.land.md) | [sase-1x4.11](sase-1x4.11.md) | 1 |
 | [bbugyi200.athena.sase-1x4.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.2/README.md) | [sase-1x4.2](sase-1x4.2.md) | 1 |
 | [bbugyi200.athena.sase-1x4.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.3/README.md) | [sase-1x4.3](sase-1x4.3.md) | 1 |
 | [bbugyi200.athena.sase-1x4.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.4/README.md) | [sase-1x4.4](sase-1x4.4.md) | 1 |
@@ -144,6 +150,7 @@ flowchart TD
 | sase | [`bb33511`](https://github.com/sase-org/sase/commit/bb335110818623fc6f92cbaa5462c29d77c711b6) | feat(escalation): harden strand recovery identity and reconciliation | [sase-1x4.11.4](sase-1x4.11.4.md) | 2026-12-12 06:44:05 EST |
 | sase-core | [`sase-core@89d4494`](https://github.com/sase-org/sase-core/commit/89d449472ab2c1353aa7a8bf1af3cf69ad8c691e) | feat(agent-scan): project escalation\_lineage and recognize --esc | [sase-1x4.11.5](sase-1x4.11.5.md) | 2026-12-12 08:08:49 EST |
 | sase | [`be551d1`](https://github.com/sase-org/sase/commit/be551d1898505142499c874298044f0f9f0dbe21) | feat(agents): show escalation chip, lock-free ledger reads, and --esc | [sase-1x4.11.5](sase-1x4.11.5.md) | 2026-12-12 08:10:05 EST |
+| sase | [`2b60c18`](https://github.com/sase-org/sase/commit/2b60c188f3e131114174d948def1250a90d2b9b0) | fix(escalation): finish the escalation-floors landing | [sase-1x4.11](sase-1x4.11.md) | 2026-12-12 10:13:24 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -151,14 +158,16 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1x4.4][1] | Need parent epic DECISIONS, notes, and overall design | 1 |
-| read-by | [agent:sase-1x4.5][2] | parent epic context for phase 1x4.5 | 1 |
-| read-by | [agent:sase-1x4.7][3] | Need parent epic scope and sibling phases | 1 |
-| read-by | [agent:sase-1x4.8][4] | Need parent epic scope, phases, and whether earlier phases landed | 1 |
+| read-by | [agent:research.6j.final][1] | Checking escalation epic landing status before sequencing the helper-guard fix | 1 |
+| read-by | [agent:sase-1x4.4][2] | Need parent epic DECISIONS, notes, and overall design | 1 |
+| read-by | [agent:sase-1x4.5][3] | parent epic context for phase 1x4.5 | 1 |
+| read-by | [agent:sase-1x4.7][4] | Need parent epic scope and sibling phases | 1 |
+| read-by | [agent:sase-1x4.8][5] | Need parent epic scope, phases, and whether earlier phases landed | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.4/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.5/README.md
-[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.7/README.md
-[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.8/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.6j.final/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.4/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.5/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.7/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.8/README.md
 
 <!-- sase:referenced-by:end -->
