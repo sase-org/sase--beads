@@ -20,7 +20,7 @@ sudo_receipt: sanitize credential-shaped text in sudo command output before the 
 ## Dependencies
 
 - **Depends on:** [sase-1xe.7](sase-1xe.7.md) ✓ · ⧖ 2026-12-12
-- **Blocks:** [sase-1xe.9](sase-1xe.9.md) ◐ · ⧖ 2026-12-12
+- **Blocks:** [sase-1xe.9](sase-1xe.9.md) ✓ · ⧖ 2026-12-12
 
 ## Agents
 
@@ -33,3 +33,15 @@ sudo_receipt: sanitize credential-shaped text in sudo command output before the 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`335ada5`](https://github.com/sase-org/sase/commit/335ada5f529c2b7efddcf004c823599998184511) | fix(sudo): redact credential values from run receipts | [sase-1xe.8](sase-1xe.8.md) | 2026-12-12 20:22:07 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1xe.8--1][1] | Resume phase after monitored environment rebuild; confirm scope, prior evidence, and close criteria | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1xe.8.md
+
+<!-- sase:referenced-by:end -->

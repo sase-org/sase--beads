@@ -37,7 +37,7 @@ The ten ranked ready bug beads (sase-1wz, sase-11k, sase-1x5, sase-1t4, sase-1ud
 | [sase-1xe.6](sase-1xe.6.md) | Dead monitors always settle exactly once (sase-1ub, sase-1so) | ✓ closed | large | 2026-12-12 | 1 | 1 |
 | [sase-1xe.7](sase-1xe.7.md) | Attachment stores resolve from managed workspaces (sase-1j7) | ✓ closed | medium | 2026-12-12 | 1 | 1 |
 | [sase-1xe.8](sase-1xe.8.md) | Sudo runs settle when output looks like a credential (sase-1nl) | ✓ closed | medium | 2026-12-12 | 1 | 1 |
-| [sase-1xe.9](sase-1xe.9.md) | A failed draft stash cancels the TUI restart (sase-1cg) | ◐ in_progress | small | 2026-12-12 | 1 | 0 |
+| [sase-1xe.9](sase-1xe.9.md) | A failed draft stash cancels the TUI restart (sase-1cg) | ✓ closed | small | 2026-12-12 | 1 | 1 |
 
 ## Lineage
 
@@ -52,7 +52,7 @@ flowchart TD
     n6["sase-1xe.6: Dead monitors always settle exactly once (sase-1ub, sase-1so) [closed]"]
     n7["sase-1xe.7: Attachment stores resolve from managed workspaces (sase-1j7) [closed]"]
     n8["sase-1xe.8: Sudo runs settle when output looks like a credential (sase-1nl) [closed]"]
-    n9["sase-1xe.9: A failed draft stash cancels the TUI restart (sase-1cg) [in_progress]"]
+    n9["sase-1xe.9: A failed draft stash cancels the TUI restart (sase-1cg) [closed]"]
     n0 --> n1
     n0 --> n2
     n0 --> n3
@@ -84,7 +84,7 @@ flowchart TD
 | [bbugyi200.athena.sase-1xe.6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1xe.6.md) | [sase-1xe.6](sase-1xe.6.md) | 1 |
 | [bbugyi200.athena.sase-1xe.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xe.7/README.md) | [sase-1xe.7](sase-1xe.7.md) | 1 |
 | [bbugyi200.athena.sase-1xe.8](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1xe.8.md) | [sase-1xe.8](sase-1xe.8.md) | 1 |
-| [bbugyi200.athena.sase-1xe.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xe.9/README.md) | [sase-1xe.9](sase-1xe.9.md) | 0 |
+| [bbugyi200.athena.sase-1xe.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xe.9/README.md) | [sase-1xe.9](sase-1xe.9.md) | 1 |
 | [bbugyi200.athena.sase-1xe.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xe.land/README.md) | [sase-1xe](README.md) | 0 |
 
 ## Commits
@@ -102,6 +102,7 @@ flowchart TD
 | sase | [`f712a4c`](https://github.com/sase-org/sase/commit/f712a4c77533de8482ce9d25de68fe3632971df4) | fix(monitor): settle dead monitors exactly once | [sase-1xe.6](sase-1xe.6.md) | 2026-12-12 18:31:26 EST |
 | sase | [`38f74f2`](https://github.com/sase-org/sase/commit/38f74f2e599d37b608bd185f17cff2b8077c7f36) | fix(bead-attachments): find attachment stores from managed workspaces | [sase-1xe.7](sase-1xe.7.md) | 2026-12-12 19:27:44 EST |
 | sase | [`335ada5`](https://github.com/sase-org/sase/commit/335ada5f529c2b7efddcf004c823599998184511) | fix(sudo): redact credential values from run receipts | [sase-1xe.8](sase-1xe.8.md) | 2026-12-12 20:22:07 EST |
+| sase | [`1471ad4`](https://github.com/sase-org/sase/commit/1471ad454f9e7355969c8edf719e5b7f15163948) | fix(tui): cancel restart when pre-restart draft stash fails | [sase-1xe.9](sase-1xe.9.md) | 2026-12-12 20:37:03 EST |
 
 <!-- sase:referenced-by:start -->
 
