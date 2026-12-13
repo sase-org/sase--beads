@@ -102,7 +102,7 @@ flowchart TD
 | [bbugyi200.athena.sase-1xe.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xe.7/README.md) | [sase-1xe.7](sase-1xe.7.md) | 1 |
 | [bbugyi200.athena.sase-1xe.8](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1xe.8.md) | [sase-1xe.8](sase-1xe.8.md) | 1 |
 | [bbugyi200.athena.sase-1xe.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xe.9/README.md) | [sase-1xe.9](sase-1xe.9.md) | 1 |
-| [bbugyi200.athena.sase-1xe.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1xe.land.md) | [sase-1xe](README.md) | 1 |
+| [bbugyi200.athena.sase-1xe.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1xe.land.md) | [sase-1xe](README.md) | 2 |
 
 ## Commits
 
@@ -121,6 +121,7 @@ flowchart TD
 | sase | [`335ada5`](https://github.com/sase-org/sase/commit/335ada5f529c2b7efddcf004c823599998184511) | fix(sudo): redact credential values from run receipts | [sase-1xe.8](sase-1xe.8.md) | 2026-12-12 20:22:07 EST |
 | sase | [`1471ad4`](https://github.com/sase-org/sase/commit/1471ad454f9e7355969c8edf719e5b7f15163948) | fix(tui): cancel restart when pre-restart draft stash fails | [sase-1xe.9](sase-1xe.9.md) | 2026-12-12 20:37:03 EST |
 | sase | [`4d8d982`](https://github.com/sase-org/sase/commit/4d8d9822f1abcae5c7eabcff69d2fe4c57ac2c1a) | fix(sase-1xe): close four landing gaps across sudo, TUI restart, done-markers, and hold admission | [sase-1xe](README.md) | 2026-12-12 21:51:59 EST |
+| sase--plans | [`sase--plans@e19c529`](https://github.com/sase-org/sase--plans/commit/e19c5297731c36ec76ae5fdb504f2056c4c3cdb4) | docs(plans): mark ready\_bug\_beads\_sequential\_fix done | [sase-1xe](README.md) | 2026-12-12 21:53:16 EST |
 
 <!-- sase:referenced-by:start -->
 
