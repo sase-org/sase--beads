@@ -13,7 +13,7 @@ sudo_receipt: sanitize credential-shaped text in sudo command output before the 
 
 ## Dependencies
 
-- **Depends on:** [sase-1xe.7](sase-1xe.7.md) ◐ · ⧖ 2026-12-12
+- **Depends on:** [sase-1xe.7](sase-1xe.7.md) ✓ · ⧖ 2026-12-12
 - **Blocks:** [sase-1xe.9](sase-1xe.9.md) ◐ · ⧖ 2026-12-12
 
 ## Agents
