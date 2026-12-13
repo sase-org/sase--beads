@@ -13,7 +13,7 @@ restart_draft: stash the open prompt before any restart side effect and cancel t
 
 ## Dependencies
 
-- **Depends on:** [sase-1xe.8](sase-1xe.8.md) ◐ · ⧖ 2026-12-12
+- **Depends on:** [sase-1xe.8](sase-1xe.8.md) ✓ · ⧖ 2026-12-12
 
 ## Agents
 

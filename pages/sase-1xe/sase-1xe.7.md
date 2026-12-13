@@ -26,7 +26,7 @@ attachment_key: resolve the canonical project key before looking up attachment s
 ## Dependencies
 
 - **Depends on:** [sase-1xe.6](sase-1xe.6.md) ✓ · ⧖ 2026-12-12
-- **Blocks:** [sase-1xe.8](sase-1xe.8.md) ◐ · ⧖ 2026-12-12
+- **Blocks:** [sase-1xe.8](sase-1xe.8.md) ✓ · ⧖ 2026-12-12
 
 ## Agents
 
@@ -39,3 +39,15 @@ attachment_key: resolve the canonical project key before looking up attachment s
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`38f74f2`](https://github.com/sase-org/sase/commit/38f74f2e599d37b608bd185f17cff2b8077c7f36) | fix(bead-attachments): find attachment stores from managed workspaces | [sase-1xe.7](sase-1xe.7.md) | 2026-12-12 19:27:44 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1xe.7][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xe.7/README.md
+
+<!-- sase:referenced-by:end -->
