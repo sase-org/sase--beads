@@ -27,8 +27,8 @@ Typing project tags side by side at the start of a prompt (`+bob-cli +sase do x`
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [sase-1xx.1](sase-1xx.1.md) | Name fan-out agents by project | ✓ closed | small | 2026-12-13 | 1 | 1 |
-| [sase-1xx.2](sase-1xx.2.md) | Cluster rule in sase-core | ◐ in_progress | medium | 2026-12-13 | 1 | 0 |
+| [sase-1xx.1](sase-1xx.1.md) | Name fan-out agents by project | ✓ closed | small | 2026-12-13 | 1 | 0 |
+| [sase-1xx.2](sase-1xx.2.md) | Cluster rule in sase-core | ✓ closed | medium | 2026-12-13 | 1 | 1 |
 | [sase-1xx.3](sase-1xx.3.md) | Split by project before swarms, repeats, and typed units | ◐ in_progress | medium | 2026-12-13 | 1 | 0 |
 | [sase-1xx.4](sase-1xx.4.md) | Add mode for project and model completion in sase-core | ◐ in_progress | medium | 2026-12-13 | 1 | 0 |
 | [sase-1xx.5](sase-1xx.5.md) | History, recents, cycling, and prefix writers understand clusters | ◐ in_progress | medium | 2026-12-13 | 1 | 0 |
@@ -42,7 +42,7 @@ Typing project tags side by side at the start of a prompt (`+bob-cli +sase do x`
 flowchart TD
     n0["sase-1xx: Run one prompt in several projects with side-by-side tags (+bob-cli +sase) [in_progress]"]
     n1["sase-1xx.1: Name fan-out agents by project [closed]"]
-    n2["sase-1xx.2: Cluster rule in sase-core [in_progress]"]
+    n2["sase-1xx.2: Cluster rule in sase-core [closed]"]
     n3["sase-1xx.3: Split by project before swarms, repeats, and typed units [in_progress]"]
     n4["sase-1xx.4: Add mode for project and model completion in sase-core [in_progress]"]
     n5["sase-1xx.5: History, recents, cycling, and prefix writers understand clusters [in_progress]"]
@@ -72,8 +72,8 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1xx.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xx.1/README.md) | [sase-1xx.1](sase-1xx.1.md) | 1 |
-| [bbugyi200.athena.sase-1xx.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xx.2/README.md) | [sase-1xx.2](sase-1xx.2.md) | 0 |
+| [bbugyi200.athena.sase-1xx.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xx.1/README.md) | [sase-1xx.1](sase-1xx.1.md) | 0 |
+| [bbugyi200.athena.sase-1xx.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xx.2/README.md) | [sase-1xx.2](sase-1xx.2.md) | 1 |
 | [bbugyi200.athena.sase-1xx.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xx.3/README.md) | [sase-1xx.3](sase-1xx.3.md) | 0 |
 | [bbugyi200.athena.sase-1xx.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xx.4/README.md) | [sase-1xx.4](sase-1xx.4.md) | 0 |
 | [bbugyi200.athena.sase-1xx.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xx.5/README.md) | [sase-1xx.5](sase-1xx.5.md) | 0 |
@@ -86,4 +86,4 @@ flowchart TD
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`cbbcdae`](https://github.com/sase-org/sase/commit/cbbcdae59a5a7d5e5856f97aff743c9baff36ebe) | feat(macro): name project fan-out agents by project | [sase-1xx.1](sase-1xx.1.md) | 2026-12-13 19:42:12 EST |
+| sase-core | [`sase-core@e3f4506`](https://github.com/sase-org/sase-core/commit/e3f4506ecc2247cef7d56e2b9609354918b037b7) | feat(project-tag): find and rewrite side-by-side project tag clusters | [sase-1xx.2](sase-1xx.2.md) | 2026-12-13 20:49:24 EST |

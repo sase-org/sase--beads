@@ -13,7 +13,7 @@ surfaces: move the sase-core pin and teach prompt history, project recents, Ctrl
 
 ## Dependencies
 
-- **Depends on:** [sase-1xx.2](sase-1xx.2.md) ◐ · ⧖ 2026-12-13
+- **Depends on:** [sase-1xx.2](sase-1xx.2.md) ✓ · ⧖ 2026-12-13
 - **Blocks:** [sase-1xx.7](sase-1xx.7.md) ◐ · ⧖ 2026-12-13
 
 ## Agents

@@ -22,3 +22,15 @@ axis: for today's `%{+a | +b}` syntax, split the prompt by project before macro 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-1xx.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xx.3/README.md) | [sase-1xx.3](sase-1xx.3.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1xx.1][1] | The axis phase consumes the suffix helper this phase exposes | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xx.1/README.md
+
+<!-- sase:referenced-by:end -->
