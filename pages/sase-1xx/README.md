@@ -31,7 +31,7 @@ Typing project tags side by side at the start of a prompt (`+bob-cli +sase do x`
 |---|---|---|---|---|---:|---:|
 | [sase-1xx.1](sase-1xx.1.md) | Name fan-out agents by project | ✓ closed | small | 2026-12-13 | 1 | 1 |
 | [sase-1xx.2](sase-1xx.2.md) | Cluster rule in sase-core | ✓ closed | medium | 2026-12-13 | 1 | 1 |
-| [sase-1xx.3](sase-1xx.3.md) | Split by project before swarms, repeats, and typed units | ✓ closed | medium | 2026-12-13 | 1 | 1 |
+| [sase-1xx.3](sase-1xx.3.md) | Split by project before swarms, repeats, and typed units | ✓ closed | medium | 2026-12-13 | 1 | 2 |
 | [sase-1xx.4](sase-1xx.4.md) | Add mode for project and model completion in sase-core | ◐ in_progress | medium | 2026-12-13 | 1 | 0 |
 | [sase-1xx.5](sase-1xx.5.md) | History, recents, cycling, and prefix writers understand clusters | ◐ in_progress | medium | 2026-12-13 | 1 | 0 |
 | [sase-1xx.6](sase-1xx.6.md) | Show the true agent count before launch | ◐ in_progress | medium | 2026-12-13 | 1 | 0 |
@@ -76,7 +76,7 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.sase-1xx.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xx.1/README.md) | [sase-1xx.1](sase-1xx.1.md) | 1 |
 | [bbugyi200.athena.sase-1xx.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xx.2/README.md) | [sase-1xx.2](sase-1xx.2.md) | 1 |
-| [bbugyi200.athena.sase-1xx.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xx.3/README.md) | [sase-1xx.3](sase-1xx.3.md) | 1 |
+| [bbugyi200.athena.sase-1xx.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xx.3/README.md) | [sase-1xx.3](sase-1xx.3.md) | 2 |
 | [bbugyi200.athena.sase-1xx.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xx.4/README.md) | [sase-1xx.4](sase-1xx.4.md) | 0 |
 | [bbugyi200.athena.sase-1xx.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xx.5/README.md) | [sase-1xx.5](sase-1xx.5.md) | 0 |
 | [bbugyi200.athena.sase-1xx.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xx.6/README.md) | [sase-1xx.6](sase-1xx.6.md) | 0 |
@@ -91,6 +91,7 @@ flowchart TD
 | sase | [`cbbcdae`](https://github.com/sase-org/sase/commit/cbbcdae59a5a7d5e5856f97aff743c9baff36ebe) | feat(macro): name project fan-out agents by project | [sase-1xx.1](sase-1xx.1.md) | 2026-12-13 19:42:12 EST |
 | sase-core | [`sase-core@e3f4506`](https://github.com/sase-org/sase-core/commit/e3f4506ecc2247cef7d56e2b9609354918b037b7) | feat(project-tag): find and rewrite side-by-side project tag clusters | [sase-1xx.2](sase-1xx.2.md) | 2026-12-13 20:49:24 EST |
 | sase-core | [`sase-core@2b9ce5e`](https://github.com/sase-org/sase-core/commit/2b9ce5effaf261d35e2a8d9bd7c939989eeabf1a) | fix(agent-launch): give each typed proc unit its own project | [sase-1xx.3](sase-1xx.3.md) | 2026-12-13 21:20:15 EST |
+| sase | [`cb14d73`](https://github.com/sase-org/sase/commit/cb14d73d62852cf8662bfccf6f6089c73e76feee) | feat(launch): run swarms, repeats, and typed units once per project | [sase-1xx.3](sase-1xx.3.md) | 2026-12-13 21:21:50 EST |
 
 <!-- sase:referenced-by:start -->
 
