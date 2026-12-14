@@ -13,7 +13,7 @@ counts: one side-effect-free slot planner feeds the submit chooser, composer bor
 
 ## Dependencies
 
-- **Depends on:** [sase-1xx.3](sase-1xx.3.md) ◐ · ⧖ 2026-12-13
+- **Depends on:** [sase-1xx.3](sase-1xx.3.md) ✓ · ⧖ 2026-12-13
 - **Blocks:** [sase-1xx.7](sase-1xx.7.md) ◐ · ⧖ 2026-12-13
 
 ## Agents

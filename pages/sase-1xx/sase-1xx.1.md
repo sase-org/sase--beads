@@ -17,13 +17,19 @@ names: name agents from a project alternation by project (audit.bob_cli, audit.s
 
 ## Dependencies
 
-- **Blocks:** [sase-1xx.3](sase-1xx.3.md) ◐ · ⧖ 2026-12-13
+- **Blocks:** [sase-1xx.3](sase-1xx.3.md) ✓ · ⧖ 2026-12-13
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1xx.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xx.1/README.md) | [sase-1xx.1](sase-1xx.1.md) | 0 |
+| [bbugyi200.athena.sase-1xx.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xx.1/README.md) | [sase-1xx.1](sase-1xx.1.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`cbbcdae`](https://github.com/sase-org/sase/commit/cbbcdae59a5a7d5e5856f97aff743c9baff36ebe) | feat(macro): name project fan-out agents by project | [sase-1xx.1](sase-1xx.1.md) | 2026-12-13 19:42:12 EST |
 
 <!-- sase:referenced-by:start -->
 
