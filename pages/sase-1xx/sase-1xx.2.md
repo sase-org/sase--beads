@@ -19,7 +19,7 @@ core: in sase-core, add the shared prompt-start scanner, find side-by-side tags,
 
 ## Dependencies
 
-- **Blocks:** [sase-1xx.4](sase-1xx.4.md) ◐ · ⧖ 2026-12-13
+- **Blocks:** [sase-1xx.4](sase-1xx.4.md) ✓ · ⧖ 2026-12-13
 - **Blocks:** [sase-1xx.5](sase-1xx.5.md) ◐ · ⧖ 2026-12-13
 
 ## Agents

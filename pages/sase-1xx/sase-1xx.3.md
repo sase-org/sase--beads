@@ -35,14 +35,13 @@ axis: for today's `%{+a | +b}` syntax, split the prompt by project before macro 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1xx.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xx.3/README.md) | [sase-1xx.3](sase-1xx.3.md) | 2 |
+| [bbugyi200.athena.sase-1xx.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xx.3/README.md) | [sase-1xx.3](sase-1xx.3.md) | 1 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@2b9ce5e`](https://github.com/sase-org/sase-core/commit/2b9ce5effaf261d35e2a8d9bd7c939989eeabf1a) | fix(agent-launch): give each typed proc unit its own project | [sase-1xx.3](sase-1xx.3.md) | 2026-12-13 21:20:15 EST |
-| sase | [`cb14d73`](https://github.com/sase-org/sase/commit/cb14d73d62852cf8662bfccf6f6089c73e76feee) | feat(launch): run swarms, repeats, and typed units once per project | [sase-1xx.3](sase-1xx.3.md) | 2026-12-13 21:21:50 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -51,7 +50,9 @@ axis: for today's `%{+a | +b}` syntax, split the prompt by project before macro 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1xx.1][1] | The axis phase consumes the suffix helper this phase exposes | 1 |
+| read-by | [agent:sase-1xx.3][2] | Need the phase scope and design file | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xx.1/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xx.3/README.md
 
 <!-- sase:referenced-by:end -->
