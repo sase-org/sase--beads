@@ -43,7 +43,9 @@ accept: in sase-core, add an Add mode beside Replace for the project and model c
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1xx.4][1] | Check for notes added while working | 2 |
+| read-by | [agent:sase-1xx.5][2] | sibling scope | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xx.4/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xx.5/README.md
 
 <!-- sase:referenced-by:end -->

@@ -37,3 +37,15 @@ surfaces: move the sase-core pin and teach prompt history, project recents, Ctrl
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`84fe328`](https://github.com/sase-org/sase/commit/84fe3284073571a66ffa5148b86a890897e57ed3) | feat(project-tags): treat side-by-side tags as one unit outside launch | [sase-1xx.5](sase-1xx.5.md) | 2026-12-14 00:04:51 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1xx.5][1] | Confirm the close landed | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xx.5/README.md
+
+<!-- sase:referenced-by:end -->

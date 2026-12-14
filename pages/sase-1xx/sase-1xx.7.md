@@ -15,7 +15,7 @@ launch: rewrite clusters at the two shared planning points, validate authored te
 
 - **Depends on:** [sase-1xx.3](sase-1xx.3.md) ✓ · ⧖ 2026-12-13
 - **Depends on:** [sase-1xx.5](sase-1xx.5.md) ✓ · ⧖ 2026-12-13
-- **Depends on:** [sase-1xx.6](sase-1xx.6.md) ◐ · ⧖ 2026-12-13
+- **Depends on:** [sase-1xx.6](sase-1xx.6.md) ✓ · ⧖ 2026-12-13
 - **Blocks:** [sase-1xx.8](sase-1xx.8.md) ◐ · ⧖ 2026-12-13
 
 ## Agents
@@ -23,3 +23,15 @@ launch: rewrite clusters at the two shared planning points, validate authored te
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-1xx.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xx.7/README.md) | [sase-1xx.7](sase-1xx.7.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1xx.5][1] | What the flip phase expects of this one | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xx.5/README.md
+
+<!-- sase:referenced-by:end -->

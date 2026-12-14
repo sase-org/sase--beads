@@ -28,7 +28,7 @@ axis: for today's `%{+a | +b}` syntax, split the prompt by project before macro 
 ## Dependencies
 
 - **Depends on:** [sase-1xx.1](sase-1xx.1.md) ✓ · ⧖ 2026-12-13
-- **Blocks:** [sase-1xx.6](sase-1xx.6.md) ◐ · ⧖ 2026-12-13
+- **Blocks:** [sase-1xx.6](sase-1xx.6.md) ✓ · ⧖ 2026-12-13
 - **Blocks:** [sase-1xx.7](sase-1xx.7.md) ◐ · ⧖ 2026-12-13
 
 ## Agents
