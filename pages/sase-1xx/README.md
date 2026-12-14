@@ -119,7 +119,7 @@ flowchart TD
 | [bbugyi200.athena.sase-1xx.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xx.6/README.md) | [sase-1xx.6](sase-1xx.6.md) | 1 |
 | [bbugyi200.athena.sase-1xx.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xx.7/README.md) | [sase-1xx.7](sase-1xx.7.md) | 1 |
 | [bbugyi200.athena.sase-1xx.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xx.8/README.md) | [sase-1xx.8](sase-1xx.8.md) | 1 |
-| [bbugyi200.athena.sase-1xx.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1xx.land.md) | [sase-1xx](README.md) | 2 |
+| [bbugyi200.athena.sase-1xx.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1xx.land.md) | [sase-1xx](README.md) | 3 |
 
 ## Commits
 
@@ -136,6 +136,7 @@ flowchart TD
 | sase | [`370040e`](https://github.com/sase-org/sase/commit/370040eb2617e6f5ecd9d9c74651a1e052dca310) | feat(prompt): add a key that adds a project or model instead of replacing | [sase-1xx.8](sase-1xx.8.md) | 2026-12-14 09:22:17 EST |
 | sase-core | [`sase-core@3fcd576`](https://github.com/sase-org/sase-core/commit/3fcd576d58abe77a032f2f403ef7b136dae8dd9e) | fix(project-tag): refuse two project groups and let the add key take a PR row | [sase-1xx](README.md) | 2026-12-14 12:02:37 EST |
 | sase | [`e563d84`](https://github.com/sase-org/sase/commit/e563d84c4a876a44ecf4ceed8f43bef332c4fa8b) | fix(project-tags): finish side-by-side tags on every launch path | [sase-1xx](README.md) | 2026-12-14 12:03:57 EST |
+| sase--plans | [`sase--plans@9e38be6`](https://github.com/sase-org/sase--plans/commit/9e38be62e74fba7ff050511f566723ab39c32868) | docs(plans): mark the side-by-side project tags epic done | [sase-1xx](README.md) | 2026-12-14 12:05:08 EST |
 
 <!-- sase:referenced-by:start -->
 
