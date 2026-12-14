@@ -41,3 +41,15 @@ composer: add the configurable add key to the project and model menus, with chec
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`370040e`](https://github.com/sase-org/sase/commit/370040eb2617e6f5ecd9d9c74651a1e052dca310) | feat(prompt): add a key that adds a project or model instead of replacing | [sase-1xx.8](sase-1xx.8.md) | 2026-12-14 09:22:17 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1xx.8][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xx.8/README.md
+
+<!-- sase:referenced-by:end -->

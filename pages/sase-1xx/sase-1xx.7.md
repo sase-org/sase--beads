@@ -42,8 +42,10 @@ launch: rewrite clusters at the two shared planning points, validate authored te
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1xx.5][1] | What the flip phase expects of this one | 1 |
 | read-by | [agent:sase-1xx.7][2] | Need the phase scope, design file, decisions, and prior notes before completing this assigned phase | 1 |
+| read-by | [agent:sase-1xx.8][3] | State of the syntax after dependency phase | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xx.5/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xx.7/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xx.8/README.md
 
 <!-- sase:referenced-by:end -->
