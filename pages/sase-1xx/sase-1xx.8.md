@@ -14,7 +14,7 @@ composer: add the configurable add key to the project and model menus, with chec
 ## Dependencies
 
 - **Depends on:** [sase-1xx.4](sase-1xx.4.md) ✓ · ⧖ 2026-12-13
-- **Depends on:** [sase-1xx.7](sase-1xx.7.md) ◐ · ⧖ 2026-12-13
+- **Depends on:** [sase-1xx.7](sase-1xx.7.md) ✓ · ⧖ 2026-12-13
 
 ## Agents
 

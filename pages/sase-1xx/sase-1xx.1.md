@@ -39,8 +39,10 @@ names: name agents from a project alternation by project (audit.bob_cli, audit.s
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1xx.1][1] | Need the phase scope and design file | 1 |
 | read-by | [agent:sase-1xx.3][2] | Predecessor phase notes | 1 |
+| read-by | [agent:sase-1xx.6][3] | Prior phase notes inform counts work | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xx.1/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xx.3/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xx.6/README.md
 
 <!-- sase:referenced-by:end -->

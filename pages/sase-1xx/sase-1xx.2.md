@@ -43,9 +43,11 @@ core: in sase-core, add the shared prompt-start scanner, find side-by-side tags,
 | read-by | [agent:sase-1xx.2][1] | Need the phase scope and design file | 1 |
 | read-by | [agent:sase-1xx.4][2] | Need what the cluster rule phase landed | 1 |
 | read-by | [agent:sase-1xx.5][3] | Core cluster API the surfaces phase depends on | 1 |
+| read-by | [agent:sase-1xx.6][4] | Prior phase notes inform counts work | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xx.2/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xx.4/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xx.5/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xx.6/README.md
 
 <!-- sase:referenced-by:end -->

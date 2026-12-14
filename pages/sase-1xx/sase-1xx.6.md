@@ -28,7 +28,7 @@ counts: one side-effect-free slot planner feeds the submit chooser, composer bor
 ## Dependencies
 
 - **Depends on:** [sase-1xx.3](sase-1xx.3.md) ✓ · ⧖ 2026-12-13
-- **Blocks:** [sase-1xx.7](sase-1xx.7.md) ◐ · ⧖ 2026-12-13
+- **Blocks:** [sase-1xx.7](sase-1xx.7.md) ✓ · ⧖ 2026-12-13
 
 ## Agents
 
@@ -49,7 +49,9 @@ counts: one side-effect-free slot planner feeds the submit chooser, composer bor
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1xx.5][1] | sibling scope | 1 |
+| read-by | [agent:sase-1xx.6][2] | Need the phase scope and design file | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xx.5/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xx.6/README.md
 
 <!-- sase:referenced-by:end -->

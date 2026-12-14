@@ -29,7 +29,7 @@ axis: for today's `%{+a | +b}` syntax, split the prompt by project before macro 
 
 - **Depends on:** [sase-1xx.1](sase-1xx.1.md) ✓ · ⧖ 2026-12-13
 - **Blocks:** [sase-1xx.6](sase-1xx.6.md) ✓ · ⧖ 2026-12-13
-- **Blocks:** [sase-1xx.7](sase-1xx.7.md) ◐ · ⧖ 2026-12-13
+- **Blocks:** [sase-1xx.7](sase-1xx.7.md) ✓ · ⧖ 2026-12-13
 
 ## Agents
 
@@ -52,8 +52,10 @@ axis: for today's `%{+a | +b}` syntax, split the prompt by project before macro 
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1xx.1][1] | The axis phase consumes the suffix helper this phase exposes | 1 |
 | read-by | [agent:sase-1xx.3][2] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-1xx.6][3] | Prior phase notes inform counts work | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xx.1/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xx.3/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xx.6/README.md
 
 <!-- sase:referenced-by:end -->

@@ -24,7 +24,7 @@ surfaces: move the sase-core pin and teach prompt history, project recents, Ctrl
 ## Dependencies
 
 - **Depends on:** [sase-1xx.2](sase-1xx.2.md) ✓ · ⧖ 2026-12-13
-- **Blocks:** [sase-1xx.7](sase-1xx.7.md) ◐ · ⧖ 2026-12-13
+- **Blocks:** [sase-1xx.7](sase-1xx.7.md) ✓ · ⧖ 2026-12-13
 
 ## Agents
 
@@ -45,7 +45,9 @@ surfaces: move the sase-core pin and teach prompt history, project recents, Ctrl
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1xx.5][1] | Confirm the close landed | 2 |
+| read-by | [agent:sase-1xx.6][2] | Prior phase notes inform counts work | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xx.5/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xx.6/README.md
 
 <!-- sase:referenced-by:end -->
