@@ -14,7 +14,7 @@ launch: rewrite clusters at the two shared planning points, validate authored te
 ## Dependencies
 
 - **Depends on:** [sase-1xx.3](sase-1xx.3.md) ✓ · ⧖ 2026-12-13
-- **Depends on:** [sase-1xx.5](sase-1xx.5.md) ◐ · ⧖ 2026-12-13
+- **Depends on:** [sase-1xx.5](sase-1xx.5.md) ✓ · ⧖ 2026-12-13
 - **Depends on:** [sase-1xx.6](sase-1xx.6.md) ◐ · ⧖ 2026-12-13
 - **Blocks:** [sase-1xx.8](sase-1xx.8.md) ◐ · ⧖ 2026-12-13
 

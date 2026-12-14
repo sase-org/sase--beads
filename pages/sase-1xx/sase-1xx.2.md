@@ -20,7 +20,7 @@ core: in sase-core, add the shared prompt-start scanner, find side-by-side tags,
 ## Dependencies
 
 - **Blocks:** [sase-1xx.4](sase-1xx.4.md) ✓ · ⧖ 2026-12-13
-- **Blocks:** [sase-1xx.5](sase-1xx.5.md) ◐ · ⧖ 2026-12-13
+- **Blocks:** [sase-1xx.5](sase-1xx.5.md) ✓ · ⧖ 2026-12-13
 
 ## Agents
 
@@ -41,7 +41,9 @@ core: in sase-core, add the shared prompt-start scanner, find side-by-side tags,
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1xx.2][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-1xx.4][2] | Need what the cluster rule phase landed | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xx.2/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xx.4/README.md
 
 <!-- sase:referenced-by:end -->

@@ -35,3 +35,15 @@ accept: in sase-core, add an Add mode beside Replace for the project and model c
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@ca87db4`](https://github.com/sase-org/sase-core/commit/ca87db4887bc8b598988fe5859877b02eb343239) | feat(completion): add an Add mode to project and model accepts | [sase-1xx.4](sase-1xx.4.md) | 2026-12-13 21:54:10 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1xx.4][1] | Check for notes added while working | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xx.4/README.md
+
+<!-- sase:referenced-by:end -->
