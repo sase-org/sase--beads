@@ -22,7 +22,7 @@ accept: in sase-core, add an Add mode beside Replace for the project and model c
 ## Dependencies
 
 - **Depends on:** [sase-1xx.2](sase-1xx.2.md) ✓ · ⧖ 2026-12-13
-- **Blocks:** [sase-1xx.8](sase-1xx.8.md) ◐ · ⧖ 2026-12-13
+- **Blocks:** [sase-1xx.8](sase-1xx.8.md) ✓ · ⧖ 2026-12-13
 
 ## Agents
 
