@@ -13,7 +13,7 @@ settlement: gather session-span facts, call the core projection once per settled
 
 ## Dependencies
 
-- **Depends on:** [sase-1yu.1](sase-1yu.1.md) ◐ · ⧖ 2026-12-15
+- **Depends on:** [sase-1yu.1](sase-1yu.1.md) ✓ · ⧖ 2026-12-15
 - **Depends on:** [sase-1yu.2](sase-1yu.2.md) ✓ · ⧖ 2026-12-15
 - **Blocks:** [sase-1yu.4](sase-1yu.4.md) ◐ · ⧖ 2026-12-15
 - **Blocks:** [sase-1yu.5](sase-1yu.5.md) ◐ · ⧖ 2026-12-15

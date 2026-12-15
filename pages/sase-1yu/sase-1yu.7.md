@@ -13,7 +13,7 @@ optout-core: add the optional expect_commit boolean to sase-core plan validation
 
 ## Dependencies
 
-- **Depends on:** [sase-1yu.1](sase-1yu.1.md) ◐ · ⧖ 2026-12-15
+- **Depends on:** [sase-1yu.1](sase-1yu.1.md) ✓ · ⧖ 2026-12-15
 - **Blocks:** [sase-1yu.8](sase-1yu.8.md) ◐ · ⧖ 2026-12-15
 
 ## Agents

@@ -30,10 +30,16 @@ launch-stamp: create the expected_commit_policy beta flag and stamp an always-tr
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1yu.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.2/README.md) | [sase-1yu.2](sase-1yu.2.md) | 1 |
+| [bbugyi200.athena.sase-1yu.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.2/README.md) | [sase-1yu.2](sase-1yu.2.md) | 0 |
 
-## Commits
+<!-- sase:referenced-by:start -->
 
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| sase | [`85a468f`](https://github.com/sase-org/sase/commit/85a468f0ac4b37feefa9fb4b23f89d410a9dd594) | feat(axe): stamp commit\_expectation launch fact behind expected\_commit\_policy flag | [sase-1yu.2](sase-1yu.2.md) | 2026-12-15 13:50:21 EST |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1yu.2][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.2/README.md
+
+<!-- sase:referenced-by:end -->
