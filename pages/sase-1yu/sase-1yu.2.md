@@ -24,7 +24,7 @@ launch-stamp: create the expected_commit_policy beta flag and stamp an always-tr
 ## Dependencies
 
 - **Blocks:** [sase-1yu.3](sase-1yu.3.md) ✓ · ⧖ 2026-12-15
-- **Blocks:** [sase-1yu.8](sase-1yu.8.md) ◐ · ⧖ 2026-12-15
+- **Blocks:** [sase-1yu.8](sase-1yu.8.md) ✓ · ⧖ 2026-12-15
 
 ## Agents
 
