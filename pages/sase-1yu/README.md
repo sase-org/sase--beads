@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/expected_commit_policy.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/expected_commit_policy.md
 
 <!-- sase:links:end -->
@@ -27,9 +29,9 @@ A commit-expected agent session that ends without a qualifying host-owned stitch
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [sase-1yu.1](sase-1yu.1.md) | sase-core commit-expectation projection, reason validator, and binding | ✓ closed | medium | 2026-12-15 | 1 | 0 |
+| [sase-1yu.1](sase-1yu.1.md) | sase-core commit-expectation projection, reason validator, and binding | ✓ closed | medium | 2026-12-15 | 1 | 2 |
 | [sase-1yu.2](sase-1yu.2.md) | Beta flag plus host-stamped commit\_expectation launch fact and inheritance | ✓ closed | medium | 2026-12-15 | 1 | 1 |
-| [sase-1yu.3](sase-1yu.3.md) | Settle commit expectation in both completion paths | ◐ in_progress | medium | 2026-12-15 | 1 | 0 |
+| [sase-1yu.3](sase-1yu.3.md) | Settle commit expectation in both completion paths | ◐ in_progress | medium | 2026-12-15 | 1 | 1 |
 | [sase-1yu.4](sase-1yu.4.md) | Agents-row commit-expectation chip and detail line | ◐ in_progress | small | 2026-12-15 | 1 | 0 |
 | [sase-1yu.5](sase-1yu.5.md) | Notification, bead note, receipt line, and CLI status text | ◐ in_progress | medium | 2026-12-15 | 1 | 0 |
 | [sase-1yu.6](sase-1yu.6.md) | Live sase final context advisory, reserved var, and skill guidance | ◐ in_progress | medium | 2026-12-15 | 1 | 0 |
@@ -78,9 +80,9 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1yu.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.1/README.md) | [sase-1yu.1](sase-1yu.1.md) | 0 |
+| [bbugyi200.athena.sase-1yu.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.1/README.md) | [sase-1yu.1](sase-1yu.1.md) | 2 |
 | [bbugyi200.athena.sase-1yu.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.2/README.md) | [sase-1yu.2](sase-1yu.2.md) | 1 |
-| [bbugyi200.athena.sase-1yu.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.3/README.md) | [sase-1yu.3](sase-1yu.3.md) | 0 |
+| [bbugyi200.athena.sase-1yu.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.3/README.md) | [sase-1yu.3](sase-1yu.3.md) | 1 |
 | [bbugyi200.athena.sase-1yu.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.4/README.md) | [sase-1yu.4](sase-1yu.4.md) | 0 |
 | [bbugyi200.athena.sase-1yu.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.5/README.md) | [sase-1yu.5](sase-1yu.5.md) | 0 |
 | [bbugyi200.athena.sase-1yu.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.6/README.md) | [sase-1yu.6](sase-1yu.6.md) | 0 |
@@ -94,3 +96,22 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`85a468f`](https://github.com/sase-org/sase/commit/85a468f0ac4b37feefa9fb4b23f89d410a9dd594) | feat(axe): stamp commit\_expectation launch fact behind expected\_commit\_policy flag | [sase-1yu.2](sase-1yu.2.md) | 2026-12-15 13:50:21 EST |
+| sase-core | [`sase-core@f224c95`](https://github.com/sase-org/sase-core/commit/f224c954bda8647bddec508586e5665a97abc395) | feat(finalizer): add commit-expectation projection and bindings | [sase-1yu.1](sase-1yu.1.md) | 2026-12-15 14:38:44 EST |
+| sase | [`32e1110`](https://github.com/sase-org/sase/commit/32e1110310171993f869ca9c529f8ccd2956f067) | feat(finalizers): add commit-expectation core adapter | [sase-1yu.1](sase-1yu.1.md) | 2026-12-15 14:40:26 EST |
+| sase | [`ff2a873`](https://github.com/sase-org/sase/commit/ff2a87393df6881e5a4ab694621387e0aba429dc) | feat(finalizers): settle commit expectation in both completion paths | [sase-1yu.3](sase-1yu.3.md) | 2026-12-15 15:45:19 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.60.gem][1] | Check expected-commit policy interaction with xlarge and cross-repo epic phases | 1 |
+| read-by | [agent:research.60.grk][2] | Need expected-commit epic status as a recent TUI chip precedent | 1 |
+| read-by | [agent:sase-1yu.1][3] | Need phase bead IDs for epic-symbol keys | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.60.gem/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.60.grk/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.1/README.md
+
+<!-- sase:referenced-by:end -->

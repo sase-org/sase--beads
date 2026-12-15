@@ -24,4 +24,23 @@ core-projection: add the pure sase-core qualifying-commit classifier, NO_COMMIT_
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1yu.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.1/README.md) | [sase-1yu.1](sase-1yu.1.md) | 0 |
+| [bbugyi200.athena.sase-1yu.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.1/README.md) | [sase-1yu.1](sase-1yu.1.md) | 2 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@f224c95`](https://github.com/sase-org/sase-core/commit/f224c954bda8647bddec508586e5665a97abc395) | feat(finalizer): add commit-expectation projection and bindings | [sase-1yu.1](sase-1yu.1.md) | 2026-12-15 14:38:44 EST |
+| sase | [`32e1110`](https://github.com/sase-org/sase/commit/32e1110310171993f869ca9c529f8ccd2956f067) | feat(finalizers): add commit-expectation core adapter | [sase-1yu.1](sase-1yu.1.md) | 2026-12-15 14:40:26 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1yu.1][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.1/README.md
+
+<!-- sase:referenced-by:end -->
