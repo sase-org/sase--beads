@@ -1,0 +1,18 @@
+# Bead: sase-1yx.9 — Go live · epic 4 plan and research modes
+
+[Bead Pages](../README.md) / [sase-1yx](README.md) / sase-1yx.9
+
+**Status:** ◐ in_progress · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.1n5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.1n5.md) · **Assignee:** `sase-1yx.9` · **Size:** small
+**Created:** 2026-12-15 15:40:25 EST
+**Plan:** [202612/bob\_loop\_umbrella.md](https://github.com/sase-org/sase--plans/blob/main/202612/bob_loop_umbrella.md)
+
+## Description
+
+rollout-4: one gate installs epic 4 and offers private life areas as explicit opt-ins (default none).
+
+## Dependencies
+
+- **Blocks:** [sase-1yx.11](sase-1yx.11.md) ◐ · ⧖ 2026-12-15
+- **Depends on:** [sase-1yx.7](sase-1yx.7.md) ◐ · ⧖ 2026-12-15
+- **Depends on:** [sase-1yx.8](sase-1yx.8.md) ◐ · ⧖ 2026-12-15
