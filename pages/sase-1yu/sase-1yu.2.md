@@ -23,7 +23,7 @@ launch-stamp: create the expected_commit_policy beta flag and stamp an always-tr
 
 ## Dependencies
 
-- **Blocks:** [sase-1yu.3](sase-1yu.3.md) ◐ · ⧖ 2026-12-15
+- **Blocks:** [sase-1yu.3](sase-1yu.3.md) ✓ · ⧖ 2026-12-15
 - **Blocks:** [sase-1yu.8](sase-1yu.8.md) ◐ · ⧖ 2026-12-15
 
 ## Agents
@@ -45,7 +45,9 @@ launch-stamp: create the expected_commit_policy beta flag and stamp an always-tr
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1yu.2][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-1yu.3][2] | Need prior phase notes for what landed | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.2/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.3/README.md
 
 <!-- sase:referenced-by:end -->

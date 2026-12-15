@@ -17,8 +17,8 @@ core-projection: add the pure sase-core qualifying-commit classifier, NO_COMMIT_
 
 ## Dependencies
 
-- **Blocks:** [sase-1yu.3](sase-1yu.3.md) ◐ · ⧖ 2026-12-15
-- **Blocks:** [sase-1yu.7](sase-1yu.7.md) ◐ · ⧖ 2026-12-15
+- **Blocks:** [sase-1yu.3](sase-1yu.3.md) ✓ · ⧖ 2026-12-15
+- **Blocks:** [sase-1yu.7](sase-1yu.7.md) ✓ · ⧖ 2026-12-15
 
 ## Agents
 
@@ -40,7 +40,9 @@ core-projection: add the pure sase-core qualifying-commit classifier, NO_COMMIT_
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1yu.1][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-1yu.3][2] | Inspect closed bead JSON fields for closed_by attribution | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.1/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.3/README.md
 
 <!-- sase:referenced-by:end -->

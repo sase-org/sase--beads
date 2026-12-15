@@ -13,7 +13,7 @@ agent-guidance: publish a commit_expectation advisory with the fix-or-gate ladde
 
 ## Dependencies
 
-- **Depends on:** [sase-1yu.3](sase-1yu.3.md) ◐ · ⧖ 2026-12-15
+- **Depends on:** [sase-1yu.3](sase-1yu.3.md) ✓ · ⧖ 2026-12-15
 - **Blocks:** [sase-1yu.9](sase-1yu.9.md) ◐ · ⧖ 2026-12-15
 
 ## Agents
@@ -21,3 +21,15 @@ agent-guidance: publish a commit_expectation advisory with the fix-or-gate ladde
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-1yu.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.6/README.md) | [sase-1yu.6](sase-1yu.6.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1yu.3][1] | Check whether dependent phases are running concurrently and what record shape they expect | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.3/README.md
+
+<!-- sase:referenced-by:end -->

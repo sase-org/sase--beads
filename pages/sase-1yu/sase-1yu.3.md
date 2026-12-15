@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-1yu](README.md) / sase-1yu.3
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.6w.plan](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.research.6w.plan.md) · **Assignee:** `sase-1yu.3` · **Size:** medium
-**Created:** 2026-12-15 13:01:31 EST
+**Created:** 2026-12-15 13:01:31 EST · **Closed:** 2026-12-15 15:46:12 EST
 **Plan:** [202612/expected\_commit\_policy.md](https://github.com/sase-org/sase--plans/blob/main/202612/expected_commit_policy.md)
 
 ## Description
@@ -19,6 +19,8 @@ settlement: gather session-span facts, call the core projection once per settled
 
 [2026-12-15T20:43:36Z · sase-1yu.3] VERIFIED (settlement): new src/sase/finalizers/commit_expectation_facts.py + commit_expectation_settlement.py; hooks in axe/run_agent_exec_finalize.py (after outcome/handoff classification) and monitor finish_monitor (normal + hijack), close_out_settlement (recovery/reconcile), proc-adapter settle_monitor_followup. 41 tests in tests/test_commit_expectation_settlement.py cover both flag states, met via an earlier turn (parent links and ledger), sdd_commit-only not met, beads-sidecar create_commit not met, mixed commit+deferral, linked-only commit, %final:none/disabled finalizers, prepared host-completed monitor, sase-1ra.11.1.1 stopped-monitor chain -> unexplained "ended at --mon stopped" (loud), idempotent replay, unavailable on corrupt evidence, fail-open fallback with diagnostic, contradicted blocked reason, retry never satisfied by the failed attempt reason. 102 commit-expectation tests pass; sase tool run check 4bdda182 succeeded (symvision, mypy, scoped tests). Close is routed through the host commit (bead_action close) because the close guard reads origin/master, which still carries the removed sase-1yu.3 epic-symbol rows until this commit lands.
 
+[2026-12-15T20:46:12Z · sase-1yu.3] Closed by explicit `sase stitch create -B close` after create_commit landed ff2a87393d ("feat(finalizers): settle commit expectation in both completion paths"). The commit author requested bead completion after verifying the bead scope. Reopen with `sase bead open sase-1yu.3` if more work remains.
+
 ## Dependencies
 
 - **Depends on:** [sase-1yu.1](sase-1yu.1.md) ✓ · ⧖ 2026-12-15
@@ -31,10 +33,16 @@ settlement: gather session-span facts, call the core projection once per settled
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1yu.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.3/README.md) | [sase-1yu.3](sase-1yu.3.md) | 1 |
+| [bbugyi200.athena.sase-1yu.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.3/README.md) | [sase-1yu.3](sase-1yu.3.md) | 0 |
 
-## Commits
+<!-- sase:referenced-by:start -->
 
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| sase | [`ff2a873`](https://github.com/sase-org/sase/commit/ff2a87393df6881e5a4ab694621387e0aba429dc) | feat(finalizers): settle commit expectation in both completion paths | [sase-1yu.3](sase-1yu.3.md) | 2026-12-15 15:45:19 EST |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1yu.3][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.3/README.md
+
+<!-- sase:referenced-by:end -->
