@@ -31,11 +31,11 @@ A commit-expected agent session that ends without a qualifying host-owned stitch
 |---|---|---|---|---|---:|---:|
 | [sase-1yu.1](sase-1yu.1.md) | sase-core commit-expectation projection, reason validator, and binding | ✓ closed | medium | 2026-12-15 | 1 | 2 |
 | [sase-1yu.2](sase-1yu.2.md) | Beta flag plus host-stamped commit\_expectation launch fact and inheritance | ✓ closed | medium | 2026-12-15 | 1 | 1 |
-| [sase-1yu.3](sase-1yu.3.md) | Settle commit expectation in both completion paths | ✓ closed | medium | 2026-12-15 | 1 | 0 |
+| [sase-1yu.3](sase-1yu.3.md) | Settle commit expectation in both completion paths | ✓ closed | medium | 2026-12-15 | 1 | 1 |
 | [sase-1yu.4](sase-1yu.4.md) | Agents-row commit-expectation chip and detail line | ◐ in_progress | small | 2026-12-15 | 1 | 0 |
 | [sase-1yu.5](sase-1yu.5.md) | Notification, bead note, receipt line, and CLI status text | ◐ in_progress | medium | 2026-12-15 | 1 | 0 |
 | [sase-1yu.6](sase-1yu.6.md) | Live sase final context advisory, reserved var, and skill guidance | ◐ in_progress | medium | 2026-12-15 | 1 | 0 |
-| [sase-1yu.7](sase-1yu.7.md) | sase-core expect\_commit field on phases and tales | ✓ closed | medium | 2026-12-15 | 1 | 1 |
+| [sase-1yu.7](sase-1yu.7.md) | sase-core expect\_commit field on phases and tales | ✓ closed | medium | 2026-12-15 | 1 | 2 |
 | [sase-1yu.8](sase-1yu.8.md) | Plan opt-out reaches the launch stamp, plus planner guidance | ◐ in_progress | small | 2026-12-15 | 1 | 0 |
 | [sase-1yu.9](sase-1yu.9.md) | End-to-end acceptance sweep and flag lifecycle | ◐ in_progress | small | 2026-12-15 | 1 | 0 |
 
@@ -82,11 +82,11 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.sase-1yu.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.1/README.md) | [sase-1yu.1](sase-1yu.1.md) | 2 |
 | [bbugyi200.athena.sase-1yu.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.2/README.md) | [sase-1yu.2](sase-1yu.2.md) | 1 |
-| [bbugyi200.athena.sase-1yu.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.3/README.md) | [sase-1yu.3](sase-1yu.3.md) | 0 |
+| [bbugyi200.athena.sase-1yu.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.3/README.md) | [sase-1yu.3](sase-1yu.3.md) | 1 |
 | [bbugyi200.athena.sase-1yu.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.4/README.md) | [sase-1yu.4](sase-1yu.4.md) | 0 |
 | [bbugyi200.athena.sase-1yu.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.5/README.md) | [sase-1yu.5](sase-1yu.5.md) | 0 |
 | [bbugyi200.athena.sase-1yu.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.6/README.md) | [sase-1yu.6](sase-1yu.6.md) | 0 |
-| [bbugyi200.athena.sase-1yu.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.7/README.md) | [sase-1yu.7](sase-1yu.7.md) | 1 |
+| [bbugyi200.athena.sase-1yu.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.7/README.md) | [sase-1yu.7](sase-1yu.7.md) | 2 |
 | [bbugyi200.athena.sase-1yu.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.8/README.md) | [sase-1yu.8](sase-1yu.8.md) | 0 |
 | [bbugyi200.athena.sase-1yu.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.9/README.md) | [sase-1yu.9](sase-1yu.9.md) | 0 |
 | [bbugyi200.athena.sase-1yu.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.land/README.md) | [sase-1yu](README.md) | 0 |
@@ -98,7 +98,9 @@ flowchart TD
 | sase | [`85a468f`](https://github.com/sase-org/sase/commit/85a468f0ac4b37feefa9fb4b23f89d410a9dd594) | feat(axe): stamp commit\_expectation launch fact behind expected\_commit\_policy flag | [sase-1yu.2](sase-1yu.2.md) | 2026-12-15 13:50:21 EST |
 | sase-core | [`sase-core@f224c95`](https://github.com/sase-org/sase-core/commit/f224c954bda8647bddec508586e5665a97abc395) | feat(finalizer): add commit-expectation projection and bindings | [sase-1yu.1](sase-1yu.1.md) | 2026-12-15 14:38:44 EST |
 | sase | [`32e1110`](https://github.com/sase-org/sase/commit/32e1110310171993f869ca9c529f8ccd2956f067) | feat(finalizers): add commit-expectation core adapter | [sase-1yu.1](sase-1yu.1.md) | 2026-12-15 14:40:26 EST |
+| sase | [`ff2a873`](https://github.com/sase-org/sase/commit/ff2a87393df6881e5a4ab694621387e0aba429dc) | feat(finalizers): settle commit expectation in both completion paths | [sase-1yu.3](sase-1yu.3.md) | 2026-12-15 15:45:19 EST |
 | sase-core | [`sase-core@9743069`](https://github.com/sase-org/sase-core/commit/97430698cdd4f7f95ba34483a3297ccd1b865c93) | feat(plan): add expect\_commit opt-out to phases, tales, bead wire, and work plans | [sase-1yu.7](sase-1yu.7.md) | 2026-12-15 16:14:04 EST |
+| sase | [`7786fb1`](https://github.com/sase-org/sase/commit/7786fb17880ab305d792caac5a48a972601d1407) | feat(plan): round-trip the expect\_commit opt-out on plans, phase beads, and work plans | [sase-1yu.7](sase-1yu.7.md) | 2026-12-15 16:16:41 EST |
 
 <!-- sase:referenced-by:start -->
 
