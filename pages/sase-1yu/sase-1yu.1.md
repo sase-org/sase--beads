@@ -41,8 +41,10 @@ core-projection: add the pure sase-core qualifying-commit classifier, NO_COMMIT_
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1yu.1][1] | Need the phase scope and design file | 1 |
 | read-by | [agent:sase-1yu.3][2] | Inspect closed bead JSON fields for closed_by attribution | 2 |
+| read-by | [agent:sase-1yu.7][3] | See how sibling core phase did pin bump and binding | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.1/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.3/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.7/README.md
 
 <!-- sase:referenced-by:end -->
