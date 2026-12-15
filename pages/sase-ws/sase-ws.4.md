@@ -40,6 +40,6 @@ delete-import-engine: delete the v2 importer, incoming cache/detection, v1 integ
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-ws.4][1] | Need the assigned phase's complete description, design metadata, and notes before authoring its plan | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.apollo.sase-ws.4.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-ws.4/README.md
 
 <!-- sase:referenced-by:end -->

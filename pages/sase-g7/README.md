@@ -2,7 +2,7 @@
 
 [Bead Pages](../README.md) / sase-g7
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** · untyped
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.toobig-1o.split\_file.tests.test\_commit\_artifacts.0](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.toobig-1o.split_file.tests.test_commit_artifacts.0/README.md) · **Assignee:** `sase-g7` · **Size:** small
 **Created:** 2026-08-06 11:12:36 EDT · **Closed:** 2026-08-06 15:32:51 EDT
 

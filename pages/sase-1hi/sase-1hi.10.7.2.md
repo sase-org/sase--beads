@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1hi.10.7](sase-1hi.10.7.md) / sase-1hi.10.7.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.sase-1hi.10.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1hi.10.land.md) · **Assignee:** `sase-1hi.10.7.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.sase-1hi.10.land` · **Assignee:** `sase-1hi.10.7.2` · **Size:** medium
 **Created:** 2026-10-08 13:17:04 EDT · **Closed:** 2026-10-08 16:42:31 EDT
 **Plan:** [202610/plan\_decisions\_landing\_finish.md](https://github.com/sase-org/sase--plans/blob/main/202610/plan_decisions_landing_finish.md)
 
@@ -41,6 +41,6 @@ cli: regenerate the completion spec snapshot, make the zsh/bash/fish helpers pas
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1hi.10.7.2][1] | Need DECISIONS and scope for cli phase | 3 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1hi.10.7.2/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1hi.10.7.2/README.md
 
 <!-- sase:referenced-by:end -->

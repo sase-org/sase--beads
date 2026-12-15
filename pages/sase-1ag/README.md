@@ -3,9 +3,25 @@
 [Bead Pages](../README.md) / sase-1ag
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.1w](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.1w.md) · **Assignee:** `sase-1ag.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.1w` · **Assignee:** `sase-1ag.land`
 **Created:** 2026-09-26 07:27:37 EDT · **Closed:** 2026-09-26 10:01:27 EDT
 **Plan:** [202609/restore\_project\_completion\_placement.md](https://github.com/sase-org/sase--plans/blob/main/202609/restore_project_completion_placement.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/restore_project_completion_placement.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| implemented-by | [plan:202609/tool_e4_verified_completion.md][2] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/restore_project_completion_placement.md
+[2]: https://github.com/sase-org/sase--plans/blob/main/202609/tool_e4_verified_completion.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -24,7 +40,7 @@ Follow-ups: sase-1ag.1 clippy style denies filed as ready task sase-1an (medium,
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [sase-1ag.1](sase-1ag.1.md) | Restore shared project-tag selection and LSP edits | ✓ closed | medium | 2026-09-26 | 1 | 1 |
-| [sase-1ag.2](sase-1ag.2.md) | Adopt the core fix in the prompt widget | ✓ closed | small | 2026-09-26 | 1 | 1 |
+| [sase-1ag.2](sase-1ag.2.md) | Adopt the core fix in the prompt widget | ✓ closed | small | 2026-09-26 | 0 | 1 |
 
 ## Lineage
 
@@ -43,7 +59,6 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.sase-1ag.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1ag.1/README.md) | [sase-1ag.1](sase-1ag.1.md) | 1 |
-| [bbugyi200.apollo.sase-1ag.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1ag.2.md) | [sase-1ag.2](sase-1ag.2.md) | 0 |
 | [bbugyi200.apollo.sase-1ag.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1ag.land/README.md) | [sase-1ag](README.md) | 1 |
 
 ## Commits
@@ -53,3 +68,15 @@ flowchart TD
 | sase-core | [`sase-core@24e8f58`](https://github.com/sase-org/sase-core/commit/24e8f5894f2f4c977ab637c29579b6e12f647820) | fix(core): restore target-position project-tag selection and LSP edits | [sase-1ag.1](sase-1ag.1.md) | 2026-09-26 08:01:58 EDT |
 | sase | [`e565105`](https://github.com/sase-org/sase/commit/e565105721bd0c7bc45701f94acb5dae8475dd67) | fix: Adopt the core fix in the prompt widget (sase-1ag.2) | [sase-1ag.2](sase-1ag.2.md) | 2026-09-26 09:36:40 EDT |
 | sase--plans | [`sase--plans@bffc13b`](https://github.com/sase-org/sase--plans/commit/bffc13b0dcf743e7e2525e60715acb5eec5dc40b) | docs: mark the sase-1ag project completion placement plan done | [sase-1ag](README.md) | 2026-09-26 10:05:44 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1ag.land][1] | Need the epic's own notes and parent link before close | 3 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ag.land/README.md
+
+<!-- sase:referenced-by:end -->

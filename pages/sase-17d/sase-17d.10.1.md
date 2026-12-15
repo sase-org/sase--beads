@@ -7,6 +7,20 @@
 **Created:** 2026-09-24 10:13:43 EDT · **Closed:** 2026-09-25 07:01:44 EDT
 **Plan:** [202609/deck\_cutover.md](https://github.com/sase-org/sase--plans/blob/main/202609/deck_cutover.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/deck_cutover.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/deck_cutover.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Deck panels become the only Agents-tab detail UI. The agent_decks beta flag and every Off branch are removed. The p view picker, the Z zoom modal, the detail panel and layout enums, the legacy panel ids and CSS, the view chip, the metadata section-stop actions and the retired redirect handlers are deleted. Keymap ids are retired or renamed with compatibility aliases, tests use the deck API, and every affected PNG golden is regenerated and inspected.
@@ -22,12 +36,6 @@ Deck panels become the only Agents-tab detail UI. The agent_decks beta flag and 
 [2026-09-25T03:10:43Z · sase-18g.land] DISCOVERED ISSUE: (from sase-18g.land) 26 Agents-tab PNG tests still fail on master and were already failing in the scheduled Full CI visual-test job at 951ff0a10 (run 36078163654). They drive the deleted legacy detail UI: NoMatches '#agent-prompt-scroll' / '#agent-file-scroll' / '#agent-search-command', 'AgentInfoPanel' has no '_view_mode', and loops that press ctrl+j expecting metadata section stops (panel.active_section_identity stays None for 'monitor', 'agent-reply', 'tribe:prompts', 'tribe:clan-summaries', 'agent-xprompt'; ctrl+j now cycles cards). Affected: agents_family_panel_monitor (9 nodes), family_panel_gate, family_panel fold levels, tribe_panel, tribe_prompts, tribe_clan_summaries, clan_panel swarm, metadata_search, panels collapsed, slow_tools, linked_repos (2), external_repos, llm_calls full, waiting zoom. Note for the fix: sase-18g moved AGENT XPROMPT into the sticky header, so test_family_panel_fold_levels_and_member_override_png_snapshots must stop targeting an 'agent-xprompt' body section.
 
 [2026-09-25T03:13:44Z · sase-18g.land] DISCOVERED ISSUE: (from sase-18g.land) Deck focus styling is timing-dependent in PNG captures. Under a loaded full just fix-tui-screenshots run (and in HEAD's goldens and CI's check at 951ff0a10) the Main deck renders unfocused (blue MAIN/Context border); a quiet targeted just test-visual rerun of test_ace_png_snapshots_agents_auto_approve.py + test_ace_png_snapshots_agents_header_preview.py renders the same frames with the deck focused (teal border and Context chip), so 8 goldens report 'check drift' (run .pytest_cache/sase-visual/runs/b71b518d706d4cae8048dd2dcb5684e1). The captures need a deterministic deck-focus state before wait_for_visual_idle.
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-17d.10.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-17d.10.1.land.md) | [sase-17d.10.1](sase-17d.10.1.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 

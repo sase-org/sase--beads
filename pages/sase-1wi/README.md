@@ -41,6 +41,12 @@ Follow-up dispositions preserved: phase .2 note 1 warmup and countdown GC flakes
 
 Runtime activation remains separately gated and pending human approval. No global editable-core rebuild or live WAL acceptance has occurred in this turn. The approved gate will explain the expected first successful maintenance write, one-time backfill, and post-approval WAL-size/cold-open-latency verification.
 
+[2026-12-04T14:44:01Z · sase-1wi.land] CLOSED-BEAD LAUNCH: agent sase-1wi.land launched against this closed bead; status left closed.
+Launch submitted 2026-12-04T14:42:35.012270Z; run 20261204094236.
+Prior close: 2026-12-04T14:04:53Z · done.
+
+[2026-12-04T14:48:25Z · sase-1wi.land] RELAUNCH VERIFICATION (closed-bead relaunch; bead left closed, no work redone): sase HEAD = origin/master = dc4887d32f and sase-core origin/master = 9311bc4b, so no post-close drift to integrate. Repair commit dc4887d32f matches the closeout note; 58 focused tests (monitor busy budget + a897cb00f0/dc4887d32f session-model tests) pass; epic-symbols empty; just symvision clean; plan files tool_run_store_wal_bound.md and refused_monitor_plan_root_landing.md both status: done. Runtime activation correction to note #3: no rebuild gate was ever staged (gate list for sase-1wi.land is empty), but none is owed. The global editable sase_core_rs.abi3.so was rebuilt 2026-12-04 08:13:23 EST, after 9311bc4b (07:54 EST), and the live store confirms the fix: ~/.sase/tools/runs.sqlite-wal is 8.4 MB (was 826 MB) and a cold read-only open plus query takes 4.6 ms (was 284 ms), meeting the plan's whole-epic WAL-size and cold-open criteria. Follow-ups unchanged: sase-1v2, sase-1vx (GC flakes) and sase-1wj (CLI agent show parity) remain READY. No parent_bead.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |

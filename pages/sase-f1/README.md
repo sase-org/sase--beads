@@ -7,6 +7,18 @@
 **Created:** 2026-08-03 14:46:45 EDT · **Closed:** 2026-08-03 17:38:15 EDT
 **Plan:** [202608/zero\_friction\_model\_alias\_defaults.md](https://github.com/sase-org/sase--plans/blob/main/202608/zero_friction_model_alias_defaults.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/zero_friction_model_alias_defaults.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/zero_friction_model_alias_defaults.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Editing any value in src/sase/llm_provider/model_alias_defaults.yml requires no other change anywhere in the repo, and the full just check passes without the editor having to run it.
@@ -19,12 +31,12 @@ Editing any value in src/sase/llm_provider/model_alias_defaults.yml requires no 
 
 ## Phases
 
-| Bead | Title | Status | Size | Agents | Commits |
-|---|---|---|---|---:|---:|
-| [sase-f1.1](sase-f1.1.md) | Frozen test defaults, re-pinned tests, hardened loader | ✓ closed | medium | 1 | 1 |
-| [sase-f1.2](sase-f1.2.md) | One generated table, zero literal values in prose | ✓ closed | medium | 1 | 1 |
-| [sase-f1.3](sase-f1.3.md) | De-hardcode product strings | ✓ closed | small | 1 | 1 |
-| [sase-f1.4](sase-f1.4.md) | Prove the acceptance criterion end to end | ✓ closed | small | 0 | 0 |
+| Bead | Title | Status | Size | Created | Agents | Commits |
+|---|---|---|---|---|---:|---:|
+| [sase-f1.1](sase-f1.1.md) | Frozen test defaults, re-pinned tests, hardened loader | ✓ closed | medium | 2026-08-03 | 1 | 1 |
+| [sase-f1.2](sase-f1.2.md) | One generated table, zero literal values in prose | ✓ closed | medium | 2026-08-03 | 1 | 1 |
+| [sase-f1.3](sase-f1.3.md) | De-hardcode product strings | ✓ closed | small | 2026-08-03 | 1 | 1 |
+| [sase-f1.4](sase-f1.4.md) | Prove the acceptance criterion end to end | ✓ closed | small | 2026-08-03 | 0 | 0 |
 
 ## Lineage
 
@@ -51,7 +63,7 @@ flowchart TD
 | [bbugyi200.athena.sase-f1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-f1.1/README.md) | [sase-f1.1](sase-f1.1.md) | 1 |
 | [bbugyi200.athena.sase-f1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-f1.2/README.md) | [sase-f1.2](sase-f1.2.md) | 1 |
 | [bbugyi200.athena.sase-f1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-f1.3/README.md) | [sase-f1.3](sase-f1.3.md) | 1 |
-| [bbugyi200.athena.sase-f1.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-f1.land.md) | [sase-f1](README.md) | 1 |
+| [bbugyi200.athena.sase-f1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-f1.land.md) | [sase-f1](README.md) | 1 |
 
 ## Commits
 

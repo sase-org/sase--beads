@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-lz](README.md) / sase-lz.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.014](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.014.md) · **Assignee:** `sase-lz.4` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.014](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.014.md) · **Assignee:** `sase-lz.4` · **Size:** small
 **Created:** 2026-08-14 10:49:45 EDT · **Closed:** 2026-08-14 12:42:39 EDT
 **Plan:** [202608/models\_panel\_pool\_authoring.md](https://github.com/sase-org/sase--plans/blob/main/202608/models_panel_pool_authoring.md)
 

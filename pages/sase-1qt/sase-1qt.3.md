@@ -37,8 +37,10 @@ core-sudo-runner-etxtbsy: in sase-core, sase_gateway sudo_runner tests intermitt
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1qt.3][1] | check full description notes and design | 2 |
+| read-by | [agent:research.30.cld][1] | research: phase close timing in backlog epic chain | 1 |
+| read-by | [agent:sase-1qt.3][2] | check full description notes and design | 2 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1qt.3/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.30.cld/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1qt.3/README.md
 
 <!-- sase:referenced-by:end -->

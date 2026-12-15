@@ -17,7 +17,7 @@ guidance: interpolate the live medium_phase_worker default into the doctor messa
 
 ## Dependencies
 
-- **Blocks:** [sase-f1.4](sase-f1.4.md) ✓
+- **Blocks:** [sase-f1.4](sase-f1.4.md) ✓ · ⧖ 2026-08-03
 
 ## Agents
 

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / sase-12w
 
 **Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0ms](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0ms.md) · **Assignee:** `sase-12w.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0ms](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0ms.md) · **Assignee:** `sase-12w.land`
 **Created:** 2026-09-18 08:50:37 EDT
 **Plan:** [202609/sudo\_proc\_execution.md](https://github.com/sase-org/sase--plans/blob/main/202609/sudo_proc_execution.md)
 
@@ -14,8 +14,12 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202609/sudo_proc_execution.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:sase-1nm][2] | Detached sudo already writes ledger.json before finalize; this feature would settle from that preserved ledger instead of re-executing. |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202609/sudo_proc_execution.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1nm/README.md
 
 <!-- sase:links:end -->
 
@@ -82,19 +86,17 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-12w.1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-12w.1.md) | [sase-12w.1](sase-12w.1.md) | 1 |
-| [bbugyi200.athena.sase-12w.2](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-12w.2.md) | [sase-12w.2](sase-12w.2.md) | 1 |
+| [bbugyi200.athena.sase-12w.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-12w.1.md) | [sase-12w.1](sase-12w.1.md) | 1 |
+| [bbugyi200.athena.sase-12w.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-12w.2.md) | [sase-12w.2](sase-12w.2.md) | 1 |
 | [bbugyi200.athena.sase-12w.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-12w.3/README.md) | [sase-12w.3](sase-12w.3.md) | 1 |
 | [bbugyi200.athena.sase-12w.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-12w.4/README.md) | [sase-12w.4](sase-12w.4.md) | 1 |
 | [bbugyi200.athena.sase-12w.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-12w.5/README.md) | [sase-12w.5](sase-12w.5.md) | 1 |
-| [bbugyi200.athena.sase-12w.6.1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-12w.6.1.md) | [sase-12w.6.1](sase-12w.6.1.md) | 1 |
-| [bbugyi200.athena.sase-12w.6.2](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-12w.6.2.md) | [sase-12w.6.2](sase-12w.6.2.md) | 2 |
-| [bbugyi200.athena.sase-12w.6.3](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-12w.6.3.md) | [sase-12w.6.3](sase-12w.6.3.md) | 2 |
+| [bbugyi200.athena.sase-12w.6.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-12w.6.1.md) | [sase-12w.6.1](sase-12w.6.1.md) | 1 |
+| [bbugyi200.athena.sase-12w.6.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-12w.6.2.md) | [sase-12w.6.2](sase-12w.6.2.md) | 2 |
+| [bbugyi200.athena.sase-12w.6.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-12w.6.3.md) | [sase-12w.6.3](sase-12w.6.3.md) | 2 |
 | [bbugyi200.athena.sase-12w.6.4.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-12w.6.4.1/README.md) | [sase-12w.6.4.1](sase-12w.6.4.1.md) | 1 |
 | [bbugyi200.athena.sase-12w.6.4.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-12w.6.4.2/README.md) | [sase-12w.6.4.2](sase-12w.6.4.2.md) | 1 |
 | [bbugyi200.athena.sase-12w.6.4.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-12w.6.4.land/README.md) | [sase-12w.6.4](sase-12w.6.4.md) | 0 |
-| [bbugyi200.athena.sase-12w.6.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-12w.6.land.md) | [sase-12w.6](sase-12w.6.md) | 0 |
-| [bbugyi200.athena.sase-12w.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-12w.land.md) | [sase-12w](README.md) | 0 |
 
 ## Commits
 
@@ -112,3 +114,15 @@ flowchart TD
 | sase-core | [`sase-core@09f543b`](https://github.com/sase-org/sase-core/commit/09f543be4136b0f6e0d3ec2432a049104fb642a5) | feat(sudo): retain optional remote handoff metadata on attempts | [sase-12w.6.3](sase-12w.6.3.md) | 2026-09-18 18:39:38 EDT |
 | sase-core | [`sase-core@4a8c6d4`](https://github.com/sase-org/sase-core/commit/4a8c6d40de0fcbdb4ea11e051b8b99656fd20589) | fix(sudo): check initgroups base group on apple | [sase-12w.6.4.1](sase-12w.6.4.1.md) | 2026-09-18 20:25:28 EDT |
 | sase-core | [`sase-core@8b75bb0`](https://github.com/sase-org/sase-core/commit/8b75bb0b681a1baf6d0a87bd4e0c3a4af7a60bc9) | fix(release): include gateway commits in sase-core-rs changelog | [sase-12w.6.4.2](sase-12w.6.4.2.md) | 2026-09-18 21:00:07 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:134--code][1] | Need in-progress sudo epic scope before filing settlement follow-up beads | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.134.md
+
+<!-- sase:referenced-by:end -->

@@ -2,10 +2,22 @@
 
 [Bead Pages](../README.md) / sase-o8
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.04e](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.04e.md) · **Assignee:** `sase-o8.land`
-**Created:** 2026-08-17 06:01:52 EDT
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.04e](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.04e.md) · **Assignee:** `sase-o8.land`
+**Created:** 2026-08-17 06:01:52 EDT · **Closed:** 2026-08-17 10:02:01 EDT
 **Plan:** [202608/placeholder\_completion\_ranking.md](https://github.com/sase-org/sase--plans/blob/main/202608/placeholder_completion_ranking.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/placeholder_completion_ranking.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/placeholder_completion_ranking.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -23,6 +35,87 @@ The `<` completion menu ranks saved placeholder tags by how strongly they relate
 
 [2026-08-17T12:49:56Z · 04o] DISCOVERED ISSUE: independently reproduced the stale sase-o8.4 --epic-symbol lint failure while implementing bead_work_family_member_bead_association (unrelated tree). just check dies at lint (symvision) on --epic-symbol 'sase-o8.4(PlaceholderRankingMetadata)' because phase sase-o8.4 is closed. Earlier notes on this epic named sase-o8.4(load_common_placeholder_index) and the o8.3 ranking symbols; this run surfaced PlaceholderRankingMetadata as the first rejected entry. Same recommended handling: o8.5/land worker should re-key still-needed entries to an open bead or resolve the symbols now. Pattern tracked by ready task sase-o7.
 
+[2026-08-17T13:16:49Z · sase-o7] Re-keyed Justfile --epic-symbol sase-o8.4(PlaceholderRankingMetadata) to sase-o8(PlaceholderRankingMetadata) while landing sase-o7, so the closed phase would stop redding unrelated just check runs. The symbol is still unused outside placeholder_completion.py; resolve or drop the entry at land time. sase bead close now refuses while leftover --epic-symbol entries remain.
+
+[2026-08-17T14:02:01Z · sase-o8.land--1] Verified all five phases against the plan and the source, checked integration with
+everything that landed alongside the epic, and routed every phase follow-up.
+
+VERIFIED BY READING THE CODE AND THE FIVE COMMITS, not just the phase notes:
+
+- o8.1 (555eba0b1) `_ranking_signal_rows.py` owns the score meter, reason chip, age
+  formatter, palette and `ranking_signal_legend()`/`ranking_label_width()` behind a
+  structural protocol; `_history_word_rows.py` and
+  `_prompt_input_bar_completion_panel_labels.py` import them. No second meter
+  implementation exists anywhere in `src/` (the `▰`/`▱` glyphs appear only in that
+  module).
+- o8.2 (ded7f1a5f) `_STORE_VERSION = 2` with `_READABLE_STORE_VERSIONS = {1, 2}`,
+  per-entry context bags plus `context_uses`, `prompt_count`/`context_frequency` corpus
+  stats, deterministic bag and vocabulary trims that log when they bite, `_add_context`
+  excludes an entry's own `<text>` token, `seed_common_placeholders_from_history()`
+  upgrades a v1 file in place via `_merge_seed_into_store()` keeping `count`/`last_used`
+  authoritative and re-reading under the lock, and `remove_common_placeholder()` leaves
+  corpus stats intact.
+- o8.3 (577986af5) `prompt_placeholder_ranking.py` implements 0.50/0.30/0.20 weights, a
+  14-day half-life, capped lift `log2(lift)/log2(8)` times `hits/(hits+2)` shrinkage
+  gated by `RELATION_MIN_PROMPTS = 8`, a deterministic `(-score, casefold, text)` sort,
+  the memo on `CommonPlaceholderIndex._ranking_memo`, and fixed-width `last_used` parsing
+  with an epoch-0 fallback and age clamping. `prompt_context_tokens()` is shared by
+  recording and ranking, so evidence and queries cannot drift.
+- o8.4 (68aaa6863) the warm cache holds a `CommonPlaceholderIndex` while
+  `common_placeholders()` still returns `list[str] | None` derived alongside it;
+  `forget_common_placeholder()` drops the entry from the warm index so Ctrl+D stays
+  instant; `build_indexed_placeholder_completion_result()` ranks first, hands texts to
+  the Rust engine, and reattaches `PlaceholderRankingMetadata` by exact text;
+  `_placeholder_highlight.py` routes through it only when the app exposes an index; and
+  `placeholder_ranking`/`placeholder_ranking_signals` land in settings parsing, the JSON
+  schema and `default_config.yml` defaulting to smart/true.
+- o8.5 (5abf9eb64) `append_placeholder_completion_row()` appends meter then chip and
+  degrades chip-first-then-meter by width; `placeholder_label_width()` measures both
+  source groups with badge cells so they share one column;
+  `placeholder_completion_subtitle()` implements the four-rung ladder; `docs/ace.md` and
+  `docs/configuration.md` document the signals, glyphs, degradation and both settings;
+  the `placeholder_common_completion_panel_120x40.png` golden was regenerated.
+- Plan boundaries honored: no `../sase-core` change was needed or made, and no feature
+  flag was created (`sase flag list` shows only the two pre-existing unrelated flags),
+  both exactly as the plan required.
+
+INTEGRATION: fourteen non-epic commits landed between the epic's first commit
+(555eba0b1) and its last (5abf9eb64), which is HEAD -- nothing has landed since, and the
+working tree is clean. Only six paths overlap between the two sets (`Justfile`,
+`docs/ace.md`, `docs/configuration.md`, `src/sase/config/sase.schema.json`,
+`src/sase/default_config.yml`, and the placeholder PNG golden), and because the epic's
+own final commit is the newest writer of each, every one was already reconciled at
+commit time; the golden's last two writers are 442d8711d then 5abf9eb64 in that order.
+The adjacent ACE TUI work (procs/monitors, artifacts rail, notifications, flags CLI)
+touches no placeholder-completion, ranking, or history-store code, and nothing in the
+tree duplicates what this epic added.
+
+SYMVISION: no `sase-o8` `--epic-symbol` entries remain in the `Justfile` -- the phases
+retired their own (o8.3 retargeted `load_common_placeholder_index` off closed o8.2, and
+o8.5 dropped `sase-o8.4(PlaceholderRankingMetadata)` when it consumed it). The five
+DISCOVERED ISSUE notes on this epic from agents 04i, 04j, 04l, 04o and the
+toobig-2x split worker are therefore all resolved; the systemic pattern behind them
+stays with in-progress task sase-o7.
+
+FOLLOW-UPS ROUTED (every `PROPOSED FOLLOW-UP:` note on the five phase beads):
+
+1. o8.2's flaky
+   `tests/ace/tui/modals/test_snippet_name_modal.py::test_derived_only_collision_returns_composed_template`
+   -> new ready task sase-og (large). It is an ACE TUI full-parallel/pass-isolation node,
+   so per sase-ct's retired-umbrella policy it became a narrow node-named task rather
+   than a +1, with RELATED notes to sase-ct, to sibling-node precedent sase-ke, to
+   sase-lh.2 (earliest sighting, 2026-08-14) and to sase-oe (same bounded-wait shape,
+   filed the same day).
+2. o8.2's and o8.5's flaky
+   `tests/fakey/test_usage_limit_e2e.py::test_usage_limit_failure_disables_only_fakey_and_preserves_error`
+   -> +1 on ready task sase-ob, which had been filed 31 minutes earlier for exactly this
+   one-ULP `TemporaryProviderDisable` comparison. Both epic reproductions (10:55Z and
+   13:07Z, on unrelated trees) are recorded there.
+3. o8.3's flaky
+   `tests/test_config_cache.py::test_drain_config_token_refresh_joins_
+
+… and 2930 more characters
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -37,7 +130,7 @@ The `<` completion menu ranks saved placeholder tags by how strongly they relate
 
 ```mermaid
 flowchart TD
-    n0["sase-o8: Rank saved placeholder tags by relation, recency, and frequency [in_progress]"]
+    n0["sase-o8: Rank saved placeholder tags by relation, recency, and frequency [closed]"]
     n1["sase-o8.1: Shared ranking-signal rendering [closed]"]
     n2["sase-o8.2: Placeholder context store [closed]"]
     n3["sase-o8.3: Relation, recency, and frequency scoring [closed]"]
@@ -63,7 +156,6 @@ flowchart TD
 | [bbugyi200.athena.sase-o8.3](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-o8.3.md) | [sase-o8.3](sase-o8.3.md) | 1 |
 | [bbugyi200.athena.sase-o8.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-o8.4/README.md) | [sase-o8.4](sase-o8.4.md) | 1 |
 | [bbugyi200.athena.sase-o8.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-o8.5/README.md) | [sase-o8.5](sase-o8.5.md) | 1 |
-| [bbugyi200.athena.sase-o8.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-o8.land/README.md) | [sase-o8](README.md) | 0 |
 
 ## Commits
 

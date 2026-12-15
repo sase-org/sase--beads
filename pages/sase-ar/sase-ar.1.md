@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-ar](README.md) / sase-ar.1
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ar.1` · **Size:** medium
-**Created:** 2026-07-29 13:49:55 UTC · **Closed:** 2026-07-29 13:56:42 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ar.1` · **Size:** medium
+**Created:** 2026-07-29 09:49:55 EDT · **Closed:** 2026-07-29 09:56:42 EDT
 **Plan:** [202607/axe\_chop\_reports.md](https://github.com/sase-org/sase--plans/blob/main/202607/axe_chop_reports.md)
 
 ## Description
@@ -19,8 +19,8 @@ contract: add the optional `report` block document to the chop result wire in sa
 
 ## Dependencies
 
-- **Blocks:** [sase-ar.2](sase-ar.2.md) ✓
-- **Blocks:** [sase-ar.3](sase-ar.3.md) ✓
+- **Blocks:** [sase-ar.2](sase-ar.2.md) ✓ · ⧖ 2026-07-29
+- **Blocks:** [sase-ar.3](sase-ar.3.md) ✓ · ⧖ 2026-07-29
 
 ## Agents
 
@@ -30,6 +30,6 @@ contract: add the optional `report` block document to the chop result wire in sa
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`sase-core@4419772`](https://github.com/sase-org/sase-core/commit/441977217d00fb5d4589a09e04ae3db72d536159) | feat(axe): add structured chop report contract | [sase-ar.1](sase-ar.1.md) | 2026-07-29 13:59:59 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@4419772`](https://github.com/sase-org/sase-core/commit/441977217d00fb5d4589a09e04ae3db72d536159) | feat(axe): add structured chop report contract | [sase-ar.1](sase-ar.1.md) | 2026-07-29 09:59:59 EDT |

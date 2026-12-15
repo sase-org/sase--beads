@@ -7,6 +7,20 @@
 **Created:** 2026-10-26 14:45:04 EDT · **Closed:** 2026-10-27 00:52:58 EDT
 **Plan:** [202610/agents\_publication\_secret\_scan.md](https://github.com/sase-org/sase--plans/blob/main/202610/agents_publication_secret_scan.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:sase-1os][1] | Prompt-publication phase whose shared protection adapter the migration writer should reuse |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1os/README.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 prompt-publication: protect direct and deferred prompt archives and pending text objects before staging, preserve private recoverable copies, and keep blocked obligations out of retry and acknowledgment loops.

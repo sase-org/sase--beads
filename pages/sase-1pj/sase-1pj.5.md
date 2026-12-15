@@ -24,12 +24,6 @@ monitor-staging: split monitor start into CLI-time preflight/stage and post-fina
 - **Blocks:** [sase-1pj.6](sase-1pj.6.md) ✓ · ⧖ 2026-10-28
 - **Blocks:** [sase-1pj.7](sase-1pj.7.md) ✓ · ⧖ 2026-10-28
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1pj.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1pj.5.md) | [sase-1pj.5](sase-1pj.5.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

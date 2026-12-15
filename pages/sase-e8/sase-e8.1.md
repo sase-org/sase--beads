@@ -4,7 +4,7 @@
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.ry](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.ry/README.md) · **Assignee:** `sase-e8.1` · **Size:** medium
-**Created:** 2026-08-02 14:04:05 UTC · **Closed:** 2026-08-02 14:19:52 UTC
+**Created:** 2026-08-02 10:04:05 EDT · **Closed:** 2026-08-02 10:19:52 EDT
 **Plan:** [202608/commit\_ref\_completion.md](https://github.com/sase-org/sase--plans/blob/main/202608/commit_ref_completion.md)
 
 ## Description
@@ -23,7 +23,7 @@ core_menu: add `scope`, `rank`, and `body` to the at-reference payload row wire,
 
 ## Dependencies
 
-- **Blocks:** [sase-e8.2](sase-e8.2.md) ✓
+- **Blocks:** [sase-e8.2](sase-e8.2.md) ✓ · ⧖ 2026-08-02
 
 ## Agents
 
@@ -33,6 +33,6 @@ core_menu: add `scope`, `rank`, and `body` to the at-reference payload row wire,
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase-core | [`sase-core@c48c265`](https://github.com/sase-org/sase-core/commit/c48c26591d2dd5caaee743d9d4c83458a8684719) | feat(editor): support scoped at-reference payload ranking | [sase-e8.1](sase-e8.1.md) | 2026-08-02 14:25:22 |
+| sase-core | [`sase-core@c48c265`](https://github.com/sase-org/sase-core/commit/c48c26591d2dd5caaee743d9d4c83458a8684719) | feat(editor): support scoped at-reference payload ranking | [sase-e8.1](sase-e8.1.md) | 2026-08-02 10:25:22 EDT |

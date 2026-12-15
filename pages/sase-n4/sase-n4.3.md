@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-n4](README.md) / sase-n4.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.03j](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.03j.md) · **Assignee:** `sase-n4.3` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.03j](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.03j.md) · **Assignee:** `sase-n4.3` · **Size:** small
 **Created:** 2026-08-16 10:34:26 EDT · **Closed:** 2026-08-16 13:05:38 EDT
 **Plan:** [202608/llm\_usage\_limit\_auto\_disable.md](https://github.com/sase-org/sase--plans/blob/main/202608/llm_usage_limit_auto_disable.md)
 

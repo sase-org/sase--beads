@@ -7,6 +7,20 @@
 **Created:** 2026-09-23 22:46:42 EDT · **Closed:** 2026-09-25 18:04:05 EDT
 **Plan:** [202609/agent\_session\_rename.md](https://github.com/sase-org/sase--plans/blob/main/202609/agent_session_rename.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:sase-1fm][1] | This phase introduced commit 7cb8359534, which adds session paths to expected legacy manifest file sets. |
+
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1fm/README.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 session-pages: bump the core pin and the Python schema mirrors. Publish agents-sidecar pages under sessions/, keep permanent redirect stubs at the old families/ paths for historical commit-footer links, and update the sidecar docs, templates, and goldens.

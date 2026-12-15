@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-n8](README.md) / sase-n8.8
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.03t](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.03t.md) · **Assignee:** `sase-n8.8` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.03t](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.03t.md) · **Assignee:** `sase-n8.8` · **Size:** small
 **Created:** 2026-08-16 11:33:21 EDT · **Closed:** 2026-08-16 16:51:43 EDT
 **Plan:** [202608/launch\_control\_alias\_history.md](https://github.com/sase-org/sase--plans/blob/main/202608/launch_control_alias_history.md)
 
@@ -35,7 +35,7 @@ floor: after the sase-core release publishes, move both bounds of the sase-core-
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-n8.8](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-n8.8.md) | [sase-n8.8](sase-n8.8.md) | 2 |
+| [bbugyi200.athena.sase-n8.8](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-n8.8.md) | [sase-n8.8](sase-n8.8.md) | 2 |
 
 ## Commits
 

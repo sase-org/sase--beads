@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-165](README.md) / sase-165.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0p2](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0p2.md) · **Assignee:** `sase-165.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0p2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0p2.md) · **Assignee:** `sase-165.2` · **Size:** medium
 **Created:** 2026-09-22 08:18:22 EDT · **Closed:** 2026-09-22 11:13:51 EDT
 **Plan:** [202609/sase\_core\_p0\_agent\_maintainability.md](https://github.com/sase-org/sase--plans/blob/main/202609/sase_core_p0_agent_maintainability.md)
 

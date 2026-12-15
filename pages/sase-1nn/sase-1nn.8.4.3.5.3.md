@@ -91,9 +91,3 @@ curl: (22) The requested URL returned error: 404
 
 - **Depends on:** [sase-1nn.8.4.3.5.1](sase-1nn.8.4.3.5.1.md) ✓ · ⧖ 2026-10-24
 - **Depends on:** [sase-1nn.8.4.3.5.2](sase-1nn.8.4.3.5.2.md) ✓ · ⧖ 2026-10-24
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1nn.8.4.3.5.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1nn.8.4.3.5.3.md) | [sase-1nn.8.4.3.5.3](sase-1nn.8.4.3.5.3.md) | 0 |

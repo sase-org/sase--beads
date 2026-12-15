@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1e3](README.md) / sase-1e3.6
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.3z](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.3z.md) · **Assignee:** `sase-1e3.6` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.3z` · **Assignee:** `sase-1e3.6` · **Size:** medium
 **Created:** 2026-10-01 14:42:50 EDT · **Closed:** 2026-10-01 16:04:56 EDT
 **Plan:** [202610/sase\_listen.md](https://github.com/sase-org/sase--plans/blob/main/202610/sase_listen.md)
 
@@ -24,12 +24,6 @@ pipeline: wire `render`, which takes a script, Markdown, or artifact ref and pro
 - **Depends on:** [sase-1e3.5](sase-1e3.5.md) ✓ · ⧖ 2026-10-01
 - **Blocks:** [sase-1e3.7](sase-1e3.7.md) ✓ · ⧖ 2026-10-01
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.sase-1e3.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1e3.6/README.md) | [sase-1e3.6](sase-1e3.6.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -39,9 +33,11 @@ pipeline: wire `render`, which takes a script, Markdown, or artifact ref and pro
 | read-by | [agent:research.38.cld][1] | Check phase progress/notes for sase-listen user-facing research | 1 |
 | read-by | [agent:research.38.grk][2] | Need child phase scope for sase-listen user-facing research | 1 |
 | read-by | [agent:sase-1e3.6][3] | Need the phase scope and design file | 2 |
+| read-by | [agent:sase-1g7.land][4] | Check original chunk splitting and retry scope for content-blocked follow-up | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.research.38.cld/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.research.38.grk/README.md
-[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1e3.6/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.38.cld/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.38.grk/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1e3.6/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1g7.land/README.md
 
 <!-- sase:referenced-by:end -->

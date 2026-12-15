@@ -4,7 +4,7 @@
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.rm](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.rm/README.md) · **Assignee:** `sase-dz.4` · **Size:** medium
-**Created:** 2026-08-02 10:46:01 UTC · **Closed:** 2026-08-02 11:17:08 UTC
+**Created:** 2026-08-02 06:46:01 EDT · **Closed:** 2026-08-02 07:17:08 EDT
 **Plan:** [202608/ci\_green\_restoration.md](https://github.com/sase-org/sase--plans/blob/main/202608/ci_green_restoration.md)
 
 ## Description
@@ -21,7 +21,7 @@ validate-skip: teach the prompt-archive validation an explicit unavailable-conte
 
 ## Dependencies
 
-- **Blocks:** [sase-dz.6](sase-dz.6.md) ✓
+- **Blocks:** [sase-dz.6](sase-dz.6.md) ✓ · ⧖ 2026-08-02
 
 ## Agents
 
@@ -31,6 +31,6 @@ validate-skip: teach the prompt-archive validation an explicit unavailable-conte
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`404fac3`](https://github.com/sase-org/sase/commit/404fac3b5dfcd4bd069a6f94a1a1f37f1435cffc) | fix(validation): skip unavailable prompt archive context | [sase-dz.4](sase-dz.4.md) | 2026-08-02 11:19:38 |
+| sase | [`404fac3`](https://github.com/sase-org/sase/commit/404fac3b5dfcd4bd069a6f94a1a1f37f1435cffc) | fix(validation): skip unavailable prompt archive context | [sase-dz.4](sase-dz.4.md) | 2026-08-02 07:19:38 EDT |

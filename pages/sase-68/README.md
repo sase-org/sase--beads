@@ -2,10 +2,22 @@
 
 [Bead Pages](../README.md) / sase-68
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com`
-**Created:** 2026-07-15 22:54:34 UTC · **Closed:** 2026-07-16 01:17:50 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com`
+**Created:** 2026-07-15 18:54:34 EDT · **Closed:** 2026-07-15 21:17:50 EDT
 **Plan:** [202607/runner\_silent\_failure\_visibility.md](https://github.com/sase-org/sase--plans/blob/main/202607/runner_silent_failure_visibility.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202607/runner_silent_failure_visibility.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202607/runner_silent_failure_visibility.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -13,11 +25,11 @@ Agents that die for any reason always surface actionable failure output in the a
 
 ## Phases
 
-| Bead | Title | Status | Size | Agents | Commits |
-|---|---|---|---|---:|---:|
-| [sase-68.1](sase-68.1.md) | Survive the post-wait runner re-exec (root cause) | ✓ closed | small | 1 | 1 |
-| [sase-68.2](sase-68.2.md) | Record failure artifacts on every runner exit path | ✓ closed | small | 0 | 0 |
-| [sase-68.3](sase-68.3.md) | TUI fallback failure output for artifact-less agent deaths | ✓ closed | small | 0 | 0 |
+| Bead | Title | Status | Size | Created | Agents | Commits |
+|---|---|---|---|---|---:|---:|
+| [sase-68.1](sase-68.1.md) | Survive the post-wait runner re-exec (root cause) | ✓ closed | small | 2026-07-15 | 1 | 1 |
+| [sase-68.2](sase-68.2.md) | Record failure artifacts on every runner exit path | ✓ closed | small | 2026-07-15 | 0 | 0 |
+| [sase-68.3](sase-68.3.md) | TUI fallback failure output for artifact-less agent deaths | ✓ closed | small | 2026-07-15 | 0 | 0 |
 
 ## Lineage
 
@@ -42,6 +54,6 @@ flowchart TD
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`2b96521`](https://github.com/sase-org/sase/commit/2b96521f53a4aa44a0aa9d494331d44362c93413) | fix(runner): preserve prompt across code refresh (sase-68.1) | [sase-68.1](sase-68.1.md) | 2026-07-15 23:11:13 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`2b96521`](https://github.com/sase-org/sase/commit/2b96521f53a4aa44a0aa9d494331d44362c93413) | fix(runner): preserve prompt across code refresh (sase-68.1) | [sase-68.1](sase-68.1.md) | 2026-07-15 19:11:13 EDT |

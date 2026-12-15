@@ -13,9 +13,12 @@
 
 | Relation | Artifact | Why |
 | --- | --- | --- |
+| implemented-by | [plan:202609/agent_session_ace_cutover_finish.md][1] | derived from the plan's `bead_id:` frontmatter field |
 | related | file:explicit:c1b4bdfa5d04bf58b7338f83 | attached via sase artifact create --bead |
 
 _Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/agent_session_ace_cutover_finish.md
 
 <!-- sase:links:end -->
 
@@ -38,12 +41,6 @@ Children: 5.1.6.1-4 closed previously; 5.1.6.5 closed done (ced0b15e0: retry-ses
 Integration: post-pause ACE commits (waiting chip 8e82089e8, deck picker ce1336eec, note wrap 204a4993e, command-line ea25ee2bf) add no agent-family copy. Four origin-only commits since HEAD (4e18680d3 zero-weight, 0b70c2c3d xprompt card, 7a5559cc7 note preview, e01d34651 command-line) already use agent-session naming; no remaining integration.
 
 just check (monitor 4s0jgas16mkg, tool 5534b3088505fbef) timed out at 1h during test (scoped) under load1 30-47; fmt/lint/mypy/symvision/SASE validation all passed; tests were SIGKILL incomplete, not a failed assertion. Equivalent isolation-pass contention (sase-12f / sase-19c / sase-19d), not remaining epic work. sase bead epic-symbols reported none.
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-17m.5.1.6.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-17m.5.1.6.land.md) | [sase-17m.5.1.6](sase-17m.5.1.6.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 

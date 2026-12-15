@@ -23,7 +23,7 @@ adopt-corrected-release: wait for the corrective core release, raise the floor, 
 
 - **Depends on:** [sase-i1.4.1](sase-i1.4.1.md) ✓ · ⧖ 2026-08-09
 - **Depends on:** [sase-i1.4.2](sase-i1.4.2.md) ✓ · ⧖ 2026-08-09
-- **Blocks:** [sase-i1.4.4](sase-i1.4.4.md) ◐ · ⧖ 2026-08-09
+- **Blocks:** [sase-i1.4.4](sase-i1.4.4.md) ✓ · ⧖ 2026-08-09
 
 ## Agents
 

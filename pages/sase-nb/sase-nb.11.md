@@ -3,9 +3,21 @@
 [Bead Pages](../README.md) / [sase-nb](README.md) / sase-nb.11
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-nb.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-nb.land.md) · **Assignee:** `sase-nb.11.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-nb.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-nb.land.md) · **Assignee:** `sase-nb.11.land`
 **Created:** 2026-08-16 21:04:24 EDT · **Closed:** 2026-08-16 22:13:21 EDT
 **Plan:** [202608/feature\_flags\_landing.md](https://github.com/sase-org/sase--plans/blob/main/202608/feature_flags_landing.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/feature_flags_landing.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/feature_flags_landing.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -38,7 +50,7 @@ GATE: 'just check' is green on HEAD 6000a54a1 - every lint gate, SASE validation
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-nb.11.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-nb.11.land/README.md) | [sase-nb.11](sase-nb.11.md) | 1 |
+| [bbugyi200.athena.sase-nb.11.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-nb.11.land.md) | [sase-nb.11](sase-nb.11.md) | 1 |
 
 ## Commits
 

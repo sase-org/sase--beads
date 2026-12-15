@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-3a](README.md) / sase-3a.45
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com`
-**Created:** 2026-05-13 02:14:01 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com`
+**Created:** 2026-05-12 22:14:01 EDT
 **Plan:** [sdd/plans/202605/pyvision\_test\_only\_public\_symbols\_cleanup.md](https://github.com/sase-org/sase--plans/blob/main/sdd/plans/202605/pyvision_test_only_public_symbols_cleanup.md)
 
 ## Description
@@ -15,9 +15,9 @@ IMPORTANT: Make sure to run the `just pyvision` command after you have removed t
 
 ## Notes
 
-Privatized git_query_wire_to_json_dict in src/sase/core/git_query_wire.py; removed public __all__ export and legacy wire-helper tests; removed Justfile suppression entry.
+[2026-05-13T02:14:01Z · bryanbugyi34@gmail.com] Privatized git_query_wire_to_json_dict in src/sase/core/git_query_wire.py; removed public __all__ export and legacy wire-helper tests; removed Justfile suppression entry.
 
 ## Dependencies
 
-- **Depends on:** [sase-3a.42](sase-3a.42.md) ✓
-- **Blocks:** [sase-3a.48](sase-3a.48.md) ✓
+- **Depends on:** [sase-3a.42](sase-3a.42.md) ✓ · ⧖ 2026-05-12
+- **Blocks:** [sase-3a.48](sase-3a.48.md) ✓ · ⧖ 2026-05-12

@@ -47,10 +47,12 @@ retry-policy: extend publication recovery wire types, centralize error classes a
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1nf.10.1.1][1] | Need the phase scope and design file | 3 |
-| read-by | [agent:sase-1nf.10.1.3][2] | Need prior phase work to consume Rust policy | 1 |
+| read-by | [agent:17s][1] | Research: find which stranded beads block the WAITING sase-1nv/sase-1nf landers since Nov 1 | 1 |
+| read-by | [agent:sase-1nf.10.1.1][2] | Need the phase scope and design file | 3 |
+| read-by | [agent:sase-1nf.10.1.3][3] | Need prior phase work to consume Rust policy | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1nf.10.1.1/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1nf.10.1.3/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.17s/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1nf.10.1.1/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1nf.10.1.3/README.md
 
 <!-- sase:referenced-by:end -->

@@ -17,8 +17,8 @@ tab-completion: decide whether the default main tab group is a leak when the age
 
 ## Dependencies
 
-- **Blocks:** [sase-1c1.12](sase-1c1.12.md) ◐ · ⧖ 2026-09-28
-- **Blocks:** [sase-1c1.13](sase-1c1.13.md) ◐ · ⧖ 2026-09-28
+- **Blocks:** [sase-1c1.12](sase-1c1.12.md) ✓ · ⧖ 2026-09-28
+- **Blocks:** [sase-1c1.13](sase-1c1.13.md) ✓ · ⧖ 2026-09-28
 
 ## Agents
 

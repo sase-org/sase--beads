@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-11l](README.md) / sase-11l.8
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0ls](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0ls.md) · **Assignee:** `sase-11l.8` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0ls](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0ls.md) · **Assignee:** `sase-11l.8` · **Size:** medium
 **Created:** 2026-09-15 22:46:05 EDT · **Closed:** 2026-09-16 15:30:59 EDT
 **Plan:** [202609/hold\_directive.md](https://github.com/sase-org/sase--plans/blob/main/202609/hold_directive.md)
 
@@ -35,3 +35,15 @@ hold-visibility: surface holds — held_by on queue markers, Agents-tab and agen
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`09cb008`](https://github.com/sase-org/sase/commit/09cb008b22ea90adbf87cdae583fd31491e6ee67) | feat(agent-hold): surface hold visibility in the TUI, doctor, and admission notifications | [sase-11l.8](sase-11l.8.md) | 2026-09-16 15:32:33 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.d.grk][1] | Need hold epic phase statuses to time the %hold memory recommendation | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.d.grk/README.md
+
+<!-- sase:referenced-by:end -->

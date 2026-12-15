@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-yf.3](sase-yf.3.md) / sase-yf.3.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-yf.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-yf.land.md) · **Assignee:** `sase-yf.3.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-yf.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-yf.land.md) · **Assignee:** `sase-yf.3.2` · **Size:** medium
 **Created:** 2026-09-08 12:51:25 EDT · **Closed:** 2026-09-08 18:14:12 EDT
 **Plan:** [202609/finish\_star\_model\_alias\_completion.md](https://github.com/sase-org/sase--plans/blob/main/202609/finish_star_model_alias_completion.md)
 
@@ -20,9 +20,3 @@ alias_visual_completion: finish the original visual contract, including the cano
 ## Dependencies
 
 - **Depends on:** [sase-yf.3.1](sase-yf.3.1.md) ✓ · ⧖ 2026-09-08
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-yf.3.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-yf.3.2/README.md) | [sase-yf.3.2](sase-yf.3.2.md) | 0 |

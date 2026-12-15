@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1aq.10](sase-1aq.10.md) / sase-1aq.10.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.23](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.23.md) · **Assignee:** `sase-1aq.10.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.23` · **Assignee:** `sase-1aq.10.4` · **Size:** medium
 **Created:** 2026-09-26 17:34:44 EDT · **Closed:** 2026-09-26 19:15:18 EDT
 **Plan:** [202609/finish\_1aq\_live\_closeout.md](https://github.com/sase-org/sase--plans/blob/main/202609/finish_1aq_live_closeout.md)
 
@@ -24,12 +24,6 @@ parity_landing: complete the production parity oracle and same-build live captur
 - **Depends on:** [sase-1aq.10.3](sase-1aq.10.3.md) ✓ · ⧖ 2026-09-26
 - **Blocks:** [sase-1aq.10.5](sase-1aq.10.5.md) ✓ · ⧖ 2026-09-26
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.sase-1aq.10.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1aq.10.4/README.md) | [sase-1aq.10.4](sase-1aq.10.4.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -38,6 +32,6 @@ parity_landing: complete the production parity oracle and same-build live captur
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1aq.10.5][1] | publish_memory must verify parity landing claims | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1aq.10.5/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1aq.10.5/README.md
 
 <!-- sase:referenced-by:end -->

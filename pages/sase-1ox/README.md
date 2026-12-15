@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202610/capacity_inspector_redesign.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202610/capacity_inspector_redesign.md
 
@@ -87,10 +87,14 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1ox.1--4][1] | Need parent epic DECISIONS, plan, and remaining phases for view-model close | 1 |
-| read-by | [agent:sase-1ox.3][2] | Need parent epic decisions and phase list | 1 |
+| read-by | [agent:research.79.cld][1] | Understand capacity inspector redesign principles before proposing model column | 1 |
+| read-by | [agent:research.79.final][2] | Check whether the capacity-inspector redesign epic is still in progress and causally owns _holding_kind | 1 |
+| read-by | [agent:sase-1ox.1--4][3] | Need parent epic DECISIONS, plan, and remaining phases for view-model close | 1 |
+| read-by | [agent:sase-1ox.3][4] | Need parent epic decisions and phase list | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ox.1.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ox.3/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.79.cld/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.79.final/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ox.1.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ox.3/README.md
 
 <!-- sase:referenced-by:end -->

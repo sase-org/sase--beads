@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-yw](README.md) / sase-yw.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0hg](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0hg.md) · **Assignee:** `sase-yw.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0hg](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0hg.md) · **Assignee:** `sase-yw.1` · **Size:** medium
 **Created:** 2026-09-09 10:55:22 EDT · **Closed:** 2026-09-09 11:25:00 EDT
 **Plan:** [202609/double\_star\_model\_completion.md](https://github.com/sase-org/sase--plans/blob/main/202609/double_star_model_completion.md)
 

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / sase-1wv
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.8p.plan](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.research.8p.plan.md) · **Assignee:** `sase-1wv.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.8p.plan` · **Assignee:** `sase-1wv.land`
 **Created:** 2026-12-08 18:44:57 EST · **Closed:** 2026-12-08 20:43:36 EST
 **Plan:** [202612/sase\_blog\_anchor\_fold\_cut.md](https://github.com/sase-org/sase--plans/blob/main/202612/sase_blog_anchor_fold_cut.md)
 
@@ -14,6 +14,8 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202612/sase_blog_anchor_fold_cut.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/sase_blog_anchor_fold_cut.md
 
@@ -48,16 +50,16 @@ epic-symbols: none. No sase-repo source changes.
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [sase-1wv.1](sase-1wv.1.md) | Add the abstractions section and place the bridge record | ✓ closed | medium | 2026-12-08 | 1 | 0 |
-| [sase-1wv.10](sase-1wv.10.md) | Prune empty sections, reconcile carries, sync, and verify the album | ✓ closed | medium | 2026-12-08 | 1 | 0 |
-| [sase-1wv.2](sase-1wv.2.md) | Apply the 54 accepted Recs plus the types\_of\_tokens and 74th-record riders | ✓ closed | medium | 2026-12-08 | 1 | 0 |
-| [sase-1wv.3](sase-1wv.3.md) | Fold Nadella and usage limits into the meta-harness and settle interfaces | ✓ closed | medium | 2026-12-08 | 1 | 0 |
-| [sase-1wv.4](sase-1wv.4.md) | Anchor the prompt composer and fold the Agents-tab tour | ✓ closed | medium | 2026-12-08 | 1 | 0 |
-| [sase-1wv.5](sase-1wv.5.md) | Recast artifact\_links around what works and rehome repos\_vs\_directories | ✓ closed | medium | 2026-12-08 | 1 | 0 |
-| [sase-1wv.6](sase-1wv.6.md) | Anchor the plugin architecture, fold mentors as a warning, rehome five\_layers | ✓ closed | medium | 2026-12-08 | 1 | 0 |
-| [sase-1wv.7](sase-1wv.7.md) | Shape the Future Work beat and fold monorepo scaling into the close | ✓ closed | medium | 2026-12-08 | 1 | 0 |
-| [sase-1wv.8](sase-1wv.8.md) | Fold agent\_archive with an accurate restore disclaimer | ✓ closed | small | 2026-12-08 | 1 | 0 |
-| [sase-1wv.9](sase-1wv.9.md) | Fold remote\_machines now with a pending claim | ✓ closed | small | 2026-12-08 | 1 | 0 |
+| [sase-1wv.1](sase-1wv.1.md) | Add the abstractions section and place the bridge record | ✓ closed | medium | 2026-12-08 | 0 | 0 |
+| [sase-1wv.10](sase-1wv.10.md) | Prune empty sections, reconcile carries, sync, and verify the album | ✓ closed | medium | 2026-12-08 | 0 | 0 |
+| [sase-1wv.2](sase-1wv.2.md) | Apply the 54 accepted Recs plus the types\_of\_tokens and 74th-record riders | ✓ closed | medium | 2026-12-08 | 0 | 0 |
+| [sase-1wv.3](sase-1wv.3.md) | Fold Nadella and usage limits into the meta-harness and settle interfaces | ✓ closed | medium | 2026-12-08 | 0 | 0 |
+| [sase-1wv.4](sase-1wv.4.md) | Anchor the prompt composer and fold the Agents-tab tour | ✓ closed | medium | 2026-12-08 | 0 | 0 |
+| [sase-1wv.5](sase-1wv.5.md) | Recast artifact\_links around what works and rehome repos\_vs\_directories | ✓ closed | medium | 2026-12-08 | 0 | 0 |
+| [sase-1wv.6](sase-1wv.6.md) | Anchor the plugin architecture, fold mentors as a warning, rehome five\_layers | ✓ closed | medium | 2026-12-08 | 0 | 0 |
+| [sase-1wv.7](sase-1wv.7.md) | Shape the Future Work beat and fold monorepo scaling into the close | ✓ closed | medium | 2026-12-08 | 0 | 0 |
+| [sase-1wv.8](sase-1wv.8.md) | Fold agent\_archive with an accurate restore disclaimer | ✓ closed | small | 2026-12-08 | 0 | 0 |
+| [sase-1wv.9](sase-1wv.9.md) | Fold remote\_machines now with a pending claim | ✓ closed | small | 2026-12-08 | 0 | 0 |
 
 ## Lineage
 
@@ -99,16 +101,6 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.sase-1wv.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1wv.1/README.md) | [sase-1wv.1](sase-1wv.1.md) | 0 |
-| [bbugyi200.apollo.sase-1wv.10](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1wv.10/README.md) | [sase-1wv.10](sase-1wv.10.md) | 0 |
-| [bbugyi200.apollo.sase-1wv.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1wv.2/README.md) | [sase-1wv.2](sase-1wv.2.md) | 0 |
-| [bbugyi200.apollo.sase-1wv.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1wv.3/README.md) | [sase-1wv.3](sase-1wv.3.md) | 0 |
-| [bbugyi200.apollo.sase-1wv.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1wv.4/README.md) | [sase-1wv.4](sase-1wv.4.md) | 0 |
-| [bbugyi200.apollo.sase-1wv.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1wv.5/README.md) | [sase-1wv.5](sase-1wv.5.md) | 0 |
-| [bbugyi200.apollo.sase-1wv.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1wv.6/README.md) | [sase-1wv.6](sase-1wv.6.md) | 0 |
-| [bbugyi200.apollo.sase-1wv.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1wv.7/README.md) | [sase-1wv.7](sase-1wv.7.md) | 0 |
-| [bbugyi200.apollo.sase-1wv.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1wv.8/README.md) | [sase-1wv.8](sase-1wv.8.md) | 0 |
-| [bbugyi200.apollo.sase-1wv.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1wv.9/README.md) | [sase-1wv.9](sase-1wv.9.md) | 0 |
 | [bbugyi200.apollo.sase-1wv.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1wv.land/README.md) | [sase-1wv](README.md) | 1 |
 
 ## Commits
@@ -116,3 +108,17 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase--plans | [`sase--plans@2939e92`](https://github.com/sase-org/sase--plans/commit/2939e92d3fb0b3c5e55526341f913d6c75a3d35d) | chore(plans): mark sase\_blog\_anchor\_fold\_cut plan done after landing sase-1wv | [sase-1wv](README.md) | 2026-12-08 21:29:22 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.98.mus][1] | research on merge-future-into-how-i-use blog task | 1 |
+| read-by | [agent:sase-1wv.land][2] | Need the epic scope, children, and linked plan file | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.98.mus/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1wv.land/README.md
+
+<!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-x7.5.1](sase-x7.5.1.md) / sase-x7.5.1.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-x7.5](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-x7.5.md) · **Assignee:** `sase-x7.5.1.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-x7.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-x7.5.md) · **Assignee:** `sase-x7.5.1.1` · **Size:** medium
 **Created:** 2026-09-10 05:59:54 EDT · **Closed:** 2026-09-10 06:24:58 EDT
 **Plan:** [202609/shared\_format\_bridge.md](https://github.com/sase-org/sase--plans/blob/main/202609/shared_format_bridge.md)
 
@@ -36,9 +36,3 @@ bridge-inventory: Close census gaps G5 and G2 and finding F6, refresh the per-ho
 
 - **Blocks:** [sase-x7.5.1.2](sase-x7.5.1.2.md) ◐ · ⧖ 2026-09-10
 - **Blocks:** [sase-x7.5.1.3](sase-x7.5.1.3.md) ✓ · ⧖ 2026-09-10
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-x7.5.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-x7.5.1.1/README.md) | [sase-x7.5.1.1](sase-x7.5.1.1.md) | 0 |

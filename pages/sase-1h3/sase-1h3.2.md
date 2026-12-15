@@ -41,7 +41,9 @@ manifest-wire: add the instruction manifest v1 wire types, closed vocabulary, in
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1h3.2--1][1] | verify phase scope and completion | 2 |
+| read-by | [agent:sase-1h3.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1h3.2.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1h3.land/README.md
 
 <!-- sase:referenced-by:end -->

@@ -27,8 +27,9 @@
 | related | [bead:sase-1d0][4] | Follow-up proposed during the bead note attachments epic; its plan and phases define the attachment grammar, stores, and surfaces |
 | related | [bead:sase-1da][5] | Defect from the bead note attachments epic; found during its landing |
 | related | [bead:sase-1db][6] | Hardening gap from the bead note attachments epic; found during its landing |
+| related | [bead:sase-1de][7] | Closed attachments epic whose commits introduced all three failures; its relaunched landing (note #13) may already fix some |
 
-_Plus 13 automatic references — see [Referenced By](#referenced-by)._
+_Plus 14 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202609/bead_note_attachments.md
 [2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1cy/README.md
@@ -36,6 +37,7 @@ _Plus 13 automatic references — see [Referenced By](#referenced-by)._
 [4]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1d0/README.md
 [5]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1da/README.md
 [6]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1db/README.md
+[7]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1de/README.md
 
 <!-- sase:links:end -->
 
@@ -92,7 +94,7 @@ DECLINED:
 
 [2026-09-30T05:29:32Z · sase-1ck.land--1] Epic landed via tale 202609/finish_bead_note_attachments.md. All 7 remaining defects fixed and proven: (1) terminology audit classifies the sase-core at_bearing_notes.jsonl corpus fixture as immutable history in patch_stitch_audit.py (test_patch_stitch_terminology_audit.py; audit exits 0; duplicate task sase-1cv closed); (2) doctor kitty helper exposed as public kitty_graphics_support, just symvision exits 0; (3) ('attachment','purge','reason') added to _DELIBERATELY_LITERAL_FREE_TEXT (test_every_bead_free_text_option_is_classified passes); (4) sase-core manifest validation dedups token names, just install rebuilt sase_core_rs (CLI reuse tests in test_cli_note_attachments.py); (5) attachment open and materialize_attachment_view force-fetch from the shared store (two-home tests in test_attachment_fetch.py; docs/beads.md and docs/cli.md updated); (6) init repo --check warns instead of creating the optional attachments-private clone (repo-init sidecar tests; sase validate passes without the clone); (7) styled show-batch chip spans computed on pager plain text via body_plain_text (new tests in test_show_images.py). Closeout verification this turn: just fix clean; focused suites green (tests/test_bead incl. attachment_*, cli_attach_verbs, cli_note_attachments, show_images, git_attachment_store, cli_at_path_values, attachment_large_files, attachment_lifecycle; ace/tui beads_attachment_views + bead_note_modal; terminology audit; repo-init sidecar tests; tool routing; llm_provider sync ceiling; pager document); sase tool run check passes every gate through 'committed plans' incl. symvision, mypy, and SASE validation. The final 'test (scoped)' stage escalated to the full 4689-file suite because the coverage baseline is 3682 commits stale (environmental, unrelated to this diff) and exceeds the foreground budget; the diff-scoped areas were instead verified directly: full tests/test_bead/ (2577 passed) plus pager/modals/doctor/routing/ceiling/repo-init chunks, all green. sase bead epic-symbols sase-1ck reports no entries; the 45 unused-public findings surfaced during closeout were resolved per Symvision policy (44 in-file-only helpers made private incl. test import updates, dead get_show_images_default plus its test deleted, dead _terminal_width deleted). Follow-up triage already recorded on this epic: tasks sase-1cy (beads.md attachments memory), sase-1cz (descriptions/create), sase-1d0 (prompt expansion/cross-bead reuse), sase-1d1 (artifact create --bead), sase-1d2 (gate/Telegram rendering), sase-1d3 (nvim highlighting), sase-1d4 (per-event history manifests). Declined: iTerm2/sixel (no user need), 1ck.1 pin bump (done), flag bead sase-1be (closed), 1ck.3/4.1.x origins (sase-1cm, closed), 4.1.2 fast-path (sase-1cn), 4.1.2 +1 attachments (fixe
 
-… and 6722 more characters
+… and 6702 more characters
 
 ## Attachments
 
@@ -107,8 +109,8 @@ DECLINED:
 | [sase-1ck.10](sase-1ck.10.md) | Remove the beta flag and finish docs | ✓ closed | medium | 2026-09-29 | 1 | 1 |
 | [sase-1ck.2](sase-1ck.2.md) | Local content-addressed attachment store and streaming ingest | ✓ closed | medium | 2026-09-29 | 1 | 1 |
 | [sase-1ck.3](sase-1ck.3.md) | Attachment wire, reducer, mutation APIs, and policy (sase-core) | ✓ closed | medium | 2026-09-29 | 1 | 2 |
-| [sase-1ck.4](sase-1ck.4.md) | Author and read attachments from the CLI (beta flag) | ✓ closed | large | 2026-09-29 | 1 | 0 |
-| [sase-1ck.5](sase-1ck.5.md) | Private attachments sidecar, upload outbox, and lazy fetch | ✓ closed | large | 2026-09-29 | 1 | 0 |
+| [sase-1ck.4](sase-1ck.4.md) | Author and read attachments from the CLI (beta flag) | ✓ closed | large | 2026-09-29 | 0 | 0 |
+| [sase-1ck.5](sase-1ck.5.md) | Private attachments sidecar, upload outbox, and lazy fetch | ✓ closed | large | 2026-09-29 | 0 | 0 |
 | [sase-1ck.6](sase-1ck.6.md) | Large-file store, background uploads, and progress | ✓ closed | medium | 2026-09-29 | 1 | 1 |
 | [sase-1ck.7](sase-1ck.7.md) | Image previews and full-fidelity viewing | ✓ closed | large | 2026-09-29 | 1 | 1 |
 | [sase-1ck.8](sase-1ck.8.md) | Beads pane attachments and add-note authoring UX | ✓ closed | medium | 2026-09-29 | 1 | 1 |
@@ -186,12 +188,10 @@ flowchart TD
 | [bbugyi200.athena.sase-1ck.10](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ck.10/README.md) | [sase-1ck.10](sase-1ck.10.md) | 1 |
 | [bbugyi200.athena.sase-1ck.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ck.2/README.md) | [sase-1ck.2](sase-1ck.2.md) | 1 |
 | [bbugyi200.athena.sase-1ck.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ck.3/README.md) | [sase-1ck.3](sase-1ck.3.md) | 1 |
-| [bbugyi200.athena.sase-1ck.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ck.4.md) | [sase-1ck.4](sase-1ck.4.md) | 0 |
 | [bbugyi200.athena.sase-1ck.4.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ck.4.1.1/README.md) | [sase-1ck.4.1.1](sase-1ck.4.1.1.md) | 1 |
 | [bbugyi200.athena.sase-1ck.4.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ck.4.1.2/README.md) | [sase-1ck.4.1.2](sase-1ck.4.1.2.md) | 1 |
 | [bbugyi200.athena.sase-1ck.4.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ck.4.1.3/README.md) | [sase-1ck.4.1.3](sase-1ck.4.1.3.md) | 1 |
 | [bbugyi200.athena.sase-1ck.4.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ck.4.1.land.md) | [sase-1ck.4.1](sase-1ck.4.1.md) | 2 |
-| [bbugyi200.athena.sase-1ck.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ck.5.md) | [sase-1ck.5](sase-1ck.5.md) | 0 |
 | [bbugyi200.athena.sase-1ck.5.1.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ck.5.1.1.md) | [sase-1ck.5.1.1](sase-1ck.5.1.1.md) | 1 |
 | [bbugyi200.athena.sase-1ck.5.1.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ck.5.1.2.md) | [sase-1ck.5.1.2](sase-1ck.5.1.2.md) | 1 |
 | [bbugyi200.athena.sase-1ck.5.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ck.5.1.3/README.md) | [sase-1ck.5.1.3](sase-1ck.5.1.3.md) | 1 |
@@ -249,7 +249,8 @@ flowchart TD
 | read-by | [agent:sase-1ck.10][10] | Need epic status and children for ga phase | 1 |
 | read-by | [agent:sase-1ck.8--1][11] | check epic context for follow-up triage | 1 |
 | read-by | [agent:sase-1ck.land][12] | Need the epic scope, children, and linked plan file | 1 |
-| read-by | [agent:sase-1d6.land][13] | Need salvage notes, reopen notes, and current status of the five recovered beads | 1 |
+| read-by | [agent:sase-1co.land][13] | Confirm relaunched sase-1ck landing carries the terminology/symvision fixes | 5 |
+| read-by | [agent:sase-1d6.land][14] | Need salvage notes, reopen notes, and current status of the five recovered beads | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0ub.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.30/README.md
@@ -263,6 +264,7 @@ flowchart TD
 [10]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ck.10/README.md
 [11]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ck.8.md
 [12]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ck.land/README.md
-[13]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1d6.land/README.md
+[13]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1co.land/README.md
+[14]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1d6.land/README.md
 
 <!-- sase:referenced-by:end -->

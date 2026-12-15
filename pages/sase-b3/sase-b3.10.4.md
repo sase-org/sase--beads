@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-b3.10](sase-b3.10.md) / sase-b3.10.4
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b3.10.4` · **Size:** small
-**Created:** 2026-07-30 10:57:17 UTC · **Closed:** 2026-07-30 11:58:58 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b3.10.4` · **Size:** small
+**Created:** 2026-07-30 06:57:17 EDT · **Closed:** 2026-07-30 07:58:58 EDT
 **Plan:** [202607/editor\_artifact\_ref\_parity.md](https://github.com/sase-org/sase--plans/blob/main/202607/editor_artifact_ref_parity.md)
 
 ## Description
@@ -17,7 +17,7 @@ land: correct the docs/editor.md reachability claims, publish the sase-core rele
 
 ## Dependencies
 
-- **Depends on:** [sase-b3.10.3](sase-b3.10.3.md) ✓
+- **Depends on:** [sase-b3.10.3](sase-b3.10.3.md) ✓ · ⧖ 2026-07-30
 
 ## Agents
 
@@ -27,7 +27,7 @@ land: correct the docs/editor.md reachability claims, publish the sase-core rele
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`5ff7b8a`](https://github.com/sase-org/sase/commit/5ff7b8ab899d014b5f8d4d2be7af6fe0a865213a) | docs: correct artifact-reference completion reachability claims | [sase-b3.10.4](sase-b3.10.4.md) | 2026-07-30 11:59:54 |
-| [`sase--plans@898f0fb`](https://github.com/sase-org/sase--plans/commit/898f0fb6a43a150f8d80c489ae2f22d55602d846) | docs: mark the editor artifact-ref parity plan done | [sase-b3.10.4](sase-b3.10.4.md) | 2026-07-30 12:01:56 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`5ff7b8a`](https://github.com/sase-org/sase/commit/5ff7b8ab899d014b5f8d4d2be7af6fe0a865213a) | docs: correct artifact-reference completion reachability claims | [sase-b3.10.4](sase-b3.10.4.md) | 2026-07-30 07:59:54 EDT |
+| sase--plans | [`sase--plans@898f0fb`](https://github.com/sase-org/sase--plans/commit/898f0fb6a43a150f8d80c489ae2f22d55602d846) | docs: mark the editor artifact-ref parity plan done | [sase-b3.10.4](sase-b3.10.4.md) | 2026-07-30 08:01:56 EDT |

@@ -3,8 +3,8 @@
 [Bead Pages](../README.md) / [sase-rs](README.md) / sase-rs.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.09g](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.09g.md) · **Assignee:** `sase-rs.4` · **Size:** medium
-**Created:** 2026-08-21 13:58:42 UTC · **Closed:** 2026-08-21 17:32:37 UTC
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.09g](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.09g.md) · **Assignee:** `sase-rs.4` · **Size:** medium
+**Created:** 2026-08-21 09:58:42 EDT · **Closed:** 2026-08-21 13:32:37 EDT
 **Plan:** [202608/feature\_flag\_control\_center.md](https://github.com/sase-org/sase--plans/blob/main/202608/feature_flag_control_center.md)
 
 ## Description
@@ -38,4 +38,4 @@ cli: add sorted sase flag disable and enable commands with rich and JSON results
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`c3679dc`](https://github.com/sase-org/sase/commit/c3679dcf1e8118e8c2d5c5f4723b34c9469f76ce) | feat(flags): add persistent sase flag enable and disable commands | [sase-rs.4](sase-rs.4.md) | 2026-08-21 17:35:03 UTC |
+| sase | [`c3679dc`](https://github.com/sase-org/sase/commit/c3679dcf1e8118e8c2d5c5f4723b34c9469f76ce) | feat(flags): add persistent sase flag enable and disable commands | [sase-rs.4](sase-rs.4.md) | 2026-08-21 13:35:03 EDT |

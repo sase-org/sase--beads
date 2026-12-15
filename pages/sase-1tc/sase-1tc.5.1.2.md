@@ -50,8 +50,10 @@ candidate_projection: replace full Python task hydration with a narrow Rust cand
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1tc.5.1.2][1] | Need the phase scope and design file | 1 |
 | read-by | [agent:sase-1tc.5.1.land][2] | Recheck child completion and parent link immediately before epic close | 2 |
+| read-by | [agent:sase-1tz.2.1.9][3] | Check whether the missing bead_triage_owner_candidates binding already has tracked resolution evidence | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1tc.5.1.2/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1tc.5.1.land/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1tz.2.1.9/README.md
 
 <!-- sase:referenced-by:end -->

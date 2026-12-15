@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1hi](README.md) / sase-1hi.8
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.5n](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.5n.md) · **Assignee:** `sase-1hi.8` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.5n` · **Assignee:** `sase-1hi.8` · **Size:** medium
 **Created:** 2026-10-07 18:48:31 EDT · **Closed:** 2026-10-08 03:05:21 EDT
 **Plan:** [202610/plan\_decisions.md](https://github.com/sase-org/sase--plans/blob/main/202610/plan_decisions.md)
 
@@ -40,6 +40,6 @@ guard: add a host-side, never-blocking finalizer check that warns when an agent 
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1hi.8--1][1] | Need phase scope | 2 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1hi.8.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1hi.8.md
 
 <!-- sase:referenced-by:end -->

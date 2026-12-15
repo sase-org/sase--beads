@@ -2,10 +2,22 @@
 
 [Bead Pages](../README.md) / sase-ap
 
-**Status:** ✓ closed · **Resolution:** canceled · **Type:** plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ap.land`
-**Created:** 2026-07-29 12:25:31 UTC · **Closed:** 2026-07-29 12:35:28 UTC
+**Status:** ✓ closed · **Resolution:** canceled · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ap.land`
+**Created:** 2026-07-29 08:25:31 EDT · **Closed:** 2026-07-29 08:35:28 EDT
 **Plan:** [202607/agent\_id\_reference\_syntax.md](https://github.com/sase-org/sase--plans/blob/main/202607/agent_id_reference_syntax.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202607/agent_id_reference_syntax.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202607/agent_id_reference_syntax.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -13,16 +25,16 @@ Every agent-name reference in one launch batch that shares an `{@<id>}` label re
 
 ## Phases
 
-| Bead | Title | Status | Size | Agents | Commits |
-|---|---|---|---|---:|---:|
-| [sase-ap.1](sase-ap.1.md) | Rust core \`{@\<id\>}\` template primitives | ✓ closed | small | 0 | 0 |
-| [sase-ap.2](sase-ap.2.md) | Python lexical plumbing for braced markers | ✓ closed | medium | 1 | 0 |
-| [sase-ap.3](sase-ap.3.md) | Xprompt-scoped id namespacing | ✓ closed | medium | 1 | 0 |
-| [sase-ap.4](sase-ap.4.md) | Batch-scoped id-to-token binding | ✓ closed | medium | 1 | 0 |
-| [sase-ap.5](sase-ap.5.md) | Whole-prompt id substitution before spawn | ✓ closed | medium | 1 | 0 |
-| [sase-ap.6](sase-ap.6.md) | Preserve clan membership across the runner code refresh | ✓ closed | small | 0 | 0 |
-| [sase-ap.7](sase-ap.7.md) | Migrate first-party xprompt swarms | ✓ closed | small | 1 | 0 |
-| [sase-ap.8](sase-ap.8.md) | Document the braced reference form | ✓ closed | small | 0 | 0 |
+| Bead | Title | Status | Size | Created | Agents | Commits |
+|---|---|---|---|---|---:|---:|
+| [sase-ap.1](sase-ap.1.md) | Rust core \`{@\<id\>}\` template primitives | ✓ closed | small | 2026-07-29 | 0 | 0 |
+| [sase-ap.2](sase-ap.2.md) | Python lexical plumbing for braced markers | ✓ closed | medium | 2026-07-29 | 1 | 0 |
+| [sase-ap.3](sase-ap.3.md) | Xprompt-scoped id namespacing | ✓ closed | medium | 2026-07-29 | 1 | 0 |
+| [sase-ap.4](sase-ap.4.md) | Batch-scoped id-to-token binding | ✓ closed | medium | 2026-07-29 | 1 | 0 |
+| [sase-ap.5](sase-ap.5.md) | Whole-prompt id substitution before spawn | ✓ closed | medium | 2026-07-29 | 1 | 0 |
+| [sase-ap.6](sase-ap.6.md) | Preserve clan membership across the runner code refresh | ✓ closed | small | 2026-07-29 | 0 | 0 |
+| [sase-ap.7](sase-ap.7.md) | Migrate first-party xprompt swarms | ✓ closed | small | 2026-07-29 | 1 | 0 |
+| [sase-ap.8](sase-ap.8.md) | Document the braced reference form | ✓ closed | small | 2026-07-29 | 0 | 0 |
 
 ## Lineage
 

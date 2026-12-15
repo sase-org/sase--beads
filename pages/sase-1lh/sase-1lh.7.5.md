@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-1lh.7](sase-1lh.7.md) / sase-1lh.7.5
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** superseded · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-1lh.7.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1lh.7.land.md) · **Assignee:** `sase-1lh.7.5.land`
-**Created:** 2026-10-16 20:23:07 EDT
+**Created:** 2026-10-16 20:23:07 EDT · **Closed:** 2026-10-19 08:51:18 EDT
 **Plan:** [202610/finish\_recapture\_release.md](https://github.com/sase-org/sase--plans/blob/main/202610/finish_recapture_release.md)
 
 <!-- sase:links:start -->
@@ -49,11 +49,7 @@ NEXT: two-phase child epic sase_plan_finish_deadline_release_target.md with pare
 
 [2026-10-17T04:20:34Z · sase-1lh.7.5.4.land] CHILD LANDING BLOCKER: sase-1lh.7.5.4 deadline repair is verified (151 focused tests pass), but its no-edit watcher closed canceled. Exact release-please 17.6.0 parsing of the host commit ignores Release-As before SASE provenance; a supported nested-commit block is verified to preserve the release directive. PR #299 remains 0.17.2 and PyPI 0.17.1. Current provenance/config integration failures are routed to sase-1m3 and the remaining-work child plan; recurring flake evidence is routed to sase-1ls, sase-1a7/sase-1i5, and existing sase-j7 note #78. The current child remains open and its linked plan is not done. See its full landing audit; no force-close or release success claim.
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1lh.7.5.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1lh.7.5.land.md) | [sase-1lh.7.5](sase-1lh.7.5.md) | 0 |
+[2026-10-19T12:51:18Z · sase-1mk.9.7.land] SUPERSEDED AFTER RELEASE PROOF: sase v0.18.0 is published and the compatible core, gates, install, corrected watcher, and required checks are verified. Stale release scope is superseded; preserved completed/canceled history and unrelated tracked work remain. Evidence: file:explicit:9081ec33b5a3236258f4df39.
 
 <!-- sase:referenced-by:start -->
 

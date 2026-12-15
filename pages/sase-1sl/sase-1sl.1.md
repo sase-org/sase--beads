@@ -19,8 +19,14 @@ core-capacity-scan: in the linked sase-core repo, add a statx-only live-marker p
 
 - **Blocks:** [sase-1sl.2](sase-1sl.2.md) ✓ · ⧖ 2026-11-12
 
-## Agents
+<!-- sase:referenced-by:start -->
 
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1sl.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1sl.1.md) | [sase-1sl.1](sase-1sl.1.md) | 0 |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1t3.10.1.land][1] | Check causal scope of capacity scan changes before creating the missing-field task | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1t3.10.1.land.md
+
+<!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-xy.5](sase-xy.5.md) / sase-xy.5.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-xy.5.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-xy.5.land.md) · **Assignee:** `sase-xy.5.5.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-xy.5.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-xy.5.land.md) · **Assignee:** `sase-xy.5.5.land`
 **Created:** 2026-09-07 20:23:09 EDT · **Closed:** 2026-09-08 02:01:38 EDT
 **Plan:** [202609/pager\_target\_landing\_repairs.md](https://github.com/sase-org/sase--plans/blob/main/202609/pager_target_landing_repairs.md)
 
@@ -31,4 +31,4 @@ Pager links use the complete semantic target and owning-repository contract on c
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-xy.5.5.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-xy.5.5.land.md) | [sase-xy.5.5](sase-xy.5.5.md) | 0 |
+| [bbugyi200.athena.sase-xy.5.5.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-xy.5.5.land.md) | [sase-xy.5.5](sase-xy.5.5.md) | 0 |

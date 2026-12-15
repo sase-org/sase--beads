@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-18d](README.md) / sase-18d.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0ra](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0ra.md) · **Assignee:** `sase-18d.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0ra](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0ra.md) · **Assignee:** `sase-18d.3` · **Size:** medium
 **Created:** 2026-09-24 16:28:32 EDT · **Closed:** 2026-09-24 19:04:04 EDT
 **Plan:** [202609/x\_kill\_removal\_reliability.md](https://github.com/sase-org/sase--plans/blob/main/202609/x_kill_removal_reliability.md)
 
@@ -46,8 +46,10 @@ tree-kill: add a shared terminator that finds an agent's whole process set (proc
 | --- | --- | --- | ---: |
 | read-by | [agent:0rt][1] | Understand whether the unused symbols are wired by a later phase of the same epic | 1 |
 | read-by | [agent:sase-18d.3][2] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-18d.7.land][3] | Resumed sase-18d land audit: need phase notes and PROPOSED FOLLOW-UPs | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.0rt/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-18d.3/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-18d.7.land/README.md
 
 <!-- sase:referenced-by:end -->

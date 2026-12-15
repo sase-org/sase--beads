@@ -21,7 +21,7 @@ toobig-lint-tail: split src/sase/core/tool_run.py and src/sase/tool/executor.py 
 
 ## Dependencies
 
-- **Blocks:** [sase-1c1.13](sase-1c1.13.md) ◐ · ⧖ 2026-09-28
+- **Blocks:** [sase-1c1.13](sase-1c1.13.md) ✓ · ⧖ 2026-09-28
 
 ## Agents
 

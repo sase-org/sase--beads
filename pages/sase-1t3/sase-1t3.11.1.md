@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202611/bounded_log_queries.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202611/bounded_log_queries.md
 
@@ -62,8 +62,10 @@ REMAINING EPIC WORK: bead_touches did not honor the shared contract that a query
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1t3.11.1.1][1] | Need parent epic DECISIONS and plan | 1 |
 | read-by | [agent:sase-1t3.11.1.4][2] | Need inherited epic decisions before implementing artifact-read phase | 1 |
+| read-by | [agent:sase-1t3.land][3] | Confirm nested child epic landing triaged its proposed follow-ups | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1t3.11.1.1/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1t3.11.1.4/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1t3.land/README.md
 
 <!-- sase:referenced-by:end -->

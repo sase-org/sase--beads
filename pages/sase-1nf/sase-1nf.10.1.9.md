@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | related | file:explicit:eaaaade9836ab612d5ce7c78 | attached via sase artifact create --bead |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -43,20 +43,20 @@ recovery-proof: verify installed revisions, preserve unique Apollo content befor
 
 - **Depends on:** [sase-1nf.10.1.8](sase-1nf.10.1.8.md) ✓ · ⧖ 2026-10-20
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1nf.10.1.9](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1nf.10.1.9.md) | [sase-1nf.10.1.9](sase-1nf.10.1.9.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1nf.10.1.9.1.6.5][1] | Carry forward the parent phase's existing production follow-ups in the acceptance report | 1 |
+| read-by | [agent:17s][1] | Research: find which stranded beads block the WAITING sase-1nv/sase-1nf landers since Nov 1 | 1 |
+| read-by | [agent:research.39.final][2] | Check status of the Apollo publication repair bead for research.39 consolidation | 1 |
+| read-by | [agent:research.3n.cld][3] | Read note #3 about Apollo job/tailnet Repository not found publication errors, a precedent for the same failure class | 1 |
+| read-by | [agent:sase-1nf.10.1.9.1.6.5][4] | Carry forward the parent phase's existing production follow-ups in the acceptance report | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1nf.10.1.9.1.6.5/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.17s/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.39.final/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.3n.cld/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1nf.10.1.9.1.6.5/README.md
 
 <!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-um.9](sase-um.9.md) / sase-um.9.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-um.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-um.land.md) · **Assignee:** `sase-um.9.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-um.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-um.land.md) · **Assignee:** `sase-um.9.2` · **Size:** medium
 **Created:** 2026-08-28 15:48:59 EDT · **Closed:** 2026-08-28 17:20:30 EDT
 **Plan:** [202608/release\_gate\_completion.md](https://github.com/sase-org/sase--plans/blob/main/202608/release_gate_completion.md)
 

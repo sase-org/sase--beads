@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-b7](README.md) / sase-b7.2
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b7.2` · **Size:** medium
-**Created:** 2026-07-30 12:53:17 UTC · **Closed:** 2026-07-30 13:17:01 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b7.2` · **Size:** medium
+**Created:** 2026-07-30 08:53:17 EDT · **Closed:** 2026-07-30 09:17:01 EDT
 **Plan:** [202607/vcs\_backed\_artifact\_capture.md](https://github.com/sase-org/sase--plans/blob/main/202607/vcs_backed_artifact_capture.md)
 
 ## Description
@@ -17,7 +17,7 @@ capture-policy: add a pure decision module that classifies every capture candida
 
 ## Dependencies
 
-- **Blocks:** [sase-b7.4](sase-b7.4.md) ✓
+- **Blocks:** [sase-b7.4](sase-b7.4.md) ✓ · ⧖ 2026-07-30
 
 ## Agents
 
@@ -27,6 +27,6 @@ capture-policy: add a pure decision module that classifies every capture candida
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`d309f95`](https://github.com/sase-org/sase/commit/d309f95370d8ecd8bda05e89b3e80057d3d6ca94) | feat: add authorship-aware artifact capture policy | [sase-b7.2](sase-b7.2.md) | 2026-07-30 13:18:52 |
+| sase | [`d309f95`](https://github.com/sase-org/sase/commit/d309f95370d8ecd8bda05e89b3e80057d3d6ca94) | feat: add authorship-aware artifact capture policy | [sase-b7.2](sase-b7.2.md) | 2026-07-30 09:18:52 EDT |

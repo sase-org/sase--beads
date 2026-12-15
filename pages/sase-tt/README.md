@@ -3,9 +3,23 @@
 [Bead Pages](../README.md) / sase-tt
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0do](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0do.md) · **Assignee:** `sase-tt.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0do](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0do.md) · **Assignee:** `sase-tt.land`
 **Created:** 2026-08-25 14:59:11 EDT · **Closed:** 2026-08-25 19:55:47 EDT
 **Plan:** [202608/artifacts\_query\_performance.md](https://github.com/sase-org/sase--plans/blob/main/202608/artifacts_query_performance.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/artifacts_query_performance.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:sase-u7][2] | sase-tt's landing commit 5a1b88683 added this test node and retired its sibling's flake-baseline evidence with a # fixed-at entry; this node was left without one and is now flaking live. |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/artifacts_query_performance.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-u7/README.md
+
+<!-- sase:links:end -->
 
 ## Description
 

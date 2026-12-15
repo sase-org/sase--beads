@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-17y](README.md) / sase-17y.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0qv](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0qv.md) · **Assignee:** `sase-17y.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0qv](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0qv.md) · **Assignee:** `sase-17y.2` · **Size:** medium
 **Created:** 2026-09-24 11:57:13 EDT · **Closed:** 2026-09-24 12:36:18 EDT
 **Plan:** [202609/bead\_relocation\_safe\_epic\_launch.md](https://github.com/sase-org/sase--plans/blob/main/202609/bead_relocation_safe_epic_launch.md)
 
@@ -41,7 +41,7 @@ launch-guard: replace the prompt and env text rewrite in launch_epic_bead_work w
 | read-by | [agent:sase-17y.2][2] | Need the phase scope and design file | 1 |
 | read-by | [agent:sase-17y.land][3] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0qz.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0qz.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-17y.2/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-17y.land/README.md
 

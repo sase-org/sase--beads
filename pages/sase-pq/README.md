@@ -2,10 +2,22 @@
 
 [Bead Pages](../README.md) / sase-pq
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.060](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.060.md) · **Assignee:** `sase-pq.land`
-**Created:** 2026-08-18 09:38:04 EDT
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.060](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.060.md) · **Assignee:** `sase-pq.land`
+**Created:** 2026-08-18 09:38:04 EDT · **Closed:** 2026-08-18 15:35:07 EDT
 **Plan:** [202608/task\_type\_gate\_presentation.md](https://github.com/sase-org/sase--plans/blob/main/202608/task_type_gate_presentation.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/task_type_gate_presentation.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/task_type_gate_presentation.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -32,6 +44,18 @@ EXPECTED FILE OVERLAP (this epic lands first; the flag epic will rebase onto it)
 
 No action is required from this epic beyond that one avoidance. Notes with the same content are on sase-pq.5 and sase-pq.7.
 
+[2026-08-18T19:35:07Z · sase-pq.land--4] Verified all 7 phases (chip, freeze, dense, detail, gates, refresh, prove) closed and confirmed against source: presentation.chip subject field, frozen task-type presentation at gate-creation time, toast/notification-row chips, gate detail pane + review modal chips, task-bead gate type declaration, pending-gate refresh on presentation change, and end-to-end proof/docs are all present in src/sase/notification_gates/, src/sase/task_type_gate_presentation.py, src/sase/bead/task_gate.py, and the ACE TUI modals/toasts, backed by tests/test_task_type_gate_surfaces.py and friends. No --epic-symbol entries remain for sase-pq.
+
+Integration check: no conflicting or duplicate work landed since epic start (2026-08-18T10:14Z, commit 4cca5f2ce). Only in-progress sibling epics sase-pv and sase-pw touch adjacent areas and will integrate with this epic's output themselves per coordination notes already recorded on sase-pq (the sase-pw.3 commit already re-keyed a stale --epic-symbol entry onto sase-pq and made monitor_row_is_settled private).
+
+Full check-full gate sweep (fmt, keep-sorted, ruff, mypy, flags, pyscripts, test-waits, changelog, patch-stitch-terminology, symvision, toobig, validate, validate-committed-plans, test-cost, selection-health) is green modulo four pre-existing, confirmed-unrelated issues, all now accounted for and routed:
+  1. mypy render.py:74 color_system arg-type error -- tracked as task sase-px (+1d).
+  2. symvision unused project_accent/project_accent_map -- landed under closed phase sase-pw.2, tracked via two DISCOVERED ISSUE notes on active epic sase-pw (to be consumed by sase-pw.4 or re-keyed).
+  3. flake test_on_alias_edited_offers_commit_when_in_repo -- tracked as sase-oh (in progress); did not reproduce in this run's test-cost pass.
+  4. 6 deterministic test failures in tests/test_workflow_executor.py::TestShouldHitl and tests/test_pooled_alias_single_consumption.py (model/pool-alias resolution silently falling back to the launch-default model) -- confirmed pre-existing by reproducing identically at commit 3df5c321b4 (immediately before sase-pq.1 landed) in an isolated worktree, and confirmed not epic-caused since sase-pq's 7 commits never touch llm_provider.py, workflow_executor.py, workflow_runner.py, or the pooled-alias code. Filed as new task sase-q4 (type ci, size large) since no existing bead matched; related context noted on sase-ks. While filing, hit the known sase-oi bug live (bead-create printed a stale pre-relocation ID, sase-q3, which was actually an unrelated bead) -- caught before any mutation landed on the wrong bead, and corroborated sase-oi with this reproduction.
+
+just symvision confirmed clean for sase-pq's own scope next.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -48,7 +72,7 @@ No action is required from this epic beyond that one avoidance. Notes with the s
 
 ```mermaid
 flowchart TD
-    n0["sase-pq: A task bead's type is legible on every gate notification surface [in_progress]"]
+    n0["sase-pq: A task bead's type is legible on every gate notification surface [closed]"]
     n1["sase-pq.1: A gate may declare one subject chip [closed]"]
     n2["sase-pq.2: Frozen task-type presentation [closed]"]
     n3["sase-pq.3: The toast and the notification row [closed]"]
@@ -86,7 +110,6 @@ flowchart TD
 | [bbugyi200.athena.sase-pq.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-pq.5/README.md) | [sase-pq.5](sase-pq.5.md) | 1 |
 | [bbugyi200.athena.sase-pq.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-pq.6/README.md) | [sase-pq.6](sase-pq.6.md) | 1 |
 | [bbugyi200.athena.sase-pq.7](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-pq.7.md) | [sase-pq.7](sase-pq.7.md) | 1 |
-| [bbugyi200.athena.sase-pq.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-pq.land/README.md) | [sase-pq](README.md) | 0 |
 
 ## Commits
 

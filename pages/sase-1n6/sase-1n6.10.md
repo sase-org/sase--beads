@@ -19,12 +19,6 @@ exit: confirm the human handover steps, watch the first real release through the
 
 - **Depends on:** [sase-1n6.9](sase-1n6.9.md) ✓ · ⧖ 2026-10-19
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1n6.10](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1n6.10.md) | [sase-1n6.10](sase-1n6.10.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

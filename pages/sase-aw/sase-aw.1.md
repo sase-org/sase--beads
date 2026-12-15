@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-aw](README.md) / sase-aw.1
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-aw.1` · **Size:** medium
-**Created:** 2026-07-29 20:59:03 UTC · **Closed:** 2026-07-29 21:22:04 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-aw.1` · **Size:** medium
+**Created:** 2026-07-29 16:59:03 EDT · **Closed:** 2026-07-29 17:22:04 EDT
 **Plan:** [202607/preview\_panel\_reader.md](https://github.com/sase-org/sase--plans/blob/main/202607/preview_panel_reader.md)
 
 ## Description
@@ -19,8 +19,8 @@ reader-core: add a reference field to PreviewPayload (chats/plans callers fill i
 
 ## Dependencies
 
-- **Blocks:** [sase-aw.2](sase-aw.2.md) ✓
-- **Blocks:** [sase-aw.3](sase-aw.3.md) ✓
+- **Blocks:** [sase-aw.2](sase-aw.2.md) ✓ · ⧖ 2026-07-29
+- **Blocks:** [sase-aw.3](sase-aw.3.md) ✓ · ⧖ 2026-07-29
 
 ## Agents
 
@@ -30,6 +30,6 @@ reader-core: add a reference field to PreviewPayload (chats/plans callers fill i
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`a4d026b`](https://github.com/sase-org/sase/commit/a4d026ba78e0406fa2f13701d2c56afbfd4b72cc) | feat(ace): turn preview modal into artifact reader | [sase-aw.1](sase-aw.1.md) | 2026-07-29 21:23:54 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`a4d026b`](https://github.com/sase-org/sase/commit/a4d026ba78e0406fa2f13701d2c56afbfd4b72cc) | feat(ace): turn preview modal into artifact reader | [sase-aw.1](sase-aw.1.md) | 2026-07-29 17:23:54 EDT |

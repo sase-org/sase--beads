@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-11l.11](sase-11l.11.md) / sase-11l.11.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-11l.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-11l.land.md) · **Assignee:** `sase-11l.11.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-11l.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-11l.land.md) · **Assignee:** `sase-11l.11.1` · **Size:** medium
 **Created:** 2026-09-18 18:08:41 EDT · **Closed:** 2026-09-18 21:29:01 EDT
 **Plan:** [202609/hold\_landing\_repairs.md](https://github.com/sase-org/sase--plans/blob/main/202609/hold_landing_repairs.md)
 

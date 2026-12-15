@@ -37,8 +37,10 @@ prompt-migration-protection: route the one-time legacy prompt migration through 
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1pu.1][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:research.30.cld][1] | research: phase timing in backlog epic chain | 1 |
+| read-by | [agent:sase-1pu.1][2] | Need the phase scope and design file | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1pu.1/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.30.cld/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1pu.1/README.md
 
 <!-- sase:referenced-by:end -->

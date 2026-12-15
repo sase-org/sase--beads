@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-z4.6](sase-z4.6.md) / sase-z4.6.5
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-z4.6.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-z4.6.land.md) · **Assignee:** `sase-z4.6.5.land`
-**Created:** 2026-09-10 13:23:40 EDT
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-z4.6.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-z4.6.land.md) · **Assignee:** `sase-z4.6.5.land`
+**Created:** 2026-09-10 13:23:40 EDT · **Closed:** 2026-09-14 08:49:08 EDT
 **Plan:** [202609/weighted\_capacity\_final\_acceptance.md](https://github.com/sase-org/sase--plans/blob/main/202609/weighted_capacity_final_acceptance.md)
 
 <!-- sase:links:start -->
@@ -129,3 +129,11 @@ import with "sase_core_rs is not importable in this environment"; the cargo targ
 empty, so restoring it is a cold Rust build. Every claim above is from reading source, git
 history, bead records, sase-core's git state, PyPI, and GitHub Actions run logs -- not from a
 green run. The child epic's core-pin phase is written to establish that build first.
+
+[2026-09-14T12:49:08Z · sase-z4.6.5.4.6.land.f0] Resumed hierarchical landing after child epic sase-z4.6.5.4 closed. Rechecked the parent audit, all three phases, child epic and descendant notes, linked plan, current source, epic commits, and drift through cb1076e855. The child completed the previously missing core pin, production-path weight-2 monitor/gate lifecycle, one-snapshot runtime/CLI/TUI parity, capacity-strip corpus, and research compatibility work. The user explicitly accepted source-integration proof with published sase-core-rs 0.34.26 plus current SASE/research sources instead of waiting for unpublished SASE 0.17.2 and research 0.3.0 wheels; no publication claim is made. Focused current-tree verification was 100 passed, 1 skipped, with only the already-routed later sase-10h explicit-zero monitor failure. Historical proposed follow-ups remain resolved, corroborated, or tracked on sase-q4, sase-ze, sase-yy.8, sase-x5, sase-10u, and sase-10h as recorded. No epic-symbol entries.
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-z4.6.5.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-z4.6.5.land.md) | [sase-z4.6.5](sase-z4.6.5.md) | 0 |

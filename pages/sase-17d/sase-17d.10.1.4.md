@@ -7,6 +7,18 @@
 **Created:** 2026-09-24 17:30:37 EDT · **Closed:** 2026-09-24 22:21:09 EDT
 **Plan:** [202609/deck\_cutover\_landing\_repairs.md](https://github.com/sase-org/sase--plans/blob/main/202609/deck_cutover_landing_repairs.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/deck_cutover_landing_repairs.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/deck_cutover_landing_repairs.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Every ACE visual test that still drives the deleted legacy Agents detail UI is migrated to the deck API (or deleted when its subject is gone), its goldens are regenerated and inspected, the coverage goldens and live screenshot checks that the cutover-goldens phase skipped are done, and `just fix-tui-screenshots --check` is clean apart from failures that reproduce without the cutover.

@@ -4,7 +4,7 @@
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.r7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.r7/README.md) · **Assignee:** `sase-dd.5` · **Size:** medium
-**Created:** 2026-08-01 13:53:51 UTC · **Closed:** 2026-08-01 15:28:42 UTC
+**Created:** 2026-08-01 09:53:51 EDT · **Closed:** 2026-08-01 11:28:42 EDT
 **Plan:** [202608/artifacts\_beads\_and\_files\_subtabs.md](https://github.com/sase-org/sase--plans/blob/main/202608/artifacts_beads_and_files_subtabs.md)
 
 ## Description
@@ -19,8 +19,8 @@ plans_focus: regroup the pane into pending proposals, plans linked from live bea
 
 ## Dependencies
 
-- **Depends on:** [sase-dd.1](sase-dd.1.md) ✓
-- **Blocks:** [sase-dd.6](sase-dd.6.md) ✓
+- **Depends on:** [sase-dd.1](sase-dd.1.md) ✓ · ⧖ 2026-08-01
+- **Blocks:** [sase-dd.6](sase-dd.6.md) ✓ · ⧖ 2026-08-01
 
 ## Agents
 
@@ -30,6 +30,6 @@ plans_focus: regroup the pane into pending proposals, plans linked from live bea
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`4d7b6fa`](https://github.com/sase-org/sase/commit/4d7b6fae40375402736182a4c8078a41826f96a9) | feat(tui): dedicate Plans pane to plan documents | [sase-dd.5](sase-dd.5.md) | 2026-08-01 15:32:03 |
+| sase | [`4d7b6fa`](https://github.com/sase-org/sase/commit/4d7b6fae40375402736182a4c8078a41826f96a9) | feat(tui): dedicate Plans pane to plan documents | [sase-dd.5](sase-dd.5.md) | 2026-08-01 11:32:03 EDT |

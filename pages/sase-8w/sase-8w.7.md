@@ -2,10 +2,22 @@
 
 [Bead Pages](../README.md) / [sase-8w](README.md) / sase-8w.7
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-8w.7.land`
-**Created:** 2026-07-23 23:12:58 UTC · **Closed:** 2026-07-24 01:36:25 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-8w.7.land`
+**Created:** 2026-07-23 19:12:58 EDT · **Closed:** 2026-07-23 21:36:25 EDT
 **Plan:** [202607/finish\_phase\_sizes.md](https://github.com/sase-org/sase--plans/blob/main/202607/finish_phase_sizes.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202607/finish_phase_sizes.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202607/finish_phase_sizes.md
+
+<!-- sase:links:end -->
 
 ## Description
 

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / sase-1x0
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.8v.plan](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.research.8v.plan.md) · **Assignee:** `sase-1x0.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.8v.plan` · **Assignee:** `sase-1x0.land`
 **Created:** 2026-12-09 16:54:22 EST · **Closed:** 2026-12-09 17:18:54 EST
 **Plan:** [202612/sase\_blog\_conclusion\_cue\_cards.md](https://github.com/sase-org/sase--plans/blob/main/202612/sase_blog_conclusion_cue_cards.md)
 
@@ -14,6 +14,8 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202612/sase_blog_conclusion_cue_cards.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/sase_blog_conclusion_cue_cards.md
 
@@ -41,8 +43,8 @@ FOLLOW-UP TRIAGE via /sase_new_task: searched all-status task reports, swept eve
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [sase-1x0.1](sase-1x0.1.md) | Write the five Conclusion cue cards and hide superseded notes | ✓ closed | medium | 2026-12-09 | 1 | 0 |
-| [sase-1x0.2](sase-1x0.2.md) | Independently review the regenerated close track and fix the cards | ✓ closed | medium | 2026-12-09 | 1 | 0 |
+| [sase-1x0.1](sase-1x0.1.md) | Write the five Conclusion cue cards and hide superseded notes | ✓ closed | medium | 2026-12-09 | 0 | 0 |
+| [sase-1x0.2](sase-1x0.2.md) | Independently review the regenerated close track and fix the cards | ✓ closed | medium | 2026-12-09 | 0 | 0 |
 
 ## Lineage
 
@@ -60,8 +62,6 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.sase-1x0.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1x0.1/README.md) | [sase-1x0.1](sase-1x0.1.md) | 0 |
-| [bbugyi200.apollo.sase-1x0.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1x0.2/README.md) | [sase-1x0.2](sase-1x0.2.md) | 0 |
 | [bbugyi200.apollo.sase-1x0.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1x0.land/README.md) | [sase-1x0](README.md) | 1 |
 
 ## Commits
@@ -69,3 +69,15 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase--plans | [`sase--plans@9ff66ec`](https://github.com/sase-org/sase--plans/commit/9ff66ecf2ed42a8e9d28262c5530d600689b45cb) | docs(plan): mark verified Conclusion cue-card epic sase-1x0 done | [sase-1x0](README.md) | 2026-12-09 17:22:11 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1x0.land][1] | Need the parent link | 3 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x0.land/README.md
+
+<!-- sase:referenced-by:end -->

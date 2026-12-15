@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-2i](README.md) / sase-2i.8
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com`
-**Created:** 2026-05-09 18:59:49 UTC · **Closed:** 2026-05-09 20:09:30 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com`
+**Created:** 2026-05-09 14:59:49 EDT · **Closed:** 2026-05-09 16:09:30 EDT
 **Plan:** [202605/docs\_markdown\_accuracy\_and\_clarity.md](https://github.com/sase-org/sase--plans/blob/main/202605/docs_markdown_accuracy_and_clarity.md)
 
 ## Description
@@ -17,14 +17,14 @@ If this is a docs/images prompt sidecar, verify the prompt, intended alt text, t
 
 ## Notes
 
-COMMIT: ddc98f86
+[2026-05-09T18:59:49Z · bryanbugyi34@gmail.com] COMMIT: ddc98f86
 
 ## Dependencies
 
-- **Depends on:** [sase-2i.5](sase-2i.5.md) ✓
+- **Depends on:** [sase-2i.5](sase-2i.5.md) ✓ · ⧖ 2026-05-09
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`8626f50`](https://github.com/sase-org/sase/commit/8626f50ac883acc08afdb55301892af1d9216f55) | docs: audit commit workflow docs (sase-2i.8) | [sase-2i.8](sase-2i.8.md) | 2026-05-09 20:09:43 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`8626f50`](https://github.com/sase-org/sase/commit/8626f50ac883acc08afdb55301892af1d9216f55) | docs: audit commit workflow docs (sase-2i.8) | [sase-2i.8](sase-2i.8.md) | 2026-05-09 16:09:43 EDT |

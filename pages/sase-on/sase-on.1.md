@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-on](README.md) / sase-on.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.04x](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.04x.md) · **Assignee:** `sase-on.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.04x](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.04x.md) · **Assignee:** `sase-on.1` · **Size:** medium
 **Created:** 2026-08-17 11:47:54 EDT · **Closed:** 2026-08-17 12:38:01 EDT
 **Plan:** [202608/task\_bead\_gate\_thresholds.md](https://github.com/sase-org/sase--plans/blob/main/202608/task_bead_gate_thresholds.md)
 

@@ -2,10 +2,24 @@
 
 [Bead Pages](../README.md) / [sase-1b](README.md) / sase-1b.3
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-1b.3`
-**Created:** 2026-04-29 20:04:09 UTC · **Closed:** 2026-04-29 20:38:14 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-1b.3`
+**Created:** 2026-04-29 16:04:09 EDT · **Closed:** 2026-04-29 16:38:14 EDT
 **Plan:** [202604/rust\_backend\_phase6\_default\_rust.md](https://github.com/sase-org/sase--plans/blob/main/202604/rust_backend_phase6_default_rust.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202604/rust_backend_phase6_phase6c_handoff.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| implemented-by | [plan:202604/rust_backend_phase6_phase6c_handoff_1.md][2] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202604/rust_backend_phase6_phase6c_handoff.md
+[2]: https://github.com/sase-org/sase--plans/blob/main/202604/rust_backend_phase6_phase6c_handoff_1.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -13,15 +27,15 @@ Prove default Rust can be strict for shipped operations without breaking intenti
 
 ## Notes
 
-COMMIT: 5cde1fe2
+[2026-04-29T20:04:09Z · bryanbugyi34@gmail.com] COMMIT: 5cde1fe2
 
 ## Dependencies
 
-- **Depends on:** [sase-1b.2](sase-1b.2.md) ✓
-- **Blocks:** [sase-1b.4](sase-1b.4.md) ✓
+- **Depends on:** [sase-1b.2](sase-1b.2.md) ✓ · ⧖ 2026-04-29
+- **Blocks:** [sase-1b.4](sase-1b.4.md) ✓ · ⧖ 2026-04-29
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`5a98bf7`](https://github.com/sase-org/sase/commit/5a98bf7707032e96fc8ffb01a951f2ffba7c4133) | chore: Phase 6C — backend contract audit and fallback tests (sase-1b.3) | [sase-1b.3](sase-1b.3.md) | 2026-04-29 20:38:18 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`5a98bf7`](https://github.com/sase-org/sase/commit/5a98bf7707032e96fc8ffb01a951f2ffba7c4133) | chore: Phase 6C — backend contract audit and fallback tests (sase-1b.3) | [sase-1b.3](sase-1b.3.md) | 2026-04-29 16:38:18 EDT |

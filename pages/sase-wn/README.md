@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-wn
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.kellys_mbp.o.f0` · **Assignee:** `sase-wn.land`
-**Created:** 2026-09-04 12:10:57 EDT
+**Created:** 2026-09-04 12:10:57 EDT · **Closed:** 2026-09-05 18:17:56 EDT
 **Plan:** [202609/sase\_idle\_cpu\_diet.md](https://github.com/sase-org/sase--plans/blob/main/202609/sase_idle_cpu_diet.md)
 
 <!-- sase:links:start -->
@@ -22,6 +22,10 @@
 ## Description
 
 An idle sase host (ace open, lumberjacks running, no agent work) drops from roughly four sustained cores of sase CPU to well under half a core — by eliminating per-chop interpreter boot waste, skipping chop subprocess spawns when their inputs are provably unchanged, replacing ace's unconditional full-disk refresh with cheap per-surface change tokens, caching immutable axe status reads, and reusing one sase-core release build across workspaces — all without changing chop cadence, subprocess isolation, timeout semantics, or user-visible TUI freshness.
+
+## Notes
+
+[2026-09-05T22:17:56Z · sase-wn.land] Auto-closed by `sase stitch create` after create_commit landed 4acd90b9c ("docs(perf): align runbook idle-CPU criterion with sase-wn.10 perf counters (sase-wn)"). No verification is implied by this note. Reopen with `sase bead open sase-wn`, or pass `-B|--do-not-close-bead` on mid-flight commits.
 
 ## Phases
 
@@ -42,7 +46,7 @@ An idle sase host (ace open, lumberjacks running, no agent work) drops from roug
 
 ```mermaid
 flowchart TD
-    n0["sase-wn: Idle CPU diet: stop sase from burning ~4 cores at rest [in_progress]"]
+    n0["sase-wn: Idle CPU diet: stop sase from burning ~4 cores at rest [closed]"]
     n1["sase-wn.1: Slim chop subprocess imports [closed]"]
     n2["sase-wn.10: Perf counters, budgets, and regression guardrails [closed]"]
     n3["sase-wn.2: Filesystem change-token trigger provider (sase-core) [closed]"]

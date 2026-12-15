@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-xe](README.md) / sase-xe.16
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.athena.08c` · **Assignee:** `sase-xe.16.land`
-**Created:** 2026-09-08 10:21:31 EDT
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.08c](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.08c.md) · **Assignee:** `sase-xe.16.land`
+**Created:** 2026-09-08 10:21:31 EDT · **Closed:** 2026-09-27 00:07:27 EDT
 **Plan:** [202609/remote\_dispatch\_completion.md](https://github.com/sase-org/sase--plans/blob/main/202609/remote_dispatch_completion.md)
 
 <!-- sase:links:start -->
@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202609/remote_dispatch_completion.md][1] | derived from the plan's `bead_id:` frontmatter field |
 | related | file:explicit:831bc61700629257ea205a90 | attached via sase artifact create --bead |
+
+_Plus 8 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202609/remote_dispatch_completion.md
 
@@ -58,3 +60,40 @@ Routing here rather than filing a new CI task bead given flag sase-z6 (ace_unifi
 [2026-09-14T01:59:27Z · sase-zt.6.5.land] DISCOVERED ISSUE: PROPOSED BY sase-zt.6.5.3 note #6. Current selection-health reports tests/gateway/test_bootstrap_issue.py::test_bootstrap_issue_enroll_hello_round_trip_through_real_gateway from dirty-tree full-lane records; it passed the phase final full test-cost run. No exact task matched. Routed here because this active epic owns remote bootstrap and real gateway acceptance; this is historical gate evidence, not a fresh reproduction.
 
 [2026-09-14T02:05:31Z · sase-zt.6.5.land] NODE-ID UPDATE for the sase-zt.6.5.3 note #6 proposal routed here: the current collectable ID is tests/dispatch/test_machine_bootstrap_real_gateway.py::test_bootstrap_issue_enroll_hello_round_trip_through_real_gateway.
+
+[2026-09-25T22:51:20Z · sase-17d.12.2--3] DISCOVERED ISSUE: tests/core/test_machine_setup_facade.py::test_classify_tailnet_discovery_never_infers_pin fails on clean HEAD: fixture health_observations fleet.supported_protocol_versions=[1] yields candidate detail "compatibility=incompatible; fleet protocol version is unsupported" instead of compatibility=compatible. installation_pin and machine_selector stay empty as asserted. Isolation 0.08s, also failed full just check ToolRun 181640206aaedbb9cd6afd796ecec0bd. Unrelated to spread-inspection; owned by this tailnet-discovery epic.
+
+[2026-09-27T04:07
+
+… and 821 more characters
+
+## Dependencies
+
+- **Blocks:** [sase-1ae.4](../sase-1ae/sase-1ae.4.md) ✓ · ⧖ 2026-09-26
+- **Blocks:** [sase-ya](../sase-ya/README.md) ✓ · ⧖ 2026-09-07
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:0sz][1] | Trace the unresolved remote-dispatch and memory-task blockers | 1 |
+| read-by | [agent:research.d.cld][2] | Audit memory bead sase-ya: check in-progress child epic scope | 1 |
+| read-by | [agent:research.d.final][3] | Check child/land state of epics blocking memory beads for consolidated audit | 3 |
+| read-by | [agent:sase-17d.12.land][4] | Need the epic scope | 1 |
+| read-by | [agent:sase-1aq.10.5][5] | publish_memory gate check on landed contracts | 1 |
+| read-by | [agent:sase-1aq.10.7.2][6] | Need dispatch chain status for viewer_matrix landing audit | 1 |
+| read-by | [agent:sase-1aq.10.7.5.5][7] | ancestor_landing audit: census note headers | 5 |
+| read-by | [agent:sase-1aq.10.7.5.6][8] | dispatch_memory scope check | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.0sz/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.d.cld/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.d.final/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-17d.12.land/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1aq.10.5/README.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1aq.10.7.2/README.md
+[7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1aq.10.7.5.5/README.md
+[8]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1aq.10.7.5.6/README.md
+
+<!-- sase:referenced-by:end -->

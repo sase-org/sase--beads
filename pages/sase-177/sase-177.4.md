@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-177](README.md) / sase-177.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0qc--1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0qc.md) · **Assignee:** `sase-177.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0qc--1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0qc.md) · **Assignee:** `sase-177.4` · **Size:** medium
 **Created:** 2026-09-23 17:47:11 EDT · **Closed:** 2026-09-23 18:37:25 EDT
 **Plan:** [202609/muse\_single\_turn\_normalization.md](https://github.com/sase-org/sase--plans/blob/main/202609/muse_single_turn_normalization.md)
 
@@ -44,7 +44,9 @@ wait-guidance: rewrite sase_monitor and sase_final skill sources, the core-memor
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-177.4][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:sase-177.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-177.4/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-177.land/README.md
 
 <!-- sase:referenced-by:end -->

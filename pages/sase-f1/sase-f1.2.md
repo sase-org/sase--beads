@@ -23,7 +23,7 @@ docs: add a tools/ generator that rewrites a marked block in docs/llms.md from t
 
 ## Dependencies
 
-- **Blocks:** [sase-f1.4](sase-f1.4.md) ✓
+- **Blocks:** [sase-f1.4](sase-f1.4.md) ✓ · ⧖ 2026-08-03
 
 ## Agents
 

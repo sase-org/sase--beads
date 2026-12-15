@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-9l](README.md) / sase-9l.1
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-9l.1` · **Size:** medium
-**Created:** 2026-07-25 14:56:27 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-9l.1` · **Size:** medium
+**Created:** 2026-07-25 10:56:27 EDT
 **Plan:** [202607/bead\_store\_pytest\_isolation.md](https://github.com/sase-org/sase--plans/blob/main/202607/bead_store_pytest_isolation.md)
 
 ## Description
@@ -13,11 +13,11 @@
 
 ## Notes
 
-Published SASE_PYTEST_SANDBOX_DIR per pytest worker; bounded checkout-marker, primary-workspace, and CLI workspace-context discovery; converted leaking fixtures to marker-backed in-sandbox resolution. Verification: 736 focused tests passed; plans-sidecar issues.jsonl SHA-256 and HEAD remained unchanged. just check passed formatting and all lint gates through mypy/symvision/toobig, then stopped on pre-existing generated sase_beads skill drift in the external chezmoi repo; committed-plan validation separately passed 3162 files with zero errors or warnings.
+[2026-07-25T15:17:49Z · bryanbugyi34@gmail.com] Published SASE_PYTEST_SANDBOX_DIR per pytest worker; bounded checkout-marker, primary-workspace, and CLI workspace-context discovery; converted leaking fixtures to marker-backed in-sandbox resolution. Verification: 736 focused tests passed; plans-sidecar issues.jsonl SHA-256 and HEAD remained unchanged. just check passed formatting and all lint gates through mypy/symvision/toobig, then stopped on pre-existing generated sase_beads skill drift in the external chezmoi repo; committed-plan validation separately passed 3162 files with zero errors or warnings.
 
 ## Dependencies
 
-- **Blocks:** [sase-9l.2](sase-9l.2.md) ✓
+- **Blocks:** [sase-9l.2](sase-9l.2.md) ✓ · ⧖ 2026-07-25
 
 ## Agents
 
@@ -27,6 +27,6 @@ Published SASE_PYTEST_SANDBOX_DIR per pytest worker; bounded checkout-marker, pr
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`5ae5e9a`](https://github.com/sase-org/sase/commit/5ae5e9a4dcdc51c496009259baa4e0625ba44b9c) | fix(tests): contain bead resolution in pytest sandbox (sase-9l.1) | [sase-9l.1](sase-9l.1.md) | 2026-07-25 15:19:11 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`5ae5e9a`](https://github.com/sase-org/sase/commit/5ae5e9a4dcdc51c496009259baa4e0625ba44b9c) | fix(tests): contain bead resolution in pytest sandbox (sase-9l.1) | [sase-9l.1](sase-9l.1.md) | 2026-07-25 11:19:11 EDT |

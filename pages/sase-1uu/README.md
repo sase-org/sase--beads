@@ -16,7 +16,7 @@
 | implemented-by | [plan:202611/artifact_link_aggregate_timeouts.md][1] | derived from the plan's `bead_id:` frontmatter field |
 | related | [bead:sase-1uv][2] | Epic sase-1uu added +4,146 chop-only first-paint bytes (snapshot memo and deadline-gated aggregate writes) through the eagerly imported artifact-link store |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202611/artifact_link_aggregate_timeouts.md
 [2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1uv/README.md
@@ -96,8 +96,10 @@ flowchart TD
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1uu.1][1] | Need parent plan state and original task context to verify phase scope and landed work | 1 |
 | read-by | [agent:sase-1uu.2][2] | Need epic notes | 1 |
+| read-by | [agent:sase-1uu.land][3] | Need the epic scope, children, and linked plan file | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1uu.1/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1uu.2/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1uu.land/README.md
 
 <!-- sase:referenced-by:end -->

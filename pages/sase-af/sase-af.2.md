@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-af](README.md) / sase-af.2
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-af.2` · **Size:** medium
-**Created:** 2026-07-28 12:54:18 UTC · **Closed:** 2026-07-28 13:33:06 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-af.2` · **Size:** medium
+**Created:** 2026-07-28 08:54:18 EDT · **Closed:** 2026-07-28 09:33:06 EDT
 **Plan:** [202607/lumberjack\_wait\_runners.md](https://github.com/sase-org/sase--plans/blob/main/202607/lumberjack_wait_runners.md)
 
 ## Description
@@ -19,8 +19,8 @@ sase_plumbing: add `wait_runners` to `LumberjackConfig`, parse it, add it to the
 
 ## Dependencies
 
-- **Depends on:** [sase-af.1](sase-af.1.md) ✓
-- **Blocks:** [sase-af.3](sase-af.3.md) ✓
+- **Depends on:** [sase-af.1](sase-af.1.md) ✓ · ⧖ 2026-07-28
+- **Blocks:** [sase-af.3](sase-af.3.md) ✓ · ⧖ 2026-07-28
 
 ## Agents
 
@@ -30,6 +30,6 @@ sase_plumbing: add `wait_runners` to `LumberjackConfig`, parse it, add it to the
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`bd630ec`](https://github.com/sase-org/sase/commit/bd630ec7316770881d33fb16b8b822e9a2a25948) | feat(axe): gate lumberjack launches by runner capacity (sase-af.2) | [sase-af.2](sase-af.2.md) | 2026-07-28 13:36:16 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`bd630ec`](https://github.com/sase-org/sase/commit/bd630ec7316770881d33fb16b8b822e9a2a25948) | feat(axe): gate lumberjack launches by runner capacity (sase-af.2) | [sase-af.2](sase-af.2.md) | 2026-07-28 09:36:16 EDT |

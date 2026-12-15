@@ -21,7 +21,7 @@ deck-convergence: repair loaded-detail repaint and Main card/layout convergence 
 
 ## Dependencies
 
-- **Blocks:** [sase-1kx.5.3.3.3.2](sase-1kx.5.3.3.3.2.md) ◐ · ⧖ 2026-10-15
+- **Blocks:** [sase-1kx.5.3.3.3.2](sase-1kx.5.3.3.3.2.md) ✓ · ⧖ 2026-10-15
 
 ## Agents
 
@@ -34,3 +34,15 @@ deck-convergence: repair loaded-detail repaint and Main card/layout convergence 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`4c34133`](https://github.com/sase-org/sase/commit/4c341334e76c20232e85a5be72ee8e470552ceb9) | fix(ace): repaint loaded Tool Runs detail and land Main spread scroll | [sase-1kx.5.3.3.3.1](sase-1kx.5.3.3.3.1.md) | 2026-10-15 07:46:19 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1kx.5.3.3.3.1--2][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1kx.5.3.3.3.1.md
+
+<!-- sase:referenced-by:end -->

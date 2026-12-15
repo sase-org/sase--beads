@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-b2](README.md) / sase-b2.5
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b2.5` · **Size:** small
-**Created:** 2026-07-30 01:33:33 UTC · **Closed:** 2026-07-30 02:36:12 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b2.5` · **Size:** small
+**Created:** 2026-07-29 21:33:33 EDT · **Closed:** 2026-07-29 22:36:12 EDT
 **Plan:** [202607/bead\_and\_agent\_artifact\_refs.md](https://github.com/sase-org/sase--plans/blob/main/202607/bead_and_agent_artifact_refs.md)
 
 ## Description
@@ -19,8 +19,8 @@ py_cli: expand `@bead:`/`@agent:` to their page paths at launch, make `sase arti
 
 ## Dependencies
 
-- **Depends on:** [sase-b2.4](sase-b2.4.md) ✓
-- **Blocks:** [sase-b2.8](sase-b2.8.md) ✓
+- **Depends on:** [sase-b2.4](sase-b2.4.md) ✓ · ⧖ 2026-07-29
+- **Blocks:** [sase-b2.8](sase-b2.8.md) ✓ · ⧖ 2026-07-29
 
 ## Agents
 
@@ -30,6 +30,6 @@ py_cli: expand `@bead:`/`@agent:` to their page paths at launch, make `sase arti
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`278e169`](https://github.com/sase-org/sase/commit/278e16952b95de02025a6f21f438db530362bc7d) | feat: support entity artifact references in prompt paths | [sase-b2.5](sase-b2.5.md) | 2026-07-30 02:38:21 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`278e169`](https://github.com/sase-org/sase/commit/278e16952b95de02025a6f21f438db530362bc7d) | feat: support entity artifact references in prompt paths | [sase-b2.5](sase-b2.5.md) | 2026-07-29 22:38:21 EDT |

@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-95](README.md) / sase-95.6
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-95.6` · **Size:** medium
-**Created:** 2026-07-25 12:07:25 UTC · **Closed:** 2026-07-25 18:17:57 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-95.6` · **Size:** medium
+**Created:** 2026-07-25 08:07:25 EDT · **Closed:** 2026-07-25 14:17:57 EDT
 **Plan:** [202607/background\_tasks.md](https://github.com/sase-org/sase--plans/blob/main/202607/background_tasks.md)
 
 ## Description
@@ -13,12 +13,12 @@
 
 ## Dependencies
 
-- **Depends on:** [sase-95.2](sase-95.2.md) ✓
-- **Depends on:** [sase-95.4](sase-95.4.md) ✓
-- **Blocks:** [sase-95.8](sase-95.8.md) ✓
+- **Depends on:** [sase-95.2](sase-95.2.md) ✓ · ⧖ 2026-07-25
+- **Depends on:** [sase-95.4](sase-95.4.md) ✓ · ⧖ 2026-07-25
+- **Blocks:** [sase-95.8](sase-95.8.md) ✓ · ⧖ 2026-07-25
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`8eafb2a`](https://github.com/sase-org/sase/commit/8eafb2aa587005f2499ada614e9542346bd4a066) | feat: Admin Center Tasks tab over the durable store (sase-95.6) | [sase-95.6](sase-95.6.md) | 2026-07-25 18:16:46 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`8eafb2a`](https://github.com/sase-org/sase/commit/8eafb2aa587005f2499ada614e9542346bd4a066) | feat: Admin Center Tasks tab over the durable store (sase-95.6) | [sase-95.6](sase-95.6.md) | 2026-07-25 14:16:46 EDT |

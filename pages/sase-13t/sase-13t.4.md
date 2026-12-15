@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-13t](README.md) / sase-13t.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.11](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.apollo.11.md) · **Assignee:** `sase-13t.4` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.11` · **Assignee:** `sase-13t.4` · **Size:** small
 **Created:** 2026-09-20 08:29:32 EDT · **Closed:** 2026-09-20 14:00:42 EDT
 **Plan:** [202609/pypi\_quota\_and\_release\_publishing.md](https://github.com/sase-org/sase--plans/blob/main/202609/pypi_quota_and_release_publishing.md)
 

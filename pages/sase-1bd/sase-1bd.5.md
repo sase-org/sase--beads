@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1bd](README.md) / sase-1bd.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.sase-1bd.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1bd.land.md) · **Assignee:** `sase-1bd.5.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.sase-1bd.land` · **Assignee:** `sase-1bd.5.land`
 **Created:** 2026-09-27 16:50:56 EDT · **Closed:** 2026-09-27 17:49:22 EDT
 **Plan:** [202609/update\_gear\_snapshots.md](https://github.com/sase-org/sase--plans/blob/main/202609/update_gear_snapshots.md)
 
@@ -14,6 +14,8 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202609/update_gear_snapshots.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202609/update_gear_snapshots.md
 
@@ -38,3 +40,15 @@ The restart-queued and failed gears have deterministic ACE PNG snapshot tests an
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase--plans | [`sase--plans@ba33a70`](https://github.com/sase-org/sase--plans/commit/ba33a70e29b8482d81beda164f144a8bbabba4ad) | chore(plans): mark the update-gear epic plans done | [sase-1bd.5](sase-1bd.5.md) | 2026-09-27 18:28:24 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1bd.5.land][1] | Need the parent link after close | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1bd.5.land/README.md
+
+<!-- sase:referenced-by:end -->

@@ -24,16 +24,13 @@ floor-check: add a sibling-floor satisfiability and joint-resolve check, wire it
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1my.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1my.3/README.md) | [sase-1my.3](sase-1my.3.md) | 4 |
+| [bbugyi200.athena.sase-1my.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1my.3/README.md) | [sase-1my.3](sase-1my.3.md) | 1 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`2d7c282`](https://github.com/sase-org/sase/commit/2d7c282b24e7f8cafe413f283980a9bd074851b6) | feat(release): add shared plugin release-dependency-floor check | [sase-1my.3](sase-1my.3.md) | 2026-10-19 11:53:40 EDT |
-| sase-github | [`sase-github@e4f8bf4`](https://github.com/sase-org/sase-github/commit/e4f8bf47c8b0e89b3b46b35369e3574fcf97d0ed) | ci: call the shared release-dependency-floor check | [sase-1my.3](sase-1my.3.md) | 2026-10-19 11:58:13 EDT |
-| sase-research-artifacts | [`sase-research-artifacts@0189278`](https://github.com/sase-org/sase-research-artifacts/commit/01892780223a935cde39e31223535d3197a19b11) | ci: call the shared release-dependency-floor check | [sase-1my.3](sase-1my.3.md) | 2026-10-19 12:01:36 EDT |
-| sase-telegram | [`sase-telegram@af65e20`](https://github.com/sase-org/sase-telegram/commit/af65e20ffbdb2e5d8e9f2ed22d8cd159a5a56daa) | ci: call the shared release-dependency-floor check | [sase-1my.3](sase-1my.3.md) | 2026-10-19 12:12:04 EDT |
 
 <!-- sase:referenced-by:start -->
 
@@ -41,10 +38,14 @@ floor-check: add a sibling-floor satisfiability and joint-resolve check, wire it
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1my.3][1] | Need the phase scope and design file | 1 |
-| read-by | [agent:sase-1my.5][2] | need floor-check details for safety-net doc | 1 |
+| read-by | [agent:research.2a.cld][1] | Understand E1 epic outcome for E3 readiness research | 1 |
+| read-by | [agent:sase-1my.3][2] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-1my.5][3] | need floor-check details for safety-net doc | 1 |
+| read-by | [agent:sase-1n6.1][4] | Need E1's accepted live retention plan output for core-release verification | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1my.3/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1my.5/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.2a.cld/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1my.3/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1my.5/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1n6.1/README.md
 
 <!-- sase:referenced-by:end -->

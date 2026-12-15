@@ -3,8 +3,8 @@
 [Bead Pages](../README.md) / sase-rz
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ▤ memory
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-rr.land--1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-rr.land.md) · **Assignee:** `sase-rz` · **Size:** small
-**Created:** 2026-08-21 19:53:08 UTC · **Closed:** 2026-08-22 16:43:25 UTC
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-rr.land--1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-rr.land.md) · **Assignee:** `sase-rz` · **Size:** small
+**Created:** 2026-08-21 15:53:08 EDT · **Closed:** 2026-08-22 12:43:25 EDT
 
 <!-- sase:links:start -->
 
@@ -53,4 +53,4 @@ flowchart TD
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`b351ceb`](https://github.com/sase-org/sase/commit/b351ceb33e3b06f294fec1ecea5fd370d8087fc9) | docs(memory): document the unconditional %final directive | [sase-rz](README.md) | 2026-08-22 16:45:38 UTC |
+| sase | [`b351ceb`](https://github.com/sase-org/sase/commit/b351ceb33e3b06f294fec1ecea5fd370d8087fc9) | docs(memory): document the unconditional %final directive | [sase-rz](README.md) | 2026-08-22 12:45:38 EDT |

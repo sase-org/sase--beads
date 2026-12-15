@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-ao](README.md) / sase-ao.1
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ao.1` · **Size:** small
-**Created:** 2026-07-29 11:46:22 UTC · **Closed:** 2026-07-29 11:54:26 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ao.1` · **Size:** small
+**Created:** 2026-07-29 07:46:22 EDT · **Closed:** 2026-07-29 07:54:26 EDT
 **Plan:** [202607/model\_alias\_completion.md](https://github.com/sase-org/sase--plans/blob/main/202607/model_alias_completion.md)
 
 ## Description
@@ -17,7 +17,7 @@ gate: make a leading `@` in a `%model:` value stay in model-argument context ins
 
 ## Dependencies
 
-- **Blocks:** [sase-ao.3](sase-ao.3.md) ✓
+- **Blocks:** [sase-ao.3](sase-ao.3.md) ✓ · ⧖ 2026-07-29
 
 ## Agents
 
@@ -27,6 +27,6 @@ gate: make a leading `@` in a `%model:` value stay in model-argument context ins
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`6405e40`](https://github.com/sase-org/sase/commit/6405e40eeb57d97909c601d5bc4764b61dae5f8b) | fix: keep leading model aliases in completion context | [sase-ao.1](sase-ao.1.md) | 2026-07-29 11:56:14 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`6405e40`](https://github.com/sase-org/sase/commit/6405e40eeb57d97909c601d5bc4764b61dae5f8b) | fix: keep leading model aliases in completion context | [sase-ao.1](sase-ao.1.md) | 2026-07-29 07:56:14 EDT |

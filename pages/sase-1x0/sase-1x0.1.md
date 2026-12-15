@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1x0](README.md) / sase-1x0.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.8v.plan](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.research.8v.plan.md) · **Assignee:** `sase-1x0.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.8v.plan` · **Assignee:** `sase-1x0.1` · **Size:** medium
 **Created:** 2026-12-09 16:54:23 EST · **Closed:** 2026-12-09 17:04:11 EST
 **Plan:** [202612/sase\_blog\_conclusion\_cue\_cards.md](https://github.com/sase-org/sase--plans/blob/main/202612/sase_blog_conclusion_cue_cards.md)
 
@@ -47,8 +47,14 @@ Draft fixes: the Recursive card now hands off to beat 2 (the draft said 'the clo
 
 - **Blocks:** [sase-1x0.2](sase-1x0.2.md) ✓ · ⧖ 2026-12-09
 
-## Agents
+<!-- sase:referenced-by:start -->
 
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.sase-1x0.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1x0.1/README.md) | [sase-1x0.1](sase-1x0.1.md) | 0 |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1x0.land][1] | Need the child scope and notes | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x0.land/README.md
+
+<!-- sase:referenced-by:end -->

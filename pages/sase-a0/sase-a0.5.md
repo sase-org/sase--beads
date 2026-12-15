@@ -2,10 +2,22 @@
 
 [Bead Pages](../README.md) / [sase-a0](README.md) / sase-a0.5
 
-**Status:** ✓ closed · **Resolution:** canceled · **Type:** plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-a0.5.land`
-**Created:** 2026-07-27 17:13:36 UTC · **Closed:** 2026-07-28 09:44:53 UTC
+**Status:** ✓ closed · **Resolution:** canceled · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-a0.5.land`
+**Created:** 2026-07-27 13:13:36 EDT · **Closed:** 2026-07-28 05:44:53 EDT
 **Plan:** [202607/finish\_sase\_a0.md](https://github.com/sase-org/sase--plans/blob/main/202607/finish_sase_a0.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202607/finish_sase_a0.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202607/finish_sase_a0.md
+
+<!-- sase:links:end -->
 
 ## Description
 

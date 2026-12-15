@@ -7,6 +7,18 @@
 **Created:** 2026-08-05 16:28:24 EDT · **Closed:** 2026-08-05 19:44:34 EDT
 **Plan:** [202608/bead\_create\_time.md](https://github.com/sase-org/sase--plans/blob/main/202608/bead_create_time.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/bead_create_time.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/bead_create_time.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Every SASE surface that displays a bead also displays when that bead was created, rendered through one shared presentation module so the glyph, color, wording, and timezone are identical everywhere, and so persisted or content-validated surfaces stay byte-stable.

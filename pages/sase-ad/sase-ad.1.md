@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-ad](README.md) / sase-ad.1
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ad.1` · **Size:** medium
-**Created:** 2026-07-28 11:43:33 UTC · **Closed:** 2026-07-28 12:12:21 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ad.1` · **Size:** medium
+**Created:** 2026-07-28 07:43:33 EDT · **Closed:** 2026-07-28 08:12:21 EDT
 **Plan:** [202607/fix\_family\_agent\_publication.md](https://github.com/sase-org/sase--plans/blob/main/202607/fix_family_agent_publication.md)
 
 ## Description
@@ -17,7 +17,7 @@ identity: make commit-time agent attribution resolve the running member's name r
 
 ## Dependencies
 
-- **Blocks:** [sase-ad.5](sase-ad.5.md) ✓
+- **Blocks:** [sase-ad.5](sase-ad.5.md) ✓ · ⧖ 2026-07-28
 
 ## Agents
 
@@ -27,6 +27,6 @@ identity: make commit-time agent attribution resolve the running member's name r
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`b201c92`](https://github.com/sase-org/sase/commit/b201c9200c8954b36c226dde675af52fd7b1b66d) | fix(commit): attribute family member runs correctly (sase-ad.1) | [sase-ad.1](sase-ad.1.md) | 2026-07-28 12:15:18 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`b201c92`](https://github.com/sase-org/sase/commit/b201c9200c8954b36c226dde675af52fd7b1b66d) | fix(commit): attribute family member runs correctly (sase-ad.1) | [sase-ad.1](sase-ad.1.md) | 2026-07-28 08:15:18 EDT |

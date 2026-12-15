@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-2s](README.md) / sase-2s.2
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com`
-**Created:** 2026-05-10 17:29:18 UTC · **Closed:** 2026-05-10 18:05:47 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com`
+**Created:** 2026-05-10 13:29:18 EDT · **Closed:** 2026-05-10 14:05:47 EDT
 **Plan:** [202605/diagram\_review.md](https://github.com/sase-org/sase--plans/blob/main/202605/diagram_review.md)
 
 ## Description
@@ -13,14 +13,14 @@ Inspect docs/images/commit-workflow*.png (and prompt sidecar if present) for cla
 
 ## Notes
 
-COMMIT: e5fbaa5c
+[2026-05-10T17:29:18Z · bryanbugyi34@gmail.com] COMMIT: e5fbaa5c
 
 ## Dependencies
 
-- **Blocks:** [sase-2s.8](sase-2s.8.md) ✓
+- **Blocks:** [sase-2s.8](sase-2s.8.md) ✓ · ⧖ 2026-05-10
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`73a766e`](https://github.com/sase-org/sase/commit/73a766e9a0fbd08b3df4c6950123ce29f68a4192) | chore: Critique commit-workflow infographic (sase-2s.2) | [sase-2s.2](sase-2s.2.md) | 2026-05-10 18:06:10 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`73a766e`](https://github.com/sase-org/sase/commit/73a766e9a0fbd08b3df4c6950123ce29f68a4192) | chore: Critique commit-workflow infographic (sase-2s.2) | [sase-2s.2](sase-2s.2.md) | 2026-05-10 14:06:10 EDT |

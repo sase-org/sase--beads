@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | related | file:explicit:9ee3e3420293f5b9d4e45d18 | attached via sase artifact create --bead |
 
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+
 <!-- sase:links:end -->
 
 ## Description
@@ -40,3 +42,17 @@ prove: after the installed sase includes the epic, measure commit-stage latency 
 - **Depends on:** [sase-1pt.3](sase-1pt.3.md) ✓ · ⧖ 2026-10-29
 - **Depends on:** [sase-1pt.4](sase-1pt.4.md) ✓ · ⧖ 2026-10-29
 - **Depends on:** [sase-1pt.7](sase-1pt.7.md) ✓ · ⧖ 2026-10-29
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.39.cld][1] | research: find prove/re-prove measurements of the async publication epic | 1 |
+| read-by | [agent:research.39.grk][2] | Need prove-phase measurements, landing residuals, and the original inline-restore rationale | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.39.cld/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.39.grk/README.md
+
+<!-- sase:referenced-by:end -->

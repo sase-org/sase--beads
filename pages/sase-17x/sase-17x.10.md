@@ -28,7 +28,7 @@ completion-extras: add the empty-state RECENT and derived "FOR <selection>" rows
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-17x.10](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-17x.10.md) | [sase-17x.10](sase-17x.10.md) | 1 |
+| [bbugyi200.athena.sase-17x.10](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-17x.10.md) | [sase-17x.10](sase-17x.10.md) | 1 |
 
 ## Commits
 

@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-bg](README.md) / sase-bg.5
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-bg.5` · **Size:** small
-**Created:** 2026-07-30 22:55:38 UTC · **Closed:** 2026-07-31 00:44:51 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-bg.5` · **Size:** small
+**Created:** 2026-07-30 18:55:38 EDT · **Closed:** 2026-07-30 20:44:51 EDT
 **Plan:** [202607/task\_beads.md](https://github.com/sase-org/sase--plans/blob/main/202607/task_beads.md)
 
 ## Description
@@ -17,8 +17,8 @@ pages-mobile: render the task type and ready status on published bead pages, adm
 
 ## Dependencies
 
-- **Blocks:** [sase-bg.10](sase-bg.10.md) ✓
-- **Depends on:** [sase-bg.3](sase-bg.3.md) ✓
+- **Blocks:** [sase-bg.10](sase-bg.10.md) ✓ · ⧖ 2026-07-30
+- **Depends on:** [sase-bg.3](sase-bg.3.md) ✓ · ⧖ 2026-07-30
 
 ## Agents
 
@@ -28,6 +28,6 @@ pages-mobile: render the task type and ready status on published bead pages, adm
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`2ce43ee`](https://github.com/sase-org/sase/commit/2ce43ee3e84c960fafa9326d15d8cd2f26475756) | feat(bead): show task type and ready status on pages and mobile | [sase-bg.5](sase-bg.5.md) | 2026-07-31 00:45:44 |
+| sase | [`2ce43ee`](https://github.com/sase-org/sase/commit/2ce43ee3e84c960fafa9326d15d8cd2f26475756) | feat(bead): show task type and ready status on pages and mobile | [sase-bg.5](sase-bg.5.md) | 2026-07-30 20:45:44 EDT |

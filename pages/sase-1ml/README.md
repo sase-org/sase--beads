@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / sase-1ml
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.21.linker.w0](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.research.21.linker.w0.md) · **Assignee:** `sase-1ml.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.21.linker.w0` · **Assignee:** `sase-1ml.land`
 **Created:** 2026-10-18 11:53:27 EDT · **Closed:** 2026-10-18 16:13:39 EDT
 **Plan:** [202610/research\_swarm\_mermaid\_diagrams.md](https://github.com/sase-org/sase--plans/blob/main/202610/research_swarm_mermaid_diagrams.md)
 
@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202610/research_swarm_mermaid_diagrams.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202610/research_swarm_mermaid_diagrams.md
 
@@ -41,8 +41,8 @@ A `#research_swarm` run with image or diagram work enabled gets zero to three va
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [sase-1ml.1](sase-1ml.1.md) | Diagram manifest producer and companion exclusion | ✓ closed | medium | 2026-10-18 | 1 | 1 |
-| [sase-1ml.2](sase-1ml.2.md) | Swarm diagrams flag and linker placement | ✓ closed | medium | 2026-10-18 | 1 | 1 |
+| [sase-1ml.1](sase-1ml.1.md) | Diagram manifest producer and companion exclusion | ✓ closed | medium | 2026-10-18 | 0 | 0 |
+| [sase-1ml.2](sase-1ml.2.md) | Swarm diagrams flag and linker placement | ✓ closed | medium | 2026-10-18 | 0 | 0 |
 
 ## Lineage
 
@@ -64,16 +64,12 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.sase-1ml.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1ml.1/README.md) | [sase-1ml.1](sase-1ml.1.md) | 1 |
-| [bbugyi200.apollo.sase-1ml.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1ml.2/README.md) | [sase-1ml.2](sase-1ml.2.md) | 1 |
 | [bbugyi200.apollo.sase-1ml.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1ml.land/README.md) | [sase-1ml](README.md) | 1 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase-research-artifacts | [`sase-research-artifacts@c56e3f7`](https://github.com/sase-org/sase-research-artifacts/commit/c56e3f707b04b5cf9507dabf73e4063d4a9f8439) | feat(diagrams): add #research/diagrams macro and diagram manifest exclusion | [sase-1ml.1](sase-1ml.1.md) | 2026-10-18 12:41:55 EDT |
-| sase-research-artifacts | [`sase-research-artifacts@da1c380`](https://github.com/sase-org/sase-research-artifacts/commit/da1c3809ca8880ae6d54c08f6bcb05a141db5f22) | feat(research-swarm): add diagrams flag and linker placement | [sase-1ml.2](sase-1ml.2.md) | 2026-10-18 15:27:00 EDT |
 | sase--plans | [`sase--plans@0df5674`](https://github.com/sase-org/sase--plans/commit/0df56743e674700d105c13213a0eeb0420ac4cff) | docs(plans): mark Mermaid handoff epic complete | [sase-1ml](README.md) | 2026-10-18 16:24:08 EDT |
 
 <!-- sase:referenced-by:start -->
@@ -84,8 +80,10 @@ flowchart TD
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1ml.1][1] | Need epic decisions | 1 |
 | read-by | [agent:sase-1ml.2][2] | Need parent epic DECISIONS that this phase must honor | 2 |
+| read-by | [agent:sase-1ml.land][3] | Need the parent link | 4 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1ml.1/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1ml.2/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ml.1/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ml.2/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ml.land/README.md
 
 <!-- sase:referenced-by:end -->

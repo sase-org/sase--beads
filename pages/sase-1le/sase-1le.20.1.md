@@ -18,7 +18,7 @@
 | related | file:explicit:5af1bbdc270440d8260ebb21 | attached via sase artifact create --bead |
 | related | file:explicit:6243ebd33d7b5ba43264a0b8 | attached via sase artifact create --bead |
 
-_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202610/docs_decompose.md
 
@@ -92,14 +92,16 @@ Applied the approved carry-over patch and repaired docs_moves/docs_split heading
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1le.20.1.7][1] | Need to determine whether the mypy failures in docs split tooling fall within this active epic | 1 |
-| read-by | [agent:sase-1le.20.1.8][2] | Confirm whether the active docs-decomposition sub-epic already owns this exact mypy gate failure | 1 |
-| read-by | [agent:sase-1lh.1][3] | Need to report docs restructuring regressions fixed by gate-fix and avoid duplicate work | 1 |
-| read-by | [agent:sase-1lh.7.5.2][4] | Need the active docs owner’s latest notes before reconciling the listed anchor and help regressions | 1 |
+| read-by | [agent:sase-1le.20.1.17][1] | Confirm this active documentation-decomposition epic owns the mypy failures in its documentation tooling | 1 |
+| read-by | [agent:sase-1le.20.1.7][2] | Need to determine whether the mypy failures in docs split tooling fall within this active epic | 1 |
+| read-by | [agent:sase-1le.20.1.8][3] | Confirm whether the active docs-decomposition sub-epic already owns this exact mypy gate failure | 1 |
+| read-by | [agent:sase-1lh.1][4] | Need to report docs restructuring regressions fixed by gate-fix and avoid duplicate work | 1 |
+| read-by | [agent:sase-1lh.7.5.2][5] | Need the active docs owner’s latest notes before reconciling the listed anchor and help regressions | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1le.20.1.7/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1le.20.1.8/README.md
-[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1lh.1/README.md
-[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1lh.7.5.2/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1le.20.1.17/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1le.20.1.7/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1le.20.1.8/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1lh.1/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1lh.7.5.2/README.md
 
 <!-- sase:referenced-by:end -->

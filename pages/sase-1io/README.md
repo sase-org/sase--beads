@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-1io
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** canceled · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0ys](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0ys.md) · **Assignee:** `sase-1io.land`
-**Created:** 2026-10-09 03:55:08 EDT
+**Created:** 2026-10-09 03:55:08 EDT · **Closed:** 2026-10-11 09:09:32 EDT
 **Plan:** [202610/release\_v0\_18\_0.md](https://github.com/sase-org/sase--plans/blob/main/202610/release_v0_18_0.md)
 
 <!-- sase:links:start -->
@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202610/release_v0_18_0.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202610/release_v0_18_0.md
 
@@ -34,36 +34,36 @@ Every sase and sase-core CI lane is green, a sase-core-rs release carrying every
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [sase-1io.1](sase-1io.1.md) | Fix the red sase-core master CI | ✓ closed | medium | 2026-10-09 | 1 | 1 |
-| [sase-1io.2](sase-1io.2.md) | Cut and publish the sase-core-rs release | ✓ closed | medium | 2026-10-09 | 1 | 0 |
+| [sase-1io.2](sase-1io.2.md) | Cut and publish the sase-core-rs release | ✓ closed | medium | 2026-10-09 | 0 | 0 |
 | [sase-1io.3](sase-1io.3.md) | Fix the sase Master Gate failures | ✓ closed | medium | 2026-10-09 | 1 | 1 |
 | [sase-1io.4](sase-1io.4.md) | Fix the Full CI-only failures | ✓ closed | medium | 2026-10-09 | 1 | 1 |
 | [sase-1io.5](sase-1io.5.md) | Prove every release gate green | ✓ closed | medium | 2026-10-09 | 1 | 1 |
-| [sase-1io.6](sase-1io.6.md) | Merge the release PR and publish v0.18.0 | ✓ closed | medium | 2026-10-09 | 1 | 0 |
+| [sase-1io.6](sase-1io.6.md) | Merge the release PR and publish v0.18.0 | ✓ closed | medium | 2026-10-09 | 0 | 0 |
 
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["sase-1io: Turn CI green and ship sase v0.18.0 to PyPI [in_progress]"]
+    n0["sase-1io: Turn CI green and ship sase v0.18.0 to PyPI [closed]"]
     n1["sase-1io.1: Fix the red sase-core master CI [closed]"]
     n2["sase-1io.2: Cut and publish the sase-core-rs release [closed]"]
     n3["sase-1io.3: Fix the sase Master Gate failures [closed]"]
     n4["sase-1io.4: Fix the Full CI-only failures [closed]"]
     n5["sase-1io.5: Prove every release gate green [closed]"]
     n6["sase-1io.6: Merge the release PR and publish v0.18.0 [closed]"]
-    n7["sase-1io.7: Fix the read-model cache race, cut sase-core-rs, and ship sase v0.18.0 [in_progress]"]
+    n7["sase-1io.7: Fix the read-model cache race, cut sase-core-rs, and ship sase v0.18.0 [closed]"]
     n8["sase-1io.7.1: Make the sase-core read-model cache safe under concurrent access [closed]"]
     n9["sase-1io.7.2: Clear the remaining sase Master Gate failures [closed]"]
     n10["sase-1io.7.3: Clear the Full CI-only failures [closed]"]
     n11["sase-1io.7.4: Cut and publish the sase-core-rs release [closed]"]
     n12["sase-1io.7.5: Prove the release gates green, merge PR 299, and publish v0.18.0 [closed]"]
-    n13["sase-1io.7.6: Clear the last Full CI reds and ship sase v0.18.0 [in_progress]"]
+    n13["sase-1io.7.6: Clear the last Full CI reds and ship sase v0.18.0 [closed]"]
     n14["sase-1io.7.6.1: Make the bead-scale perf gate measure what it claims [closed]"]
     n15["sase-1io.7.6.2: Fix the dropped Reply-card switch in the Agents deck visual tests [closed]"]
     n16["sase-1io.7.6.3: Prove the release gates green, merge PR 299, and publish v0.18.0 [closed]"]
-    n17["sase-1io.7.6.4: Fix the popped-pane catalog reload and ship sase v0.18.0 [in_progress]"]
+    n17["sase-1io.7.6.4: Fix the popped-pane catalog reload and ship sase v0.18.0 [closed]"]
     n18["sase-1io.7.6.4.1: Stop a popped plugins pane from reloading its catalog [closed]"]
-    n19["sase-1io.7.6.4.2: Ship sase v0.18.0 once the blocking epics have landed [in_progress]"]
+    n19["sase-1io.7.6.4.2: Ship sase v0.18.0 once the blocking epics have landed [closed]"]
     n0 --> n1
     n0 --> n2
     n0 --> n3
@@ -102,25 +102,17 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-1io.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1io.1/README.md) | [sase-1io.1](sase-1io.1.md) | 1 |
-| [bbugyi200.athena.sase-1io.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1io.2.md) | [sase-1io.2](sase-1io.2.md) | 0 |
 | [bbugyi200.athena.sase-1io.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1io.3/README.md) | [sase-1io.3](sase-1io.3.md) | 1 |
 | [bbugyi200.athena.sase-1io.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1io.4.md) | [sase-1io.4](sase-1io.4.md) | 1 |
 | [bbugyi200.athena.sase-1io.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1io.5/README.md) | [sase-1io.5](sase-1io.5.md) | 1 |
-| [bbugyi200.athena.sase-1io.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1io.6/README.md) | [sase-1io.6](sase-1io.6.md) | 0 |
 | [bbugyi200.athena.sase-1io.7.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1io.7.1/README.md) | [sase-1io.7.1](sase-1io.7.1.md) | 1 |
 | [bbugyi200.athena.sase-1io.7.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1io.7.2.md) | [sase-1io.7.2](sase-1io.7.2.md) | 1 |
 | [bbugyi200.athena.sase-1io.7.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1io.7.3.md) | [sase-1io.7.3](sase-1io.7.3.md) | 1 |
-| [bbugyi200.athena.sase-1io.7.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1io.7.4.md) | [sase-1io.7.4](sase-1io.7.4.md) | 0 |
 | [bbugyi200.athena.sase-1io.7.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1io.7.5.md) | [sase-1io.7.5](sase-1io.7.5.md) | 1 |
 | [bbugyi200.athena.sase-1io.7.6.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1io.7.6.1/README.md) | [sase-1io.7.6.1](sase-1io.7.6.1.md) | 1 |
 | [bbugyi200.athena.sase-1io.7.6.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1io.7.6.2.md) | [sase-1io.7.6.2](sase-1io.7.6.2.md) | 1 |
 | [bbugyi200.athena.sase-1io.7.6.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1io.7.6.3.md) | [sase-1io.7.6.3](sase-1io.7.6.3.md) | 1 |
 | [bbugyi200.athena.sase-1io.7.6.4.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1io.7.6.4.1/README.md) | [sase-1io.7.6.4.1](sase-1io.7.6.4.1.md) | 1 |
-| [bbugyi200.athena.sase-1io.7.6.4.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1io.7.6.4.2/README.md) | [sase-1io.7.6.4.2](sase-1io.7.6.4.2.md) | 0 |
-| [bbugyi200.athena.sase-1io.7.6.4.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1io.7.6.4.land/README.md) | [sase-1io.7.6.4](sase-1io.7.6.4.md) | 0 |
-| [bbugyi200.athena.sase-1io.7.6.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1io.7.6.land.md) | [sase-1io.7.6](sase-1io.7.6.md) | 0 |
-| [bbugyi200.athena.sase-1io.7.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1io.7.land.md) | [sase-1io.7](sase-1io.7.md) | 0 |
-| [bbugyi200.athena.sase-1io.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1io.land.md) | [sase-1io](README.md) | 0 |
 
 ## Commits
 
@@ -145,14 +137,16 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1io.1][1] | Need parent epic DECISIONS and plan | 1 |
-| read-by | [agent:sase-1io.3][2] | Need epic DECISIONS and plan context | 2 |
-| read-by | [agent:sase-1io.4--1][3] | need epic DECISIONS and escalation rule before closing phase sase-1io.4 | 3 |
-| read-by | [agent:sase-1io.5][4] | Need epic DECISIONS for phase close | 2 |
+| read-by | [agent:research.5g.grk][1] | Characterize recurring sase-core CI failures, flake catalog, and current master-red work | 1 |
+| read-by | [agent:sase-1io.1][2] | Need parent epic DECISIONS and plan | 1 |
+| read-by | [agent:sase-1io.3][3] | Need epic DECISIONS and plan context | 2 |
+| read-by | [agent:sase-1io.4--1][4] | need epic DECISIONS and escalation rule before closing phase sase-1io.4 | 3 |
+| read-by | [agent:sase-1io.5][5] | Need epic DECISIONS for phase close | 2 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1io.1/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1io.3/README.md
-[3]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1io.4.md
-[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1io.5/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.5g.grk/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1io.1/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1io.3/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1io.4.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1io.5/README.md
 
 <!-- sase:referenced-by:end -->

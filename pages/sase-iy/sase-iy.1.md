@@ -17,10 +17,4 @@ closeouts: confirm on current master that the sase-ii mtime-cache node and both 
 
 ## Dependencies
 
-- **Blocks:** [sase-iy.5](sase-iy.5.md) ◐ · ⧖ 2026-08-10
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-iy.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-iy.1/README.md) | [sase-iy.1](sase-iy.1.md) | 0 |
+- **Blocks:** [sase-iy.5](sase-iy.5.md) ✓ · ⧖ 2026-08-10

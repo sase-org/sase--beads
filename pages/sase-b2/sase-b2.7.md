@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-b2](README.md) / sase-b2.7
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b2.7` · **Size:** medium
-**Created:** 2026-07-30 01:33:43 UTC · **Closed:** 2026-07-30 03:00:11 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b2.7` · **Size:** medium
+**Created:** 2026-07-29 21:33:43 EDT · **Closed:** 2026-07-29 23:00:11 EDT
 **Plan:** [202607/bead\_and\_agent\_artifact\_refs.md](https://github.com/sase-org/sase--plans/blob/main/202607/bead_and_agent_artifact_refs.md)
 
 ## Description
@@ -19,8 +19,8 @@ py_copy: make `%@` on an epic/phase row copy `bead:<id>`, move the design plan r
 
 ## Dependencies
 
-- **Depends on:** [sase-b2.6](sase-b2.6.md) ✓
-- **Blocks:** [sase-b2.8](sase-b2.8.md) ✓
+- **Depends on:** [sase-b2.6](sase-b2.6.md) ✓ · ⧖ 2026-07-29
+- **Blocks:** [sase-b2.8](sase-b2.8.md) ✓ · ⧖ 2026-07-29
 
 ## Agents
 
@@ -30,6 +30,6 @@ py_copy: make `%@` on an epic/phase row copy `bead:<id>`, move the design plan r
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`751f469`](https://github.com/sase-org/sase/commit/751f4695712a5cc7d6e68d6c30b930157e6cda84) | feat(ace): copy bead and agent references | [sase-b2.7](sase-b2.7.md) | 2026-07-30 03:02:05 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`751f469`](https://github.com/sase-org/sase/commit/751f4695712a5cc7d6e68d6c30b930157e6cda84) | feat(ace): copy bead and agent references | [sase-b2.7](sase-b2.7.md) | 2026-07-29 23:02:05 EDT |

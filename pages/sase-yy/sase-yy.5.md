@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-yy](README.md) / sase-yy.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.09d.f1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.09d.f1.md) · **Assignee:** `sase-yy.5` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.09d.f1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.09d.f1.md) · **Assignee:** `sase-yy.5` · **Size:** large
 **Created:** 2026-09-09 11:48:18 EDT · **Closed:** 2026-09-09 16:57:27 EDT
 **Plan:** [202609/artifact\_link\_events\_v2.md](https://github.com/sase-org/sase--plans/blob/main/202609/artifact_link_events_v2.md)
 
@@ -25,7 +25,7 @@ event-readers: aggregate rebuilds, link list/doctor, managed Markdown blocks, an
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-yy.5](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-yy.5.md) | [sase-yy.5](sase-yy.5.md) | 1 |
+| [bbugyi200.athena.sase-yy.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-yy.5.md) | [sase-yy.5](sase-yy.5.md) | 1 |
 
 ## Commits
 

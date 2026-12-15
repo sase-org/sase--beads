@@ -3,9 +3,21 @@
 [Bead Pages](../README.md) / sase-12p
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0mq](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0mq.md) · **Assignee:** `sase-12p.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0mq](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0mq.md) · **Assignee:** `sase-12p.land`
 **Created:** 2026-09-18 06:26:38 EDT · **Closed:** 2026-09-18 10:29:52 EDT
 **Plan:** [202609/by\_status\_panels\_and\_stale\_tui.md](https://github.com/sase-org/sase--plans/blob/main/202609/by_status_panels_and_stale_tui.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/by_status_panels_and_stale_tui.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/by_status_panels_and_stale_tui.md
+
+<!-- sase:links:end -->
 
 ## Description
 

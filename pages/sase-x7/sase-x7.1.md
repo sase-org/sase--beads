@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-x7](README.md) / sase-x7.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0gk](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0gk.md) · **Assignee:** `sase-x7.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0gk](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0gk.md) · **Assignee:** `sase-x7.1` · **Size:** medium
 **Created:** 2026-09-05 18:55:27 EDT · **Closed:** 2026-09-05 19:11:37 EDT
 **Plan:** [202609/canonical\_only\_fleet\_cutover.md](https://github.com/sase-org/sase--plans/blob/main/202609/canonical_only_fleet_cutover.md)
 
@@ -35,9 +35,3 @@ fleet-census: Build a versioned contract-by-host census, inspect all projects an
 - **Blocks:** [sase-x7.2](sase-x7.2.md) ✓ · ⧖ 2026-09-05
 - **Blocks:** [sase-x7.3](sase-x7.3.md) ✓ · ⧖ 2026-09-05
 - **Blocks:** [sase-x7.4](sase-x7.4.md) ✓ · ⧖ 2026-09-05
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-x7.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-x7.1/README.md) | [sase-x7.1](sase-x7.1.md) | 0 |

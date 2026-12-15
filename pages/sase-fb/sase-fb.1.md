@@ -38,7 +38,7 @@ NOT DONE HERE (by design)
 
 ## Dependencies
 
-- **Blocks:** [sase-fb.3](sase-fb.3.md) ◐
+- **Blocks:** [sase-fb.3](sase-fb.3.md) ✓ · ⧖ 2026-08-05
 
 ## Agents
 

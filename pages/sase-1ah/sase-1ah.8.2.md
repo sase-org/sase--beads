@@ -44,8 +44,10 @@ python-adapter-release: replace the Python ledger and Git comparison with a thin
 | --- | --- | --- | ---: |
 | read-by | [agent:0sz][1] | Identify actual blockers and last progress on E4 receipt landing | 1 |
 | read-by | [agent:sase-1ah.8.2][2] | Need the phase scope and design file | 2 |
+| read-by | [agent:sase-1ah.8.4.land][3] | Need child notes for parent landing recheck | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.0sz/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ah.8.2/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ah.8.4.land/README.md
 
 <!-- sase:referenced-by:end -->

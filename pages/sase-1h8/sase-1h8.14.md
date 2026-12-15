@@ -17,6 +17,7 @@
 | related | [bead:sase-1iv][2] | A1 perf-gate miss recorded by the sase-1h8 history-independence gate; drop this criterion from the bead-perf-scale-gate --gate-allow list when fixed |
 | related | [bead:sase-1iw][3] | A1 perf-gate miss recorded by the sase-1h8 history-independence gate; drop this criterion from the bead-perf-scale-gate --gate-allow list when fixed |
 | related | [bead:sase-1ix][4] | A1 perf-gate miss recorded by the sase-1h8 history-independence gate; drop this criterion from the bead-perf-scale-gate --gate-allow list when fixed |
+| related | [bead:sase-1j5][5] | Added the bead-scale gate and recorded the load-noise ratio:ready pass verdict this task corrects |
 
 _Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
@@ -24,6 +25,7 @@ _Plus 2 automatic references — see [Referenced By](#referenced-by)._
 [2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1iv/README.md
 [3]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1iw/README.md
 [4]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1ix/README.md
+[5]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1j5/README.md
 
 <!-- sase:links:end -->
 

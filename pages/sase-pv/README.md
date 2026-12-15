@@ -3,9 +3,21 @@
 [Bead Pages](../README.md) / sase-pv
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.06a](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.06a.md) · **Assignee:** `sase-pv.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.06a](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.06a.md) · **Assignee:** `sase-pv.land`
 **Created:** 2026-08-18 11:26:02 EDT · **Closed:** 2026-08-18 22:18:53 EDT
 **Plan:** [202608/flag\_task\_type.md](https://github.com/sase-org/sase--plans/blob/main/202608/flag_task_type.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/flag_task_type.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/flag_task_type.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -139,7 +151,7 @@ FOLLOW-UPS (step 3) - both phase proposals routed, no new bead created
 | [sase-pv.4](sase-pv.4.md) | Due-ness, identity, and integrity read task-type fields | ✓ closed | medium | 2026-08-18 | 1 | 2 |
 | [sase-pv.5](sase-pv.5.md) | FlagTriage is a task-bead gate | ✓ closed | medium | 2026-08-18 | 1 | 1 |
 | [sase-pv.6](sase-pv.6.md) | Every bead surface renders a flag as a typed task | ✓ closed | medium | 2026-08-18 | 1 | 1 |
-| [sase-pv.7](sase-pv.7.md) | Migrate the five live flag beads | ✓ closed | medium | 2026-08-18 | 1 | 0 |
+| [sase-pv.7](sase-pv.7.md) | Migrate the five live flag beads | ✓ closed | medium | 2026-08-18 | 0 | 0 |
 | [sase-pv.8](sase-pv.8.md) | Delete the \`flag\` issue type end to end | ✓ closed | medium | 2026-08-18 | 1 | 2 |
 | [sase-pv.9](sase-pv.9.md) | Memory notes, generated instructions, and documentation | ✓ closed | medium | 2026-08-18 | 1 | 1 |
 
@@ -188,7 +200,6 @@ flowchart TD
 | [bbugyi200.athena.sase-pv.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-pv.4/README.md) | [sase-pv.4](sase-pv.4.md) | 2 |
 | [bbugyi200.athena.sase-pv.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-pv.5/README.md) | [sase-pv.5](sase-pv.5.md) | 1 |
 | [bbugyi200.athena.sase-pv.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-pv.6/README.md) | [sase-pv.6](sase-pv.6.md) | 1 |
-| [bbugyi200.athena.sase-pv.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-pv.7/README.md) | [sase-pv.7](sase-pv.7.md) | 0 |
 | [bbugyi200.athena.sase-pv.8](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-pv.8.md) | [sase-pv.8](sase-pv.8.md) | 2 |
 | [bbugyi200.athena.sase-pv.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-pv.9/README.md) | [sase-pv.9](sase-pv.9.md) | 1 |
 | [bbugyi200.athena.sase-pv.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-pv.land.md) | [sase-pv](README.md) | 1 |

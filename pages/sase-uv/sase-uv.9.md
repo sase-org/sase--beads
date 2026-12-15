@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-uv](README.md) / sase-uv.9
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0ex](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0ex.md) · **Assignee:** `sase-uv.9` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0ex](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0ex.md) · **Assignee:** `sase-uv.9` · **Size:** medium
 **Created:** 2026-08-27 12:26:48 EDT · **Closed:** 2026-08-27 14:13:04 EDT
 **Plan:** [202608/ace\_tui\_responsiveness.md](https://github.com/sase-org/sase--plans/blob/main/202608/ace_tui_responsiveness.md)
 

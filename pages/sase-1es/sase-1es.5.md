@@ -25,12 +25,6 @@ body-line-model: build the pure per-row layout and render model (line index, exa
 - **Depends on:** [sase-1es.3](sase-1es.3.md) ✓ · ⧖ 2026-10-02
 - **Blocks:** [sase-1es.6](sase-1es.6.md) ✓ · ⧖ 2026-10-02
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1es.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1es.5.md) | [sase-1es.5](sase-1es.5.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

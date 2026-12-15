@@ -82,7 +82,9 @@ ci-green: drive Master Gate, Full CI, CI Telemetry, and the Release steward gree
 | read-by | [agent:sase-1s7.5--1][1] | Need phase notes, DECISIONS, and remaining work after CI wait | 2 |
 | read-by | [agent:sase-1s7.5--2][1] | Need phase notes, DECISIONS, and remaining work after repair round 1 CI wait | 1 |
 | read-by | [agent:sase-1s7.5--3][1] | Need phase notes, DECISIONS, and remaining work after leak-report CI wait | 1 |
+| read-by | [agent:sase-1vb.land][2] | Prior handling of refresh-thread poisoning in test-cost leak gate | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1s7.5.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1vb.land/README.md
 
 <!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-sq.8.1](sase-sq.8.1.md) / sase-sq.8.1.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-sq.8](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-sq.8.md) · **Assignee:** `sase-sq.8.1.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-sq.8](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-sq.8.md) · **Assignee:** `sase-sq.8.1.2` · **Size:** medium
 **Created:** 2026-08-24 23:10:54 EDT · **Closed:** 2026-08-25 00:57:22 EDT
 **Plan:** [202608/retire\_config\_glossary.md](https://github.com/sase-org/sase--plans/blob/main/202608/retire_config_glossary.md)
 

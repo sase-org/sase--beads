@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-1k](README.md) / sase-1k.3
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-1k.3`
-**Created:** 2026-04-30 15:59:21 UTC · **Closed:** 2026-04-30 16:12:25 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-1k.3`
+**Created:** 2026-04-30 11:59:21 EDT · **Closed:** 2026-04-30 12:12:25 EDT
 **Plan:** [202604/changes\_commands.md](https://github.com/sase-org/sase--plans/blob/main/202604/changes_commands.md)
 
 ## Description
@@ -13,5 +13,5 @@ Repo: ../retired chat plugin. Add the Google Chat .changes command using the sha
 
 ## Dependencies
 
-- **Depends on:** [sase-1k.1](sase-1k.1.md) ✓
-- **Blocks:** [sase-1k.4](sase-1k.4.md) ✓
+- **Depends on:** [sase-1k.1](sase-1k.1.md) ✓ · ⧖ 2026-04-30
+- **Blocks:** [sase-1k.4](sase-1k.4.md) ✓ · ⧖ 2026-04-30

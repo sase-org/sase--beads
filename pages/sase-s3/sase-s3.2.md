@@ -3,8 +3,8 @@
 [Bead Pages](../README.md) / [sase-s3](README.md) / sase-s3.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0av](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0av.md) · **Assignee:** `sase-s3.2` · **Size:** medium
-**Created:** 2026-08-22 13:57:33 UTC · **Closed:** 2026-08-22 16:02:03 UTC
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0av](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0av.md) · **Assignee:** `sase-s3.2` · **Size:** medium
+**Created:** 2026-08-22 09:57:33 EDT · **Closed:** 2026-08-22 12:02:03 EDT
 **Plan:** [202608/0ak\_failure\_recovery.md](https://github.com/sase-org/sase--plans/blob/main/202608/0ak_failure_recovery.md)
 
 ## Description
@@ -35,4 +35,4 @@ python_monitor_integration: raise the core dependency floor, prove Rust/Python p
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`959d559`](https://github.com/sase-org/sase/commit/959d55926de21dc2106a65d943fb3e8e268d1f3b) | feat: raise sase-core-rs floor to 0.30.0 | [sase-s3.2](sase-s3.2.md) | 2026-08-22 16:03:33 UTC |
+| sase | [`959d559`](https://github.com/sase-org/sase/commit/959d55926de21dc2106a65d943fb3e8e268d1f3b) | feat: raise sase-core-rs floor to 0.30.0 | [sase-s3.2](sase-s3.2.md) | 2026-08-22 12:03:33 EDT |

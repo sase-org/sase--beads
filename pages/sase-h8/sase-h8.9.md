@@ -20,9 +20,3 @@ land: run the exit criterion on the combined tree, file any residue with /sase_n
 ## Dependencies
 
 - **Depends on:** [sase-h8.8](sase-h8.8.md) ✓ · ⧖ 2026-08-07
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-h8.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-h8.9/README.md) | [sase-h8.9](sase-h8.9.md) | 0 |

@@ -7,9 +7,44 @@
 **Created:** 2026-08-07 09:51:22 EDT · **Closed:** 2026-08-07 12:48:22 EDT
 **Plan:** [202608/admin\_center\_apostrophe\_jump.md](https://github.com/sase-org/sase--plans/blob/main/202608/admin_center_apostrophe_jump.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/admin_center_apostrophe_jump.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/admin_center_apostrophe_jump.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Pressing the apostrophe key inside any SASE Admin Center working tab enters adaptive hint-jump mode and moves that tab's selection, using one shared implementation with the Logs tab's existing back-stack semantics.
+
+## Notes
+
+[2026-08-07T16:50:34Z · sase-gv.land] LAND VERIFICATION (sase-gv.land, 2026-08-07, master 8692478c9). The commit trailer on 8692478c9 closed this bead first; this note is the landing record.
+
+VERIFIED IN SOURCE, not from phase reports. src/sase/ace/tui/modals/pane_entry_jump.py exists and owns the whole contract (hint allocation via build_jump_hint_maps, the pending-prefix matcher, a back stack capped at JUMP_BACK_STACK_LIMIT=10, both rule-5 invalidation branches, the zero-target no-op) behind four host hooks. Diffed b27059f51's LogsPane migration line by line: every named attribute and helper is gone and the four hooks reproduce the old behavior exactly (_rebuild_options() defaults selected_index to _highlighted_index(), so _jump_repaint matches the old _exit_log_jump_mode; _highlighted_index() returns int, so the mixin's added 'is not None' guard changes nothing). All seven working tabs bind the key: Config, Logs, Projects (+ both inventory sub-tabs), Statistics (keymap-driven, deliberately no mixin), Tasks, Updates (+ PluginsBrowserJumpMixin), XPrompts. Test files for every phase are present and pass (17 mixin + 10 project + 11 statistics + 9 xprompts + 9 updates + 8 config + the logs and tasks cases). docs/ace.md documents the key globally and per tab with both design decisions, and docs/configuration.md lists it in the Updates keymap table.
+
+FOUND AND FIXED AS EPIC WORK (8692478c9). Contract rule 2 says hints come from the 0-9a-zA-Z alphabet unchanged, and three surfaces broke that:
+  - LogSourceList and TaskList stop g/G for their scrollers before the pane sees them, so hints 16 and 42 were unreachable and an invalid g/G left jump mode painted. sase-gv.5 reported the Logs half; the Tasks half was unreported. Both now defer to jump mode like PluginsBrowserList.
+  - XPromptBrowserPane had no key handler of its own, so with the row list focused (reachable by click) a digit hint fell through to the Admin Center's numbered tab bindings: pressing ' then 2 switched to Logs and stranded jump mode active. Reproduced, then fixed with a pane on_key that yields to the filter input.
+Each fix has a regression test confirmed to fail without it. Ruled out the same class elsewhere by reading Textual's dispatch: bindings resolve at App level after the event bubbles, so a pane's on_key always wins over its own letter bindings; only these three OptionList subclasses intercept keys, and every filter input either guards explicitly or has Input stop the key first (verified for Updates: ' stays literal filter text).
+
+INTEGRATION. Reviewed all 23 non-epic commits since b27059f51. Only notification_modal_tags.py overlaps the ace modals tree and does not touch jump. No new Admin Center row surface landed that should adopt the mixin. The Statistics jump_to_entry keymap field survived the schema and default_config edits in 0bea6801e and 72148dcab. Fast-forwarded onto origin/master d364936e2 (which added 3867fe37c, 72a3ab92c refreshing Admin Center goldens, and three test splits) and re-verified there.
+
+VERIFICATION. just check-full on the merged tree: every lint gate green including symvision, 26999 passed / 6 failed. just test-visual: 419 passed, 1 skipped, no golden refresh needed. The 6 failures are the pre-existing snooze-note suite, reproduced identically on a stashed clean tree and filed as sase-h0.
+
+FOLLOW-UP DISPOSITION.
+  - chezmoi sase_gate skill drift breaking 'just check' SASE validation (proposed by sase-gv.2, .3, .4, .5, .6, .7 and .8): DECLINED, already fixed. Commit 364bb6f99 (bead sase-gw) defers unresolvable skill deploy drift under --check to a warning; 'just validate' is green here.
+  - test_installing_prunes_the_cache_to_the_keep_limit (sase-gv.1): DECLINED, already fixed. Bead sase-gl / commit aec67f31c gave cached_baselines a deterministic mtime tie-break 16 minutes after sase-gv.1 wrote the note.
+  - test_updates_pane_sase_dev_update_shows_all_commit_groups (sase-gv.1) and test_watchdog_keeps_hitch_and_stall_state_machines_independent (sase-gv.6): duplicates of umbrella task sase-ct, recorded there as +1 evidence (now 25 reports).
+  - LogsPane swallows g/G (sase-gv.5): NOT filed, fixed here as epic work along with the two instances nobody reported.
+  - NEW, filed by me: sase-h0 (xsmall, ready) for the sase-core-rs 0.19.2 floor that leaves six snooze-note tests red on master, and sase-h1 (medium, ready, depends on this epic) to migrate the three remaining bespoke jump state machines in notification_modal_options.py, model_picker_modal.py, and saved_agent_group_revival_modal.py onto PaneEntryJumpMixin.
+  - Also noted on active epic sase-gz: its stale --epic-symbol 'sase-gz.4(...)' entry broke 'just check' repo-wide mid-landing; commit 3867fe37c removed it before I finished, and I recorded that resolution there too.
 
 ## Phases
 
@@ -61,7 +96,7 @@ flowchart TD
 
 ## Dependencies
 
-- **Blocks:** [sase-h1](../sase-h1/README.md) ◐ · ⧖ 2026-08-07
+- **Blocks:** [sase-h1](../sase-h1/README.md) ✓ · ⧖ 2026-08-07
 
 ## Agents
 

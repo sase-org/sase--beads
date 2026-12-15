@@ -31,3 +31,15 @@ planner-repair: add a report-first `sase agent sync --repair-planner-scopes` mod
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`4900d9a`](https://github.com/sase-org/sase/commit/4900d9a0f3c13ec3aac25521b8a6002261e71651) | feat(agents-sync): repair proven planner scopes | [sase-1qh.6](sase-1qh.6.md) | 2026-10-31 15:17:42 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1qh.6][1] | Confirm phase closure after verified implementation | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1qh.6/README.md
+
+<!-- sase:referenced-by:end -->

@@ -3,9 +3,21 @@
 [Bead Pages](../README.md) / sase-eb
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.athena.s3` · **Assignee:** `sase-eb.land`
-**Created:** 2026-08-02 15:49:12 UTC · **Closed:** 2026-08-02 18:25:48 UTC
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.s3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.s3/README.md) · **Assignee:** `sase-eb.land`
+**Created:** 2026-08-02 11:49:12 EDT · **Closed:** 2026-08-02 14:25:48 EDT
 **Plan:** [202608/xprompt\_show.md](https://github.com/sase-org/sase--plans/blob/main/202608/xprompt_show.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/xprompt_show.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/xprompt_show.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -21,12 +33,12 @@
 
 ## Phases
 
-| Bead | Title | Status | Size | Agents | Commits |
-|---|---|---|---|---:|---:|
-| [sase-eb.1](sase-eb.1.md) | Shared xprompt highlight core (roles, flattened spans, palette) | ✓ closed | medium | 1 | 1 |
-| [sase-eb.2](sase-eb.2.md) | Definition resolution, provenance, and the JSON record | ✓ closed | medium | 1 | 1 |
-| [sase-eb.3](sase-eb.3.md) | Rich rendering of the show layout | ✓ closed | medium | 1 | 1 |
-| [sase-eb.4](sase-eb.4.md) | CLI wiring, help, and documentation | ✓ closed | small | 1 | 1 |
+| Bead | Title | Status | Size | Created | Agents | Commits |
+|---|---|---|---|---|---:|---:|
+| [sase-eb.1](sase-eb.1.md) | Shared xprompt highlight core (roles, flattened spans, palette) | ✓ closed | medium | 2026-08-02 | 1 | 1 |
+| [sase-eb.2](sase-eb.2.md) | Definition resolution, provenance, and the JSON record | ✓ closed | medium | 2026-08-02 | 1 | 1 |
+| [sase-eb.3](sase-eb.3.md) | Rich rendering of the show layout | ✓ closed | medium | 2026-08-02 | 1 | 1 |
+| [sase-eb.4](sase-eb.4.md) | CLI wiring, help, and documentation | ✓ closed | small | 2026-08-02 | 1 | 1 |
 
 ## Lineage
 
@@ -54,13 +66,14 @@ flowchart TD
 | [bbugyi200.athena.sase-eb.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-eb.2/README.md) | [sase-eb.2](sase-eb.2.md) | 1 |
 | [bbugyi200.athena.sase-eb.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-eb.3/README.md) | [sase-eb.3](sase-eb.3.md) | 1 |
 | [bbugyi200.athena.sase-eb.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-eb.4/README.md) | [sase-eb.4](sase-eb.4.md) | 1 |
-| bbugyi200.athena.sase-eb.land | [sase-eb](README.md) | 0 |
+| [bbugyi200.athena.sase-eb.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-eb.land/README.md) | [sase-eb](README.md) | 1 |
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| gh\_sase-org\_\_sase | [`98f2af2`](https://github.com/sase-org/sase/commit/98f2af2fd7a012ca2a8f7093bb6ea3e8d31360d3) | feat(xprompt): add show definition resolver | [sase-eb.2](sase-eb.2.md) | 2026-08-02 16:55:19 |
-| gh\_sase-org\_\_sase | [`eccca60`](https://github.com/sase-org/sase/commit/eccca60200fec18d23d3640202e6ac91b773444b) | feat(xprompt): add shared highlighting core | [sase-eb.1](sase-eb.1.md) | 2026-08-02 17:00:36 |
-| gh\_sase-org\_\_sase | [`d26d663`](https://github.com/sase-org/sase/commit/d26d6635febfe1ace3a6d60d07cfe8ba76f5c4d7) | feat(xprompt): add rich show renderer | [sase-eb.3](sase-eb.3.md) | 2026-08-02 17:33:50 |
-| gh\_sase-org\_\_sase | [`c8211ae`](https://github.com/sase-org/sase/commit/c8211ae5cf3e08f0c3d4402ee5b6bdfe6617a0e0) | feat(xprompt): add show CLI command | [sase-eb.4](sase-eb.4.md) | 2026-08-02 18:07:24 |
+| sase | [`98f2af2`](https://github.com/sase-org/sase/commit/98f2af2fd7a012ca2a8f7093bb6ea3e8d31360d3) | feat(xprompt): add show definition resolver | [sase-eb.2](sase-eb.2.md) | 2026-08-02 12:55:19 EDT |
+| sase | [`eccca60`](https://github.com/sase-org/sase/commit/eccca60200fec18d23d3640202e6ac91b773444b) | feat(xprompt): add shared highlighting core | [sase-eb.1](sase-eb.1.md) | 2026-08-02 13:00:36 EDT |
+| sase | [`d26d663`](https://github.com/sase-org/sase/commit/d26d6635febfe1ace3a6d60d07cfe8ba76f5c4d7) | feat(xprompt): add rich show renderer | [sase-eb.3](sase-eb.3.md) | 2026-08-02 13:33:50 EDT |
+| sase | [`c8211ae`](https://github.com/sase-org/sase/commit/c8211ae5cf3e08f0c3d4402ee5b6bdfe6617a0e0) | feat(xprompt): add show CLI command | [sase-eb.4](sase-eb.4.md) | 2026-08-02 14:07:24 EDT |
+| sase--plans | [`sase--plans@3136e1a`](https://github.com/sase-org/sase--plans/commit/3136e1a6936a2f428b9aeb2730d8d35ebd8c0d43) | chore(plan): mark xprompt show epic done | [sase-eb](README.md) | 2026-08-02 14:32:54 EDT |

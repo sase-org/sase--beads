@@ -2,14 +2,14 @@
 
 [Bead Pages](../README.md) / [sase-5d](README.md) / sase-5d.1
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-5d.1`
-**Created:** 2026-06-30 13:24:59 UTC · **Closed:** 2026-06-30 14:13:16 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-5d.1`
+**Created:** 2026-06-30 09:24:59 EDT · **Closed:** 2026-06-30 10:13:16 EDT
 **Plan:** [202606/model\_alias\_configuration\_migration.md](https://github.com/sase-org/sase--plans/blob/main/202606/model_alias_configuration_migration.md)
 
 ## Notes
 
-COMMIT: 4b29802f9
+[2026-07-27T21:37:58Z · sase-a1.land] COMMIT: 4b29802f9
 
 [2026-07-27T21:37:58Z · sase-a1.land] [2026-06-30T14:11:02Z · bryanbugyi34@gmail.com] (restored 2026-07-27) Phase 1 implemented (additive core).
 
@@ -30,7 +30,7 @@ NOTE: pre-existing unrelated 'sase init --check skills' drift (sase_beads SKILL.
 
 ## Dependencies
 
-- **Blocks:** [sase-5d.2](sase-5d.2.md) ✓
+- **Blocks:** [sase-5d.2](sase-5d.2.md) ✓ · ⧖ 2026-06-30
 
 ## Agents
 
@@ -40,6 +40,6 @@ NOTE: pre-existing unrelated 'sase init --check skills' drift (sase_beads SKILL.
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`4d1a4b7`](https://github.com/sase-org/sase/commit/4d1a4b71ff832c07364f242848371a85dfa7a0e9) | feat(llm\_provider): add core alias resolver and @default launch semantics (sase-5d.1) | [sase-5d.1](sase-5d.1.md) | 2026-06-30 14:13:58 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`4d1a4b7`](https://github.com/sase-org/sase/commit/4d1a4b71ff832c07364f242848371a85dfa7a0e9) | feat(llm\_provider): add core alias resolver and @default launch semantics (sase-5d.1) | [sase-5d.1](sase-5d.1.md) | 2026-06-30 10:13:58 EDT |

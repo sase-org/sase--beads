@@ -68,20 +68,16 @@ Evidence:
 - **Depends on:** [sase-1lh.7.5.4.3.3.1](sase-1lh.7.5.4.3.3.1.md) ✓ · ⧖ 2026-10-17
 - **Depends on:** [sase-1lh.7.5.4.3.3.2](sase-1lh.7.5.4.3.3.2.md) ✓ · ⧖ 2026-10-17
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1lh.7.5.4.3.3.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1lh.7.5.4.3.3.3.md) | [sase-1lh.7.5.4.3.3.3](sase-1lh.7.5.4.3.3.3.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:research.4q.cld][1] | Understand current 0.18.0 release blocker state for merge-queue reassessment | 1 |
+| read-by | [agent:13s][1] | Classify bead type of an agent lane that started a wait monitor (zero-weight monitor research) | 1 |
+| read-by | [agent:research.4q.cld][2] | Understand current 0.18.0 release blocker state for merge-queue reassessment | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.4q.cld/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.13s/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.4q.cld/README.md
 
 <!-- sase:referenced-by:end -->

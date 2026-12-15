@@ -50,12 +50,6 @@ HANDOFF: authoring a two-phase remaining-work child epic with parent_bead sase-1
 
 - **Blocks:** [sase-1nt](../sase-1nt/README.md) ✓ · ⧖ 2026-10-24
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1nn.8.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1nn.8.land.md) | [sase-1nn.8](sase-1nn.8.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

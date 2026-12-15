@@ -42,8 +42,12 @@ agents-sync-drain-flake: tests/agents_sync/test_commit_publication_bounded_drain
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1qt.2--2][1] | Verify bounded cleanup fix before close | 1 |
+| read-by | [agent:research.30.cld][1] | research: phase close timing in backlog epic chain | 1 |
+| read-by | [agent:sase-1qt.2--2][2] | Verify bounded cleanup fix before close | 1 |
+| read-by | [agent:sase-1tz.2.1.9][3] | Check whether clean-base test failures already have task beads for the proposed follow-up note | 2 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1qt.2.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.30.cld/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1qt.2.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1tz.2.1.9/README.md
 
 <!-- sase:referenced-by:end -->

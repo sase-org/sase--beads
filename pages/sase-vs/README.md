@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / sase-vs
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0ga](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0ga.md) · **Assignee:** `sase-vs.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0ga](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0ga.md) · **Assignee:** `sase-vs.land`
 **Created:** 2026-08-30 07:21:57 EDT · **Closed:** 2026-08-30 10:33:10 EDT
 **Plan:** [202608/approval\_wait\_argument.md](https://github.com/sase-org/sase--plans/blob/main/202608/approval_wait_argument.md)
 

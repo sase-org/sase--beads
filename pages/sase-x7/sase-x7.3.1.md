@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-x7.3](sase-x7.3.md) / sase-x7.3.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-x7.3](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-x7.3.md) · **Assignee:** `sase-x7.3.1.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-x7.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-x7.3.md) · **Assignee:** `sase-x7.3.1.land`
 **Created:** 2026-09-06 09:14:52 EDT · **Closed:** 2026-09-06 17:04:01 EDT
 **Plan:** [202609/canonical\_producers.md](https://github.com/sase-org/sase--plans/blob/main/202609/canonical_producers.md)
 
@@ -53,9 +53,3 @@ Integration through tested HEAD ae1f91fad includes the monitor-context fix and h
 Verification: monitor z8agycb1n26h completed the full non-visual pytest lane on clean ae1f91fad with supported core wheel/LSP 0.32.27: 38,840 passed, 13 skipped, and zero global-state poisonings; all formatting, lint, SASE and committed-plan gates passed. The complete just check-full command FAILED only at CPU cost evalua
 
 … and 3396 more characters
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-x7.3.1.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-x7.3.1.land.md) | [sase-x7.3.1](sase-x7.3.1.md) | 0 |

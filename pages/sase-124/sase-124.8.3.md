@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-124.8](sase-124.8.md) / sase-124.8.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-124.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-124.land.md) · **Assignee:** `sase-124.8.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-124.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-124.land.md) · **Assignee:** `sase-124.8.3` · **Size:** medium
 **Created:** 2026-09-17 17:43:32 EDT · **Closed:** 2026-09-17 22:06:04 EDT
 **Plan:** [202609/finish\_agents\_freshness.md](https://github.com/sase-org/sase--plans/blob/main/202609/finish_agents_freshness.md)
 
@@ -31,3 +31,15 @@ acceptance: integrate intervening refresh changes, capture fresh busy and idle s
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`76df547`](https://github.com/sase-org/sase/commit/76df54778f84bacc454887815a771ef4d159e1c9) | fix(gate): provide wire ids for no-attempt failures | [sase-124.8.3](sase-124.8.3.md) | 2026-09-17 22:08:00 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:13s][1] | Classify bead type of an agent lane that started a wait monitor (zero-weight monitor research) | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.13s/README.md
+
+<!-- sase:referenced-by:end -->

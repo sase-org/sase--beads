@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-70](README.md) / sase-70.2
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-70.2`
-**Created:** 2026-07-19 02:19:34 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-70.2`
+**Created:** 2026-07-18 22:19:34 EDT
 **Plan:** [202607/statistics\_project\_changespec\_views.md](https://github.com/sase-org/sase--plans/blob/main/202607/statistics_project_changespec_views.md)
 
 ## Description
@@ -13,11 +13,13 @@
 
 ## Notes
 
-COMMIT: 4238206
+[2026-07-19T02:38:23Z · bryanbugyi34@gmail.com] COMMIT: 4238206
+
+[2026-07-30T22:06:12Z · bryanbugyi34@gmail.com] [2026-07-19T02:36:31Z · bryanbugyi34@gmail.com] (restored 2026-07-30) Implemented Rust work-statistics attribution and rollups in sase-core: project/ChangeSpec request and response wires (schema v2), project filters for run and activity queries, commit-over-launch attribution with placeholder normalization, active/archive status joins, project and ChangeSpec runtime groupings, PyO3 round trips, and regression coverage. Verified with cargo fmt --all -- --check, cargo clippy --workspace --all-targets -- -D warnings, and cargo test --workspace.
 
 ## Dependencies
 
-- **Blocks:** [sase-70.3](sase-70.3.md) ✓
+- **Blocks:** [sase-70.3](sase-70.3.md) ✓ · ⧖ 2026-07-18
 
 ## Agents
 
@@ -27,6 +29,6 @@ COMMIT: 4238206
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`sase-core@4238206`](https://github.com/sase-org/sase-core/commit/4238206d67eb6e02663453343ef8f32a715c2312) | feat(agent-stats): add project and ChangeSpec work rollups (sase-70.2) | [sase-70.2](sase-70.2.md) | 2026-07-19 02:38:23 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@4238206`](https://github.com/sase-org/sase-core/commit/4238206d67eb6e02663453343ef8f32a715c2312) | feat(agent-stats): add project and ChangeSpec work rollups (sase-70.2) | [sase-70.2](sase-70.2.md) | 2026-07-18 22:38:23 EDT |

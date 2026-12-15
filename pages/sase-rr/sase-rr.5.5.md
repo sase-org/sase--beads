@@ -3,8 +3,8 @@
 [Bead Pages](../README.md) / [sase-rr.5](sase-rr.5.md) / sase-rr.5.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-rr.land--2](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-rr.land.md) · **Assignee:** `sase-rr.5.5` · **Size:** medium
-**Created:** 2026-08-21 20:27:14 UTC · **Closed:** 2026-08-21 23:06:07 UTC
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-rr.land--2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-rr.land.md) · **Assignee:** `sase-rr.5.5` · **Size:** medium
+**Created:** 2026-08-21 16:27:14 EDT · **Closed:** 2026-08-21 19:06:07 EDT
 **Plan:** [202608/finalizer\_integrity\_closeout.md](https://github.com/sase-org/sase--plans/blob/main/202608/finalizer_integrity_closeout.md)
 
 ## Description
@@ -36,5 +36,5 @@ integrity-acceptance: exercise every confirmed integrity failure through focused
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`47830f9`](https://github.com/sase-org/sase/commit/47830f9dedcf9e44601499d6e901a979970213e9) | test(finalizer): align final directive completion expectation | [sase-rr.5.5](sase-rr.5.5.md) | 2026-08-21 23:07:31 UTC |
-| sase-core | [`sase-core@f7e8247`](https://github.com/sase-org/sase-core/commit/f7e8247d95a5dc63e244a1fb0ca3a97d61871503) | fix(finalizer): hide final directive name completion | [sase-rr.5.5](sase-rr.5.5.md) | 2026-08-21 23:09:27 UTC |
+| sase | [`47830f9`](https://github.com/sase-org/sase/commit/47830f9dedcf9e44601499d6e901a979970213e9) | test(finalizer): align final directive completion expectation | [sase-rr.5.5](sase-rr.5.5.md) | 2026-08-21 19:07:31 EDT |
+| sase-core | [`sase-core@f7e8247`](https://github.com/sase-org/sase-core/commit/f7e8247d95a5dc63e244a1fb0ca3a97d61871503) | fix(finalizer): hide final directive name completion | [sase-rr.5.5](sase-rr.5.5.md) | 2026-08-21 19:09:27 EDT |

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-pt](README.md) / sase-pt.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.064](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.064.md) · **Assignee:** `sase-pt.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.064](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.064.md) · **Assignee:** `sase-pt.1` · **Size:** medium
 **Created:** 2026-08-18 10:34:47 EDT · **Closed:** 2026-08-18 10:54:13 EDT
 **Plan:** [202608/research\_artifacts\_first\_release.md](https://github.com/sase-org/sase--plans/blob/main/202608/research_artifacts_first_release.md)
 
@@ -21,10 +21,10 @@ preflight: settle the two irreversible decisions with the user (PyPI pending pub
 
 ## Dependencies
 
-- **Blocks:** [sase-pt.2](sase-pt.2.md) ◐ · ⧖ 2026-08-18
+- **Blocks:** [sase-pt.2](sase-pt.2.md) ✓ · ⧖ 2026-08-18
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-pt.1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-pt.1.md) | [sase-pt.1](sase-pt.1.md) | 0 |
+| [bbugyi200.athena.sase-pt.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-pt.1.md) | [sase-pt.1](sase-pt.1.md) | 0 |

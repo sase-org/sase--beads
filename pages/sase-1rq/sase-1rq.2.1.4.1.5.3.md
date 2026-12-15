@@ -19,7 +19,7 @@
 | related | file:explicit:8f12f56d638f9f63dbacc3a7 | attached via sase artifact create --bead |
 | related | file:explicit:9af68271fefaac0e4d32a24e | attached via sase artifact create --bead |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -39,20 +39,16 @@ confirmation: reuse or dispatch Telemetry on landed master containing the repair
 
 - **Depends on:** [sase-1rq.2.1.4.1.5.2](sase-1rq.2.1.4.1.5.2.md) ✓ · ⧖ 2026-11-07
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1rq.2.1.4.1.5.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1rq.2.1.4.1.5.3.md) | [sase-1rq.2.1.4.1.5.3](sase-1rq.2.1.4.1.5.3.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1rq.2.1.4.1.5.3.1.1][1] | refresh confirmation records and blocker state | 1 |
+| read-by | [agent:1g8.w0.w0--code][1] | Check parent contention-runtime scope for causal ownership of admission-process test timeout | 1 |
+| read-by | [agent:sase-1rq.2.1.4.1.5.3.1.1][2] | refresh confirmation records and blocker state | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rq.2.1.4.1.5.3.1.1/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.1g8.w0.w0.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rq.2.1.4.1.5.3.1.1/README.md
 
 <!-- sase:referenced-by:end -->

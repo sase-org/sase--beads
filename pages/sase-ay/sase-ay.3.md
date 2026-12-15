@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-ay](README.md) / sase-ay.3
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ay.3` · **Size:** medium
-**Created:** 2026-07-29 22:24:15 UTC · **Closed:** 2026-07-29 23:09:43 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ay.3` · **Size:** medium
+**Created:** 2026-07-29 18:24:15 EDT · **Closed:** 2026-07-29 19:09:43 EDT
 **Plan:** [202607/at\_reference\_completion\_menu.md](https://github.com/sase-org/sase--plans/blob/main/202607/at_reference_completion_menu.md)
 
 ## Description
@@ -17,8 +17,8 @@ lsp: route `sase lsp` artifact completion through the shared module, enumerate l
 
 ## Dependencies
 
-- **Depends on:** [sase-ay.1](sase-ay.1.md) ✓
-- **Blocks:** [sase-ay.8](sase-ay.8.md) ✓
+- **Depends on:** [sase-ay.1](sase-ay.1.md) ✓ · ⧖ 2026-07-29
+- **Blocks:** [sase-ay.8](sase-ay.8.md) ✓ · ⧖ 2026-07-29
 
 ## Agents
 
@@ -28,6 +28,6 @@ lsp: route `sase lsp` artifact completion through the shared module, enumerate l
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`sase-core@e1d7ed4`](https://github.com/sase-org/sase-core/commit/e1d7ed481ffcbcf71055fd23f58d349b7813b15e) | feat(lsp): add unified at-reference completion | [sase-ay.3](sase-ay.3.md) | 2026-07-29 23:11:14 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@e1d7ed4`](https://github.com/sase-org/sase-core/commit/e1d7ed481ffcbcf71055fd23f58d349b7813b15e) | feat(lsp): add unified at-reference completion | [sase-ay.3](sase-ay.3.md) | 2026-07-29 19:11:14 EDT |

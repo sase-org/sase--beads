@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-6j](README.md) / sase-6j.2
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-6j.2`
-**Created:** 2026-07-17 11:49:32 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-6j.2`
+**Created:** 2026-07-17 07:49:32 EDT
 **Plan:** [202607/tui\_residual\_freeze\_elimination.md](https://github.com/sase-org/sase--plans/blob/main/202607/tui_residual_freeze_elimination.md)
 
 ## Description
@@ -13,11 +13,11 @@ Phase `config-token` in approved epic plan `sase/repos/plans/202607/tui_residual
 
 ## Notes
 
-COMMIT: fbf62139d
+[2026-07-17T13:24:01Z · bryanbugyi34@gmail.com] COMMIT: fbf62139d
 
 ## Dependencies
 
-- **Blocks:** [sase-6j.5](sase-6j.5.md) ✓
+- **Blocks:** [sase-6j.5](sase-6j.5.md) ✓ · ⧖ 2026-07-17
 
 ## Agents
 
@@ -27,6 +27,6 @@ COMMIT: fbf62139d
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`fbf6213`](https://github.com/sase-org/sase/commit/fbf62139df84a7fd6f66612c549d196aaf2157eb) | perf(config): refresh config tokens off-thread (sase-6j.2) | [sase-6j.2](sase-6j.2.md) | 2026-07-17 12:14:20 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`fbf6213`](https://github.com/sase-org/sase/commit/fbf62139df84a7fd6f66612c549d196aaf2157eb) | perf(config): refresh config tokens off-thread (sase-6j.2) | [sase-6j.2](sase-6j.2.md) | 2026-07-17 08:14:20 EDT |

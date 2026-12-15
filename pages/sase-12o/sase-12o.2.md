@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-12o](README.md) / sase-12o.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.0f](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.apollo.0f.md) · **Assignee:** `sase-12o.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.0f` · **Assignee:** `sase-12o.2` · **Size:** medium
 **Created:** 2026-09-18 06:05:21 EDT · **Closed:** 2026-09-18 09:50:50 EDT
 **Plan:** [202609/completion\_freshness.md](https://github.com/sase-org/sase--plans/blob/main/202609/completion_freshness.md)
 

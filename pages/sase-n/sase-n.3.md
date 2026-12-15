@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-n](README.md) / sase-n.3
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com`
-**Created:** 2026-04-24 18:03:04 UTC · **Closed:** 2026-04-24 18:31:43 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com`
+**Created:** 2026-04-24 14:03:04 EDT · **Closed:** 2026-04-24 14:31:43 EDT
 **Plan:** /home/bryan/projects/github/sase-org/sase/plans/202604/llm\_provider\_plugins.md
 
 ## Description
@@ -13,15 +13,15 @@ Remove every remaining hardcoded provider list / table from sase core. Add hooks
 
 ## Notes
 
-COMMIT: e892a718
+[2026-04-24T18:03:04Z · bryanbugyi34@gmail.com] COMMIT: e892a718
 
 ## Dependencies
 
-- **Depends on:** [sase-n.2](sase-n.2.md) ✓
-- **Blocks:** [sase-n.4](sase-n.4.md) ✓
+- **Depends on:** [sase-n.2](sase-n.2.md) ✓ · ⧖ 2026-04-24
+- **Blocks:** [sase-n.4](sase-n.4.md) ✓ · ⧖ 2026-04-24
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`e0d376f`](https://github.com/sase-org/sase/commit/e0d376fc95a4cc625c769279426d940509b9d90f) | ref: generalize LLM provider metadata via pluggy hooks (sase-n.3) | [sase-n.3](sase-n.3.md) | 2026-04-24 18:31:46 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`e0d376f`](https://github.com/sase-org/sase/commit/e0d376fc95a4cc625c769279426d940509b9d90f) | ref: generalize LLM provider metadata via pluggy hooks (sase-n.3) | [sase-n.3](sase-n.3.md) | 2026-04-24 14:31:46 EDT |

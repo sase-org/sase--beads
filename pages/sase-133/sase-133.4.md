@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-133](README.md) / sase-133.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0na](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0na.md) · **Assignee:** `sase-133.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0na](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0na.md) · **Assignee:** `sase-133.4` · **Size:** medium
 **Created:** 2026-09-18 16:38:01 EDT · **Closed:** 2026-09-18 17:39:13 EDT
 **Plan:** [202609/remote\_dispatch\_agents\_tab\_parity.md](https://github.com/sase-org/sase--plans/blob/main/202609/remote_dispatch_agents_tab_parity.md)
 

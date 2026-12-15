@@ -78,7 +78,9 @@ Lander: close sase-1a7 on this evidence; no memory edits, no new beads, no ances
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1ou.4--1][1] | final verification before close | 2 |
+| read-by | [agent:sase-1ou.6.land--3][2] | Recheck final descendant state after normal Files close | 3 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ou.4.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ou.6.land.md
 
 <!-- sase:referenced-by:end -->

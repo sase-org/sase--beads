@@ -25,12 +25,6 @@ _Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 Master Gate is green on the release tip and Full CI is green on the same SHA within six hours.
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1i5.9.1.2.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1i5.9.1.2.1.land/README.md) | [sase-1i5.9.1.2.1](sase-1i5.9.1.2.1.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

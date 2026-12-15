@@ -17,7 +17,7 @@ core-pin: bump sase-core-revision.txt to sase-core master so the 3 goal bindings
 
 ## Dependencies
 
-- **Blocks:** [sase-1c1.13](sase-1c1.13.md) ◐ · ⧖ 2026-09-28
+- **Blocks:** [sase-1c1.13](sase-1c1.13.md) ✓ · ⧖ 2026-09-28
 
 ## Agents
 

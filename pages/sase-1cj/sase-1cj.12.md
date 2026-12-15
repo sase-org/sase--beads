@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202609/finish_prompt_next_word_prediction.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202609/finish_prompt_next_word_prediction.md
 
@@ -59,9 +59,11 @@ The next-word prediction feature from epic sase-1cj meets its own contract. The 
 | read-by | [agent:sase-1cj.12.2][1] | Need parent epic scope for tui-fixes handoff | 1 |
 | read-by | [agent:sase-1cj.12.4][2] | Need parent epic status and phase progress | 1 |
 | read-by | [agent:sase-1cj.12.land][3] | Need the epic scope, children, and linked plan file | 1 |
+| read-by | [agent:sase-1co.land][4] | Read existing DISCOVERED ISSUE note to see if it already records the validator probe failure | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1cj.12.2/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1cj.12.4/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1cj.12.land/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1co.land/README.md
 
 <!-- sase:referenced-by:end -->

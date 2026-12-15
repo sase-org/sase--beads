@@ -56,12 +56,6 @@ Outer DISCOVERED ISSUE #1 on sase-1n6 REMAINS OPEN. Published v0.42.2 independen
 - **Depends on:** [sase-1n6.4](sase-1n6.4.md) ✓ · ⧖ 2026-10-19
 - **Blocks:** [sase-1n6.6](sase-1n6.6.md) ✓ · ⧖ 2026-10-19
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1n6.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1n6.5.md) | [sase-1n6.5](sase-1n6.5.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-52](README.md) / sase-52.3
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-52.3`
-**Created:** 2026-06-20 18:31:24 UTC · **Closed:** 2026-06-20 19:45:28 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-52.3`
+**Created:** 2026-06-20 14:31:24 EDT · **Closed:** 2026-06-20 15:44:18 EDT
 **Plan:** [202606/alt\_brace\_syntax.md](https://github.com/sase-org/sase--plans/blob/main/202606/alt_brace_syntax.md)
 
 ## Description
@@ -13,12 +13,12 @@ Repo: sase workspace 10. Implement prompt input typing/deleting with pure helper
 
 ## Notes
 
-COMMIT: 0f7b898a8
+[2026-06-20T19:47:59Z · bryanbugyi34@gmail.com] COMMIT: 0f7b898a8
 
 ## Dependencies
 
-- **Depends on:** [sase-52.1](sase-52.1.md) ✓
-- **Blocks:** [sase-52.7](sase-52.7.md) ✓
+- **Depends on:** [sase-52.1](sase-52.1.md) ✓ · ⧖ 2026-06-20
+- **Blocks:** [sase-52.7](sase-52.7.md) ✓ · ⧖ 2026-06-20
 
 ## Agents
 
@@ -28,6 +28,6 @@ COMMIT: 0f7b898a8
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`2e5d157`](https://github.com/sase-org/sase/commit/2e5d1578bc4b4b154507414687354c059784c477) | feat(ace): add %{...} alt-shorthand prompt editing behavior (sase-52.3) | [sase-52.3](sase-52.3.md) | 2026-06-20 19:48:18 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`2e5d157`](https://github.com/sase-org/sase/commit/2e5d1578bc4b4b154507414687354c059784c477) | feat(ace): add %{...} alt-shorthand prompt editing behavior (sase-52.3) | [sase-52.3](sase-52.3.md) | 2026-06-20 15:48:18 EDT |

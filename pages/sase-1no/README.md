@@ -17,7 +17,7 @@
 | related | [bead:sase-1nz][2] | Reuses sase-1no's load_stranded_report classifier and stranded_presentation vocabulary; the toast diff in _stranded_toasts.py is the in-memory precedent |
 | related | [bead:sase-1o0][3] | Prevention-side companion to sase-1no's stranded detection; both come from the sase-1n6 E2 stall report |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202610/stranded_epic_work.md
 [2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1nz/README.md
@@ -130,7 +130,9 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1no.2--5][1] | Need parent epic DECISIONS and phase list to confirm collect-phase completeness | 1 |
+| read-by | [agent:sase-1no.land--1][2] | Need epic close verification context before closing sase-1no | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1no.2.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1no.land.md
 
 <!-- sase:referenced-by:end -->

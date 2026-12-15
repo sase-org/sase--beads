@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-bd](README.md) / sase-bd.7
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-bd.7` · **Size:** small
-**Created:** 2026-07-30 17:45:14 UTC · **Closed:** 2026-07-30 19:32:52 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-bd.7` · **Size:** small
+**Created:** 2026-07-30 13:45:14 EDT · **Closed:** 2026-07-30 15:32:52 EDT
 **Plan:** [202607/bead\_close\_integrity.md](https://github.com/sase-org/sase--plans/blob/main/202607/bead_close_integrity.md)
 
 ## Description
@@ -19,11 +19,11 @@ floor-docs: raise the published sase-core-rs window to the release containing th
 
 ## Dependencies
 
-- **Depends on:** [sase-bd.3](sase-bd.3.md) ✓
-- **Depends on:** [sase-bd.4](sase-bd.4.md) ✓
-- **Depends on:** [sase-bd.5](sase-bd.5.md) ✓
-- **Depends on:** [sase-bd.6](sase-bd.6.md) ✓
-- **Blocks:** [sase-bd.8](sase-bd.8.md) ✓
+- **Depends on:** [sase-bd.3](sase-bd.3.md) ✓ · ⧖ 2026-07-30
+- **Depends on:** [sase-bd.4](sase-bd.4.md) ✓ · ⧖ 2026-07-30
+- **Depends on:** [sase-bd.5](sase-bd.5.md) ✓ · ⧖ 2026-07-30
+- **Depends on:** [sase-bd.6](sase-bd.6.md) ✓ · ⧖ 2026-07-30
+- **Blocks:** [sase-bd.8](sase-bd.8.md) ✓ · ⧖ 2026-07-30
 
 ## Agents
 
@@ -33,6 +33,6 @@ floor-docs: raise the published sase-core-rs window to the release containing th
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`5a8dc1c`](https://github.com/sase-org/sase/commit/5a8dc1cbadfcdd15df3c45568b6e5bfb5e217374) | build(deps): require sase-core-rs 0.14.2 | [sase-bd.7](sase-bd.7.md) | 2026-07-30 19:35:03 |
+| sase | [`5a8dc1c`](https://github.com/sase-org/sase/commit/5a8dc1cbadfcdd15df3c45568b6e5bfb5e217374) | build(deps): require sase-core-rs 0.14.2 | [sase-bd.7](sase-bd.7.md) | 2026-07-30 15:35:03 EDT |

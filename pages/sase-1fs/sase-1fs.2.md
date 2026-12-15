@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1fs](README.md) / sase-1fs.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.4s.f1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.4s.f1.md) · **Assignee:** `sase-1fs.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.4s.f1` · **Assignee:** `sase-1fs.2` · **Size:** medium
 **Created:** 2026-10-03 12:42:04 EDT · **Closed:** 2026-10-03 17:04:11 EDT
 **Plan:** [202610/bob\_cli\_agents\_publication\_recovery.md](https://github.com/sase-org/sase--plans/blob/main/202610/bob_cli_agents_publication_recovery.md)
 
@@ -46,11 +46,13 @@ publication_recovery: add project-scoped retired-request retry, preserve deferre
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1fs.2][1] | Need the phase scope and design file | 3 |
-| read-by | [agent:sase-1fv.1][2] | Check prior records for the known Symvision symbols and avoid duplicating an existing follow-up | 1 |
-| read-by | [agent:toobig-6y.macro_terminology_string_pairs_b.0][3] | Need whether kill-provenance symvision is already recorded | 1 |
+| read-by | [agent:sase-1fs.land][2] | Need the child scope and notes | 1 |
+| read-by | [agent:sase-1fv.1][3] | Check prior records for the known Symvision symbols and avoid duplicating an existing follow-up | 1 |
+| read-by | [agent:toobig-6y.macro_terminology_string_pairs_b.0][4] | Need whether kill-provenance symvision is already recorded | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1fs.2/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1fv.1/README.md
-[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.toobig-6y.macro_terminology_string_pairs_b.0/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1fs.2/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1fs.land/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1fv.1/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.toobig-6y.macro_terminology_string_pairs_b.0/README.md
 
 <!-- sase:referenced-by:end -->

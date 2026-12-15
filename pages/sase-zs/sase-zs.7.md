@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-zs](README.md) / sase-zs.7
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0k6](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0k6.md) · **Assignee:** `sase-zs.7` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0k6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0k6.md) · **Assignee:** `sase-zs.7` · **Size:** medium
 **Created:** 2026-09-12 09:44:55 EDT · **Closed:** 2026-09-12 11:58:25 EDT
 **Plan:** [202609/github\_network\_resilience.md](https://github.com/sase-org/sase--plans/blob/main/202609/github_network_resilience.md)
 

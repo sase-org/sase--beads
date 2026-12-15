@@ -42,7 +42,9 @@ capacity-e2e: find what consumes the fakey land agent's 5 s budget under load in
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1ou.3--2][1] | Verify phase state before recording stress evidence and closing | 2 |
+| read-by | [agent:sase-1ou.6.land--3][2] | Recheck each parent phase scope, all notes, child links and follow-up dispositions | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ou.3.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ou.6.land.md
 
 <!-- sase:referenced-by:end -->

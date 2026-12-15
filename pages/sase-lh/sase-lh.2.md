@@ -3,9 +3,21 @@
 [Bead Pages](../README.md) / [sase-lh](README.md) / sase-lh.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.000](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.000.md) · **Assignee:** `sase-lh.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.000](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.000.md) · **Assignee:** `sase-lh.2` · **Size:** medium
 **Created:** 2026-08-13 17:19:15 EDT · **Closed:** 2026-08-13 20:11:06 EDT
 **Plan:** [202608/background\_tasks\_to\_procs.md](https://github.com/sase-org/sase--plans/blob/main/202608/background_tasks_to_procs.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:sase-og][1] | closed phase bead whose 2026-08-14 note is the earliest recorded observation of this exact node failing under runner contention while passing standalone. |
+
+[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-og/README.md
+
+<!-- sase:links:end -->
 
 ## Description
 

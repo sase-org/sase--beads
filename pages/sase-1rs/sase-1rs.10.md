@@ -30,8 +30,14 @@ skill-docs: write the /sase_spotify skill, the README, and the docs pages, with 
 - **Depends on:** [sase-1rs.7](sase-1rs.7.md) ✓ · ⧖ 2026-11-07
 - **Depends on:** [sase-1rs.9](sase-1rs.9.md) ✓ · ⧖ 2026-11-07
 
-## Agents
+<!-- sase:referenced-by:start -->
 
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1rs.10](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rs.10/README.md) | [sase-1rs.10](sase-1rs.10.md) | 0 |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1rs.10][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rs.10/README.md
+
+<!-- sase:referenced-by:end -->

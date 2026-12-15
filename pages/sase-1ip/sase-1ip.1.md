@@ -40,7 +40,9 @@ contract: table-driven %auto behavior contract that runs every spelling and stat
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1ip.land--3][1] | finish_auto_e1_landing closeout: verify all phase children closed and exit criteria met | 1 |
+| read-by | [agent:sase-1ir.land][2] | Need notes confirming whether fixture epic sase-1ir came from an earlier contract test and whether isolation was fixed | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ip.land.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ir.land/README.md
 
 <!-- sase:referenced-by:end -->

@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202609/deck_views_landing_remainder.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202609/deck_views_landing_remainder.md
 
@@ -41,22 +41,18 @@ Prior land audit follow-ups stay the filed tasks sase-1bj, sase-1bk, sase-1bl, a
 
 epic-symbols: none for sase-1b1.8. sase plan links validate passed. Later deck commits (zoom chrome, sidebar modes, rail projection) do not replace the prebuilt path or undo the integration fixes.
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1b1.8.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1b1.8.land.md) | [sase-1b1.8](sase-1b1.8.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1b2.land][1] | Check sase-1b1 child plan status for deck_view golden drift ownership | 1 |
-| read-by | [agent:sase-1bd.5.land][2] | Need whether this in-progress epic caused the private _segment_section_identity import | 1 |
+| read-by | [agent:sase-1b1.8.4.land][1] | Need parent epic scope, children, and landing notes before this child closes | 1 |
+| read-by | [agent:sase-1b2.land][2] | Check sase-1b1 child plan status for deck_view golden drift ownership | 1 |
+| read-by | [agent:sase-1bd.5.land][3] | Need whether this in-progress epic caused the private _segment_section_identity import | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1b2.land/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1bd.5.land/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1b1.8.4.land/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1b2.land/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1bd.5.land/README.md
 
 <!-- sase:referenced-by:end -->

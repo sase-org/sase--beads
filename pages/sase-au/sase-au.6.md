@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-au](README.md) / sase-au.6
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-au.6` · **Size:** medium
-**Created:** 2026-07-29 16:26:40 UTC · **Closed:** 2026-07-29 18:46:33 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-au.6` · **Size:** medium
+**Created:** 2026-07-29 12:26:40 EDT · **Closed:** 2026-07-29 14:46:33 EDT
 **Plan:** [202607/xprompt\_statistics.md](https://github.com/sase-org/sase--plans/blob/main/202607/xprompt_statistics.md)
 
 ## Description
@@ -19,8 +19,8 @@ land: raise the sase-core-rs floor together with the Python artifact-index schem
 
 ## Dependencies
 
-- **Depends on:** [sase-au.2](sase-au.2.md) ✓
-- **Depends on:** [sase-au.5](sase-au.5.md) ✓
+- **Depends on:** [sase-au.2](sase-au.2.md) ✓ · ⧖ 2026-07-29
+- **Depends on:** [sase-au.5](sase-au.5.md) ✓ · ⧖ 2026-07-29
 
 ## Agents
 
@@ -30,6 +30,6 @@ land: raise the sase-core-rs floor together with the Python artifact-index schem
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`d0b2ed9`](https://github.com/sase-org/sase/commit/d0b2ed97cde8d15ab71afa62d7be06da1cb816f1) | feat(ace): finalize xprompt statistics contract | [sase-au.6](sase-au.6.md) | 2026-07-29 18:49:22 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`d0b2ed9`](https://github.com/sase-org/sase/commit/d0b2ed97cde8d15ab71afa62d7be06da1cb816f1) | feat(ace): finalize xprompt statistics contract | [sase-au.6](sase-au.6.md) | 2026-07-29 14:49:22 EDT |

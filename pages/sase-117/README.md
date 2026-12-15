@@ -3,9 +3,23 @@
 [Bead Pages](../README.md) / sase-117
 
 **Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0l7](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0l7.md) · **Assignee:** `sase-117.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0l7](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0l7.md) · **Assignee:** `sase-117.land`
 **Created:** 2026-09-15 09:49:37 EDT
 **Plan:** [202609/ace\_family\_status\_convergence.md](https://github.com/sase-org/sase--plans/blob/main/202609/ace_family_status_convergence.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/ace_family_status_convergence.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/ace_family_status_convergence.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -60,8 +74,7 @@ flowchart TD
 | [bbugyi200.athena.sase-117.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-117.4/README.md) | [sase-117.4](sase-117.4.md) | 1 |
 | [bbugyi200.athena.sase-117.5.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-117.5.1/README.md) | [sase-117.5.1](sase-117.5.1.md) | 1 |
 | [bbugyi200.athena.sase-117.5.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-117.5.2/README.md) | [sase-117.5.2](sase-117.5.2.md) | 1 |
-| [bbugyi200.athena.sase-117.5.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-117.5.land.md) | [sase-117.5](sase-117.5.md) | 1 |
-| [bbugyi200.athena.sase-117.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-117.land.md) | [sase-117](README.md) | 0 |
+| [bbugyi200.athena.sase-117.5.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-117.5.land.md) | [sase-117.5](sase-117.5.md) | 1 |
 
 ## Commits
 
@@ -74,3 +87,17 @@ flowchart TD
 | sase | [`dcfb1c1`](https://github.com/sase-org/sase/commit/dcfb1c1db7b475cf216bae671856cdbc9d5d2943) | fix(monitor): defer epic launch completion until settlement | [sase-117.5.1](sase-117.5.1.md) | 2026-09-15 14:02:50 EDT |
 | sase | [`9afd1bb`](https://github.com/sase-org/sase/commit/9afd1bb0020419b53919fb694ae05dfe187a2f2b) | fix(tui): target production settlement completions | [sase-117.5.2](sase-117.5.2.md) | 2026-09-15 14:41:47 EDT |
 | sase | [`824ef83`](https://github.com/sase-org/sase/commit/824ef831c88a5c78f33b3ae2cd0d308f5afd41b2) | fix(epic-launch): recover monitor completion handoff | [sase-117.5](sase-117.5.md) | 2026-09-15 15:17:16 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.2s.cld][1] | Check whether this in-flight epic overlaps Goals seams (finalizers, notifications, FINAL deck, tabs/grouping) | 1 |
+| read-by | [agent:research.k.grk][2] | Need whether family settlement notifications already overlap the goals attention problem | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.2s.cld/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.k.grk/README.md
+
+<!-- sase:referenced-by:end -->

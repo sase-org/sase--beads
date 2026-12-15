@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-am](README.md) / sase-am.1
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-am.1` · **Size:** small
-**Created:** 2026-07-28 22:05:51 UTC · **Closed:** 2026-07-28 22:16:45 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-am.1` · **Size:** small
+**Created:** 2026-07-28 18:05:51 EDT · **Closed:** 2026-07-28 18:16:45 EDT
 **Plan:** [202607/ci\_flakiness\_redesign.md](https://github.com/sase-org/sase--plans/blob/main/202607/ci_flakiness_redesign.md)
 
 ## Description
@@ -17,7 +17,7 @@ ci-signal-restore: stop cancelling in-flight master runs, skip CI on the release
 
 ## Dependencies
 
-- **Blocks:** [sase-am.2](sase-am.2.md) ✓
+- **Blocks:** [sase-am.2](sase-am.2.md) ✓ · ⧖ 2026-07-28
 
 ## Agents
 
@@ -27,6 +27,6 @@ ci-signal-restore: stop cancelling in-flight master runs, skip CI on the release
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`4d55dab`](https://github.com/sase-org/sase/commit/4d55dabc17152d033c195fcebdf21df4e16b2170) | ci: restore completed-run signal and unbreak lint | [sase-am.1](sase-am.1.md) | 2026-07-28 22:17:35 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`4d55dab`](https://github.com/sase-org/sase/commit/4d55dabc17152d033c195fcebdf21df4e16b2170) | ci: restore completed-run signal and unbreak lint | [sase-am.1](sase-am.1.md) | 2026-07-28 18:17:35 EDT |

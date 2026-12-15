@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-a8](README.md) / sase-a8.4
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-a8.4` · **Size:** medium
-**Created:** 2026-07-27 19:46:38 UTC · **Closed:** 2026-07-27 20:41:56 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-a8.4` · **Size:** medium
+**Created:** 2026-07-27 15:46:38 EDT · **Closed:** 2026-07-27 16:41:56 EDT
 **Plan:** [202607/beads\_sidecar\_repo.md](https://github.com/sase-org/sase--plans/blob/main/202607/beads_sidecar_repo.md)
 
 ## Description
@@ -17,9 +17,9 @@ config: register `beads` as a managed sidecar role across defaults, identity, cl
 
 ## Dependencies
 
-- **Depends on:** [sase-a8.3](sase-a8.3.md) ✓
-- **Blocks:** [sase-a8.7](sase-a8.7.md) ✓
-- **Blocks:** [sase-a8.8](sase-a8.8.md) ✓
+- **Depends on:** [sase-a8.3](sase-a8.3.md) ✓ · ⧖ 2026-07-27
+- **Blocks:** [sase-a8.7](sase-a8.7.md) ✓ · ⧖ 2026-07-27
+- **Blocks:** [sase-a8.8](sase-a8.8.md) ✓ · ⧖ 2026-07-27
 
 ## Agents
 
@@ -29,6 +29,6 @@ config: register `beads` as a managed sidecar role across defaults, identity, cl
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`c113156`](https://github.com/sase-org/sase/commit/c113156466bd746064212cfe48e80fc74073ffe3) | feat: register beads as a managed sidecar (sase-a8.4) | [sase-a8.4](sase-a8.4.md) | 2026-07-27 20:43:42 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`c113156`](https://github.com/sase-org/sase/commit/c113156466bd746064212cfe48e80fc74073ffe3) | feat: register beads as a managed sidecar (sase-a8.4) | [sase-a8.4](sase-a8.4.md) | 2026-07-27 16:43:42 EDT |

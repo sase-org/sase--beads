@@ -19,12 +19,6 @@ core-expand: non-breaking sase-core change. Rename the Rust internals to agent-s
 
 - **Blocks:** [sase-17m.3](sase-17m.3.md) ✓ · ⧖ 2026-09-23
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-17m.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-17m.2.md) | [sase-17m.2](sase-17m.2.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

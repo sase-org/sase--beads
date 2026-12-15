@@ -29,22 +29,18 @@ api: implement the thin Web API client, with typed models for both item shapes, 
 - **Blocks:** [sase-1rs.5](sase-1rs.5.md) ✓ · ⧖ 2026-11-07
 - **Blocks:** [sase-1rs.6](sase-1rs.6.md) ✓ · ⧖ 2026-11-07
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1rs.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rs.4/README.md) | [sase-1rs.4](sase-1rs.4.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1rs.4][1] | Need the phase scope and design file | 1 |
-| read-by | [agent:sase-1rs.5][2] | Check dependency phases' notes for seams and API assumptions the reads phase builds on | 1 |
+| read-by | [agent:sase-1rs.10][1] | Check api phase notes for demo library and fake | 1 |
+| read-by | [agent:sase-1rs.4][2] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-1rs.5][3] | Check dependency phases' notes for seams and API assumptions the reads phase builds on | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rs.4/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rs.5/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rs.10/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rs.4/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rs.5/README.md
 
 <!-- sase:referenced-by:end -->

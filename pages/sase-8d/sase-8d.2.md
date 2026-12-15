@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-8d](README.md) / sase-8d.2
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-8d.2` · **Size:** medium
-**Created:** 2026-07-20 18:39:53 UTC · **Closed:** 2026-07-20 20:13:10 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-8d.2` · **Size:** medium
+**Created:** 2026-07-20 14:39:53 EDT · **Closed:** 2026-07-20 16:13:10 EDT
 **Plan:** [202607/clan\_summary\_plan\_lane.md](https://github.com/sase-org/sase--plans/blob/main/202607/clan_summary_plan_lane.md)
 
 ## Description
@@ -13,22 +13,21 @@
 
 ## Notes
 
-COMMIT: 5ab4b08c1
+[2026-07-20T20:13:58Z · bryanbugyi34@gmail.com] COMMIT: 5ab4b08c1
 
 ## Dependencies
 
-- **Depends on:** [sase-8d.1](sase-8d.1.md) ✓
-- **Blocks:** [sase-8d.3](sase-8d.3.md) ✓
+- **Depends on:** [sase-8d.1](sase-8d.1.md) ✓ · ⧖ 2026-07-20
+- **Blocks:** [sase-8d.3](sase-8d.3.md) ✓ · ⧖ 2026-07-20
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-8d.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-8d.2/README.md) | [sase-8d.2](sase-8d.2.md) | 1 |
-| [bbugyi200.athena.sase-8d.2--code](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-8d.2.md#member-code) | [sase-8d.2](sase-8d.2.md) | 0 |
+| [bbugyi200.athena.sase-8d.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-8d.2.md) | [sase-8d.2](sase-8d.2.md) | 1 |
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`cc8f7a5`](https://github.com/sase-org/sase/commit/cc8f7a50c26945cf0c3046b39098bc2e209d1ced) | feat: add generic clan plan summaries (sase-8d.2) | [sase-8d.2](sase-8d.2.md) | 2026-07-20 20:14:02 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`cc8f7a5`](https://github.com/sase-org/sase/commit/cc8f7a50c26945cf0c3046b39098bc2e209d1ced) | feat: add generic clan plan summaries (sase-8d.2) | [sase-8d.2](sase-8d.2.md) | 2026-07-20 16:14:02 EDT |

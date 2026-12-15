@@ -3,9 +3,27 @@
 [Bead Pages](../README.md) / sase-168
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0pa](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0pa.md) · **Assignee:** `sase-168.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0pa](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0pa.md) · **Assignee:** `sase-168.land`
 **Created:** 2026-09-22 10:05:56 EDT · **Closed:** 2026-09-22 11:17:05 EDT
 **Plan:** [202609/remote\_attention\_dismissal\_fix.md](https://github.com/sase-org/sase--plans/blob/main/202609/remote_attention_dismissal_fix.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/remote_attention_dismissal_fix.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:sase-1av][2] | sase-168 fixed the 200-row inventory cap and made the reconciler treat has_more pages as incomplete; this task finishes the paging |
+| related | [bead:sase-1aw][3] | The stale-as-ok cache replay was the root cause of the sase-168 stuck apollo attention rows |
+
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/remote_attention_dismissal_fix.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1av/README.md
+[3]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1aw/README.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -21,7 +39,7 @@ A user dismissal of a remote-attention notification sticks for that revision; th
 |---|---|---|---|---|---:|---:|
 | [sase-168.1](sase-168.1.md) | Honor local dismissal in the remote-attention reconciler | ✓ closed | small | 2026-09-22 | 1 | 1 |
 | [sase-168.2](sase-168.2.md) | Gateway attention inventory must not fail on busy hosts | ✓ closed | small | 2026-09-22 | 1 | 1 |
-| [sase-168.3](sase-168.3.md) | Install on athena, dismiss the 8 rows, and verify | ✓ closed | small | 2026-09-22 | 1 | 0 |
+| [sase-168.3](sase-168.3.md) | Install on athena, dismiss the 8 rows, and verify | ✓ closed | small | 2026-09-22 | 0 | 0 |
 
 ## Lineage
 
@@ -44,7 +62,6 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.sase-168.1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-168.1.md) | [sase-168.1](sase-168.1.md) | 1 |
 | [bbugyi200.athena.sase-168.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-168.2/README.md) | [sase-168.2](sase-168.2.md) | 1 |
-| [bbugyi200.athena.sase-168.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-168.3/README.md) | [sase-168.3](sase-168.3.md) | 0 |
 | [bbugyi200.athena.sase-168.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-168.land/README.md) | [sase-168](README.md) | 1 |
 
 ## Commits
@@ -54,3 +71,17 @@ flowchart TD
 | sase-core | [`sase-core@19ee7a0`](https://github.com/sase-org/sase-core/commit/19ee7a09fc0687daec0f336ae2798c96866486c1) | fix(fleet-attention): lift 200-row cap from attention inventory, pre-filter gateway rows | [sase-168.2](sase-168.2.md) | 2026-09-22 10:19:08 EDT |
 | sase | [`54d19be`](https://github.com/sase-org/sase/commit/54d19bee61104cd15265ffcb0b2b89855e509a0e) | fix(dispatch): honor local dismissal in remote-attention reconciler | [sase-168.1](sase-168.1.md) | 2026-09-22 10:51:24 EDT |
 | sase--plans | [`sase--plans@4a87cff`](https://github.com/sase-org/sase--plans/commit/4a87cff4aee5c8ce524217b52c069a98f688f20e) | chore(plans): mark remote\_attention\_dismissal\_fix plan done after sase-168 landed | [sase-168](README.md) | 2026-09-22 11:33:25 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-168.land][1] | Need the parent link | 2 |
+| read-by | [agent:sase-1aq.10.7.5.5][2] | ancestor_landing audit: check follow-up tracking bead state | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-168.land/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1aq.10.7.5.5/README.md
+
+<!-- sase:referenced-by:end -->

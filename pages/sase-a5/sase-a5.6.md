@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-a5](README.md) / sase-a5.6
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-a5.6` · **Size:** small
-**Created:** 2026-07-27 18:22:12 UTC · **Closed:** 2026-07-28 09:58:42 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-a5.6` · **Size:** small
+**Created:** 2026-07-27 14:22:12 EDT · **Closed:** 2026-07-28 05:58:42 EDT
 **Plan:** [202607/agents\_view\_hints\_perf.md](https://github.com/sase-org/sase--plans/blob/main/202607/agents_view_hints_perf.md)
 
 ## Description
@@ -17,7 +17,7 @@ verify: re-run the view-hints bench against the committed baseline, record the a
 
 ## Dependencies
 
-- **Depends on:** [sase-a5.5](sase-a5.5.md) ✓
+- **Depends on:** [sase-a5.5](sase-a5.5.md) ✓ · ⧖ 2026-07-27
 
 ## Agents
 
@@ -27,6 +27,6 @@ verify: re-run the view-hints bench against the committed baseline, record the a
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`a49e63e`](https://github.com/sase-org/sase/commit/a49e63e3581075d5681a3a593234ddb6462f78d1) | perf(ace): guard Agents-tab view-hints latency (sase-a5.6) | [sase-a5.6](sase-a5.6.md) | 2026-07-28 10:01:15 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`a49e63e`](https://github.com/sase-org/sase/commit/a49e63e3581075d5681a3a593234ddb6462f78d1) | perf(ace): guard Agents-tab view-hints latency (sase-a5.6) | [sase-a5.6](sase-a5.6.md) | 2026-07-28 06:01:15 EDT |

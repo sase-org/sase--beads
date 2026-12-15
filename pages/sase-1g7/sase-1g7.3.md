@@ -21,26 +21,18 @@ url-editions: add a Gemini script writer, driven by the packaged guide plus arti
 - **Depends on:** [sase-1g7.2](sase-1g7.2.md) ✓ · ⧖ 2026-10-04
 - **Blocks:** [sase-1g7.4](sase-1g7.4.md) ✓ · ⧖ 2026-10-04
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1g7.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1g7.3/README.md) | [sase-1g7.3](sase-1g7.3.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| sase-listen | [`sase-listen@9f491ac`](https://github.com/sase-org/sase-listen/commit/9f491ac5d51cf7fedc8700c3d3adef6f0d45e232) | feat(writer): add brief and full article editions | [sase-1g7.3](sase-1g7.3.md) | 2026-10-04 20:19:04 EDT |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1g7.3][1] | Verify the requested phase close completed | 2 |
+| read-by | [agent:0xb][1] | Find why the sase-listen writer phase chose Gemini 3.1 Pro as the only writer engine | 1 |
+| read-by | [agent:sase-1g7.3][2] | Verify the requested phase close completed | 2 |
+| read-by | [agent:sase-1g7.land][3] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1g7.3/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.0xb/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1g7.3/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1g7.land/README.md
 
 <!-- sase:referenced-by:end -->

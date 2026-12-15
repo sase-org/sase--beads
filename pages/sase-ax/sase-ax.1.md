@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-ax](README.md) / sase-ax.1
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ax.1` · **Size:** medium
-**Created:** 2026-07-29 21:06:34 UTC · **Closed:** 2026-07-29 21:18:57 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ax.1` · **Size:** medium
+**Created:** 2026-07-29 17:06:34 EDT · **Closed:** 2026-07-29 17:18:57 EDT
 **Plan:** [202607/artifact\_read\_cli.md](https://github.com/sase-org/sase--plans/blob/main/202607/artifact_read_cli.md)
 
 ## Description
@@ -17,7 +17,7 @@ core-index-contract: extract the index parser into a tolerant full-record module
 
 ## Dependencies
 
-- **Blocks:** [sase-ax.3](sase-ax.3.md) ✓
+- **Blocks:** [sase-ax.3](sase-ax.3.md) ✓ · ⧖ 2026-07-29
 
 ## Agents
 
@@ -27,6 +27,6 @@ core-index-contract: extract the index parser into a tolerant full-record module
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`sase-core@ad900a7`](https://github.com/sase-org/sase-core/commit/ad900a770cabaa168a3ad521f724f42e8f9c3c25) | feat(artifact): add artifact file query API | [sase-ax.1](sase-ax.1.md) | 2026-07-29 21:20:30 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@ad900a7`](https://github.com/sase-org/sase-core/commit/ad900a770cabaa168a3ad521f724f42e8f9c3c25) | feat(artifact): add artifact file query API | [sase-ax.1](sase-ax.1.md) | 2026-07-29 17:20:30 EDT |

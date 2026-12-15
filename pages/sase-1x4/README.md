@@ -127,7 +127,6 @@ flowchart TD
 | [bbugyi200.athena.sase-1x4.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.7/README.md) | [sase-1x4.7](sase-1x4.7.md) | 1 |
 | [bbugyi200.athena.sase-1x4.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.8/README.md) | [sase-1x4.8](sase-1x4.8.md) | 1 |
 | [bbugyi200.athena.sase-1x4.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x4.9/README.md) | [sase-1x4.9](sase-1x4.9.md) | 1 |
-| [bbugyi200.athena.sase-1x4.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1x4.land.md) | [sase-1x4](README.md) | 0 |
 
 ## Commits
 

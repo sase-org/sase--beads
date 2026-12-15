@@ -17,6 +17,8 @@ fleet-lineage-batch: in sase-core, replace the per-candidate SQL lineage walk in
 
 [2026-11-08T12:40:31Z · sase-1s5.2] Batched resolve_agent_session_dismissal_lineage: one lineage-column load per (project, workflow dir) pair and an in-memory walk with identical results to the per-candidate SQL oracle. covering_index = no. Equivalence fixtures cover parent/retry chains, agent_session fallback, dismissed root, dead-seed suffix, missing seed, multi pair, and both expansion bounds. Pair-load count equals distinct pairs. Existing lineage, fleet_catalog, and sase_gateway fleet_reads tests passed. sase-core just check (sase tool run 88acffeeef5f1fea8f910168ead3e21d) passed. epic-symbols clean. Apollo reinstall+gateway restart proposed as staged gate custom-196bbcc8-c58f-4df3-ae8a-8137e67e2897; follow-up records after numbers.
 
+[2026-11-09T12:20:55Z · 1a8--code] F10 AFTER (apollo, reinstalled 2026-11-09 ~10:27 UTC): since gateway restart 2026-11-09T10:29:14Z through 2026-11-09T12:18:30Z, 89 presentation-scope `fleet snapshot build finished` lines: duration_ms min 480 / max 1243 / mean 604, all INFO, timed_out_waiters sum 0, 0 `504 Gateway Timeout`. Catalog `assemble_fleet_catalog` on apollo's installed `~/.local/share/uv/tools/sase/bin/python` finished in 0.556s. Pass bar met (builds under 4s at INFO, timed_out_waiters=0, no 504, catalog under 2s).
+
 ## Agents
 
 | Agent | Bead | Commits |
@@ -28,3 +30,17 @@ fleet-lineage-batch: in sase-core, replace the per-candidate SQL lineage walk in
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@bee250a`](https://github.com/sase-org/sase-core/commit/bee250a33514a48e6bc422618c1a8c6ab661c039) | perf(agent-scan): batch dismissal-lineage walks by project/workflow pair | [sase-1s5.2](sase-1s5.2.md) | 2026-11-08 07:42:12 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:1a8--code][1] | Need phase 2 notes before F10 AFTER | 1 |
+| read-by | [agent:sase-1s5.2][2] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.1a8.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1s5.2.md
+
+<!-- sase:referenced-by:end -->

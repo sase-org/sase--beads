@@ -20,7 +20,7 @@
 | related | file:explicit:b2ebf67eabeaef7b5e0a1265 | attached via sase artifact create --bead |
 | related | file:explicit:f3576bf6104be8530cc534e2 | attached via sase artifact create --bead |
 
-_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+_Plus 6 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202610/publication_recovery_proof.md
 
@@ -62,24 +62,24 @@ Human decision needed:
 
 When resolved, the closeout continues as already written: close sase-1nf.10.1.9.1, set status: done in plan:202610/publication_recovery_proof.md, then close only sase-1nf.10.1.9 with the research reference.
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1nf.10.1.9.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1nf.10.1.9.1.land.md) | [sase-1nf.10.1.9.1](sase-1nf.10.1.9.1.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1nf.10.1.9.1.6.5][1] | Review required parent epic and phase evidence before final acceptance | 1 |
-| read-by | [agent:sase-1nf.10.1.9.1.6.land][2] | Need the parent link, previous landing note, and descendant state to decide parent closure | 1 |
-| read-by | [agent:sase-1nv.5--j][3] | Review prior recovery-proof acceptance and canary evidence before completing its successor phase | 1 |
+| read-by | [agent:research.39.final][1] | Check notes on Apollo recovery status | 2 |
+| read-by | [agent:research.3n.cld][2] | Check whether this bead already covers agents-sidecar 'Repository not found' publication errors | 1 |
+| read-by | [agent:research.5l.grk][3] | Need prior publication-materialization beads and the failing agent beads to diagnose current agent_publication drain errors | 1 |
+| read-by | [agent:sase-1nf.10.1.9.1.6.5][4] | Review required parent epic and phase evidence before final acceptance | 1 |
+| read-by | [agent:sase-1nf.10.1.9.1.6.land][5] | Need the parent link, previous landing note, and descendant state to decide parent closure | 1 |
+| read-by | [agent:sase-1nv.5--j][6] | Review prior recovery-proof acceptance and canary evidence before completing its successor phase | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1nf.10.1.9.1.6.5/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1nf.10.1.9.1.6.land/README.md
-[3]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1nv.5.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.39.final/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.3n.cld/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.5l.grk/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1nf.10.1.9.1.6.5/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1nf.10.1.9.1.6.land/README.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1nv.5.md
 
 <!-- sase:referenced-by:end -->

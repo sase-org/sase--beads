@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-87](README.md) / sase-87.3
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-87.3` · **Size:** large
-**Created:** 2026-07-20 15:01:53 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-87.3` · **Size:** large
+**Created:** 2026-07-20 11:01:53 EDT
 **Plan:** [202607/bead\_gated\_wait.md](https://github.com/sase-org/sase--plans/blob/main/202607/bead_gated_wait.md)
 
 ## Description
@@ -13,23 +13,22 @@
 
 ## Notes
 
-COMMIT: 0c880668d
+[2026-07-20T16:40:49Z · bryanbugyi34@gmail.com] COMMIT: 0c880668d
 
 ## Dependencies
 
-- **Depends on:** [sase-87.2](sase-87.2.md) ✓
-- **Blocks:** [sase-87.5](sase-87.5.md) ✓
-- **Blocks:** [sase-87.6](sase-87.6.md) ✓
+- **Depends on:** [sase-87.2](sase-87.2.md) ✓ · ⧖ 2026-07-20
+- **Blocks:** [sase-87.5](sase-87.5.md) ✓ · ⧖ 2026-07-20
+- **Blocks:** [sase-87.6](sase-87.6.md) ✓ · ⧖ 2026-07-20
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-87.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-87.3/README.md) | [sase-87.3](sase-87.3.md) | 1 |
-| [bbugyi200.athena.sase-87.3--code](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-87.3.md#member-code) | [sase-87.3](sase-87.3.md) | 0 |
+| [bbugyi200.athena.sase-87.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-87.3.md) | [sase-87.3](sase-87.3.md) | 1 |
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`a874efc`](https://github.com/sase-org/sase/commit/a874efce376f5886da4795610aed55e24d769c8c) | feat: resolve waits gated by closed beads (sase-87.3) | [sase-87.3](sase-87.3.md) | 2026-07-20 16:40:56 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`a874efc`](https://github.com/sase-org/sase/commit/a874efce376f5886da4795610aed55e24d769c8c) | feat: resolve waits gated by closed beads (sase-87.3) | [sase-87.3](sase-87.3.md) | 2026-07-20 12:40:56 EDT |

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-zt.6.5](sase-zt.6.5.md) / sase-zt.6.5.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-zt.6.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-zt.6.land.md) · **Assignee:** `sase-zt.6.5.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-zt.6.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-zt.6.land.md) · **Assignee:** `sase-zt.6.5.2` · **Size:** medium
 **Created:** 2026-09-13 14:29:57 EDT · **Closed:** 2026-09-13 16:29:17 EDT
 **Plan:** [202609/queue\_capacity\_final\_integration.md](https://github.com/sase-org/sase--plans/blob/main/202609/queue_capacity_final_integration.md)
 

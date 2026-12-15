@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-bg](README.md) / sase-bg.3
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-bg.3` · **Size:** small
-**Created:** 2026-07-30 22:55:25 UTC · **Closed:** 2026-07-31 00:17:27 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-bg.3` · **Size:** small
+**Created:** 2026-07-30 18:55:25 EDT · **Closed:** 2026-07-30 20:17:27 EDT
 **Plan:** [202607/task\_beads.md](https://github.com/sase-org/sase--plans/blob/main/202607/task_beads.md)
 
 ## Description
@@ -19,9 +19,9 @@ presentation: create bead_type_presentation.py as the single type glyph/accent/c
 
 ## Dependencies
 
-- **Depends on:** [sase-bg.2](sase-bg.2.md) ✓
-- **Blocks:** [sase-bg.4](sase-bg.4.md) ✓
-- **Blocks:** [sase-bg.5](sase-bg.5.md) ✓
+- **Depends on:** [sase-bg.2](sase-bg.2.md) ✓ · ⧖ 2026-07-30
+- **Blocks:** [sase-bg.4](sase-bg.4.md) ✓ · ⧖ 2026-07-30
+- **Blocks:** [sase-bg.5](sase-bg.5.md) ✓ · ⧖ 2026-07-30
 
 ## Agents
 
@@ -31,6 +31,6 @@ presentation: create bead_type_presentation.py as the single type glyph/accent/c
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`6e02e30`](https://github.com/sase-org/sase/commit/6e02e3063a8803bf1c8239aa2c7bffb9c7d39e24) | feat(bead): add shared type presentation helpers | [sase-bg.3](sase-bg.3.md) | 2026-07-31 00:19:42 |
+| sase | [`6e02e30`](https://github.com/sase-org/sase/commit/6e02e3063a8803bf1c8239aa2c7bffb9c7d39e24) | feat(bead): add shared type presentation helpers | [sase-bg.3](sase-bg.3.md) | 2026-07-30 20:19:42 EDT |

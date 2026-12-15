@@ -2,14 +2,14 @@
 
 [Bead Pages](../README.md) / [sase-4p](README.md) / sase-4p.2
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-4p.2`
-**Created:** 2026-06-15 21:37:46 UTC · **Closed:** 2026-06-15 22:38:00 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-4p.2`
+**Created:** 2026-06-15 17:37:46 EDT · **Closed:** 2026-06-15 18:38:00 EDT
 **Plan:** [202606/multi\_agent\_prompt\_stack.md](https://github.com/sase-org/sase--plans/blob/main/202606/multi_agent_prompt_stack.md)
 
 ## Notes
 
-COMMIT: a06a7e5e0
+[2026-07-27T21:34:14Z · sase-a1.land] COMMIT: a06a7e5e0
 
 [2026-07-27T21:34:14Z · sase-a1.land] [2026-06-15T22:33:35Z · bryanbugyi34@gmail.com] (restored 2026-07-27) Phase 2 complete: PromptInputBar renders a vertical stack of prompt panes backed by PromptStackState.
 
@@ -25,11 +25,11 @@ COMMIT: a06a7e5e0
 
 ## Dependencies
 
-- **Depends on:** [sase-4p.1](sase-4p.1.md) ✓
-- **Blocks:** [sase-4p.3](sase-4p.3.md) ✓
+- **Depends on:** [sase-4p.1](sase-4p.1.md) ✓ · ⧖ 2026-06-15
+- **Blocks:** [sase-4p.3](sase-4p.3.md) ✓ · ⧖ 2026-06-15
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`24ecfc4`](https://github.com/sase-org/sase/commit/24ecfc43d69ad93b98d3567289ee8540617d880f) | feat(ace): render prompt stack of panes in PromptInputBar (sase-4p.2) | [sase-4p.2](sase-4p.2.md) | 2026-06-15 22:38:38 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`24ecfc4`](https://github.com/sase-org/sase/commit/24ecfc43d69ad93b98d3567289ee8540617d880f) | feat(ace): render prompt stack of panes in PromptInputBar (sase-4p.2) | [sase-4p.2](sase-4p.2.md) | 2026-06-15 18:38:38 EDT |

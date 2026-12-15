@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-o9](README.md) / sase-o9.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.04g](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.04g.md) · **Assignee:** `sase-o9.1` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.04g](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.04g.md) · **Assignee:** `sase-o9.1` · **Size:** small
 **Created:** 2026-08-17 06:54:27 EDT · **Closed:** 2026-08-17 07:15:51 EDT
 **Plan:** [202608/procs\_tab\_monitor\_support.md](https://github.com/sase-org/sase--plans/blob/main/202608/procs_tab_monitor_support.md)
 

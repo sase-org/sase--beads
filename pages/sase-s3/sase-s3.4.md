@@ -3,8 +3,8 @@
 [Bead Pages](../README.md) / [sase-s3](README.md) / sase-s3.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0av](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0av.md) · **Assignee:** `sase-s3.4` · **Size:** small
-**Created:** 2026-08-22 13:57:34 UTC · **Closed:** 2026-08-22 14:35:50 UTC
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0av](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0av.md) · **Assignee:** `sase-s3.4` · **Size:** small
+**Created:** 2026-08-22 09:57:34 EDT · **Closed:** 2026-08-22 10:35:50 EDT
 **Plan:** [202608/0ak\_failure\_recovery.md](https://github.com/sase-org/sase--plans/blob/main/202608/0ak_failure_recovery.md)
 
 ## Description
@@ -27,4 +27,4 @@ family_plan_preview_provenance: make replacement plans win in ACE and editor pre
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`e674ffc`](https://github.com/sase-org/sase/commit/e674ffc6f2cbced56e60088eaf51c1a08619999c) | fix(ace): prefer latest family plan previews | [sase-s3.4](sase-s3.4.md) | 2026-08-22 14:41:23 UTC |
+| sase | [`e674ffc`](https://github.com/sase-org/sase/commit/e674ffc6f2cbced56e60088eaf51c1a08619999c) | fix(ace): prefer latest family plan previews | [sase-s3.4](sase-s3.4.md) | 2026-08-22 10:41:23 EDT |

@@ -17,12 +17,6 @@ retire-kill-path: delete the staged_handoffs Off branch and close its flag bead,
 - **Depends on:** [sase-1pj.7](sase-1pj.7.md) ✓ · ⧖ 2026-10-28
 - **Blocks:** [sase-1pj.9](sase-1pj.9.md) ✓ · ⧖ 2026-10-28
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1pj.8](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1pj.8.md) | [sase-1pj.8](sase-1pj.8.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

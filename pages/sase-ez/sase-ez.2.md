@@ -19,14 +19,14 @@ core-revert: delete the sase-core bead re-prefix module, alias config field, and
 
 ## Dependencies
 
-- **Depends on:** [sase-ez.1](sase-ez.1.md) ✓
-- **Blocks:** [sase-ez.5](sase-ez.5.md) ✓
+- **Depends on:** [sase-ez.1](sase-ez.1.md) ✓ · ⧖ 2026-08-03
+- **Blocks:** [sase-ez.5](sase-ez.5.md) ✓ · ⧖ 2026-08-03
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-ez.2](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-ez.2.md) | [sase-ez.2](sase-ez.2.md) | 2 |
+| [bbugyi200.athena.sase-ez.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-ez.2.md) | [sase-ez.2](sase-ez.2.md) | 2 |
 
 ## Commits
 

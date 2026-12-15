@@ -7,6 +7,18 @@
 **Created:** 2026-08-10 17:20:11 EDT · **Closed:** 2026-08-10 21:38:47 EDT
 **Plan:** [202608/agents\_panel\_fold\_sweep.md](https://github.com/sase-org/sase--plans/blob/main/202608/agents_panel_fold_sweep.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/agents_panel_fold_sweep.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/agents_panel_fold_sweep.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 On the Agents tab, `-` collapses every open fold in the tribe panel that holds focus — from whole-panel focus or from a row inside it — and reverses itself when that panel has nothing left to collapse, while `H` on a selected tribe panel hints every collapsible fold and collapses exactly the one you pick.
@@ -86,7 +98,7 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.sase-j9.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-j9.1/README.md) | [sase-j9.1](sase-j9.1.md) | 1 |
 | [bbugyi200.athena.sase-j9.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-j9.2/README.md) | [sase-j9.2](sase-j9.2.md) | 1 |
-| [bbugyi200.athena.sase-j9.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-j9.land.md) | [sase-j9](README.md) | 1 |
+| [bbugyi200.athena.sase-j9.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-j9.land.md) | [sase-j9](README.md) | 1 |
 
 ## Commits
 

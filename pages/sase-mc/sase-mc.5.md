@@ -3,9 +3,21 @@
 [Bead Pages](../README.md) / [sase-mc](README.md) / sase-mc.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-mc.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-mc.land.md) · **Assignee:** `sase-mc.5.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-mc.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-mc.land.md) · **Assignee:** `sase-mc.5.land`
 **Created:** 2026-08-15 16:11:45 EDT · **Closed:** 2026-08-15 18:50:23 EDT
 **Plan:** [202608/provider\_disable\_completion.md](https://github.com/sase-org/sase--plans/blob/main/202608/provider_disable_completion.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/provider_disable_completion.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/provider_disable_completion.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -19,7 +31,7 @@ Provider disabling remains off the Textual event loop, rejects disabled custom t
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-mc.5.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-mc.5.land.md) | [sase-mc.5](sase-mc.5.md) | 1 |
+| [bbugyi200.athena.sase-mc.5.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-mc.5.land.md) | [sase-mc.5](sase-mc.5.md) | 1 |
 
 ## Commits
 

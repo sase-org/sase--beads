@@ -3,8 +3,8 @@
 [Bead Pages](../README.md) / [sase-s1](README.md) / sase-s1.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0al](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0al.md) · **Assignee:** `sase-s1.5` · **Size:** small
-**Created:** 2026-08-22 12:30:22 UTC · **Closed:** 2026-08-22 13:16:56 UTC
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0al](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0al.md) · **Assignee:** `sase-s1.5` · **Size:** small
+**Created:** 2026-08-22 08:30:22 EDT · **Closed:** 2026-08-22 09:16:56 EDT
 **Plan:** [202608/restore\_github\_actions.md](https://github.com/sase-org/sase--plans/blob/main/202608/restore_github_actions.md)
 
 ## Description
@@ -19,7 +19,7 @@ release-lock-normalization: normalize only the trailing-slash-equivalent PyPI si
 
 ## Dependencies
 
-- **Blocks:** [sase-s1.6](sase-s1.6.md) ◐ · ⧖ 2026-08-22
+- **Blocks:** [sase-s1.6](sase-s1.6.md) ✓ · ⧖ 2026-08-22
 
 ## Agents
 
@@ -31,4 +31,4 @@ release-lock-normalization: normalize only the trailing-slash-equivalent PyPI si
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`c718da9`](https://github.com/sase-org/sase/commit/c718da9119cf8dccf4a2719a8ce6717991f1ebd1) | fix(release): normalize canonical PyPI lock sources | [sase-s1.5](sase-s1.5.md) | 2026-08-22 13:22:48 UTC |
+| sase | [`c718da9`](https://github.com/sase-org/sase/commit/c718da9119cf8dccf4a2719a8ce6717991f1ebd1) | fix(release): normalize canonical PyPI lock sources | [sase-s1.5](sase-s1.5.md) | 2026-08-22 09:22:48 EDT |

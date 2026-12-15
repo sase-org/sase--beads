@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-157.10](sase-157.10.md) / sase-157.10.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-157.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-157.land.md) · **Assignee:** `sase-157.10.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-157.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-157.land.md) · **Assignee:** `sase-157.10.2` · **Size:** medium
 **Created:** 2026-09-21 12:36:18 EDT · **Closed:** 2026-09-21 13:15:45 EDT
 **Plan:** [202609/macos\_ci\_leg\_green.md](https://github.com/sase-org/sase--plans/blob/main/202609/macos_ci_leg_green.md)
 
@@ -19,8 +19,14 @@ macos-ci-green: watch the first master CI run in which the macOS leg gets past t
 
 - **Depends on:** [sase-157.10.1](sase-157.10.1.md) ✓ · ⧖ 2026-09-21
 
-## Agents
+<!-- sase:referenced-by:start -->
 
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-157.10.2](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-157.10.2.md) | [sase-157.10.2](sase-157.10.2.md) | 0 |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:13s][1] | Classify bead type of an agent lane that started a wait monitor (zero-weight monitor research) | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.13s/README.md
+
+<!-- sase:referenced-by:end -->

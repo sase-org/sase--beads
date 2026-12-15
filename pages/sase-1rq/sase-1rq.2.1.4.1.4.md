@@ -34,9 +34,3 @@ confirmation: Confirm landed fix ancestry, reuse or dispatch a qualifying CI Tel
 ## Dependencies
 
 - **Depends on:** [sase-1rq.2.1.4.1.3](sase-1rq.2.1.4.1.3.md) ✓ · ⧖ 2026-11-07
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1rq.2.1.4.1.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1rq.2.1.4.1.4.md) | [sase-1rq.2.1.4.1.4](sase-1rq.2.1.4.1.4.md) | 0 |

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-12w](README.md) / sase-12w.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0ms](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0ms.md) · **Assignee:** `sase-12w.2` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0ms](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0ms.md) · **Assignee:** `sase-12w.2` · **Size:** large
 **Created:** 2026-09-18 08:50:39 EDT · **Closed:** 2026-09-18 11:33:34 EDT
 **Plan:** [202609/sudo\_proc\_execution.md](https://github.com/sase-org/sase--plans/blob/main/202609/sudo_proc_execution.md)
 
@@ -25,7 +25,7 @@ cli: add an opt-in --detach path to `sase sudo answer` that runs the runner in a
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-12w.2](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-12w.2.md) | [sase-12w.2](sase-12w.2.md) | 1 |
+| [bbugyi200.athena.sase-12w.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-12w.2.md) | [sase-12w.2](sase-12w.2.md) | 1 |
 
 ## Commits
 

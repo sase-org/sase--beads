@@ -14,6 +14,22 @@
 >
 > Reopened 2026-08-18T22:47:22Z by a +1 from @06x
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:sase-o2][1] | 'SASE_FEATURE_FLAGS pins an agent runner to the launcher's flag resolution'. Adjacent defect in how flag state crosses process and workspace boundaries; both are about flag state being resolved against the wrong tree/scope. |
+| related | [bead:sase-o3][2] | 'FlagTriage gate preview omits the flag's call sites'. Same flag-lifecycle surface and likely the same files; a fix here that changes when a flag bead becomes live would change what FlagTriage previews. |
+| related | [bead:sase-p5][3] | the reporting epic (flag bead sase-pk, key commit_finalizer_shared_clone_exempt, created by phase sase-p5.4). The instance is closed: the definition landed in commit aaa09eba9 and 'tools/check_feature_flags' is green on master at af951d1... |
+
+[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-o2/README.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-o3/README.md
+[3]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-p5/README.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 `sase flag new` makes a flag bead live in the **machine-wide, shared** bead store
@@ -85,6 +101,12 @@ Every concurrently running agent's 'just check' feature-flag gate turns red for 
 [2026-08-19T14:52:55Z · sase-pp] Verified the orphan_bead / rule-8 window is closed without losing genuine orphans. tools/check_feature_flags and sase doctor flags.registry now warn (and do not fail just check) when a live flag bead has no definition but was created after this checkout's merge-base/HEAD, or is younger than a 24h landing grace; they still error when the bead predates both. The finding names the creating agent. tools/check_feature_flags exits 0 on this tree. Tests pass in tests/feature_flags/test_orphan.py, test_integrity.py, tests/test_check_feature_flags_tool.py, tests/doctor/test_checks_flags.py, and tests/test_bead/test_flag_beads.py (1204/1212 scoped tests passed; the 8 failures are an unrelated provider-disable wire v2 mismatch from the linked sase-core checkout).
 
 [2026-08-19T14:54:06Z · sase-pp] Verified the orphan_bead / rule-8 window is closed without losing genuine orphans. tools/check_feature_flags and sase doctor flags.registry now warn (and do not fail just check) when a live flag bead has no definition but was created after this checkout's merge-base/HEAD, or is younger than a 24h landing grace; they still error when the bead predates both. The finding names the creating agent. tools/check_feature_flags exits 0 on this tree. Tests pass in tests/feature_flags/test_orphan.py, test_integrity.py, tests/test_check_feature_flags_tool.py, tests/doctor/test_checks_flags.py, and tests/test_bead/test_flag_beads.py (1204/1212 scoped tests passed; the 8 failures are an unrelated provider-disable wire v2 mismatch from the linked sase-core checkout).
+
+[2026-08-25T22:03:54Z · bryanbugyi34@gmail.com] MIGRATED: linked as related/sase-p5
+
+[2026-08-25T22:03:55Z · bryanbugyi34@gmail.com] MIGRATED: linked as related/sase-o3
+
+[2026-08-25T22:03:57Z · bryanbugyi34@gmail.com] MIGRATED: linked as related/sase-o2
 
 ## +1 Evidence
 

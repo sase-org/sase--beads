@@ -2,14 +2,14 @@
 
 [Bead Pages](../README.md) / [sase-4b](README.md) / sase-4b.4
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-4b.4`
-**Created:** 2026-06-03 19:57:55 UTC · **Closed:** 2026-06-03 20:47:01 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-4b.4`
+**Created:** 2026-06-03 15:57:55 EDT · **Closed:** 2026-06-03 16:46:30 EDT
 **Plan:** [202606/bob\_dataview\_reads.md](https://github.com/sase-org/sase--plans/blob/main/202606/bob_dataview_reads.md)
 
 ## Notes
 
-COMMIT: 826c2b7bc
+[2026-07-27T19:15:45Z · sase-a1.6] COMMIT: 826c2b7bc
 
 [2026-07-27T19:14:27Z · sase-a1.6] [2026-06-03T20:45:18Z · bryanbugyi34@gmail.com] (restored 2026-07-27) Phase 4 end-to-end smoke complete.
 
@@ -48,7 +48,7 @@ Verification:
 
 ## Dependencies
 
-- **Depends on:** [sase-4b.3](sase-4b.3.md) ✓
+- **Depends on:** [sase-4b.3](sase-4b.3.md) ✓ · ⧖ 2026-06-03
 
 ## Agents
 
@@ -58,6 +58,6 @@ Verification:
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`826c2b7`](https://github.com/sase-org/sase/commit/826c2b7bcf3b581186a59cf338e44259444cfbb1) | chore: document Dataview reads phase 4 closeout (sase-4b.4) | [sase-4b.4](sase-4b.4.md) | 2026-06-03 20:47:33 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`826c2b7`](https://github.com/sase-org/sase/commit/826c2b7bcf3b581186a59cf338e44259444cfbb1) | chore: document Dataview reads phase 4 closeout (sase-4b.4) | [sase-4b.4](sase-4b.4.md) | 2026-06-03 16:47:33 EDT |

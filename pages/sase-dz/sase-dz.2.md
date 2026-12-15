@@ -4,7 +4,7 @@
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.rm](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.rm/README.md) · **Assignee:** `sase-dz.2` · **Size:** small
-**Created:** 2026-08-02 10:45:51 UTC · **Closed:** 2026-08-02 10:57:02 UTC
+**Created:** 2026-08-02 06:45:51 EDT · **Closed:** 2026-08-02 06:57:02 EDT
 **Plan:** [202608/ci\_green\_restoration.md](https://github.com/sase-org/sase--plans/blob/main/202608/ci_green_restoration.md)
 
 ## Description
@@ -19,7 +19,7 @@ bead-color: force color on the internal rendering console so `--color always` wi
 
 ## Dependencies
 
-- **Blocks:** [sase-dz.6](sase-dz.6.md) ✓
+- **Blocks:** [sase-dz.6](sase-dz.6.md) ✓ · ⧖ 2026-08-02
 
 ## Agents
 
@@ -29,6 +29,6 @@ bead-color: force color on the internal rendering console so `--color always` wi
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`a7ac9cc`](https://github.com/sase-org/sase/commit/a7ac9cc9af0e7e720d4303a7cef934c5e623f829) | fix(bead): force color in prose rendering so --color always beats NO\_COLOR | [sase-dz.2](sase-dz.2.md) | 2026-08-02 10:58:22 |
+| sase | [`a7ac9cc`](https://github.com/sase-org/sase/commit/a7ac9cc9af0e7e720d4303a7cef934c5e623f829) | fix(bead): force color in prose rendering so --color always beats NO\_COLOR | [sase-dz.2](sase-dz.2.md) | 2026-08-02 06:58:22 EDT |

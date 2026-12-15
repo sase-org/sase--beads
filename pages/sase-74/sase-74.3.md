@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-74](README.md) / sase-74.3
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-74.3`
-**Created:** 2026-07-19 12:17:00 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-74.3`
+**Created:** 2026-07-19 08:17:00 EDT
 **Plan:** [202607/agent\_cleanup\_clan\_scope.md](https://github.com/sase-org/sase--plans/blob/main/202607/agent_cleanup_clan_scope.md)
 
 ## Description
@@ -13,11 +13,13 @@
 
 ## Notes
 
-COMMIT: 9a4425734
+[2026-07-19T13:54:03Z · bryanbugyi34@gmail.com] COMMIT: 9a4425734
+
+[2026-07-30T22:07:08Z · bryanbugyi34@gmail.com] [2026-07-19T13:52:04Z · bryanbugyi34@gmail.com] (restored 2026-07-30) Added keyboard-driven X -> C clan cleanup e2e coverage across epic/review/untagged tribes, including mixed kill/dismiss confirmation, optimistic state, mark reset, summary notification, and persistence assertions. Added and verified a pinned PNG snapshot for an expanded partially-selected clan chooser. Audited help, footer, and panel hints; updated help copy and added regression tests. just check passes.
 
 ## Dependencies
 
-- **Depends on:** [sase-74.2](sase-74.2.md) ✓
+- **Depends on:** [sase-74.2](sase-74.2.md) ✓ · ⧖ 2026-07-19
 
 ## Agents
 
@@ -27,6 +29,6 @@ COMMIT: 9a4425734
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`d4087b0`](https://github.com/sase-org/sase/commit/d4087b08e15cb52eb5a20650adf1e319d1224685) | fix(ace): polish clan cleanup guidance (sase-74.3) | [sase-74.3](sase-74.3.md) | 2026-07-19 13:54:10 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`d4087b0`](https://github.com/sase-org/sase/commit/d4087b08e15cb52eb5a20650adf1e319d1224685) | fix(ace): polish clan cleanup guidance (sase-74.3) | [sase-74.3](sase-74.3.md) | 2026-07-19 09:54:10 EDT |

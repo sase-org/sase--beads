@@ -7,6 +7,20 @@
 **Created:** 2026-09-25 00:06:00 EDT · **Closed:** 2026-09-25 13:31:44 EDT
 **Plan:** [202609/agent\_session\_ace\_cutover.md](https://github.com/sase-org/sase--plans/blob/main/202609/agent_session_ace_cutover.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/agent_session_ace_cutover.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/agent_session_ace_cutover.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Inside ACE (src/sase/ace/**, tests/ace/**, tests/perf/**, default_config.yml, and sase.schema.json), the former agent-family concept is named "agent session" in every module, class, identifier, row kind, relation, grouping mode, trace name, perf scenario, comment, test, and golden. The visible copy reads SESSION SHELLS, SESSION, "Session" grouping, and "collapse session". Core-emitted legacy spellings stay as marked readers. Unrelated meanings of "family" are unchanged. The performance contract does not change, and `sase tool run check` passes.
@@ -22,12 +36,6 @@ Descendants: phases 5.1.1-5 closed previously; child epic 5.1.6 closed done (not
 Integration/post-child drift: post-pause ACE commits (waiting chip, deck picker, note wrap, command-line) add no agent-family copy. Origin-only commits 4e18680d3/0b70c2c3d/7a5559cc7/e01d34651 already use agent-session naming.
 
 just check after 5.1.6 (monitor 4s0jgas16mkg) timed out at 1h during test (scoped) under load1 30-47; fmt/lint/mypy/symvision/SASE validation passed; tests SIGKILL incomplete, not a failed assertion. Equivalent isolation-pass contention (sase-12f / sase-19c / sase-19d), not remaining epic work. just symvision clean after 5.1.6 close. sase bead epic-symbols reported none.
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-17m.5.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-17m.5.1.land.md) | [sase-17m.5.1](sase-17m.5.1.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 

@@ -3,9 +3,21 @@
 [Bead Pages](../README.md) / [sase-q0](README.md) / sase-q0.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.06g](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.06g.md) · **Assignee:** `sase-q0.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.06g](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.06g.md) · **Assignee:** `sase-q0.3` · **Size:** medium
 **Created:** 2026-08-18 13:44:19 EDT · **Closed:** 2026-08-18 16:25:05 EDT
 **Plan:** [202608/workspace\_exclusivity.md](https://github.com/sase-org/sase--plans/blob/main/202608/workspace_exclusivity.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:sase-qc][1] | the guard phase that added ensure_workspace_not_occupied and wired it into the four prep sites the epic plan named. This site was outside that list, so the machinery exists and only needs one call. |
+
+[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-qc/README.md
+
+<!-- sase:links:end -->
 
 ## Description
 

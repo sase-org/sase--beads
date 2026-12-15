@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-9t](README.md) / sase-9t.4
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-9t.4` · **Size:** medium
-**Created:** 2026-07-26 12:53:27 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-9t.4` · **Size:** medium
+**Created:** 2026-07-26 08:53:27 EDT
 **Plan:** [sase/repos/plans/202607/axe\_required\_descriptions.md](https://github.com/sase-org/sase--plans/blob/main/sase/repos/plans/202607/axe_required_descriptions.md)
 
 ## Description
@@ -13,7 +13,7 @@
 
 ## Dependencies
 
-- **Depends on:** [sase-9t.2](sase-9t.2.md) ✓
+- **Depends on:** [sase-9t.2](sase-9t.2.md) ✓ · ⧖ 2026-07-26
 
 ## Agents
 
@@ -23,6 +23,6 @@
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`7681646`](https://github.com/sase-org/sase/commit/7681646627201d68281dcb2edda2caab1c2b283a) | feat(axe): show selected item descriptions (sase-9t.4) | [sase-9t.4](sase-9t.4.md) | 2026-07-26 14:15:34 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`7681646`](https://github.com/sase-org/sase/commit/7681646627201d68281dcb2edda2caab1c2b283a) | feat(axe): show selected item descriptions (sase-9t.4) | [sase-9t.4](sase-9t.4.md) | 2026-07-26 10:15:34 EDT |

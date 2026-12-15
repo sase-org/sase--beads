@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1hi.10.7.6](sase-1hi.10.7.6.md) / sase-1hi.10.7.6.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.sase-1hi.10.7.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1hi.10.7.land.md) · **Assignee:** `sase-1hi.10.7.6.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.sase-1hi.10.7.land` · **Assignee:** `sase-1hi.10.7.6.1` · **Size:** medium
 **Created:** 2026-10-08 19:15:59 EDT · **Closed:** 2026-10-09 00:36:44 EDT
 **Plan:** [202610/plan\_decisions\_finish\_gaps.md](https://github.com/sase-org/sase--plans/blob/main/202610/plan_decisions_finish_gaps.md)
 
@@ -39,6 +39,6 @@ ace: make the chosen-branch green/bold tint survive Textual rendering and test i
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1hi.10.7.6.1--2][1] | Need phase scope | 3 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1hi.10.7.6.1.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1hi.10.7.6.1.md
 
 <!-- sase:referenced-by:end -->

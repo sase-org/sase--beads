@@ -45,13 +45,19 @@ provider-instructions: Follow phase 10 and the shared removal checklist. Retire 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:6h--1][1] | Concurrent epic closed flag beads that are failing this workspace just check | 1 |
-| read-by | [agent:sase-1jc.10][2] | Need the phase scope and design file | 1 |
-| read-by | [agent:sase-1jc.land][3] | Need the child scope and notes | 1 |
-| read-by | [agent:sase-1jm.2.1.6--1][4] | Check whether the existing provider instruction phase tracks the stale feature-flag definitions reported by just check | 1 |
+| read-by | [agent:research.13.cdx][2] | Check how prerequisite instruction feature flags were retired and whether soak evidence was retained | 1 |
+| read-by | [agent:research.13.gem][3] | Read sase-1jc.10 | 1 |
+| read-by | [agent:research.13.grk][4] | Need how E1/E2 sunset flags were retired and whether delivery cutover was converted | 1 |
+| read-by | [agent:sase-1jc.10][5] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-1jc.land][6] | Need the child scope and notes | 1 |
+| read-by | [agent:sase-1jm.2.1.6--1][7] | Check whether the existing provider instruction phase tracks the stale feature-flag definitions reported by just check | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.6h.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1jc.10/README.md
-[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1jc.land/README.md
-[4]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1jm.2.1.6.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.13.cdx/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.13.gem/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.13.grk/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1jc.10/README.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1jc.land/README.md
+[7]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1jm.2.1.6.md
 
 <!-- sase:referenced-by:end -->

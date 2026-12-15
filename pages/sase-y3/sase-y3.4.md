@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-y3](README.md) / sase-y3.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.04n](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.04n.md) · **Assignee:** `sase-y3.4` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.04n](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.04n.md) · **Assignee:** `sase-y3.4` · **Size:** small
 **Created:** 2026-09-07 15:14:48 EDT · **Closed:** 2026-09-07 20:27:03 EDT
 **Plan:** [202609/machine\_link\_mutations\_off\_primary.md](https://github.com/sase-org/sase--plans/blob/main/202609/machine_link_mutations_off_primary.md)
 
@@ -28,9 +28,3 @@ heal-and-guard: add a doctor check for dirty machine-managed sidecar clones unde
 ## Dependencies
 
 - **Depends on:** [sase-y3.3](sase-y3.3.md) ✓ · ⧖ 2026-09-07
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-y3.4](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-y3.4.md) | [sase-y3.4](sase-y3.4.md) | 0 |

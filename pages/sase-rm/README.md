@@ -3,9 +3,21 @@
 [Bead Pages](../README.md) / sase-rm
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.08u](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.08u.md) · **Assignee:** `sase-rm.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.08u](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.08u.md) · **Assignee:** `sase-rm.land`
 **Created:** 2026-08-20 14:47:46 EDT · **Closed:** 2026-08-21 13:19:46 EDT
 **Plan:** [202608/task\_backlog\_closeout.md](https://github.com/sase-org/sase--plans/blob/main/202608/task_backlog_closeout.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/task_backlog_closeout.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/task_backlog_closeout.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -106,20 +118,20 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-rm.1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-rm.1.md) | [sase-rm.1](sase-rm.1.md) | 2 |
-| [bbugyi200.athena.sase-rm.10](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-rm.10.md) | [sase-rm.10](sase-rm.10.md) | 1 |
-| [bbugyi200.athena.sase-rm.11](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-rm.11.md) | [sase-rm.11](sase-rm.11.md) | 1 |
+| [bbugyi200.athena.sase-rm.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-rm.1.md) | [sase-rm.1](sase-rm.1.md) | 2 |
+| [bbugyi200.athena.sase-rm.10](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-rm.10.md) | [sase-rm.10](sase-rm.10.md) | 1 |
+| [bbugyi200.athena.sase-rm.11](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-rm.11.md) | [sase-rm.11](sase-rm.11.md) | 1 |
 | [bbugyi200.athena.sase-rm.12](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-rm.12/README.md) | [sase-rm.12](sase-rm.12.md) | 1 |
-| [bbugyi200.athena.sase-rm.13](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-rm.13.md) | [sase-rm.13](sase-rm.13.md) | 2 |
-| [bbugyi200.athena.sase-rm.2](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-rm.2.md) | [sase-rm.2](sase-rm.2.md) | 2 |
-| [bbugyi200.athena.sase-rm.3](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-rm.3.md) | [sase-rm.3](sase-rm.3.md) | 2 |
-| [bbugyi200.athena.sase-rm.4](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-rm.4.md) | [sase-rm.4](sase-rm.4.md) | 1 |
-| [bbugyi200.athena.sase-rm.5](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-rm.5.md) | [sase-rm.5](sase-rm.5.md) | 1 |
+| [bbugyi200.athena.sase-rm.13](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-rm.13.md) | [sase-rm.13](sase-rm.13.md) | 2 |
+| [bbugyi200.athena.sase-rm.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-rm.2.md) | [sase-rm.2](sase-rm.2.md) | 2 |
+| [bbugyi200.athena.sase-rm.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-rm.3.md) | [sase-rm.3](sase-rm.3.md) | 2 |
+| [bbugyi200.athena.sase-rm.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-rm.4.md) | [sase-rm.4](sase-rm.4.md) | 1 |
+| [bbugyi200.athena.sase-rm.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-rm.5.md) | [sase-rm.5](sase-rm.5.md) | 1 |
 | [bbugyi200.athena.sase-rm.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-rm.6/README.md) | [sase-rm.6](sase-rm.6.md) | 1 |
 | [bbugyi200.athena.sase-rm.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-rm.7/README.md) | [sase-rm.7](sase-rm.7.md) | 1 |
 | [bbugyi200.athena.sase-rm.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-rm.8/README.md) | [sase-rm.8](sase-rm.8.md) | 1 |
 | [bbugyi200.athena.sase-rm.9](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-rm.9.md) | [sase-rm.9](sase-rm.9.md) | 1 |
-| [bbugyi200.athena.sase-rm.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-rm.land.md) | [sase-rm](README.md) | 3 |
+| [bbugyi200.athena.sase-rm.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-rm.land.md) | [sase-rm](README.md) | 3 |
 
 ## Commits
 

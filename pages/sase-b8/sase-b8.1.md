@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-b8](README.md) / sase-b8.1
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b8.1` · **Size:** small
-**Created:** 2026-07-30 14:32:34 UTC · **Closed:** 2026-07-30 14:50:19 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b8.1` · **Size:** small
+**Created:** 2026-07-30 10:32:34 EDT · **Closed:** 2026-07-30 10:50:19 EDT
 **Plan:** [202607/family\_scoped\_agent\_provenance.md](https://github.com/sase-org/sase--plans/blob/main/202607/family_scoped_agent_provenance.md)
 
 ## Description
@@ -17,9 +17,9 @@ lanes: add the Python lane projection (lane name, lane kind, lane page path) com
 
 ## Dependencies
 
-- **Blocks:** [sase-b8.2](sase-b8.2.md) ✓
-- **Blocks:** [sase-b8.3](sase-b8.3.md) ✓
-- **Blocks:** [sase-b8.4](sase-b8.4.md) ✓
+- **Blocks:** [sase-b8.2](sase-b8.2.md) ✓ · ⧖ 2026-07-30
+- **Blocks:** [sase-b8.3](sase-b8.3.md) ✓ · ⧖ 2026-07-30
+- **Blocks:** [sase-b8.4](sase-b8.4.md) ✓ · ⧖ 2026-07-30
 
 ## Agents
 
@@ -29,6 +29,6 @@ lanes: add the Python lane projection (lane name, lane kind, lane page path) com
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`c537f7e`](https://github.com/sase-org/sase/commit/c537f7e03de7315d07f041def613cbba0bcde354) | feat(agents): add shared agent-lane vocabulary | [sase-b8.1](sase-b8.1.md) | 2026-07-30 14:51:14 |
+| sase | [`c537f7e`](https://github.com/sase-org/sase/commit/c537f7e03de7315d07f041def613cbba0bcde354) | feat(agents): add shared agent-lane vocabulary | [sase-b8.1](sase-b8.1.md) | 2026-07-30 10:51:14 EDT |

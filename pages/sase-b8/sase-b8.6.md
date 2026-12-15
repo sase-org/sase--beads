@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-b8](README.md) / sase-b8.6
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b8.6` · **Size:** medium
-**Created:** 2026-07-30 14:32:52 UTC · **Closed:** 2026-07-30 16:06:06 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b8.6` · **Size:** medium
+**Created:** 2026-07-30 10:32:52 EDT · **Closed:** 2026-07-30 12:06:06 EDT
 **Plan:** [202607/family\_scoped\_agent\_provenance.md](https://github.com/sase-org/sase--plans/blob/main/202607/family_scoped_agent_provenance.md)
 
 ## Description
@@ -19,8 +19,8 @@ assoc: make plan-header and bead-page AGENTS rows label the lane once, resolve t
 
 ## Dependencies
 
-- **Depends on:** [sase-b8.2](sase-b8.2.md) ✓
-- **Blocks:** [sase-b8.8](sase-b8.8.md) ◐
+- **Depends on:** [sase-b8.2](sase-b8.2.md) ✓ · ⧖ 2026-07-30
+- **Blocks:** [sase-b8.8](sase-b8.8.md) ✓ · ⧖ 2026-07-30
 
 ## Agents
 
@@ -30,6 +30,6 @@ assoc: make plan-header and bead-page AGENTS rows label the lane once, resolve t
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`78522a3`](https://github.com/sase-org/sase/commit/78522a318c48a33c3622d05b1885a8d045cbbbe0) | fix: normalize agent associations by lane | [sase-b8.6](sase-b8.6.md) | 2026-07-30 16:07:56 |
+| sase | [`78522a3`](https://github.com/sase-org/sase/commit/78522a318c48a33c3622d05b1885a8d045cbbbe0) | fix: normalize agent associations by lane | [sase-b8.6](sase-b8.6.md) | 2026-07-30 12:07:56 EDT |

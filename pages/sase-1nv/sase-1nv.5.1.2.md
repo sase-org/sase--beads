@@ -20,7 +20,7 @@ targeted-cli: wire the landed Rust selection into sase agent sync, add parser an
 ## Dependencies
 
 - **Depends on:** [sase-1nv.5.1.1](sase-1nv.5.1.1.md) ✓ · ⧖ 2026-10-26
-- **Blocks:** [sase-1nv.5.1.3](sase-1nv.5.1.3.md) ◐ · ⧖ 2026-10-26
+- **Blocks:** [sase-1nv.5.1.3](sase-1nv.5.1.3.md) ✓ · ⧖ 2026-10-26
 
 ## Agents
 
@@ -33,3 +33,17 @@ targeted-cli: wire the landed Rust selection into sase agent sync, add parser an
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`aa97e54`](https://github.com/sase-org/sase/commit/aa97e544b0e68c0f1c0211bdfb75cf1b0b3e48d1) | feat(agents-sync): add --retry-key for exact publication retries | [sase-1nv.5.1.2](sase-1nv.5.1.2.md) | 2026-10-26 19:53:11 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:17s][1] | Research: find which stranded beads block the WAITING sase-1nv/sase-1nf landers since Nov 1 | 1 |
+| read-by | [agent:sase-1nv.5.1.2][2] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.17s/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1nv.5.1.2/README.md
+
+<!-- sase:referenced-by:end -->

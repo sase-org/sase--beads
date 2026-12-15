@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-17z](README.md) / sase-17z.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0qx](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0qx.md) · **Assignee:** `sase-17z.3` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0qx](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0qx.md) · **Assignee:** `sase-17z.3` · **Size:** small
 **Created:** 2026-09-24 12:07:29 EDT · **Closed:** 2026-09-24 13:50:02 EDT
 **Plan:** [202609/plan\_approve\_names.md](https://github.com/sase-org/sase--plans/blob/main/202609/plan_approve_names.md)
 
@@ -40,7 +40,9 @@ surfaces: lead `sase plan list` Proposed rows and `sase plan show` hints with th
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-17z.3][1] | check surfaces phase deps status | 2 |
+| read-by | [agent:sase-17z.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-17z.3/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-17z.land/README.md
 
 <!-- sase:referenced-by:end -->

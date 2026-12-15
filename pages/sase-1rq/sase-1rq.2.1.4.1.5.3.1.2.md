@@ -31,3 +31,15 @@ hosted-failures: repair every failure family from the completed hosted tally wit
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`bd97664`](https://github.com/sase-org/sase/commit/bd97664e07f78922f4f9803cb5688ba0b425f6fd) | fix(contention): repair remaining contention failures | [sase-1rq.2.1.4.1.5.3.1.2](sase-1rq.2.1.4.1.5.3.1.2.md) | 2026-11-09 17:19:20 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1rq.2.1.4.1.5.3.1.2--f][1] | Verify the assigned phase is closed with its final evidence note | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1rq.2.1.4.1.5.3.1.2.md
+
+<!-- sase:referenced-by:end -->

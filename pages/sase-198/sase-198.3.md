@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-198](README.md) / sase-198.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.1n](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.apollo.1n.md) · **Assignee:** `sase-198.3` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.1n` · **Assignee:** `sase-198.3` · **Size:** small
 **Created:** 2026-09-25 09:49:04 EDT · **Closed:** 2026-09-25 13:09:31 EDT
 **Plan:** [202609/queue\_zero\_weight.md](https://github.com/sase-org/sase--plans/blob/main/202609/queue_zero_weight.md)
 
@@ -64,3 +64,17 @@ For broader diagnostics, run `sase doctor -v` or `sase doctor -j` and attach the
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`0607f7a`](https://github.com/sase-org/sase/commit/0607f7a083d80a96d3b1e9e0b5d6174417a6ce4e) | feat(queue): allow zero-load agents with %queue(weight=0) (sase-198.3) | [sase-198.3](sase-198.3.md) | 2026-09-25 13:12:21 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-198.3--1][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-198.land][2] | Need the child scope and notes | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-198.3.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-198.land/README.md
+
+<!-- sase:referenced-by:end -->

@@ -19,7 +19,7 @@ blocking-flakes: fix the races behind intermittent reds in Master Gate's jobs an
 
 ## Dependencies
 
-- **Blocks:** [sase-1r2.6](sase-1r2.6.md) ◐ · ⧖ 2026-11-03
+- **Blocks:** [sase-1r2.6](sase-1r2.6.md) ✓ · ⧖ 2026-11-03
 - **Blocks:** [sase-1r2.7](sase-1r2.7.md) ✓ · ⧖ 2026-11-03
 
 ## Agents

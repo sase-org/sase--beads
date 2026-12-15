@@ -7,6 +7,18 @@
 **Created:** 2026-09-12 10:33:26 EDT · **Closed:** 2026-09-14 01:58:36 EDT
 **Plan:** [202609/queue\_capacity\_budget.md](https://github.com/sase-org/sase--plans/blob/main/202609/queue_capacity_budget.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/queue_capacity_budget.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/queue_capacity_budget.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 `%q:N` gives that launch a capacity budget of N that replaces `max_running_agents` for its own admission decision, unsatisfiable capacity/weight combinations are rejected when they are authored instead of parking forever, and every agent node and agent family node shows the capacity it authored.
@@ -58,7 +70,7 @@ GOAL VERIFIED:
 | [sase-zt.2](sase-zt.2.md) | Python adapters, launcher, and the sunset flag | ✓ closed | medium | 2026-09-12 | 1 | 1 |
 | [sase-zt.3](sase-zt.3.md) | The capacity badge and the live/authored split | ✓ closed | medium | 2026-09-12 | 1 | 1 |
 | [sase-zt.4](sase-zt.4.md) | Documentation sweep and the xprompts memory correction | ✓ closed | small | 2026-09-12 | 1 | 1 |
-| [sase-zt.5](sase-zt.5.md) | Live admission and display smoke | ✓ closed | xsmall | 2026-09-12 | 1 | 0 |
+| [sase-zt.5](sase-zt.5.md) | Live admission and display smoke | ✓ closed | xsmall | 2026-09-12 | 0 | 0 |
 
 ## Lineage
 
@@ -123,7 +135,6 @@ flowchart TD
 | [bbugyi200.athena.sase-zt.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-zt.2/README.md) | [sase-zt.2](sase-zt.2.md) | 1 |
 | [bbugyi200.athena.sase-zt.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-zt.3/README.md) | [sase-zt.3](sase-zt.3.md) | 1 |
 | [bbugyi200.athena.sase-zt.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-zt.4/README.md) | [sase-zt.4](sase-zt.4.md) | 1 |
-| [bbugyi200.athena.sase-zt.5](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-zt.5.md) | [sase-zt.5](sase-zt.5.md) | 0 |
 | [bbugyi200.athena.sase-zt.6.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-zt.6.1/README.md) | [sase-zt.6.1](sase-zt.6.1.md) | 2 |
 | [bbugyi200.athena.sase-zt.6.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-zt.6.2/README.md) | [sase-zt.6.2](sase-zt.6.2.md) | 1 |
 | [bbugyi200.athena.sase-zt.6.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-zt.6.3/README.md) | [sase-zt.6.3](sase-zt.6.3.md) | 1 |
@@ -135,9 +146,8 @@ flowchart TD
 | [bbugyi200.athena.sase-zt.6.5.4.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-zt.6.5.4.2/README.md) | [sase-zt.6.5.4.2](sase-zt.6.5.4.2.md) | 1 |
 | [bbugyi200.athena.sase-zt.6.5.4.3](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-zt.6.5.4.3.md) | [sase-zt.6.5.4.3](sase-zt.6.5.4.3.md) | 1 |
 | [bbugyi200.athena.sase-zt.6.5.4.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-zt.6.5.4.land/README.md) | [sase-zt.6.5.4](sase-zt.6.5.4.md) | 1 |
-| [bbugyi200.athena.sase-zt.6.5.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-zt.6.5.land.md) | [sase-zt.6.5](sase-zt.6.5.md) | 0 |
-| [bbugyi200.athena.sase-zt.6.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-zt.6.land.md) | [sase-zt.6](sase-zt.6.md) | 0 |
-| [bbugyi200.athena.sase-zt.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-zt.land.md) | [sase-zt](README.md) | 0 |
+| [bbugyi200.athena.sase-zt.6.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-zt.6.land.md) | [sase-zt.6](sase-zt.6.md) | 0 |
+| [bbugyi200.athena.sase-zt.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-zt.land.md) | [sase-zt](README.md) | 0 |
 
 ## Commits
 

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-11t](README.md) / sase-11t.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0lw.r0.f0](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0lw.r0.f0.md) · **Assignee:** `sase-11t.3` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0lw.r0.f0](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0lw.r0.f0.md) · **Assignee:** `sase-11t.3` · **Size:** small
 **Created:** 2026-09-16 10:42:01 EDT · **Closed:** 2026-09-16 11:19:03 EDT
 **Plan:** [202609/sudo\_gate\_crash\_safe\_handoff.md](https://github.com/sase-org/sase--plans/blob/main/202609/sudo_gate_crash_safe_handoff.md)
 
@@ -17,7 +17,7 @@ sudo-skill-foreground-guidance: update the generated sase_sudo skill template to
 
 ## Dependencies
 
-- **Blocks:** [sase-11t.4](sase-11t.4.md) ◐ · ⧖ 2026-09-16
+- **Blocks:** [sase-11t.4](sase-11t.4.md) ✓ · ⧖ 2026-09-16
 
 ## Agents
 

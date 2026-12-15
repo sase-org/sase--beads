@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / sase-1jo
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.6k](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.6k.md) · **Assignee:** `sase-1jo.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.6k` · **Assignee:** `sase-1jo.land`
 **Created:** 2026-10-10 15:45:42 EDT · **Closed:** 2026-10-10 16:43:05 EDT
 **Plan:** [202610/databricks\_followups.md](https://github.com/sase-org/sase--plans/blob/main/202610/databricks_followups.md)
 
@@ -55,10 +55,10 @@ Verified complete, left out of the tale:
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [sase-1jo.1](sase-1jo.1.md) | CV repo cleanup and PDF rebuilds | ✓ closed | medium | 2026-10-10 | 1 | 0 |
-| [sase-1jo.2](sase-1jo.2.md) | Interview-prep pack | ✓ closed | medium | 2026-10-10 | 1 | 1 |
-| [sase-1jo.3](sase-1jo.3.md) | SASE agent-eval pilot harness | ✓ closed | large | 2026-10-10 | 1 | 0 |
-| [sase-1jo.4](sase-1jo.4.md) | Remaining-work report (v2) | ✓ closed | small | 2026-10-10 | 1 | 1 |
+| [sase-1jo.1](sase-1jo.1.md) | CV repo cleanup and PDF rebuilds | ✓ closed | medium | 2026-10-10 | 0 | 0 |
+| [sase-1jo.2](sase-1jo.2.md) | Interview-prep pack | ✓ closed | medium | 2026-10-10 | 0 | 0 |
+| [sase-1jo.3](sase-1jo.3.md) | SASE agent-eval pilot harness | ✓ closed | large | 2026-10-10 | 0 | 0 |
+| [sase-1jo.4](sase-1jo.4.md) | Remaining-work report (v2) | ✓ closed | small | 2026-10-10 | 0 | 0 |
 
 ## Lineage
 
@@ -82,20 +82,13 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.sase-1jo.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1jo.1/README.md) | [sase-1jo.1](sase-1jo.1.md) | 0 |
-| [bbugyi200.apollo.sase-1jo.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1jo.2/README.md) | [sase-1jo.2](sase-1jo.2.md) | 1 |
-| [bbugyi200.apollo.sase-1jo.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1jo.3.md) | [sase-1jo.3](sase-1jo.3.md) | 0 |
-| [bbugyi200.apollo.sase-1jo.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1jo.4/README.md) | [sase-1jo.4](sase-1jo.4.md) | 1 |
-| [bbugyi200.apollo.sase-1jo.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1jo.land.md) | [sase-1jo](README.md) | 2 |
+| [bbugyi200.apollo.sase-1jo.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1jo.land.md) | [sase-1jo](README.md) | 1 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase--research | [`sase--research@2fe342a`](https://github.com/sase-org/sase--research/commit/2fe342a01ae76e025a939a5a8dae220ed6d800f2) | docs(research): add Databricks NYC interview-prep pack | [sase-1jo.2](sase-1jo.2.md) | 2026-10-10 16:05:17 EDT |
-| sase--research | [`sase--research@15020bd`](https://github.com/sase-org/sase--research/commit/15020bda925074c23342aa378641649ade8fd5c0) | feat(research): add Databricks application follow-up report | [sase-1jo.4](sase-1jo.4.md) | 2026-10-10 16:20:31 EDT |
 | sase--plans | [`sase--plans@bf49a73`](https://github.com/sase-org/sase--plans/commit/bf49a7334a4e1048dfc7949797c3e4aafbe76fe8) | docs(plans): mark databricks follow-up epic and v2 closeout plans done | [sase-1jo](README.md) | 2026-10-10 16:48:02 EDT |
-| sase--research | [`sase--research@9227d14`](https://github.com/sase-org/sase--research/commit/9227d141b8afedc27e2b7690a5c55fe977d30bb5) | docs(research): bring databricks v2 report up to closeout spec | [sase-1jo](README.md) | 2026-10-10 16:49:29 EDT |
 
 <!-- sase:referenced-by:start -->
 
@@ -105,6 +98,6 @@ flowchart TD
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1jo.2][1] | Need parent epic context and remaining phases | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1jo.2/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1jo.2/README.md
 
 <!-- sase:referenced-by:end -->

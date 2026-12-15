@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / sase-g5
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.u1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.u1.md) · **Assignee:** `sase-g5` · **Size:** medium
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** · untyped
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.u1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.u1.md) · **Assignee:** `sase-g5` · **Size:** medium
 **Created:** 2026-08-06 10:18:49 EDT · **Closed:** 2026-08-06 10:39:18 EDT
 
 ## Description
@@ -30,7 +30,7 @@ SCOPE NOTE. The plan's Fix 3 (plan_hoods raising instead of republishing from an
 
 ## References
 
-- [plans:202608/unknown\_user\_legacy\_hood\_ownership.md](https://github.com/sase-org/sase--plans/blob/main/202608/unknown_user_legacy_hood_ownership.md)
+- [plan:202608/unknown\_user\_legacy\_hood\_ownership.md](https://github.com/sase-org/sase--plans/blob/main/202608/unknown_user_legacy_hood_ownership.md)
 
 ## Lineage
 

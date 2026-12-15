@@ -42,8 +42,10 @@ settle: add the Python ledger store, the hijack-mode user-kill intent, and the r
 | --- | --- | --- | ---: |
 | read-by | [agent:research.3a.final][1] | Check active epic phase scopes for conflict screening of task bead recommendations | 1 |
 | read-by | [agent:sase-1qz.3--2][2] | Need the phase scope, notes, and design after monitor failure | 2 |
+| read-by | [agent:sase-1qz.land][3] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.3a.final/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1qz.3.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1qz.land/README.md
 
 <!-- sase:referenced-by:end -->

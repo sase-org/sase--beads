@@ -24,7 +24,7 @@ bead_bug_ui: give Beads the external-issue chip, drift badge, detail section, ca
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-jd.6](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-jd.6.md) | [sase-jd.6](sase-jd.6.md) | 1 |
+| [bbugyi200.athena.sase-jd.6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-jd.6.md) | [sase-jd.6](sase-jd.6.md) | 1 |
 
 ## Commits
 

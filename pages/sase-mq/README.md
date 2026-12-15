@@ -3,9 +3,23 @@
 [Bead Pages](../README.md) / sase-mq
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.035](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.035.md) · **Assignee:** `sase-mq.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.035](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.035.md) · **Assignee:** `sase-mq.land`
 **Created:** 2026-08-15 23:37:55 EDT · **Closed:** 2026-08-16 06:24:48 EDT
 **Plan:** [202608/primary\_workspace\_ownership.md](https://github.com/sase-org/sase--plans/blob/main/202608/primary_workspace_ownership.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:sase-mk][1] | in-progress task for a different root cause in the same gate (private ACE provider-routing symbols imported by non-test files); its failure is currently masked because this epic-symbol validation error aborts symvision first. Same recurr... |
+| related | [bead:sase-n2][2] | closed epic whose landed commit b82f21c1b 'test: register ownership audit coverage' introduced the second duplicate entry. |
+
+[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-mk/README.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-n2/README.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -28,6 +42,8 @@ PROPOSED FOLLOW-UP DISPOSITION (all 9 child-bead proposals): [sase-mq.1 unused p
 POST-CLOSE WORK STILL OWED (for whoever finishes this landing): the six Justfile --epic-symbol 'sase-mq(...)' entries expire at close. All six (OperationalLeaseError, authorize_operational_lease_workspace, bind_operational_lease, operational_lease_settlement_policy, submit_leased_proc_request, transfer_operational_lease) are referenced only inside src/sase/workspace_provider/lease.py and from tests/workspace_provider/test_workspace_lease.py, so per sase/memory/symvision.md they need privatizing or deleting, not re-whitelisting. Plan file 202608/primary_workspace_ownership.md must be set to status: done at close.
 
 [2026-08-16T10:24:48Z · sase-mq.8.land] PARENT LANDING RECHECK COMPLETE after child epic sase-mq.8 closed. Re-read the prior 2026-08-16 landing note, the linked plan 202608/primary_workspace_ownership.md, all seven original phase beads and every note, child epic sase-mq.8 and all four of its phases/notes, current source, and post-child Git drift. The prior four blockers are resolved: the integrating canonical bead refresh was retired for waiter hints consumed by conservative sidecar auto-sync; bead_claim_checks now shares one lease and at most one publication per project tick; reset_replay directory and primary-writable-store source audits are registered; and launch/archive plus waiter-sync primary immutability is covered. All previous parent follow-up dispositions remain valid, including ready tasks sase-ml, sase-n0, and sase-mv and active-epic routing described in the prior landing note. The child post-start drift consisted of its four matching commits plus unrelated f5dda81f3 Artifacts-pane folding; no additional integration was needed. Verification on HEAD d10fe53024144a0084501c349642552cccc8e033: child-focused regression set 123 passed, parent ownership regression set 336 passed, sanitized just check passed every static gate and 41 scoped files, child post-close symvision passed, and every descendant is closed with valid linked plans. Global sase bead doctor also emitted eight settled historical event-stream ERRORs unrelated to this graph; corroborated exact existing ready task sase-ms rather than treating them as a parent blocker or creating a duplicate.
+
+[2026-08-25T22:00:45Z · bryanbugyi34@gmail.com] MIGRATED: linked as related/sase-mk
 
 ## Phases
 
@@ -89,7 +105,7 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.sase-mq.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-mq.1/README.md) | [sase-mq.1](sase-mq.1.md) | 1 |
 | [bbugyi200.athena.sase-mq.2](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-mq.2.md) | [sase-mq.2](sase-mq.2.md) | 2 |
-| [bbugyi200.athena.sase-mq.3](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-mq.3.md) | [sase-mq.3](sase-mq.3.md) | 1 |
+| [bbugyi200.athena.sase-mq.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-mq.3.md) | [sase-mq.3](sase-mq.3.md) | 1 |
 | [bbugyi200.athena.sase-mq.4](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-mq.4.md) | [sase-mq.4](sase-mq.4.md) | 1 |
 | [bbugyi200.athena.sase-mq.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-mq.5/README.md) | [sase-mq.5](sase-mq.5.md) | 1 |
 | [bbugyi200.athena.sase-mq.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-mq.6/README.md) | [sase-mq.6](sase-mq.6.md) | 1 |
@@ -99,7 +115,6 @@ flowchart TD
 | [bbugyi200.athena.sase-mq.8.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-mq.8.3/README.md) | [sase-mq.8.3](sase-mq.8.3.md) | 1 |
 | [bbugyi200.athena.sase-mq.8.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-mq.8.4/README.md) | [sase-mq.8.4](sase-mq.8.4.md) | 1 |
 | [bbugyi200.athena.sase-mq.8.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-mq.8.land.md) | [sase-mq.8](sase-mq.8.md) | 2 |
-| [bbugyi200.athena.sase-mq.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-mq.land.md) | [sase-mq](README.md) | 0 |
 
 ## Commits
 

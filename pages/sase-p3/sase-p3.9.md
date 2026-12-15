@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-p3](README.md) / sase-p3.9
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.05c](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.05c.md) · **Assignee:** `sase-p3.9` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.05c](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.05c.md) · **Assignee:** `sase-p3.9` · **Size:** small
 **Created:** 2026-08-17 18:50:06 EDT · **Closed:** 2026-08-18 01:14:28 EDT
 **Plan:** [202608/task\_bead\_types.md](https://github.com/sase-org/sase--plans/blob/main/202608/task_bead_types.md)
 

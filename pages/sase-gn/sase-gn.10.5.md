@@ -17,9 +17,3 @@ snooze-gn-land: close epic sase-gn with a close note covering the whole landing,
 - **Depends on:** [sase-gn.10.2](sase-gn.10.2.md) ✓ · ⧖ 2026-08-07
 - **Depends on:** [sase-gn.10.3](sase-gn.10.3.md) ✓ · ⧖ 2026-08-07
 - **Depends on:** [sase-gn.10.4](sase-gn.10.4.md) ✓ · ⧖ 2026-08-07
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-gn.10.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-gn.10.5/README.md) | [sase-gn.10.5](sase-gn.10.5.md) | 0 |

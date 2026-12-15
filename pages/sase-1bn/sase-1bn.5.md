@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1bn](README.md) / sase-1bn.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.2h](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.2h.md) · **Assignee:** `sase-1bn.5` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.2h` · **Assignee:** `sase-1bn.5` · **Size:** medium
 **Created:** 2026-09-27 17:33:20 EDT · **Closed:** 2026-09-27 21:26:08 EDT
 **Plan:** [202609/agents\_node\_rail\_and\_zoom.md](https://github.com/sase-org/sase--plans/blob/main/202609/agents_node_rail_and_zoom.md)
 
@@ -43,6 +43,6 @@ rail-wiring: RAIL mode shows the tribe lists in rail form at a fixed width. Focu
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1bn.5][1] | Need the phase scope and design file | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1bn.5/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1bn.5/README.md
 
 <!-- sase:referenced-by:end -->

@@ -30,12 +30,6 @@ chop_launch: journal in-flight chop launch batches and resume them idempotently 
 - **Depends on:** [sase-1tc.2](sase-1tc.2.md) ✓ · ⧖ 2026-11-17
 - **Blocks:** [sase-1tc.4](sase-1tc.4.md) ✓ · ⧖ 2026-11-17
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1tc.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1tc.3.md) | [sase-1tc.3](sase-1tc.3.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-9m](README.md) / sase-9m.3
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-9m.3` · **Size:** medium
-**Created:** 2026-07-25 16:44:29 UTC · **Closed:** 2026-07-25 17:50:28 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-9m.3` · **Size:** medium
+**Created:** 2026-07-25 12:44:29 EDT · **Closed:** 2026-07-25 13:50:28 EDT
 **Plan:** [202607/common\_placeholder\_tags.md](https://github.com/sase-org/sase--plans/blob/main/202607/common_placeholder_tags.md)
 
 ## Description
@@ -13,9 +13,9 @@
 
 ## Dependencies
 
-- **Depends on:** [sase-9m.1](sase-9m.1.md) ✓
-- **Depends on:** [sase-9m.2](sase-9m.2.md) ✓
-- **Blocks:** [sase-9m.4](sase-9m.4.md) ✓
+- **Depends on:** [sase-9m.1](sase-9m.1.md) ✓ · ⧖ 2026-07-25
+- **Depends on:** [sase-9m.2](sase-9m.2.md) ✓ · ⧖ 2026-07-25
+- **Blocks:** [sase-9m.4](sase-9m.4.md) ✓ · ⧖ 2026-07-25
 
 ## Agents
 
@@ -25,6 +25,6 @@
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`e3e0bd8`](https://github.com/sase-org/sase/commit/e3e0bd8bb65997d26def5abc2056d1faf3d215d8) | feat(ace): offer saved common placeholder tags in prompt completion (sase-9m.3) | [sase-9m.3](sase-9m.3.md) | 2026-07-25 17:51:59 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`e3e0bd8`](https://github.com/sase-org/sase/commit/e3e0bd8bb65997d26def5abc2056d1faf3d215d8) | feat(ace): offer saved common placeholder tags in prompt completion (sase-9m.3) | [sase-9m.3](sase-9m.3.md) | 2026-07-25 13:51:59 EDT |

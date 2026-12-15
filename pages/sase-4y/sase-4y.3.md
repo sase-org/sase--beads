@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-4y](README.md) / sase-4y.3
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-4y.3`
-**Created:** 2026-06-19 01:45:18 UTC · **Closed:** 2026-06-19 03:05:39 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-4y.3`
+**Created:** 2026-06-18 21:45:18 EDT · **Closed:** 2026-06-18 23:00:58 EDT
 **Plan:** [202606/prompt\_search\_command.md](https://github.com/sase-org/sase--plans/blob/main/202606/prompt_search_command.md)
 
 ## Description
@@ -13,13 +13,13 @@ Register prompt search, validate arguments, wire compact rendering with grouping
 
 ## Notes
 
-COMMIT: 175d9c185
+[2026-06-19T03:06:14Z · bryanbugyi34@gmail.com] COMMIT: 175d9c185
 
 ## Dependencies
 
-- **Depends on:** [sase-4y.1](sase-4y.1.md) ✓
-- **Depends on:** [sase-4y.2](sase-4y.2.md) ✓
-- **Blocks:** [sase-4y.4](sase-4y.4.md) ✓
+- **Depends on:** [sase-4y.1](sase-4y.1.md) ✓ · ⧖ 2026-06-18
+- **Depends on:** [sase-4y.2](sase-4y.2.md) ✓ · ⧖ 2026-06-18
+- **Blocks:** [sase-4y.4](sase-4y.4.md) ✓ · ⧖ 2026-06-18
 
 ## Agents
 
@@ -29,6 +29,6 @@ COMMIT: 175d9c185
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`0b762df`](https://github.com/sase-org/sase/commit/0b762dfc25ae1575edd606fa214906091a80fe7d) | feat(prompt): add prompt search CLI surface (Phase 3) (sase-4y.3) | [sase-4y.3](sase-4y.3.md) | 2026-06-19 03:06:25 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`0b762df`](https://github.com/sase-org/sase/commit/0b762dfc25ae1575edd606fa214906091a80fe7d) | feat(prompt): add prompt search CLI surface (Phase 3) (sase-4y.3) | [sase-4y.3](sase-4y.3.md) | 2026-06-18 23:06:25 EDT |

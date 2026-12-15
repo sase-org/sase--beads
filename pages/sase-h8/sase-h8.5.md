@@ -20,9 +20,3 @@ clock: remove the dependence on real elapsed wall-clock time from the stall watc
 - **Depends on:** [sase-h8.2](sase-h8.2.md) ✓ · ⧖ 2026-08-07
 - **Depends on:** [sase-h8.3](sase-h8.3.md) ✓ · ⧖ 2026-08-07
 - **Blocks:** [sase-h8.8](sase-h8.8.md) ✓ · ⧖ 2026-08-07
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-h8.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-h8.5/README.md) | [sase-h8.5](sase-h8.5.md) | 0 |

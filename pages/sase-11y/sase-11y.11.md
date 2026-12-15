@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-11y](README.md) / sase-11y.11
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-11y.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-11y.land.md) · **Assignee:** `sase-11y.11.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-11y.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-11y.land.md) · **Assignee:** `sase-11y.11.land`
 **Created:** 2026-09-21 07:19:27 EDT · **Closed:** 2026-09-21 11:45:01 EDT
 **Plan:** [202609/service\_host\_landing\_leftovers.md](https://github.com/sase-org/sase--plans/blob/main/202609/service_host_landing_leftovers.md)
 
@@ -58,12 +58,11 @@ FOLLOW-UP OUTCOMES:
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-11y.11.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-11y.11.land/README.md) | [sase-11y.11](sase-11y.11.md) | 3 |
+| [bbugyi200.athena.sase-11y.11.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-11y.11.land/README.md) | [sase-11y.11](sase-11y.11.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`d05be99`](https://github.com/sase-org/sase/commit/d05be99aad47548f9973b29042cedef8b6c40cab) | fix(service): land sase-11y.11 and finish the service-host leftovers | [sase-11y.11](sase-11y.11.md) | 2026-09-21 11:53:58 EDT |
-| sase-telegram | [`sase-telegram@deea4e7`](https://github.com/sase-org/sase-telegram/commit/deea4e72f6f272466c126a4691fdf424df8f8991) | test(service): read the receiver config through load\_service\_config | [sase-11y.11](sase-11y.11.md) | 2026-09-21 12:11:17 EDT |
 | sase--plans | [`sase--plans@d74b97e`](https://github.com/sase-org/sase--plans/commit/d74b97e6375bbc92138753e20d23d70e8e8f9742) | chore(plans): mark the service-host epic and its landing leftovers done | [sase-11y.11](sase-11y.11.md) | 2026-09-21 12:15:57 EDT |

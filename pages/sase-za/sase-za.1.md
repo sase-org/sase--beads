@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-za](README.md) / sase-za.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0ih](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0ih.md) · **Assignee:** `sase-za.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0ih](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0ih.md) · **Assignee:** `sase-za.1` · **Size:** medium
 **Created:** 2026-09-10 11:44:16 EDT · **Closed:** 2026-09-10 12:30:01 EDT
 **Plan:** [202609/host\_resource\_diet.md](https://github.com/sase-org/sase--plans/blob/main/202609/host_resource_diet.md)
 

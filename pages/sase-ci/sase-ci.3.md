@@ -4,7 +4,7 @@
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.qh](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.qh/README.md) · **Assignee:** `sase-ci.3` · **Size:** small
-**Created:** 2026-07-31 16:13:23 UTC · **Closed:** 2026-07-31 16:46:02 UTC
+**Created:** 2026-07-31 12:13:23 EDT · **Closed:** 2026-07-31 12:46:02 EDT
 **Plan:** [202607/telegram\_generic\_gate\_support.md](https://github.com/sase-org/sase--plans/blob/main/202607/telegram_generic_gate_support.md)
 
 ## Description
@@ -21,16 +21,4 @@ telegram-optional-feedback: add an `f<branch>` callback and per-branch feedback 
 
 ## Dependencies
 
-- **Depends on:** [sase-ci.2](sase-ci.2.md) ✓
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-ci.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-ci.3/README.md) | [sase-ci.3](sase-ci.3.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|---|
-| sase-telegram | [`sase-telegram@0e73e3a`](https://github.com/sase-org/sase-telegram/commit/0e73e3a926605a94a60a74b0ed4d1b85dfcee5f1) | feat: add optional-feedback button to Telegram gate keyboards | [sase-ci.3](sase-ci.3.md) | 2026-07-31 16:47:00 |
+- **Depends on:** [sase-ci.2](sase-ci.2.md) ✓ · ⧖ 2026-07-31

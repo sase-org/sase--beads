@@ -7,6 +7,18 @@
 **Created:** 2026-08-09 07:49:40 EDT · **Closed:** 2026-08-09 08:59:35 EDT
 **Plan:** [202608/glossary\_term\_underline.md](https://github.com/sase-org/sase--plans/blob/main/202608/glossary_term_underline.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/glossary_term_underline.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/glossary_term_underline.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 A matched project glossary term reads as a definable link everywhere SASE renders prompt text: bold, theme-accent, and underlined in the ACE prompt input, and underlined on top of the colorscheme's semantic-token color in Neovim, without weakening the red misspelling underline it sits next to.
@@ -22,7 +34,7 @@ A matched project glossary term reads as a definable link everywhere SASE render
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [sase-i2.1](sase-i2.1.md) | Underline glossary matches in the ACE prompt input | ✓ closed | medium | 2026-08-09 | 1 | 1 |
-| [sase-i2.2](sase-i2.2.md) | Underline glossary semantic tokens in LSP-backed editors | ✓ closed | medium | 2026-08-09 | 1 | 2 |
+| [sase-i2.2](sase-i2.2.md) | Underline glossary semantic tokens in LSP-backed editors | ✓ closed | medium | 2026-08-09 | 1 | 1 |
 
 ## Lineage
 
@@ -40,7 +52,7 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-i2.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-i2.1/README.md) | [sase-i2.1](sase-i2.1.md) | 1 |
-| [bbugyi200.athena.sase-i2.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-i2.2/README.md) | [sase-i2.2](sase-i2.2.md) | 2 |
+| [bbugyi200.athena.sase-i2.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-i2.2/README.md) | [sase-i2.2](sase-i2.2.md) | 1 |
 | [bbugyi200.athena.sase-i2.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-i2.land/README.md) | [sase-i2](README.md) | 1 |
 
 ## Commits
@@ -48,6 +60,5 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`a787f36`](https://github.com/sase-org/sase/commit/a787f36fa5024267cfafb75381ef89a3d574b810) | docs(editor): document glossary semantic token styling | [sase-i2.2](sase-i2.2.md) | 2026-08-09 08:18:32 EDT |
-| sase-nvim | [`sase-nvim@13ae8e5`](https://github.com/sase-org/sase-nvim/commit/13ae8e5036d9f76fc5c687c7c6fe77a120cdcf2b) | feat: underline glossary semantic tokens | [sase-i2.2](sase-i2.2.md) | 2026-08-09 08:21:22 EDT |
 | sase | [`c2c8e88`](https://github.com/sase-org/sase/commit/c2c8e883d21188af90675ceae3631a16a64eaae5) | feat(ace): underline glossary terms in prompt | [sase-i2.1](sase-i2.1.md) | 2026-08-09 08:28:23 EDT |
 | sase--plans | [`sase--plans@2e6cd68`](https://github.com/sase-org/sase--plans/commit/2e6cd68a09cb7929636a223cd06d8c5e0d113b9a) | docs(plan): mark glossary underline epic done | [sase-i2](README.md) | 2026-08-09 09:03:35 EDT |

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-sk](README.md) / sase-sk.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0c1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0c1.md) · **Assignee:** `sase-sk.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0c1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0c1.md) · **Assignee:** `sase-sk.1` · **Size:** medium
 **Created:** 2026-08-23 16:21:06 EDT · **Closed:** 2026-08-23 17:23:22 EDT
 **Plan:** [202608/toobig\_split\_conditional\_admission.md](https://github.com/sase-org/sase--plans/blob/main/202608/toobig_split_conditional_admission.md)
 

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1bd](README.md) / sase-1bd.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.2d](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.2d.md) · **Assignee:** `sase-1bd.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.2d` · **Assignee:** `sase-1bd.1` · **Size:** medium
 **Created:** 2026-09-27 13:22:59 EDT · **Closed:** 2026-09-27 14:56:29 EDT
 **Plan:** [202609/update\_gear\_states.md](https://github.com/sase-org/sase--plans/blob/main/202609/update_gear_states.md)
 
@@ -46,7 +46,9 @@ yellow-gear: add the pure gear-state model and precedence, the lime/yellow/red p
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1bd.1--1][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-1bd.5.land][2] | Need descendant notes and scope for the landing recheck | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1bd.1.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1bd.1.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1bd.5.land/README.md
 
 <!-- sase:referenced-by:end -->

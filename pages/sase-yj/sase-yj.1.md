@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-yj](README.md) / sase-yj.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.09b](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.09b.md) · **Assignee:** `sase-yj.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.09b](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.09b.md) · **Assignee:** `sase-yj.1` · **Size:** medium
 **Created:** 2026-09-08 17:56:09 EDT · **Closed:** 2026-09-08 19:33:29 EDT
 **Plan:** [202609/queue\_directive.md](https://github.com/sase-org/sase--plans/blob/main/202609/queue_directive.md)
 

@@ -29,3 +29,17 @@ skew_label: teach runner_failure_facts and code_swap_explanation the signature-m
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-1ra.7](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ra.7.md) | [sase-1ra.7](sase-1ra.7.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.4a.cdx][1] | Verify existing repair ownership and closed prerequisites before recommending further task work | 1 |
+| read-by | [agent:research.4a.grk][2] | Need live next-ten/release epic scopes and whether prior picks are already owned | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.4a.cdx/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.4a.grk/README.md
+
+<!-- sase:referenced-by:end -->

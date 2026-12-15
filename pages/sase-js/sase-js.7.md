@@ -25,7 +25,7 @@ ace: make the Artifacts sub-tab set dynamic, collapse the plans/chats/files pane
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-js.7](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-js.7.md) | [sase-js.7](sase-js.7.md) | 1 |
+| [bbugyi200.athena.sase-js.7](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-js.7.md) | [sase-js.7](sase-js.7.md) | 1 |
 
 ## Commits
 

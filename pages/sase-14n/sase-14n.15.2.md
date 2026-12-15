@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-14n.15](sase-14n.15.md) / sase-14n.15.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-14n.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-14n.land.md) · **Assignee:** `sase-14n.15.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-14n.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-14n.land.md) · **Assignee:** `sase-14n.15.2` · **Size:** medium
 **Created:** 2026-09-21 15:11:24 EDT · **Closed:** 2026-09-21 19:12:40 EDT
 **Plan:** [202609/finish\_sase\_14n\_landing\_leftovers.md](https://github.com/sase-org/sase--plans/blob/main/202609/finish_sase_14n_landing_leftovers.md)
 

@@ -7,6 +7,18 @@
 **Created:** 2026-08-03 11:32:03 EDT · **Closed:** 2026-08-03 17:40:48 EDT
 **Plan:** [202608/revert\_bead\_reprefix\_epic.md](https://github.com/sase-org/sase--plans/blob/main/202608/revert_bead_reprefix_epic.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/revert_bead_reprefix_epic.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/revert_bead_reprefix_epic.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Every code, data, and tracking artifact produced by the sase-ei epic is removed from the sase and sase-core repositories, and the single project that actually carries a leaked ProjectSpec-key bead prefix, bob-cli, is corrected by a one-off manual rename instead of by shipping a general migration feature.
@@ -31,13 +43,13 @@ DELIBERATELY LEFT. The bob-cli primary repository's commit subjects, bodies and 
 
 ## Phases
 
-| Bead | Title | Status | Size | Agents | Commits |
-|---|---|---|---|---:|---:|
-| [sase-ez.1](sase-ez.1.md) | Revert the sase-repo bead re-prefix surface | ✓ closed | medium | 1 | 5 |
-| [sase-ez.2](sase-ez.2.md) | Remove the Rust alias and re-prefix primitives | ✓ closed | large | 1 | 2 |
-| [sase-ez.3](sase-ez.3.md) | Retire the sase-ei plans, beads, and store residue | ✓ closed | medium | 1 | 4 |
-| [sase-ez.4](sase-ez.4.md) | Hand-fix the bob-cli bead and agent identities | ✓ closed | large | 0 | 0 |
-| [sase-ez.5](sase-ez.5.md) | Audit that the epic left nothing behind | ✓ closed | medium | 1 | 1 |
+| Bead | Title | Status | Size | Created | Agents | Commits |
+|---|---|---|---|---|---:|---:|
+| [sase-ez.1](sase-ez.1.md) | Revert the sase-repo bead re-prefix surface | ✓ closed | medium | 2026-08-03 | 1 | 5 |
+| [sase-ez.2](sase-ez.2.md) | Remove the Rust alias and re-prefix primitives | ✓ closed | large | 2026-08-03 | 1 | 2 |
+| [sase-ez.3](sase-ez.3.md) | Retire the sase-ei plans, beads, and store residue | ✓ closed | medium | 2026-08-03 | 1 | 4 |
+| [sase-ez.4](sase-ez.4.md) | Hand-fix the bob-cli bead and agent identities | ✓ closed | large | 2026-08-03 | 1 | 0 |
+| [sase-ez.5](sase-ez.5.md) | Audit that the epic left nothing behind | ✓ closed | medium | 2026-08-03 | 1 | 1 |
 
 ## Lineage
 
@@ -67,8 +79,9 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-ez.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-ez.1/README.md) | [sase-ez.1](sase-ez.1.md) | 5 |
-| [bbugyi200.athena.sase-ez.2](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-ez.2.md) | [sase-ez.2](sase-ez.2.md) | 2 |
+| [bbugyi200.athena.sase-ez.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-ez.2.md) | [sase-ez.2](sase-ez.2.md) | 2 |
 | [bbugyi200.athena.sase-ez.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-ez.3/README.md) | [sase-ez.3](sase-ez.3.md) | 4 |
+| [bbugyi200.athena.sase-ez.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-ez.4.md) | [sase-ez.4](sase-ez.4.md) | 0 |
 | [bbugyi200.athena.sase-ez.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-ez.5/README.md) | [sase-ez.5](sase-ez.5.md) | 1 |
 | [bbugyi200.athena.sase-ez.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-ez.land/README.md) | [sase-ez](README.md) | 1 |
 

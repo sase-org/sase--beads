@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-az](README.md) / sase-az.2
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-az.2` · **Size:** medium
-**Created:** 2026-07-29 23:12:34 UTC · **Closed:** 2026-07-30 00:21:38 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-az.2` · **Size:** medium
+**Created:** 2026-07-29 19:12:34 EDT · **Closed:** 2026-07-29 20:21:38 EDT
 **Plan:** [202607/copy\_as\_palette.md](https://github.com/sase-org/sase--plans/blob/main/202607/copy_as_palette.md)
 
 ## Description
@@ -19,8 +19,8 @@ targets: collapse the duplicated copy-target label sets into one registry carryi
 
 ## Dependencies
 
-- **Depends on:** [sase-az.1](sase-az.1.md) ✓
-- **Blocks:** [sase-az.3](sase-az.3.md) ✓
+- **Depends on:** [sase-az.1](sase-az.1.md) ✓ · ⧖ 2026-07-29
+- **Blocks:** [sase-az.3](sase-az.3.md) ✓ · ⧖ 2026-07-29
 
 ## Agents
 
@@ -30,6 +30,6 @@ targets: collapse the duplicated copy-target label sets into one registry carryi
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`cf844c3`](https://github.com/sase-org/sase/commit/cf844c3e5d574d7c8898a73fd36cba686c17a6ad) | feat(ace): add paste-ready copy representations | [sase-az.2](sase-az.2.md) | 2026-07-30 00:27:20 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`cf844c3`](https://github.com/sase-org/sase/commit/cf844c3e5d574d7c8898a73fd36cba686c17a6ad) | feat(ace): add paste-ready copy representations | [sase-az.2](sase-az.2.md) | 2026-07-29 20:27:20 EDT |

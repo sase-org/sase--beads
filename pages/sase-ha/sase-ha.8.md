@@ -18,9 +18,3 @@ verify: run real SASE agents on Muse, confirm the artifacts and skill rendering 
 ## Dependencies
 
 - **Depends on:** [sase-ha.7](sase-ha.7.md) ✓ · ⧖ 2026-08-07
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-ha.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-ha.8/README.md) | [sase-ha.8](sase-ha.8.md) | 0 |

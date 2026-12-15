@@ -41,8 +41,10 @@ idle-gc-policy: once startup loads settle and input first goes idle, run gc.coll
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1ez.4--1][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:12g][1] | Attribute the current GC policy failure to the phase that introduced it | 1 |
+| read-by | [agent:sase-1ez.4--1][2] | Need the phase scope and design file | 2 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ez.4.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.12g/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ez.4.md
 
 <!-- sase:referenced-by:end -->

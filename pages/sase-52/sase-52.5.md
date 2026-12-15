@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-52](README.md) / sase-52.5
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-52.5`
-**Created:** 2026-06-20 18:33:16 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-52.5`
+**Created:** 2026-06-20 14:33:16 EDT
 **Plan:** [202606/alt\_brace\_syntax.md](https://github.com/sase-org/sase--plans/blob/main/202606/alt_brace_syntax.md)
 
 ## Description
@@ -13,7 +13,7 @@ Repos: ../sase-core and ../sase-nvim. Make Neovim understand and display %{...}.
 
 ## Notes
 
-Phase 5 complete (../sase-core + ../sase-nvim).
+[2026-06-20T19:57:20Z · bryanbugyi34@gmail.com] Phase 5 complete (../sase-core + ../sase-nvim).
 
 sase-core:
 - editor/directive.rs: alt DirectiveMetadata now alias=None with description '...; shorthand %{A | B}', so completion/hover stop advertising %(...). canonical_directive_name('(')->alt kept for parse-compat; removed the now-dead '(' alias special-case in completion candidate matching. Added test alt_metadata_advertises_brace_shorthand.
@@ -30,9 +30,9 @@ Validation (all pass): cargo fmt --check; cargo test -p sase_xprompt_lsp directi
 
 ## Dependencies
 
-- **Depends on:** [sase-52.1](sase-52.1.md) ✓
-- **Blocks:** [sase-52.6](sase-52.6.md) ✓
-- **Blocks:** [sase-52.7](sase-52.7.md) ✓
+- **Depends on:** [sase-52.1](sase-52.1.md) ✓ · ⧖ 2026-06-20
+- **Blocks:** [sase-52.6](sase-52.6.md) ✓ · ⧖ 2026-06-20
+- **Blocks:** [sase-52.7](sase-52.7.md) ✓ · ⧖ 2026-06-20
 
 ## Agents
 
@@ -42,6 +42,6 @@ Validation (all pass): cargo fmt --check; cargo test -p sase_xprompt_lsp directi
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`sase-core@0d4f6ec`](https://github.com/sase-org/sase-core/commit/0d4f6ec29645406222e82eef304c53c5b57e83a9) | feat(lsp): advertise %{A \| B} alt shorthand in directive surfaces (sase-52.5) | [sase-52.5](sase-52.5.md) | 2026-06-20 20:00:56 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@0d4f6ec`](https://github.com/sase-org/sase-core/commit/0d4f6ec29645406222e82eef304c53c5b57e83a9) | feat(lsp): advertise %{A \| B} alt shorthand in directive surfaces (sase-52.5) | [sase-52.5](sase-52.5.md) | 2026-06-20 16:00:56 EDT |

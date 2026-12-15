@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-ud](README.md) / sase-ud.12
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0eg](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0eg.md) · **Assignee:** `sase-ud.12` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0eg](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0eg.md) · **Assignee:** `sase-ud.12` · **Size:** large
 **Created:** 2026-08-26 14:02:58 EDT · **Closed:** 2026-08-27 08:30:32 EDT
 **Plan:** [202608/gate\_shells.md](https://github.com/sase-org/sase--plans/blob/main/202608/gate_shells.md)
 
@@ -24,7 +24,7 @@ q-suffix-cleanup: delete PLAN_CHAIN_QUESTION_SUFFIX and the root/phase-question 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-ud.12](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-ud.12.md) | [sase-ud.12](sase-ud.12.md) | 1 |
+| [bbugyi200.athena.sase-ud.12](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-ud.12.md) | [sase-ud.12](sase-ud.12.md) | 1 |
 
 ## Commits
 

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-169](README.md) / sase-169.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.1i](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.apollo.1i.md) · **Assignee:** `sase-169.5` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.1i` · **Assignee:** `sase-169.5` · **Size:** small
 **Created:** 2026-09-22 10:18:05 EDT · **Closed:** 2026-09-22 20:42:07 EDT
 **Plan:** [202609/fix\_tui\_screenshots\_never\_fail.md](https://github.com/sase-org/sase--plans/blob/main/202609/fix_tui_screenshots_never_fail.md)
 
@@ -43,3 +43,15 @@ docs: update the Justfile comments, tool help, and developer docs for the new ex
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`4be75a3`](https://github.com/sase-org/sase/commit/4be75a3d417deeecd69931a79b9a179c6247dc59) | docs(visual): document fix-tui-screenshots partial-success contract | [sase-169.5](sase-169.5.md) | 2026-09-22 20:44:38 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-169.5--1][1] | Confirm bead closed before finalizer resubmit | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-169.5.md
+
+<!-- sase:referenced-by:end -->

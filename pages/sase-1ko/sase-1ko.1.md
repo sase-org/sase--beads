@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1ko](README.md) / sase-1ko.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.13.linker.w0](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.research.13.linker.w0.md) · **Assignee:** `sase-1ko.1` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.13.linker.w0` · **Assignee:** `sase-1ko.1` · **Size:** small
 **Created:** 2026-10-13 18:10:34 EDT · **Closed:** 2026-10-13 18:23:46 EDT
 **Plan:** [202610/e3\_explicit\_delivery\_cutover.md](https://github.com/sase-org/sase--plans/blob/main/202610/e3_explicit_delivery_cutover.md)
 
@@ -22,9 +22,3 @@ spikes: run cheap direct CLI probes for Claude native exclusion, auto-memory, an
 - **Blocks:** [sase-1ko.7](sase-1ko.7.md) ✓ · ⧖ 2026-10-13
 - **Blocks:** [sase-1ko.8](sase-1ko.8.md) ✓ · ⧖ 2026-10-13
 - **Blocks:** [sase-1ko.9](sase-1ko.9.md) ✓ · ⧖ 2026-10-13
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.sase-1ko.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1ko.1/README.md) | [sase-1ko.1](sase-1ko.1.md) | 0 |

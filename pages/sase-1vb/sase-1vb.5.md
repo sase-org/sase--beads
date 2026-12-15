@@ -39,7 +39,9 @@ visual-drift: regenerate the 19 drifted PNG goldens only after tracing each grou
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1vb.5--3][1] | Review phase scope, evidence, and existing epic symbol entries before close | 2 |
+| read-by | [agent:sase-1vb.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1vb.5.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1vb.land/README.md
 
 <!-- sase:referenced-by:end -->

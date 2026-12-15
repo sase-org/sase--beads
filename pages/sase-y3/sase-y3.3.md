@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-y3](README.md) / sase-y3.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.04n](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.04n.md) · **Assignee:** `sase-y3.3` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.04n](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.04n.md) · **Assignee:** `sase-y3.3` · **Size:** large
 **Created:** 2026-09-07 15:14:47 EDT · **Closed:** 2026-09-07 19:51:03 EDT
 **Plan:** [202609/machine\_link\_mutations\_off\_primary.md](https://github.com/sase-org/sase--plans/blob/main/202609/machine_link_mutations_off_primary.md)
 
@@ -29,9 +29,3 @@ The earlier two ref:plan keymap parametrized failures (tests/test_keymaps_patch_
 - **Depends on:** [sase-y3.1](sase-y3.1.md) ✓ · ⧖ 2026-09-07
 - **Depends on:** [sase-y3.2](sase-y3.2.md) ✓ · ⧖ 2026-09-07
 - **Blocks:** [sase-y3.4](sase-y3.4.md) ✓ · ⧖ 2026-09-07
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-y3.3](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-y3.3.md) | [sase-y3.3](sase-y3.3.md) | 0 |

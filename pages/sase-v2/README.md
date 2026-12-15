@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / sase-v2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0fe](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0fe.md) · **Assignee:** `sase-v2.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0fe](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0fe.md) · **Assignee:** `sase-v2.land`
 **Created:** 2026-08-28 09:01:18 EDT · **Closed:** 2026-08-28 11:02:57 EDT
 **Plan:** [202608/tui\_freeze\_regression.md](https://github.com/sase-org/sase--plans/blob/main/202608/tui_freeze_regression.md)
 
@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202608/tui_freeze_regression.md][1] | derived from the plan's `bead_id:` frontmatter field |
 | related | [bead:sase-v3][2] | Proposed by this epic's plan ('Out of scope'). The epic's live forensics on one sase ace process is where the 2.3-2.5 GB measurement came from; read its py-spy and stall evidence first. |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202608/tui_freeze_regression.md
 [2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-v3/README.md
@@ -108,3 +110,15 @@ flowchart TD
 | sase | [`9415b82`](https://github.com/sase-org/sase/commit/9415b82af119de673bcc47c9ee19e8464c098d61) | fix(config): reduce config token refresh churn | [sase-v2.3](sase-v2.3.md) | 2026-08-28 10:07:44 EDT |
 | sase | [`29e15be`](https://github.com/sase-org/sase/commit/29e15be0d4fd12e6c2ed63bbc5e4adc8e3982894) | test(tui): guard repaired freeze hot paths | [sase-v2.6](sase-v2.6.md) | 2026-08-28 10:34:20 EDT |
 | sase | [`d1906f2`](https://github.com/sase-org/sase/commit/d1906f2f76b511784b002b8635d15be125158588) | refactor(tui): drop unreachable artifact link return | [sase-v2](README.md) | 2026-08-28 11:05:51 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.3d.final][1] | Check what the prior prompt-input lag epic already fixed before recommending prompt keymap latency work | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.3d.final/README.md
+
+<!-- sase:referenced-by:end -->

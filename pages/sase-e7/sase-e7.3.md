@@ -4,7 +4,7 @@
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.rt](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.rt/README.md) · **Assignee:** `sase-e7.3` · **Size:** medium
-**Created:** 2026-08-02 13:28:45 UTC · **Closed:** 2026-08-02 14:21:37 UTC
+**Created:** 2026-08-02 09:28:45 EDT · **Closed:** 2026-08-02 10:21:37 EDT
 **Plan:** [202608/finish\_dh\_canonical\_archive.md](https://github.com/sase-org/sase--plans/blob/main/202608/finish_dh_canonical_archive.md)
 
 ## Description
@@ -23,7 +23,7 @@ migrate-durability: resolve the plans sidecar effective for the caller instead o
 
 ## Dependencies
 
-- **Blocks:** [sase-e7.5](sase-e7.5.md) ✓
+- **Blocks:** [sase-e7.5](sase-e7.5.md) ✓ · ⧖ 2026-08-02
 
 ## Agents
 
@@ -33,6 +33,6 @@ migrate-durability: resolve the plans sidecar effective for the caller instead o
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`7ba7ce6`](https://github.com/sase-org/sase/commit/7ba7ce664afec6308a65b998c47e6e72c444c8e2) | fix(prompts): make archive migration durable | [sase-e7.3](sase-e7.3.md) | 2026-08-02 14:24:00 |
+| sase | [`7ba7ce6`](https://github.com/sase-org/sase/commit/7ba7ce664afec6308a65b998c47e6e72c444c8e2) | fix(prompts): make archive migration durable | [sase-e7.3](sase-e7.3.md) | 2026-08-02 10:24:00 EDT |

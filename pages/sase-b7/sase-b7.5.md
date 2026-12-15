@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-b7](README.md) / sase-b7.5
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b7.5` · **Size:** small
-**Created:** 2026-07-30 12:53:42 UTC · **Closed:** 2026-07-30 14:31:58 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b7.5` · **Size:** small
+**Created:** 2026-07-30 08:53:42 EDT · **Closed:** 2026-07-30 10:31:58 EDT
 **Plan:** [202607/vcs\_backed\_artifact\_capture.md](https://github.com/sase-org/sase--plans/blob/main/202607/vcs_backed_artifact_capture.md)
 
 ## Description
@@ -17,7 +17,7 @@ docs-and-skill: document VCS-backed artifact files in the `sase_artifact_file` s
 
 ## Dependencies
 
-- **Depends on:** [sase-b7.4](sase-b7.4.md) ✓
+- **Depends on:** [sase-b7.4](sase-b7.4.md) ✓ · ⧖ 2026-07-30
 
 ## Agents
 
@@ -27,6 +27,6 @@ docs-and-skill: document VCS-backed artifact files in the `sase_artifact_file` s
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`658e576`](https://github.com/sase-org/sase/commit/658e57696301cdab8119f77ef0ec1cd4fda16037) | docs(artifacts): document VCS-backed artifact files | [sase-b7.5](sase-b7.5.md) | 2026-07-30 14:33:01 |
+| sase | [`658e576`](https://github.com/sase-org/sase/commit/658e57696301cdab8119f77ef0ec1cd4fda16037) | docs(artifacts): document VCS-backed artifact files | [sase-b7.5](sase-b7.5.md) | 2026-07-30 10:33:01 EDT |

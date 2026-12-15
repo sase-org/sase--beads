@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | related | [bead:sase-1r6][1] | Proposing phase whose check run observed the failure |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1r6/README.md
 
@@ -55,7 +55,9 @@ network-git-and-lease-adopt: route publickey denials in `run_sdd_network_git_wit
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1r5.1.4][1] | Verify that only the assigned phase closed after completion | 3 |
+| read-by | [agent:sase-1r5.1.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1r5.1.4/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1r5.1.land/README.md
 
 <!-- sase:referenced-by:end -->

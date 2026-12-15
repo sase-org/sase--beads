@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-12w.6](sase-12w.6.md) / sase-12w.6.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-12w.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-12w.land.md) · **Assignee:** `sase-12w.6.2` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-12w.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-12w.land.md) · **Assignee:** `sase-12w.6.2` · **Size:** large
 **Created:** 2026-09-18 13:56:24 EDT · **Closed:** 2026-09-18 16:18:18 EDT
 **Plan:** [202609/sudo\_detached\_landing\_repairs.md](https://github.com/sase-org/sase--plans/blob/main/202609/sudo_detached_landing_repairs.md)
 
@@ -24,7 +24,7 @@ completion: implement durable attempt ownership and narrowly authorized headless
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-12w.6.2](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-12w.6.2.md) | [sase-12w.6.2](sase-12w.6.2.md) | 2 |
+| [bbugyi200.athena.sase-12w.6.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-12w.6.2.md) | [sase-12w.6.2](sase-12w.6.2.md) | 2 |
 
 ## Commits
 

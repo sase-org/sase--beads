@@ -4,7 +4,7 @@
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.rh](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.rh/README.md) · **Assignee:** `sase-dh.2` · **Size:** medium
-**Created:** 2026-08-01 15:06:32 UTC · **Closed:** 2026-08-01 16:22:00 UTC
+**Created:** 2026-08-01 11:06:32 EDT · **Closed:** 2026-08-01 12:22:00 EDT
 **Plan:** [202608/artifact\_persistence\_sidecars.md](https://github.com/sase-org/sase--plans/blob/main/202608/artifact_persistence_sidecars.md)
 
 ## Description
@@ -23,8 +23,8 @@ stage: capture every prompt artifact reference into the content-addressed .sase/
 
 ## Dependencies
 
-- **Depends on:** [sase-dh.1](sase-dh.1.md) ✓
-- **Blocks:** [sase-dh.3](sase-dh.3.md) ✓
+- **Depends on:** [sase-dh.1](sase-dh.1.md) ✓ · ⧖ 2026-08-01
+- **Blocks:** [sase-dh.3](sase-dh.3.md) ✓ · ⧖ 2026-08-01
 
 ## Agents
 
@@ -34,6 +34,6 @@ stage: capture every prompt artifact reference into the content-addressed .sase/
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`24432d9`](https://github.com/sase-org/sase/commit/24432d9d50246e39109dcb0468816f98dbd7635c) | feat(artifacts): stage prompt references for durable capture | [sase-dh.2](sase-dh.2.md) | 2026-08-01 16:24:55 |
+| sase | [`24432d9`](https://github.com/sase-org/sase/commit/24432d9d50246e39109dcb0468816f98dbd7635c) | feat(artifacts): stage prompt references for durable capture | [sase-dh.2](sase-dh.2.md) | 2026-08-01 12:24:55 EDT |

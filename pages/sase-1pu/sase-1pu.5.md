@@ -17,20 +17,16 @@ published-run-state-freshness: ensure a completed or failed run in a published h
 
 [2026-11-01T19:12:52Z · sase-1pu.5.1.5.land] Phase closed automatically as delegated work landed when child plan sase-1pu.5.1 closed. Rechecked acceptance: completed/failed/stopped/dismissed convergence, live-run safety, concurrent publication preservation, and tested bounded owner-local backfill procedure. epic-symbols sase-1pu.5: none. just symvision green. Verification: focused publication repair/targeted pytest 50 passed; sase tool run check e1f6b07ae4b3cd6b69c3d9f10f78f10f 59580 passed / 1 NEW sudo-ledger flake sase-1oy (serial pass, +1). Containing epic sase-1pu and seed sase-1cc left for the waiting lander.
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1pu.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1pu.5.md) | [sase-1pu.5](sase-1pu.5.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1pu.5.1.4--1][1] | Need epic DECISIONS | 1 |
+| read-by | [agent:research.30.cld][1] | research: phase timing in backlog epic chain | 1 |
+| read-by | [agent:sase-1pu.5.1.4--1][2] | Need epic DECISIONS | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1pu.5.1.4.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.30.cld/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1pu.5.1.4.md
 
 <!-- sase:referenced-by:end -->

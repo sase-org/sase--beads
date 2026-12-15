@@ -4,7 +4,7 @@
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.rw](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.rw/README.md) · **Assignee:** `sase-e9.2` · **Size:** medium
-**Created:** 2026-08-02 14:12:26 UTC · **Closed:** 2026-08-02 15:11:10 UTC
+**Created:** 2026-08-02 10:12:26 EDT · **Closed:** 2026-08-02 11:11:10 EDT
 **Plan:** [202608/just\_test\_contention\_flakes.md](https://github.com/sase-org/sase--plans/blob/main/202608/just_test_contention_flakes.md)
 
 ## Description
@@ -23,7 +23,7 @@ visual: stop Textual animations from running under PNG snapshot tests and teach 
 
 ## Dependencies
 
-- **Blocks:** [sase-e9.3](sase-e9.3.md) ✓
+- **Blocks:** [sase-e9.3](sase-e9.3.md) ✓ · ⧖ 2026-08-02
 
 ## Agents
 
@@ -33,6 +33,6 @@ visual: stop Textual animations from running under PNG snapshot tests and teach 
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`adfa350`](https://github.com/sase-org/sase/commit/adfa3504327d8251e8606bfb213ad53926145189) | test(visual): stabilize PNG convergence under contention | [sase-e9.2](sase-e9.2.md) | 2026-08-02 15:12:45 |
+| sase | [`adfa350`](https://github.com/sase-org/sase/commit/adfa3504327d8251e8606bfb213ad53926145189) | test(visual): stabilize PNG convergence under contention | [sase-e9.2](sase-e9.2.md) | 2026-08-02 11:12:45 EDT |

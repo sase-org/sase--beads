@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-9n](README.md) / sase-9n.2
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-9n.2` · **Size:** medium
-**Created:** 2026-07-25 16:59:33 UTC · **Closed:** 2026-07-25 17:54:15 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-9n.2` · **Size:** medium
+**Created:** 2026-07-25 12:59:33 EDT · **Closed:** 2026-07-25 13:54:15 EDT
 **Plan:** [202607/toobig\_split\_at\_names.md](https://github.com/sase-org/sase--plans/blob/main/202607/toobig_split_at_names.md)
 
 ## Description
@@ -13,11 +13,11 @@
 
 ## Dependencies
 
-- **Depends on:** [sase-9n.1](sase-9n.1.md) ✓
-- **Blocks:** [sase-9n.3](sase-9n.3.md) ✓
+- **Depends on:** [sase-9n.1](sase-9n.1.md) ✓ · ⧖ 2026-07-25
+- **Blocks:** [sase-9n.3](sase-9n.3.md) ✓ · ⧖ 2026-07-25
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`f15d02d`](https://github.com/sase-org/sase/commit/f15d02d03a81e74931151400b52bcb4eaedf6e7f) | feat: planner-member-tokens (sase-9n.2) | [sase-9n.2](sase-9n.2.md) | 2026-07-25 17:53:51 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`f15d02d`](https://github.com/sase-org/sase/commit/f15d02d03a81e74931151400b52bcb4eaedf6e7f) | feat: planner-member-tokens (sase-9n.2) | [sase-9n.2](sase-9n.2.md) | 2026-07-25 13:53:51 EDT |

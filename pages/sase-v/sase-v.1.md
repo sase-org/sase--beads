@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-v](README.md) / sase-v.1
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-v.1`
-**Created:** 2026-04-26 07:30:53 UTC · **Closed:** 2026-04-26 07:47:11 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-v.1`
+**Created:** 2026-04-26 03:30:53 EDT · **Closed:** 2026-04-26 03:47:11 EDT
 **Plan:** [202604/agents\_tab\_query\_filters.md](https://github.com/sase-org/sase--plans/blob/main/202604/agents_tab_query_filters.md)
 
 ## Description
@@ -13,8 +13,8 @@ Pure-syntax layer. Create src/sase/ace/agent_query/ package with __init__.py, ty
 
 ## Notes
 
-COMMIT: 47ee8390
+[2026-04-26T07:30:53Z · bryanbugyi34@gmail.com] COMMIT: 47ee8390
 
 ## Dependencies
 
-- **Blocks:** [sase-v.2](sase-v.2.md) ✓
+- **Blocks:** [sase-v.2](sase-v.2.md) ✓ · ⧖ 2026-04-26

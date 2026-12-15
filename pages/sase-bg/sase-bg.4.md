@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-bg](README.md) / sase-bg.4
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-bg.4` · **Size:** large
-**Created:** 2026-07-30 22:55:33 UTC · **Closed:** 2026-07-31 01:14:15 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-bg.4` · **Size:** large
+**Created:** 2026-07-30 18:55:33 EDT · **Closed:** 2026-07-30 21:14:15 EDT
 **Plan:** [202607/task\_beads.md](https://github.com/sase-org/sase--plans/blob/main/202607/task_beads.md)
 
 ## Description
@@ -17,17 +17,17 @@ tui: add a Tasks section and task row kind to the Plans pane with filters and de
 
 ## Dependencies
 
-- **Blocks:** [sase-bg.10](sase-bg.10.md) ✓
-- **Depends on:** [sase-bg.3](sase-bg.3.md) ✓
+- **Blocks:** [sase-bg.10](sase-bg.10.md) ✓ · ⧖ 2026-07-30
+- **Depends on:** [sase-bg.3](sase-bg.3.md) ✓ · ⧖ 2026-07-30
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-bg.4](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-bg.4.md) | [sase-bg.4](sase-bg.4.md) | 1 |
+| [bbugyi200.athena.sase-bg.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-bg.4.md) | [sase-bg.4](sase-bg.4.md) | 1 |
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`f592b43`](https://github.com/sase-org/sase/commit/f592b43dfe5d0c6e1e68ab1e71c2124f6d013d2a) | feat(tui): surface task beads in ACE | [sase-bg.4](sase-bg.4.md) | 2026-07-31 01:15:10 |
+| sase | [`f592b43`](https://github.com/sase-org/sase/commit/f592b43dfe5d0c6e1e68ab1e71c2124f6d013d2a) | feat(tui): surface task beads in ACE | [sase-bg.4](sase-bg.4.md) | 2026-07-30 21:15:10 EDT |

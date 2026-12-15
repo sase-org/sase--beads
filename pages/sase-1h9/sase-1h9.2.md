@@ -38,7 +38,9 @@ repair-resume: make `sase stitch create --resume` publish an unpushed rebased HE
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1h9.2--1][1] | Need full scope to assess check failures | 2 |
+| read-by | [agent:sase-1h9.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1h9.2.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1h9.land/README.md
 
 <!-- sase:referenced-by:end -->

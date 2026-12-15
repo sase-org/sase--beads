@@ -20,15 +20,3 @@ chezmoi-align: move the chezmoi-managed prettier width declarations (its Justfil
 ## Dependencies
 
 - **Depends on:** [sase-gy.2](sase-gy.2.md) ✓ · ⧖ 2026-08-07
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-gy.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-gy.3/README.md) | [sase-gy.3](sase-gy.3.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| chezmoi | [`chezmoi@28441b3`](https://github.com/bbugyi200/dotfiles/commit/28441b3a2661e0f949b7fc70c047a725a7f7f82a) | chore(md): drop prose width from 100 to 88 chars | [sase-gy.3](sase-gy.3.md) | 2026-08-07 12:07:17 EDT |

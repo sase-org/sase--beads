@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202611/hourly_job_error_hardening.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/sase-org/sase--plans/blob/main/202611/hourly_job_error_hardening.md
 
 <!-- sase:links:end -->
@@ -77,3 +79,15 @@ flowchart TD
 | sase-core | [`sase-core@2159438`](https://github.com/sase-org/sase-core/commit/2159438daaad1b2925acde6a9a6dabfd3e79bca5) | fix(artifact-files): support missing payloads in trash | [sase-1t0.1](sase-1t0.1.md) | 2026-11-15 14:41:03 EST |
 | sase | [`9793a95`](https://github.com/sase-org/sase/commit/9793a95a5c507b75d97139b084797488329f9aab) | fix(artifact-retention): tolerate dangling payloads | [sase-1t0.1](sase-1t0.1.md) | 2026-11-15 14:42:24 EST |
 | sase--plans | [`sase--plans@65d9c42`](https://github.com/sase-org/sase--plans/commit/65d9c421960c8ec8fad41c8626c1f346fc2af126) | docs(plans): mark sase-1t0 hourly job hardening complete | [sase-1t0](README.md) | 2026-11-15 15:39:41 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1t0.land--1][1] | Resume LANDING AUDIT and confirm epic readiness after passing verification | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1t0.land.md
+
+<!-- sase:referenced-by:end -->

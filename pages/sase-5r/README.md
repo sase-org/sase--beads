@@ -2,10 +2,22 @@
 
 [Bead Pages](../README.md) / sase-5r
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com`
-**Created:** 2026-07-12 00:02:30 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com`
+**Created:** 2026-07-11 20:02:30 EDT
 **Plan:** [202607/toolong\_extraction.md](https://github.com/sase-org/sase--plans/blob/main/202607/toolong_extraction.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202607/toolong_extraction.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202607/toolong_extraction.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -13,16 +25,16 @@ Repository/worktree requirement: perform all work for this bead in ~/projects/gi
 
 ## Notes
 
-Completed the pylimit extraction under the renamed toobig project: v0.1.0 is live on PyPI and SASE migration commit a66dc398a is pushed.
+[2026-07-12T21:28:09Z · bryanbugyi34@gmail.com] Completed the pylimit extraction under the renamed toobig project: v0.1.0 is live on PyPI and SASE migration commit a66dc398a is pushed.
 
 ## Phases
 
-| Bead | Title | Status | Size | Agents | Commits |
-|---|---|---|---|---:|---:|
-| [sase-5r.1](sase-5r.1.md) | Phase 1 — Port the tool: code, tests, dev tooling | ✓ closed | small | 0 | 0 |
-| [sase-5r.2](sase-5r.2.md) | Phase 2 — CI, release automation, README | ✓ closed | small | 0 | 0 |
-| [sase-5r.3](sase-5r.3.md) | Phase 3 — First release: v0.1.0 on PyPI | ✓ closed | small | 0 | 0 |
-| [sase-5r.4](sase-5r.4.md) | Phase 4 — Migrate sase to the published package | ✓ closed | small | 1 | 0 |
+| Bead | Title | Status | Size | Created | Agents | Commits |
+|---|---|---|---|---|---:|---:|
+| [sase-5r.1](sase-5r.1.md) | Phase 1 — Port the tool: code, tests, dev tooling | ✓ closed | small | 2026-07-11 | 0 | 0 |
+| [sase-5r.2](sase-5r.2.md) | Phase 2 — CI, release automation, README | ✓ closed | small | 2026-07-11 | 0 | 0 |
+| [sase-5r.3](sase-5r.3.md) | Phase 3 — First release: v0.1.0 on PyPI | ✓ closed | small | 2026-07-11 | 0 | 0 |
+| [sase-5r.4](sase-5r.4.md) | Phase 4 — Migrate sase to the published package | ✓ closed | small | 2026-07-11 | 0 | 0 |
 
 ## Lineage
 
@@ -46,5 +58,4 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-5r--code](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-5r.md#member-code) | [sase-5r](README.md) | 0 |
-| [bbugyi200.athena.sase-5r.4--1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-5r.4.md#member-1) | [sase-5r.4](sase-5r.4.md) | 0 |
+| [bbugyi200.athena.sase-5r](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-5r.md) | [sase-5r](README.md) | 0 |

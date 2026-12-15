@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-na](README.md) / sase-na.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.03s.w0](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.03s.w0.md) · **Assignee:** `sase-na.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.03s.w0](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.03s.w0.md) · **Assignee:** `sase-na.2` · **Size:** medium
 **Created:** 2026-08-16 12:14:18 EDT · **Closed:** 2026-08-16 14:05:45 EDT
 **Plan:** [202608/word\_completion\_ranking.md](https://github.com/sase-org/sase--plans/blob/main/202608/word_completion_ranking.md)
 

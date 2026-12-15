@@ -42,7 +42,9 @@ watermark-core: add a sase-core per-scope review watermark that is shared across
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1ev.11][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:sase-1ev.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ev.11/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ev.land/README.md
 
 <!-- sase:referenced-by:end -->

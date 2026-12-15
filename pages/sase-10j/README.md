@@ -2,14 +2,30 @@
 
 [Bead Pages](../README.md) / sase-10j
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.kellys_mbp.0i.f0` · **Assignee:** `sase-10j.land`
-**Created:** 2026-09-13 21:53:03 EDT
+**Created:** 2026-09-13 21:53:03 EDT · **Closed:** 2026-09-14 16:31:50 EDT
 **Plan:** [202609/failed\_monitor\_blocks\_family\_wait.md](https://github.com/sase-org/sase--plans/blob/main/202609/failed_monitor_blocks_family_wait.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/failed_monitor_blocks_family_wait.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/failed_monitor_blocks_family_wait.md
+
+<!-- sase:links:end -->
 
 ## Description
 
 A family wait resolves once a lane recovers from a failed shell member via a same-kind retry, monitor starts stop minting doomed family members or stealing live workspace claims, and permanently blocked waiters surface as notifications.
+
+## Notes
+
+[2026-09-14T20:31:50Z · sase-10j.land] Verified the linked epic plan, the epic record, all three closed phase records, every child note, the three bead-attributed commits (3d74d690a2, cb1076e855, b6048061be), and the resulting current source. Same-kind shell supersession remains generation-local and fail-closed for the newest or different-kind failures; monitor starts preflight workspace ownership before member creation, adopt only matching dead-holder lane claims, retain the acknowledgement-race backstop, and PID-guard no-op rollback releases; terminal wait blockers upsert one waiter-keyed notification with blocker identity and recovery guidance. Reviewed all non-epic commits since 3d74d690a2: concurrent monitor start/store refactors, zero-weight propagation, later lookup changes, wait-check documentation, and conflict-test drift are integrated with the final implementations; no duplicate or conflicting source path remains. The two PROPOSED FOLLOW-UP entries from sase-10j.1 were rechecked and declined as already resolved by later commits: both named monitor tests pass ruff format checking, and resolve_ref_from_link_index is public with just symvision clean, so no task bead was warranted. Verification passed: 120 focused wait/chop/monitor tests and just check, whose scoped tests escalated to the full non-slow, non-visual suite. sase bead epic-symbols reported no entries. During the long verification run origin/master advanced through 3efd7d6c60, 6b4bee96dd, and 00acd607fa; fast-forwarded and reviewed the queued-family presentation, global-state harness filtering, and pager-conversation changes. None touches the epic implementation paths or duplicates wait resolution, monitor-claim, or terminal-notification behavior. Re-ran the 120 focused tests and just symvision successfully on integrated HEAD 00acd607fa.
 
 ## Phases
 
@@ -23,7 +39,7 @@ A family wait resolves once a lane recovers from a failed shell member via a sam
 
 ```mermaid
 flowchart TD
-    n0["sase-10j: Failed monitor member permanently blocks family wait resolution [in_progress]"]
+    n0["sase-10j: Failed monitor member permanently blocks family wait resolution [closed]"]
     n1["sase-10j.1: Superseded failed shell members stop blocking family waits [closed]"]
     n2["sase-10j.2: Monitor start stops minting doomed members and stealing live claims [closed]"]
     n3["sase-10j.3: Surface permanently blocked waiters instead of only logging [closed]"]
@@ -38,7 +54,6 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.apollo.sase-10j.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-10j.2/README.md) | [sase-10j.2](sase-10j.2.md) | 1 |
 | [bbugyi200.apollo.sase-10j.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-10j.3/README.md) | [sase-10j.3](sase-10j.3.md) | 1 |
-| [bbugyi200.apollo.sase-10j.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-10j.land/README.md) | [sase-10j](README.md) | 0 |
 | [bbugyi200.kellys\_mbp.sase-10j.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.kellys_mbp.sase-10j.1/README.md) | [sase-10j.1](sase-10j.1.md) | 1 |
 
 ## Commits

@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-au](README.md) / sase-au.2
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-au.2` · **Size:** medium
-**Created:** 2026-07-29 16:26:16 UTC · **Closed:** 2026-07-29 16:49:03 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-au.2` · **Size:** medium
+**Created:** 2026-07-29 12:26:16 EDT · **Closed:** 2026-07-29 12:49:03 EDT
 **Plan:** [202607/xprompt\_statistics.md](https://github.com/sase-org/sase--plans/blob/main/202607/xprompt_statistics.md)
 
 ## Description
@@ -19,8 +19,8 @@ core-stats: in sase-core, fold the projected xprompt usage of every in-window ru
 
 ## Dependencies
 
-- **Depends on:** [sase-au.1](sase-au.1.md) ✓
-- **Blocks:** [sase-au.6](sase-au.6.md) ✓
+- **Depends on:** [sase-au.1](sase-au.1.md) ✓ · ⧖ 2026-07-29
+- **Blocks:** [sase-au.6](sase-au.6.md) ✓ · ⧖ 2026-07-29
 
 ## Agents
 
@@ -30,6 +30,6 @@ core-stats: in sase-core, fold the projected xprompt usage of every in-window ru
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`sase-core@60eccf6`](https://github.com/sase-org/sase-core/commit/60eccf66f9a29a5fa3b5d6929ddbe66f5354bda7) | feat(stats): aggregate xprompt usage | [sase-au.2](sase-au.2.md) | 2026-07-29 16:51:12 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@60eccf6`](https://github.com/sase-org/sase-core/commit/60eccf66f9a29a5fa3b5d6929ddbe66f5354bda7) | feat(stats): aggregate xprompt usage | [sase-au.2](sase-au.2.md) | 2026-07-29 12:51:12 EDT |

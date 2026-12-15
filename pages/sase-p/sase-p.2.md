@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-p](README.md) / sase-p.2
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com`
-**Created:** 2026-04-25 02:43:10 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com`
+**Created:** 2026-04-24 22:43:10 EDT
 **Plan:** [202604/retired\_chat\_plugin.md](https://github.com/sase-org/sase--plans/blob/main/202604/retired_chat_plugin.md)
 
 ## Description
@@ -13,5 +13,5 @@ Repo: retired chat plugin. Implement formatting.py with format_notification(n) -
 
 ## Dependencies
 
-- **Depends on:** [sase-p.1](sase-p.1.md) ✓
-- **Blocks:** [sase-p.3](sase-p.3.md) ✓
+- **Depends on:** [sase-p.1](sase-p.1.md) ✓ · ⧖ 2026-04-24
+- **Blocks:** [sase-p.3](sase-p.3.md) ✓ · ⧖ 2026-04-24

@@ -17,4 +17,16 @@ polish: document the panel and journal in the help modal, the ACE guide, the age
 
 ## Dependencies
 
-- **Depends on:** [sase-el.3](sase-el.3.md) ✓
+- **Depends on:** [sase-el.3](sase-el.3.md) ✓ · ⧖ 2026-08-03
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-el.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-el.4/README.md) | [sase-el.4](sase-el.4.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`d55db39`](https://github.com/sase-org/sase/commit/d55db39c9fb6c0b1e63d7bd838d62bb1f4df6785) | feat(ace): polish agent CLI update history | [sase-el.4](sase-el.4.md) | 2026-08-03 10:29:16 EDT |

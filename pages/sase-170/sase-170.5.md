@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-170](README.md) / sase-170.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0pw.w0](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0pw.w0.md) · **Assignee:** `sase-170.5` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0pw.w0](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0pw.w0.md) · **Assignee:** `sase-170.5` · **Size:** medium
 **Created:** 2026-09-23 11:39:58 EDT · **Closed:** 2026-09-23 14:02:53 EDT
 **Plan:** [202609/tribe\_clan\_summaries\_and\_clan\_records.md](https://github.com/sase-org/sase--plans/blob/main/202609/tribe_clan_summaries_and_clan_records.md)
 

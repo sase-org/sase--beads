@@ -3,8 +3,8 @@
 [Bead Pages](../README.md) / [sase-rr.5](sase-rr.5.md) / sase-rr.5.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-rr.land--2](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-rr.land.md) · **Assignee:** `sase-rr.5.1` · **Size:** medium
-**Created:** 2026-08-21 20:27:12 UTC · **Closed:** 2026-08-21 21:20:04 UTC
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-rr.land--2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-rr.land.md) · **Assignee:** `sase-rr.5.1` · **Size:** medium
+**Created:** 2026-08-21 16:27:12 EDT · **Closed:** 2026-08-21 17:20:04 EDT
 **Plan:** [202608/finalizer\_integrity\_closeout.md](https://github.com/sase-org/sase--plans/blob/main/202608/finalizer_integrity_closeout.md)
 
 ## Description
@@ -36,5 +36,5 @@ seal-plan: keep the authoritative finalizer plan in host-owned state, reject art
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`9af9e1c`](https://github.com/sase-org/sase/commit/9af9e1c3fc6e85abd2b361f121721e35f9676160) | feat(finalizers): seal and authenticate the host-owned execution plan | [sase-rr.5.1](sase-rr.5.1.md) | 2026-08-21 21:21:24 UTC |
-| sase-core | [`sase-core@10d3bbd`](https://github.com/sase-org/sase-core/commit/10d3bbd66d04f6440b413d58b6eebc63fcc791af) | feat(finalizer): validate and authenticate resolved plan digests | [sase-rr.5.1](sase-rr.5.1.md) | 2026-08-21 21:24:26 UTC |
+| sase | [`9af9e1c`](https://github.com/sase-org/sase/commit/9af9e1c3fc6e85abd2b361f121721e35f9676160) | feat(finalizers): seal and authenticate the host-owned execution plan | [sase-rr.5.1](sase-rr.5.1.md) | 2026-08-21 17:21:24 EDT |
+| sase-core | [`sase-core@10d3bbd`](https://github.com/sase-org/sase-core/commit/10d3bbd66d04f6440b413d58b6eebc63fcc791af) | feat(finalizer): validate and authenticate resolved plan digests | [sase-rr.5.1](sase-rr.5.1.md) | 2026-08-21 17:24:26 EDT |

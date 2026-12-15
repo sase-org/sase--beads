@@ -16,7 +16,7 @@
 | implemented-by | [plan:202610/auto_p0_safety_tales.md][1] | derived from the plan's `bead_id:` frontmatter field |
 | related | [bead:sase-1iq][2] | drift was introduced by sase-1id phase 6 commit c58ae7491a; landing deferred the fix because memory writes are out of scope for the land tale |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202610/auto_p0_safety_tales.md
 [2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1iq/README.md
@@ -110,10 +110,12 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1id.4][1] | Need epic DECISIONS and status | 1 |
-| read-by | [agent:sase-1id.land--3][2] | read full closeout note | 2 |
+| read-by | [agent:1l5][1] | Status of %auto improvement work for research report | 1 |
+| read-by | [agent:sase-1id.4][2] | Need epic DECISIONS and status | 1 |
+| read-by | [agent:sase-1id.land--3][3] | read full closeout note | 2 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1id.4/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1id.land.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1l5/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1id.4/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1id.land.md
 
 <!-- sase:referenced-by:end -->

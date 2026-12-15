@@ -2,10 +2,22 @@
 
 [Bead Pages](../README.md) / sase-aw
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-aw.land`
-**Created:** 2026-07-29 20:59:00 UTC · **Closed:** 2026-07-29 23:21:24 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-aw.land`
+**Created:** 2026-07-29 16:59:00 EDT · **Closed:** 2026-07-29 19:21:24 EDT
 **Plan:** [202607/preview\_panel\_reader.md](https://github.com/sase-org/sase--plans/blob/main/202607/preview_panel_reader.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202607/preview_panel_reader.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202607/preview_panel_reader.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -17,11 +29,11 @@ The full-screen preview modal that Plans, Chats, and the prompt bar open behaves
 
 ## Phases
 
-| Bead | Title | Status | Size | Agents | Commits |
-|---|---|---|---|---:|---:|
-| [sase-aw.1](sase-aw.1.md) | Reader core — copy, editor, viewer hand-off, reference-aware chrome | ✓ closed | medium | 1 | 1 |
-| [sase-aw.2](sase-aw.2.md) | Rendered Markdown view with R toggle | ✓ closed | small | 1 | 3 |
-| [sase-aw.3](sase-aw.3.md) | In-document search with slash, n, N | ✓ closed | medium | 1 | 1 |
+| Bead | Title | Status | Size | Created | Agents | Commits |
+|---|---|---|---|---|---:|---:|
+| [sase-aw.1](sase-aw.1.md) | Reader core — copy, editor, viewer hand-off, reference-aware chrome | ✓ closed | medium | 2026-07-29 | 1 | 1 |
+| [sase-aw.2](sase-aw.2.md) | Rendered Markdown view with R toggle | ✓ closed | small | 2026-07-29 | 1 | 3 |
+| [sase-aw.3](sase-aw.3.md) | In-document search with slash, n, N | ✓ closed | medium | 2026-07-29 | 1 | 1 |
 
 ## Lineage
 
@@ -50,11 +62,11 @@ flowchart TD
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`a4d026b`](https://github.com/sase-org/sase/commit/a4d026ba78e0406fa2f13701d2c56afbfd4b72cc) | feat(ace): turn preview modal into artifact reader | [sase-aw.1](sase-aw.1.md) | 2026-07-29 21:23:54 |
-| [`afad2e6`](https://github.com/sase-org/sase/commit/afad2e6ca1b5bce83e1facb22f584c137346bf40) | feat(ace): render plan previews as markdown | [sase-aw.2](sase-aw.2.md) | 2026-07-29 22:11:46 |
-| [`sase--plans@d2e7161`](https://github.com/sase-org/sase--plans/commit/d2e716190d5a47501cf035aeca53bf1131046b6c) | docs(sdd): restore prompt links in plan headers | [sase-aw.2](sase-aw.2.md) | 2026-07-29 22:12:56 |
-| [`0a7282f`](https://github.com/sase-org/sase/commit/0a7282f20787c94e85c57319d33a6dfbd9f2f909) | fix(ace): stabilize prompt input and visual waits | [sase-aw.2](sase-aw.2.md) | 2026-07-29 22:40:01 |
-| [`cc7a347`](https://github.com/sase-org/sase/commit/cc7a347c3a9a15af4154117acb33ce27384e48cd) | feat(ace): add source search to preview reader | [sase-aw.3](sase-aw.3.md) | 2026-07-29 23:10:50 |
-| [`sase--plans@cd621f4`](https://github.com/sase-org/sase--plans/commit/cd621f4119887d459cb96e0251a19fbcaee002c5) | docs(plan): mark preview panel reader complete | [sase-aw](README.md) | 2026-07-29 23:23:45 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`a4d026b`](https://github.com/sase-org/sase/commit/a4d026ba78e0406fa2f13701d2c56afbfd4b72cc) | feat(ace): turn preview modal into artifact reader | [sase-aw.1](sase-aw.1.md) | 2026-07-29 17:23:54 EDT |
+| sase | [`afad2e6`](https://github.com/sase-org/sase/commit/afad2e6ca1b5bce83e1facb22f584c137346bf40) | feat(ace): render plan previews as markdown | [sase-aw.2](sase-aw.2.md) | 2026-07-29 18:11:46 EDT |
+| sase--plans | [`sase--plans@d2e7161`](https://github.com/sase-org/sase--plans/commit/d2e716190d5a47501cf035aeca53bf1131046b6c) | docs(sdd): restore prompt links in plan headers | [sase-aw.2](sase-aw.2.md) | 2026-07-29 18:12:56 EDT |
+| sase | [`0a7282f`](https://github.com/sase-org/sase/commit/0a7282f20787c94e85c57319d33a6dfbd9f2f909) | fix(ace): stabilize prompt input and visual waits | [sase-aw.2](sase-aw.2.md) | 2026-07-29 18:40:01 EDT |
+| sase | [`cc7a347`](https://github.com/sase-org/sase/commit/cc7a347c3a9a15af4154117acb33ce27384e48cd) | feat(ace): add source search to preview reader | [sase-aw.3](sase-aw.3.md) | 2026-07-29 19:10:50 EDT |
+| sase--plans | [`sase--plans@cd621f4`](https://github.com/sase-org/sase--plans/commit/cd621f4119887d459cb96e0251a19fbcaee002c5) | docs(plan): mark preview panel reader complete | [sase-aw](README.md) | 2026-07-29 19:23:45 EDT |

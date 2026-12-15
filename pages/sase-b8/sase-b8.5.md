@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-b8](README.md) / sase-b8.5
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b8.5` · **Size:** medium
-**Created:** 2026-07-30 14:32:48 UTC · **Closed:** 2026-07-30 16:02:28 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b8.5` · **Size:** medium
+**Created:** 2026-07-30 10:32:48 EDT · **Closed:** 2026-07-30 12:02:28 EDT
 **Plan:** [202607/family\_scoped\_agent\_provenance.md](https://github.com/sase-org/sase--plans/blob/main/202607/family_scoped_agent_provenance.md)
 
 ## Description
@@ -17,9 +17,9 @@ inventory: read lane-tagged commit history, keep solo attribution unchanged, rou
 
 ## Dependencies
 
-- **Depends on:** [sase-b8.2](sase-b8.2.md) ✓
-- **Depends on:** [sase-b8.4](sase-b8.4.md) ✓
-- **Blocks:** [sase-b8.8](sase-b8.8.md) ◐
+- **Depends on:** [sase-b8.2](sase-b8.2.md) ✓ · ⧖ 2026-07-30
+- **Depends on:** [sase-b8.4](sase-b8.4.md) ✓ · ⧖ 2026-07-30
+- **Blocks:** [sase-b8.8](sase-b8.8.md) ✓ · ⧖ 2026-07-30
 
 ## Agents
 
@@ -29,6 +29,6 @@ inventory: read lane-tagged commit history, keep solo attribution unchanged, rou
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`eefd432`](https://github.com/sase-org/sase/commit/eefd432bab1b6562947545e0f1c52a67ea48c5a3) | feat(agents-sync): attribute commit history to agent lanes | [sase-b8.5](sase-b8.5.md) | 2026-07-30 16:04:23 |
+| sase | [`eefd432`](https://github.com/sase-org/sase/commit/eefd432bab1b6562947545e0f1c52a67ea48c5a3) | feat(agents-sync): attribute commit history to agent lanes | [sase-b8.5](sase-b8.5.md) | 2026-07-30 12:04:23 EDT |

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1ko](README.md) / sase-1ko.8
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.13.linker.w0](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.research.13.linker.w0.md) · **Assignee:** `sase-1ko.8` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.13.linker.w0` · **Assignee:** `sase-1ko.8` · **Size:** medium
 **Created:** 2026-10-13 18:10:36 EDT · **Closed:** 2026-10-14 00:15:23 EDT
 **Plan:** [202610/e3\_explicit\_delivery\_cutover.md](https://github.com/sase-org/sase--plans/blob/main/202610/e3_explicit_delivery_cutover.md)
 
@@ -51,7 +51,7 @@ codex: create the `codex_explicit_instructions` sunset flag. When it is on, deli
 | read-by | [agent:research.1a.cdx][1] | Determine ownership of reproduced Codex home suppression during legacy fallback | 1 |
 | read-by | [agent:sase-1ko.8][2] | Need the phase scope and design file | 2 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.research.1a.cdx/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1ko.8/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.1a.cdx/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ko.8/README.md
 
 <!-- sase:referenced-by:end -->

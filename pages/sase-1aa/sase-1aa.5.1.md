@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1aa.5](sase-1aa.5.md) / sase-1aa.5.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.sase-1aa.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1aa.land.md) · **Assignee:** `sase-1aa.5.1` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.sase-1aa.land` · **Assignee:** `sase-1aa.5.1` · **Size:** small
 **Created:** 2026-09-26 08:43:38 EDT · **Closed:** 2026-09-26 09:01:19 EDT
 **Plan:** [202609/finish\_model\_catalog\_landing.md](https://github.com/sase-org/sase--plans/blob/main/202609/finish_model_catalog_landing.md)
 
@@ -32,3 +32,17 @@ retire_baseline: remove the phase-1 migration snapshot after confirming no runti
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`6a6ae5d`](https://github.com/sase-org/sase/commit/6a6ae5d102ebf9818a4bb4c52f356ffaad1b6a5f) | chore(models): remove temporary phase-1 model-catalog parity snapshot | [sase-1aa.5.1](sase-1aa.5.1.md) | 2026-09-26 09:03:34 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1aa.5.1][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-1aa.5.land][2] | Need the child scope and notes | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1aa.5.1/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1aa.5.land/README.md
+
+<!-- sase:referenced-by:end -->

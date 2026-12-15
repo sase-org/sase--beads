@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202611/provider_tab_generation.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/sase-org/sase--plans/blob/main/202611/provider_tab_generation.md
 
 <!-- sase:links:end -->
@@ -53,3 +55,15 @@ Follow-up outcomes (already recorded at landing audit): sase-1t3.7.1.1 note #7 s
 |---|---|---|---|---|
 | sase | [`f8fc0bb`](https://github.com/sase-org/sase/commit/f8fc0bbf855290c9d9e04ba5f6d55a1cbdc8a7ba) | fix(ace): finish coherent provider-tab publication | [sase-1t3.7.1](sase-1t3.7.1.md) | 2026-11-16 20:34:42 EST |
 | sase--plans | [`sase--plans@f7a5604`](https://github.com/sase-org/sase--plans/commit/f7a56045db1ca8a5398c6bd609a570fe1df9b327) | docs(plans): mark provider-tab generation and finish tale done | [sase-1t3.7.1](sase-1t3.7.1.md) | 2026-11-16 20:36:02 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1t3.land][1] | Confirm nested child epic landing triaged its proposed follow-ups | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1t3.land/README.md
+
+<!-- sase:referenced-by:end -->

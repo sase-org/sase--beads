@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1m3](README.md) / sase-1m3.10
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.1s.linker.w0](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.research.1s.linker.w0.md) · **Assignee:** `sase-1m3.10` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.1s.linker.w0` · **Assignee:** `sase-1m3.10` · **Size:** medium
 **Created:** 2026-10-16 22:05:25 EDT · **Closed:** 2026-10-19 12:21:42 EDT
 **Plan:** [202610/sase\_stats\_project.md](https://github.com/sase-org/sase--plans/blob/main/202610/sase_stats_project.md)
 
@@ -49,6 +49,6 @@ cli: register `sase stats` and `sase stats project` with rich/markdown/json outp
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1m3.10][1] | Need the phase scope, notes, and remaining work before verifying and closing | 3 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1m3.10/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1m3.10/README.md
 
 <!-- sase:referenced-by:end -->

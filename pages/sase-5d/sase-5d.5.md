@@ -2,18 +2,18 @@
 
 [Bead Pages](../README.md) / [sase-5d](README.md) / sase-5d.5
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-5d.5`
-**Created:** 2026-06-30 13:27:06 UTC · **Closed:** 2026-06-30 16:18:41 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-5d.5`
+**Created:** 2026-06-30 09:27:06 EDT · **Closed:** 2026-06-30 12:16:22 EDT
 **Plan:** [202606/model\_alias\_configuration\_migration.md](https://github.com/sase-org/sase--plans/blob/main/202606/model_alias_configuration_migration.md)
 
 ## Notes
 
-COMMIT: 0b7b3fa8d
+[2026-06-30T16:20:39Z · bryanbugyi34@gmail.com] COMMIT: 0b7b3fa8d
 
 ## Dependencies
 
-- **Depends on:** [sase-5d.4](sase-5d.4.md) ✓
+- **Depends on:** [sase-5d.4](sase-5d.4.md) ✓ · ⧖ 2026-06-30
 
 ## Agents
 
@@ -23,6 +23,6 @@ COMMIT: 0b7b3fa8d
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`a27b457`](https://github.com/sase-org/sase/commit/a27b4572ecc94114f06e808ba0697390678bdb98) | docs(llm\_provider): align docs and shipped config with role-alias model (sase-5d.5) | [sase-5d.5](sase-5d.5.md) | 2026-06-30 16:21:00 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`a27b457`](https://github.com/sase-org/sase/commit/a27b4572ecc94114f06e808ba0697390678bdb98) | docs(llm\_provider): align docs and shipped config with role-alias model (sase-5d.5) | [sase-5d.5](sase-5d.5.md) | 2026-06-30 12:21:00 EDT |

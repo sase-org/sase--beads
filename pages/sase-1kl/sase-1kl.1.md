@@ -212,7 +212,7 @@ sase/memory/glossary/patch.md 2ms
 
 ## Dependencies
 
-- **Blocks:** [sase-1kl.4](sase-1kl.4.md) ◐ · ⧖ 2026-10-13
+- **Blocks:** [sase-1kl.4](sase-1kl.4.md) ✓ · ⧖ 2026-10-13
 
 ## Agents
 

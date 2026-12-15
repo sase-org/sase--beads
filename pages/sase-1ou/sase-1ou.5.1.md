@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202610/agents_history_remediation.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202610/agents_history_remediation.md
 
@@ -64,7 +64,9 @@ INTEGRATION: no source commit in sase or agents/plans history mentions this epic
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1ou.5.1.land][1] | Need the epic scope, children, and linked plan file | 3 |
+| read-by | [agent:sase-1ou.6.land--3][2] | Final descendant, resolution, and new-note readiness audit before parent close | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ou.5.1.land/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ou.6.land.md
 
 <!-- sase:referenced-by:end -->

@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-ac.6](sase-ac.6.md) / sase-ac.6.1
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ac.6.1` · **Size:** small
-**Created:** 2026-07-28 13:13:57 UTC · **Closed:** 2026-07-28 14:01:54 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ac.6.1` · **Size:** small
+**Created:** 2026-07-28 09:13:57 EDT · **Closed:** 2026-07-28 10:01:54 EDT
 **Plan:** [202607/xprompt\_identity\_landing.md](https://github.com/sase-org/sase--plans/blob/main/202607/xprompt_identity_landing.md)
 
 ## Description
@@ -17,7 +17,7 @@ browser_identity: fix the `project_local_config:` definition-path regression and
 
 ## Dependencies
 
-- **Blocks:** [sase-ac.6.5](sase-ac.6.5.md) ✓
+- **Blocks:** [sase-ac.6.5](sase-ac.6.5.md) ✓ · ⧖ 2026-07-28
 
 ## Agents
 
@@ -27,6 +27,6 @@ browser_identity: fix the `project_local_config:` definition-path regression and
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`0db608e`](https://github.com/sase-org/sase/commit/0db608e985e2031bdb8a58322d8f29b0ce8484fb) | fix(xprompt): canonicalize project-local browser identities (sase-ac.6.1) | [sase-ac.6.1](sase-ac.6.1.md) | 2026-07-28 14:07:20 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`0db608e`](https://github.com/sase-org/sase/commit/0db608e985e2031bdb8a58322d8f29b0ce8484fb) | fix(xprompt): canonicalize project-local browser identities (sase-ac.6.1) | [sase-ac.6.1](sase-ac.6.1.md) | 2026-07-28 10:07:20 EDT |

@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-b2](README.md) / sase-b2.1
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b2.1` · **Size:** small
-**Created:** 2026-07-30 01:33:11 UTC · **Closed:** 2026-07-30 01:46:52 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b2.1` · **Size:** small
+**Created:** 2026-07-29 21:33:11 EDT · **Closed:** 2026-07-29 21:46:52 EDT
 **Plan:** [202607/bead\_and\_agent\_artifact\_refs.md](https://github.com/sase-org/sase--plans/blob/main/202607/bead_and_agent_artifact_refs.md)
 
 ## Description
@@ -17,7 +17,7 @@ core_grammar: add the `Bead { id }` and `Agent { name }` kind/payload wire varia
 
 ## Dependencies
 
-- **Blocks:** [sase-b2.2](sase-b2.2.md) ✓
+- **Blocks:** [sase-b2.2](sase-b2.2.md) ✓ · ⧖ 2026-07-29
 
 ## Agents
 
@@ -27,6 +27,6 @@ core_grammar: add the `Bead { id }` and `Agent { name }` kind/payload wire varia
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`sase-core@c1ae5f5`](https://github.com/sase-org/sase-core/commit/c1ae5f55f85b93658588eb90a700d5fa5c5054cb) | feat(artifact-ref): add bead and agent reference grammar | [sase-b2.1](sase-b2.1.md) | 2026-07-30 01:48:13 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@c1ae5f5`](https://github.com/sase-org/sase-core/commit/c1ae5f55f85b93658588eb90a700d5fa5c5054cb) | feat(artifact-ref): add bead and agent reference grammar | [sase-b2.1](sase-b2.1.md) | 2026-07-29 21:48:13 EDT |

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-11y](README.md) / sase-11y.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0m3](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0m3.md) · **Assignee:** `sase-11y.4` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0m3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0m3.md) · **Assignee:** `sase-11y.4` · **Size:** large
 **Created:** 2026-09-16 14:42:00 EDT · **Closed:** 2026-09-18 05:29:35 EDT
 **Plan:** [202609/service\_host\_1.md](https://github.com/sase-org/sase--plans/blob/main/202609/service_host_1.md)
 
@@ -29,7 +29,7 @@ service-host: implement the sase service host runtime and the sase service / sas
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-11y.4](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-11y.4.md) | [sase-11y.4](sase-11y.4.md) | 1 |
+| [bbugyi200.athena.sase-11y.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-11y.4.md) | [sase-11y.4](sase-11y.4.md) | 1 |
 
 ## Commits
 

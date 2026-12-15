@@ -3,8 +3,8 @@
 [Bead Pages](../README.md) / [sase-s3](README.md) / sase-s3.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0av](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0av.md) · **Assignee:** `sase-s3.3` · **Size:** small
-**Created:** 2026-08-22 13:57:34 UTC · **Closed:** 2026-08-22 14:53:11 UTC
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0av](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0av.md) · **Assignee:** `sase-s3.3` · **Size:** small
+**Created:** 2026-08-22 09:57:34 EDT · **Closed:** 2026-08-22 10:53:11 EDT
 **Plan:** [202608/0ak\_failure\_recovery.md](https://github.com/sase-org/sase--plans/blob/main/202608/0ak_failure_recovery.md)
 
 ## Description
@@ -31,4 +31,4 @@ finalizer_auto_commit_proof: retain the pre-reconciliation commit ledger so mach
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`cf72b00`](https://github.com/sase-org/sase/commit/cf72b00d1885113147072a501473d3ab0eb3829d) | fix(finalizers): prove auto-commits with pre-reconciliation ledger | [sase-s3.3](sase-s3.3.md) | 2026-08-22 14:54:26 UTC |
+| sase | [`cf72b00`](https://github.com/sase-org/sase/commit/cf72b00d1885113147072a501473d3ab0eb3829d) | fix(finalizers): prove auto-commits with pre-reconciliation ledger | [sase-s3.3](sase-s3.3.md) | 2026-08-22 10:54:26 EDT |

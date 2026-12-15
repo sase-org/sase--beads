@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-12w.6](sase-12w.6.md) / sase-12w.6.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-12w.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-12w.land.md) · **Assignee:** `sase-12w.6.3` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-12w.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-12w.land.md) · **Assignee:** `sase-12w.6.3` · **Size:** large
 **Created:** 2026-09-18 13:56:25 EDT · **Closed:** 2026-09-18 18:33:18 EDT
 **Plan:** [202609/sudo\_detached\_landing\_repairs.md](https://github.com/sase-org/sase--plans/blob/main/202609/sudo_detached_landing_repairs.md)
 
@@ -35,7 +35,7 @@ Unrelated full-suite failures recorded, not fixed: 14-node sidecar clone HEAD/st
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-12w.6.3](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-12w.6.3.md) | [sase-12w.6.3](sase-12w.6.3.md) | 2 |
+| [bbugyi200.athena.sase-12w.6.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-12w.6.3.md) | [sase-12w.6.3](sase-12w.6.3.md) | 2 |
 
 ## Commits
 

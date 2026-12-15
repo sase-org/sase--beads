@@ -26,7 +26,7 @@ residue: take the non-visual nodes still recurring on sase-ct that waitgate does
 ## Dependencies
 
 - **Depends on:** [sase-iy.3](sase-iy.3.md) ✓ · ⧖ 2026-08-10
-- **Blocks:** [sase-iy.5](sase-iy.5.md) ◐ · ⧖ 2026-08-10
+- **Blocks:** [sase-iy.5](sase-iy.5.md) ✓ · ⧖ 2026-08-10
 
 ## Agents
 

@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-ba](README.md) / sase-ba.3
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ba.3` · **Size:** medium
-**Created:** 2026-07-30 14:40:18 UTC · **Closed:** 2026-07-30 16:42:07 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ba.3` · **Size:** medium
+**Created:** 2026-07-30 10:40:18 EDT · **Closed:** 2026-07-30 12:42:07 EDT
 **Plan:** [202607/artifact\_store\_lifecycle.md](https://github.com/sase-org/sase--plans/blob/main/202607/artifact_store_lifecycle.md)
 
 ## Description
@@ -19,9 +19,9 @@ py-prune: add `sase artifact prune` (dry run unless `--apply`) and the `sase art
 
 ## Dependencies
 
-- **Depends on:** [sase-ba.2](sase-ba.2.md) ✓
-- **Blocks:** [sase-ba.4](sase-ba.4.md) ✓
-- **Blocks:** [sase-ba.5](sase-ba.5.md) ◐
+- **Depends on:** [sase-ba.2](sase-ba.2.md) ✓ · ⧖ 2026-07-30
+- **Blocks:** [sase-ba.4](sase-ba.4.md) ✓ · ⧖ 2026-07-30
+- **Blocks:** [sase-ba.5](sase-ba.5.md) ✓ · ⧖ 2026-07-30
 
 ## Agents
 
@@ -31,6 +31,6 @@ py-prune: add `sase artifact prune` (dry run unless `--apply`) and the `sase art
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`be4c199`](https://github.com/sase-org/sase/commit/be4c19969fc6ce227ee4e474d9952722ea172b02) | feat(artifact): add pruning and trash lifecycle | [sase-ba.3](sase-ba.3.md) | 2026-07-30 16:43:50 |
+| sase | [`be4c199`](https://github.com/sase-org/sase/commit/be4c19969fc6ce227ee4e474d9952722ea172b02) | feat(artifact): add pruning and trash lifecycle | [sase-ba.3](sase-ba.3.md) | 2026-07-30 12:43:50 EDT |

@@ -47,7 +47,9 @@ Make _write_merged_aggregate stop retrying after a lost CAS race when the next p
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1uu.2][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-1uu.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1uu.2/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1uu.land/README.md
 
 <!-- sase:referenced-by:end -->

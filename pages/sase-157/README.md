@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / sase-157
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0oj](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0oj.md) · **Assignee:** `sase-157.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0oj](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0oj.md) · **Assignee:** `sase-157.land`
 **Created:** 2026-09-21 06:25:42 EDT · **Closed:** 2026-09-21 13:25:26 EDT
 **Plan:** [202609/macos\_portability.md](https://github.com/sase-org/sase--plans/blob/main/202609/macos_portability.md)
 
@@ -14,8 +14,12 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202609/macos_portability.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:sase-15d][2] | Proposed as a follow-up by epic phase sase-157.4 |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202609/macos_portability.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-15d/README.md
 
 <!-- sase:links:end -->
 
@@ -92,7 +96,6 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.sase-157.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-157.1/README.md) | [sase-157.1](sase-157.1.md) | 1 |
 | [bbugyi200.athena.sase-157.10.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-157.10.1/README.md) | [sase-157.10.1](sase-157.10.1.md) | 1 |
-| [bbugyi200.athena.sase-157.10.2](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-157.10.2.md) | [sase-157.10.2](sase-157.10.2.md) | 0 |
 | [bbugyi200.athena.sase-157.10.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-157.10.land/README.md) | [sase-157.10](sase-157.10.md) | 1 |
 | [bbugyi200.athena.sase-157.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-157.2/README.md) | [sase-157.2](sase-157.2.md) | 1 |
 | [bbugyi200.athena.sase-157.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-157.3/README.md) | [sase-157.3](sase-157.3.md) | 1 |
@@ -102,7 +105,6 @@ flowchart TD
 | [bbugyi200.athena.sase-157.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-157.7/README.md) | [sase-157.7](sase-157.7.md) | 1 |
 | [bbugyi200.athena.sase-157.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-157.8/README.md) | [sase-157.8](sase-157.8.md) | 1 |
 | [bbugyi200.athena.sase-157.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-157.9/README.md) | [sase-157.9](sase-157.9.md) | 1 |
-| [bbugyi200.athena.sase-157.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-157.land.md) | [sase-157](README.md) | 0 |
 
 ## Commits
 
@@ -119,3 +121,15 @@ flowchart TD
 | sase-core | [`sase-core@d99ba11`](https://github.com/sase-org/sase-core/commit/d99ba118f8108cfd347a63b12db055470ae69b2d) | fix(sase-core): make macOS CI leg blocking and fix canonicalization test | [sase-157.9](sase-157.9.md) | 2026-09-21 12:04:38 EDT |
 | sase-core | [`sase-core@d48aaf3`](https://github.com/sase-org/sase-core/commit/d48aaf3e37582df010c8966c8b90a820f25b1530) | fix(ci): make toolchain-parse step portable to BSD sed/grep | [sase-157.10.1](sase-157.10.1.md) | 2026-09-21 12:51:55 EDT |
 | sase--plans | [`sase--plans@e091534`](https://github.com/sase-org/sase--plans/commit/e091534aab300d482dadb21bc029e5e284587f01) | chore(plans): mark macos\_ci\_leg\_green and macos\_portability plans done | [sase-157.10](sase-157.10.md) | 2026-09-21 13:28:54 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.24.cld][1] | research sase-core agent maintainability (non-split sase-core fix run evidence) | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.24.cld/README.md
+
+<!-- sase:referenced-by:end -->

@@ -14,10 +14,12 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202609/tool_e4_verified_completion.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:sase-1c8][2] | E4 verdict receipts owns receipt.rs load_triage_facts; dedup must keep receipt verdict provenance byte-identical |
 
-_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+_Plus 14 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202609/tool_e4_verified_completion.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1c8/README.md
 
 <!-- sase:links:end -->
 
@@ -32,6 +34,14 @@ A named verification run can mint a short-lived receipt for its exact fingerprin
 PROPOSED FOLLOW-UP outcomes: .1 #1, .4 #1, .5 #2 stale sase-19x.4 entries are gone; .7 #1 and current just check ToolRun 15ca5e9c55deeb009ade3e8b3ee0340a reproduce five stale sase-19x.9 entries, recorded on active causal epic sase-19x, no duplicate task. .1 #2 apollo has too little corpus and mac is unconfigured; retain athena-only rollout caveat, decline a task absent a rollout target. .2 #2 worker.pid flake is already task sase-15e; added independent +1. .3 #1 full-lane timeout was a prior transport limit, not a confirmed distinct current defect; current check stops at known 19x Symvision before tests. .3 #2 and .5 #1 published-wheel gap is E4 work in child plan. .5 #3 Rust report migration is E4 work in child plan. .6 #1 card_blocks flag drift belongs to active sase-19x and its bead notes; .6 #2 core pin now includes e654e7c. .7 #2 missing local core build is resolved in this workspace; focused tests and receipt CLI work. No sase-1ah epic-symbol entries. No parent bead linked.
 
 [2026-09-27T11:56:58Z · sase-1ah.8.4.land] ANCESTOR LANDING BLOCKED (sase-1ah.8.4.land, 2026-09-27, sase HEAD bc7144574): child epics sase-1ah.8.4 and sase-1ah.8 are now closed and their plan files are marked done. Two of the three gaps from this epic's landing note #1 are resolved: (a) the Rust opportunity report (sase-core 0cf5147, adopted in sase f7886b1a6), and (b) the published receipt-capable wheel (sase-core-rs 0.35.0 complete on PyPI, sase floor >=0.35.0,<0.36.0, fresh-venv proof). Gap (c) is still open. Landing gate 5 / step 7 require one live athena prepared-completion demo that commits the exact verified tree (pass, plus no-new if red), and no bead note proves that happened. sase-1ah.8.3 recorded the 2026-09-26 owner check (next due 2026-10-10) with 'prepared-completion commits: verify-monitor run pending', showed drift only through a fixture test, and closed on the clean-base-tree rule without a covering pass receipt. Today sase tool receipts shows 8 no_new_failures check receipts minted in the last 7 days (all expired, 0 active), but nothing shows a host finalizer consumed one to commit a prepared completion. The blocker for a live pass or no-new demo is just check staying red on active epic sase-1ab's rename drift (DISCOVERED ISSUEs recorded on sase-1ab) and on sase-1b2.7's symvision private import (recorded on sase-1b2). The land agent must either run and record a live accept:no-new or accept:pass prepared completion on athena, or deliberately record that gate as an accepted limitation, before closing sase-1ah. No sase-1ah epic-symbol entries.
+
+[2026-09-27T12:36:08Z · sase-1ab.land] DISCOVERED ISSUE (sase-1ab land agent, sase master 7b20f4c1c): two deterministic receipts-surface failures. (1) tests/test_config_schema_tools.py::test_project_sase_yml_matches_public_schema: jsonschema reports 'Additional properties are not allowed (receipt was unexpected)' for the project sase/sase.yml receipt: key added by 4e85d4bc0 and 306511750 (sase-1ah.7). The public config schema never learned the key. (2) tests/completion/test_kind_coverage.py::test_every_value_slot_is_kinded_choiced_or_hinted names tool/receipt:tool_receipt_tool (sase tool receipt, 281147666, sase-1ah.4) and tool/receipts:tool_receipts_days (473871cee, sase-1ah.5) as uncaptioned completion value slots. Add kinds or value hints in src/sase/completion/kinds.py. The same test's gate/create:turn_status and turn_stop_status slots belong to the turn-rename epic sase-1ab.
+
+[2026-09-28T02:57:16Z · sase-1bf.land] DISCOVERED ISSUE (sase-1bf.land, sase master 965248789b + tale fixes, tool run db269817c4f912574f05104c4e0a6782): tests/test_config_schema_tools.py::test_project_sase_yml_matches_public_schema fails deterministically — sase.yml's tools.check entry (and likely every named tool entry) now carries a "receipt" field (e.g. {"accept": ["pass", "no_new_failures"], "ttl": "2h"}) that the public JSON schema this test validates against does not declare as an allowed property. This field is this epic's receipt-gating work (sase-1ah.6/.8); the public schema was not updated alongside it. Found during sase-1bf's landing full-suite check escalation; unrelated to sase-1bf's managed-tmp/launch-scratch changes, not fixed here. Add "receipt" (accept/ttl shape) to the public tool schema.
+
+[2026-11-16T22:55:41Z · sase-1t3.7.1.land] DISCOVERED ISSUE: Landing audit for sase-1t3.7.1 routes the PROPOSED FOLLOW-UP from phase sase-1t3.7.1.1 note #7 here. That worker reported no_new_incomplete_coverage:sase-core after an all-KNOWN/FLAKY sase check with a dirty pinned sibling. Independently confirmed on sase 7c68d1860c: tools.check in sase/sase.yml has fingerprint.toolchain but no fingerprint.repos; src/sase/tool/observe.py::_observe_repos defaults to only the current project, while src/sase/monitor/no_new_receipt.py::_uncovered_obligations requires each obligated sibling identity. This is a catalog/receipt coverage integration gap in the no-new completion path owned by sase-1ah.6, not provider-tab work. Evaluate explicit current+sase-core coverage (including absent-clone handling and pin ratchet interactions); never weaken the fail-closed coverage check. Task search and last-week sweep found no duplicate: closed sase-182 fixed catalog project identity, a distinct mechanism. No new task created.
+
+[2026-11-30T13:22:25Z · sase-1w1.6.1.land] DISCOVERED ISSUE: no-new prepared completion cannot cover a dirty linked repo. Reported by sase-1w1.6.1.3 (PROPOSED FOLLOW-UP #2, agent sase-1w1.6.1.3--3): the sase check receipt fingerprint had empty fingerprint.repos, so the receipt named only the main project and host completion refused with no_new_incomplete_coverage:sase-core while linked sase-core was dirty; the agent had to fall back to the inline submit path. Refusal is raised by _uncovered_obligations in src/sase/monitor/no_new_receipt.py, introduced by sase-1ah.6 commit 9e8a65ad2a. Remedy options from the reporter: include obligated linked repos in the check fingerprint, or document that dual-repo no-new must use the inline submit fallback. Recorded by the sase-1w1.6.1 land agent; not independently reproduced.
 
 ## Phases
 
@@ -103,12 +113,9 @@ flowchart TD
 | [bbugyi200.athena.sase-1ah.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ah.7/README.md) | [sase-1ah.7](sase-1ah.7.md) | 1 |
 | [bbugyi200.athena.sase-1ah.8.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ah.8.1.md) | [sase-1ah.8.1](sase-1ah.8.1.md) | 1 |
 | [bbugyi200.athena.sase-1ah.8.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ah.8.2/README.md) | [sase-1ah.8.2](sase-1ah.8.2.md) | 1 |
-| [bbugyi200.athena.sase-1ah.8.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ah.8.3.md) | [sase-1ah.8.3](sase-1ah.8.3.md) | 0 |
 | [bbugyi200.athena.sase-1ah.8.4.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ah.8.4.1/README.md) | [sase-1ah.8.4.1](sase-1ah.8.4.1.md) | 1 |
 | [bbugyi200.athena.sase-1ah.8.4.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ah.8.4.2.md) | [sase-1ah.8.4.2](sase-1ah.8.4.2.md) | 1 |
 | [bbugyi200.athena.sase-1ah.8.4.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ah.8.4.land/README.md) | [sase-1ah.8.4](sase-1ah.8.4.md) | 1 |
-| [bbugyi200.athena.sase-1ah.8.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ah.8.land.md) | [sase-1ah.8](sase-1ah.8.md) | 0 |
-| [bbugyi200.athena.sase-1ah.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ah.land.md) | [sase-1ah](README.md) | 0 |
 
 ## Commits
 
@@ -134,14 +141,34 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1ah.1][1] | Need parent epic scope | 1 |
-| read-by | [agent:sase-1ah.4][2] | epic context | 1 |
-| read-by | [agent:sase-1ah.5][3] | Need epic context for opportunity-report phase | 1 |
-| read-by | [agent:sase-1ah.7][4] | Need parent epic scope for landing-proof phase | 1 |
+| read-by | [agent:research.3z.cld][1] | Map verification-receipt papers to the E4 verified-completion epic for a reading-list report | 1 |
+| read-by | [agent:research.3z.final][2] | Verify bead title/status before citing it in consolidated reading-list report | 1 |
+| read-by | [agent:research.q.cdx][3] | Verify current E1-E5 completion, shipped functionality, acceptance evidence, and remaining gaps before valuing E6-E8 | 2 |
+| read-by | [agent:research.q.cld][4] | Verify whether E4 is complete before re-evaluating E6-E8 | 2 |
+| read-by | [agent:research.q.final][5] | Verify E4 closure status disputed across E6-E8 research reports | 1 |
+| read-by | [agent:research.q.gem][6] | Verify E4 status | 1 |
+| read-by | [agent:research.q.grk][7] | Confirm E1-E5 epic status and remaining work before evaluating E6-E8 | 3 |
+| read-by | [agent:research.q.mus][8] | Check E4 epic status for E6-E8 worth evaluation | 2 |
+| read-by | [agent:sase-1ah.1][9] | Need parent epic scope | 1 |
+| read-by | [agent:sase-1ah.4][10] | epic context | 1 |
+| read-by | [agent:sase-1ah.5][11] | Need epic context for opportunity-report phase | 1 |
+| read-by | [agent:sase-1ah.7][12] | Need parent epic scope for landing-proof phase | 1 |
+| read-by | [agent:sase-1ah.8.4.land][13] | Check parent plan ancestor completeness | 2 |
+| read-by | [agent:sase-1w1.6.1.land][14] | Check whether no-new completion coverage of a dirty linked repo belongs to the verified-completion epic | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ah.1/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ah.4/README.md
-[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ah.5/README.md
-[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ah.7/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.3z.cld/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.3z.final/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.q.cdx/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.q.cld/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.q.final/README.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.q.gem/README.md
+[7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.q.grk/README.md
+[8]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.q.mus/README.md
+[9]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ah.1/README.md
+[10]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ah.4/README.md
+[11]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ah.5/README.md
+[12]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ah.7/README.md
+[13]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ah.8.4.land/README.md
+[14]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.6.1.land/README.md
 
 <!-- sase:referenced-by:end -->

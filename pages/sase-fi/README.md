@@ -2,9 +2,27 @@
 
 [Bead Pages](../README.md) / sase-fi
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** · untyped
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-fa.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-fa.land/README.md) · **Assignee:** `sase-fi` · **Size:** medium
 **Created:** 2026-08-05 18:26:17 EDT · **Closed:** 2026-08-06 16:29:03 EDT
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:sase-17u][1] | Closed prompt-archive publication retry task; these orphaned objects suggest publication still leaves objects behind |
+| related | [bead:sase-1c0][2] | sase-fi made commit-path prompt archives durable via the agent-hood outbox + deferred.py; this bead is the planner-path gap in that same mechanism |
+| related | [bead:sase-p0][3] | closed task 'Prompt-archive publication has no durable retry path'. Its description states that agent-hood publication already HAS a durable retry via the agent-publication outbox, which is exactly the mechanism failing here: the outbox... |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-17u/README.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1c0/README.md
+[3]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-p0/README.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -40,3 +58,15 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`2ac967d`](https://github.com/sase-org/sase/commit/2ac967d781bb182891932ac680e8235bbc9f92b2) | fix(agents-sync): retry deferred prompt archives on the full sync path | [sase-fi](README.md) | 2026-08-06 16:30:35 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1nf.10.1.6][1] | Identify whether the recurring prompt archive failure has an existing owner before recording a follow-up | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1nf.10.1.6/README.md
+
+<!-- sase:referenced-by:end -->

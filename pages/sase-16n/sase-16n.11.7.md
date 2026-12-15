@@ -3,9 +3,23 @@
 [Bead Pages](../README.md) / [sase-16n.11](sase-16n.11.md) / sase-16n.11.7
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-16n.11.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-16n.11.land.md) · **Assignee:** `sase-16n.11.7.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-16n.11.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-16n.11.land.md) · **Assignee:** `sase-16n.11.7.land`
 **Created:** 2026-09-23 14:10:51 EDT · **Closed:** 2026-09-23 15:39:13 EDT
 **Plan:** [202609/project\_tags\_landing\_gaps\_finish.md](https://github.com/sase-org/sase--plans/blob/main/202609/project_tags_landing_gaps_finish.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/project_tags_landing_gaps_finish.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/project_tags_landing_gaps_finish.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -38,8 +52,10 @@ Fix the defects the sase-16n.11 landing audit found in its own work. sase-core: 
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-16n.11.7.land][1] | Need the epic scope, children, and linked plan file | 1 |
 | read-by | [agent:sase-16y.land][2] | children | 5 |
+| read-by | [agent:sase-171.land][3] | Need status of the epic that caused the tribe prompts regression | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-16n.11.7.land/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-16y.land/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-171.land/README.md
 
 <!-- sase:referenced-by:end -->

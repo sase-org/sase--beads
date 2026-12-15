@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-x7.3.1](sase-x7.3.1.md) / sase-x7.3.1.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-x7.3](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-x7.3.md) · **Assignee:** `sase-x7.3.1.5` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-x7.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-x7.3.md) · **Assignee:** `sase-x7.3.1.5` · **Size:** medium
 **Created:** 2026-09-06 09:14:56 EDT · **Closed:** 2026-09-06 14:30:18 EDT
 **Plan:** [202609/canonical\_producers.md](https://github.com/sase-org/sase--plans/blob/main/202609/canonical_producers.md)
 
@@ -54,9 +54,3 @@ fleet-deploy: apply exact landed revisions on all three hosts, reconcile Mac dri
 ## Dependencies
 
 - **Depends on:** [sase-x7.3.1.4](sase-x7.3.1.4.md) ✓ · ⧖ 2026-09-06
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-x7.3.1.5](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-x7.3.1.5.md) | [sase-x7.3.1.5](sase-x7.3.1.5.md) | 0 |

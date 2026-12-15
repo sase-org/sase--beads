@@ -7,6 +7,20 @@
 **Created:** 2026-09-25 13:51:09 EDT · **Closed:** 2026-09-26 06:06:55 EDT
 **Plan:** [202609/bead\_work\_registry\_drift\_resilience.md](https://github.com/sase-org/sase--plans/blob/main/202609/bead_work_registry_drift_resilience.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/bead_work_registry_drift_resilience.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/bead_work_registry_drift_resilience.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 A `sase bead work` retry never plans to launch an agent name that a live or historical owner still holds: registry rebuilds stop dropping in-flight name claims, bead-work cleanup selection repairs (or refuses) any remaining registry drift before it kills anything, and every launch-name conflict is detected before bead-store preclaims, checkpoint commits, or pushes happen.
@@ -81,7 +95,9 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-17m.9--4][1] | Need parent epic scope of the work-cleanup mypy commit that introduced the private import | 1 |
+| read-by | [agent:sase-19o.land][2] | Need the parent link | 5 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-17m.9.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-19o.land/README.md
 
 <!-- sase:referenced-by:end -->

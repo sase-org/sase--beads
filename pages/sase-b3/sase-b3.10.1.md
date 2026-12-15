@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-b3.10](sase-b3.10.md) / sase-b3.10.1
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b3.10.1` · **Size:** small
-**Created:** 2026-07-30 10:57:03 UTC · **Closed:** 2026-07-30 11:09:28 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b3.10.1` · **Size:** small
+**Created:** 2026-07-30 06:57:03 EDT · **Closed:** 2026-07-30 07:09:28 EDT
 **Plan:** [202607/editor\_artifact\_ref\_parity.md](https://github.com/sase-org/sase--plans/blob/main/202607/editor_artifact_ref_parity.md)
 
 ## Description
@@ -17,7 +17,7 @@ rank: replace the case-insensitive starts_with prefilters in append_agent_page_c
 
 ## Dependencies
 
-- **Blocks:** [sase-b3.10.3](sase-b3.10.3.md) ✓
+- **Blocks:** [sase-b3.10.3](sase-b3.10.3.md) ✓ · ⧖ 2026-07-30
 
 ## Agents
 
@@ -27,6 +27,6 @@ rank: replace the case-insensitive starts_with prefilters in append_agent_page_c
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`sase-core@149aee8`](https://github.com/sase-org/sase-core/commit/149aee8f2a88ac282ba395a807a485f031ce11fa) | feat(editor): rank agent and indexed-file completions with the fuzzy matcher | [sase-b3.10.1](sase-b3.10.1.md) | 2026-07-30 11:12:07 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@149aee8`](https://github.com/sase-org/sase-core/commit/149aee8f2a88ac282ba395a807a485f031ce11fa) | feat(editor): rank agent and indexed-file completions with the fuzzy matcher | [sase-b3.10.1](sase-b3.10.1.md) | 2026-07-30 07:12:07 EDT |

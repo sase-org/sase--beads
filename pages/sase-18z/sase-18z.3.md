@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-18z](README.md) / sase-18z.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-18z.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-18z.land.md) · **Assignee:** `sase-18z.3.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-18z.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-18z.land.md) · **Assignee:** `sase-18z.3.land`
 **Created:** 2026-09-25 10:45:27 EDT · **Closed:** 2026-09-25 13:30:43 EDT
 **Plan:** [202609/bead\_note\_split\_layout.md](https://github.com/sase-org/sase--plans/blob/main/202609/bead_note_split_layout.md)
 
@@ -13,11 +13,13 @@
 
 | Relation | Artifact | Why |
 | --- | --- | --- |
-| related | [bead:sase-19n][1] | Epic that made note previews and read reasons card-width aware; this row is the remaining non-width-aware piece |
+| implemented-by | [plan:202609/bead_note_split_layout.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:sase-19n][2] | Epic that made note previews and read reasons card-width aware; this row is the remaining non-width-aware piece |
 
 _Plus 1 automatic references — see [Referenced By](#referenced-by)._
 
-[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-19n/README.md
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/bead_note_split_layout.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-19n/README.md
 
 <!-- sase:links:end -->
 

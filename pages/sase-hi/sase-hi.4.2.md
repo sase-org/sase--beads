@@ -20,7 +20,7 @@ adopt_release_and_reconcile_primary: require the published binding, reconcile la
 ## Dependencies
 
 - **Depends on:** [sase-hi.4.1](sase-hi.4.1.md) ✓ · ⧖ 2026-08-08
-- **Blocks:** [sase-hi.4.3](sase-hi.4.3.md) ◐ · ⧖ 2026-08-08
+- **Blocks:** [sase-hi.4.3](sase-hi.4.3.md) ✓ · ⧖ 2026-08-08
 
 ## Agents
 

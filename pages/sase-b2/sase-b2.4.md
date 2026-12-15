@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-b2](README.md) / sase-b2.4
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b2.4` · **Size:** medium
-**Created:** 2026-07-30 01:33:26 UTC · **Closed:** 2026-07-30 02:21:47 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b2.4` · **Size:** medium
+**Created:** 2026-07-29 21:33:26 EDT · **Closed:** 2026-07-29 22:21:47 EDT
 **Plan:** [202607/bead\_and\_agent\_artifact\_refs.md](https://github.com/sase-org/sase--plans/blob/main/202607/bead_and_agent_artifact_refs.md)
 
 ## Description
@@ -19,9 +19,9 @@ py_facade: mirror the new kinds and wire schema in the Python artifact-reference
 
 ## Dependencies
 
-- **Depends on:** [sase-b2.2](sase-b2.2.md) ✓
-- **Blocks:** [sase-b2.5](sase-b2.5.md) ✓
-- **Blocks:** [sase-b2.6](sase-b2.6.md) ✓
+- **Depends on:** [sase-b2.2](sase-b2.2.md) ✓ · ⧖ 2026-07-29
+- **Blocks:** [sase-b2.5](sase-b2.5.md) ✓ · ⧖ 2026-07-29
+- **Blocks:** [sase-b2.6](sase-b2.6.md) ✓ · ⧖ 2026-07-29
 
 ## Agents
 
@@ -31,6 +31,6 @@ py_facade: mirror the new kinds and wire schema in the Python artifact-reference
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`85b5b64`](https://github.com/sase-org/sase/commit/85b5b642167aa400538f77121546a705f93fbe9f) | feat(artifact-refs): add bead and agent resolution context | [sase-b2.4](sase-b2.4.md) | 2026-07-30 02:23:26 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`85b5b64`](https://github.com/sase-org/sase/commit/85b5b642167aa400538f77121546a705f93fbe9f) | feat(artifact-refs): add bead and agent resolution context | [sase-b2.4](sase-b2.4.md) | 2026-07-29 22:23:26 EDT |

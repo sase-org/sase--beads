@@ -42,8 +42,10 @@ request-revision: record the pre-dispatch HEAD separately, publish with the post
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1nv.3--1][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:research.5l.grk][1] | Need the open publication-enqueue epic and the stale-revision repair epic status to recommend a fix path | 1 |
+| read-by | [agent:sase-1nv.3--1][2] | Need the phase scope and design file | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1nv.3.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.5l.grk/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1nv.3.md
 
 <!-- sase:referenced-by:end -->

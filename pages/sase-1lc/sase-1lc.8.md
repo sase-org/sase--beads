@@ -7,6 +7,20 @@
 **Created:** 2026-10-15 23:30:16 EDT · **Closed:** 2026-10-16 03:13:25 EDT
 **Plan:** [202610/clan\_waves\_landing\_repairs.md](https://github.com/sase-org/sase--plans/blob/main/202610/clan_waves_landing_repairs.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202610/clan_waves_landing_repairs.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202610/clan_waves_landing_repairs.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 The clan wave feature matches its approved design end to end. sase-core owns the whole wave layout through the planned wire, and the Python adapter only consumes it. Wave states, the gutter, the WAVES ladder, and the JUMP legend behave as specified. The TUI import budget passes again, and the clan-wave glossary term renders correctly.

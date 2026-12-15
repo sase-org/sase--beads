@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1aq.10.7.5.7](sase-1aq.10.7.5.7.md) / sase-1aq.10.7.5.7.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.sase-1aq.10.7.5.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1aq.10.7.5.land.md) · **Assignee:** `sase-1aq.10.7.5.7.1` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.sase-1aq.10.7.5.land` · **Assignee:** `sase-1aq.10.7.5.7.1` · **Size:** small
 **Created:** 2026-09-27 02:20:33 EDT · **Closed:** 2026-09-27 02:30:47 EDT
 **Plan:** [202609/1aq\_receipts\_matched\_live\_proof.md](https://github.com/sase-org/sase--plans/blob/main/202609/1aq_receipts_matched_live_proof.md)
 
@@ -41,6 +41,6 @@ receipt_cleanup: fix the mypy arg-type error in dispatch mutations and the over-
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1aq.10.7.5.7.1][1] | Need the phase scope and design file | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1aq.10.7.5.7.1/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1aq.10.7.5.7.1/README.md
 
 <!-- sase:referenced-by:end -->

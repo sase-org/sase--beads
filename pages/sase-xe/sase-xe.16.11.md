@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-xe.16](sase-xe.16.md) / sase-xe.16.11
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.athena.sase-xe.16.land--1` · **Assignee:** `sase-xe.16.11.land`
-**Created:** 2026-09-09 04:38:25 EDT
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-xe.16.land--1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-xe.16.land.md) · **Assignee:** `sase-xe.16.11.land`
+**Created:** 2026-09-09 04:38:25 EDT · **Closed:** 2026-09-27 00:07:07 EDT
 **Plan:** [202609/remote\_dispatch\_landing\_remaining.md](https://github.com/sase-org/sase--plans/blob/main/202609/remote_dispatch_landing_remaining.md)
 
 <!-- sase:links:start -->
@@ -14,11 +14,13 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202609/remote_dispatch_landing_remaining.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:sase-13h][2] | same real bootstrap enroll/hello path as the still-open remote-dispatch enrollment phase; flake is parallel-lane only |
 | related | file:explicit:edfec327db7e0bf48738d238 | attached via sase artifact create --bead |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202609/remote_dispatch_landing_remaining.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-13h/README.md
 
 <!-- sase:links:end -->
 
@@ -58,7 +60,13 @@ ALL PROPOSED FOLLOW-UP DISPOSITIONS: .3#1 TLS -> absorb into missing authenticat
 
 VERIFICATI
 
-… and 1425 more characters
+… and 5467 more characters
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-xe.16.11.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-xe.16.11.land.md) | [sase-xe.16.11](sase-xe.16.11.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 
@@ -68,8 +76,12 @@ VERIFICATI
 | --- | --- | --- | ---: |
 | read-by | [agent:research.1p.final][1] | Record the active epic ownership and current Fleet repair gap for the consolidated research | 1 |
 | read-by | [agent:research.1q.final_2][2] | Read the current remaining-work epic so the UX recommendation distinguishes design changes from known acceptance gaps | 1 |
+| read-by | [agent:sase-1aq.10.7.2][3] | Need full dispatch child chain for viewer_matrix audit | 3 |
+| read-by | [agent:sase-1aq.10.7.5.5][4] | ancestor_landing audit: dispose follow-ups and check blockers | 4 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.research.1p.final/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.research.1q.final_2/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.1p.final/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.1q.final_2/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1aq.10.7.2/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1aq.10.7.5.5/README.md
 
 <!-- sase:referenced-by:end -->

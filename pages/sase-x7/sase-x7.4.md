@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-x7](README.md) / sase-x7.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase · **↺ Reopened:** ↺1
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0gk](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0gk.md) · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0gk](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0gk.md) · **Size:** medium
 **Created:** 2026-09-05 18:55:29 EDT · **Closed:** 2026-09-07 12:40:55 EDT
 **Plan:** [202609/canonical\_only\_fleet\_cutover.md](https://github.com/sase-org/sase--plans/blob/main/202609/canonical_only_fleet_cutover.md)
 

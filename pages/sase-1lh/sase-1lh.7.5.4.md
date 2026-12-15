@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-1lh.7.5](sase-1lh.7.5.md) / sase-1lh.7.5.4
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** superseded · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-1lh.7.5.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1lh.7.5.land.md) · **Assignee:** `sase-1lh.7.5.4.land`
-**Created:** 2026-10-16 23:11:55 EDT
+**Created:** 2026-10-16 23:11:55 EDT · **Closed:** 2026-10-19 08:51:13 EDT
 **Plan:** [202610/finish\_deadline\_release\_target.md](https://github.com/sase-org/sase--plans/blob/main/202610/finish_deadline_release_target.md)
 
 <!-- sase:links:start -->
@@ -48,11 +48,7 @@ NEXT: two-phase remaining-work epic sase_plan_restore_release_declaration.md (pa
 
 [2026-10-17T04:21:15Z · sase-1lh.7.5.4.land] RETAINED AUDIT EVIDENCE: parser reproduction file:explicit:a70448d0ed695d81976faa24; Master Gate failure log file:explicit:5bc92da2e11b343f55822d95; local 15-failure/32-pass integration run file:explicit:7a86bb9a4fdfa3b2768be6c1; 151 passing maintenance tests file:explicit:6009028d74dfa6f77e159199; Full CI deck-scroll failure file:explicit:6d3a807ff2e9a66d5bd8e3cb. Logs also attached to the corresponding task/causal epic owners. Final fetched origin/master still equals 28ced2a125 and epic-symbols is empty. All child follow-up triage is complete; no duplicate tasks created. Remaining-work plan revalidated with zero warnings after adding concrete evidence refs and explicit canceled-phase readiness handling.
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1lh.7.5.4.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1lh.7.5.4.land.md) | [sase-1lh.7.5.4](sase-1lh.7.5.4.md) | 0 |
+[2026-10-19T12:51:13Z · sase-1mk.9.7.land] SUPERSEDED AFTER RELEASE PROOF: sase v0.18.0 is published and the compatible core, gates, install, corrected watcher, and required checks are verified. Stale release scope is superseded; preserved completed/canceled history and unrelated tracked work remain. Evidence: file:explicit:9081ec33b5a3236258f4df39.
 
 <!-- sase:referenced-by:start -->
 

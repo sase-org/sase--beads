@@ -4,7 +4,7 @@
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.rt](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.rt/README.md) · **Assignee:** `sase-e7.4` · **Size:** small
-**Created:** 2026-08-02 13:28:54 UTC · **Closed:** 2026-08-02 14:49:31 UTC
+**Created:** 2026-08-02 09:28:54 EDT · **Closed:** 2026-08-02 10:49:31 EDT
 **Plan:** [202608/finish\_dh\_canonical\_archive.md](https://github.com/sase-org/sase--plans/blob/main/202608/finish_dh_canonical_archive.md)
 
 ## Description
@@ -19,8 +19,8 @@ docs-assets: remove prompt snapshots from the plans directory-map source, regene
 
 ## Dependencies
 
-- **Depends on:** [sase-e7.2](sase-e7.2.md) ✓
-- **Blocks:** [sase-e7.5](sase-e7.5.md) ✓
+- **Depends on:** [sase-e7.2](sase-e7.2.md) ✓ · ⧖ 2026-08-02
+- **Blocks:** [sase-e7.5](sase-e7.5.md) ✓ · ⧖ 2026-08-02
 
 ## Agents
 
@@ -30,6 +30,6 @@ docs-assets: remove prompt snapshots from the plans directory-map source, regene
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`af0a6b8`](https://github.com/sase-org/sase/commit/af0a6b818f6b53102d81b5623079f304b253c7f4) | docs: update prompt archive docs and plans map | [sase-e7.4](sase-e7.4.md) | 2026-08-02 14:51:55 |
+| sase | [`af0a6b8`](https://github.com/sase-org/sase/commit/af0a6b818f6b53102d81b5623079f304b253c7f4) | docs: update prompt archive docs and plans map | [sase-e7.4](sase-e7.4.md) | 2026-08-02 10:51:55 EDT |

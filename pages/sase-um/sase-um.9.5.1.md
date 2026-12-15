@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-um.9.5](sase-um.9.5.md) / sase-um.9.5.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-um.9.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-um.9.land.md) · **Assignee:** `sase-um.9.5.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-um.9.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-um.9.land.md) · **Assignee:** `sase-um.9.5.1` · **Size:** medium
 **Created:** 2026-08-28 20:17:48 EDT · **Closed:** 2026-08-28 20:43:37 EDT
 **Plan:** [202608/finish\_release\_gate\_landing.md](https://github.com/sase-org/sase--plans/blob/main/202608/finish_release_gate_landing.md)
 
@@ -18,9 +18,3 @@ chopcolor: harden the GitHub command environment, verify ci_watch against source
 ## Dependencies
 
 - **Blocks:** [sase-um.9.5.4](sase-um.9.5.4.md) ✓ · ⧖ 2026-08-28
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-um.9.5.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-um.9.5.1/README.md) | [sase-um.9.5.1](sase-um.9.5.1.md) | 0 |

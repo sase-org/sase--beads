@@ -46,7 +46,7 @@ On a loaded host such as apollo, the Agents roster is usable soon after first pa
 | [sase-1kj.5](sase-1kj.5.md) | Stop the Patch relation-index treadmill | ✓ closed | medium | 2026-10-13 | 1 | 1 |
 | [sase-1kj.6](sase-1kj.6.md) | Gate hidden startup work on Agents readiness | ✓ closed | medium | 2026-10-13 | 1 | 1 |
 | [sase-1kj.7](sase-1kj.7.md) | Make startup cliffs diagnosable from telemetry | ✓ closed | small | 2026-10-13 | 1 | 1 |
-| [sase-1kj.8](sase-1kj.8.md) | Move the artifact-link walks into sase-core | ✓ closed | large | 2026-10-13 | 1 | 0 |
+| [sase-1kj.8](sase-1kj.8.md) | Move the artifact-link walks into sase-core | ✓ closed | large | 2026-10-13 | 0 | 0 |
 
 ## Lineage
 
@@ -98,7 +98,6 @@ flowchart TD
 | [bbugyi200.athena.sase-1kj.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1kj.5.md) | [sase-1kj.5](sase-1kj.5.md) | 1 |
 | [bbugyi200.athena.sase-1kj.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1kj.6/README.md) | [sase-1kj.6](sase-1kj.6.md) | 1 |
 | [bbugyi200.athena.sase-1kj.7](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1kj.7.md) | [sase-1kj.7](sase-1kj.7.md) | 1 |
-| [bbugyi200.athena.sase-1kj.8](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1kj.8.md) | [sase-1kj.8](sase-1kj.8.md) | 0 |
 | [bbugyi200.athena.sase-1kj.8.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1kj.8.1.1/README.md) | [sase-1kj.8.1.1](sase-1kj.8.1.1.md) | 1 |
 | [bbugyi200.athena.sase-1kj.8.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1kj.8.1.2/README.md) | [sase-1kj.8.1.2](sase-1kj.8.1.2.md) | 1 |
 | [bbugyi200.athena.sase-1kj.8.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1kj.8.1.3/README.md) | [sase-1kj.8.1.3](sase-1kj.8.1.3.md) | 2 |

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-11h](README.md) / sase-11h.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0ln.f0](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0ln.f0.md) · **Assignee:** `sase-11h.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0ln.f0](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0ln.f0.md) · **Assignee:** `sase-11h.1` · **Size:** medium
 **Created:** 2026-09-15 19:35:48 EDT · **Closed:** 2026-09-15 19:57:44 EDT
 **Plan:** [202609/disk\_safety\_and\_epic\_retirement.md](https://github.com/sase-org/sase--plans/blob/main/202609/disk_safety_and_epic_retirement.md)
 

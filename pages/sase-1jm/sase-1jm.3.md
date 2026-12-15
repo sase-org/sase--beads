@@ -42,12 +42,6 @@ Glossary follow-ups (notes #1–#3) left for sase-1jm's land agent. Did not clos
 - **Blocks:** [sase-1jm.6](sase-1jm.6.md) ✓ · ⧖ 2026-10-10
 - **Blocks:** [sase-1jm.7](sase-1jm.7.md) ✓ · ⧖ 2026-10-10
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1jm.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1jm.3.md) | [sase-1jm.3](sase-1jm.3.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

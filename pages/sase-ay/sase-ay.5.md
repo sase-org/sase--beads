@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-ay](README.md) / sase-ay.5
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ay.5` · **Size:** medium
-**Created:** 2026-07-29 22:24:56 UTC · **Closed:** 2026-07-29 22:54:11 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ay.5` · **Size:** medium
+**Created:** 2026-07-29 18:24:56 EDT · **Closed:** 2026-07-29 18:54:11 EDT
 **Plan:** [202607/at\_reference\_completion\_menu.md](https://github.com/sase-org/sase--plans/blob/main/202607/at_reference_completion_menu.md)
 
 ## Description
@@ -17,7 +17,7 @@ tui_paths: add a mtime-validated directory-listing snapshot cache with a backgro
 
 ## Dependencies
 
-- **Blocks:** [sase-ay.6](sase-ay.6.md) ✓
+- **Blocks:** [sase-ay.6](sase-ay.6.md) ✓ · ⧖ 2026-07-29
 
 ## Agents
 
@@ -27,6 +27,6 @@ tui_paths: add a mtime-validated directory-listing snapshot cache with a backgro
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`dc3462d`](https://github.com/sase-org/sase/commit/dc3462d484a7cccabe4173a9182cf12779f2afdd) | perf(tui): warm prompt path inventory off keystrokes | [sase-ay.5](sase-ay.5.md) | 2026-07-29 22:56:09 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`dc3462d`](https://github.com/sase-org/sase/commit/dc3462d484a7cccabe4173a9182cf12779f2afdd) | perf(tui): warm prompt path inventory off keystrokes | [sase-ay.5](sase-ay.5.md) | 2026-07-29 18:56:09 EDT |

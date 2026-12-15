@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-ud](README.md) / sase-ud.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0eg](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0eg.md) · **Assignee:** `sase-ud.3` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0eg](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0eg.md) · **Assignee:** `sase-ud.3` · **Size:** large
 **Created:** 2026-08-26 14:02:52 EDT · **Closed:** 2026-08-26 16:54:27 EDT
 **Plan:** [202608/gate\_shells.md](https://github.com/sase-org/sase--plans/blob/main/202608/gate_shells.md)
 
@@ -25,7 +25,7 @@ gate-shell: add the additive `shell` block to the v3 gate request, create the ga
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-ud.3](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-ud.3.md) | [sase-ud.3](sase-ud.3.md) | 1 |
+| [bbugyi200.athena.sase-ud.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-ud.3.md) | [sase-ud.3](sase-ud.3.md) | 1 |
 
 ## Commits
 
@@ -41,6 +41,6 @@ gate-shell: add the additive `shell` block to the v3 gate request, create the ga
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-ug.3--1][1] | final verification check | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-ug.3.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-ug.3.md
 
 <!-- sase:referenced-by:end -->

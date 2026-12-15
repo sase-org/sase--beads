@@ -27,7 +27,7 @@ files: add the `artifact_refs.file.roots` allow-list, launch-time capture with a
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-js.5](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-js.5.md) | [sase-js.5](sase-js.5.md) | 2 |
+| [bbugyi200.athena.sase-js.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-js.5.md) | [sase-js.5](sase-js.5.md) | 2 |
 
 ## Commits
 

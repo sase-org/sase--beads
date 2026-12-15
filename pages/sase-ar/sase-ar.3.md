@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-ar](README.md) / sase-ar.3
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ar.3` · **Size:** medium
-**Created:** 2026-07-29 13:50:03 UTC · **Closed:** 2026-07-29 14:25:43 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ar.3` · **Size:** medium
+**Created:** 2026-07-29 09:50:03 EDT · **Closed:** 2026-07-29 10:25:43 EDT
 **Plan:** [202607/axe\_chop\_reports.md](https://github.com/sase-org/sase--plans/blob/main/202607/axe_chop_reports.md)
 
 ## Description
@@ -19,8 +19,8 @@ render: build the shared block renderer and repaint the AXE chop-run detail pane
 
 ## Dependencies
 
-- **Depends on:** [sase-ar.1](sase-ar.1.md) ✓
-- **Blocks:** [sase-ar.4](sase-ar.4.md) ✓
+- **Depends on:** [sase-ar.1](sase-ar.1.md) ✓ · ⧖ 2026-07-29
+- **Blocks:** [sase-ar.4](sase-ar.4.md) ✓ · ⧖ 2026-07-29
 
 ## Agents
 
@@ -30,6 +30,6 @@ render: build the shared block renderer and repaint the AXE chop-run detail pane
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`bc501e5`](https://github.com/sase-org/sase/commit/bc501e595b0ee0e09d915daf68b7528b1bc50a84) | feat(axe): render structured chop result reports | [sase-ar.3](sase-ar.3.md) | 2026-07-29 14:27:59 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`bc501e5`](https://github.com/sase-org/sase/commit/bc501e595b0ee0e09d915daf68b7528b1bc50a84) | feat(axe): render structured chop result reports | [sase-ar.3](sase-ar.3.md) | 2026-07-29 10:27:59 EDT |

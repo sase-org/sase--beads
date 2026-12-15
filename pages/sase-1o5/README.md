@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202610/questions_main_deck.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202610/questions_main_deck.md
 
@@ -109,9 +109,13 @@ flowchart TD
 | read-by | [agent:sase-1o5.1][1] | epic context for phase | 1 |
 | read-by | [agent:sase-1o5.3][2] | Need phase scope, epic notes, and prior work | 1 |
 | read-by | [agent:sase-1o5.5][3] | Need parent epic context and decisions | 1 |
+| read-by | [agent:sase-1o5.land][4] | Need the epic scope, children, and linked plan file | 2 |
+| read-by | [agent:sase-1vy.land][5] | Candidate duplicates for sase-1vy.3 Services j/k p95-over-budget follow-up | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1o5.1/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1o5.3/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1o5.5/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1o5.land/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1vy.land/README.md
 
 <!-- sase:referenced-by:end -->

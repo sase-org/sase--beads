@@ -45,8 +45,10 @@ inbox_policy: apply Rust identity and semantic change decisions to the durable i
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1w1.6.1.3--3][1] | Need phase bead status and notes before repairing host completion coverage | 1 |
 | read-by | [agent:sase-1w1.6.1.land][2] | Need the child scope and notes | 1 |
+| read-by | [agent:sase-1w1.land][3] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1w1.6.1.3.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.6.1.land/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.land/README.md
 
 <!-- sase:referenced-by:end -->

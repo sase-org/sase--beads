@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-qv](README.md) / sase-qv.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.07k](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.07k.md) · **Assignee:** `sase-qv.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.07k](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.07k.md) · **Assignee:** `sase-qv.1` · **Size:** medium
 **Created:** 2026-08-19 09:14:31 EDT · **Closed:** 2026-08-19 09:58:34 EDT
 **Plan:** [202608/monitor\_custom\_statuses.md](https://github.com/sase-org/sase--plans/blob/main/202608/monitor_custom_statuses.md)
 

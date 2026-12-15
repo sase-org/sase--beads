@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1wv](README.md) / sase-1wv.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.8p.plan](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.research.8p.plan.md) · **Assignee:** `sase-1wv.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.8p.plan` · **Assignee:** `sase-1wv.1` · **Size:** medium
 **Created:** 2026-12-08 18:44:58 EST · **Closed:** 2026-12-08 19:04:10 EST
 **Plan:** [202612/sase\_blog\_anchor\_fold\_cut.md](https://github.com/sase-org/sase--plans/blob/main/202612/sase_blog_anchor_fold_cut.md)
 
@@ -21,8 +21,14 @@ section-structure: one guarded bob albums envelope adds the parentless abstracti
 
 - **Blocks:** [sase-1wv.2](sase-1wv.2.md) ✓ · ⧖ 2026-12-08
 
-## Agents
+<!-- sase:referenced-by:start -->
 
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.sase-1wv.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1wv.1/README.md) | [sase-1wv.1](sase-1wv.1.md) | 0 |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1wv.land][1] | Need the child scope and notes | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1wv.land/README.md
+
+<!-- sase:referenced-by:end -->

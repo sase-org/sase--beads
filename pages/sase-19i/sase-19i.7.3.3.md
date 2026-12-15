@@ -31,12 +31,6 @@ The 2,000-node Node Finder open benchmark stays under 50 ms p95, with the other 
 
 [2026-09-26T19:48:58Z · sase-19i.7.3.3.land] LAND REVIEW, pending child plan: inspected both closed phase notes and commits f079c0af5d/64b15bdf52. Their facet batching, snapshot fast paths, and focused differential tests are present, but the approved benchmark still fails on HEAD f583cd5097: open p50 77.47ms/p95 102.19ms (budget <50); broad refilter p50 12.29ms/p95 17.81ms (budget <16). Narrow p95 1.03ms and highlight p95 0.57ms pass. Both failures are remaining epic work and will be planned in a nested child. Follow-up triage: phase .1 note #1 and phase .2 note #1 are the open failure; phase .2 note #2 is the broad failure. Phase .1 note #3 old unused-public list is no longer reported by just symvision; current private-import error is a different regression already recorded on active sase-1ab note #1 and independently corroborated there. Phase .2 note #3 card_blocks flag issue was retired by closed sase-1ad; the five Node Finder PNG failures are already recorded on active ancestor sase-19i note #5 and remain for its land agent. Phase .2 check baseline is currently blocked by the sase-1ab private-import Symvision error. No distinct unowned task follow-up remains. Since the first epic stitch, later gate-turn commit d5fc75864f updated Agent role naming and Node Finder rendering imports; current finder code consumes those Agent properties, and the perf child must verify their exact semantics. Other later commits do not create a new Node Finder caller. No --epic-symbol entries remain for this epic.
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-19i.7.3.3.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-19i.7.3.3.land.md) | [sase-19i.7.3.3](sase-19i.7.3.3.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

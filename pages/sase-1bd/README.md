@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / sase-1bd
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.2d](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.2d.md) · **Assignee:** `sase-1bd.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.2d` · **Assignee:** `sase-1bd.land`
 **Created:** 2026-09-27 13:22:58 EDT · **Closed:** 2026-09-27 17:51:52 EDT
 **Plan:** [202609/update\_gear\_states.md](https://github.com/sase-org/sase--plans/blob/main/202609/update_gear_states.md)
 
@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202609/update_gear_states.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202609/update_gear_states.md
 
@@ -72,7 +72,6 @@ flowchart TD
 | [bbugyi200.apollo.sase-1bd.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1bd.4/README.md) | [sase-1bd.4](sase-1bd.4.md) | 1 |
 | [bbugyi200.apollo.sase-1bd.5.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1bd.5.1.md) | [sase-1bd.5.1](sase-1bd.5.1.md) | 1 |
 | [bbugyi200.apollo.sase-1bd.5.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1bd.5.land/README.md) | [sase-1bd.5](sase-1bd.5.md) | 1 |
-| [bbugyi200.apollo.sase-1bd.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1bd.land.md) | [sase-1bd](README.md) | 0 |
 
 ## Commits
 
@@ -91,8 +90,12 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1bd.4][1] | parent epic scope for panel phase | 1 |
+| read-by | [agent:sase-1b2.land][1] | Route update_gear/update_panel_state timezone guard violations found while landing sase-1b2 | 1 |
+| read-by | [agent:sase-1bd.4][2] | parent epic scope for panel phase | 1 |
+| read-by | [agent:sase-1bd.5.land][3] | Need parent epic scope, children, landing notes, and linked plan before deciding whether this child completes it | 3 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1bd.4/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1b2.land/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1bd.4/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1bd.5.land/README.md
 
 <!-- sase:referenced-by:end -->

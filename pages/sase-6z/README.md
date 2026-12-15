@@ -2,10 +2,22 @@
 
 [Bead Pages](../README.md) / sase-6z
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com`
-**Created:** 2026-07-19 01:55:52 UTC · **Closed:** 2026-07-19 06:11:31 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com`
+**Created:** 2026-07-18 21:55:52 EDT · **Closed:** 2026-07-19 02:11:31 EDT
 **Plan:** [202607/agent\_tribe\_panel.md](https://github.com/sase-org/sase--plans/blob/main/202607/agent_tribe_panel.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202607/agent_tribe_panel.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202607/agent_tribe_panel.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -13,18 +25,18 @@ Selecting an Agent Tribe panel — collapsed or expanded — shows a rich, fold-
 
 ## Notes
 
-COMMIT: 3e862e2
+[2026-07-19T06:13:08Z · bryanbugyi34@gmail.com] COMMIT: 3e862e2
 
 ## Phases
 
-| Bead | Title | Status | Size | Agents | Commits |
-|---|---|---|---|---:|---:|
-| [sase-6z.1](sase-6z.1.md) | Kind-scaled fold levels | ✓ closed | small | 1 | 1 |
-| [sase-6z.2](sase-6z.2.md) | Tribe summary document | ✓ closed | small | 1 | 1 |
-| [sase-6z.3](sase-6z.3.md) | Whole-panel selection and keymaps | ✓ closed | small | 1 | 1 |
-| [sase-6z.4](sase-6z.4.md) | Deep tribe sections and statistics | ✓ closed | small | 1 | 1 |
-| [sase-6z.5](sase-6z.5.md) | Unified fold hints | ✓ closed | small | 1 | 1 |
-| [sase-6z.6](sase-6z.6.md) | End-to-end verification and polish | ✓ closed | small | 1 | 1 |
+| Bead | Title | Status | Size | Created | Agents | Commits |
+|---|---|---|---|---|---:|---:|
+| [sase-6z.1](sase-6z.1.md) | Kind-scaled fold levels | ✓ closed | small | 2026-07-18 | 1 | 1 |
+| [sase-6z.2](sase-6z.2.md) | Tribe summary document | ✓ closed | small | 2026-07-18 | 1 | 1 |
+| [sase-6z.3](sase-6z.3.md) | Whole-panel selection and keymaps | ✓ closed | small | 2026-07-18 | 1 | 1 |
+| [sase-6z.4](sase-6z.4.md) | Deep tribe sections and statistics | ✓ closed | small | 2026-07-18 | 1 | 1 |
+| [sase-6z.5](sase-6z.5.md) | Unified fold hints | ✓ closed | small | 2026-07-18 | 1 | 1 |
+| [sase-6z.6](sase-6z.6.md) | End-to-end verification and polish | ✓ closed | small | 2026-07-18 | 1 | 1 |
 
 ## Lineage
 
@@ -66,12 +78,12 @@ flowchart TD
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`766469d`](https://github.com/sase-org/sase/commit/766469d7e5c1e7f4d2db9f4bc488a390e1248f7d) | feat(tui): add kind-scaled fold levels (sase-6z.1) | [sase-6z.1](sase-6z.1.md) | 2026-07-19 02:29:23 |
-| [`cc45fdf`](https://github.com/sase-org/sase/commit/cc45fdf1eca59f33d3d4625164f515f21445e03f) | feat(ace): add fold-aware tribe summary documents (sase-6z.2) | [sase-6z.2](sase-6z.2.md) | 2026-07-19 03:33:55 |
-| [`3ae2008`](https://github.com/sase-org/sase/commit/3ae2008ee12a6b1875f71590a98eabcd464261c2) | feat(tui): add deep tribe detail enrichment (sase-6z.4) | [sase-6z.4](sase-6z.4.md) | 2026-07-19 04:13:48 |
-| [`80bd97a`](https://github.com/sase-org/sase/commit/80bd97ace7d8b14b721a930d6a125f006dd2a7a3) | feat(ace)!: add whole-panel selection (sase-6z.3) | [sase-6z.3](sase-6z.3.md) | 2026-07-19 04:20:23 |
-| [`29fdfed`](https://github.com/sase-org/sase/commit/29fdfedfa5f0cc94108f8714811a958cba9e673e) | feat(ace): unify fold hints across Agents views (sase-6z.5) | [sase-6z.5](sase-6z.5.md) | 2026-07-19 04:54:58 |
-| [`d3cf623`](https://github.com/sase-org/sase/commit/d3cf6236e866b5f27b7f342a68b257692e97cf62) | perf(tui): streamline selected tribe navigation (sase-6z.6) | [sase-6z.6](sase-6z.6.md) | 2026-07-19 06:03:35 |
-| [`sase--plans@f06ec10`](https://github.com/sase-org/sase--plans/commit/f06ec10bfb03e8421138665cd5da5506fb1fee7a) | docs: mark agent tribe panel plan done (sase-6z) | [sase-6z](README.md) | 2026-07-19 06:13:11 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`766469d`](https://github.com/sase-org/sase/commit/766469d7e5c1e7f4d2db9f4bc488a390e1248f7d) | feat(tui): add kind-scaled fold levels (sase-6z.1) | [sase-6z.1](sase-6z.1.md) | 2026-07-18 22:29:23 EDT |
+| sase | [`cc45fdf`](https://github.com/sase-org/sase/commit/cc45fdf1eca59f33d3d4625164f515f21445e03f) | feat(ace): add fold-aware tribe summary documents (sase-6z.2) | [sase-6z.2](sase-6z.2.md) | 2026-07-18 23:33:55 EDT |
+| sase | [`3ae2008`](https://github.com/sase-org/sase/commit/3ae2008ee12a6b1875f71590a98eabcd464261c2) | feat(tui): add deep tribe detail enrichment (sase-6z.4) | [sase-6z.4](sase-6z.4.md) | 2026-07-19 00:13:48 EDT |
+| sase | [`80bd97a`](https://github.com/sase-org/sase/commit/80bd97ace7d8b14b721a930d6a125f006dd2a7a3) | feat(ace)!: add whole-panel selection (sase-6z.3) | [sase-6z.3](sase-6z.3.md) | 2026-07-19 00:20:23 EDT |
+| sase | [`29fdfed`](https://github.com/sase-org/sase/commit/29fdfedfa5f0cc94108f8714811a958cba9e673e) | feat(ace): unify fold hints across Agents views (sase-6z.5) | [sase-6z.5](sase-6z.5.md) | 2026-07-19 00:54:58 EDT |
+| sase | [`d3cf623`](https://github.com/sase-org/sase/commit/d3cf6236e866b5f27b7f342a68b257692e97cf62) | perf(tui): streamline selected tribe navigation (sase-6z.6) | [sase-6z.6](sase-6z.6.md) | 2026-07-19 02:03:35 EDT |
+| sase--plans | [`sase--plans@f06ec10`](https://github.com/sase-org/sase--plans/commit/f06ec10bfb03e8421138665cd5da5506fb1fee7a) | docs: mark agent tribe panel plan done (sase-6z) | [sase-6z](README.md) | 2026-07-19 02:13:11 EDT |

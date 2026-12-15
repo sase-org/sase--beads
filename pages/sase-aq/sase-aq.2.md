@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-aq](README.md) / sase-aq.2
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-aq.2` · **Size:** small
-**Created:** 2026-07-29 13:07:29 UTC · **Closed:** 2026-07-29 13:45:00 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-aq.2` · **Size:** small
+**Created:** 2026-07-29 09:07:29 EDT · **Closed:** 2026-07-29 09:45:00 EDT
 **Plan:** [202607/agent\_name\_key\_markers.md](https://github.com/sase-org/sase--plans/blob/main/202607/agent_name_key_markers.md)
 
 ## Description
@@ -29,8 +29,8 @@ KNOWN BLOCKER, not resolvable in this phase: pyproject.toml bumped to sase-core-
 
 ## Dependencies
 
-- **Depends on:** [sase-aq.1](sase-aq.1.md) ✓
-- **Blocks:** [sase-aq.3](sase-aq.3.md) ✓
+- **Depends on:** [sase-aq.1](sase-aq.1.md) ✓ · ⧖ 2026-07-29
+- **Blocks:** [sase-aq.3](sase-aq.3.md) ✓ · ⧖ 2026-07-29
 
 ## Agents
 
@@ -40,6 +40,6 @@ KNOWN BLOCKER, not resolvable in this phase: pyproject.toml bumped to sase-core-
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`79be1d5`](https://github.com/sase-org/sase/commit/79be1d53a316d326790a9421435edf2942481fd9) | feat(agent): expose keyed agent-name markers in Python | [sase-aq.2](sase-aq.2.md) | 2026-07-29 13:45:56 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`79be1d5`](https://github.com/sase-org/sase/commit/79be1d53a316d326790a9421435edf2942481fd9) | feat(agent): expose keyed agent-name markers in Python | [sase-aq.2](sase-aq.2.md) | 2026-07-29 09:45:56 EDT |

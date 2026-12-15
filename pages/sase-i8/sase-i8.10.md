@@ -7,6 +7,18 @@
 **Created:** 2026-08-10 08:25:56 EDT · **Closed:** 2026-08-10 10:46:34 EDT
 **Plan:** [202608/merge\_visibility\_dispatch\_fix.md](https://github.com/sase-org/sase--plans/blob/main/202608/merge_visibility_dispatch_fix.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/merge_visibility_dispatch_fix.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/merge_visibility_dispatch_fix.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 `sase vcs log --merges hide|show|only` and the ACE Commits merge cycle actually re-slice history at runtime, the partition law holds against a real repository, the epic's own test-isolation flake is gone, and epic sase-i8 lands with recorded acceptance evidence.

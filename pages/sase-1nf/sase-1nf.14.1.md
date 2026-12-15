@@ -16,7 +16,7 @@
 | implemented-by | [plan:202610/measured_tui_gc_fixes.md][1] | derived from the plan's `bead_id:` frontmatter field |
 | related | file:explicit:cc1fcd3f9d4bd944a9c454b5 | attached via sase artifact create --bead |
 
-_Plus 6 automatic references — see [Referenced By](#referenced-by)._
+_Plus 7 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202610/measured_tui_gc_fixes.md
 
@@ -51,18 +51,20 @@ Reduce graph and render churn and retained UI caches, preserve quiet-time memory
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1nf.14.1.1][1] | Need the epic decisions and design context for this phase | 1 |
-| read-by | [agent:sase-1nf.14.1.2][2] | epic decisions | 2 |
-| read-by | [agent:sase-1nf.14.1.4][3] | parent epic scope and decisions | 1 |
-| read-by | [agent:sase-1nf.14.1.5--2][4] | Need epic decisions governing this phase | 1 |
-| read-by | [agent:sase-1nf.14.1.7--1][5] | Need final epic decisions and current closure obligations | 1 |
-| read-by | [agent:sase-1nf.14.1.land--2][6] | closeout needs parent status for close note | 4 |
+| read-by | [agent:research.5k.grk][1] | Need GC freeze epic and policy-bead details for independent TUI slowdown research | 1 |
+| read-by | [agent:sase-1nf.14.1.1][2] | Need the epic decisions and design context for this phase | 1 |
+| read-by | [agent:sase-1nf.14.1.2][3] | epic decisions | 2 |
+| read-by | [agent:sase-1nf.14.1.4][4] | parent epic scope and decisions | 1 |
+| read-by | [agent:sase-1nf.14.1.5--2][5] | Need epic decisions governing this phase | 1 |
+| read-by | [agent:sase-1nf.14.1.7--1][6] | Need final epic decisions and current closure obligations | 1 |
+| read-by | [agent:sase-1nf.14.1.land--2][7] | closeout needs parent status for close note | 4 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1nf.14.1.1/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1nf.14.1.2/README.md
-[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1nf.14.1.4/README.md
-[4]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1nf.14.1.5.md
-[5]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1nf.14.1.7.md
-[6]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1nf.14.1.land.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.5k.grk/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1nf.14.1.1/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1nf.14.1.2/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1nf.14.1.4/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1nf.14.1.5.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1nf.14.1.7.md
+[7]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1nf.14.1.land.md
 
 <!-- sase:referenced-by:end -->

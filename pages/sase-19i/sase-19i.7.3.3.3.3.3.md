@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202609/node_finder_open_margin.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/sase-org/sase--plans/blob/main/202609/node_finder_open_margin.md
 
 <!-- sase:links:end -->
@@ -23,8 +25,16 @@
 
 The unchanged 2,000-node Node Finder benchmark passes all four budgets on consecutive runs. The Node Finder PNG goldens no longer depend on the wall clock. The chain from sase-19i.7.3.3.3.3 up to sase-19i can then close.
 
-## Agents
+<!-- sase:referenced-by:start -->
 
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-19i.7.3.3.3.3.3.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-19i.7.3.3.3.3.3.land/README.md) | [sase-19i.7.3.3.3.3.3](sase-19i.7.3.3.3.3.3.md) | 0 |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.0m.grk][1] | Confirm live nested-epic depth as D7 evidence for split urgency | 1 |
+| read-by | [agent:sase-19i.7.3.3.3.3.3.2][2] | check epic status and sibling phase | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.0m.grk/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-19i.7.3.3.3.3.3.2/README.md
+
+<!-- sase:referenced-by:end -->

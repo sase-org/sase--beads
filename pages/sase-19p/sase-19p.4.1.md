@@ -30,3 +30,15 @@ terminology: remove the retired family wire-key mention from the runner-slot cap
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`fffdaeb`](https://github.com/sase-org/sase/commit/fffdaeb3e84392178f4c7bba0344609e440c859a) | fix(agent-session): finish sase-17m landing gaps and queue capacity plumbing | [sase-19p.4.1](sase-19p.4.1.md) | 2026-09-25 23:46:09 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-19p.4.land][1] | Need the child scope and notes | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-19p.4.land/README.md
+
+<!-- sase:referenced-by:end -->

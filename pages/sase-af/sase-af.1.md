@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-af](README.md) / sase-af.1
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-af.1` · **Size:** medium
-**Created:** 2026-07-28 12:54:06 UTC · **Closed:** 2026-07-28 12:59:52 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-af.1` · **Size:** medium
+**Created:** 2026-07-28 08:54:06 EDT · **Closed:** 2026-07-28 08:59:52 EDT
 **Plan:** [202607/lumberjack\_wait\_runners.md](https://github.com/sase-org/sase--plans/blob/main/202607/lumberjack_wait_runners.md)
 
 ## Description
@@ -17,7 +17,7 @@ core_wait_runners: add `wait_runners` to `LUMBERJACK_KEYS` in sase-core's AXE va
 
 ## Dependencies
 
-- **Blocks:** [sase-af.2](sase-af.2.md) ✓
+- **Blocks:** [sase-af.2](sase-af.2.md) ✓ · ⧖ 2026-07-28
 
 ## Agents
 
@@ -27,6 +27,6 @@ core_wait_runners: add `wait_runners` to `LUMBERJACK_KEYS` in sase-core's AXE va
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`sase-core@717b5b9`](https://github.com/sase-org/sase-core/commit/717b5b924bebe6a9f72cfed6a59e30c5d1f5281c) | feat: validate lumberjack wait runner limits (sase-af.1) | [sase-af.1](sase-af.1.md) | 2026-07-28 13:01:55 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@717b5b9`](https://github.com/sase-org/sase-core/commit/717b5b924bebe6a9f72cfed6a59e30c5d1f5281c) | feat: validate lumberjack wait runner limits (sase-af.1) | [sase-af.1](sase-af.1.md) | 2026-07-28 09:01:55 EDT |

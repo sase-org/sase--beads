@@ -7,6 +7,18 @@
 **Created:** 2026-08-12 11:27:53 EDT · **Closed:** 2026-08-12 15:19:42 EDT
 **Plan:** [202608/external\_mirror\_refinement.md](https://github.com/sase-org/sase--plans/blob/main/202608/external_mirror_refinement.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/external_mirror_refinement.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/external_mirror_refinement.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 A user controls exactly which external bugs and pull requests become beads and Patches, release-please and release-plz PRs are excluded by default, the mirror chops run in their own generously paced lumberjack instead of overrunning the checks lane, a bead linked to a bug tracks that bug's open/closed state, an adopted external Patch tracks its PR's merge state, and the ProjectSpec corruption the mirror has been silently accumulating is fixed and repaired.
@@ -84,11 +96,11 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-k2.1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-k2.1.md) | [sase-k2.1](sase-k2.1.md) | 2 |
-| [bbugyi200.athena.sase-k2.2](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-k2.2.md) | [sase-k2.2](sase-k2.2.md) | 1 |
+| [bbugyi200.athena.sase-k2.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-k2.1.md) | [sase-k2.1](sase-k2.1.md) | 2 |
+| [bbugyi200.athena.sase-k2.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-k2.2.md) | [sase-k2.2](sase-k2.2.md) | 1 |
 | [bbugyi200.athena.sase-k2.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-k2.3/README.md) | [sase-k2.3](sase-k2.3.md) | 1 |
-| [bbugyi200.athena.sase-k2.4](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-k2.4.md) | [sase-k2.4](sase-k2.4.md) | 1 |
-| [bbugyi200.athena.sase-k2.5](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-k2.5.md) | [sase-k2.5](sase-k2.5.md) | 2 |
+| [bbugyi200.athena.sase-k2.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-k2.4.md) | [sase-k2.4](sase-k2.4.md) | 1 |
+| [bbugyi200.athena.sase-k2.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-k2.5/README.md) | [sase-k2.5](sase-k2.5.md) | 2 |
 | [bbugyi200.athena.sase-k2.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-k2.6/README.md) | [sase-k2.6](sase-k2.6.md) | 1 |
 | [bbugyi200.athena.sase-k2.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-k2.land/README.md) | [sase-k2](README.md) | 2 |
 

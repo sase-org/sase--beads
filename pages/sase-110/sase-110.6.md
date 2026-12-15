@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-110](README.md) / sase-110.6
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0kl](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0kl.md) · **Assignee:** `sase-110.6` · **Size:** large
-**Created:** 2026-09-14 11:33:18 EDT
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0kl](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0kl.md) · **Assignee:** `sase-110.6` · **Size:** large
+**Created:** 2026-09-14 11:33:18 EDT · **Closed:** 2026-09-15 09:41:02 EDT
 **Plan:** [202609/agent\_sudo\_requests.md](https://github.com/sase-org/sase--plans/blob/main/202609/agent_sudo_requests.md)
 
 ## Description
@@ -20,7 +20,7 @@ remote-sudo: add ssh targets to machine records, machine-targeted requests execu
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-110.6](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-110.6.md) | [sase-110.6](sase-110.6.md) | 1 |
+| [bbugyi200.athena.sase-110.6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-110.6.md) | [sase-110.6](sase-110.6.md) | 1 |
 
 ## Commits
 

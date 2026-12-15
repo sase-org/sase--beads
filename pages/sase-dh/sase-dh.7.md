@@ -4,7 +4,7 @@
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.rh](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.rh/README.md) · **Assignee:** `sase-dh.7` · **Size:** small
-**Created:** 2026-08-01 15:08:33 UTC · **Closed:** 2026-08-01 19:54:04 UTC
+**Created:** 2026-08-01 11:08:33 EDT · **Closed:** 2026-08-01 15:54:04 EDT
 **Plan:** [202608/artifact\_persistence\_sidecars.md](https://github.com/sase-org/sase--plans/blob/main/202608/artifact_persistence_sidecars.md)
 
 ## Description
@@ -25,7 +25,7 @@ docs: refresh sidecar README templates, user docs, and command help so the new a
 
 ## Dependencies
 
-- **Depends on:** [sase-dh.6](sase-dh.6.md) ✓
+- **Depends on:** [sase-dh.6](sase-dh.6.md) ✓ · ⧖ 2026-08-01
 
 ## Agents
 
@@ -35,6 +35,6 @@ docs: refresh sidecar README templates, user docs, and command help so the new a
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`527e645`](https://github.com/sase-org/sase/commit/527e6458225baeb0e45feb6e63e2b24900eeb3a2) | docs: document agents-sidecar prompt archives | [sase-dh.7](sase-dh.7.md) | 2026-08-01 19:56:27 |
+| sase | [`527e645`](https://github.com/sase-org/sase/commit/527e6458225baeb0e45feb6e63e2b24900eeb3a2) | docs: document agents-sidecar prompt archives | [sase-dh.7](sase-dh.7.md) | 2026-08-01 15:56:27 EDT |

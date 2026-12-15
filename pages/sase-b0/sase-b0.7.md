@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-b0](README.md) / sase-b0.7
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b0.7` · **Size:** small
-**Created:** 2026-07-29 23:14:15 UTC · **Closed:** 2026-07-30 02:06:03 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b0.7` · **Size:** small
+**Created:** 2026-07-29 19:14:15 EDT · **Closed:** 2026-07-29 22:06:03 EDT
 **Plan:** [202607/artifacts\_files\_subtab.md](https://github.com/sase-org/sase--plans/blob/main/202607/artifacts_files_subtab.md)
 
 ## Description
@@ -17,9 +17,9 @@ visual-docs: add populated and empty PNG snapshot coverage for the Files pane, v
 
 ## Dependencies
 
-- **Depends on:** [sase-b0.3](sase-b0.3.md) ✓
-- **Depends on:** [sase-b0.4](sase-b0.4.md) ✓
-- **Depends on:** [sase-b0.6](sase-b0.6.md) ✓
+- **Depends on:** [sase-b0.3](sase-b0.3.md) ✓ · ⧖ 2026-07-29
+- **Depends on:** [sase-b0.4](sase-b0.4.md) ✓ · ⧖ 2026-07-29
+- **Depends on:** [sase-b0.6](sase-b0.6.md) ✓ · ⧖ 2026-07-29
 
 ## Agents
 
@@ -29,6 +29,6 @@ visual-docs: add populated and empty PNG snapshot coverage for the Files pane, v
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`7994afa`](https://github.com/sase-org/sase/commit/7994afadcfcc49a1fb51045f136b900c31bb5a76) | docs(ace): document Files pane and add PNG snapshot coverage | [sase-b0.7](sase-b0.7.md) | 2026-07-30 02:07:42 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`7994afa`](https://github.com/sase-org/sase/commit/7994afadcfcc49a1fb51045f136b900c31bb5a76) | docs(ace): document Files pane and add PNG snapshot coverage | [sase-b0.7](sase-b0.7.md) | 2026-07-29 22:07:42 EDT |

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-z4.6.5.4.6](sase-z4.6.5.4.6.md) / sase-z4.6.5.4.6.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-z4.6.5.4.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-z4.6.5.4.land.md) · **Assignee:** `sase-z4.6.5.4.6.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-z4.6.5.4.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-z4.6.5.4.land.md) · **Assignee:** `sase-z4.6.5.4.6.2` · **Size:** medium
 **Created:** 2026-09-12 06:29:17 EDT · **Closed:** 2026-09-13 18:51:50 EDT
 **Plan:** [202609/weighted\_capacity\_lifecycle\_and\_release.md](https://github.com/sase-org/sase--plans/blob/main/202609/weighted_capacity_lifecycle_and_release.md)
 
@@ -31,15 +31,3 @@ Did not ratchet SASE's own floor (already 0.34.23) and did not hand-edit release
 ## Dependencies
 
 - **Blocks:** [sase-z4.6.5.4.6.3](sase-z4.6.5.4.6.3.md) ✓ · ⧖ 2026-09-12
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-z4.6.5.4.6.2](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-z4.6.5.4.6.2.md) | [sase-z4.6.5.4.6.2](sase-z4.6.5.4.6.2.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| sase-research-artifacts | [`sase-research-artifacts@1a7643f`](https://github.com/sase-org/sase-research-artifacts/commit/1a7643ff24179e0c5b4b85bd97b7df4ed3a41bea) | fix(compat): align plugin core window with SASE 0.34.x | [sase-z4.6.5.4.6.2](sase-z4.6.5.4.6.2.md) | 2026-09-13 18:53:39 EDT |

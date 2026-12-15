@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / sase-y5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.052](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.052.md) · **Assignee:** `sase-y5.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.052](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.052.md) · **Assignee:** `sase-y5.land`
 **Created:** 2026-09-07 16:09:18 EDT · **Closed:** 2026-09-09 09:07:24 EDT
 **Plan:** [202609/subscription\_capacity.md](https://github.com/sase-org/sase--plans/blob/main/202609/subscription_capacity.md)
 
@@ -140,7 +140,7 @@ flowchart TD
 | [bbugyi200.athena.sase-y5.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-y5.7/README.md) | [sase-y5.7](sase-y5.7.md) | 2 |
 | [bbugyi200.athena.sase-y5.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-y5.8/README.md) | [sase-y5.8](sase-y5.8.md) | 1 |
 | [bbugyi200.athena.sase-y5.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-y5.9/README.md) | [sase-y5.9](sase-y5.9.md) | 1 |
-| [bbugyi200.athena.sase-y5.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-y5.land.md) | [sase-y5](README.md) | 0 |
+| [bbugyi200.athena.sase-y5.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-y5.land.md) | [sase-y5](README.md) | 0 |
 
 ## Commits
 

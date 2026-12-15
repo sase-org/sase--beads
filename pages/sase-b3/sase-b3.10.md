@@ -2,10 +2,22 @@
 
 [Bead Pages](../README.md) / [sase-b3](README.md) / sase-b3.10
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b3.10.land`
-**Created:** 2026-07-30 10:56:59 UTC · **Closed:** 2026-07-30 12:26:11 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b3.10.land`
+**Created:** 2026-07-30 06:56:59 EDT · **Closed:** 2026-07-30 08:26:11 EDT
 **Plan:** [202607/editor\_artifact\_ref\_parity.md](https://github.com/sase-org/sase--plans/blob/main/202607/editor_artifact_ref_parity.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202607/editor_artifact_ref_parity.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202607/editor_artifact_ref_parity.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -21,11 +33,10 @@ Every artifact-reference payload the ACE prompt input can find, an editor can fi
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-b3.10.land--code](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-b3.10.land.md#member-code) | [sase-b3.10](sase-b3.10.md) | 1 |
-| [bbugyi200.athena.sase-b3.10.land--plan](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-b3.10.land.md#member-plan) | [sase-b3.10](sase-b3.10.md) | 0 |
+| [bbugyi200.athena.sase-b3.10.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-b3.10.land.md) | [sase-b3.10](sase-b3.10.md) | 1 |
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`02de1fd`](https://github.com/sase-org/sase/commit/02de1fd2aceb105419a188fa9cd1d46c53782d7c) | build(deps): require sase-core-rs 0.12.19 | [sase-b3.10](sase-b3.10.md) | 2026-07-30 12:30:20 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`02de1fd`](https://github.com/sase-org/sase/commit/02de1fd2aceb105419a188fa9cd1d46c53782d7c) | build(deps): require sase-core-rs 0.12.19 | [sase-b3.10](sase-b3.10.md) | 2026-07-30 08:30:20 EDT |

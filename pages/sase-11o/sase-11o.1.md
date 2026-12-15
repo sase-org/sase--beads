@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-11o](README.md) / sase-11o.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0lt](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0lt.md) · **Assignee:** `sase-11o.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0lt](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0lt.md) · **Assignee:** `sase-11o.1` · **Size:** medium
 **Created:** 2026-09-16 09:17:28 EDT · **Closed:** 2026-09-16 11:57:47 EDT
 **Plan:** [202609/agents\_sync\_manifest\_slim.md](https://github.com/sase-org/sase--plans/blob/main/202609/agents_sync_manifest_slim.md)
 
@@ -19,7 +19,7 @@ slim-manifest-fix: make per-hood manifest `files` optional on read and omitted o
 
 ## Dependencies
 
-- **Blocks:** [sase-11o.2](sase-11o.2.md) ◐ · ⧖ 2026-09-16
+- **Blocks:** [sase-11o.2](sase-11o.2.md) ✓ · ⧖ 2026-09-16
 
 ## Agents
 

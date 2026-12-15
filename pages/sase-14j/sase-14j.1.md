@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-14j](README.md) / sase-14j.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0oa](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0oa.md) · **Assignee:** `sase-14j.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0oa](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0oa.md) · **Assignee:** `sase-14j.1` · **Size:** medium
 **Created:** 2026-09-20 16:31:05 EDT · **Closed:** 2026-09-20 17:18:21 EDT
 **Plan:** [202609/agent\_bead\_touches.md](https://github.com/sase-org/sase--plans/blob/main/202609/agent_bead_touches.md)
 
@@ -36,3 +36,15 @@ core-index: add the actor/bead touch reduction over beads/events/streams, its ve
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@9a5c568`](https://github.com/sase-org/sase-core/commit/9a5c56809a66261d194de07c4a7f400a10706328) | feat(bead): reduce event streams into an actor-keyed touch index | [sase-14j.1](sase-14j.1.md) | 2026-09-20 17:19:43 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.24.cld][1] | research sase-core agent maintainability (non-split sase-core feature run evidence) | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.24.cld/README.md
+
+<!-- sase:referenced-by:end -->

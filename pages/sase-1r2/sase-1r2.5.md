@@ -27,12 +27,6 @@ core: turn sase-core's macOS CI green, wait for the daily core cut, and ratchet 
 
 - **Blocks:** [sase-1r2.7](sase-1r2.7.md) ✓ · ⧖ 2026-11-03
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1r2.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1r2.5.md) | [sase-1r2.5](sase-1r2.5.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

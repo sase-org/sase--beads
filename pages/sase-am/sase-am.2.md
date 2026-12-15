@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-am](README.md) / sase-am.2
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-am.2` · **Size:** medium
-**Created:** 2026-07-28 22:05:55 UTC · **Closed:** 2026-07-28 22:37:57 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-am.2` · **Size:** medium
+**Created:** 2026-07-28 18:05:55 EDT · **Closed:** 2026-07-28 18:37:57 EDT
 **Plan:** [202607/ci\_flakiness\_redesign.md](https://github.com/sase-org/sase--plans/blob/main/202607/ci_flakiness_redesign.md)
 
 ## Description
@@ -19,8 +19,8 @@ core-wheel-once: add a build-core root job that builds one abi3 sase_core_rs whe
 
 ## Dependencies
 
-- **Depends on:** [sase-am.1](sase-am.1.md) ✓
-- **Blocks:** [sase-am.3](sase-am.3.md) ✓
+- **Depends on:** [sase-am.1](sase-am.1.md) ✓ · ⧖ 2026-07-28
+- **Blocks:** [sase-am.3](sase-am.3.md) ✓ · ⧖ 2026-07-28
 
 ## Agents
 
@@ -30,6 +30,6 @@ core-wheel-once: add a build-core root job that builds one abi3 sase_core_rs whe
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`61c812a`](https://github.com/sase-org/sase/commit/61c812a7b7f1e04c44e50330f803868154500e3d) | ci: reuse one prebuilt core wheel across jobs | [sase-am.2](sase-am.2.md) | 2026-07-28 22:39:22 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`61c812a`](https://github.com/sase-org/sase/commit/61c812a7b7f1e04c44e50330f803868154500e3d) | ci: reuse one prebuilt core wheel across jobs | [sase-am.2](sase-am.2.md) | 2026-07-28 18:39:22 EDT |

@@ -26,7 +26,7 @@ core-ref-contract: extend the Rust content-layout, artifact-reference, catalog, 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-ho.1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-ho.1.md) | [sase-ho.1](sase-ho.1.md) | 1 |
+| [bbugyi200.athena.sase-ho.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-ho.1.md) | [sase-ho.1](sase-ho.1.md) | 1 |
 
 ## Commits
 

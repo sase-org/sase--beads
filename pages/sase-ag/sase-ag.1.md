@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-ag](README.md) / sase-ag.1
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ag.1` · **Size:** medium
-**Created:** 2026-07-28 13:49:04 UTC · **Closed:** 2026-07-28 14:29:46 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ag.1` · **Size:** medium
+**Created:** 2026-07-28 09:49:04 EDT · **Closed:** 2026-07-28 10:29:46 EDT
 **Plan:** [202607/plan\_header\_provenance.md](https://github.com/sase-org/sase--plans/blob/main/202607/plan_header_provenance.md)
 
 ## Description
@@ -17,8 +17,8 @@ block-contract: replace the single-bullet SDD artifact-link contract in sase-cor
 
 ## Dependencies
 
-- **Blocks:** [sase-ag.4](sase-ag.4.md) ✓
-- **Blocks:** [sase-ag.6](sase-ag.6.md) ✓
+- **Blocks:** [sase-ag.4](sase-ag.4.md) ✓ · ⧖ 2026-07-28
+- **Blocks:** [sase-ag.6](sase-ag.6.md) ✓ · ⧖ 2026-07-28
 
 ## Agents
 
@@ -28,7 +28,7 @@ block-contract: replace the single-bullet SDD artifact-link contract in sase-cor
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`sase-core@105b597`](https://github.com/sase-org/sase-core/commit/105b597ee16955977e25618123fab8374b3570d6) | feat(plan): add structured header block contract (sase-ag.1) | [sase-ag.1](sase-ag.1.md) | 2026-07-28 14:32:26 |
-| [`8b2baa8`](https://github.com/sase-org/sase/commit/8b2baa881e24ab30dadfe527da1bba514a99d817) | feat(sdd): add typed plan header block adapter (sase-ag.1) | [sase-ag.1](sase-ag.1.md) | 2026-07-28 14:33:32 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@105b597`](https://github.com/sase-org/sase-core/commit/105b597ee16955977e25618123fab8374b3570d6) | feat(plan): add structured header block contract (sase-ag.1) | [sase-ag.1](sase-ag.1.md) | 2026-07-28 10:32:26 EDT |
+| sase | [`8b2baa8`](https://github.com/sase-org/sase/commit/8b2baa881e24ab30dadfe527da1bba514a99d817) | feat(sdd): add typed plan header block adapter (sase-ag.1) | [sase-ag.1](sase-ag.1.md) | 2026-07-28 10:33:32 EDT |

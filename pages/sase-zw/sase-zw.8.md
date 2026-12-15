@@ -3,9 +3,23 @@
 [Bead Pages](../README.md) / [sase-zw](README.md) / sase-zw.8
 
 **Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-zw.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-zw.land.md) · **Assignee:** `sase-zw.8.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-zw.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-zw.land.md) · **Assignee:** `sase-zw.8.land`
 **Created:** 2026-09-13 18:40:37 EDT
 **Plan:** [202609/disk\_footprint\_remaining\_work.md](https://github.com/sase-org/sase--plans/blob/main/202609/disk_footprint_remaining_work.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/disk_footprint_remaining_work.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 6 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/disk_footprint_remaining_work.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -27,8 +41,32 @@ EVERY PROPOSED FOLLOW-UP: .2 #1 orphan logs -> used sase_new_task, independently
 
 No --epic-symbol entries for sase-zw.8. Prepared remaining-only child epic sase_plan_disk_retention_final_safety.md with parent_bead sase-zw.8, seven explicitly serial medium phases: scratch results/liveness, proc protection coverage, run protection/preview, borrower reuse, bounded inventory, filesystem pressure/results, combined acceptance. Ran validate --explain, edited schema/phase descriptions and exact audit ref, then revalidated successfully with zero warnings. Submission is the required planning handoff. Keep this epic and its linked plan in progress. No closure/post-close Symvision/ancestor plan status actions are child phases. Resumed landing must review new notes/descendants and drift, pass combined verification and readiness/symbol checks, close normally, then recheck directly parented plan sase-zw.
 
-## Agents
+[2026-09-19T04:12:41Z · sase-135.1] COORDINATION from sase-135.1: adding an additive sase disk inventory row owner=tool_run_retention for sase_home()/tools (horizon summary 180d / detail 60d / logs 14d after settlement) and a reap step that calls Rust ToolRun retention preview/apply then Python no-follow, root-confined deletion. No second reaper and no change to existing owner contracts. Please preserve this owner while finishing remaining disk-retention work.
 
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-zw.8.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-zw.8.land.md) | [sase-zw.8](sase-zw.8.md) | 0 |
+[2026-11-19T14:50:12Z · sase-1tz.1.1.5] Coordination: owner_first sizes only project roots and shared primary paths already returned by collect_workspace_inventory, plus the fixed SASE state, artifact-run, and managed-tmp roots. The new 90s overall / 60s per-root / four-worker du pass does not bound workspace discovery owned by sase-zw.8.7.8.4, and does not change managed-tmp traversal, liveness, or deletion-safety rules owned by sase-zw.8.7.8.1.
+
+[2026-11-19T14:50:41Z · sase-1tz.1.1.6] COORDINATION from sase-1tz.1.1.6 (pressure_recovery): disk_pressure now reaps before a fail-open inventory and upserts episode-scoped notices plus a missed-target escalation. It does not change managed-tmp liveness or deletion-safety rules; incomplete-inspection counts are reported in the escalation. Overlap with sase-zw.8.7.8.1 (scratch_bounds / liveness) remains that epic's scope.
+
+[2026-11-21T12:37:41Z · sase-1tz.4.1.land] Overlap from epic sase-1tz.4.1 (phases log_horizons sase-1tz.4.1.12 and clutter_reapers sase-1tz.4.1.13, recorded by its land agent): the new hourly housekeeping state_retention chop runs the existing tool_run_retention owner, unchanged, at most once per tool_runs.housekeeping_interval_seconds without disk pressure, and rmdirs emptied ~/.sase/tools/logs run dirs. There is no second tool-run policy, per this bead's note #3. It also runs two new run_disk_reap owners, proc_log_lock_sweep (orphan .<id>.log.lock older than 1 d, non-blocking flock) and registry_tmp_sweep (stale .agent_name_registry.json.*.tmp), and adds a procs/logs inventory row plus a report-only agent_index_backups row that never auto-deletes (index_backups=report). Managed-temp safety and inventory discovery remain with sase-zw.8.7.8. Commits: 18e4f35a54, 8f5ed08088.
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1tz.1.1.5][1] | Need the active disk-retention scope before recording this phase's overlap boundary | 1 |
+| read-by | [agent:sase-1tz.1.1.6][2] | Need current notes so pressure_recovery can record overlap with scratch/inventory bounds | 2 |
+| read-by | [agent:sase-1tz.1.1.land][3] | Confirm sase-1tz.1.1 coordination note landed on this bead | 1 |
+| read-by | [agent:sase-1tz.4.1.12][4] | Need overlap notes before log_horizons schedules the tool-run retention owner | 1 |
+| read-by | [agent:sase-1tz.4.1.5][5] | Check whether this existing task covers the clean-base artifact-directory audit failure | 1 |
+| read-by | [agent:sase-1tz.4.1.land][6] | Land sase-1tz.4.1: confirm log_horizons/clutter_reapers overlap notes | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1tz.1.1.5/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1tz.1.1.6/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1tz.1.1.land/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1tz.4.1.12/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1tz.4.1.5/README.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1tz.4.1.land/README.md
+
+<!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-16j](README.md) / sase-16j.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0ph](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0ph.md) · **Assignee:** `sase-16j.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0ph](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0ph.md) · **Assignee:** `sase-16j.2` · **Size:** medium
 **Created:** 2026-09-22 13:38:29 EDT · **Closed:** 2026-09-22 14:51:55 EDT
 **Plan:** [202609/agents\_enter\_act\_on\_agent.md](https://github.com/sase-org/sase--plans/blob/main/202609/agents_enter_act_on_agent.md)
 
@@ -44,7 +44,7 @@ chooser: add the self-contained single-keypress chooser modal: generic choice vi
 | read-by | [agent:sase-16j.2--1][1] | Final confirmation of close and notes | 3 |
 | read-by | [agent:sase-16j.land][2] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-16j.2.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-16j.2.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-16j.land/README.md
 
 <!-- sase:referenced-by:end -->

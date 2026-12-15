@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-p3](README.md) / sase-p3.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.05c](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.05c.md) · **Assignee:** `sase-p3.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.05c](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.05c.md) · **Assignee:** `sase-p3.3` · **Size:** medium
 **Created:** 2026-08-17 18:50:04 EDT · **Closed:** 2026-08-17 21:15:38 EDT
 **Plan:** [202608/task\_bead\_types.md](https://github.com/sase-org/sase--plans/blob/main/202608/task_bead_types.md)
 
@@ -29,7 +29,7 @@ use-prefix: require `<plugin>@<id>` on artifact-ref and file-hook `use:` values,
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-p3.3](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-p3.3.md) | [sase-p3.3](sase-p3.3.md) | 1 |
+| [bbugyi200.athena.sase-p3.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-p3.3.md) | [sase-p3.3](sase-p3.3.md) | 1 |
 
 ## Commits
 

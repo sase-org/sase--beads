@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202609/receipt_capable_wheel.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/sase-org/sase--plans/blob/main/202609/receipt_capable_wheel.md
 
 <!-- sase:links:end -->
@@ -38,3 +40,15 @@ Unblock the sase-core release that contains the receipt report binding, publish 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase--plans | [`sase--plans@ac25e18`](https://github.com/sase-org/sase--plans/commit/ac25e1820c4bc41056e02969ba5caba3761b2745) | chore(plans): mark receipt\_capable\_wheel and e4\_landing\_remainder done | [sase-1ah.8.4](sase-1ah.8.4.md) | 2026-09-27 07:57:39 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1ah.8.4.land][1] | Need the epic scope, children, and linked plan file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ah.8.4.land/README.md
+
+<!-- sase:referenced-by:end -->

@@ -47,7 +47,9 @@ ops_polish: a `sase doctor` check for running agents lacking the hijack capabili
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1t2.12][1] | Need the phase scope, design file, notes, and DECISIONS | 4 |
+| read-by | [agent:sase-1t2.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1t2.12/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1t2.land/README.md
 
 <!-- sase:referenced-by:end -->

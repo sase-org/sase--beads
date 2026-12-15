@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-35](README.md) / sase-35.3
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-35.3`
-**Created:** 2026-05-12 16:20:30 UTC · **Closed:** 2026-05-12 16:52:28 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-35.3`
+**Created:** 2026-05-12 12:20:30 EDT · **Closed:** 2026-05-12 12:52:28 EDT
 **Plan:** [202605/phase7\_notification\_perf.md](https://github.com/sase-org/sase--plans/blob/main/202605/phase7_notification_perf.md)
 
 ## Description
@@ -108,15 +108,15 @@ and confirm the headroom over the 2.717 s ceiling holds across runs.
 
 ## Notes
 
-COMMIT: 063c5352
+[2026-05-12T16:20:30Z · bryanbugyi34@gmail.com] COMMIT: 063c5352
 
 ## Dependencies
 
-- **Depends on:** [sase-35.2](sase-35.2.md) ✓
-- **Blocks:** [sase-35.4](sase-35.4.md) ✓
+- **Depends on:** [sase-35.2](sase-35.2.md) ✓ · ⧖ 2026-05-12
+- **Blocks:** [sase-35.4](sase-35.4.md) ✓ · ⧖ 2026-05-12
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`fb59c1f`](https://github.com/sase-org/sase/commit/fb59c1f48fa99ee40050650df27e38849dae6493) | perf(notifications): route facade write paths through counts-only Rust bindings (sase-35.3) | [sase-35.3](sase-35.3.md) | 2026-05-12 16:51:15 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`fb59c1f`](https://github.com/sase-org/sase/commit/fb59c1f48fa99ee40050650df27e38849dae6493) | perf(notifications): route facade write paths through counts-only Rust bindings (sase-35.3) | [sase-35.3](sase-35.3.md) | 2026-05-12 12:51:15 EDT |

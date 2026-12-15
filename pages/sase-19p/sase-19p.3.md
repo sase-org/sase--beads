@@ -40,7 +40,9 @@ render: paint agent-closed rows with a green check, a capped CLOSED pill, resolu
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-19p.3--1][1] | Need phase scope and design file | 1 |
+| read-by | [agent:sase-19p.4.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-19p.3.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-19p.4.land/README.md
 
 <!-- sase:referenced-by:end -->

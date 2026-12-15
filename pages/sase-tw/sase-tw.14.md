@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-tw](README.md) / sase-tw.14
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-tj.land.w3](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-tj.land.w3.md) · **Assignee:** `sase-tw.14` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-tj.land.w3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-tj.land.w3.md) · **Assignee:** `sase-tw.14` · **Size:** medium
 **Created:** 2026-08-25 15:34:45 EDT · **Closed:** 2026-08-25 21:06:35 EDT
 **Plan:** [202608/artifact\_link\_durability\_and\_derivation.md](https://github.com/sase-org/sase--plans/blob/main/202608/artifact_link_durability_and_derivation.md)
 
@@ -29,11 +29,10 @@ suggest-and-close: add `sase artifact link suggest` over hard evidence only, rem
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-tw.14](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-tw.14/README.md) | [sase-tw.14](sase-tw.14.md) | 2 |
+| [bbugyi200.athena.sase-tw.14](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-tw.14/README.md) | [sase-tw.14](sase-tw.14.md) | 1 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`7f6f936`](https://github.com/sase-org/sase/commit/7f6f936deca3cdb0345292effc2ee3af4b170277) | feat(artifact): add hard-evidence link suggestions | [sase-tw.14](sase-tw.14.md) | 2026-08-25 21:07:52 EDT |
-| sase-research-artifacts | [`sase-research-artifacts@15a4b09`](https://github.com/sase-org/sase-research-artifacts/commit/15a4b095489f241459a5700d446cc0b5f996a4fe) | feat(xprompt): mention artifact-read derivation in research swarm | [sase-tw.14](sase-tw.14.md) | 2026-08-25 21:09:54 EDT |

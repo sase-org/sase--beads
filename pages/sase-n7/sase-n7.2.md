@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-n7](README.md) / sase-n7.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.03q](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.03q.md) · **Assignee:** `sase-n7.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.03q](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.03q.md) · **Assignee:** `sase-n7.2` · **Size:** medium
 **Created:** 2026-08-16 11:16:45 EDT · **Closed:** 2026-08-16 11:59:05 EDT
 **Plan:** [202608/tui\_startup\_monitor\_reconcile.md](https://github.com/sase-org/sase--plans/blob/main/202608/tui_startup_monitor_reconcile.md)
 

@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | related | [bead:sase-1r7][1] | Phase whose PROPOSED FOLLOW-UP notes #1-#4 name these four sites |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1r7/README.md
 
@@ -61,7 +61,9 @@ docs-and-followups: document the retry budgets, kill switch, and fast-fail cases
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1r5.1.5][1] | Need full JSON including notes | 5 |
+| read-by | [agent:sase-1r5.1.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1r5.1.5/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1r5.1.land/README.md
 
 <!-- sase:referenced-by:end -->

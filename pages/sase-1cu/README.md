@@ -7,6 +7,20 @@
 **Created:** 2026-09-29 18:58:45 EDT · **Closed:** 2026-09-29 22:21:25 EDT
 **Plan:** [202609/save\_location\_picker.md](https://github.com/sase-org/sase--plans/blob/main/202609/save_location_picker.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/save_location_picker.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/save_location_picker.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Opening a mini-xprompt (Ctrl+G Ctrl+X, Ctrl+G x, gx) or snippet (Ctrl+G Ctrl+T, Ctrl+G t, gt) target pane first shows a fast location picker. One keypress chooses the file or directory that will store it, and Enter accepts a default whose reason is shown. The name step then shows the chosen location and can go back to change it. Keys typed while the picker is still loading are kept and applied, never dropped or sent to the prompt pane.

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1ko](README.md) / sase-1ko.7
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase · **↺ Reopened:** ↺1
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.13.linker.w0](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.research.13.linker.w0.md) · **Assignee:** `sase-1ko.7` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.13.linker.w0` · **Assignee:** `sase-1ko.7` · **Size:** medium
 **Created:** 2026-10-13 18:10:36 EDT · **Closed:** 2026-10-14 07:40:48 EDT
 **Plan:** [202610/e3\_explicit\_delivery\_cutover.md](https://github.com/sase-org/sase--plans/blob/main/202610/e3_explicit_delivery_cutover.md)
 
@@ -113,8 +113,8 @@ FLAG OFF (artifacts e3-claude-t6x27i0s, session a00d8f50-9b34-4756-82ef-25514951
 | read-by | [agent:sase-1ko.7][2] | Need the phase scope and design file | 1 |
 | read-by | [agent:sase-1ko.9--1][3] | Determine whether the stale epic whitelist still protects an unused public symbol | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1kl.4.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1ko.7.md
-[3]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1ko.9.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1kl.4.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ko.7/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ko.9.md
 
 <!-- sase:referenced-by:end -->

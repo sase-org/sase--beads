@@ -17,7 +17,7 @@
 | related | [bead:sase-1qp][2] | Discovered and routed during epic sase-1om; list-holder-parity (sase-1om.5) already sources holders from Rust accounting |
 | related | [bead:sase-1qr][3] | Proposed by sase-1om.1; roster-fixes kept monitor PID-reuse exclusion through supervisor_identity only |
 
-_Plus 6 automatic references — see [Referenced By](#referenced-by)._
+_Plus 8 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202610/machine_capacity_transparency.md
 [2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1qp/README.md
@@ -152,16 +152,20 @@ flowchart TD
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1om.3][1] | Need parent epic context and remaining phases | 1 |
 | read-by | [agent:sase-1om.4][2] | epic decisions and plan scope | 1 |
-| read-by | [agent:sase-1ou.1][3] | classify exceedance owner bead status | 1 |
-| read-by | [agent:sase-1ou.6.land--3][4] | Check whether the archive-help golden regression belongs to an active capacity-header epic | 1 |
-| read-by | [agent:sase-1p1.2][5] | Check whether the completion snapshot drift is already tracked by this open epic | 1 |
-| read-by | [agent:sase-1pt.9.1][6] | Check whether the clean-base completion snapshot and value-slot failures already have an active owner | 1 |
+| read-by | [agent:sase-1om.land--1][3] | Need the close note for the landing summary | 2 |
+| read-by | [agent:sase-1ou.1][4] | classify exceedance owner bead status | 1 |
+| read-by | [agent:sase-1ou.6.land--3][5] | Check whether the archive-help golden regression belongs to an active capacity-header epic | 1 |
+| read-by | [agent:sase-1p1.2][6] | Check whether the completion snapshot drift is already tracked by this open epic | 1 |
+| read-by | [agent:sase-1pt.9.1][7] | Check whether the clean-base completion snapshot and value-slot failures already have an active owner | 1 |
+| read-by | [agent:sase-1tz.4.1.2][8] | Check whether the existing CLI completion drift follow-up already tracks this check failure | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1om.3/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1om.4/README.md
-[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ou.1/README.md
-[4]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ou.6.land.md
-[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1p1.2/README.md
-[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1pt.9.1/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1om.land.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ou.1/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ou.6.land.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1p1.2/README.md
+[7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1pt.9.1/README.md
+[8]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1tz.4.1.2/README.md
 
 <!-- sase:referenced-by:end -->

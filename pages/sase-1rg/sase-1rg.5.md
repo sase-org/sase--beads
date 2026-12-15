@@ -38,8 +38,12 @@ stale-claims: re-settle already-leaked epic-launch monitor claims with the corre
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1rg.5][1] | Need phase scope, notes, design | 2 |
+| read-by | [agent:research.5e.cld][1] | Check whether audit findings (disk attribution, leaked-claim plus-ones) were already addressed | 1 |
+| read-by | [agent:sase-1rg.5][2] | Need phase scope, notes, design | 2 |
+| read-by | [agent:sase-1rg.land][3] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rg.5/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.5e.cld/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rg.5/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rg.land/README.md
 
 <!-- sase:referenced-by:end -->

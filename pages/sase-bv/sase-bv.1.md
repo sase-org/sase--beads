@@ -4,7 +4,7 @@
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-bv.1` · **Size:** medium
-**Created:** 2026-07-31 13:12:31 UTC · **Closed:** 2026-07-31 13:42:09 UTC
+**Created:** 2026-07-31 09:12:31 EDT · **Closed:** 2026-07-31 09:42:09 EDT
 **Plan:** [202607/bead\_created\_by\_attribution.md](https://github.com/sase-org/sase--plans/blob/main/202607/bead_created_by_attribution.md)
 
 ## Description
@@ -21,7 +21,7 @@ core: add an optional `created_by` to the Rust bead-create request with an expli
 
 ## Dependencies
 
-- **Blocks:** [sase-bv.2](sase-bv.2.md) ✓
+- **Blocks:** [sase-bv.2](sase-bv.2.md) ✓ · ⧖ 2026-07-31
 
 ## Agents
 
@@ -31,6 +31,6 @@ core: add an optional `created_by` to the Rust bead-create request with an expli
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase-core | [`sase-core@69429ae`](https://github.com/sase-org/sase-core/commit/69429ae600695e96f7c47e16bfe620bb46db8545) | feat: preserve bead proposal attribution | [sase-bv.1](sase-bv.1.md) | 2026-07-31 13:43:36 |
+| sase-core | [`sase-core@69429ae`](https://github.com/sase-org/sase-core/commit/69429ae600695e96f7c47e16bfe620bb46db8545) | feat: preserve bead proposal attribution | [sase-bv.1](sase-bv.1.md) | 2026-07-31 09:43:36 EDT |

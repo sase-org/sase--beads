@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-n8](README.md) / sase-n8.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.03t](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.03t.md) · **Assignee:** `sase-n8.1` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.03t](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.03t.md) · **Assignee:** `sase-n8.1` · **Size:** large
 **Created:** 2026-08-16 11:30:45 EDT · **Closed:** 2026-08-16 13:12:56 EDT
 **Plan:** [202608/launch\_control\_alias\_history.md](https://github.com/sase-org/sase--plans/blob/main/202608/launch_control_alias_history.md)
 
@@ -29,7 +29,7 @@ provenance: make alias resolution return the ordered trail of alias hops it trav
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-n8.1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-n8.1.md) | [sase-n8.1](sase-n8.1.md) | 1 |
+| [bbugyi200.athena.sase-n8.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-n8.1.md) | [sase-n8.1](sase-n8.1.md) | 1 |
 
 ## Commits
 

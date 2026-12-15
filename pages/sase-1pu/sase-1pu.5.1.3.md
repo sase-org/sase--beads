@@ -40,10 +40,12 @@ bounded-repair: implement the bounded state-reconciliation service and sase agen
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1pu.5.1.3--1][1] | check closure state after host land | 22 |
-| read-by | [agent:sase-1pu.5.1.4--1][2] | compare close-vs-land sequencing for .4 | 1 |
+| read-by | [agent:research.30.cld][1] | research: phase timing in nested epic of backlog epic 3 | 1 |
+| read-by | [agent:sase-1pu.5.1.3--1][2] | check closure state after host land | 22 |
+| read-by | [agent:sase-1pu.5.1.4--1][3] | compare close-vs-land sequencing for .4 | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1pu.5.1.3.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1pu.5.1.4.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.30.cld/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1pu.5.1.3.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1pu.5.1.4.md
 
 <!-- sase:referenced-by:end -->

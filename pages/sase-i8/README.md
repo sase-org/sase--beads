@@ -2,10 +2,22 @@
 
 [Bead Pages](../README.md) / sase-i8
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.wl](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.wl/README.md) · **Assignee:** `sase-i8.land`
-**Created:** 2026-08-09 09:42:59 EDT
+**Created:** 2026-08-09 09:42:59 EDT · **Closed:** 2026-08-11 06:15:11 EDT
 **Plan:** [202608/merge\_commit\_support.md](https://github.com/sase-org/sase--plans/blob/main/202608/merge_commit_support.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/merge_commit_support.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/merge_commit_support.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -27,6 +39,8 @@ Merge commits are first-class in every SASE commit-log surface: hidden by defaul
 
 [2026-08-10T14:43:58Z · sase-i8.10.land] DISCOVERED ISSUE: Proposed by child phase sase-i8.10.4 during land triage. src/sase/updates/incoming_commits.py::_fetch_git_incoming_commits counts a revision range with plain 'git rev-list --count' and lists it with plain 'git log', so incoming-update totals and rows include merge commits and expose no MergeVisibility choice. This is a second commit-listing surface that can disagree with the epic's default merge-hidden timeline. It is causally tied to active epic sase-i8; routed here via /sase_new_task, not filed as a standalone task.
 
+[2026-08-11T10:15:11Z · xr] OWNER-DIRECTED CLOSE (audit of open epics with no open child phases, 2026-08-11). sase-i8.10.land recorded full landing verification on integrated master 1417de7db: the partition law holds against real history (hide=11999/0 merges, only=101/101, show=12100/101), six sampled only-mode commits each had two parents, 138 focused dispatch/provider/contract tests passed, just check and strict plan validation passed, and it marked its linked plan done. The recurring test_remote_log_ops_fetch_partition_and_union_log flake reported here four times was fixed by mechanism in sase-i8.10.2 (per-test origin repositories). UNRESOLVED RESIDUE, both routed onto this bead by sase-i8.10.land instead of standalone tasks, and both reproduced today: (1) _git_query_ops.py vcs_repo_stats still runs 'git rev-list --count HEAD' and 'git shortlog -sne HEAD' with no --no-merges or MergeVisibility policy (lines 307/313), so repo stats disagree with the default merge-hidden log; (2) updates/incoming_commits.py still counts and lists a revision range with plain rev-list/log and exposes no MergeVisibility choice. Both are being filed as standalone task beads so they survive this close.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -39,13 +53,13 @@ Merge commits are first-class in every SASE commit-log surface: hidden by defaul
 | [sase-i8.6](sase-i8.6.md) | sase vcs log --merges and documentation | ✓ closed | small | 2026-08-09 | 1 | 1 |
 | [sase-i8.7](sase-i8.7.md) | ACE Commits pane merge affordances | ✓ closed | medium | 2026-08-09 | 1 | 1 |
 | [sase-i8.8](sase-i8.8.md) | Raise the sase-core-rs dependency window | ✓ closed | small | 2026-08-09 | 1 | 1 |
-| [sase-i8.9](sase-i8.9.md) | End-to-end acceptance against real merge history | ✓ closed | small | 2026-08-09 | 1 | 0 |
+| [sase-i8.9](sase-i8.9.md) | End-to-end acceptance against real merge history | ✓ closed | small | 2026-08-09 | 0 | 0 |
 
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["sase-i8: Merge-commit support for the VCS commit log [in_progress]"]
+    n0["sase-i8: Merge-commit support for the VCS commit log [closed]"]
     n1["sase-i8.1: Rust core — parent ids, tolerant parser, merge summary [closed]"]
     n2["sase-i8.10: Make merge visibility work through the real provider dispatch path [closed]"]
     n3["sase-i8.10.1: Stop pluggy from silently dropping optional VCS hook arguments [closed]"]
@@ -95,8 +109,6 @@ flowchart TD
 | [bbugyi200.athena.sase-i8.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-i8.1/README.md) | [sase-i8.1](sase-i8.1.md) | 1 |
 | [bbugyi200.athena.sase-i8.10.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-i8.10.1/README.md) | [sase-i8.10.1](sase-i8.10.1.md) | 1 |
 | [bbugyi200.athena.sase-i8.10.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-i8.10.2/README.md) | [sase-i8.10.2](sase-i8.10.2.md) | 1 |
-| [bbugyi200.athena.sase-i8.10.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-i8.10.3/README.md) | [sase-i8.10.3](sase-i8.10.3.md) | 0 |
-| [bbugyi200.athena.sase-i8.10.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-i8.10.4/README.md) | [sase-i8.10.4](sase-i8.10.4.md) | 0 |
 | [bbugyi200.athena.sase-i8.10.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-i8.10.land/README.md) | [sase-i8.10](sase-i8.10.md) | 1 |
 | [bbugyi200.athena.sase-i8.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-i8.2/README.md) | [sase-i8.2](sase-i8.2.md) | 1 |
 | [bbugyi200.athena.sase-i8.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-i8.3/README.md) | [sase-i8.3](sase-i8.3.md) | 1 |
@@ -105,8 +117,6 @@ flowchart TD
 | [bbugyi200.athena.sase-i8.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-i8.6/README.md) | [sase-i8.6](sase-i8.6.md) | 1 |
 | [bbugyi200.athena.sase-i8.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-i8.7/README.md) | [sase-i8.7](sase-i8.7.md) | 1 |
 | [bbugyi200.athena.sase-i8.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-i8.8/README.md) | [sase-i8.8](sase-i8.8.md) | 1 |
-| [bbugyi200.athena.sase-i8.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-i8.9/README.md) | [sase-i8.9](sase-i8.9.md) | 0 |
-| [bbugyi200.athena.sase-i8.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-i8.land/README.md) | [sase-i8](README.md) | 0 |
 
 ## Commits
 

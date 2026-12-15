@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-17o](README.md) / sase-17o.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0qk](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0qk.md) · **Assignee:** `sase-17o.1` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0qk](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0qk.md) · **Assignee:** `sase-17o.1` · **Size:** small
 **Created:** 2026-09-24 08:23:08 EDT · **Closed:** 2026-09-24 08:32:35 EDT
 **Plan:** [202609/agent\_wait\_bead\_links.md](https://github.com/sase-org/sase--plans/blob/main/202609/agent_wait_bead_links.md)
 
@@ -38,7 +38,9 @@ core-relation: in the linked sase-core repo, add the projection-only `awaits` / 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-17o.1][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-17o.2][2] | check core relation done | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-17o.1/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-17o.2/README.md
 
 <!-- sase:referenced-by:end -->

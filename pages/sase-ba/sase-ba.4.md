@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-ba](README.md) / sase-ba.4
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ba.4` · **Size:** medium
-**Created:** 2026-07-30 14:40:49 UTC · **Closed:** 2026-07-30 17:43:41 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ba.4` · **Size:** medium
+**Created:** 2026-07-30 10:40:49 EDT · **Closed:** 2026-07-30 13:43:41 EDT
 **Plan:** [202607/artifact\_store\_lifecycle.md](https://github.com/sase-org/sase--plans/blob/main/202607/artifact_store_lifecycle.md)
 
 ## Description
@@ -19,8 +19,8 @@ py-reclaim: add `sase artifact reclaim`, which converts stored automatic rows wh
 
 ## Dependencies
 
-- **Depends on:** [sase-ba.3](sase-ba.3.md) ✓
-- **Blocks:** [sase-ba.6](sase-ba.6.md) ◐
+- **Depends on:** [sase-ba.3](sase-ba.3.md) ✓ · ⧖ 2026-07-30
+- **Blocks:** [sase-ba.6](sase-ba.6.md) ✓ · ⧖ 2026-07-30
 
 ## Agents
 
@@ -30,6 +30,6 @@ py-reclaim: add `sase artifact reclaim`, which converts stored automatic rows wh
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`ac2d5b2`](https://github.com/sase-org/sase/commit/ac2d5b22cf2d4cc0c0c25f5accb039d9118cee79) | feat(artifact): reclaim stored bytes from durable VCS | [sase-ba.4](sase-ba.4.md) | 2026-07-30 17:46:01 |
+| sase | [`ac2d5b2`](https://github.com/sase-org/sase/commit/ac2d5b22cf2d4cc0c0c25f5accb039d9118cee79) | feat(artifact): reclaim stored bytes from durable VCS | [sase-ba.4](sase-ba.4.md) | 2026-07-30 13:46:01 EDT |

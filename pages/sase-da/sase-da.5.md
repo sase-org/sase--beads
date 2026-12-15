@@ -4,7 +4,7 @@
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.r5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.r5/README.md) · **Assignee:** `sase-da.5` · **Size:** small
-**Created:** 2026-08-01 13:04:32 UTC · **Closed:** 2026-08-01 14:38:35 UTC
+**Created:** 2026-08-01 09:04:32 EDT · **Closed:** 2026-08-01 10:38:35 EDT
 **Plan:** [202608/bead\_store\_lock\_contention.md](https://github.com/sase-org/sase--plans/blob/main/202608/bead_store_lock_contention.md)
 
 ## Description
@@ -19,9 +19,9 @@ contention_tests: add regression tests that drive concurrent bead mutations and 
 
 ## Dependencies
 
-- **Depends on:** [sase-da.1](sase-da.1.md) ✓
-- **Depends on:** [sase-da.3](sase-da.3.md) ✓
-- **Depends on:** [sase-da.4](sase-da.4.md) ✓
+- **Depends on:** [sase-da.1](sase-da.1.md) ✓ · ⧖ 2026-08-01
+- **Depends on:** [sase-da.3](sase-da.3.md) ✓ · ⧖ 2026-08-01
+- **Depends on:** [sase-da.4](sase-da.4.md) ✓ · ⧖ 2026-08-01
 
 ## Agents
 
@@ -31,6 +31,6 @@ contention_tests: add regression tests that drive concurrent bead mutations and 
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`11e7396`](https://github.com/sase-org/sase/commit/11e7396d42a45cd7b040cab1891cded814083c0c) | test: cover contended bead work launches | [sase-da.5](sase-da.5.md) | 2026-08-01 14:40:36 |
+| sase | [`11e7396`](https://github.com/sase-org/sase/commit/11e7396d42a45cd7b040cab1891cded814083c0c) | test: cover contended bead work launches | [sase-da.5](sase-da.5.md) | 2026-08-01 10:40:36 EDT |

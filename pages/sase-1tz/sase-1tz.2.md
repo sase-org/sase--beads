@@ -42,12 +42,6 @@ noise: give agent_publication per-(project, signature) backoff with standing ale
 - **Depends on:** [sase-1tz.1](sase-1tz.1.md) ✓ · ⧖ 2026-11-19
 - **Blocks:** [sase-1tz.3](sase-1tz.3.md) ✓ · ⧖ 2026-11-19
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1tz.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1tz.2.md) | [sase-1tz.2](sase-1tz.2.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -56,8 +50,10 @@ noise: give agent_publication per-(project, signature) backoff with standing ale
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1tz.2.1.11][1] | Need sibling phases' measurement-note format before recording ui_io_offload before-numbers on sase-1tz.2 | 1 |
 | read-by | [agent:sase-1tz.2.1.land][2] | Need the parent phase notes | 2 |
+| read-by | [agent:sase-1tz.land][3] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1tz.2.1.11/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1tz.2.1.land.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1tz.land/README.md
 
 <!-- sase:referenced-by:end -->

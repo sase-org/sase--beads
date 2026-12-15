@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-l1](README.md) / sase-l1.6
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.zo](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.zo.md) · **Assignee:** `sase-l1.6` · **Size:** xsmall
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.zo](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.zo.md) · **Assignee:** `sase-l1.6` · **Size:** xsmall
 **Created:** 2026-08-13 13:38:53 EDT · **Closed:** 2026-08-13 16:01:24 EDT
 **Plan:** [202608/monitor\_supervisor\_survival.md](https://github.com/sase-org/sase--plans/blob/main/202608/monitor_supervisor_survival.md)
 
@@ -26,9 +26,3 @@ exercises: drive a real agent-started monitor on every supported runtime and rep
 - **Depends on:** [sase-l1.3](sase-l1.3.md) ✓ · ⧖ 2026-08-13
 - **Depends on:** [sase-l1.4](sase-l1.4.md) ✓ · ⧖ 2026-08-13
 - **Depends on:** [sase-l1.5](sase-l1.5.md) ✓ · ⧖ 2026-08-13
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-l1.6](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-l1.6.md) | [sase-l1.6](sase-l1.6.md) | 0 |

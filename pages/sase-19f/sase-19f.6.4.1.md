@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-19f.6.4](sase-19f.6.4.md) / sase-19f.6.4.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.sase-19f.6.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-19f.6.land.md) · **Assignee:** `sase-19f.6.4.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.sase-19f.6.land` · **Assignee:** `sase-19f.6.4.1` · **Size:** medium
 **Created:** 2026-09-26 08:08:38 EDT · **Closed:** 2026-09-26 08:46:59 EDT
 **Plan:** [202609/queue\_multiplier\_loaded\_display.md](https://github.com/sase-org/sase--plans/blob/main/202609/queue_multiplier_loaded_display.md)
 
@@ -30,3 +30,17 @@ loaded-display: Treat a valid multiplier with no integer as authored capacity on
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`d365706`](https://github.com/sase-org/sase/commit/d36570629759384df88a0c3ef4c818cdfd7b8d88) | feat(ace-tui): render loaded queue multipliers as authored capacity (sase-19f.6.4.1) | [sase-19f.6.4.1](sase-19f.6.4.1.md) | 2026-09-26 08:49:06 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-19f.6.4.1--1][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:sase-19f.6.4.land][2] | Need the child scope and notes | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-19f.6.4.1.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-19f.6.4.land/README.md
+
+<!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-p2](README.md) / sase-p2.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.059](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.059.md) · **Assignee:** `sase-p2.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.059](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.059.md) · **Assignee:** `sase-p2.2` · **Size:** medium
 **Created:** 2026-08-17 18:09:16 EDT · **Closed:** 2026-08-17 20:45:45 EDT
 **Plan:** [202608/prompt\_repo\_mentions.md](https://github.com/sase-org/sase--plans/blob/main/202608/prompt_repo_mentions.md)
 
@@ -30,7 +30,7 @@ highlight: warm the catalog off the render path from the ACE app and overlay rep
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-p2.2](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-p2.2.md) | [sase-p2.2](sase-p2.2.md) | 1 |
+| [bbugyi200.athena.sase-p2.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-p2.2.md) | [sase-p2.2](sase-p2.2.md) | 1 |
 
 ## Commits
 

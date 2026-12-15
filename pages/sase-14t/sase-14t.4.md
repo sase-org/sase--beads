@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-14t](README.md) / sase-14t.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0oi](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0oi.md) · **Assignee:** `sase-14t.4` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0oi](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0oi.md) · **Assignee:** `sase-14t.4` · **Size:** small
 **Created:** 2026-09-20 20:51:35 EDT · **Closed:** 2026-09-20 22:51:26 EDT
 **Plan:** [202609/research\_swarm\_providers.md](https://github.com/sase-org/sase--plans/blob/main/202609/research_swarm_providers.md)
 

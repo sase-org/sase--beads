@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-av](README.md) / sase-av.4
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-av.4` · **Size:** medium
-**Created:** 2026-07-29 16:48:01 UTC · **Closed:** 2026-07-29 18:23:37 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-av.4` · **Size:** medium
+**Created:** 2026-07-29 12:48:01 EDT · **Closed:** 2026-07-29 14:23:37 EDT
 **Plan:** [202607/artifact\_refs\_and\_prompt\_bar.md](https://github.com/sase-org/sase--plans/blob/main/202607/artifact_refs_and_prompt_bar.md)
 
 ## Description
@@ -19,7 +19,7 @@ prompt-grammar: recognize `@<kind>:<payload>` references in launched prompts thr
 
 ## Dependencies
 
-- **Depends on:** [sase-av.2](sase-av.2.md) ✓
+- **Depends on:** [sase-av.2](sase-av.2.md) ✓ · ⧖ 2026-07-29
 
 ## Agents
 
@@ -29,6 +29,6 @@ prompt-grammar: recognize `@<kind>:<payload>` references in launched prompts thr
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`46b40c5`](https://github.com/sase-org/sase/commit/46b40c5f6610b2ccd97d0e315b853a6563b2ab1a) | feat(artifacts): expand references during prompt launch | [sase-av.4](sase-av.4.md) | 2026-07-29 18:25:21 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`46b40c5`](https://github.com/sase-org/sase/commit/46b40c5f6610b2ccd97d0e315b853a6563b2ab1a) | feat(artifacts): expand references during prompt launch | [sase-av.4](sase-av.4.md) | 2026-07-29 14:25:21 EDT |

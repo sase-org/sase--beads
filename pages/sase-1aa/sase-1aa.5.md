@@ -3,9 +3,23 @@
 [Bead Pages](../README.md) / [sase-1aa](README.md) / sase-1aa.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.sase-1aa.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1aa.land.md) · **Assignee:** `sase-1aa.5.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.sase-1aa.land` · **Assignee:** `sase-1aa.5.land`
 **Created:** 2026-09-26 08:43:36 EDT · **Closed:** 2026-09-26 11:13:21 EDT
 **Plan:** [202609/finish\_model\_catalog\_landing.md](https://github.com/sase-org/sase--plans/blob/main/202609/finish_model_catalog_landing.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/finish_model_catalog_landing.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/finish_model_catalog_landing.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -38,3 +52,17 @@ Follow-ups:
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase--plans | [`sase--plans@91e2ac2`](https://github.com/sase-org/sase--plans/commit/91e2ac28b9a64d9d789dea93c29b35d5a05cda93) | docs(plans): mark model catalog landing plans done | [sase-1aa.5](sase-1aa.5.md) | 2026-09-26 11:20:05 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1aa.5.3--1][1] | check parent epic scope for leftover symvision ownership | 1 |
+| read-by | [agent:sase-1aa.5.land][2] | Need the epic scope, children, and linked plan file | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1aa.5.3.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1aa.5.land/README.md
+
+<!-- sase:referenced-by:end -->

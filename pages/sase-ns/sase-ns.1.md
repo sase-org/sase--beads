@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-ns](README.md) / sase-ns.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.04c](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.04c.md) · **Assignee:** `sase-ns.1` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.04c](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.04c.md) · **Assignee:** `sase-ns.1` · **Size:** large
 **Created:** 2026-08-16 17:11:41 EDT · **Closed:** 2026-08-16 18:00:51 EDT
 **Plan:** [202608/top\_task\_bead\_sweep.md](https://github.com/sase-org/sase--plans/blob/main/202608/top_task_bead_sweep.md)
 
@@ -25,7 +25,7 @@
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-ns.1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-ns.1.md) | [sase-ns.1](sase-ns.1.md) | 1 |
+| [bbugyi200.athena.sase-ns.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-ns.1.md) | [sase-ns.1](sase-ns.1.md) | 1 |
 
 ## Commits
 

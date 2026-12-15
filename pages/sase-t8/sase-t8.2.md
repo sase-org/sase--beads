@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-t8](README.md) / sase-t8.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0cz.f1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0cz.f1.md) · **Assignee:** `sase-t8.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0cz.f1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0cz.f1.md) · **Assignee:** `sase-t8.2` · **Size:** medium
 **Created:** 2026-08-24 18:28:19 EDT · **Closed:** 2026-08-24 20:17:15 EDT
 **Plan:** [202608/fork\_every\_shell.md](https://github.com/sase-org/sase--plans/blob/main/202608/fork_every_shell.md)
 
@@ -53,3 +53,15 @@ tests/test_axe_run_agent_failed_fork_admission.py rather than dropping the cover
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`2a3e1d2`](https://github.com/sase-org/sase/commit/2a3e1d2c658bd6357bd71c8c8b91d4a56c4c65c2) | feat(agent): make implicit fork waits shell-aware | [sase-t8.2](sase-t8.2.md) | 2026-08-24 20:25:54 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.5j.cld][1] | Research why #fork:16h wait released at turn end; need fork-wait identity design | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.5j.cld/README.md
+
+<!-- sase:referenced-by:end -->

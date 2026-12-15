@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-am](README.md) / sase-am.4
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-am.4` · **Size:** small
-**Created:** 2026-07-28 22:06:02 UTC · **Closed:** 2026-07-28 23:23:09 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-am.4` · **Size:** small
+**Created:** 2026-07-28 18:06:02 EDT · **Closed:** 2026-07-28 19:23:09 EDT
 **Plan:** [202607/ci\_flakiness\_redesign.md](https://github.com/sase-org/sase--plans/blob/main/202607/ci_flakiness_redesign.md)
 
 ## Description
@@ -17,7 +17,7 @@ config-driven-sidecars: replace the hand-written sidecar checkouts and sdd-store
 
 ## Dependencies
 
-- **Depends on:** [sase-am.3](sase-am.3.md) ✓
+- **Depends on:** [sase-am.3](sase-am.3.md) ✓ · ⧖ 2026-07-28
 
 ## Agents
 
@@ -27,6 +27,6 @@ config-driven-sidecars: replace the hand-written sidecar checkouts and sdd-store
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`b5efaf7`](https://github.com/sase-org/sase/commit/b5efaf7e7929d41e94c53fc01d1e2e143cc011f9) | ci: derive sidecar checkouts from sase.yml | [sase-am.4](sase-am.4.md) | 2026-07-28 23:24:57 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`b5efaf7`](https://github.com/sase-org/sase/commit/b5efaf7e7929d41e94c53fc01d1e2e143cc011f9) | ci: derive sidecar checkouts from sase.yml | [sase-am.4](sase-am.4.md) | 2026-07-28 19:24:57 EDT |

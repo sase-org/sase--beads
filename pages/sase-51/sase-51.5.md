@@ -2,14 +2,14 @@
 
 [Bead Pages](../README.md) / [sase-51](README.md) / sase-51.5
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-51.5`
-**Created:** 2026-06-20 17:53:57 UTC · **Closed:** 2026-06-20 20:47:22 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-51.5`
+**Created:** 2026-06-20 13:53:57 EDT · **Closed:** 2026-06-20 16:43:46 EDT
 **Plan:** [202606/linked\_repos\_rename\_codex.md](https://github.com/sase-org/sase--plans/blob/main/202606/linked_repos_rename_codex.md)
 
 ## Notes
 
-COMMIT: 83cdf590d
+[2026-07-27T21:36:37Z · sase-a1.land] COMMIT: 83cdf590d
 
 [2026-07-27T21:36:34Z · sase-a1.land] [2026-06-20T20:43:22Z · bryanbugyi34@gmail.com] (restored 2026-07-27) Phase 5 complete — maintained local config sweep (sibling_repos -> linked_repos).
 
@@ -29,5 +29,5 @@ Intentionally deferred / left for later:
 
 ## Dependencies
 
-- **Depends on:** [sase-51.4](sase-51.4.md) ✓
-- **Blocks:** [sase-51.6](sase-51.6.md) ✓
+- **Depends on:** [sase-51.4](sase-51.4.md) ✓ · ⧖ 2026-06-20
+- **Blocks:** [sase-51.6](sase-51.6.md) ✓ · ⧖ 2026-06-20

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-z4.6](sase-z4.6.md) / sase-z4.6.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-z4.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-z4.land.md) · **Assignee:** `sase-z4.6.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-z4.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-z4.land.md) · **Assignee:** `sase-z4.6.4` · **Size:** medium
 **Created:** 2026-09-10 08:15:43 EDT · **Closed:** 2026-09-10 12:55:46 EDT
 **Plan:** [202609/weighted\_capacity\_landing\_repairs.md](https://github.com/sase-org/sase--plans/blob/main/202609/weighted_capacity_landing_repairs.md)
 
@@ -25,11 +25,10 @@ release-acceptance: establish real published package floors, add wheel-only comp
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-z4.6.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-z4.6.4/README.md) | [sase-z4.6.4](sase-z4.6.4.md) | 2 |
+| [bbugyi200.athena.sase-z4.6.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-z4.6.4/README.md) | [sase-z4.6.4](sase-z4.6.4.md) | 1 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`4f6eb2b`](https://github.com/sase-org/sase/commit/4f6eb2b173aacb3f4aeb954753fb57aefcb01f10) | deps(core): ratchet weighted capacity floor | [sase-z4.6.4](sase-z4.6.4.md) | 2026-09-10 12:57:36 EDT |
-| sase-research-artifacts | [`sase-research-artifacts@8f00896`](https://github.com/sase-org/sase-research-artifacts/commit/8f0089629bad7470dc57fdae9d0b6f8eb74bb259) | test(release): verify weighted wheel floors | [sase-z4.6.4](sase-z4.6.4.md) | 2026-09-10 13:01:10 EDT |

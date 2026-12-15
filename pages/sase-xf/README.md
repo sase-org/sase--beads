@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-xf
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0gs](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0gs.md) · **Assignee:** `sase-xf.land`
-**Created:** 2026-09-06 14:31:03 EDT
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0gs](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0gs.md) · **Assignee:** `sase-xf.land`
+**Created:** 2026-09-06 14:31:03 EDT · **Closed:** 2026-09-07 01:44:34 EDT
 **Plan:** [202609/provider\_priority.md](https://github.com/sase-org/sase--plans/blob/main/202609/provider_priority.md)
 
 <!-- sase:links:start -->
@@ -23,6 +23,10 @@
 
 Let users temporarily favor one provider in model alias pools through Provider Routing, with reversible state, reliable fallback behavior, and clear visual feedback throughout ACE.
 
+## Notes
+
+[2026-09-07T05:44:34Z · sase-xf.land] Auto-closed by `sase stitch create` after create_commit landed 5db318521 ("fix(tui): show unavailable provider priorities"). No verification is implied by this note. Reopen with `sase bead open sase-xf`, or pass `-B|--do-not-close-bead` on mid-flight commits.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -35,7 +39,7 @@ Let users temporarily favor one provider in model alias pools through Provider R
 
 ```mermaid
 flowchart TD
-    n0["sase-xf: Temporary provider priority in Provider Routing [in_progress]"]
+    n0["sase-xf: Temporary provider priority in Provider Routing [closed]"]
     n1["sase-xf.1: Add provider priority state and policy to Rust core [closed]"]
     n2["sase-xf.2: Integrate provider priority into routing and cached previews [closed]"]
     n3["sase-xf.3: Ship the prioritize interaction and visual treatment [closed]"]
@@ -53,7 +57,7 @@ flowchart TD
 | [bbugyi200.athena.sase-xf.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-xf.1/README.md) | [sase-xf.1](sase-xf.1.md) | 1 |
 | [bbugyi200.athena.sase-xf.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-xf.2/README.md) | [sase-xf.2](sase-xf.2.md) | 1 |
 | [bbugyi200.athena.sase-xf.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-xf.3/README.md) | [sase-xf.3](sase-xf.3.md) | 1 |
-| [bbugyi200.athena.sase-xf.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-xf.land.md) | [sase-xf](README.md) | 1 |
+| [bbugyi200.athena.sase-xf.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-xf.land.md) | [sase-xf](README.md) | 1 |
 
 ## Commits
 

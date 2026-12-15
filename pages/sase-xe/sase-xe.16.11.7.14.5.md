@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-xe.16.11.7.14](sase-xe.16.11.7.14.md) / sase-xe.16.11.7.14.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.athena.0it` · **Assignee:** `sase-xe.16.11.7.14.5` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0it](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0it.md) · **Assignee:** `sase-xe.16.11.7.14.5` · **Size:** small
 **Created:** 2026-09-10 13:39:07 EDT · **Closed:** 2026-09-10 19:40:11 EDT
 **Plan:** [202609/fleet\_stale\_remote\_rows.md](https://github.com/sase-org/sase--plans/blob/main/202609/fleet_stale_remote_rows.md)
 
@@ -25,6 +25,7 @@ live-proof: run gc reconciliation on both machines, verify athena's apollo group
 
 | Agent | Bead | Commits |
 |---|---|---:|
+| [bbugyi200.athena.sase-xe.16.11.7.14.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-xe.16.11.7.14.5.md) | [sase-xe.16.11.7.14.5](sase-xe.16.11.7.14.5.md) | 0 |
 | [bbugyi200.athena.toobig-55.install.0](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.toobig-55.install.0/README.md) | [sase-xe.16.11.7.14.5](sase-xe.16.11.7.14.5.md) | 1 |
 | [bbugyi200.athena.toobig-55.link\_health.0](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.toobig-55.link_health.0/README.md) | [sase-xe.16.11.7.14.5](sase-xe.16.11.7.14.5.md) | 1 |
 | [bbugyi200.athena.toobig-55.prompt\_input\_bar.0](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.toobig-55.prompt_input_bar.0/README.md) | [sase-xe.16.11.7.14.5](sase-xe.16.11.7.14.5.md) | 1 |
@@ -58,3 +59,15 @@ live-proof: run gc reconciliation on both machines, verify athena's apollo group
 | sase | [`920b9a5`](https://github.com/sase-org/sase/commit/920b9a583c2667a2727318c3528f3ea007216ca3) | test(llm\_provider): split usage-limit-disable tests by concern | [sase-xe.16.11.7.14.5](sase-xe.16.11.7.14.5.md) | 2026-09-11 00:22:03 EDT |
 | sase | [`3a894b9`](https://github.com/sase-org/sase/commit/3a894b939aafe1956ca33d80a6d76adc93807c1b) | test: split provider disables indicator tests | [sase-xe.16.11.7.14.5](sase-xe.16.11.7.14.5.md) | 2026-09-11 00:46:07 EDT |
 | sase | [`e372128`](https://github.com/sase-org/sase/commit/e372128ffe0dea78ea5b6479472469ac0b6895fa) | test: split test\_validate\_sase\_core\_rs\_contracts\_tool.py by domain | [sase-xe.16.11.7.14.5](sase-xe.16.11.7.14.5.md) | 2026-09-11 01:12:07 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1aq.10.7.2][1] | Need stale-row chain for viewer_matrix audit | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1aq.10.7.2/README.md
+
+<!-- sase:referenced-by:end -->

@@ -3,9 +3,23 @@
 [Bead Pages](../README.md) / sase-t8
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0cz.f1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0cz.f1.md) · **Assignee:** `sase-t8.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0cz.f1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0cz.f1.md) · **Assignee:** `sase-t8.land`
 **Created:** 2026-08-24 18:28:17 EDT · **Closed:** 2026-08-25 07:06:49 EDT
 **Plan:** [202608/fork\_every\_shell.md](https://github.com/sase-org/sase--plans/blob/main/202608/fork_every_shell.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/fork_every_shell.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/fork_every_shell.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -98,7 +112,7 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-t8.1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-t8.1.md) | [sase-t8.1](sase-t8.1.md) | 0 |
+| [bbugyi200.athena.sase-t8.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-t8.1.md) | [sase-t8.1](sase-t8.1.md) | 0 |
 | [bbugyi200.athena.sase-t8.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-t8.2/README.md) | [sase-t8.2](sase-t8.2.md) | 1 |
 | [bbugyi200.athena.sase-t8.3](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-t8.3.md) | [sase-t8.3](sase-t8.3.md) | 1 |
 | [bbugyi200.athena.sase-t8.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-t8.land/README.md) | [sase-t8](README.md) | 1 |
@@ -111,3 +125,15 @@ flowchart TD
 | sase | [`2a3e1d2`](https://github.com/sase-org/sase/commit/2a3e1d2c658bd6357bd71c8c8b91d4a56c4c65c2) | feat(agent): make implicit fork waits shell-aware | [sase-t8.2](sase-t8.2.md) | 2026-08-24 20:25:54 EDT |
 | sase | [`69dc50a`](https://github.com/sase-org/sase/commit/69dc50a31af35724d9784b775f557fad3ea0a57f) | feat(ace): expose shell forks throughout ACE | [sase-t8.3](sase-t8.3.md) | 2026-08-24 21:16:35 EDT |
 | sase | [`7be1396`](https://github.com/sase-org/sase/commit/7be1396abfc40101f18f58cf6b423398bddf6287) | fix(ace,history): finish landing shell forks (sase-t8) | [sase-t8](README.md) | 2026-08-25 07:09:05 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.5j.cld][1] | Research why #fork:16h wait released at turn end; need original fork-wait design intent | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.5j.cld/README.md
+
+<!-- sase:referenced-by:end -->

@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-b0](README.md) / sase-b0.2
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b0.2` · **Size:** medium
-**Created:** 2026-07-29 23:13:53 UTC · **Closed:** 2026-07-30 00:30:01 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b0.2` · **Size:** medium
+**Created:** 2026-07-29 19:13:53 EDT · **Closed:** 2026-07-29 20:30:01 EDT
 **Plan:** [202607/artifacts\_files\_subtab.md](https://github.com/sase-org/sase--plans/blob/main/202607/artifacts_files_subtab.md)
 
 ## Description
@@ -19,10 +19,10 @@ list: load the index off-thread through the Rust-backed query facade with two-ph
 
 ## Dependencies
 
-- **Depends on:** [sase-b0.1](sase-b0.1.md) ✓
-- **Blocks:** [sase-b0.3](sase-b0.3.md) ✓
-- **Blocks:** [sase-b0.4](sase-b0.4.md) ✓
-- **Blocks:** [sase-b0.5](sase-b0.5.md) ✓
+- **Depends on:** [sase-b0.1](sase-b0.1.md) ✓ · ⧖ 2026-07-29
+- **Blocks:** [sase-b0.3](sase-b0.3.md) ✓ · ⧖ 2026-07-29
+- **Blocks:** [sase-b0.4](sase-b0.4.md) ✓ · ⧖ 2026-07-29
+- **Blocks:** [sase-b0.5](sase-b0.5.md) ✓ · ⧖ 2026-07-29
 
 ## Agents
 
@@ -32,6 +32,6 @@ list: load the index off-thread through the Rust-backed query facade with two-ph
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`2edfc8b`](https://github.com/sase-org/sase/commit/2edfc8b7071b29aa44e8d58338184c1887c53ffe) | feat(ace): add artifact files list browsing | [sase-b0.2](sase-b0.2.md) | 2026-07-30 00:31:36 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`2edfc8b`](https://github.com/sase-org/sase/commit/2edfc8b7071b29aa44e8d58338184c1887c53ffe) | feat(ace): add artifact files list browsing | [sase-b0.2](sase-b0.2.md) | 2026-07-29 20:31:36 EDT |

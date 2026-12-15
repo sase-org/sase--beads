@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-9r](README.md) / sase-9r.8
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-9r.8` · **Size:** medium
-**Created:** 2026-07-26 10:49:51 UTC · **Closed:** 2026-07-26 13:22:59 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-9r.8` · **Size:** medium
+**Created:** 2026-07-26 06:49:51 EDT · **Closed:** 2026-07-26 09:22:59 EDT
 **Plan:** [202607/sdd\_clone\_integration\_race.md](https://github.com/sase-org/sase--plans/blob/main/202607/sdd_clone_integration_race.md)
 
 ## Description
@@ -13,12 +13,12 @@
 
 ## Dependencies
 
-- **Depends on:** [sase-9r.1](sase-9r.1.md) ✓
-- **Depends on:** [sase-9r.2](sase-9r.2.md) ✓
-- **Depends on:** [sase-9r.3](sase-9r.3.md) ✓
-- **Depends on:** [sase-9r.4](sase-9r.4.md) ✓
-- **Depends on:** [sase-9r.5](sase-9r.5.md) ✓
-- **Depends on:** [sase-9r.6](sase-9r.6.md) ✓
+- **Depends on:** [sase-9r.1](sase-9r.1.md) ✓ · ⧖ 2026-07-26
+- **Depends on:** [sase-9r.2](sase-9r.2.md) ✓ · ⧖ 2026-07-26
+- **Depends on:** [sase-9r.3](sase-9r.3.md) ✓ · ⧖ 2026-07-26
+- **Depends on:** [sase-9r.4](sase-9r.4.md) ✓ · ⧖ 2026-07-26
+- **Depends on:** [sase-9r.5](sase-9r.5.md) ✓ · ⧖ 2026-07-26
+- **Depends on:** [sase-9r.6](sase-9r.6.md) ✓ · ⧖ 2026-07-26
 
 ## Agents
 
@@ -28,6 +28,6 @@
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`616657f`](https://github.com/sase-org/sase/commit/616657f2b0cf4cef50cc8914d0721716b11a63a0) | fix(beads): diagnose concurrent claim recovery residue (sase-9r.8) | [sase-9r.8](sase-9r.8.md) | 2026-07-26 13:17:19 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`616657f`](https://github.com/sase-org/sase/commit/616657f2b0cf4cef50cc8914d0721716b11a63a0) | fix(beads): diagnose concurrent claim recovery residue (sase-9r.8) | [sase-9r.8](sase-9r.8.md) | 2026-07-26 09:17:19 EDT |

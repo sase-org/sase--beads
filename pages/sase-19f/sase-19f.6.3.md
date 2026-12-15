@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-19f.6](sase-19f.6.md) / sase-19f.6.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.sase-19f.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-19f.land.md) · **Assignee:** `sase-19f.6.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.sase-19f.land` · **Assignee:** `sase-19f.6.3` · **Size:** medium
 **Created:** 2026-09-26 04:40:45 EDT · **Closed:** 2026-09-26 07:43:03 EDT
 **Plan:** [202609/queue\_multiplier\_surfaces.md](https://github.com/sase-org/sase--plans/blob/main/202609/queue_multiplier_surfaces.md)
 
@@ -32,3 +32,17 @@ edit-capacity: Teach the wait modal, wait actions, directive persistence, agent 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`2f88d1e`](https://github.com/sase-org/sase/commit/2f88d1eaa7f34ddf03a6dd016d5487452abba064) | feat(ace-tui): accept and preserve multiplier capacity in wait and directive editors | [sase-19f.6.3](sase-19f.6.3.md) | 2026-09-26 07:45:04 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-19f.6.3--1][1] | verify phase scope and close requirements | 2 |
+| read-by | [agent:sase-19f.6.4.land][2] | Need parent-plan descendant scope and notes | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-19f.6.3.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-19f.6.4.land/README.md
+
+<!-- sase:referenced-by:end -->

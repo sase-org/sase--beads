@@ -4,7 +4,7 @@
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.qw](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.qw/README.md) · **Assignee:** `sase-cz.3` · **Size:** medium
-**Created:** 2026-08-01 11:03:57 UTC · **Closed:** 2026-08-01 12:11:20 UTC
+**Created:** 2026-08-01 07:03:57 EDT · **Closed:** 2026-08-01 08:11:20 EDT
 **Plan:** [202608/bead\_notification\_panel.md](https://github.com/sase-org/sase--plans/blob/main/202608/bead_notification_panel.md)
 
 ## Description
@@ -29,8 +29,8 @@ inbox: resolve notification modal tabs from the declared panel ahead of the synt
 
 ## Dependencies
 
-- **Depends on:** [sase-cz.1](sase-cz.1.md) ✓
-- **Blocks:** [sase-cz.5](sase-cz.5.md) ✓
+- **Depends on:** [sase-cz.1](sase-cz.1.md) ✓ · ⧖ 2026-08-01
+- **Blocks:** [sase-cz.5](sase-cz.5.md) ✓ · ⧖ 2026-08-01
 
 ## Agents
 
@@ -40,6 +40,6 @@ inbox: resolve notification modal tabs from the declared panel ahead of the synt
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`661699f`](https://github.com/sase-org/sase/commit/661699f387a830d107f02a45558e121bdfff494c) | feat(tui): route notifications through declared panels | [sase-cz.3](sase-cz.3.md) | 2026-08-01 12:07:23 |
+| sase | [`661699f`](https://github.com/sase-org/sase/commit/661699f387a830d107f02a45558e121bdfff494c) | feat(tui): route notifications through declared panels | [sase-cz.3](sase-cz.3.md) | 2026-08-01 08:07:23 EDT |

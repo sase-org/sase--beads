@@ -41,7 +41,9 @@ tab-moves: add persist-directive agent_tab support (meta, prompt, clan record), 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1bc.11][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:sase-1bu.8.land][2] | Confirm agent tab set parser belongs to this active epic phase | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1bc.11/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1bu.8.land/README.md
 
 <!-- sase:referenced-by:end -->

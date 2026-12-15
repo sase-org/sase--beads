@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-mq.8](sase-mq.8.md) / sase-mq.8.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-mq.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-mq.land.md) · **Assignee:** `sase-mq.8.3` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-mq.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-mq.land.md) · **Assignee:** `sase-mq.8.3` · **Size:** small
 **Created:** 2026-08-16 04:51:56 EDT · **Closed:** 2026-08-16 05:09:13 EDT
 **Plan:** [202608/primary\_bead\_sync\_convergence.md](https://github.com/sase-org/sase--plans/blob/main/202608/primary_bead_sync_convergence.md)
 

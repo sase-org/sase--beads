@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-au](README.md) / sase-au.4
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-au.4` · **Size:** medium
-**Created:** 2026-07-29 16:26:30 UTC · **Closed:** 2026-07-29 17:11:02 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-au.4` · **Size:** medium
+**Created:** 2026-07-29 12:26:30 EDT · **Closed:** 2026-07-29 13:11:02 EDT
 **Plan:** [202607/xprompt\_statistics.md](https://github.com/sase-org/sase--plans/blob/main/202607/xprompt_statistics.md)
 
 ## Description
@@ -19,8 +19,8 @@ tui-view: register the XPrompts view in the Statistics pane, render its four `g`
 
 ## Dependencies
 
-- **Depends on:** [sase-au.3](sase-au.3.md) ✓
-- **Blocks:** [sase-au.5](sase-au.5.md) ✓
+- **Depends on:** [sase-au.3](sase-au.3.md) ✓ · ⧖ 2026-07-29
+- **Blocks:** [sase-au.5](sase-au.5.md) ✓ · ⧖ 2026-07-29
 
 ## Agents
 
@@ -30,6 +30,6 @@ tui-view: register the XPrompts view in the Statistics pane, render its four `g`
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`7ddfbb1`](https://github.com/sase-org/sase/commit/7ddfbb16a13bd0771d1bf3d47fc19beee3a31086) | feat(tui): add xprompt statistics view | [sase-au.4](sase-au.4.md) | 2026-07-29 17:13:25 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`7ddfbb1`](https://github.com/sase-org/sase/commit/7ddfbb16a13bd0771d1bf3d47fc19beee3a31086) | feat(tui): add xprompt statistics view | [sase-au.4](sase-au.4.md) | 2026-07-29 13:13:25 EDT |

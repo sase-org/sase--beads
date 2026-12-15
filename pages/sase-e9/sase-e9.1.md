@@ -4,7 +4,7 @@
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.rw](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.rw/README.md) · **Assignee:** `sase-e9.1` · **Size:** small
-**Created:** 2026-08-02 14:12:03 UTC · **Closed:** 2026-08-02 15:16:41 UTC
+**Created:** 2026-08-02 10:12:03 EDT · **Closed:** 2026-08-02 11:16:41 EDT
 **Plan:** [202608/just\_test\_contention\_flakes.md](https://github.com/sase-org/sase--plans/blob/main/202608/just_test_contention_flakes.md)
 
 ## Description
@@ -23,7 +23,7 @@ gate: replace the fixed 60s/20s/10s/15s wall clocks in the suite-gate integratio
 
 ## Dependencies
 
-- **Blocks:** [sase-e9.3](sase-e9.3.md) ✓
+- **Blocks:** [sase-e9.3](sase-e9.3.md) ✓ · ⧖ 2026-08-02
 
 ## Agents
 
@@ -33,6 +33,6 @@ gate: replace the fixed 60s/20s/10s/15s wall clocks in the suite-gate integratio
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`abbeb36`](https://github.com/sase-org/sase/commit/abbeb36d9033a6e5fa7e758930b6ad5ae3ccd5a2) | test: make suite-gate integration budgets load-tolerant | [sase-e9.1](sase-e9.1.md) | 2026-08-02 15:19:04 |
+| sase | [`abbeb36`](https://github.com/sase-org/sase/commit/abbeb36d9033a6e5fa7e758930b6ad5ae3ccd5a2) | test: make suite-gate integration budgets load-tolerant | [sase-e9.1](sase-e9.1.md) | 2026-08-02 11:19:04 EDT |

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-zr](README.md) / sase-zr.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.athena.0js` · **Assignee:** `sase-zr.5` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0js](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0js.md) · **Assignee:** `sase-zr.5` · **Size:** medium
 **Created:** 2026-09-12 05:06:18 EDT · **Closed:** 2026-09-14 10:27:04 EDT
 **Plan:** [202609/prompt\_gate\_approval.md](https://github.com/sase-org/sase--plans/blob/main/202609/prompt_gate_approval.md)
 
@@ -26,10 +26,4 @@ telegram-continuous-receiver: Measure the effective inbound cadence and integrat
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.sase-zr.5](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.apollo.sase-zr.5.md) | [sase-zr.5](sase-zr.5.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| sase-telegram | [`sase-telegram@829e738`](https://github.com/sase-org/sase-telegram/commit/829e73801ba60f0ac8611c30aa8f0c97a95c5e56) | feat(inbound): replace polling gap with a supervised long-poll receiver | [sase-zr.5](sase-zr.5.md) | 2026-09-14 10:28:38 EDT |
+| [bbugyi200.athena.sase-zr.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-zr.5/README.md) | [sase-zr.5](sase-zr.5.md) | 0 |

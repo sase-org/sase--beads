@@ -3,9 +3,21 @@
 [Bead Pages](../README.md) / [sase-zt.6](sase-zt.6.md) / sase-zt.6.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-zt.6.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-zt.6.land.md) · **Assignee:** `sase-zt.6.5.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-zt.6.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-zt.6.land.md) · **Assignee:** `sase-zt.6.5.land`
 **Created:** 2026-09-13 14:29:55 EDT · **Closed:** 2026-09-14 01:53:56 EDT
 **Plan:** [202609/queue\_capacity\_final\_integration.md](https://github.com/sase-org/sase--plans/blob/main/202609/queue_capacity_final_integration.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/queue_capacity_final_integration.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/queue_capacity_final_integration.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -38,9 +50,3 @@ OUTCOMES FROM THE .4 LANDING:
 - sase-10l: supplementary note; the node passed at HEAD.
 - sase-x5: +1 for the Agents footer golden drift from a59ded7669.
 - New small ci task sase-10n (ready): just symvision reports 20 private helpers imported across the 620d872547 disk_footprint and 2863ed2f19/4cd297ada2 commit_repair splits. These are the only symvision failures, unrelated to queue capacity, and involve no epic-symbol entries.
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-zt.6.5.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-zt.6.5.land.md) | [sase-zt.6.5](sase-zt.6.5.md) | 0 |

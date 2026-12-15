@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-10r](README.md) / sase-10r.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.kellys\_mbp.0l](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.kellys_mbp.0l.md) · **Assignee:** `sase-10r.3` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.kellys_mbp.0l` · **Assignee:** `sase-10r.3` · **Size:** small
 **Created:** 2026-09-14 06:56:22 EDT · **Closed:** 2026-09-14 07:53:13 EDT
 **Plan:** [202609/apollo\_disk\_reclaim\_1.md](https://github.com/sase-org/sase--plans/blob/main/202609/apollo_disk_reclaim_1.md)
 

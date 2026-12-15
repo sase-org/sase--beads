@@ -4,7 +4,7 @@
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.qn](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.qn/README.md) · **Assignee:** `sase-cp.1` · **Size:** medium
-**Created:** 2026-07-31 19:00:58 UTC · **Closed:** 2026-07-31 19:23:45 UTC
+**Created:** 2026-07-31 15:00:58 EDT · **Closed:** 2026-07-31 15:23:45 EDT
 **Plan:** [202607/sase\_beads\_memory.md](https://github.com/sase-org/sase--plans/blob/main/202607/sase_beads_memory.md)
 
 ## Description
@@ -21,7 +21,7 @@ generate: add the packaged bead-note asset plus the generated-long-note plumbing
 
 ## Dependencies
 
-- **Blocks:** [sase-cp.2](sase-cp.2.md) ✓
+- **Blocks:** [sase-cp.2](sase-cp.2.md) ✓ · ⧖ 2026-07-31
 
 ## Agents
 
@@ -31,6 +31,6 @@ generate: add the packaged bead-note asset plus the generated-long-note plumbing
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`d6a2cce`](https://github.com/sase-org/sase/commit/d6a2cce1f0e7464aa36dd3e22b77b95e57bef298) | feat(memory): generate Tier 2 bead workflow note | [sase-cp.1](sase-cp.1.md) | 2026-07-31 19:25:30 |
+| sase | [`d6a2cce`](https://github.com/sase-org/sase/commit/d6a2cce1f0e7464aa36dd3e22b77b95e57bef298) | feat(memory): generate Tier 2 bead workflow note | [sase-cp.1](sase-cp.1.md) | 2026-07-31 15:25:30 EDT |

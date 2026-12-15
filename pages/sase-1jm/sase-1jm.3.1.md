@@ -43,12 +43,6 @@ Check ToolRun 1e1da720999d795a59d0d544714d21b8 (no_new_failures; known sase-1ic/
 
 [2026-10-12T08:32:16Z · sase-1jx.7.1.land] CORRECTION: the 2026-10-12T08:11:59Z close note says archive_read_only_context was re-keyed to sase-1jm.4.1.3 and that a Justfile comment names that consumer. origin/master at 4ccfc62c8f still had --epic-symbol sase-1jm.3.1(archive_read_only_context) and no such comment, so just symvision failed once this bead was closed. The sase-1jx.7.1 landing applied that re-key: the row is now sase-1jm.4.1.3(archive_read_only_context), with a comment above _lint-symvision. sase-1jm.4.1.3 was open at the re-key. No other sase-1jm symbol rows were changed.
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1jm.3.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1jm.3.1.land.md) | [sase-1jm.3.1](sase-1jm.3.1.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

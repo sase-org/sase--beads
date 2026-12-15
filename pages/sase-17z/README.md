@@ -3,9 +3,23 @@
 [Bead Pages](../README.md) / sase-17z
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0qx](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0qx.md) · **Assignee:** `sase-17z.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0qx](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0qx.md) · **Assignee:** `sase-17z.land`
 **Created:** 2026-09-24 12:07:25 EDT · **Closed:** 2026-09-24 14:59:08 EDT
 **Plan:** [202609/plan\_approve\_names.md](https://github.com/sase-org/sase--plans/blob/main/202609/plan_approve_names.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/plan_approve_names.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/plan_approve_names.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -56,3 +70,17 @@ flowchart TD
 | sase | [`482fb46`](https://github.com/sase-org/sase/commit/482fb46bcc02044219d3723f1b215d76baaa7642) | feat(completion): TAB completion for pending plan names | [sase-17z.2](sase-17z.2.md) | 2026-09-24 13:58:40 EDT |
 | sase | [`3899cb9`](https://github.com/sase-org/sase/commit/3899cb92fd66b74b5e23cf609b49e75ae0e683fe) | fix(plan): land sase-17z name-first plan approve help and wait unblock hint | [sase-17z](README.md) | 2026-09-24 15:01:27 EDT |
 | sase--plans | [`sase--plans@0c2d053`](https://github.com/sase-org/sase--plans/commit/0c2d053662933d56e446d963b38b5f8432f7d9a9) | chore(plans): mark plan\_approve\_names done (sase-17z landed) | [sase-17z](README.md) | 2026-09-24 15:03:23 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-17p.land][1] | Route sase-17p land gate failures: check whether this epic is still active | 1 |
+| read-by | [agent:sase-17z.land][2] | Need the epic scope, children, and linked plan file | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-17p.land/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-17z.land/README.md
+
+<!-- sase:referenced-by:end -->

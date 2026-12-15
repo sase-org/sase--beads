@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-a5](README.md) / sase-a5.4
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-a5.4` · **Size:** medium
-**Created:** 2026-07-27 18:21:56 UTC · **Closed:** 2026-07-27 20:38:25 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-a5.4` · **Size:** medium
+**Created:** 2026-07-27 14:21:56 EDT · **Closed:** 2026-07-27 16:38:25 EDT
 **Plan:** [202607/agents\_view\_hints\_perf.md](https://github.com/sase-org/sase--plans/blob/main/202607/agents_view_hints_perf.md)
 
 ## Description
@@ -17,8 +17,8 @@ cache: memoize the hint render result and wrap the annotated document in a width
 
 ## Dependencies
 
-- **Depends on:** [sase-a5.2](sase-a5.2.md) ✓
-- **Blocks:** [sase-a5.5](sase-a5.5.md) ✓
+- **Depends on:** [sase-a5.2](sase-a5.2.md) ✓ · ⧖ 2026-07-27
+- **Blocks:** [sase-a5.5](sase-a5.5.md) ✓ · ⧖ 2026-07-27
 
 ## Agents
 
@@ -28,6 +28,6 @@ cache: memoize the hint render result and wrap the annotated document in a width
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`57c5b8c`](https://github.com/sase-org/sase/commit/57c5b8c6a9007fae7c6b18ba4ea56b9e038be88a) | perf(tui): cache annotated hint documents (sase-a5.4) | [sase-a5.4](sase-a5.4.md) | 2026-07-27 20:41:17 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`57c5b8c`](https://github.com/sase-org/sase/commit/57c5b8c6a9007fae7c6b18ba4ea56b9e038be88a) | perf(tui): cache annotated hint documents (sase-a5.4) | [sase-a5.4](sase-a5.4.md) | 2026-07-27 16:41:17 EDT |

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1dr](README.md) / sase-1dr.7
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.3o](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.3o.md) · **Assignee:** `sase-1dr.7` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.3o` · **Assignee:** `sase-1dr.7` · **Size:** medium
 **Created:** 2026-09-30 19:09:28 EDT · **Closed:** 2026-10-01 08:39:53 EDT
 **Plan:** [202609/memory\_history.md](https://github.com/sase-org/sase--plans/blob/main/202609/memory_history.md)
 
@@ -22,7 +22,7 @@ time-band: add the time band. At now it is a one-row life strip; in the past it 
 ## Dependencies
 
 - **Blocks:** [sase-1dr.11](sase-1dr.11.md) ✓ · ⧖ 2026-09-30
-- **Blocks:** [sase-1dr.12](sase-1dr.12.md) ◐ · ⧖ 2026-09-30
+- **Blocks:** [sase-1dr.12](sase-1dr.12.md) ✓ · ⧖ 2026-09-30
 - **Depends on:** [sase-1dr.6](sase-1dr.6.md) ✓ · ⧖ 2026-09-30
 
 ## Agents
@@ -45,6 +45,6 @@ time-band: add the time band. At now it is a one-row life strip; in the past it 
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1dr.7--1][1] | Need phase scope | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1dr.7.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1dr.7.md
 
 <!-- sase:referenced-by:end -->

@@ -24,3 +24,19 @@ project_names: canonicalize -p/--project through the project registry in resolve
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-1ra.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ra.1.md) | [sase-1ra.1](sase-1ra.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.4a.cdx][1] | Verify existing repair ownership and closed prerequisites before recommending further task work | 1 |
+| read-by | [agent:research.4a.grk][2] | Need 1ra.1 closeout, release/CI epic remainder, and candidate bodies truncated earlier | 3 |
+| read-by | [agent:sase-1sd.land][3] | Check carried_repo note origin | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.4a.cdx/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.4a.grk/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1sd.land/README.md
+
+<!-- sase:referenced-by:end -->

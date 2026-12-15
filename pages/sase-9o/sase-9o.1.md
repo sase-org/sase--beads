@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-9o](README.md) / sase-9o.1
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-9o.1` · **Size:** medium
-**Created:** 2026-07-25 19:10:54 UTC · **Closed:** 2026-07-26 10:51:40 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-9o.1` · **Size:** medium
+**Created:** 2026-07-25 15:10:54 EDT · **Closed:** 2026-07-26 06:51:40 EDT
 **Plan:** [202607/ghost\_imported\_agents.md](https://github.com/sase-org/sase--plans/blob/main/202607/ghost_imported_agents.md)
 
 ## Description
@@ -19,6 +19,6 @@
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`44c5ce3`](https://github.com/sase-org/sase/commit/44c5ce3de5cf9b29b431a1207018e275ac8f4ca2) | fix(ace): make agent dismissal tier-independent (sase-9o.1) | [sase-9o.1](sase-9o.1.md) | 2026-07-26 10:49:38 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`44c5ce3`](https://github.com/sase-org/sase/commit/44c5ce3de5cf9b29b431a1207018e275ac8f4ca2) | fix(ace): make agent dismissal tier-independent (sase-9o.1) | [sase-9o.1](sase-9o.1.md) | 2026-07-26 06:49:38 EDT |

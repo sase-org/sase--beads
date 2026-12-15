@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-2i](README.md) / sase-2i.18
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com`
-**Created:** 2026-05-09 19:00:31 UTC · **Closed:** 2026-05-09 20:23:11 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com`
+**Created:** 2026-05-09 15:00:31 EDT · **Closed:** 2026-05-09 16:23:11 EDT
 **Plan:** [202605/docs\_markdown\_accuracy\_and\_clarity.md](https://github.com/sase-org/sase--plans/blob/main/202605/docs_markdown_accuracy_and_clarity.md)
 
 ## Description
@@ -17,15 +17,15 @@ If this is a docs/images prompt sidecar, verify the prompt, intended alt text, t
 
 ## Notes
 
-COMMIT: b65ca9cc
+[2026-05-09T19:00:31Z · bryanbugyi34@gmail.com] COMMIT: b65ca9cc
 
 ## Dependencies
 
-- **Depends on:** [sase-2i.15](sase-2i.15.md) ✓
-- **Blocks:** [sase-2i.21](sase-2i.21.md) ✓
+- **Depends on:** [sase-2i.15](sase-2i.15.md) ✓ · ⧖ 2026-05-09
+- **Blocks:** [sase-2i.21](sase-2i.21.md) ✓ · ⧖ 2026-05-09
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`21177db`](https://github.com/sase-org/sase/commit/21177dbaf93bb689267fcb0e47c4a6cd2cd87424) | chore: audit LLM provider docs (sase-2i.18) | [sase-2i.18](sase-2i.18.md) | 2026-05-09 20:23:26 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`21177db`](https://github.com/sase-org/sase/commit/21177dbaf93bb689267fcb0e47c4a6cd2cd87424) | chore: audit LLM provider docs (sase-2i.18) | [sase-2i.18](sase-2i.18.md) | 2026-05-09 16:23:26 EDT |

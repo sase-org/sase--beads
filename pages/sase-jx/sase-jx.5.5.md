@@ -7,6 +7,18 @@
 **Created:** 2026-08-12 14:02:20 EDT · **Closed:** 2026-08-12 15:38:15 EDT
 **Plan:** [202608/finish\_jx5\_landing.md](https://github.com/sase-org/sase--plans/blob/main/202608/finish_jx5_landing.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/finish_jx5_landing.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/finish_jx5_landing.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 The last stale selected-run contract text is corrected, the combined AXE chop-overrun feature is verified against every child note and intervening commit, follow-ups are dispositioned accurately, and epic sase-jx.5 is closed without force with its linked plan marked done.
@@ -19,7 +31,7 @@ The last stale selected-run contract text is corrected, the combined AXE chop-ov
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-jx.5.5.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-jx.5.5.land.md) | [sase-jx.5.5](sase-jx.5.5.md) | 2 |
+| [bbugyi200.athena.sase-jx.5.5.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-jx.5.5.land.md) | [sase-jx.5.5](sase-jx.5.5.md) | 2 |
 
 ## Commits
 

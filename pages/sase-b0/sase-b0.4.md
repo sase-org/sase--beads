@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-b0](README.md) / sase-b0.4
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b0.4` · **Size:** medium
-**Created:** 2026-07-29 23:14:02 UTC · **Closed:** 2026-07-30 00:57:36 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b0.4` · **Size:** medium
+**Created:** 2026-07-29 19:14:02 EDT · **Closed:** 2026-07-29 20:57:36 EDT
 **Plan:** [202607/artifacts\_files\_subtab.md](https://github.com/sase-org/sase--plans/blob/main/202607/artifacts_files_subtab.md)
 
 ## Description
@@ -19,8 +19,8 @@ filters: add the Files filter bar with kind/project/agent/workflow/ origin/since
 
 ## Dependencies
 
-- **Depends on:** [sase-b0.2](sase-b0.2.md) ✓
-- **Blocks:** [sase-b0.7](sase-b0.7.md) ✓
+- **Depends on:** [sase-b0.2](sase-b0.2.md) ✓ · ⧖ 2026-07-29
+- **Blocks:** [sase-b0.7](sase-b0.7.md) ✓ · ⧖ 2026-07-29
 
 ## Agents
 
@@ -30,6 +30,6 @@ filters: add the Files filter bar with kind/project/agent/workflow/ origin/since
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`842723f`](https://github.com/sase-org/sase/commit/842723f6f6db058f7d301d732e61bb24aaf052f5) | feat(ace): add artifact file filtering | [sase-b0.4](sase-b0.4.md) | 2026-07-30 01:01:36 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`842723f`](https://github.com/sase-org/sase/commit/842723f6f6db058f7d301d732e61bb24aaf052f5) | feat(ace): add artifact file filtering | [sase-b0.4](sase-b0.4.md) | 2026-07-29 21:01:36 EDT |

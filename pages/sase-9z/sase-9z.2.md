@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-9z](README.md) / sase-9z.2
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-9z.2` · **Size:** medium
-**Created:** 2026-07-27 12:39:24 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-9z.2` · **Size:** medium
+**Created:** 2026-07-27 08:39:24 EDT
 **Plan:** [202607/durable\_plan\_refs.md](https://github.com/sase-org/sase--plans/blob/main/202607/durable_plan_refs.md)
 
 ## Description
@@ -13,10 +13,10 @@ resolve: replace the five independent path-guessing implementations that turn a 
 
 ## Dependencies
 
-- **Depends on:** [sase-9z.1](sase-9z.1.md) ✓
-- **Blocks:** [sase-9z.3](sase-9z.3.md) ✓
-- **Blocks:** [sase-9z.4](sase-9z.4.md) ✓
-- **Blocks:** [sase-9z.5](sase-9z.5.md) ✓
+- **Depends on:** [sase-9z.1](sase-9z.1.md) ✓ · ⧖ 2026-07-27
+- **Blocks:** [sase-9z.3](sase-9z.3.md) ✓ · ⧖ 2026-07-27
+- **Blocks:** [sase-9z.4](sase-9z.4.md) ✓ · ⧖ 2026-07-27
+- **Blocks:** [sase-9z.5](sase-9z.5.md) ✓ · ⧖ 2026-07-27
 
 ## Agents
 
@@ -26,6 +26,6 @@ resolve: replace the five independent path-guessing implementations that turn a 
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`f593eca`](https://github.com/sase-org/sase/commit/f593eca04f2279b35c41e05472e21a3ca5cf3224) | feat: unify plan reference resolution across readers (sase-9z.2) | [sase-9z.2](sase-9z.2.md) | 2026-07-27 13:54:47 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`f593eca`](https://github.com/sase-org/sase/commit/f593eca04f2279b35c41e05472e21a3ca5cf3224) | feat: unify plan reference resolution across readers (sase-9z.2) | [sase-9z.2](sase-9z.2.md) | 2026-07-27 09:54:47 EDT |

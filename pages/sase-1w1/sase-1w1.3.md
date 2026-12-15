@@ -48,8 +48,10 @@ pub_alerts: a cleared publication standing alert is dismissed, an alert opens on
 | read-by | [agent:sase-1w1.3--1][1] | Need phase scope, recorded work, and design before verifying completion | 1 |
 | read-by | [agent:sase-1w1.3--2][1] | Inspect the newly recorded post-install verification note before phase close | 5 |
 | read-by | [agent:sase-1w1.4][2] | Need closed publication-standing phase scope before routing the NEW test as an epic-caused discovered issue | 1 |
+| read-by | [agent:sase-1w1.land][3] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1w1.3.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1w1.4.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.land/README.md
 
 <!-- sase:referenced-by:end -->

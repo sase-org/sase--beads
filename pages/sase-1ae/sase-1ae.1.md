@@ -21,8 +21,14 @@ reconcile: audit the live bead census, correct stale task descriptions by note, 
 
 - **Blocks:** [sase-1ae.2](sase-1ae.2.md) ✓ · ⧖ 2026-09-26
 
-## Agents
+<!-- sase:referenced-by:start -->
 
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1ae.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ae.1/README.md) | [sase-1ae.1](sase-1ae.1.md) | 0 |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1aq.10.7.5.6][1] | dispatch_memory land audit for follow-ups | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1aq.10.7.5.6/README.md
+
+<!-- sase:referenced-by:end -->

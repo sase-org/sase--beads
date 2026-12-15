@@ -26,12 +26,6 @@ core-release: confirm sase-core CI is green, dispatch the urgent release-plz cut
 - **Depends on:** [sase-1io.1](sase-1io.1.md) ✓ · ⧖ 2026-10-09
 - **Blocks:** [sase-1io.5](sase-1io.5.md) ✓ · ⧖ 2026-10-09
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1io.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1io.2.md) | [sase-1io.2](sase-1io.2.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

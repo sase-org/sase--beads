@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-x7.2.1.5](sase-x7.2.1.5.md) / sase-x7.2.1.5.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-x7.2.1.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-x7.2.1.land.md) · **Assignee:** `sase-x7.2.1.5.2` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-x7.2.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-x7.2.1.land.md) · **Assignee:** `sase-x7.2.1.5.2` · **Size:** small
 **Created:** 2026-09-06 00:20:48 EDT · **Closed:** 2026-09-06 08:07:02 EDT
 **Plan:** [202609/mac\_rehearsal\_leg.md](https://github.com/sase-org/sase--plans/blob/main/202609/mac_rehearsal_leg.md)
 
@@ -24,9 +24,3 @@ publish-evidence: Fold the mac leg into the rehearsal receipt, finish the athena
 ## Dependencies
 
 - **Depends on:** [sase-x7.2.1.5.1](sase-x7.2.1.5.1.md) ✓ · ⧖ 2026-09-06
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-x7.2.1.5.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-x7.2.1.5.2/README.md) | [sase-x7.2.1.5.2](sase-x7.2.1.5.2.md) | 0 |

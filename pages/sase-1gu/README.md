@@ -14,10 +14,12 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202610/e1_instruction_scoreboard_and_stopgaps.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:sase-1h6][2] | E1 commit 08c8a56b36 introduced the cross-file sase.instructions._runs imports that trigger the collision |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 10 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202610/e1_instruction_scoreboard_and_stopgaps.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1h6/README.md
 
 <!-- sase:links:end -->
 
@@ -41,15 +43,15 @@ One read-only command, `sase instructions verify`, shows what each provider's SA
 
 [2026-10-06T15:26:43Z · sase-1gu.land] Corrected baseline: Claude 2x, Codex 2x, Muse 1x no-home, Grok 0
 
-[instructions\_baseline\_v2.json]
+[instructions\_baseline\_v2.json](https://raw.githubusercontent.com/sase-org/sase--attachments/main/files/objects/sha256/8a/8ac9c842e3ba393caba3c369521cb34974bdb88a1ab49a5fb5e6fd0adc9212f9.json)
 
 [2026-10-06T15:26:55Z · sase-1gu.land] After scoreboard: Grok 1x project/directive ok, -p grok returns rows
 
-[e1\_after\_scoreboard\_v2.json]
+[e1\_after\_scoreboard\_v2.json](https://raw.githubusercontent.com/sase-org/sase--attachments/main/files/objects/sha256/37/37275c14ad0daef718a1b29b4338bb0cf9dfbf5f1c3e180e9961368b920e895d.json)
 
 [2026-10-06T15:27:06Z · sase-1gu.land] Acceptance record v2 for scoreboard fixes
 
-[e1\_acceptance\_record\_v2.md]
+[e1\_acceptance\_record\_v2.md](https://raw.githubusercontent.com/sase-org/sase--attachments/main/files/objects/sha256/9f/9fc1a46818a186725bcacec42133d89449e22d91a328be91eca61676dfc13486.md)
 
 [2026-10-06T16:05:33Z · sase-1gu.land--2] E1 land closeout: scoreboard fixes landed (Codex 2x count, Grok verify rows, instructions verify help text; completion snapshot regenerated via just sync-completion-spec). Re-captured baseline v2 (instructions_baseline_v2.json) and after JSON (e1_after_scoreboard_v2.json) plus acceptance record v2 attached (notes #6-8). Check run eb3f153b83950a46b4667df264f73e8b: verdict no_new_failures, only the 2 KNOWN symvision _runs private-import items (src/sase/agents_sync/v2_snapshot_io.py, src/sase/ace/tui/widgets/decks/final/overview_card.py); just symvision reproduces the same 2 items. Follow-up sase-1h2 filed for the sase.history circular import. Plan 202610/e1_instruction_scoreboard_and_stopgaps.md status set done.
 
@@ -58,9 +60,9 @@ One read-only command, `sase instructions verify`, shows what each provider's SA
 - 🔒 instructions\_baseline.json · application/json · 1.47852 KiB (private attachment)
 - 🔒 e1\_acceptance\_record.md · text/markdown · 2.81152 KiB (private attachment)
 - 🔒 e1\_after\_scoreboard.json · application/json · 1.48633 KiB (private attachment)
-- 🌐 instructions\_baseline\_v2.json · application/json · 1.47852 KiB
-- 🌐 e1\_after\_scoreboard\_v2.json · application/json · 1.76855 KiB
-- 🌐 e1\_acceptance\_record\_v2.md · text/markdown · 4.09961 KiB
+- 🌐 [instructions\_baseline\_v2.json](https://raw.githubusercontent.com/sase-org/sase--attachments/main/files/objects/sha256/8a/8ac9c842e3ba393caba3c369521cb34974bdb88a1ab49a5fb5e6fd0adc9212f9.json) · application/json · 1.47852 KiB
+- 🌐 [e1\_after\_scoreboard\_v2.json](https://raw.githubusercontent.com/sase-org/sase--attachments/main/files/objects/sha256/37/37275c14ad0daef718a1b29b4338bb0cf9dfbf5f1c3e180e9961368b920e895d.json) · application/json · 1.76855 KiB
+- 🌐 [e1\_acceptance\_record\_v2.md](https://raw.githubusercontent.com/sase-org/sase--attachments/main/files/objects/sha256/9f/9fc1a46818a186725bcacec42133d89449e22d91a328be91eca61676dfc13486.md) · text/markdown · 4.09961 KiB
 
 ## Phases
 
@@ -127,10 +129,26 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1gu.2][1] | epic context | 1 |
-| read-by | [agent:sase-1gu.land--2][2] | confirm closeout landed | 2 |
+| read-by | [agent:research.13.cdx][1] | Check E1 and E2 acceptance evidence, deployment timing, and follow-ups for E3 readiness | 1 |
+| read-by | [agent:research.13.cld][2] | Assess E1 completion and watch-metric readout as E3 entry criterion | 1 |
+| read-by | [agent:research.13.gem][3] | Read E1 epic bead sase-1gu | 1 |
+| read-by | [agent:research.13.grk][4] | Need E1 epic status, notes, and acceptance to judge E3 entry gates | 1 |
+| read-by | [agent:research.13.mus][5] | E3 readiness research | 1 |
+| read-by | [agent:research.1a.grk][6] | Need E1 scoreboard and stopgap epic scope and rationale | 1 |
+| read-by | [agent:research.3y.grk][7] | Need related epic/task context to judge impact of recently active task beads | 1 |
+| read-by | [agent:sase-1gu.2][8] | epic context | 1 |
+| read-by | [agent:sase-1gu.land--2][9] | confirm closeout landed | 2 |
+| read-by | [agent:sase-1hf.land][10] | Decide whether this bead can own its unmasked symvision unused-public symbols | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1gu.2/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1gu.land.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.13.cdx/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.13.cld/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.13.gem/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.13.grk/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.13.mus/README.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.1a.grk/README.md
+[7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.3y.grk/README.md
+[8]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1gu.2/README.md
+[9]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1gu.land.md
+[10]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1hf.land/README.md
 
 <!-- sase:referenced-by:end -->

@@ -52,12 +52,6 @@ sase bead epic-symbols sase-1nn.8.4.3 lists no entries. No tracked source/golden
 
 [2026-10-25T17:18:53Z · sase-1nn.8.4.3.5.4.land] Landing 2026-10-25 at db31bf43dc: all four phases closed (.1 core-cut dispatch, .2 gate repair, .3 visual repair, .4 canceled GATE_RED at 5497b59c now superseded). Child epic sase-1nn.8.4.3.5 closed done with corrected watcher 101/101 (results file:explicit:0e4a6b022c54bb52b5c89b40) and release proof (PR321 merged 16:19:06Z, v0.18.1 published 16:19:51Z, Gate 40188728401 and Full 40189680772 green on 7423fa8380, Publish 40211137125 green, PyPI unyanked, core 0.42.6 contains pin, cut 40178573904/publication 40180720930, fresh install health ok). Canceled watch .4 left canceled as historical truth; successful observation belongs to sase-1nn.8.4.3.5.4.2 done. Epic-symbols clean. Drift: none since child close (HEAD db31bf43dc).
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1nn.8.4.3.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1nn.8.4.3.land.md) | [sase-1nn.8.4.3](sase-1nn.8.4.3.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

@@ -4,8 +4,20 @@
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.qn](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.qn/README.md) · **Assignee:** `sase-cp.land`
-**Created:** 2026-07-31 19:00:51 UTC · **Closed:** 2026-07-31 20:12:47 UTC
+**Created:** 2026-07-31 15:00:51 EDT · **Closed:** 2026-07-31 16:12:47 EDT
 **Plan:** [202607/sase\_beads\_memory.md](https://github.com/sase-org/sase--plans/blob/main/202607/sase_beads_memory.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202607/sase_beads_memory.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202607/sase_beads_memory.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -19,11 +31,11 @@
 
 ## Phases
 
-| Bead | Title | Status | Size | Agents | Commits |
-|---|---|---|---|---:|---:|
-| [sase-cp.1](sase-cp.1.md) | Generated Tier 2 bead memory note | ✓ closed | medium | 1 | 1 |
-| [sase-cp.2](sase-cp.2.md) | Retire the sase\_beads skill source | ✓ closed | small | 1 | 2 |
-| [sase-cp.3](sase-cp.3.md) | Remove deployed skill copies and verify rollout | ✓ closed | small | 1 | 1 |
+| Bead | Title | Status | Size | Created | Agents | Commits |
+|---|---|---|---|---|---:|---:|
+| [sase-cp.1](sase-cp.1.md) | Generated Tier 2 bead memory note | ✓ closed | medium | 2026-07-31 | 1 | 1 |
+| [sase-cp.2](sase-cp.2.md) | Retire the sase\_beads skill source | ✓ closed | small | 2026-07-31 | 1 | 2 |
+| [sase-cp.3](sase-cp.3.md) | Remove deployed skill copies and verify rollout | ✓ closed | small | 2026-07-31 | 0 | 0 |
 
 ## Lineage
 
@@ -46,16 +58,14 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.sase-cp.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-cp.1/README.md) | [sase-cp.1](sase-cp.1.md) | 1 |
 | [bbugyi200.athena.sase-cp.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-cp.2/README.md) | [sase-cp.2](sase-cp.2.md) | 2 |
-| [bbugyi200.athena.sase-cp.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-cp.3/README.md) | [sase-cp.3](sase-cp.3.md) | 1 |
-| [bbugyi200.athena.sase-cp.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-cp.land.md) | [sase-cp](README.md) | 2 |
+| [bbugyi200.athena.sase-cp.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-cp.land.md) | [sase-cp](README.md) | 2 |
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`d6a2cce`](https://github.com/sase-org/sase/commit/d6a2cce1f0e7464aa36dd3e22b77b95e57bef298) | feat(memory): generate Tier 2 bead workflow note | [sase-cp.1](sase-cp.1.md) | 2026-07-31 19:25:30 |
-| sase | [`642b4f4`](https://github.com/sase-org/sase/commit/642b4f490b302311ce5b737ac76d3720f4404f01) | feat(memory): retire bundled sase\_beads skill source | [sase-cp.2](sase-cp.2.md) | 2026-07-31 19:43:03 |
-| sase--plans | [`sase--plans@5aa2ae3`](https://github.com/sase-org/sase--plans/commit/5aa2ae3710264aa1f1e9f88c2ed0716c41869c93) | docs: link sase\_beads\_memory prompt provenance | [sase-cp.2](sase-cp.2.md) | 2026-07-31 19:44:06 |
-| chezmoi | [`chezmoi@67b58a6`](https://github.com/bbugyi200/dotfiles/commit/67b58a6f6e5eee2bef7d3e9ccd39f4f5598bbab2) | chore(skills): remove deployed sase\_beads skill copies | [sase-cp.3](sase-cp.3.md) | 2026-07-31 19:46:33 |
-| sase | [`33c6311`](https://github.com/sase-org/sase/commit/33c63112c911958e5a3c6111eb4f01caeb945794) | docs(memory): document bulk bead update semantics | [sase-cp](README.md) | 2026-07-31 20:25:18 |
-| sase--plans | [`sase--plans@6d40abb`](https://github.com/sase-org/sase--plans/commit/6d40abb49235501243e564e15e4f16d90fb8172b) | chore(plans): mark bead memory epic done | [sase-cp](README.md) | 2026-07-31 20:26:46 |
+| sase | [`d6a2cce`](https://github.com/sase-org/sase/commit/d6a2cce1f0e7464aa36dd3e22b77b95e57bef298) | feat(memory): generate Tier 2 bead workflow note | [sase-cp.1](sase-cp.1.md) | 2026-07-31 15:25:30 EDT |
+| sase | [`642b4f4`](https://github.com/sase-org/sase/commit/642b4f490b302311ce5b737ac76d3720f4404f01) | feat(memory): retire bundled sase\_beads skill source | [sase-cp.2](sase-cp.2.md) | 2026-07-31 15:43:03 EDT |
+| sase--plans | [`sase--plans@5aa2ae3`](https://github.com/sase-org/sase--plans/commit/5aa2ae3710264aa1f1e9f88c2ed0716c41869c93) | docs: link sase\_beads\_memory prompt provenance | [sase-cp.2](sase-cp.2.md) | 2026-07-31 15:44:06 EDT |
+| sase | [`33c6311`](https://github.com/sase-org/sase/commit/33c63112c911958e5a3c6111eb4f01caeb945794) | docs(memory): document bulk bead update semantics | [sase-cp](README.md) | 2026-07-31 16:25:18 EDT |
+| sase--plans | [`sase--plans@6d40abb`](https://github.com/sase-org/sase--plans/commit/6d40abb49235501243e564e15e4f16d90fb8172b) | chore(plans): mark bead memory epic done | [sase-cp](README.md) | 2026-07-31 16:26:46 EDT |

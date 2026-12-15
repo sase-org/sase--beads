@@ -50,6 +50,6 @@ dead-launch-reap: the housekeeping reaper removes launch-keyed scratch that no l
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1bf.3--1][1] | Need phase scope and design file | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1bf.3.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1bf.3.md
 
 <!-- sase:referenced-by:end -->

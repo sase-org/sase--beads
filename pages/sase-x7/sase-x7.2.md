@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-x7](README.md) / sase-x7.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0gk](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0gk.md) · **Assignee:** `sase-x7.2` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0gk](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0gk.md) · **Assignee:** `sase-x7.2` · **Size:** large
 **Created:** 2026-09-05 18:55:28 EDT · **Closed:** 2026-09-06 08:50:00 EDT
 **Plan:** [202609/canonical\_only\_fleet\_cutover.md](https://github.com/sase-org/sase--plans/blob/main/202609/canonical_only_fleet_cutover.md)
 
@@ -29,4 +29,4 @@ migration-kit: Plan and implement a bounded offline migration kit with dry-run m
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-x7.2](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-x7.2.md) | [sase-x7.2](sase-x7.2.md) | 0 |
+| [bbugyi200.athena.sase-x7.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-x7.2.md) | [sase-x7.2](sase-x7.2.md) | 0 |

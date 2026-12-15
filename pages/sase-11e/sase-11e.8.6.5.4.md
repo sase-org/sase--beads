@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-11e.8.6.5](sase-11e.8.6.5.md) / sase-11e.8.6.5.4
 
 **Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-11e.8.6.5.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-11e.8.6.5.land.md) · **Assignee:** `sase-11e.8.6.5.4.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-11e.8.6.5.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-11e.8.6.5.land.md) · **Assignee:** `sase-11e.8.6.5.4.land`
 **Created:** 2026-09-16 14:58:10 EDT
 **Plan:** [202609/routine\_job\_identity\_diagnostic\_residuals.md](https://github.com/sase-org/sase--plans/blob/main/202609/routine_job_identity_diagnostic_residuals.md)
 
@@ -50,7 +50,7 @@ Durable audit and isolated reproduction scripts: file:explicit:72ce5e88a1d23411d
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-11e.8.6.5.4.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-11e.8.6.5.4.land.md) | [sase-11e.8.6.5.4](sase-11e.8.6.5.4.md) | 2 |
+| [bbugyi200.athena.sase-11e.8.6.5.4.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-11e.8.6.5.4.land.md) | [sase-11e.8.6.5.4](sase-11e.8.6.5.4.md) | 2 |
 
 ## Commits
 

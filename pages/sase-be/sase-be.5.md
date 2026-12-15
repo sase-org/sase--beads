@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-be](README.md) / sase-be.5
 
-**Status:** ◐ in_progress · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-be.5` · **Size:** medium
-**Created:** 2026-07-30 20:06:17 UTC
+**Status:** ✓ closed · **Resolution:** canceled · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-be.5` · **Size:** medium
+**Created:** 2026-07-30 16:06:17 EDT · **Closed:** 2026-07-31 06:27:28 EDT
 **Plan:** [202607/commit\_vars\_finalizer.md](https://github.com/sase-org/sase--plans/blob/main/202607/commit_vars_finalizer.md)
 
 ## Description
@@ -13,7 +13,7 @@ finalizer-vars-commit: have the commit finalizer prompt for --vars, execute reco
 
 ## Dependencies
 
-- **Depends on:** [sase-be.4](sase-be.4.md) ◐
+- **Depends on:** [sase-be.4](sase-be.4.md) ✓ · ⧖ 2026-07-30
 
 ## Agents
 

@@ -7,6 +7,18 @@
 **Created:** 2026-08-08 13:31:49 EDT · **Closed:** 2026-08-08 19:04:20 EDT
 **Plan:** [202608/artifact\_reference\_xprompts.md](https://github.com/sase-org/sase--plans/blob/main/202608/artifact_reference_xprompts.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/artifact_reference_xprompts.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/artifact_reference_xprompts.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Define artifact-reference renderers as contextual `#ref/` xprompts, automatically synthesize and configure them for sidecar repositories, and enforce one shared path-filter contract in resolution and completion.
@@ -20,6 +32,8 @@ Integration (step 2): master HEAD was broken with NameError: name _XPromptWriteT
 One genuine integration gap remained and is fixed here: this epic introduced two synthetic xprompt source-path prefixes (sidecar_ref_config: and generated_sidecar_ref:) that the concurrently-landed editable-xprompt work would have classified as editable file paths -- classify_source fell through to its editable Other fallback and resolve_source_to_file_path returned a bogus target, so the ACE xprompt browser would have offered to edit and write back a ref renderer that has no standalone markdown definition. classify_source now marks both read-only (sidecar_ref_config: -> the owning sase/sase.yml, generated_sidecar_ref: -> Built-in) and resolve_source_to_file_path maps them to the owning sase.yml and None respectively, with tests in tests/ace/tui/modals/test_xprompt_browser_helpers.py.
 
 Follow-ups: the only non-epic-caused proposal is sase-hv (ready, size small), filed via /sase_new_task -- ACE prompt-bar definition jump (gd) cannot resolve #ref/<kind> because get_xprompt_or_workflow does not pass include_refs=True. Deliberately kept out of this epic because the plan scopes definition navigation to sase xprompt show, the xprompt picker, and the LSP catalog, all of which work. No symvision epic-symbol whitelist entries reference sase-ho, and just check passes lint plus the scoped test lane.
+
+[2026-08-08T23:23:18Z · sase-ho.land] Post-close follow-up bookkeeping: while running the landing steps after the close, sase commit warned that this project has 3 quarantined agent-hood publication requests and recommended 'sase agent sync --retry-quarantined'. That command provably does not clear them (two consecutive runs print identical 'quarantined v2 import ... collides' residue for bbugyi200.athena.03o and .077 and the count stays at 3). Not caused by this epic and not a duplicate of the closed sase-ah/sase-ah.2/sase-ej/sase-fa/sase-f6/sase-fk history; no in-progress epic has a causal link. Filed via /sase_new_task as sase-hw (ready, size small). Follow-up ledger for sase-ho is therefore: sase-ho.2's PROPOSED FOLLOW-UP resolved by the sase-core-rs v0.21.0 release (no bead needed); sase-hv (ready, small) for ACE gd not resolving #ref/<kind>; sase-hw (ready, small) for the misleading quarantine remediation. No proposal was declined.
 
 ## Phases
 
@@ -58,8 +72,8 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-ho.1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-ho.1.md) | [sase-ho.1](sase-ho.1.md) | 1 |
-| [bbugyi200.athena.sase-ho.2](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-ho.2.md) | [sase-ho.2](sase-ho.2.md) | 1 |
+| [bbugyi200.athena.sase-ho.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-ho.1.md) | [sase-ho.1](sase-ho.1.md) | 1 |
+| [bbugyi200.athena.sase-ho.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-ho.2.md) | [sase-ho.2](sase-ho.2.md) | 1 |
 | [bbugyi200.athena.sase-ho.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-ho.3/README.md) | [sase-ho.3](sase-ho.3.md) | 1 |
 | [bbugyi200.athena.sase-ho.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-ho.4/README.md) | [sase-ho.4](sase-ho.4.md) | 2 |
 | [bbugyi200.athena.sase-ho.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-ho.5/README.md) | [sase-ho.5](sase-ho.5.md) | 1 |

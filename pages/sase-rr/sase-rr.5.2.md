@@ -3,8 +3,8 @@
 [Bead Pages](../README.md) / [sase-rr.5](sase-rr.5.md) / sase-rr.5.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-rr.land--2](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-rr.land.md) · **Assignee:** `sase-rr.5.2` · **Size:** small
-**Created:** 2026-08-21 20:27:13 UTC · **Closed:** 2026-08-21 21:06:32 UTC
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-rr.land--2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-rr.land.md) · **Assignee:** `sase-rr.5.2` · **Size:** small
+**Created:** 2026-08-21 16:27:13 EDT · **Closed:** 2026-08-21 17:06:32 EDT
 **Plan:** [202608/finalizer\_integrity\_closeout.md](https://github.com/sase-org/sase--plans/blob/main/202608/finalizer_integrity_closeout.md)
 
 ## Description
@@ -31,4 +31,4 @@ provider-contract: canonicalize Python distribution identities across discovery 
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`3d66071`](https://github.com/sase-org/sase/commit/3d66071d37ce85b736bbf9561f1be0a3dd872478) | fix(finalizers): canonicalize provider identity and dispatch | [sase-rr.5.2](sase-rr.5.2.md) | 2026-08-21 21:07:40 UTC |
+| sase | [`3d66071`](https://github.com/sase-org/sase/commit/3d66071d37ce85b736bbf9561f1be0a3dd872478) | fix(finalizers): canonicalize provider identity and dispatch | [sase-rr.5.2](sase-rr.5.2.md) | 2026-08-21 17:07:40 EDT |

@@ -16,7 +16,7 @@
 | implemented-by | [plan:202610/commit_publication_landing_repairs.md][1] | derived from the plan's `bead_id:` frontmatter field |
 | related | file:explicit:87ff881a17a8bfdab19da4bd | attached via sase artifact create --bead |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202610/commit_publication_landing_repairs.md
 
@@ -57,8 +57,14 @@ The background publisher from epic sase-1pt idles when it has no work. It conver
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1pt.9.1][1] | Need parent epic decisions and phase context before implementation | 1 |
+| read-by | [agent:research.39.cld][1] | research: find prove/re-prove measurements of the async publication epic | 1 |
+| read-by | [agent:research.39.final][2] | Verify measured async commit-stage latency for research.39 consolidation (resolve conflicting figures between reports) | 1 |
+| read-by | [agent:research.39.grk][3] | Need prove-phase measurements, landing residuals, and the original inline-restore rationale | 1 |
+| read-by | [agent:sase-1pt.9.1][4] | Need parent epic decisions and phase context before implementation | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1pt.9.1/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.39.cld/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.39.final/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.39.grk/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1pt.9.1/README.md
 
 <!-- sase:referenced-by:end -->

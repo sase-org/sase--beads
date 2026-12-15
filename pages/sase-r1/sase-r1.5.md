@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-r1](README.md) / sase-r1.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.080](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.080.md) · **Assignee:** `sase-r1.5` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.080](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.080.md) · **Assignee:** `sase-r1.5` · **Size:** medium
 **Created:** 2026-08-19 12:05:15 EDT · **Closed:** 2026-08-19 16:15:24 EDT
 **Plan:** [202608/update\_panel.md](https://github.com/sase-org/sase--plans/blob/main/202608/update_panel.md)
 

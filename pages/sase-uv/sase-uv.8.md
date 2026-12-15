@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-uv](README.md) / sase-uv.8
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0ex](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0ex.md) · **Assignee:** `sase-uv.8` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0ex](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0ex.md) · **Assignee:** `sase-uv.8` · **Size:** large
 **Created:** 2026-08-27 12:26:48 EDT · **Closed:** 2026-08-27 18:52:01 EDT
 **Plan:** [202608/ace\_tui\_responsiveness.md](https://github.com/sase-org/sase--plans/blob/main/202608/ace_tui_responsiveness.md)
 
@@ -25,7 +25,7 @@ viewport: wire the bounded read window through DirectAgentsDataProvider so a ref
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-uv.8](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-uv.8.md) | [sase-uv.8](sase-uv.8.md) | 2 |
+| [bbugyi200.athena.sase-uv.8](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-uv.8.md) | [sase-uv.8](sase-uv.8.md) | 2 |
 
 ## Commits
 

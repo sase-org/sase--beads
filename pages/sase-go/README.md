@@ -2,7 +2,7 @@
 
 [Bead Pages](../README.md) / sase-go
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **+1 reports:** +2
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** · untyped · **+1 reports:** +2
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-gn.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-gn.land/README.md) · **Assignee:** `sase-go` · **Size:** small
 **Created:** 2026-08-07 00:07:00 EDT · **Closed:** 2026-08-07 17:36:08 EDT
 

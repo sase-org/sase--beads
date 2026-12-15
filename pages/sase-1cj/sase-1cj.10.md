@@ -40,10 +40,12 @@ archive-source: extract human-typed prose from the enabled projects' canonical p
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1cj.10--2][1] | Need full phase scope before close decision | 2 |
-| read-by | [agent:sase-1cj.9--1][2] | Checking bead status to resolve epic-symbol exemptions for replay-harness close | 1 |
+| read-by | [agent:research.46.cld][1] | Research cross-machine prompt archive source for fleet data report | 1 |
+| read-by | [agent:sase-1cj.10--2][2] | Need full phase scope before close decision | 2 |
+| read-by | [agent:sase-1cj.9--1][3] | Checking bead status to resolve epic-symbol exemptions for replay-harness close | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1cj.10.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1cj.9.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.46.cld/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1cj.10.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1cj.9.md
 
 <!-- sase:referenced-by:end -->

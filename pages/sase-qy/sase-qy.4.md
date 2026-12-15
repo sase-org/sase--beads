@@ -3,9 +3,21 @@
 [Bead Pages](../README.md) / [sase-qy](README.md) / sase-qy.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.07r](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.07r.md) · **Assignee:** `sase-qy.4` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.07r](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.07r.md) · **Assignee:** `sase-qy.4` · **Size:** small
 **Created:** 2026-08-19 10:02:26 EDT · **Closed:** 2026-08-19 21:03:34 EDT
 **Plan:** [202608/artifacts\_persistent\_query\_bar.md](https://github.com/sase-org/sase--plans/blob/main/202608/artifacts_persistent_query_bar.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:sase-ra][1] | phase that proposed this as the remaining layout-order exception after the always-on query-bar grammar shipped. |
+
+[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-ra/README.md
+
+<!-- sase:links:end -->
 
 ## Description
 

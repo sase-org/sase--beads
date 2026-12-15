@@ -29,12 +29,6 @@ wire-cutover: bump the core pin and switch sase to the new binding names. Rename
 - **Depends on:** [sase-17m.2](sase-17m.2.md) ✓ · ⧖ 2026-09-23
 - **Blocks:** [sase-17m.4](sase-17m.4.md) ✓ · ⧖ 2026-09-23
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-17m.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-17m.3.md) | [sase-17m.3](sase-17m.3.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1hi.10](sase-1hi.10.md) / sase-1hi.10.7
 
 **Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.sase-1hi.10.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1hi.10.land.md) · **Assignee:** `sase-1hi.10.7.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.sase-1hi.10.land` · **Assignee:** `sase-1hi.10.7.land`
 **Created:** 2026-10-08 13:17:02 EDT
 **Plan:** [202610/plan\_decisions\_landing\_finish.md](https://github.com/sase-org/sase--plans/blob/main/202610/plan_decisions_landing_finish.md)
 
@@ -33,12 +33,6 @@ Finish the work the sase-1hi.10 land audit found incomplete or broken. ACE shows
 
 [2026-10-08T23:15:17Z · sase-1hi.10.7.land] LAND AUDIT (sase-1hi.10.7.land, master 67df4cfba5, sase-telegram db624d3): the epic is not complete. gate (.10.7.1): all nine code items are on master and the focused suites pass (173), but most owed item-10 tests are missing, and the stale_review, restamp, memory-guard and receipt-inbox tests are partial or check the wrong thing. cli (.10.7.2): complete. The -S helpers and selector cache keys survive 7922974062, the snapshot is current, and 93+293 tests pass. tui (.10.7.3): items 3, 5, 6 and 7 are done, and the 67df4cfba5 test split lost no tests. Two real defects remain. (a) The chosen-branch bold green tint never renders, because Textual layers spans by start offset and token spans win; the goldens show the chosen line in plain syntax colour. (b) The closed-modal stale reopen pushes a bare PlanApprovalModal with no dismiss callback or action runner, so a submit there is dropped. Also, the unscoped .gate-review-actions width went from 42 to 44, which changed the custom_gate and sudo rails (a generic-gate regression the plan forbade). goldens (.10.7.4): plan goldens updated and inspected, but they bake in defect (a) and the generic rail regression. telegram (.10.7.5): receipt headers, stale/error recovery, feedback settlement and the three-step budget are done (770 pass). The coder launch-failure claim ignores sase's real gate-turn followup_error and misreads side_effects errors. The expandable stage puts all choices into one blockquote detached from their decisions. Keyboard, external-settle, PDF, stale-refresh and retry tests are missing. Integration: no later commit reverted epic work. 1914591ab4 makes the _gate_source/_gate_caller pops defensive only (kept for legacy bundles). Remaining work is proposed as a child epic with parent_bead sase-1hi.10.7.
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.sase-1hi.10.7.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1hi.10.7.land.md) | [sase-1hi.10.7](sase-1hi.10.7.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -47,6 +41,6 @@ Finish the work the sase-1hi.10 land audit found incomplete or broken. ACE shows
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1hi.10.7.2][1] | Need epic DECISIONS | 2 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1hi.10.7.2/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1hi.10.7.2/README.md
 
 <!-- sase:referenced-by:end -->

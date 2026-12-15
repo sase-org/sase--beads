@@ -19,12 +19,6 @@ tg_scope: move the axe.routines.telegram routine from the shared chezmoi sase.ym
 
 [2026-11-20T14:30:44Z · sase-1tz.3.1.8] Moved axe.routines.telegram from shared chezmoi sase.yml to sase_athena.yml (apollo comment updated). Verified with real Rust-backed compose_axe_config: telegram+tg_outbound present on athena (declared by athena overlay, env/interval intact, zero diagnostics), absent on apollo/mac. Before-numbers recorded on bead; live apply is human-run.
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1tz.3.1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1tz.3.1.8/README.md) | [sase-1tz.3.1.8](sase-1tz.3.1.8.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

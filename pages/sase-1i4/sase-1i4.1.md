@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1i4](README.md) / sase-1i4.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.5s](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.5s.md) · **Assignee:** `sase-1i4.1` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.5s` · **Assignee:** `sase-1i4.1` · **Size:** small
 **Created:** 2026-10-08 06:37:33 EDT · **Closed:** 2026-10-08 06:52:28 EDT
 **Plan:** [202610/agent\_scope\_leak\_reaping.md](https://github.com/sase-org/sase--plans/blob/main/202610/agent_scope_leak_reaping.md)
 
@@ -44,7 +44,7 @@ escape-helpers: route the four fire-and-forget spawns reachable from an agent (b
 | read-by | [agent:sase-1i4.1][1] | Need the phase scope and design file | 1 |
 | read-by | [agent:sase-1i4.land][2] | Need proposed follow-up notes before close | 2 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1i4.1/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1i4.land/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1i4.1/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1i4.land/README.md
 
 <!-- sase:referenced-by:end -->

@@ -37,8 +37,10 @@ receipt: accept the SHA results write_result_marker actually writes, so passing 
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1pm.1][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:research.30.cld][1] | research: phase close timing in backlog epic chain | 1 |
+| read-by | [agent:sase-1pm.1][2] | Need the phase scope and design file | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1pm.1/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.30.cld/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1pm.1/README.md
 
 <!-- sase:referenced-by:end -->

@@ -25,7 +25,7 @@ catalog: make the ACE startup prompt-catalog rebuild worker stop holding wait_fo
 
 ## Dependencies
 
-- **Blocks:** [sase-iy.5](sase-iy.5.md) ◐ · ⧖ 2026-08-10
+- **Blocks:** [sase-iy.5](sase-iy.5.md) ✓ · ⧖ 2026-08-10
 
 ## Agents
 

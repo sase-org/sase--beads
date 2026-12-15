@@ -42,10 +42,12 @@ scope-key-cache: persist per-artifact scope keys fingerprinted by agent_meta.jso
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1jy.6--1][1] | Need phase scope and design for triage | 1 |
-| read-by | [agent:sase-1jy.land][2] | Need the child scope and notes | 1 |
+| read-by | [agent:sase-1jx.9--1][1] | Check existing tracked follow-up overlap with the clean-base failures from this phase | 1 |
+| read-by | [agent:sase-1jy.6--1][2] | Need phase scope and design for triage | 1 |
+| read-by | [agent:sase-1jy.land][3] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1jy.6.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1jy.land/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1jx.9.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1jy.6.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1jy.land/README.md
 
 <!-- sase:referenced-by:end -->

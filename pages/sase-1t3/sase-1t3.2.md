@@ -43,7 +43,9 @@ Verification: `just fmt` succeeded; `sase tool run check` 6274a4c67e72e8de6a5c63
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1t3.2--2][1] | Need assigned phase bead scope before closing after verification | 2 |
+| read-by | [agent:sase-1t3.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1t3.2.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1t3.land/README.md
 
 <!-- sase:referenced-by:end -->

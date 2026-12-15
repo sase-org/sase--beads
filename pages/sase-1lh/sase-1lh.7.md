@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-1lh](README.md) / sase-1lh.7
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** superseded · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-1lh.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1lh.land.md) · **Assignee:** `sase-1lh.7.land`
-**Created:** 2026-10-16 16:46:18 EDT
+**Created:** 2026-10-16 16:46:18 EDT · **Closed:** 2026-10-19 08:51:24 EDT
 **Plan:** [202610/sase\_1lh\_landing\_repair.md](https://github.com/sase-org/sase--plans/blob/main/202610/sase_1lh_landing_repair.md)
 
 <!-- sase:links:start -->
@@ -49,11 +49,7 @@ ADDITIONAL INDEPENDENT BLOCKERS, triaged through sase_new_task after all-status 
 
 NEXT: validated three-phase child epic sase_plan_finish_recapture_release.md, parent_bead sase-1lh.7: recapture-contract, release-integration, release-watch. --explain validation passed; descriptions refined; revalidation passed with zero warnings. Child epic is justified because host commits repair after coder turn, then separate no-edit watcher observes committed CI/publication. No tale may wait for its own commit. The child lander must confirm the release and then re-audit/close this epic normally, symvision, mark plan:202610/sase_1lh_landing_repair.md done, then re-audit parent sase-1lh including its saved post-release/stale-epic duties. No force-close for successful nested landing.
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1lh.7.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1lh.7.land.md) | [sase-1lh.7](sase-1lh.7.md) | 0 |
+[2026-10-19T12:51:24Z · sase-1mk.9.7.land] SUPERSEDED AFTER RELEASE PROOF: sase v0.18.0 is published and the compatible core, gates, install, corrected watcher, and required checks are verified. Stale release scope is superseded; preserved completed/canceled history and unrelated tracked work remain. Evidence: file:explicit:9081ec33b5a3236258f4df39.
 
 <!-- sase:referenced-by:start -->
 

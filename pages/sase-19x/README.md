@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-19x
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0s4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0s4.md) · **Assignee:** `sase-19x.land`
-**Created:** 2026-09-25 20:37:37 EDT
+**Created:** 2026-09-25 20:37:37 EDT · **Closed:** 2026-09-27 05:20:59 EDT
 **Plan:** [202609/agent\_data\_card\_blocks.md](https://github.com/sase-org/sase--plans/blob/main/202609/agent_data_card_blocks.md)
 
 <!-- sase:links:start -->
@@ -14,10 +14,12 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202609/agent_data_card_blocks.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| implemented-by | [plan:202609/card_block_scrollbar_closeout.md][2] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 15 automatic references — see [Referenced By](#referenced-by)._
+_Plus 18 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202609/agent_data_card_blocks.md
+[2]: https://github.com/sase-org/sase--plans/blob/main/202609/card_block_scrollbar_closeout.md
 
 <!-- sase:links:end -->
 
@@ -69,7 +71,7 @@ PROPOSED FOLLOW-UP outcomes (carry these into the final close note):
 | [sase-19x.1](sase-19x.1.md) | CardBlock data model, walkers and block anchors | ✓ closed | medium | 2026-09-25 | 1 | 1 |
 | [sase-19x.10](sase-19x.10.md) | User docs for card blocks | ✓ closed | small | 2026-09-25 | 1 | 1 |
 | [sase-19x.2](sase-19x.2.md) | Pure block cursor, block-mode decision and config key | ✓ closed | small | 2026-09-25 | 1 | 1 |
-| [sase-19x.3](sase-19x.3.md) | Session Reply cards emit one block per sase shell | ✓ closed | medium | 2026-09-25 | 1 | 1 |
+| [sase-19x.3](sase-19x.3.md) | Session Reply cards emit one block per sase shell | ✓ closed | medium | 2026-09-25 | 0 | 1 |
 | [sase-19x.4](sase-19x.4.md) | Blocks for the legacy followup\_agents Reply path | ✓ closed | small | 2026-09-25 | 1 | 1 |
 | [sase-19x.5](sase-19x.5.md) | Block-paged projection, newest landing and the card\_blocks flag | ✓ closed | medium | 2026-09-25 | 1 | 1 |
 | [sase-19x.6](sase-19x.6.md) | Block-spread and deck-spread block navigation and transitions | ✓ closed | medium | 2026-09-25 | 1 | 1 |
@@ -81,7 +83,7 @@ PROPOSED FOLLOW-UP outcomes (carry these into the final close note):
 
 ```mermaid
 flowchart TD
-    n0["sase-19x: Agent data card blocks - per-shell blocks for the session Reply card [in_progress]"]
+    n0["sase-19x: Agent data card blocks - per-shell blocks for the session Reply card [closed]"]
     n1["sase-19x.1: CardBlock data model, walkers and block anchors [closed]"]
     n2["sase-19x.10: User docs for card blocks [closed]"]
     n3["sase-19x.11: Finish card-block landing gaps [closed]"]
@@ -137,6 +139,7 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
+| [bbugyi200.athena.0t1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0t1.md) | [sase-19x](README.md) | 1 |
 | [bbugyi200.athena.sase-19x.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-19x.1.md) | [sase-19x.1](sase-19x.1.md) | 1 |
 | [bbugyi200.athena.sase-19x.10](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-19x.10/README.md) | [sase-19x.10](sase-19x.10.md) | 1 |
 | [bbugyi200.athena.sase-19x.11.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-19x.11.1.md) | [sase-19x.11.1](sase-19x.11.1.md) | 1 |
@@ -146,16 +149,13 @@ flowchart TD
 | [bbugyi200.athena.sase-19x.11.5.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-19x.11.5.1/README.md) | [sase-19x.11.5.1](sase-19x.11.5.1.md) | 1 |
 | [bbugyi200.athena.sase-19x.11.5.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-19x.11.5.2/README.md) | [sase-19x.11.5.2](sase-19x.11.5.2.md) | 1 |
 | [bbugyi200.athena.sase-19x.11.5.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-19x.11.5.land/README.md) | [sase-19x.11.5](sase-19x.11.5.md) | 1 |
-| [bbugyi200.athena.sase-19x.11.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-19x.11.land.md) | [sase-19x.11](sase-19x.11.md) | 0 |
 | [bbugyi200.athena.sase-19x.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-19x.2.md) | [sase-19x.2](sase-19x.2.md) | 1 |
-| [bbugyi200.athena.sase-19x.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-19x.3/README.md) | [sase-19x.3](sase-19x.3.md) | 0 |
 | [bbugyi200.athena.sase-19x.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-19x.4.md) | [sase-19x.4](sase-19x.4.md) | 1 |
 | [bbugyi200.athena.sase-19x.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-19x.5.md) | [sase-19x.5](sase-19x.5.md) | 1 |
 | [bbugyi200.athena.sase-19x.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-19x.6/README.md) | [sase-19x.6](sase-19x.6.md) | 1 |
 | [bbugyi200.athena.sase-19x.7](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-19x.7.md) | [sase-19x.7](sase-19x.7.md) | 1 |
 | [bbugyi200.athena.sase-19x.8](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-19x.8.md) | [sase-19x.8](sase-19x.8.md) | 1 |
 | [bbugyi200.athena.sase-19x.9](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-19x.9.md) | [sase-19x.9](sase-19x.9.md) | 2 |
-| [bbugyi200.athena.sase-19x.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-19x.land.md) | [sase-19x](README.md) | 0 |
 
 ## Commits
 
@@ -179,6 +179,7 @@ flowchart TD
 | sase | [`74c89a6`](https://github.com/sase-org/sase/commit/74c89a6385bd38d1cd390d2ef833a5529ab1a796) | docs(memory): restore creation-reason contract in generated bead memory | [sase-19x.11.5.2](sase-19x.11.5.2.md) | 2026-09-26 17:21:25 EDT |
 | sase | [`e952415`](https://github.com/sase-org/sase/commit/e95241543d74aa677f88be8bf38838e1f1a7a45e) | refactor(decks): publish scrollbar sync helper as sync\_scrollbar\_position | [sase-19x.11.5.1](sase-19x.11.5.1.md) | 2026-09-26 17:26:30 EDT |
 | sase--plans | [`sase--plans@ec14f1b`](https://github.com/sase-org/sase--plans/commit/ec14f1bcf911ded98aa241cca5a00be35556253c) | docs(plans): mark card-block landing repair and gaps complete | [sase-19x.11.5](sase-19x.11.5.md) | 2026-09-26 17:49:00 EDT |
+| sase | [`3c28b03`](https://github.com/sase-org/sase/commit/3c28b0327434c456020bc2a62873ce4e94549763) | fix(ace): reset Main scroll via helper on new-subject spread swap (sase-19x) | [sase-19x](README.md) | 2026-09-26 19:04:36 EDT |
 
 <!-- sase:referenced-by:start -->
 
@@ -186,36 +187,42 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:research.2l.cdx][1] | Need the card-block epic scope and recorded UX context for independent implementation research | 1 |
-| read-by | [agent:research.2l.final][2] | Understand planned card-block behavior and existing deck/card view modes before UX recommendation | 1 |
-| read-by | [agent:research.2l.gem][3] | Research context on card blocks and spread/paged view UX | 1 |
-| read-by | [agent:research.2l.grk][4] | Need epic context for card blocks before researching spread/paged UX | 1 |
-| read-by | [agent:research.2l.mus][5] | Need card-blocks epic context for spread-paged UX research | 1 |
-| read-by | [agent:research.f.cdx][6] | Need the epic's card-block scope and intended follow-on UX context | 2 |
-| read-by | [agent:research.f.gem][7] | understand card blocks context for spread vs paged view research | 1 |
-| read-by | [agent:research.f.mus][8] | research spread paged deck card UX context | 1 |
-| read-by | [agent:sase-19f.6.3--1][9] | triage symvision owner status | 1 |
-| read-by | [agent:sase-19f.6.4.land][10] | Determine whether active ancestor owns stale phase-4 symbol exemptions | 1 |
-| read-by | [agent:sase-19i.7.3.3.1--1][11] | check if parent epic still open for re-keying symbols | 1 |
-| read-by | [agent:sase-19x.6][12] | Need epic status | 1 |
-| read-by | [agent:sase-1aa.5.land][13] | Need whether stale sase-19x.4 epic-symbol entries are already a discovered issue | 1 |
-| read-by | [agent:sase-1af.5.land][14] | Need whether the open card-blocks epic still owns the surviving card_blocks definition | 1 |
-| read-by | [agent:sase-1ag.land][15] | Need epic notes to see whether stale sase-19x.4 epic-symbol entries are already recorded | 1 |
+| read-by | [agent:0t1--1][1] | card-block scrollbar closeout: verify epic/phase status before reporting fix complete | 1 |
+| read-by | [agent:research.2l.cdx][2] | Need the card-block epic scope and recorded UX context for independent implementation research | 1 |
+| read-by | [agent:research.2l.final][3] | Understand planned card-block behavior and existing deck/card view modes before UX recommendation | 1 |
+| read-by | [agent:research.2l.gem][4] | Research context on card blocks and spread/paged view UX | 1 |
+| read-by | [agent:research.2l.grk][5] | Need epic context for card blocks before researching spread/paged UX | 1 |
+| read-by | [agent:research.2l.mus][6] | Need card-blocks epic context for spread-paged UX research | 1 |
+| read-by | [agent:research.f.cdx][7] | Need the epic's card-block scope and intended follow-on UX context | 2 |
+| read-by | [agent:research.f.gem][8] | understand card blocks context for spread vs paged view research | 1 |
+| read-by | [agent:research.f.mus][9] | research spread paged deck card UX context | 1 |
+| read-by | [agent:research.q.cld][10] | Check prerequisite/status for E6-E8 re-evaluation | 1 |
+| read-by | [agent:sase-19f.6.3--1][11] | triage symvision owner status | 1 |
+| read-by | [agent:sase-19f.6.4.land][12] | Determine whether active ancestor owns stale phase-4 symbol exemptions | 1 |
+| read-by | [agent:sase-19i.7.3.3.1--1][13] | check if parent epic still open for re-keying symbols | 1 |
+| read-by | [agent:sase-19x.11.5.land][14] | Need root parent scope and notes for possible recursive landing | 2 |
+| read-by | [agent:sase-19x.6][15] | Need epic status | 1 |
+| read-by | [agent:sase-1aa.5.land][16] | Need whether stale sase-19x.4 epic-symbol entries are already a discovered issue | 1 |
+| read-by | [agent:sase-1af.5.land][17] | Need whether the open card-blocks epic still owns the surviving card_blocks definition | 1 |
+| read-by | [agent:sase-1ag.land][18] | Need epic notes to see whether stale sase-19x.4 epic-symbol entries are already recorded | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.2l.cdx/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.2l.final/README.md
-[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.2l.gem/README.md
-[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.2l.grk/README.md
-[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.2l.mus/README.md
-[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.f.cdx/README.md
-[7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.f.gem/README.md
-[8]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.f.mus/README.md
-[9]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-19f.6.3.md
-[10]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-19f.6.4.land/README.md
-[11]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-19i.7.3.3.1.md
-[12]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-19x.6/README.md
-[13]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1aa.5.land/README.md
-[14]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1af.5.land/README.md
-[15]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ag.land/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0t1.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.2l.cdx/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.2l.final/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.2l.gem/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.2l.grk/README.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.2l.mus/README.md
+[7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.f.cdx/README.md
+[8]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.f.gem/README.md
+[9]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.f.mus/README.md
+[10]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.q.cld/README.md
+[11]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-19f.6.3.md
+[12]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-19f.6.4.land/README.md
+[13]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-19i.7.3.3.1.md
+[14]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-19x.11.5.land/README.md
+[15]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-19x.6/README.md
+[16]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1aa.5.land/README.md
+[17]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1af.5.land/README.md
+[18]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ag.land/README.md
 
 <!-- sase:referenced-by:end -->

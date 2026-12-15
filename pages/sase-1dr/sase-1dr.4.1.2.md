@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1dr.4.1](sase-1dr.4.1.md) / sase-1dr.4.1.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.sase-1dr.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1dr.4.md) · **Assignee:** `sase-1dr.4.1.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.sase-1dr.4` · **Assignee:** `sase-1dr.4.1.2` · **Size:** medium
 **Created:** 2026-09-30 20:38:53 EDT · **Closed:** 2026-09-30 22:01:22 EDT
 **Plan:** [202609/memory\_history\_core.md](https://github.com/sase-org/sase--plans/blob/main/202609/memory_history_core.md)
 
@@ -43,7 +43,7 @@ classify: assign every committed version a class, a hidden-by-default bit, a sum
 | read-by | [agent:sase-1dr.4.1.2][1] | Need the phase scope and design file | 2 |
 | read-by | [agent:sase-1dr.4.1.land][2] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1dr.4.1.2/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1dr.4.1.land/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1dr.4.1.2/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1dr.4.1.land/README.md
 
 <!-- sase:referenced-by:end -->

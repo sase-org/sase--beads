@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-12z](README.md) / sase-12z.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-12z.land--1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-12z.land.md) · **Assignee:** `sase-12z.5.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-12z.land--1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-12z.land.md) · **Assignee:** `sase-12z.5.land`
 **Created:** 2026-09-18 20:31:30 EDT · **Closed:** 2026-09-20 12:34:53 EDT
 **Plan:** [202609/finish\_screenshot\_maintenance.md](https://github.com/sase-org/sase--plans/blob/main/202609/finish_screenshot_maintenance.md)
 

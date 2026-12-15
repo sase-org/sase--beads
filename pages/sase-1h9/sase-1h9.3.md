@@ -38,7 +38,9 @@ owned-turn-handoffs: share the SASE_FINALIZER_OWNED_TURN guard that gate turns a
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1h9.3][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-1h9.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1h9.3/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1h9.land/README.md
 
 <!-- sase:referenced-by:end -->

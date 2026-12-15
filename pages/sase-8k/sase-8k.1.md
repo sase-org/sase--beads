@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-8k](README.md) / sase-8k.1
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-8k.1` · **Size:** medium
-**Created:** 2026-07-22 14:53:34 UTC · **Closed:** 2026-07-22 15:50:11 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-8k.1` · **Size:** medium
+**Created:** 2026-07-22 10:53:34 EDT · **Closed:** 2026-07-22 11:50:11 EDT
 **Plan:** [sase/repos/plans/202607/agents\_sidecar\_repo.md](https://github.com/sase-org/sase--plans/blob/main/sase/repos/plans/202607/agents_sidecar_repo.md)
 
 ## Description
@@ -13,21 +13,20 @@
 
 ## Notes
 
-COMMIT: 9389dd258
+[2026-07-22T15:51:24Z · bryanbugyi34@gmail.com] COMMIT: 9389dd258
 
 ## Dependencies
 
-- **Blocks:** [sase-8k.3](sase-8k.3.md) ✓
+- **Blocks:** [sase-8k.3](sase-8k.3.md) ✓ · ⧖ 2026-07-22
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-8k.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-8k.1/README.md) | [sase-8k.1](sase-8k.1.md) | 1 |
-| [bbugyi200.athena.sase-8k.1--code](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-8k.1.md#member-code) | [sase-8k.1](sase-8k.1.md) | 0 |
+| [bbugyi200.athena.sase-8k.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-8k.1.md) | [sase-8k.1](sase-8k.1.md) | 1 |
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`770ad01`](https://github.com/sase-org/sase/commit/770ad01ab111e5454d375ec786a1e60cb64c775d) | feat(config)!: add machine identity initialization (sase-8k.1) | [sase-8k.1](sase-8k.1.md) | 2026-07-22 15:51:28 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`770ad01`](https://github.com/sase-org/sase/commit/770ad01ab111e5454d375ec786a1e60cb64c775d) | feat(config)!: add machine identity initialization (sase-8k.1) | [sase-8k.1](sase-8k.1.md) | 2026-07-22 11:51:28 EDT |

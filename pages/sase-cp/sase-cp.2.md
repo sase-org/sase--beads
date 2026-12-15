@@ -4,7 +4,7 @@
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.qn](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.qn/README.md) · **Assignee:** `sase-cp.2` · **Size:** small
-**Created:** 2026-07-31 19:01:04 UTC · **Closed:** 2026-07-31 19:40:32 UTC
+**Created:** 2026-07-31 15:01:04 EDT · **Closed:** 2026-07-31 15:40:32 EDT
 **Plan:** [202607/sase\_beads\_memory.md](https://github.com/sase-org/sase--plans/blob/main/202607/sase_beads_memory.md)
 
 ## Description
@@ -19,8 +19,8 @@ retire: delete the skill source and every in-repo reference to it, including the
 
 ## Dependencies
 
-- **Depends on:** [sase-cp.1](sase-cp.1.md) ✓
-- **Blocks:** [sase-cp.3](sase-cp.3.md) ✓
+- **Depends on:** [sase-cp.1](sase-cp.1.md) ✓ · ⧖ 2026-07-31
+- **Blocks:** [sase-cp.3](sase-cp.3.md) ✓ · ⧖ 2026-07-31
 
 ## Agents
 
@@ -30,7 +30,7 @@ retire: delete the skill source and every in-repo reference to it, including the
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`642b4f4`](https://github.com/sase-org/sase/commit/642b4f490b302311ce5b737ac76d3720f4404f01) | feat(memory): retire bundled sase\_beads skill source | [sase-cp.2](sase-cp.2.md) | 2026-07-31 19:43:03 |
-| sase--plans | [`sase--plans@5aa2ae3`](https://github.com/sase-org/sase--plans/commit/5aa2ae3710264aa1f1e9f88c2ed0716c41869c93) | docs: link sase\_beads\_memory prompt provenance | [sase-cp.2](sase-cp.2.md) | 2026-07-31 19:44:06 |
+| sase | [`642b4f4`](https://github.com/sase-org/sase/commit/642b4f490b302311ce5b737ac76d3720f4404f01) | feat(memory): retire bundled sase\_beads skill source | [sase-cp.2](sase-cp.2.md) | 2026-07-31 15:43:03 EDT |
+| sase--plans | [`sase--plans@5aa2ae3`](https://github.com/sase-org/sase--plans/commit/5aa2ae3710264aa1f1e9f88c2ed0716c41869c93) | docs: link sase\_beads\_memory prompt provenance | [sase-cp.2](sase-cp.2.md) | 2026-07-31 15:44:06 EDT |

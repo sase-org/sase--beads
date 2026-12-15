@@ -2,7 +2,7 @@
 
 [Bead Pages](../README.md) / sase-e2
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **+1 reports:** +26 · **↺ Reopened:** ↺2
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** · untyped · **+1 reports:** +26 · **↺ Reopened:** ↺2
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.toobig-1e.split\_file.src.sase.agents\_sync.prompt\_archive.publish.0](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.toobig-1e.split_file.src.sase.agents_sync.prompt_archive.publish.0/README.md) · **Assignee:** `sase-e2` · **Size:** medium
 **Created:** 2026-08-02 07:09:28 EDT · **Closed:** 2026-08-06 16:00:19 EDT
 

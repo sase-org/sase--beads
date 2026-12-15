@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-cc
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** · untyped
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-cc`
-**Created:** 2026-07-31 15:08:58 UTC · **Closed:** 2026-08-01 12:16:59 UTC
+**Created:** 2026-07-31 11:08:58 EDT · **Closed:** 2026-08-01 08:16:59 EDT
 
 ## Description
 
@@ -39,7 +39,7 @@ flowchart TD
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase-core | [`sase-core@f6803eb`](https://github.com/sase-org/sase-core/commit/f6803ebc747eac6fd3237a5b1aa7895afa851d3c) | feat(bead): align Rust compact list presentation | [sase-cc](README.md) | 2026-08-01 12:19:42 |
-| sase | [`21dab89`](https://github.com/sase-org/sase/commit/21dab89e667ad97aa6a11a7f20821b248fe1ab36) | test(bead): update compact list parity rationale | [sase-cc](README.md) | 2026-08-01 12:20:22 |
+| sase-core | [`sase-core@f6803eb`](https://github.com/sase-org/sase-core/commit/f6803ebc747eac6fd3237a5b1aa7895afa851d3c) | feat(bead): align Rust compact list presentation | [sase-cc](README.md) | 2026-08-01 08:19:42 EDT |
+| sase | [`21dab89`](https://github.com/sase-org/sase/commit/21dab89e667ad97aa6a11a7f20821b248fe1ab36) | test(bead): update compact list parity rationale | [sase-cc](README.md) | 2026-08-01 08:20:22 EDT |

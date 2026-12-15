@@ -7,9 +7,29 @@
 **Created:** 2026-08-12 09:05:51 EDT
 **Plan:** [202608/axe\_chop\_overrun\_indicator.md](https://github.com/sase-org/sase--plans/blob/main/202608/axe_chop_overrun_indicator.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/axe_chop_overrun_indicator.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:sase-1hd][2] | Epic marking jobs that outrun their routine interval; the waits routine overruns (24.4s vs 10s) largely because of this scan |
+| related | [bead:sase-q1][3] | that in-progress epic already tracks a third stale ACE PNG golden from the same visual run (tests/ace/tui/visual/test_ace_png_snapshots_axe.py::test_axe_chop_overrun_narrow_png_snapshot, 38412/809216 changed pixels), recorded on the epic... |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/axe_chop_overrun_indicator.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1hd/README.md
+[3]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-q1/README.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 The AXE tab visibly marks every chop whose run time reaches or exceeds its lumberjack's interval — on the sidebar row, in the lumberjack overview table, and in the chop detail header — so the operator can tell at a glance which chop is stretching its lumberjack's cycle and needs a longer interval or a lumberjack of its own.
+
+## Notes
+
+[2026-08-17T00:33:53Z · sase-ns.land--1] DISCOVERED ISSUE: the AXE chop-overrun narrow PNG golden is stale on master f8b4ebb11, credibly caused by this epic's phase sase-jx.4 ('Render the overrun mark across the AXE tab'). REPRODUCTION (workspace sase_14, clean master, after a from-scratch 'just install'): '.venv/bin/pytest -q -n 0 -m visual tests/ace/tui/visual/' -> 16 failed, 681 passed, 14 deselected in 1506s; one of the sixteen is tests/ace/tui/visual/test_ace_png_snapshots_axe.py::test_axe_chop_overrun_narrow_png_snapshot. Magnitude (.pytest_cache/sase-visual summary.txt): 38412/809216 changed pixels (4.75%), 38383 material (4.74%), expected and actual both 872x928 — a content-scale change, not sub-pixel renderer noise. CAUSAL LINK: the node's fixture is named for this epic's feature (chop overrun in the narrow AXE layout) and sase-jx.4 is the phase that added the overrun mark to the sidebar row, lumberjack overview table, and chop detail header; no PNG golden was regenerated. IMPACT is contained: the visual suite is excluded from 'just test' and 'just test-cost', so 'just check' and 'just check-full' stay green and no landing agent is blocked — consistent with the owner's 2026-08-14 decision to deprioritize PNG drift (see closed sase-l8/sase-dl). Recorded here rather than as a task because this epic is active and owns the change; its land agent should confirm the diff shows only the intended overrun mark and then regenerate this golden with --sase-update-visual-snapshots. Reported by the task-bead triage agent, 2026-08-16.
 
 ## Phases
 
@@ -70,12 +90,9 @@ flowchart TD
 | [bbugyi200.athena.sase-jx.5.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-jx.5.1/README.md) | [sase-jx.5.1](sase-jx.5.1.md) | 1 |
 | [bbugyi200.athena.sase-jx.5.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-jx.5.2/README.md) | [sase-jx.5.2](sase-jx.5.2.md) | 1 |
 | [bbugyi200.athena.sase-jx.5.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-jx.5.3/README.md) | [sase-jx.5.3](sase-jx.5.3.md) | 1 |
-| [bbugyi200.athena.sase-jx.5.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-jx.5.4/README.md) | [sase-jx.5.4](sase-jx.5.4.md) | 0 |
 | [bbugyi200.athena.sase-jx.5.5.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-jx.5.5.1/README.md) | [sase-jx.5.5.1](sase-jx.5.5.1.md) | 1 |
 | [bbugyi200.athena.sase-jx.5.5.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-jx.5.5.2/README.md) | [sase-jx.5.5.2](sase-jx.5.5.2.md) | 1 |
-| [bbugyi200.athena.sase-jx.5.5.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-jx.5.5.land.md) | [sase-jx.5.5](sase-jx.5.5.md) | 2 |
-| [bbugyi200.athena.sase-jx.5.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-jx.5.land/README.md) | [sase-jx.5](sase-jx.5.md) | 0 |
-| [bbugyi200.athena.sase-jx.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-jx.land/README.md) | [sase-jx](README.md) | 0 |
+| [bbugyi200.athena.sase-jx.5.5.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-jx.5.5.land.md) | [sase-jx.5.5](sase-jx.5.5.md) | 2 |
 
 ## Commits
 

@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / sase-jw
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **+1 reports:** +1 · **↺ Reopened:** ↺1
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.yc](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.yc.md) · **Assignee:** `sase-jw` · **Size:** small
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** · untyped · **+1 reports:** +1 · **↺ Reopened:** ↺1
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.yc](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.yc.md) · **Assignee:** `sase-jw` · **Size:** small
 **Created:** 2026-08-12 08:31:14 EDT · **Closed:** 2026-08-15 19:23:12 EDT
 
 ## Previously Closed
@@ -13,6 +13,20 @@
 > Backlog cut to seven (owner-requested, 2026-08-12): workspace state, not a repo defect. sase_17's linked sase-core checkout being 8 commits behind origin/master is transient per-workspace environment drift that one fast-forward pull (or 'just install', which rebuilds sase_core_rs from the checkout) clears -- there is no change to make in this repo, and the same class of staleness resolves itself on any workspace an agent refreshes. What IS a real defect is that the documented self-service remediation ('sase repo open sase-core') is broken, and that is tracked by sase-jv, which stays open in the seven. Reopen with a +1 if stale linked checkouts recur after sase-jv is fixed, which would point at the auto_clone refresh path rather than one workspace.
 >
 > Reopened 2026-08-15T22:41:29Z by a +1 from @sase-me--1
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:sase-jv][1] | sase repo open's primary_dir resolution bug for the sase-core linked repo blocked this task's documented self-service remediation path ('sase repo open sase-core' then update); a worker on this task likely needs to update the checkout di... |
+| related | [bead:sase-pj][2] | 'sase_17 workspace's linked sase-core checkout is 8 commits stale, breaking just check/just install'. Same family (a workspace's linked-repo checkout out of step with what the venv expects) but a different root cause: sase-jw is a STALE... |
+
+[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-jv/README.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-pj/README.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -66,6 +80,10 @@ Verified as unrelated to my own change: git status shows only files this plan to
 [2026-08-15T23:23:12Z · sase-jw] Verified the reopened auto_clone refresh defect and fixed it. Reproduced the class of failure: ensure_git_clone_at / sase repo open reuse a valid linked sase-core clone without fetching, so a clean master/main can sit strictly behind origin while just install rebuilds missing bindings from that stale source (sase-me +1: v0.27.8 vs origin v0.27.9). Added refresh_clean_linked_checkout to materialize_linked_repo_workspace (used by sase repo open and launch rematerialize) and hooked tools/refresh_linked_checkout into just _setup / rust-install / rust-dev-install. Fast-forward only; dirty, detached, and diverged checkouts are left unchanged; SASE_ALLOW_STALE_CORE=1 skips the Justfile hook. Tests: tests/test_linked_repo_workspaces.py 14 passed, including behind-origin ff, dirty leave-alone, and diverged no-reset. This workspace's linked sase-core is v0.27.9 and up to date with origin/master; sase repo open sase-core succeeds. just check fmt-py-check fails on unmodified tests/ace/tui/test_proc_producer_inventory.py (ruff wants _proc_type_from_keyword on one line) — recorded as DISCOVERED ISSUE on in-progress epic sase-m9.3.1. Every other just check gate passed, including test-scoped which escalated to the full suite because Justfile changed.
 
 [2026-08-15T23:24:53Z · sase-jw] Verified the reopened auto_clone refresh defect and fixed it. Reproduced the class of failure: ensure_git_clone_at / sase repo open reuse a valid linked sase-core clone without fetching, so a clean master/main can sit strictly behind origin while just install rebuilds missing bindings from that stale source (sase-me +1: v0.27.8 vs origin v0.27.9). Added refresh_clean_linked_checkout to materialize_linked_repo_workspace (used by sase repo open and launch rematerialize) and hooked tools/refresh_linked_checkout into just _setup / rust-install / rust-dev-install. Fast-forward only; dirty, detached, and diverged checkouts are left unchanged; SASE_ALLOW_STALE_CORE=1 skips the Justfile hook. Tests: tests/test_linked_repo_workspaces.py including behind-origin ff, dirty leave-alone, and diverged no-reset. This workspace's linked sase-core is current with origin/master; sase repo open sase-core succeeds.
+
+[2026-08-15T23:31:29Z · sase-jw] Verified the auto-refresh fix is landed and still holds: linked sase-core is v0.27.9 and matches origin/master; refresh_clean_linked_checkout runs after linked-repo materialize and from just _setup / rust-install / rust-dev-install via tools/refresh_linked_checkout; dirty/detached/diverged trees stay untouched; SASE_ALLOW_STALE_CORE=1 skips the Justfile hook. Implementation is already committed as 41e5176e8. The leftover untracked agent-tribes/.agent_directive_persistence.lock is runtime lock state from directive persistence, not part of this task, and was not committed.
+
+[2026-08-25T21:59:23Z · bryanbugyi34@gmail.com] MIGRATED: linked as related/sase-jv
 
 ## +1 Evidence
 

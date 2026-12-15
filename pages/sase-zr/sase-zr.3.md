@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-zr](README.md) / sase-zr.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.athena.0js` · **Assignee:** `sase-zr.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0js](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0js.md) · **Assignee:** `sase-zr.3` · **Size:** medium
 **Created:** 2026-09-12 05:06:16 EDT · **Closed:** 2026-09-14 11:13:45 EDT
 **Plan:** [202609/prompt\_gate\_approval.md](https://github.com/sase-org/sase--plans/blob/main/202609/prompt_gate_approval.md)
 
@@ -25,6 +25,7 @@ ace-immediate-projection: Update neutral plan and generic gate submissions in sa
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.sase-zr.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-zr.3/README.md) | [sase-zr.3](sase-zr.3.md) | 1 |
+| [bbugyi200.athena.sase-zr.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-zr.3/README.md) | [sase-zr.3](sase-zr.3.md) | 0 |
 
 ## Commits
 

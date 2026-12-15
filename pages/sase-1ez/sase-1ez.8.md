@@ -30,9 +30,3 @@ acceptance: on a TUI restarted onto the landed code, capture a busy hour plus a 
 - **Depends on:** [sase-1ez.5](sase-1ez.5.md) ✓ · ⧖ 2026-10-02
 - **Depends on:** [sase-1ez.6](sase-1ez.6.md) ✓ · ⧖ 2026-10-02
 - **Depends on:** [sase-1ez.7](sase-1ez.7.md) ✓ · ⧖ 2026-10-02
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1ez.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ez.8/README.md) | [sase-1ez.8](sase-1ez.8.md) | 0 |

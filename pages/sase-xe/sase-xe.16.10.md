@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-xe.16](sase-xe.16.md) / sase-xe.16.10
 
-**Status:** ○ open · **Type:** ↳ phase · **↺ Reopened:** ↺1
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.athena.08c` · **Assignee:** `sase-xe.16.10` · **Size:** medium
-**Created:** 2026-09-08 10:21:40 EDT
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase · **↺ Reopened:** ↺1
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.08c](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.08c.md) · **Assignee:** `sase-xe.16.10` · **Size:** medium
+**Created:** 2026-09-08 10:21:40 EDT · **Closed:** 2026-09-26 23:16:34 EDT
 **Plan:** [202609/remote\_dispatch\_completion.md](https://github.com/sase-org/sase--plans/blob/main/202609/remote_dispatch_completion.md)
 
 ## Previously Closed
@@ -41,6 +41,8 @@ live-apollo-proof: write the target-preparation runbook (docs/) covering support
 
 [2026-09-09T15:39:54Z · sase-xe.16.11.5] LIVE PROOF UPDATE from sase-xe.16.11.5: Tailscale Serve on Apollo is configured (HTTPS root -> 127.0.0.1:7629). Canonical init enrolled apollo; authenticated hello ok protocol 1; doctor dispatch OK. ACE Fleet shows Apollo rows/counts after adapter repair. Remaining unmet: Athena dispatch receipt/deadline, TUI output/stop of a newly launched remote observation agent. Do not treat this as phase close.
 
+[2026-09-27T03:16:34Z · sase-1aq.10.7.5.3] live_matrix 2026-09-27T03:05Z: runbook + live end-to-end proof. Runbook docs/remote_dispatch.md present and linked (note 5/7). Builds: Apollo sase 0.17.1+1549.g64fae010f.dirty + core 0.34.73+46.ge44af7d40, Athena sase 0.17.1+1540.g63d2bdcea.dirty + same core; gateway loopback healthy 0.34.73 proto 2; Serve node-specific HTTPS->127.0.0.1:7629 (note 3 blocker cleared per note 10). Bootstrap/enrollment: apollo enrolled sase-host, hello ok, doctor dispatch OK (this turn). Launches: dispatch-a464978f + dispatch-39f835d3 live with receipts. TUI follow/output/stop: follow proved (note 3), stop proved exact (10.7.1 + this turn), output via content units + stale-row negative. Restart recovery: 10.2 proof + service 0 restarts. Mac pass best-effort per description, not a gate. Skew + clean-base launch reds are follow-ups.
+
 ## Dependencies
 
 - **Depends on:** [sase-xe.16.2](sase-xe.16.2.md) ✓ · ⧖ 2026-09-08
@@ -51,10 +53,22 @@ live-apollo-proof: write the target-preparation runbook (docs/) covering support
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-xe.16.10](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-xe.16.10.md) | [sase-xe.16.10](sase-xe.16.10.md) | 1 |
+| [bbugyi200.athena.sase-xe.16.10](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-xe.16.10.md) | [sase-xe.16.10](sase-xe.16.10.md) | 1 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`890660e`](https://github.com/sase-org/sase/commit/890660e257526d3c8fd1d78ec3e0ab53a062321c) | docs(dispatch): add remote setup runbook | [sase-xe.16.10](sase-xe.16.10.md) | 2026-09-08 20:49:56 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1aq.10.7.2][1] | Need dispatch chain status for viewer_matrix landing audit | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1aq.10.7.2/README.md
+
+<!-- sase:referenced-by:end -->

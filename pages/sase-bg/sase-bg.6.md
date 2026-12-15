@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-bg](README.md) / sase-bg.6
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-bg.6` · **Size:** medium
-**Created:** 2026-07-30 22:55:41 UTC · **Closed:** 2026-07-30 23:10:21 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-bg.6` · **Size:** medium
+**Created:** 2026-07-30 18:55:41 EDT · **Closed:** 2026-07-30 19:10:21 EDT
 **Plan:** [202607/task\_beads.md](https://github.com/sase-org/sase--plans/blob/main/202607/task_beads.md)
 
 ## Description
@@ -21,7 +21,7 @@ xprompts: delete the bd/next xprompt and its doc/test references, redirect bd/wo
 
 ## Dependencies
 
-- **Blocks:** [sase-bg.7](sase-bg.7.md) ✓
+- **Blocks:** [sase-bg.7](sase-bg.7.md) ✓ · ⧖ 2026-07-30
 
 ## Agents
 
@@ -31,6 +31,6 @@ xprompts: delete the bd/next xprompt and its doc/test references, redirect bd/wo
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`cf4088f`](https://github.com/sase-org/sase/commit/cf4088f751c30827fb016c17d3697bbc02fb6cdc) | feat!: replace bd/next with task bead workflow | [sase-bg.6](sase-bg.6.md) | 2026-07-30 23:11:54 |
+| sase | [`cf4088f`](https://github.com/sase-org/sase/commit/cf4088f751c30827fb016c17d3697bbc02fb6cdc) | feat!: replace bd/next with task bead workflow | [sase-bg.6](sase-bg.6.md) | 2026-07-30 19:11:54 EDT |

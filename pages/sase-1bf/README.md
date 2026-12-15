@@ -67,7 +67,7 @@ Land agent's earlier triage note #2 pointer: sase-1an +1'd for the clippy-drift 
 | [sase-1bf.3](sase-1bf.3.md) | Dead-launch backstop pass and liveness-aware pressure | ✓ closed | medium | 2026-09-27 | 1 | 2 |
 | [sase-1bf.4](sase-1bf.4.md) | Truthful disk attribution under pressure | ✓ closed | medium | 2026-09-27 | 1 | 1 |
 | [sase-1bf.5](sase-1bf.5.md) | Retention for visual snapshot run reports | ✓ closed | small | 2026-09-27 | 1 | 1 |
-| [sase-1bf.6](sase-1bf.6.md) | Integrated acceptance on apollo and athena | ✓ closed | small | 2026-09-27 | 1 | 0 |
+| [sase-1bf.6](sase-1bf.6.md) | Integrated acceptance on apollo and athena | ✓ closed | small | 2026-09-27 | 0 | 0 |
 
 ## Lineage
 
@@ -105,7 +105,6 @@ flowchart TD
 | [bbugyi200.apollo.sase-1bf.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1bf.3.md) | [sase-1bf.3](sase-1bf.3.md) | 2 |
 | [bbugyi200.apollo.sase-1bf.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1bf.4.md) | [sase-1bf.4](sase-1bf.4.md) | 1 |
 | [bbugyi200.apollo.sase-1bf.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1bf.5/README.md) | [sase-1bf.5](sase-1bf.5.md) | 1 |
-| [bbugyi200.apollo.sase-1bf.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1bf.6/README.md) | [sase-1bf.6](sase-1bf.6.md) | 0 |
 | [bbugyi200.apollo.sase-1bf.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1bf.land.md) | [sase-1bf](README.md) | 3 |
 
 ## Commits
@@ -132,6 +131,6 @@ flowchart TD
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1bf.1--a][1] | parent scope for phase close check | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1bf.1.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1bf.1.md
 
 <!-- sase:referenced-by:end -->

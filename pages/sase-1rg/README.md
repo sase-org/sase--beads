@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202611/agent_health_watch_fixes.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 7 automatic references — see [Referenced By](#referenced-by)._
+_Plus 8 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202611/agent_health_watch_fixes.md
 
@@ -143,6 +143,7 @@ flowchart TD
 | read-by | [agent:sase-1rg.5][5] | Need epic DECISIONS and design | 2 |
 | read-by | [agent:sase-1rg.7--1][6] | Need epic DECISIONS for phase compliance | 2 |
 | read-by | [agent:sase-1rg.8][7] | Need epic decisions before implementing phase | 1 |
+| read-by | [agent:sase-1rg.land][8] | Need the parent link | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rg.1/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1rg.2.md
@@ -151,5 +152,6 @@ flowchart TD
 [5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rg.5/README.md
 [6]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1rg.7.md
 [7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rg.8/README.md
+[8]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rg.land/README.md
 
 <!-- sase:referenced-by:end -->

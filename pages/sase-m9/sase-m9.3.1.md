@@ -3,9 +3,21 @@
 [Bead Pages](../README.md) / [sase-m9.3](sase-m9.3.md) / sase-m9.3.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-m9.3](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-m9.3.md) · **Assignee:** `sase-m9.3.1.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-m9.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-m9.3.md) · **Assignee:** `sase-m9.3.1.land`
 **Created:** 2026-08-15 15:16:52 EDT · **Closed:** 2026-08-16 14:29:01 EDT
 **Plan:** [202608/ace\_proc\_ownership.md](https://github.com/sase-org/sase--plans/blob/main/202608/ace_proc_ownership.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/ace_proc_ownership.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/ace_proc_ownership.md
+
+<!-- sase:links:end -->
 
 ## Description
 

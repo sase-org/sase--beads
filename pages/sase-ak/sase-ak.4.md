@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-ak](README.md) / sase-ak.4
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ak.4` · **Size:** small
-**Created:** 2026-07-28 21:05:43 UTC · **Closed:** 2026-07-28 22:10:49 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ak.4` · **Size:** small
+**Created:** 2026-07-28 17:05:43 EDT · **Closed:** 2026-07-28 18:10:49 EDT
 **Plan:** [202607/tribe\_wait\_reference\_validation\_and\_display.md](https://github.com/sase-org/sase--plans/blob/main/202607/tribe_wait_reference_validation_and_display.md)
 
 ## Description
@@ -17,8 +17,8 @@ unresolvable-wait-surface: give already-parked reserved-tribe waits a distinct "
 
 ## Dependencies
 
-- **Depends on:** [sase-ak.1](sase-ak.1.md) ✓
-- **Depends on:** [sase-ak.3](sase-ak.3.md) ✓
+- **Depends on:** [sase-ak.1](sase-ak.1.md) ✓ · ⧖ 2026-07-28
+- **Depends on:** [sase-ak.3](sase-ak.3.md) ✓ · ⧖ 2026-07-28
 
 ## Agents
 
@@ -28,6 +28,6 @@ unresolvable-wait-surface: give already-parked reserved-tribe waits a distinct "
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`641229f`](https://github.com/sase-org/sase/commit/641229f896b6c59ecf1e1c596b2159e7ef7c6294) | fix(ace): surface unresolvable tribe waits | [sase-ak.4](sase-ak.4.md) | 2026-07-28 22:13:23 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`641229f`](https://github.com/sase-org/sase/commit/641229f896b6c59ecf1e1c596b2159e7ef7c6294) | fix(ace): surface unresolvable tribe waits | [sase-ak.4](sase-ak.4.md) | 2026-07-28 18:13:23 EDT |

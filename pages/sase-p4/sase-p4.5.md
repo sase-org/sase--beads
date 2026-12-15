@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-p4](README.md) / sase-p4.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.05e](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.05e.md) · **Assignee:** `sase-p4.5` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.05e](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.05e.md) · **Assignee:** `sase-p4.5` · **Size:** small
 **Created:** 2026-08-17 18:53:41 EDT · **Closed:** 2026-08-18 01:12:10 EDT
 **Plan:** [202608/epic\_resume\_gate.md](https://github.com/sase-org/sase--plans/blob/main/202608/epic_resume_gate.md)
 

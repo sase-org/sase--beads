@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-xe](README.md) / sase-xe.8
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.athena.0gq` · **Assignee:** `sase-xe.8` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0gq](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0gq.md) · **Assignee:** `sase-xe.8` · **Size:** large
 **Created:** 2026-09-06 14:06:45 EDT · **Closed:** 2026-09-06 21:00:57 EDT
 **Plan:** [202609/remote\_dispatch\_fleet.md](https://github.com/sase-org/sase--plans/blob/main/202609/remote_dispatch_fleet.md)
 
@@ -25,7 +25,7 @@ machine-cli: add the sase machine command group (add, discover, list, remove, re
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-xe.8](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-xe.8.md) | [sase-xe.8](sase-xe.8.md) | 1 |
+| [bbugyi200.athena.sase-xe.8](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-xe.8.md) | [sase-xe.8](sase-xe.8.md) | 1 |
 
 ## Commits
 

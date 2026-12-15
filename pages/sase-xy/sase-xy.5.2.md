@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-xy.5](sase-xy.5.md) / sase-xy.5.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.03o--1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.03o.md) · **Assignee:** `sase-xy.5.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.03o--1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.03o.md) · **Assignee:** `sase-xy.5.2` · **Size:** medium
 **Created:** 2026-09-07 13:01:42 EDT · **Closed:** 2026-09-07 17:54:51 EDT
 **Plan:** [202609/pager\_target\_integrity.md](https://github.com/sase-org/sase--plans/blob/main/202609/pager_target_integrity.md)
 

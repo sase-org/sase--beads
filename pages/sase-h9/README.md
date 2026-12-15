@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / sase-h9
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **+1 reports:** +1
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-h7.8](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-h7.8.md) · **Assignee:** `sase-h9` · **Size:** xsmall
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** · untyped · **+1 reports:** +1
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-h7.8](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-h7.8.md) · **Assignee:** `sase-h9` · **Size:** xsmall
 **Created:** 2026-08-07 19:29:53 EDT · **Closed:** 2026-08-08 11:57:57 EDT
 
 ## Description

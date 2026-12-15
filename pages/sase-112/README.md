@@ -3,9 +3,23 @@
 [Bead Pages](../README.md) / sase-112
 
 **Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0kt](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0kt.md) · **Assignee:** `sase-112.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0kt](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0kt.md) · **Assignee:** `sase-112.land`
 **Created:** 2026-09-14 14:03:46 EDT
 **Plan:** [202609/provenance\_refresh\_conflicts.md](https://github.com/sase-org/sase--plans/blob/main/202609/provenance_refresh_conflicts.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/provenance_refresh_conflicts.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:sase-1vu][2] | Plan-header semantic resolver that does not claim this archive conflict; a fix may extend it |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/provenance_refresh_conflicts.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1vu/README.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -40,7 +54,6 @@ flowchart TD
 | [bbugyi200.athena.sase-112.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-112.1/README.md) | [sase-112.1](sase-112.1.md) | 1 |
 | [bbugyi200.athena.sase-112.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-112.2/README.md) | [sase-112.2](sase-112.2.md) | 1 |
 | [bbugyi200.athena.sase-112.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-112.3/README.md) | [sase-112.3](sase-112.3.md) | 1 |
-| [bbugyi200.athena.sase-112.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-112.land/README.md) | [sase-112](README.md) | 0 |
 
 ## Commits
 

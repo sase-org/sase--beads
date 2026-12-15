@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / sase-sp
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0ca](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0ca.md) · **Assignee:** `sase-sp.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0ca](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0ca.md) · **Assignee:** `sase-sp.land`
 **Created:** 2026-08-24 09:19:07 EDT · **Closed:** 2026-08-24 16:11:13 EDT
 **Plan:** [202608/finalizer\_commit\_authoring.md](https://github.com/sase-org/sase--plans/blob/main/202608/finalizer_commit_authoring.md)
 
@@ -13,9 +13,11 @@
 
 | Relation | Artifact | Why |
 | --- | --- | --- |
-| related | [bead:sase-t5][1] | The sase-sp epic phase sase-sp.5 proposed this follow-up; the epic shipped the consent model everywhere except protected core memory |
+| implemented-by | [plan:202608/finalizer_commit_authoring.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:sase-t5][2] | The sase-sp epic phase sase-sp.5 proposed this follow-up; the epic shipped the consent model everywhere except protected core memory |
 
-[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-t5/README.md
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/finalizer_commit_authoring.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-t5/README.md
 
 <!-- sase:links:end -->
 
@@ -25,7 +27,7 @@ The finalizer declaration asks an agent only to author commit messages. Leaving 
 
 ## Notes
 
-Check to make sure the 0cr sase agent didn't commit work that conflicts with this epic.
+[2026-08-24T18:19:59Z · bbugyi200.athena.0ca] Check to make sure the 0cr sase agent didn't commit work that conflicts with this epic.
 
 [2026-08-24T18:41:35Z · 0cq] DISCOVERED ISSUE: During unrelated Artifacts query-history implementation at HEAD f72ff9f38, just check escalated to the full pytest lane and failed tests/test_config_schema.py::test_default_config_matches_public_schema with finalizers.instances.commit.refusal: 'defer' is not one of ['fail']. Focused rerun reproduced the same schema error. The local diff does not touch src/sase/default_config.yml or config schema code; this appears causally tied to this epic's deferral/refusal-policy work, especially phase sase-sp.2's deferral config schema scope.
 

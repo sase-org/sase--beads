@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-9v](README.md) / sase-9v.2
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-9v.2` · **Size:** medium
-**Created:** 2026-07-26 15:32:09 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-9v.2` · **Size:** medium
+**Created:** 2026-07-26 11:32:09 EDT
 **Plan:** [sase/repos/plans/202607/bead\_review\_hardening.md](https://github.com/sase-org/sase--plans/blob/main/sase/repos/plans/202607/bead_review_hardening.md)
 
 ## Description
@@ -13,7 +13,7 @@ claim_persistence: commit and publish a wait claim that is held but still uncomm
 
 ## Dependencies
 
-- **Blocks:** [sase-9v.3](sase-9v.3.md) ✓
+- **Blocks:** [sase-9v.3](sase-9v.3.md) ✓ · ⧖ 2026-07-26
 
 ## Agents
 
@@ -23,6 +23,6 @@ claim_persistence: commit and publish a wait claim that is held but still uncomm
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`a91b71d`](https://github.com/sase-org/sase/commit/a91b71d3702a24a8dde5a1a1fb0f8c811bc4f143) | fix(beads): persist and safely release waiting claims (sase-9v.2) | [sase-9v.2](sase-9v.2.md) | 2026-07-26 16:17:13 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`a91b71d`](https://github.com/sase-org/sase/commit/a91b71d3702a24a8dde5a1a1fb0f8c811bc4f143) | fix(beads): persist and safely release waiting claims (sase-9v.2) | [sase-9v.2](sase-9v.2.md) | 2026-07-26 12:17:13 EDT |

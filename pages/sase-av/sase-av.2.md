@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-av](README.md) / sase-av.2
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-av.2` · **Size:** medium
-**Created:** 2026-07-29 16:45:57 UTC · **Closed:** 2026-07-29 17:50:33 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-av.2` · **Size:** medium
+**Created:** 2026-07-29 12:45:57 EDT · **Closed:** 2026-07-29 13:50:33 EDT
 **Plan:** [202607/artifact\_refs\_and\_prompt\_bar.md](https://github.com/sase-org/sase--plans/blob/main/202607/artifact_refs_and_prompt_bar.md)
 
 ## Description
@@ -19,12 +19,12 @@ ref-facade: add the Python facade that builds per-project resolution context (do
 
 ## Dependencies
 
-- **Depends on:** [sase-av.1](sase-av.1.md) ✓
-- **Blocks:** [sase-av.3](sase-av.3.md) ✓
-- **Blocks:** [sase-av.4](sase-av.4.md) ✓
-- **Blocks:** [sase-av.5](sase-av.5.md) ✓
-- **Blocks:** [sase-av.6](sase-av.6.md) ✓
-- **Blocks:** [sase-av.7](sase-av.7.md) ✓
+- **Depends on:** [sase-av.1](sase-av.1.md) ✓ · ⧖ 2026-07-29
+- **Blocks:** [sase-av.3](sase-av.3.md) ✓ · ⧖ 2026-07-29
+- **Blocks:** [sase-av.4](sase-av.4.md) ✓ · ⧖ 2026-07-29
+- **Blocks:** [sase-av.5](sase-av.5.md) ✓ · ⧖ 2026-07-29
+- **Blocks:** [sase-av.6](sase-av.6.md) ✓ · ⧖ 2026-07-29
+- **Blocks:** [sase-av.7](sase-av.7.md) ✓ · ⧖ 2026-07-29
 
 ## Agents
 
@@ -34,6 +34,6 @@ ref-facade: add the Python facade that builds per-project resolution context (do
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`9988b61`](https://github.com/sase-org/sase/commit/9988b6161c9b47b3a657b49981fb11b1bf3e0c98) | feat(artifacts): add artifact reference facade | [sase-av.2](sase-av.2.md) | 2026-07-29 17:52:13 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`9988b61`](https://github.com/sase-org/sase/commit/9988b6161c9b47b3a657b49981fb11b1bf3e0c98) | feat(artifacts): add artifact reference facade | [sase-av.2](sase-av.2.md) | 2026-07-29 13:52:13 EDT |

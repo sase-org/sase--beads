@@ -42,8 +42,10 @@ publish-sync: after each integration, reconcile live markers for touched goals. 
 | --- | --- | --- | ---: |
 | read-by | [agent:0th--code][1] | Checking whether existing PROPOSED FOLLOW-UP note already covers the config-schema and goals test failures I reproduced | 1 |
 | read-by | [agent:sase-1bu.4--1][2] | Need phase scope and design to repair verify failures | 2 |
+| read-by | [agent:sase-1bu.8.land][3] | Need descendant scope and notes for parent landing readiness | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0th.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1bu.4.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1bu.8.land/README.md
 
 <!-- sase:referenced-by:end -->

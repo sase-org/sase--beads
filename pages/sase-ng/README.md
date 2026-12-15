@@ -2,9 +2,23 @@
 
 [Bead Pages](../README.md) / sase-ng
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **+1 reports:** +1
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.044](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.044.md) · **Assignee:** `sase-ng` · **Size:** large
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** · untyped · **+1 reports:** +1
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.044](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.044.md) · **Assignee:** `sase-ng` · **Size:** large
 **Created:** 2026-08-16 13:57:45 EDT · **Closed:** 2026-08-17 19:53:59 EDT
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:sase-ot][1] | in-progress task/epic retiring the dead ACE in-process launch bodies. Not a duplicate: sase-ng is about production/test divergence in the proc_callable seam, this is a plain call-signature mismatch. Named because sase-ng's +1 evidence ci... |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-ot/README.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -62,13 +76,13 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-ng](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-ng.md) | [sase-ng](README.md) | 0 |
+| [bbugyi200.athena.sase-ng](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-ng.md) | [sase-ng](README.md) | 0 |
 | [bbugyi200.athena.sase-ng.1.1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-ng.1.1.md) | [sase-ng.1.1](sase-ng.1.1.md) | 1 |
 | [bbugyi200.athena.sase-ng.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-ng.1.2/README.md) | [sase-ng.1.2](sase-ng.1.2.md) | 1 |
 | [bbugyi200.athena.sase-ng.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-ng.1.3/README.md) | [sase-ng.1.3](sase-ng.1.3.md) | 1 |
 | [bbugyi200.athena.sase-ng.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-ng.1.4/README.md) | [sase-ng.1.4](sase-ng.1.4.md) | 1 |
 | [bbugyi200.athena.sase-ng.1.5](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-ng.1.5.md) | [sase-ng.1.5](sase-ng.1.5.md) | 1 |
-| [bbugyi200.athena.sase-ng.1.6](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-ng.1.6.md) | [sase-ng.1.6](sase-ng.1.6.md) | 0 |
+| [bbugyi200.athena.sase-ng.1.6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-ng.1.6.md) | [sase-ng.1.6](sase-ng.1.6.md) | 0 |
 | [bbugyi200.athena.sase-ng.1.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-ng.1.land.md) | [sase-ng.1](sase-ng.1.md) | 1 |
 
 ## Commits
@@ -81,3 +95,15 @@ flowchart TD
 | sase | [`0f7d86a`](https://github.com/sase-org/sase/commit/0f7d86a662c4c6e66bedbe248079f96f991adf89) | refactor(tui): retire in-process launch body and fan-out dispatchers | [sase-ng.1.4](sase-ng.1.4.md) | 2026-08-17 17:06:32 EDT |
 | sase | [`65b72d4`](https://github.com/sase-org/sase/commit/65b72d43afc9c84ed313c77592744aa3de8c86ec) | refactor(tui): retire launch-body support modules orphaned by the deletion | [sase-ng.1.5](sase-ng.1.5.md) | 2026-08-17 17:51:57 EDT |
 | sase | [`f77d940`](https://github.com/sase-org/sase/commit/f77d940d6ca0767966c6b377f8924f72c1d13e68) | test(flake-baseline): retire pre-fix force-reuse seam evidence | [sase-ng.1](sase-ng.1.md) | 2026-08-17 19:56:11 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:18b--code][1] | Check whether the active cleanup-proc epic owns the submit-failure follow-up | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.18b.md
+
+<!-- sase:referenced-by:end -->

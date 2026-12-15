@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-14y](README.md) / sase-14y.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.0s.f0.f0.w2](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.apollo.0s.f0.f0.w2.md) · **Assignee:** `sase-14y.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.0s.f0.f0.w2` · **Assignee:** `sase-14y.2` · **Size:** medium
 **Created:** 2026-09-20 22:21:54 EDT · **Closed:** 2026-09-21 19:43:39 EDT
 **Plan:** [202609/launch\_context\_row.md](https://github.com/sase-org/sase--plans/blob/main/202609/launch_context_row.md)
 
@@ -33,8 +33,16 @@ launch-context-bar: build the labeled, density-aware LaunchContextBar, mount it 
 
 - **Depends on:** [sase-14y.1](sase-14y.1.md) ✓ · ⧖ 2026-09-20
 
-## Agents
+<!-- sase:referenced-by:start -->
 
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.sase-14y.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-14y.2/README.md) | [sase-14y.2](sase-14y.2.md) | 0 |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:1h--code][1] | Takeover: review known flake notes before final screenshot run | 1 |
+| read-by | [agent:sase-14y.land][2] | Need the child scope and notes | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.1h.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-14y.land/README.md
+
+<!-- sase:referenced-by:end -->

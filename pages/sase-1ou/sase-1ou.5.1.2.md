@@ -37,12 +37,6 @@ PROPOSED FOLLOW-UP: Mac sase/core is behind athena/apollo (0.18.0+83 / 0.42.1 vs
 
 - **Blocks:** [sase-1ou.5.1.3](sase-1ou.5.1.3.md) ✓ · ⧖ 2026-10-27
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1ou.5.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ou.5.1.2/README.md) | [sase-1ou.5.1.2](sase-1ou.5.1.2.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -50,7 +44,9 @@ PROPOSED FOLLOW-UP: Mac sase/core is behind athena/apollo (0.18.0+83 / 0.42.1 vs
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1ou.5.1.land][1] | Need the child scope and notes | 1 |
+| read-by | [agent:sase-1ou.6.land--3][2] | Final descendant, resolution, and new-note readiness audit before parent close | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ou.5.1.land/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ou.6.land.md
 
 <!-- sase:referenced-by:end -->

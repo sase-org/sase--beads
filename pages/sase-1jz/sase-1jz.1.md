@@ -41,8 +41,10 @@ picker-race: render choices delivered before mount in SaveLocationPickerModal, a
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1jz.1--1][1] | Need phase scope | 1 |
+| read-by | [agent:103][1] | Determine v0.18.0 release blockers for PyPI release research | 1 |
+| read-by | [agent:sase-1jz.1--1][2] | Need phase scope | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1jz.1.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.103/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1jz.1.md
 
 <!-- sase:referenced-by:end -->

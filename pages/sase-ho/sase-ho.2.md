@@ -29,7 +29,7 @@ python-ref-registry: consume the new core contract, load `sase/refs`, synthesize
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-ho.2](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-ho.2.md) | [sase-ho.2](sase-ho.2.md) | 1 |
+| [bbugyi200.athena.sase-ho.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-ho.2.md) | [sase-ho.2](sase-ho.2.md) | 1 |
 
 ## Commits
 

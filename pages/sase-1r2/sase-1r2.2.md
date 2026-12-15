@@ -19,14 +19,8 @@ gate-red: fix the marker-path audit red left by the readout split, plus any othe
 
 ## Dependencies
 
-- **Blocks:** [sase-1r2.6](sase-1r2.6.md) ◐ · ⧖ 2026-11-03
+- **Blocks:** [sase-1r2.6](sase-1r2.6.md) ✓ · ⧖ 2026-11-03
 - **Blocks:** [sase-1r2.7](sase-1r2.7.md) ✓ · ⧖ 2026-11-03
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1r2.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1r2.2/README.md) | [sase-1r2.2](sase-1r2.2.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 

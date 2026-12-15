@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-pt](README.md) / sase-pt.2
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.064](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.064.md) · **Assignee:** `sase-pt.2` · **Size:** small
-**Created:** 2026-08-18 10:34:47 EDT
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.064](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.064.md) · **Assignee:** `sase-pt.2` · **Size:** small
+**Created:** 2026-08-18 10:34:47 EDT · **Closed:** 2026-08-18 12:20:11 EDT
 **Plan:** [202608/research\_artifacts\_first\_release.md](https://github.com/sase-org/sase--plans/blob/main/202608/research_artifacts_first_release.md)
 
 ## Description
@@ -27,23 +27,25 @@ release_pr: push one trigger commit to master so the release job runs under the 
 
 [2026-08-18T15:54:18Z · sase-pt.2] TOKEN GOOD: trigger 46dc0d3 (docs: note that the sase 0.17 floor is not on PyPI yet) after SASE_RELEASE_TOKEN updated_at=2026-08-18T15:36:13Z. Publish run 32157090448 succeeded; release job 12s, build/install-smoke/publish skipped as expected (no release_created). release-please opened PR #1 chore(master): release 0.2.0 (https://github.com/sase-org/sase-research-artifacts/pull/1), matching option A. PR Title check green. CI run 32157115551 still in progress (check 3.12/3.13). Not merging. Watching PR CI before close. epic-symbols: none for sase-pt.2.
 
+[2026-08-18T16:11:15Z · sase-pt.2--1] CI FAIL then FIX: PR #1 CI run 32157115551 failed both check 3.12 and 3.13 at just test — not a 401. Six tests/test_provider_specs.py cases used bare use: research / research-highlights; sase master now requires plugin prefixes (missing_use_prefix / KeyError). Pushed test: require plugin-prefixed use keys against sase master. Local just check: 32 passed. Waiting for Publish to restage PR #1 and for PR Title + CI to go green. Not merging.
+
+[2026-08-18T16:13:16Z · sase-pt.2--1] REBASED RP BRANCH: release-please Publish 32158773518 succeeded (release job 13s) but left PR #1 unchanged because the test: commit does not change the 0.2.0 changelog. Rebased release-please branch onto 0bebbcf and force-pushed 551b738 so PR CI can see the prefix fix. New PR Title 32159066267 SUCCESS. New PR CI 32159066201 queued. Still not merging.
+
+[2026-08-18T16:20:11Z · sase-pt.2--2] Trigger 46dc0d3 on origin/master after SASE_RELEASE_TOKEN updated_at=2026-08-18T15:36:13Z. Publish run 32157090448 succeeded (release job 12s; build/install-smoke/publish skipped, no release_created). Token is good; release-please opened PR #1 chore(master): release 0.2.0 (https://github.com/sase-org/sase-research-artifacts/pull/1), matching option A, label autorelease: pending. First PR CI 32157115551 failed just test (not 401) on bare use: research / research-highlights; prefix fix 0bebbcf (test: require plugin-prefixed use keys against sase master) landed on master and the RP branch was rebased to 551b738. PR Title 32159066267 SUCCESS; rebased PR CI 32159066201 green (check 3.12 5m1s, check 3.13 5m49s). Did not merge. epic-symbols: none.
+
 ## Dependencies
 
 - **Depends on:** [sase-pt.1](sase-pt.1.md) ✓ · ⧖ 2026-08-18
-- **Blocks:** [sase-pt.3](sase-pt.3.md) ◐ · ⧖ 2026-08-18
+- **Blocks:** [sase-pt.3](sase-pt.3.md) ✓ · ⧖ 2026-08-18
 
-## Agents
+<!-- sase:referenced-by:start -->
 
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-pt.2](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-pt.2.md) | [sase-pt.2](sase-pt.2.md) | 5 |
+## Referenced By
 
-## Commits
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:13s][1] | Classify bead type of an agent lane that started a wait monitor (zero-weight monitor research) | 1 |
 
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| sase-research-artifacts | [`sase-research-artifacts@a5a6b1b`](https://github.com/sase-org/sase-research-artifacts/commit/a5a6b1b65dbf0c67e8375cc9c15b2a8604122f4d) | docs: mention the optional wait argument on #research\_swarm | [sase-pt.2](sase-pt.2.md) | 2026-08-18 10:58:08 EDT |
-| sase-research-artifacts | [`sase-research-artifacts@23367af`](https://github.com/sase-org/sase-research-artifacts/commit/23367aff1ac6ae588dc290d59886738771e4ad35) | docs: state the Python and sase version requirements in the README | [sase-pt.2](sase-pt.2.md) | 2026-08-18 11:03:10 EDT |
-| sase-research-artifacts | [`sase-research-artifacts@7be097a`](https://github.com/sase-org/sase-research-artifacts/commit/7be097a70a2fda19868116404c7febec185175a2) | docs: mention just test-wheel in the agent build commands | [sase-pt.2](sase-pt.2.md) | 2026-08-18 11:07:20 EDT |
-| sase-research-artifacts | [`sase-research-artifacts@46dc0d3`](https://github.com/sase-org/sase-research-artifacts/commit/46dc0d34cd119cba58e6a6bd07bae632196d609f) | docs: note that the sase 0.17 floor is not on PyPI yet | [sase-pt.2](sase-pt.2.md) | 2026-08-18 11:52:30 EDT |
-| sase-research-artifacts | [`sase-research-artifacts@0bebbcf`](https://github.com/sase-org/sase-research-artifacts/commit/0bebbcfdcc961581f275c9fef5fc13dd36dbd43f) | test: require plugin-prefixed use keys against sase master | [sase-pt.2](sase-pt.2.md) | 2026-08-18 12:09:42 EDT |
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.13s/README.md
+
+<!-- sase:referenced-by:end -->

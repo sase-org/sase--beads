@@ -2,14 +2,30 @@
 
 [Bead Pages](../README.md) / sase-rd
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.08h](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.08h.md) · **Assignee:** `sase-rd.land`
-**Created:** 2026-08-20 07:38:51 EDT
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.08h](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.08h.md) · **Assignee:** `sase-rd.land`
+**Created:** 2026-08-20 07:38:51 EDT · **Closed:** 2026-08-20 12:27:05 EDT
 **Plan:** [202608/snippets\_panel.md](https://github.com/sase-org/sase--plans/blob/main/202608/snippets_panel.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/snippets_panel.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/snippets_panel.md
+
+<!-- sase:links:end -->
 
 ## Description
 
 Users can inspect and safely manage SASE snippets from a shared command/domain layer and a polished ACE panel, including first-class navigation across #[...] calls and backlinks.
+
+## Notes
+
+[2026-08-20T16:27:05Z · sase-rd.land] Landing audit verified the epic plan, all five child beads and every note, main commits 82e68005/f3a52bc0/45711984/4f87eb4b and linked-core commit e9b4d89, plus current Rust/Python/CLI/ACE/docs source. The shared Rust trigger/call graph, project-aware catalog and conflict-safe mutation service, four-command CLI, Snippets panel browse/travel/CRUD, gT and Ctrl+G T prompt entry, help/docs, and visual/performance-oriented coverage are present. After just install, 127 focused Python cross-layer tests passed; 20 focused sase_core tests and 2 PyO3 binding tests passed. Drift since the epic began was reviewed: artifact-link and agent-wait commits are disjoint; the overlapping sase-core-rs floor change landed before later phases and the completed feature builds/tests against 0.29.5; release metadata is compatible. No integration edit was needed. Follow-ups: phase rd.2 Logs-pane recurrence was recorded on closed baselined sase-jb without reopening per its close rule; phase rd.3 live trigger completion became ready feature sase-re; phase rd.5 collision-verdict flake became ready node-specific flake sase-rf; phase rd.5 suite-cost budget evidence corroborated active sase-j0. No proposal was declined or dropped. sase bead epic-symbols reported no entries.
 
 ## Phases
 
@@ -25,7 +41,7 @@ Users can inspect and safely manage SASE snippets from a shared command/domain l
 
 ```mermaid
 flowchart TD
-    n0["sase-rd: Snippet catalog, CLI, and ACE panel [in_progress]"]
+    n0["sase-rd: Snippet catalog, CLI, and ACE panel [closed]"]
     n1["sase-rd.1: Rust snippet relation and validation contract [closed]"]
     n2["sase-rd.2: Project-aware snippet catalog and mutation service [closed]"]
     n3["sase-rd.3: sase snippet command group [closed]"]
@@ -52,7 +68,6 @@ flowchart TD
 | [bbugyi200.athena.sase-rd.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-rd.3/README.md) | [sase-rd.3](sase-rd.3.md) | 1 |
 | [bbugyi200.athena.sase-rd.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-rd.4/README.md) | [sase-rd.4](sase-rd.4.md) | 1 |
 | [bbugyi200.athena.sase-rd.5](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-rd.5.md) | [sase-rd.5](sase-rd.5.md) | 1 |
-| [bbugyi200.athena.sase-rd.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-rd.land/README.md) | [sase-rd](README.md) | 0 |
 
 ## Commits
 

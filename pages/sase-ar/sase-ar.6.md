@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-ar](README.md) / sase-ar.6
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ar.6` · **Size:** small
-**Created:** 2026-07-29 13:50:13 UTC · **Closed:** 2026-07-29 15:29:54 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ar.6` · **Size:** small
+**Created:** 2026-07-29 09:50:13 EDT · **Closed:** 2026-07-29 11:29:54 EDT
 **Plan:** [202607/axe\_chop\_reports.md](https://github.com/sase-org/sase--plans/blob/main/202607/axe_chop_reports.md)
 
 ## Description
@@ -17,11 +17,5 @@ verify: run each bugyi chop against the real configuration, confirm the AXE tab 
 
 ## Dependencies
 
-- **Depends on:** [sase-ar.4](sase-ar.4.md) ✓
-- **Depends on:** [sase-ar.5](sase-ar.5.md) ✓
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-ar.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-ar.6/README.md) | [sase-ar.6](sase-ar.6.md) | 0 |
+- **Depends on:** [sase-ar.4](sase-ar.4.md) ✓ · ⧖ 2026-07-29
+- **Depends on:** [sase-ar.5](sase-ar.5.md) ✓ · ⧖ 2026-07-29

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / sase-z3
 
 **Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0i4](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0i4.md) · **Assignee:** `sase-z3.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0i4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0i4.md) · **Assignee:** `sase-z3.land`
 **Created:** 2026-09-09 19:46:28 EDT
 **Plan:** [202609/equals\_model\_shortcuts.md](https://github.com/sase-org/sase--plans/blob/main/202609/equals_model_shortcuts.md)
 
@@ -22,6 +22,10 @@
 ## Description
 
 ACE and xprompt-aware external editors use =alias and ==model for model completion while retiring the former star syntax and preserving their shared completion contract
+
+## Notes
+
+[2026-10-05T14:09:57Z · sase-1eq.land] DISCOVERED ISSUE (sase-1eq.land, 2026-10-05; relays sase-1eq.9 PROPOSED FOLLOW-UP #1): sase-nvim tests/lsp_model_shortcut_smoke.lua still asserts the retired star trigger. Against sase-macro-lsp 0.36.5 built from sase-core fe2ef0e6, it fails with "`*` is not advertised as a completion trigger character" because the advertised trigger set now includes "=" and not "*". It later asserts "*la" alias completion. This epic's star-to-equals migration moved the server to "=alias" and "==model", so the smoke belongs to the sase-z3.3 cross-repo verification. Repro from the sase-nvim checkout: SASE_MACRO_LSP_CMD=<venv>/bin/sase-macro-lsp nvim --headless -u NONE -c 'set rtp+=.' -c "lua print(pcall(dofile,'tests/lsp_model_shortcut_smoke.lua'))" -c 'qa!'. The other smokes from that proposal (project_tag highlight, artifact_ref, vcs_ref) now pass; vcs_project fails separately and is filed as its own task.
 
 ## Phases
 

@@ -2,9 +2,21 @@
 
 [Bead Pages](../README.md) / sase-h1
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** · untyped
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-gv.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-gv.land/README.md) · **Assignee:** `sase-h1` · **Size:** medium
 **Created:** 2026-08-07 12:36:19 EDT · **Closed:** 2026-08-07 13:00:43 EDT
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:sase-us][1] | sase-h1 consolidated the entry-jump state machines onto PaneEntryJumpMixin; this is the alphabet half of the same consolidation, over a different set of four modals |
+
+[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-us/README.md
+
+<!-- sase:links:end -->
 
 ## Description
 

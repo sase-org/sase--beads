@@ -45,7 +45,9 @@ tool-run-actions: add a confirmed stop as a durable proc with a typed result, a 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1bt.10][1] | Check next phase scope to avoid overlap | 1 |
+| read-by | [agent:sase-1bt.11--2][2] | Need the phase scope and design file | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1bt.10/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1bt.11.md
 
 <!-- sase:referenced-by:end -->

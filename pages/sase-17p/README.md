@@ -3,9 +3,25 @@
 [Bead Pages](../README.md) / sase-17p
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0qj](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0qj.md) · **Assignee:** `sase-17p.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0qj](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0qj.md) · **Assignee:** `sase-17p.land`
 **Created:** 2026-09-24 08:40:19 EDT · **Closed:** 2026-09-24 16:18:47 EDT
 **Plan:** [202609/tool\_e2\_durable\_handoff.md](https://github.com/sase-org/sase--plans/blob/main/202609/tool_e2_durable_handoff.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/tool_e2_durable_handoff.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:sase-1bi][2] | sase-17p.3 added monitor_tool_run_id on the Python side only; the Rust scan projection was never extended |
+
+_Plus 13 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/tool_e2_durable_handoff.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1bi/README.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -87,7 +103,7 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-17p.1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-17p.1.md) | [sase-17p.1](sase-17p.1.md) | 2 |
+| [bbugyi200.athena.sase-17p.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-17p.1.md) | [sase-17p.1](sase-17p.1.md) | 2 |
 | [bbugyi200.athena.sase-17p.2](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-17p.2.md) | [sase-17p.2](sase-17p.2.md) | 1 |
 | [bbugyi200.athena.sase-17p.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-17p.3/README.md) | [sase-17p.3](sase-17p.3.md) | 1 |
 | [bbugyi200.athena.sase-17p.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-17p.4/README.md) | [sase-17p.4](sase-17p.4.md) | 1 |
@@ -120,17 +136,27 @@ flowchart TD
 | read-by | [agent:research.2i.final][3] | Lead E3/E4 research: verify E2 completion state and landing notes | 1 |
 | read-by | [agent:research.2i.gem][4] | Understand E2 scope and status for E3/E4 research | 1 |
 | read-by | [agent:research.2i.mus][5] | Research E3/E4 epics: need E2 completion status and landing criteria context | 1 |
-| read-by | [agent:sase-17m.3.1.land][6] | Land sase-17m.3.1: check whether pre-existing tool-verb/completion/monitor-start test failures are already noted before routing them | 1 |
-| read-by | [agent:sase-17p.6][7] | parent epic scope | 1 |
-| read-by | [agent:sase-17p.land][8] | Need the parent link | 3 |
+| read-by | [agent:research.2t.cld][6] | Check whether monitor tool_run_id scan gap was already discovered | 1 |
+| read-by | [agent:research.d.cld][7] | Audit memory beads: check epic status | 2 |
+| read-by | [agent:research.q.cdx][8] | Verify current E1-E5 completion, shipped functionality, acceptance evidence, and remaining gaps before valuing E6-E8 | 1 |
+| read-by | [agent:research.q.cld][9] | Check prerequisite/status for E6-E8 re-evaluation | 1 |
+| read-by | [agent:research.q.grk][10] | Confirm E2 E3 E4 and E1.5 completion status and remaining gaps vs original E6-E8 prerequisites | 1 |
+| read-by | [agent:sase-17m.3.1.land][11] | Land sase-17m.3.1: check whether pre-existing tool-verb/completion/monitor-start test failures are already noted before routing them | 1 |
+| read-by | [agent:sase-17p.6][12] | parent epic scope | 1 |
+| read-by | [agent:sase-17p.land][13] | Need the parent link | 3 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.2i.cdx/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.2i.cld/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.2i.final/README.md
 [4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.2i.gem/README.md
 [5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.2i.mus/README.md
-[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-17m.3.1.land/README.md
-[7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-17p.6/README.md
-[8]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-17p.land/README.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.2t.cld/README.md
+[7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.d.cld/README.md
+[8]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.q.cdx/README.md
+[9]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.q.cld/README.md
+[10]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.q.grk/README.md
+[11]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-17m.3.1.land/README.md
+[12]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-17p.6/README.md
+[13]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-17p.land/README.md
 
 <!-- sase:referenced-by:end -->

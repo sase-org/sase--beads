@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202610/unblock_sase_1nf.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/sase-org/sase--plans/blob/main/202610/unblock_sase_1nf.md
 
 <!-- sase:links:end -->
@@ -31,18 +33,18 @@ Both stalled sase-1nf tracks move again without anyone waiting on a question. gc
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [sase-1nv.1](sase-1nv.1.md) | Close gc-measure and hand its findings to gc-fix | ◐ in_progress | medium | 2026-10-24 | 1 | 0 |
+| [sase-1nv.1](sase-1nv.1.md) | Close gc-measure and hand its findings to gc-fix | ✓ closed | medium | 2026-10-24 | 0 | 0 |
 | [sase-1nv.2](sase-1nv.2.md) | Apollo GitHub pushes authenticate as bbugyi200 | ✓ closed | small | 2026-10-24 | 1 | 0 |
 | [sase-1nv.3](sase-1nv.3.md) | Publication requests name the committed revision | ✓ closed | medium | 2026-10-24 | 1 | 2 |
 | [sase-1nv.4](sase-1nv.4.md) | Explicit repair for existing stale-revision outbox rows | ✓ closed | medium | 2026-10-24 | 1 | 2 |
-| [sase-1nv.5](sase-1nv.5.md) | Prove recovery on both hosts and close recovery-proof | ◐ in_progress | medium | 2026-10-24 | 1 | 0 |
+| [sase-1nv.5](sase-1nv.5.md) | Prove recovery on both hosts and close recovery-proof | ◐ in_progress | medium | 2026-10-24 | 0 | 0 |
 
 ## Lineage
 
 ```mermaid
 flowchart TD
     n0["sase-1nv: Unblock the stalled sase-1nf epic [in_progress]"]
-    n1["sase-1nv.1: Close gc-measure and hand its findings to gc-fix [in_progress]"]
+    n1["sase-1nv.1: Close gc-measure and hand its findings to gc-fix [closed]"]
     n2["sase-1nv.2: Apollo GitHub pushes authenticate as bbugyi200 [closed]"]
     n3["sase-1nv.3: Publication requests name the committed revision [closed]"]
     n4["sase-1nv.4: Explicit repair for existing stale-revision outbox rows [closed]"]
@@ -50,7 +52,7 @@ flowchart TD
     n6["sase-1nv.5.1: Finish the remaining publication recovery proof [in_progress]"]
     n7["sase-1nv.5.1.1: Add exact-request selection to the Rust publication policy [closed]"]
     n8["sase-1nv.5.1.2: Expose exact publication retries through the existing CLI [closed]"]
-    n9["sase-1nv.5.1.3: Verify host readiness and identify three publishable stopped requests [in_progress]"]
+    n9["sase-1nv.5.1.3: Verify host readiness and identify three publishable stopped requests [closed]"]
     n10["sase-1nv.5.1.4: Prove one formerly failing Athena timeout request [in_progress]"]
     n11["sase-1nv.5.1.5: Prove one formerly failing Apollo bob-cli request [in_progress]"]
     n12["sase-1nv.5.1.6: Prove one formerly failing Apollo SASE request [in_progress]"]
@@ -83,20 +85,15 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1nv.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1nv.1/README.md) | [sase-1nv.1](sase-1nv.1.md) | 0 |
 | [bbugyi200.athena.sase-1nv.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1nv.2/README.md) | [sase-1nv.2](sase-1nv.2.md) | 0 |
 | [bbugyi200.athena.sase-1nv.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1nv.3.md) | [sase-1nv.3](sase-1nv.3.md) | 2 |
 | [bbugyi200.athena.sase-1nv.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1nv.4.md) | [sase-1nv.4](sase-1nv.4.md) | 2 |
-| [bbugyi200.athena.sase-1nv.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1nv.5.md) | [sase-1nv.5](sase-1nv.5.md) | 0 |
 | [bbugyi200.athena.sase-1nv.5.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1nv.5.1.1/README.md) | [sase-1nv.5.1.1](sase-1nv.5.1.1.md) | 1 |
 | [bbugyi200.athena.sase-1nv.5.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1nv.5.1.2/README.md) | [sase-1nv.5.1.2](sase-1nv.5.1.2.md) | 1 |
-| [bbugyi200.athena.sase-1nv.5.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1nv.5.1.3/README.md) | [sase-1nv.5.1.3](sase-1nv.5.1.3.md) | 0 |
-| [bbugyi200.athena.sase-1nv.5.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1nv.5.1.4/README.md) | [sase-1nv.5.1.4](sase-1nv.5.1.4.md) | 0 |
 | [bbugyi200.athena.sase-1nv.5.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1nv.5.1.5/README.md) | [sase-1nv.5.1.5](sase-1nv.5.1.5.md) | 0 |
 | [bbugyi200.athena.sase-1nv.5.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1nv.5.1.6/README.md) | [sase-1nv.5.1.6](sase-1nv.5.1.6.md) | 0 |
 | [bbugyi200.athena.sase-1nv.5.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1nv.5.1.7/README.md) | [sase-1nv.5.1.7](sase-1nv.5.1.7.md) | 0 |
 | [bbugyi200.athena.sase-1nv.5.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1nv.5.1.land/README.md) | [sase-1nv.5.1](sase-1nv.5.1.md) | 0 |
-| [bbugyi200.athena.sase-1nv.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1nv.land/README.md) | [sase-1nv](README.md) | 0 |
 
 ## Commits
 
@@ -108,3 +105,15 @@ flowchart TD
 | sase | [`7b1b437`](https://github.com/sase-org/sase/commit/7b1b43755821fb4b6fe9ab8f51d09fcff0e46879) | feat(agents-sync): add report-first repair for stale publication revision rows (sase-1nv.4) | [sase-1nv.4](sase-1nv.4.md) | 2026-10-24 11:48:49 EDT |
 | sase-core | [`sase-core@ae38a60`](https://github.com/sase-org/sase-core/commit/ae38a60e8324214a60248df2286bd6963484676e) | feat(publication-recovery): add exact-key constraint to drain selection | [sase-1nv.5.1.1](sase-1nv.5.1.1.md) | 2026-10-26 18:31:53 EDT |
 | sase | [`aa97e54`](https://github.com/sase-org/sase/commit/aa97e544b0e68c0f1c0211bdfb75cf1b0b3e48d1) | feat(agents-sync): add --retry-key for exact publication retries | [sase-1nv.5.1.2](sase-1nv.5.1.2.md) | 2026-10-26 19:53:11 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.5l.grk][1] | Need the open publication-enqueue epic and the stale-revision repair epic status to recommend a fix path | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.5l.grk/README.md
+
+<!-- sase:referenced-by:end -->

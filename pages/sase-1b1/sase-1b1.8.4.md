@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202609/deck_views_prebuilt_paint_fidelity.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202609/deck_views_prebuilt_paint_fidelity.md
 
@@ -62,10 +62,12 @@ Follow-ups:
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1b2.land][1] | Check whether its phases already own the FINAL-flag test drift and deck_view golden rebaseline I found while landing sase-1b2 | 1 |
-| read-by | [agent:sase-1bd.5.land][2] | Need descendant notes and scope for the landing recheck | 1 |
+| read-by | [agent:sase-1b1.8.4.land][1] | Need the epic scope, children, and linked plan file | 1 |
+| read-by | [agent:sase-1b2.land][2] | Check whether its phases already own the FINAL-flag test drift and deck_view golden rebaseline I found while landing sase-1b2 | 1 |
+| read-by | [agent:sase-1bd.5.land][3] | Need descendant notes and scope for the landing recheck | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1b2.land/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1bd.5.land/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1b1.8.4.land/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1b2.land/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1bd.5.land/README.md
 
 <!-- sase:referenced-by:end -->

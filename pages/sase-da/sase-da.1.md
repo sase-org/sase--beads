@@ -4,7 +4,7 @@
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.r5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.r5/README.md) · **Assignee:** `sase-da.1` · **Size:** medium
-**Created:** 2026-08-01 13:03:54 UTC · **Closed:** 2026-08-01 13:58:21 UTC
+**Created:** 2026-08-01 09:03:54 EDT · **Closed:** 2026-08-01 09:58:21 EDT
 **Plan:** [202608/bead\_store\_lock\_contention.md](https://github.com/sase-org/sase--plans/blob/main/202608/bead_store_lock_contention.md)
 
 ## Description
@@ -19,8 +19,8 @@ store_lock: replace the 2s hardcoded try-lock poll in the Rust bead-mutation, ta
 
 ## Dependencies
 
-- **Blocks:** [sase-da.4](sase-da.4.md) ✓
-- **Blocks:** [sase-da.5](sase-da.5.md) ✓
+- **Blocks:** [sase-da.4](sase-da.4.md) ✓ · ⧖ 2026-08-01
+- **Blocks:** [sase-da.5](sase-da.5.md) ✓ · ⧖ 2026-08-01
 
 ## Agents
 
@@ -30,7 +30,7 @@ store_lock: replace the 2s hardcoded try-lock poll in the Rust bead-mutation, ta
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase-core | [`sase-core@f8105c4`](https://github.com/sase-org/sase-core/commit/f8105c473f22054dc916c48cf9b8c499bece9432) | fix(core): make store lock waits contention resilient | [sase-da.1](sase-da.1.md) | 2026-08-01 13:59:55 |
-| sase | [`ecc1e90`](https://github.com/sase-org/sase/commit/ecc1e901bd49142fcf91a80fa50dcff789752d7c) | fix: ignore bead mutation holder metadata | [sase-da.1](sase-da.1.md) | 2026-08-01 14:00:41 |
+| sase-core | [`sase-core@f8105c4`](https://github.com/sase-org/sase-core/commit/f8105c473f22054dc916c48cf9b8c499bece9432) | fix(core): make store lock waits contention resilient | [sase-da.1](sase-da.1.md) | 2026-08-01 09:59:55 EDT |
+| sase | [`ecc1e90`](https://github.com/sase-org/sase/commit/ecc1e901bd49142fcf91a80fa50dcff789752d7c) | fix: ignore bead mutation holder metadata | [sase-da.1](sase-da.1.md) | 2026-08-01 10:00:41 EDT |

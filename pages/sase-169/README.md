@@ -3,9 +3,23 @@
 [Bead Pages](../README.md) / sase-169
 
 **Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.1i](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.apollo.1i.md) · **Assignee:** `sase-169.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.1i` · **Assignee:** `sase-169.land`
 **Created:** 2026-09-22 10:17:57 EDT
 **Plan:** [202609/fix\_tui\_screenshots\_never\_fail.md](https://github.com/sase-org/sase--plans/blob/main/202609/fix_tui_screenshots_never_fail.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/fix_tui_screenshots_never_fail.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/fix_tui_screenshots_never_fail.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -69,3 +83,17 @@ flowchart TD
 | sase | [`716291a`](https://github.com/sase-org/sase/commit/716291a9fdb3601c10c9519a77e53b760f2bc1b6) | feat(screenshots): per-golden agreement voting over bounded serial re-verification | [sase-169.3](sase-169.3.md) | 2026-09-22 14:02:26 EDT |
 | sase | [`4be75a3`](https://github.com/sase-org/sase/commit/4be75a3d417deeecd69931a79b9a179c6247dc59) | docs(visual): document fix-tui-screenshots partial-success contract | [sase-169.5](sase-169.5.md) | 2026-09-22 20:44:38 EDT |
 | sase | [`44cc2b7`](https://github.com/sase-org/sase/commit/44cc2b74b6c38ce4741d2d1a4822d11bdd0ce3db) | fix(visual): close sase-169 landing gaps in fix-tui-screenshots update mode | [sase-169](README.md) | 2026-09-22 21:53:15 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.d.cld][1] | Audit memory beads: check whether the epic that proposed a memory follow-up has landed | 2 |
+| read-by | [agent:research.d.final][2] | Check whether epics blocking memory beads sase-134/sase-ya/sase-sa/sase-16r have closed, for consolidated memory bead audit | 4 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.d.cld/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.d.final/README.md
+
+<!-- sase:referenced-by:end -->

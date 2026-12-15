@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-mj](README.md) / sase-mj.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.032](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.032.md) · **Assignee:** `sase-mj.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.032](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.032.md) · **Assignee:** `sase-mj.2` · **Size:** medium
 **Created:** 2026-08-15 20:25:54 EDT · **Closed:** 2026-08-15 21:43:42 EDT
 **Plan:** [202608/statistics\_perf\_view.md](https://github.com/sase-org/sase--plans/blob/main/202608/statistics_perf_view.md)
 

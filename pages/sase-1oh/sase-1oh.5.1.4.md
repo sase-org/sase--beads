@@ -7,6 +7,20 @@
 **Created:** 2026-10-26 14:45:04 EDT · **Closed:** 2026-10-27 02:43:07 EDT
 **Plan:** [202610/agents\_publication\_secret\_scan.md](https://github.com/sase-org/sase--plans/blob/main/202610/agents_publication_secret_scan.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:sase-1or][1] | Rejection-recovery phase whose plan required unattributed isolation; this task finishes that residual |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1or/README.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 rejection-recovery: wire core rejection classification into all pushes, isolate offending publications, preserve local-only objects, reset only the managed publication clone, and prove unrelated publication continues.
@@ -23,7 +37,7 @@ rejection-recovery: wire core rejection classification into all pushes, isolate 
 
 - **Depends on:** [sase-1oh.5.1.2](sase-1oh.5.1.2.md) ✓ · ⧖ 2026-10-26
 - **Depends on:** [sase-1oh.5.1.3](sase-1oh.5.1.3.md) ✓ · ⧖ 2026-10-26
-- **Blocks:** [sase-1oh.5.1.5](sase-1oh.5.1.5.md) ◐ · ⧖ 2026-10-26
+- **Blocks:** [sase-1oh.5.1.5](sase-1oh.5.1.5.md) ✓ · ⧖ 2026-10-26
 
 ## Agents
 
@@ -36,3 +50,15 @@ rejection-recovery: wire core rejection classification into all pushes, isolate 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`cecfbba`](https://github.com/sase-org/sase/commit/cecfbbab2f40f9457f6565cd8d0a55bb358ffce8) | feat(agents-sync): recover all publisher paths from GH013 without replaying blocked bytes | [sase-1oh.5.1.4](sase-1oh.5.1.4.md) | 2026-10-27 02:44:27 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1oh.5.1.4--2][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1oh.5.1.4.md
+
+<!-- sase:referenced-by:end -->

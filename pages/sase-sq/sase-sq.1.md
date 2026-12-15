@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-sq](README.md) / sase-sq.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0cb](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0cb.md) · **Assignee:** `sase-sq.1` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0cb](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0cb.md) · **Assignee:** `sase-sq.1` · **Size:** large
 **Created:** 2026-08-24 09:32:13 EDT · **Closed:** 2026-08-24 12:44:33 EDT
 **Plan:** [202608/memory\_webs.md](https://github.com/sase-org/sase--plans/blob/main/202608/memory_webs.md)
 
@@ -33,7 +33,7 @@ tiers: rename short-term/long-term memory to core/reference across the Rust tier
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-sq.1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-sq.1.md) | [sase-sq.1](sase-sq.1.md) | 2 |
+| [bbugyi200.athena.sase-sq.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-sq.1.md) | [sase-sq.1](sase-sq.1.md) | 2 |
 
 ## Commits
 

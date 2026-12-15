@@ -3,9 +3,21 @@
 [Bead Pages](../README.md) / [sase-sq.7](sase-sq.7.md) / sase-sq.7.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-sq.7](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-sq.7.md) · **Assignee:** `sase-sq.7.1.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-sq.7](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-sq.7.md) · **Assignee:** `sase-sq.7.1.land`
 **Created:** 2026-08-24 18:15:34 EDT · **Closed:** 2026-08-24 23:00:59 EDT
 **Plan:** [202608/glossary\_memory\_web.md](https://github.com/sase-org/sase--plans/blob/main/202608/glossary_memory_web.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/glossary_memory_web.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/glossary_memory_web.md
+
+<!-- sase:links:end -->
 
 ## Description
 

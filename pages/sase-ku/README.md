@@ -3,9 +3,21 @@
 [Bead Pages](../README.md) / sase-ku
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-kp.land.w1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-kp.land.w1.md) · **Assignee:** `sase-ku.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-kp.land.w1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-kp.land.w1.md) · **Assignee:** `sase-ku.land`
 **Created:** 2026-08-13 09:02:19 EDT · **Closed:** 2026-08-13 19:21:11 EDT
 **Plan:** [202608/monitor\_hardening.md](https://github.com/sase-org/sase--plans/blob/main/202608/monitor_hardening.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/monitor_hardening.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/monitor_hardening.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -55,7 +67,7 @@ EVIDENCE (monitor 18tx7ty20h8w, artifacts .../ace-run/202608/13/20260813125344):
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [sase-ku.1](sase-ku.1.md) | Monitor supervision fields on the agent scan wire | ✓ closed | small | 2026-08-13 | 1 | 2 |
-| [sase-ku.10](sase-ku.10.md) | End-to-end hardening exercises | ✓ closed | xsmall | 2026-08-13 | 1 | 0 |
+| [sase-ku.10](sase-ku.10.md) | End-to-end hardening exercises | ✓ closed | xsmall | 2026-08-13 | 0 | 0 |
 | [sase-ku.2](sase-ku.2.md) | Rebuild the supervisor's stream and wait loop | ✓ closed | medium | 2026-08-13 | 1 | 1 |
 | [sase-ku.3](sase-ku.3.md) | Durable process identity for the supervisor and its child | ✓ closed | small | 2026-08-13 | 1 | 1 |
 | [sase-ku.4](sase-ku.4.md) | Transactional monitor start and settlement | ✓ closed | medium | 2026-08-13 | 1 | 1 |
@@ -111,15 +123,14 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-ku.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-ku.1/README.md) | [sase-ku.1](sase-ku.1.md) | 2 |
-| [bbugyi200.athena.sase-ku.10](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-ku.10.md) | [sase-ku.10](sase-ku.10.md) | 0 |
 | [bbugyi200.athena.sase-ku.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-ku.2/README.md) | [sase-ku.2](sase-ku.2.md) | 1 |
 | [bbugyi200.athena.sase-ku.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-ku.3/README.md) | [sase-ku.3](sase-ku.3.md) | 1 |
-| [bbugyi200.athena.sase-ku.4](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-ku.4.md) | [sase-ku.4](sase-ku.4.md) | 1 |
-| [bbugyi200.athena.sase-ku.5](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-ku.5.md) | [sase-ku.5](sase-ku.5.md) | 1 |
-| [bbugyi200.athena.sase-ku.6](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-ku.6.md) | [sase-ku.6](sase-ku.6.md) | 1 |
-| [bbugyi200.athena.sase-ku.7](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-ku.7.md) | [sase-ku.7](sase-ku.7.md) | 1 |
-| [bbugyi200.athena.sase-ku.8](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-ku.8.md) | [sase-ku.8](sase-ku.8.md) | 1 |
-| [bbugyi200.athena.sase-ku.9](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-ku.9.md) | [sase-ku.9](sase-ku.9.md) | 1 |
+| [bbugyi200.athena.sase-ku.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-ku.4.md) | [sase-ku.4](sase-ku.4.md) | 1 |
+| [bbugyi200.athena.sase-ku.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-ku.5/README.md) | [sase-ku.5](sase-ku.5.md) | 1 |
+| [bbugyi200.athena.sase-ku.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-ku.6/README.md) | [sase-ku.6](sase-ku.6.md) | 1 |
+| [bbugyi200.athena.sase-ku.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-ku.7/README.md) | [sase-ku.7](sase-ku.7.md) | 1 |
+| [bbugyi200.athena.sase-ku.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-ku.8/README.md) | [sase-ku.8](sase-ku.8.md) | 1 |
+| [bbugyi200.athena.sase-ku.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-ku.9/README.md) | [sase-ku.9](sase-ku.9.md) | 1 |
 | [bbugyi200.athena.sase-ku.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-ku.land/README.md) | [sase-ku](README.md) | 1 |
 
 ## Commits

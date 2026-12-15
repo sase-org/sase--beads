@@ -7,6 +7,20 @@
 **Created:** 2026-09-24 02:56:43 EDT · **Closed:** 2026-09-24 13:15:45 EDT
 **Plan:** [202609/agent\_session\_wire\_cutover.md](https://github.com/sase-org/sase--plans/blob/main/202609/agent_session_wire_cutover.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/agent_session_wire_cutover.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/agent_session_wire_cutover.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 sase is pinned to the landed core-expand sase-core commit, calls only the new agent-session binding names, and names the former agent-family concept "agent session" in its canonical metadata keys, Python wire mirrors, Agent model fields, durable Python-owned JSON, and the agent name registry. New data is written only with agent-session keys and values, every reader still loads pre-rename data through named legacy helpers, and `sase tool run check` passes.

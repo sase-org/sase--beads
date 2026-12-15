@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-ae](README.md) / sase-ae.4
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ae.4` · **Size:** medium
-**Created:** 2026-07-28 11:54:56 UTC · **Closed:** 2026-07-28 12:07:34 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ae.4` · **Size:** medium
+**Created:** 2026-07-28 07:54:56 EDT · **Closed:** 2026-07-28 08:07:34 EDT
 **Plan:** [202607/skill\_deploy\_thrash.md](https://github.com/sase-org/sase--plans/blob/main/202607/skill_deploy_thrash.md)
 
 ## Description
@@ -17,4 +17,4 @@ reconcile: merge the three divergent sase_beads template variants into one templ
 
 ## Dependencies
 
-- **Blocks:** [sase-ae.5](sase-ae.5.md) ✓
+- **Blocks:** [sase-ae.5](sase-ae.5.md) ✓ · ⧖ 2026-07-28

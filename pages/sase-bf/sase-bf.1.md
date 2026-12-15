@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-bf](README.md) / sase-bf.1
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-bf.1` · **Size:** medium
-**Created:** 2026-07-30 21:00:19 UTC · **Closed:** 2026-07-30 21:22:34 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-bf.1` · **Size:** medium
+**Created:** 2026-07-30 17:00:19 EDT · **Closed:** 2026-07-30 17:22:34 EDT
 **Plan:** [202607/structured\_sase\_variables.md](https://github.com/sase-org/sase--plans/blob/main/202607/structured_sase_variables.md)
 
 ## Description
@@ -19,10 +19,10 @@ var-value-model: introduce the JSON value model (validation, normalization, caps
 
 ## Dependencies
 
-- **Blocks:** [sase-bf.3](sase-bf.3.md) ✓
-- **Blocks:** [sase-bf.4](sase-bf.4.md) ✓
-- **Blocks:** [sase-bf.5](sase-bf.5.md) ✓
-- **Blocks:** [sase-bf.6](sase-bf.6.md) ✓
+- **Blocks:** [sase-bf.3](sase-bf.3.md) ✓ · ⧖ 2026-07-30
+- **Blocks:** [sase-bf.4](sase-bf.4.md) ✓ · ⧖ 2026-07-30
+- **Blocks:** [sase-bf.5](sase-bf.5.md) ✓ · ⧖ 2026-07-30
+- **Blocks:** [sase-bf.6](sase-bf.6.md) ✓ · ⧖ 2026-07-30
 
 ## Agents
 
@@ -32,6 +32,6 @@ var-value-model: introduce the JSON value model (validation, normalization, caps
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`3c7e588`](https://github.com/sase-org/sase/commit/3c7e5887c2fa1b7195ac51fbbfd7dc2f754bed77) | feat: add structured output variable values | [sase-bf.1](sase-bf.1.md) | 2026-07-30 21:24:39 |
+| sase | [`3c7e588`](https://github.com/sase-org/sase/commit/3c7e5887c2fa1b7195ac51fbbfd7dc2f754bed77) | feat: add structured output variable values | [sase-bf.1](sase-bf.1.md) | 2026-07-30 17:24:39 EDT |

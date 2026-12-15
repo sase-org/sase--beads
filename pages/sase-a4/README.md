@@ -2,10 +2,22 @@
 
 [Bead Pages](../README.md) / sase-a4
 
-**Status:** ✓ closed · **Resolution:** canceled · **Type:** plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-a4.land`
-**Created:** 2026-07-27 18:00:31 UTC · **Closed:** 2026-07-27 20:34:10 UTC
+**Status:** ✓ closed · **Resolution:** canceled · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-a4.land`
+**Created:** 2026-07-27 14:00:31 EDT · **Closed:** 2026-07-27 16:34:10 EDT
 **Plan:** [202607/ci\_watch\_liveness.md](https://github.com/sase-org/sase--plans/blob/main/202607/ci_watch_liveness.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202607/ci_watch_liveness.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202607/ci_watch_liveness.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -13,11 +25,11 @@ Rework ci_watch so a continuously-busy repository like sase-org/sase can be clas
 
 ## Phases
 
-| Bead | Title | Status | Size | Agents | Commits |
-|---|---|---|---|---:|---:|
-| [sase-a4.1](sase-a4.1.md) | Replace the blanket in-flight veto with job-level terminal-failure evidence | ✓ closed | medium | 0 | 0 |
-| [sase-a4.2](sase-a4.2.md) | Retain per-tick decision evidence and report no\_op honestly | ✓ closed | small | 0 | 0 |
-| [sase-a4.3](sase-a4.3.md) | Redeploy the chop, retune the athena lane, and soak the fix half | ✓ closed | small | 0 | 0 |
+| Bead | Title | Status | Size | Created | Agents | Commits |
+|---|---|---|---|---|---:|---:|
+| [sase-a4.1](sase-a4.1.md) | Replace the blanket in-flight veto with job-level terminal-failure evidence | ✓ closed | medium | 2026-07-27 | 0 | 0 |
+| [sase-a4.2](sase-a4.2.md) | Retain per-tick decision evidence and report no\_op honestly | ✓ closed | small | 2026-07-27 | 0 | 0 |
+| [sase-a4.3](sase-a4.3.md) | Redeploy the chop, retune the athena lane, and soak the fix half | ✓ closed | small | 2026-07-27 | 0 | 0 |
 
 ## Lineage
 
@@ -60,7 +72,7 @@ flowchart TD
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`daeb6b0`](https://github.com/sase-org/sase/commit/daeb6b0e8b48776dd759b451b74659366ee34ca9) | refactor(bead): split dependency CLI implementation (sase-a4.4.1) | [sase-a4.4.1](sase-a4.4.1.md) | 2026-07-27 20:06:20 |
-| [`f1db8d0`](https://github.com/sase-org/sase/commit/f1db8d0cb67d828c7f5d0f9d60d72437931acabd) | refactor(tests): split TUI trace benchmark modules (sase-a4.4.1) | [sase-a4.4.1](sase-a4.4.1.md) | 2026-07-27 20:27:43 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`daeb6b0`](https://github.com/sase-org/sase/commit/daeb6b0e8b48776dd759b451b74659366ee34ca9) | refactor(bead): split dependency CLI implementation (sase-a4.4.1) | [sase-a4.4.1](sase-a4.4.1.md) | 2026-07-27 16:06:20 EDT |
+| sase | [`f1db8d0`](https://github.com/sase-org/sase/commit/f1db8d0cb67d828c7f5d0f9d60d72437931acabd) | refactor(tests): split TUI trace benchmark modules (sase-a4.4.1) | [sase-a4.4.1](sase-a4.4.1.md) | 2026-07-27 16:27:43 EDT |

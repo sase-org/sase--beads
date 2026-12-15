@@ -7,6 +7,18 @@
 **Created:** 2026-08-08 13:27:48 EDT · **Closed:** 2026-08-08 17:24:56 EDT
 **Plan:** [202608/h8\_10\_remaining\_landing.md](https://github.com/sase-org/sase--plans/blob/main/202608/h8_10_remaining_landing.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:sase-mb][1] | 2026-08-08 combined-tree just test-contention recorded this exact node failing 1/3; no new task was filed then because it was treated as an sase-ct duplicate. |
+
+[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-mb/README.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 land: verify every child and epic commit on the combined tree, run the contention, full, visual, and flake-gate criteria, record every follow-up outcome, close sase-h8.10 with a comprehensive note, run post-close symvision and remove its findings, then set status done in plans:202608/flake_class_residue.md.

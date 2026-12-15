@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-m6](README.md) / sase-m6.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.01u](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.01u.md) · **Assignee:** `sase-m6.3` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.01u](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.01u.md) · **Assignee:** `sase-m6.3` · **Size:** large
 **Created:** 2026-08-14 17:05:39 EDT · **Closed:** 2026-08-14 19:56:14 EDT
 **Plan:** [202608/artifacts\_pane\_contract.md](https://github.com/sase-org/sase--plans/blob/main/202608/artifacts_pane_contract.md)
 
@@ -24,7 +24,7 @@ identity: promote ArtifactEntryTarget to a typed value carrying pane identity wi
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-m6.3](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-m6.3.md) | [sase-m6.3](sase-m6.3.md) | 1 |
+| [bbugyi200.athena.sase-m6.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-m6.3.md) | [sase-m6.3](sase-m6.3.md) | 1 |
 
 ## Commits
 

@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-ba](README.md) / sase-ba.5
 
-**Status:** ◐ in_progress · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ba.5` · **Size:** small
-**Created:** 2026-07-30 14:41:11 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ba.5` · **Size:** small
+**Created:** 2026-07-30 10:41:11 EDT · **Closed:** 2026-07-30 15:53:16 EDT
 **Plan:** [202607/artifact\_store\_lifecycle.md](https://github.com/sase-org/sase--plans/blob/main/202607/artifact_store_lifecycle.md)
 
 ## Description
@@ -13,8 +13,8 @@ retention-config: add the `artifacts.retention` configuration block defaulting t
 
 ## Dependencies
 
-- **Depends on:** [sase-ba.3](sase-ba.3.md) ✓
-- **Blocks:** [sase-ba.6](sase-ba.6.md) ◐
+- **Depends on:** [sase-ba.3](sase-ba.3.md) ✓ · ⧖ 2026-07-30
+- **Blocks:** [sase-ba.6](sase-ba.6.md) ✓ · ⧖ 2026-07-30
 
 ## Agents
 
@@ -24,7 +24,7 @@ retention-config: add the `artifacts.retention` configuration block defaulting t
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`6999e31`](https://github.com/sase-org/sase/commit/6999e31a3dd9b90e117ae36efe30a4a113fccdb9) | feat(artifacts): add opt-in retention policy | [sase-ba.5](sase-ba.5.md) | 2026-07-30 17:12:09 |
-| sase | [`1a4e838`](https://github.com/sase-org/sase/commit/1a4e838df607139e5402596398ea666b77280389) | test(artifacts): align retention fixtures with protection ids | [sase-ba.5](sase-ba.5.md) | 2026-07-30 17:30:16 |
+| sase | [`6999e31`](https://github.com/sase-org/sase/commit/6999e31a3dd9b90e117ae36efe30a4a113fccdb9) | feat(artifacts): add opt-in retention policy | [sase-ba.5](sase-ba.5.md) | 2026-07-30 13:12:09 EDT |
+| sase | [`1a4e838`](https://github.com/sase-org/sase/commit/1a4e838df607139e5402596398ea666b77280389) | test(artifacts): align retention fixtures with protection ids | [sase-ba.5](sase-ba.5.md) | 2026-07-30 13:30:16 EDT |

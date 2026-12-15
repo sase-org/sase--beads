@@ -28,7 +28,7 @@ spec_repair: fix the two-blank-line record terminator that silently drops any Pa
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-k2.1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-k2.1.md) | [sase-k2.1](sase-k2.1.md) | 2 |
+| [bbugyi200.athena.sase-k2.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-k2.1.md) | [sase-k2.1](sase-k2.1.md) | 2 |
 
 ## Commits
 

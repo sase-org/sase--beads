@@ -21,7 +21,7 @@
 | related | [bead:sase-1ho][6] | Proposed by the sase-1hf wait-lane repair epic (sase-1hf.5 PROPOSED FOLLOW-UP note #1); see its plan and telemetry keys |
 | related | [bead:sase-1hp][7] | Exposed by the sase-1hf landing, which deleted the masking dead private helper; active-epic portions were routed as DISCOVERED ISSUE notes |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202610/wait_lane_repair.md
 [2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1hj/README.md
@@ -127,8 +127,10 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1hf.land][1] | Need the epic scope, children, and linked plan file | 1 |
+| read-by | [agent:sase-1h7.land][1] | Check whether concurrent sase-1hf landing (which deleted _list_bead_state_changes_silent and touches shared wait tests) has landed | 4 |
+| read-by | [agent:sase-1hf.land][2] | Need the epic scope, children, and linked plan file | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1hf.land/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1h7.land/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1hf.land/README.md
 
 <!-- sase:referenced-by:end -->

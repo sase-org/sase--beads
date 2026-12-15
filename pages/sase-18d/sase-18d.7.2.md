@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-18d.7](sase-18d.7.md) / sase-18d.7.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-18d.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-18d.land.md) · **Assignee:** `sase-18d.7.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-18d.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-18d.land.md) · **Assignee:** `sase-18d.7.2` · **Size:** medium
 **Created:** 2026-09-24 22:00:18 EDT · **Closed:** 2026-09-25 01:04:00 EDT
 **Plan:** [202609/x\_kill\_e2e\_completion.md](https://github.com/sase-org/sase--plans/blob/main/202609/x_kill_e2e_completion.md)
 
@@ -46,7 +46,9 @@ row_lifecycle: Complete the pilot scenarios for FAILED, DONE, immediate exit, an
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-18d.7.2--1][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-18d.7.land][2] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-18d.7.2.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-18d.7.2.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-18d.7.land/README.md
 
 <!-- sase:referenced-by:end -->

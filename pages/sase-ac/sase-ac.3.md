@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-ac](README.md) / sase-ac.3
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ac.3` · **Size:** medium
-**Created:** 2026-07-28 11:41:35 UTC · **Closed:** 2026-07-28 12:48:57 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ac.3` · **Size:** medium
+**Created:** 2026-07-28 07:41:35 EDT · **Closed:** 2026-07-28 08:48:57 EDT
 **Plan:** [202607/xprompt\_project\_identity.md](https://github.com/sase-org/sase--plans/blob/main/202607/xprompt_project_identity.md)
 
 ## Description
@@ -17,7 +17,7 @@ resolver: teach the xprompt loader to read a registered project's checkout xprom
 
 ## Dependencies
 
-- **Depends on:** [sase-ac.1](sase-ac.1.md) ✓
+- **Depends on:** [sase-ac.1](sase-ac.1.md) ✓ · ⧖ 2026-07-28
 
 ## Agents
 
@@ -27,6 +27,6 @@ resolver: teach the xprompt loader to read a registered project's checkout xprom
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`9148e45`](https://github.com/sase-org/sase/commit/9148e45e1829a445e772a07c8c71b6d919a6ff56) | feat(xprompt): resolve registered project prompts outside cwd (sase-ac.3) | [sase-ac.3](sase-ac.3.md) | 2026-07-28 12:50:28 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`9148e45`](https://github.com/sase-org/sase/commit/9148e45e1829a445e772a07c8c71b6d919a6ff56) | feat(xprompt): resolve registered project prompts outside cwd (sase-ac.3) | [sase-ac.3](sase-ac.3.md) | 2026-07-28 08:50:28 EDT |

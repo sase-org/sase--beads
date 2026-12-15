@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-b4](README.md) / sase-b4.2
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b4.2` · **Size:** medium
-**Created:** 2026-07-30 11:15:08 UTC · **Closed:** 2026-07-30 11:46:22 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b4.2` · **Size:** medium
+**Created:** 2026-07-30 07:15:08 EDT · **Closed:** 2026-07-30 07:46:22 EDT
 **Plan:** [202607/at\_reference\_file\_row\_gate.md](https://github.com/sase-org/sase--plans/blob/main/202607/at_reference_file_row_gate.md)
 
 ## Description
@@ -19,8 +19,8 @@ tui-gate: thread the new menu option through the Python artifact-ref facade and 
 
 ## Dependencies
 
-- **Depends on:** [sase-b4.1](sase-b4.1.md) ✓
-- **Blocks:** [sase-b4.3](sase-b4.3.md) ✓
+- **Depends on:** [sase-b4.1](sase-b4.1.md) ✓ · ⧖ 2026-07-30
+- **Blocks:** [sase-b4.3](sase-b4.3.md) ✓ · ⧖ 2026-07-30
 
 ## Agents
 
@@ -30,6 +30,6 @@ tui-gate: thread the new menu option through the Python artifact-ref facade and 
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`9ba92b0`](https://github.com/sase-org/sase/commit/9ba92b09a7cacd192f59ccc0756970d8ca67526d) | feat(ace): gate artifact file completion rows | [sase-b4.2](sase-b4.2.md) | 2026-07-30 11:47:37 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`9ba92b0`](https://github.com/sase-org/sase/commit/9ba92b09a7cacd192f59ccc0756970d8ca67526d) | feat(ace): gate artifact file completion rows | [sase-b4.2](sase-b4.2.md) | 2026-07-30 07:47:37 EDT |

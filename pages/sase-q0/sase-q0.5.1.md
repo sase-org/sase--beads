@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-q0.5](sase-q0.5.md) / sase-q0.5.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-q0.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-q0.land.md) · **Assignee:** `sase-q0.5.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-q0.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-q0.land.md) · **Assignee:** `sase-q0.5.1` · **Size:** medium
 **Created:** 2026-08-18 17:40:17 EDT · **Closed:** 2026-08-18 18:01:18 EDT
 **Plan:** [202608/gh\_plugin\_workspace\_exclusivity.md](https://github.com/sase-org/sase--plans/blob/main/202608/gh_plugin_workspace_exclusivity.md)
 
@@ -22,15 +22,3 @@ gh_atomic: replace the check-then-claim allocation in gh__setup and in the GitHu
 ## Dependencies
 
 - **Blocks:** [sase-q0.5.2](sase-q0.5.2.md) ✓ · ⧖ 2026-08-18
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-q0.5.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-q0.5.1/README.md) | [sase-q0.5.1](sase-q0.5.1.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| sase-github | [`sase-github@61dd36f`](https://github.com/sase-org/sase-github/commit/61dd36fa1aef7ec71475608e19de3ddf91b67b74) | feat: claim GitHub workspaces atomically | [sase-q0.5.1](sase-q0.5.1.md) | 2026-08-18 18:03:55 EDT |

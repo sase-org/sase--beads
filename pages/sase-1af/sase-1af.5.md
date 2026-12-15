@@ -3,9 +3,23 @@
 [Bead Pages](../README.md) / [sase-1af](README.md) / sase-1af.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.sase-1af.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1af.land.md) · **Assignee:** `sase-1af.5.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.sase-1af.land` · **Assignee:** `sase-1af.5.land`
 **Created:** 2026-09-26 11:43:24 EDT · **Closed:** 2026-09-26 12:58:06 EDT
 **Plan:** [202609/services\_source\_visual\_completion.md](https://github.com/sase-org/sase--plans/blob/main/202609/services_source_visual_completion.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/services_source_visual_completion.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/services_source_visual_completion.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -38,7 +52,9 @@ Follow-up sase-1af.5.1 note #1 (just check lint feature-flags rule 7: closed sas
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1af.5.1][1] | Need parent epic scope for phase work | 1 |
+| read-by | [agent:sase-1af.5.land][2] | Need epic notes and close state before verification | 2 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1af.5.1/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1af.5.1/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1af.5.land/README.md
 
 <!-- sase:referenced-by:end -->

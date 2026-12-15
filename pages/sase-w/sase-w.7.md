@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-w](README.md) / sase-w.7
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-w.7`
-**Created:** 2026-04-27 16:17:46 UTC · **Closed:** 2026-04-27 18:37:27 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-w.7`
+**Created:** 2026-04-27 12:17:46 EDT · **Closed:** 2026-04-27 14:37:27 EDT
 **Plan:** [202604/tui\_perf\_overhaul\_1.md](https://github.com/sase-org/sase--plans/blob/main/202604/tui_perf_overhaul_1.md)
 
 ## Description
@@ -13,14 +13,14 @@ Event-driven auto-refresh in actions/event_handlers.py + util/fs_watcher.py: tra
 
 ## Notes
 
-COMMIT: 2befd98d
+[2026-04-27T16:17:46Z · bryanbugyi34@gmail.com] COMMIT: 2befd98d
 
 ## Dependencies
 
-- **Depends on:** [sase-w.6](sase-w.6.md) ✓
+- **Depends on:** [sase-w.6](sase-w.6.md) ✓ · ⧖ 2026-04-27
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`0c8d55f`](https://github.com/sase-org/sase/commit/0c8d55f6413de8d90d49272e3d3a0bd05fd49d8d) | feat(ace/tui/perf): event-driven auto-refresh + small wins (sase-w.7) | [sase-w.7](sase-w.7.md) | 2026-04-27 18:37:31 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`0c8d55f`](https://github.com/sase-org/sase/commit/0c8d55f6413de8d90d49272e3d3a0bd05fd49d8d) | feat(ace/tui/perf): event-driven auto-refresh + small wins (sase-w.7) | [sase-w.7](sase-w.7.md) | 2026-04-27 14:37:31 EDT |

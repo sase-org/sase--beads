@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-qv
 
-**Status:** ○ open · **Type:** ▸ plan · **Tier:** epic · **↺ Reopened:** ↺1
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.07k](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.07k.md) · **Assignee:** `sase-qv.land`
-**Created:** 2026-08-19 09:14:31 EDT
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic · **↺ Reopened:** ↺1
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.07k](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.07k.md) · **Assignee:** `sase-qv.land`
+**Created:** 2026-08-19 09:14:31 EDT · **Closed:** 2026-08-19 19:09:13 EDT
 **Plan:** [202608/monitor\_custom\_statuses.md](https://github.com/sase-org/sase--plans/blob/main/202608/monitor_custom_statuses.md)
 
 ## Previously Closed
@@ -14,6 +14,18 @@
 > (none)
 >
 > Reopened 2026-08-19T20:08:54Z by `sase bead open`
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/monitor_custom_statuses.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/monitor_custom_statuses.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -54,7 +66,7 @@ FOLLOW-UPS -- every proposal from the 7 phase beads, with its outcome:
   - sase-qv.1 flake, test_real_zsh_zcompile_and_registration: exact duplicate of ready task sase-p9. +1 recorded with this epic's evidence. No new task.
   - sase-qv.1 flake, three tests/test_run_agent_runner_setup_linked_repos.py nod
 
-… and 3488 more characters
+… and 6815 more characters
 
 ## Phases
 
@@ -72,7 +84,7 @@ FOLLOW-UPS -- every proposal from the 7 phase beads, with its outcome:
 
 ```mermaid
 flowchart TD
-    n0["sase-qv: Required custom monitor statuses with deterministic pair colors [open]"]
+    n0["sase-qv: Required custom monitor statuses with deterministic pair colors [closed]"]
     n1["sase-qv.1: Monitor status contract module [closed]"]
     n2["sase-qv.2: Required start and stop status flags [closed]"]
     n3["sase-qv.3: Status pair plumbing and terminality [closed]"]
@@ -80,7 +92,7 @@ flowchart TD
     n5["sase-qv.5: Agent family container status [closed]"]
     n6["sase-qv.6: Procs tab monitor status chip [closed]"]
     n7["sase-qv.7: Guidance, skill, and docs [closed]"]
-    n8["sase-qv.8: Finish monitor-status landing integration [in_progress]"]
+    n8["sase-qv.8: Finish monitor-status landing integration [closed]"]
     n9["sase-qv.8.1: Honor recorded stop status in dismissed-archive wait resolution [closed]"]
     n10["sase-qv.8.2: Refresh the remaining monitor golden and re-check later surfaces [closed]"]
     n0 --> n1
@@ -115,8 +127,6 @@ flowchart TD
 | [bbugyi200.athena.sase-qv.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-qv.7/README.md) | [sase-qv.7](sase-qv.7.md) | 1 |
 | [bbugyi200.athena.sase-qv.8.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-qv.8.1/README.md) | [sase-qv.8.1](sase-qv.8.1.md) | 1 |
 | [bbugyi200.athena.sase-qv.8.2](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-qv.8.2.md) | [sase-qv.8.2](sase-qv.8.2.md) | 1 |
-| [bbugyi200.athena.sase-qv.8.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-qv.8.land/README.md) | [sase-qv.8](sase-qv.8.md) | 0 |
-| [bbugyi200.athena.sase-qv.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-qv.land.md) | [sase-qv](README.md) | 0 |
 
 ## Commits
 

@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-bg](README.md) / sase-bg.2
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-bg.2` · **Size:** medium
-**Created:** 2026-07-30 22:55:21 UTC · **Closed:** 2026-07-30 23:50:56 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-bg.2` · **Size:** medium
+**Created:** 2026-07-30 18:55:21 EDT · **Closed:** 2026-07-30 19:50:56 EDT
 **Plan:** [202607/task\_beads.md](https://github.com/sase-org/sase--plans/blob/main/202607/task_beads.md)
 
 ## Description
@@ -19,9 +19,9 @@ py-model: mirror the task type and ready status through model.py, db.py migratio
 
 ## Dependencies
 
-- **Depends on:** [sase-bg.1](sase-bg.1.md) ✓
-- **Blocks:** [sase-bg.3](sase-bg.3.md) ✓
-- **Blocks:** [sase-bg.7](sase-bg.7.md) ✓
+- **Depends on:** [sase-bg.1](sase-bg.1.md) ✓ · ⧖ 2026-07-30
+- **Blocks:** [sase-bg.3](sase-bg.3.md) ✓ · ⧖ 2026-07-30
+- **Blocks:** [sase-bg.7](sase-bg.7.md) ✓ · ⧖ 2026-07-30
 
 ## Agents
 
@@ -31,6 +31,6 @@ py-model: mirror the task type and ready status through model.py, db.py migratio
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`d0da0d9`](https://github.com/sase-org/sase/commit/d0da0d94f9f4a8c748c68c390c9016ef881566b8) | feat(bead)!: mirror task readiness in Python | [sase-bg.2](sase-bg.2.md) | 2026-07-30 23:52:42 |
+| sase | [`d0da0d9`](https://github.com/sase-org/sase/commit/d0da0d94f9f4a8c748c68c390c9016ef881566b8) | feat(bead)!: mirror task readiness in Python | [sase-bg.2](sase-bg.2.md) | 2026-07-30 19:52:42 EDT |

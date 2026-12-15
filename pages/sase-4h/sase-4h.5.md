@@ -2,14 +2,14 @@
 
 [Bead Pages](../README.md) / [sase-4h](README.md) / sase-4h.5
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-4h.5`
-**Created:** 2026-06-08 19:29:58 UTC · **Closed:** 2026-06-08 20:53:50 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-4h.5`
+**Created:** 2026-06-08 15:29:58 EDT · **Closed:** 2026-06-08 16:50:24 EDT
 **Plan:** [202606/version\_command.md](https://github.com/sase-org/sase--plans/blob/main/202606/version_command.md)
 
 ## Notes
 
-COMMIT: 2565dd708
+[2026-07-27T21:33:14Z · sase-a1.land] COMMIT: 2565dd708
 
 [2026-07-27T21:33:14Z · sase-a1.land] [2026-06-08T20:49:28Z · bryanbugyi34@gmail.com] (restored 2026-07-27) Completed Phase 5 documentation and final polish.
 
@@ -29,7 +29,7 @@ Verification:
 
 ## Dependencies
 
-- **Depends on:** [sase-4h.4](sase-4h.4.md) ✓
+- **Depends on:** [sase-4h.4](sase-4h.4.md) ✓ · ⧖ 2026-06-08
 
 ## Agents
 
@@ -39,6 +39,6 @@ Verification:
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`9cde44b`](https://github.com/sase-org/sase/commit/9cde44be6ae5f978aa729568af016cee135f1474) | chore: document version runtime inventory (sase-4h.5) | [sase-4h.5](sase-4h.5.md) | 2026-06-08 20:54:17 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`9cde44b`](https://github.com/sase-org/sase/commit/9cde44be6ae5f978aa729568af016cee135f1474) | chore: document version runtime inventory (sase-4h.5) | [sase-4h.5](sase-4h.5.md) | 2026-06-08 16:54:17 EDT |

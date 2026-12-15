@@ -34,4 +34,4 @@ adopt: raise the sase-core-rs window to the release from core-search, refresh uv
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-fr.9.2](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-fr.9.2.md) | [sase-fr.9.2](sase-fr.9.2.md) | 0 |
+| [bbugyi200.athena.sase-fr.9.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-fr.9.2.md) | [sase-fr.9.2](sase-fr.9.2.md) | 0 |

@@ -7,6 +7,20 @@
 **Created:** 2026-09-25 10:02:05 EDT · **Closed:** 2026-09-25 12:16:04 EDT
 **Plan:** [202609/retry\_session\_visual\_gap.md](https://github.com/sase-org/sase--plans/blob/main/202609/retry_session_visual_gap.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/retry_session_visual_gap.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/retry_session_visual_gap.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 The retry countdown visual test and golden use the renamed agent session and pass verification.
@@ -29,7 +43,7 @@ sase bead epic-symbols reported no --epic-symbol entries.
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-17m.5.1.6.5.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-17m.5.1.6.5.land.md) | [sase-17m.5.1.6.5](sase-17m.5.1.6.5.md) | 1 |
+| [bbugyi200.athena.sase-17m.5.1.6.5.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-17m.5.1.6.5.land.md) | [sase-17m.5.1.6.5](sase-17m.5.1.6.5.md) | 1 |
 
 ## Commits
 

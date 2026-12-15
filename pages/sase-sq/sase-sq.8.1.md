@@ -3,9 +3,21 @@
 [Bead Pages](../README.md) / [sase-sq.8](sase-sq.8.md) / sase-sq.8.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-sq.8](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-sq.8.md) · **Assignee:** `sase-sq.8.1.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-sq.8](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-sq.8.md) · **Assignee:** `sase-sq.8.1.land`
 **Created:** 2026-08-24 23:10:52 EDT · **Closed:** 2026-08-25 02:49:09 EDT
 **Plan:** [202608/retire\_config\_glossary.md](https://github.com/sase-org/sase--plans/blob/main/202608/retire_config_glossary.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/retire_config_glossary.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/retire_config_glossary.md
+
+<!-- sase:links:end -->
 
 ## Description
 

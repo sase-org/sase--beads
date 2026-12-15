@@ -17,7 +17,7 @@
 | related | [bead:sase-1ay][2] | Four of the 13 symbols live in legacy_sase_shell_syntax.py from sase-1ab.3; coordinate with the rename epic and flag bead sase-1ar |
 | related | file:explicit:b639458b308ef1c5aa57f797 | attached via sase artifact create --bead |
 
-_Plus 5 automatic references — see [Referenced By](#referenced-by)._
+_Plus 7 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202609/sase_turn_rename.md
 [2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1ay/README.md
@@ -66,12 +66,12 @@ The private-import half of notes #1, #3, and #4 is repaired in acbd5999a. legacy
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [sase-1ab.1](sase-1ab.1.md) | sase-core additive rename | ✓ closed | large | 2026-09-26 | 1 | 0 |
+| [sase-1ab.1](sase-1ab.1.md) | sase-core additive rename | ✓ closed | large | 2026-09-26 | 0 | 0 |
 | [sase-1ab.2](sase-1ab.2.md) | Python persistence and wire cutover | ✓ closed | large | 2026-09-26 | 1 | 2 |
 | [sase-1ab.3](sase-1ab.3.md) | Runtime, syntax, and CLI cutover | ✓ closed | large | 2026-09-26 | 1 | 1 |
 | [sase-1ab.4](sase-1ab.4.md) | TUI turn surfaces | ✓ closed | large | 2026-09-26 | 1 | 1 |
 | [sase-1ab.5](sase-1ab.5.md) | Documentation and memory | ✓ closed | medium | 2026-09-26 | 1 | 1 |
-| [sase-1ab.6](sase-1ab.6.md) | sase-telegram cutover | ✓ closed | small | 2026-09-26 | 1 | 0 |
+| [sase-1ab.6](sase-1ab.6.md) | sase-telegram cutover | ✓ closed | small | 2026-09-26 | 0 | 0 |
 | [sase-1ab.7](sase-1ab.7.md) | sase-core contract flip | ✓ closed | medium | 2026-09-26 | 1 | 1 |
 | [sase-1ab.8](sase-1ab.8.md) | Core pin bump and mirrors | ✓ closed | medium | 2026-09-26 | 1 | 1 |
 | [sase-1ab.9](sase-1ab.9.md) | Cross-repo audit, guardrail, and deploy | ✓ closed | medium | 2026-09-26 | 1 | 2 |
@@ -149,7 +149,6 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1ab.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ab.1.md) | [sase-1ab.1](sase-1ab.1.md) | 0 |
 | [bbugyi200.athena.sase-1ab.1.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ab.1.1.1/README.md) | [sase-1ab.1.1.1](sase-1ab.1.1.1.md) | 1 |
 | [bbugyi200.athena.sase-1ab.1.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ab.1.1.2/README.md) | [sase-1ab.1.1.2](sase-1ab.1.1.2.md) | 1 |
 | [bbugyi200.athena.sase-1ab.1.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ab.1.1.3/README.md) | [sase-1ab.1.1.3](sase-1ab.1.1.3.md) | 1 |
@@ -158,19 +157,14 @@ flowchart TD
 | [bbugyi200.athena.sase-1ab.10.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ab.10.1.md) | [sase-1ab.10.1](sase-1ab.10.1.md) | 1 |
 | [bbugyi200.athena.sase-1ab.10.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ab.10.2/README.md) | [sase-1ab.10.2](sase-1ab.10.2.md) | 1 |
 | [bbugyi200.athena.sase-1ab.10.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ab.10.3.md) | [sase-1ab.10.3](sase-1ab.10.3.md) | 2 |
-| [bbugyi200.athena.sase-1ab.10.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ab.10.4/README.md) | [sase-1ab.10.4](sase-1ab.10.4.md) | 0 |
 | [bbugyi200.athena.sase-1ab.10.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ab.10.5.md) | [sase-1ab.10.5](sase-1ab.10.5.md) | 1 |
-| [bbugyi200.athena.sase-1ab.10.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ab.10.6/README.md) | [sase-1ab.10.6](sase-1ab.10.6.md) | 0 |
-| [bbugyi200.athena.sase-1ab.10.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ab.10.land/README.md) | [sase-1ab.10](sase-1ab.10.md) | 0 |
 | [bbugyi200.athena.sase-1ab.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ab.2.md) | [sase-1ab.2](sase-1ab.2.md) | 2 |
 | [bbugyi200.athena.sase-1ab.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ab.3.md) | [sase-1ab.3](sase-1ab.3.md) | 1 |
 | [bbugyi200.athena.sase-1ab.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ab.4.md) | [sase-1ab.4](sase-1ab.4.md) | 1 |
 | [bbugyi200.athena.sase-1ab.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ab.5.md) | [sase-1ab.5](sase-1ab.5.md) | 1 |
-| [bbugyi200.athena.sase-1ab.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ab.6/README.md) | [sase-1ab.6](sase-1ab.6.md) | 0 |
 | [bbugyi200.athena.sase-1ab.7](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ab.7.md) | [sase-1ab.7](sase-1ab.7.md) | 1 |
 | [bbugyi200.athena.sase-1ab.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ab.8/README.md) | [sase-1ab.8](sase-1ab.8.md) | 1 |
 | [bbugyi200.athena.sase-1ab.9](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ab.9.md) | [sase-1ab.9](sase-1ab.9.md) | 2 |
-| [bbugyi200.athena.sase-1ab.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ab.land.md) | [sase-1ab](README.md) | 0 |
 
 ## Commits
 
@@ -202,16 +196,20 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-19x.11.5.land][1] | Need related active epic for proposed pre-existing test failures | 1 |
-| read-by | [agent:sase-1ab.1.1.land][2] | Need the enclosing epic descendant readiness and phase sequencing | 1 |
-| read-by | [agent:sase-1ah.8.4.land][3] | Need the epic scope for causal routing of discovered issues | 2 |
-| read-by | [agent:sase-1ap.4.land][4] | Need shell-rename epic status for collection ImportError ownership | 1 |
-| read-by | [agent:sase-1au.6.land][5] | Need whether turn-rename epic still owns proc-shell and mypy residuals | 2 |
+| read-by | [agent:research.m.final][1] | Check whether the turn-rename contract-flip epic whose dual-compat phase missed the catalog index reader is still active | 1 |
+| read-by | [agent:sase-19x.11.5.land][2] | Need related active epic for proposed pre-existing test failures | 1 |
+| read-by | [agent:sase-1ab.1.1.land][3] | Need the enclosing epic descendant readiness and phase sequencing | 1 |
+| read-by | [agent:sase-1ah.8.4.land][4] | Need the epic scope for causal routing of discovered issues | 2 |
+| read-by | [agent:sase-1ap.4.land][5] | Need shell-rename epic status for collection ImportError ownership | 1 |
+| read-by | [agent:sase-1au.6.land][6] | Need whether turn-rename epic still owns proc-shell and mypy residuals | 2 |
+| read-by | [agent:sase-1b2.land][7] | Check turn-rename epic scope for shell->turn vocabulary integration with the FINAL deck | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-19x.11.5.land/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ab.1.1.land/README.md
-[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ah.8.4.land/README.md
-[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ap.4.land/README.md
-[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1au.6.land/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.m.final/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-19x.11.5.land/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ab.1.1.land/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ah.8.4.land/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ap.4.land/README.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1au.6.land/README.md
+[7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1b2.land/README.md
 
 <!-- sase:referenced-by:end -->

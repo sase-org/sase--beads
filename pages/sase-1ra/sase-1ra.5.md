@@ -43,8 +43,22 @@ false_red: fix three tests that fail deterministically when run cold or alone, r
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1ra.5][1] | Need the phase scope and design file | 3 |
+| read-by | [agent:18t][1] | Check causal ownership of baseline test isolation failures introduced by the active next-ten epic | 1 |
+| read-by | [agent:18y][2] | Check causal ownership of pre-existing verification failures | 1 |
+| read-by | [agent:research.4a.cdx][3] | Verify existing repair ownership and closed prerequisites before recommending further task work | 1 |
+| read-by | [agent:research.4a.grk][4] | Need live next-ten/release epic scopes and whether prior picks are already owned | 1 |
+| read-by | [agent:sase-1ra.5][5] | Need the phase scope and design file | 3 |
+| read-by | [agent:sase-1rd.3][6] | Identify whether an existing bead already tracks the baseline monkeypatch audit failure | 1 |
+| read-by | [agent:sase-1rd.land][7] | Verify causal ownership of proposed isolation follow-ups | 1 |
+| read-by | [agent:sase-1rg.2--1][8] | Need the originating phase for the reproduced pytest isolation failures | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ra.5/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.18t/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.18y/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.4a.cdx/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.4a.grk/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ra.5/README.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rd.3/README.md
+[7]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1rd.land.md
+[8]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1rg.2.md
 
 <!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1ko](README.md) / sase-1ko.9
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.13.linker.w0](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.research.13.linker.w0.md) · **Assignee:** `sase-1ko.9` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.13.linker.w0` · **Assignee:** `sase-1ko.9` · **Size:** medium
 **Created:** 2026-10-13 18:10:37 EDT · **Closed:** 2026-10-14 01:46:29 EDT
 **Plan:** [202610/e3\_explicit\_delivery\_cutover.md](https://github.com/sase-org/sase--plans/blob/main/202610/e3_explicit_delivery_cutover.md)
 
@@ -49,7 +49,7 @@ grok-muse: create the `grok_explicit_instructions` sunset flag, plus `muse_expli
 | read-by | [agent:sase-1kj.8.1.land--3][1] | Verify the active phase still owns the Symvision helper allowances | 4 |
 | read-by | [agent:sase-1ko.9--1][2] | Need the phase scope, notes, decisions, and design file before finishing the assigned work | 2 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1kj.8.1.land.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1ko.9.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1kj.8.1.land.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ko.9.md
 
 <!-- sase:referenced-by:end -->

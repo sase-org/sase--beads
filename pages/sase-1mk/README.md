@@ -48,7 +48,7 @@ sase 0.18.0 is on PyPI, published from release-please PR #299 after ci_watch mer
 | [sase-1mk.5](sase-1mk.5.md) | Fix the usage-probe, git-maintenance and stderr-burst Full CI flakes | ✓ closed | medium | 2026-10-18 | 1 | 1 |
 | [sase-1mk.6](sase-1mk.6.md) | Fix the New Project create and configure Master Gate races | ✓ closed | medium | 2026-10-18 | 1 | 1 |
 | [sase-1mk.7](sase-1mk.7.md) | Fix the link-follow and prompt mid-word Master Gate flakes | ✓ closed | medium | 2026-10-18 | 1 | 1 |
-| [sase-1mk.8](sase-1mk.8.md) | Watch sase-core 0.42.0 and sase 0.18.0 to PyPI and always close | ✓ closed | small | 2026-10-18 | 1 | 0 |
+| [sase-1mk.8](sase-1mk.8.md) | Watch sase-core 0.42.0 and sase 0.18.0 to PyPI and always close | ✓ closed | small | 2026-10-18 | 0 | 0 |
 
 ## Lineage
 
@@ -117,18 +117,12 @@ flowchart TD
 | [bbugyi200.athena.sase-1mk.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1mk.5/README.md) | [sase-1mk.5](sase-1mk.5.md) | 1 |
 | [bbugyi200.athena.sase-1mk.6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1mk.6.md) | [sase-1mk.6](sase-1mk.6.md) | 1 |
 | [bbugyi200.athena.sase-1mk.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1mk.7/README.md) | [sase-1mk.7](sase-1mk.7.md) | 1 |
-| [bbugyi200.athena.sase-1mk.8](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1mk.8.md) | [sase-1mk.8](sase-1mk.8.md) | 0 |
-| [bbugyi200.athena.sase-1mk.9.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1mk.9.1/README.md) | [sase-1mk.9.1](sase-1mk.9.1.md) | 0 |
 | [bbugyi200.athena.sase-1mk.9.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1mk.9.2/README.md) | [sase-1mk.9.2](sase-1mk.9.2.md) | 1 |
 | [bbugyi200.athena.sase-1mk.9.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1mk.9.3.md) | [sase-1mk.9.3](sase-1mk.9.3.md) | 1 |
 | [bbugyi200.athena.sase-1mk.9.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1mk.9.4.md) | [sase-1mk.9.4](sase-1mk.9.4.md) | 1 |
 | [bbugyi200.athena.sase-1mk.9.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1mk.9.5.md) | [sase-1mk.9.5](sase-1mk.9.5.md) | 1 |
-| [bbugyi200.athena.sase-1mk.9.6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1mk.9.6.md) | [sase-1mk.9.6](sase-1mk.9.6.md) | 0 |
 | [bbugyi200.athena.sase-1mk.9.7.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1mk.9.7.1/README.md) | [sase-1mk.9.7.1](sase-1mk.9.7.1.md) | 1 |
-| [bbugyi200.athena.sase-1mk.9.7.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1mk.9.7.2.md) | [sase-1mk.9.7.2](sase-1mk.9.7.2.md) | 0 |
 | [bbugyi200.athena.sase-1mk.9.7.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1mk.9.7.land.md) | [sase-1mk.9.7](sase-1mk.9.7.md) | 2 |
-| [bbugyi200.athena.sase-1mk.9.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1mk.9.land.md) | [sase-1mk.9](sase-1mk.9.md) | 0 |
-| [bbugyi200.athena.sase-1mk.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1mk.land.md) | [sase-1mk](README.md) | 0 |
 
 ## Commits
 

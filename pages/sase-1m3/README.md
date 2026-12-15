@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / sase-1m3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.1s.linker.w0](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.research.1s.linker.w0.md) · **Assignee:** `sase-1m3.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.1s.linker.w0` · **Assignee:** `sase-1m3.land`
 **Created:** 2026-10-16 22:05:20 EDT · **Closed:** 2026-10-19 18:01:18 EDT
 **Plan:** [202610/sase\_stats\_project.md](https://github.com/sase-org/sase--plans/blob/main/202610/sase_stats_project.md)
 
@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202610/sase_stats_project.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 7 automatic references — see [Referenced By](#referenced-by)._
+_Plus 8 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202610/sase_stats_project.md
 
@@ -114,11 +114,11 @@ project -h CLI acceptance scope:  and . Their exact help expectations use the Py
 | [sase-1m3.12](sase-1m3.12.md) | Cross-surface parity, budgets, and real-data verification | ✓ closed | small | 2026-10-16 | 1 | 1 |
 | [sase-1m3.2](sase-1m3.2.md) | Per-project linked-repo resolution and declared-by provenance | ✓ closed | medium | 2026-10-16 | 1 | 1 |
 | [sase-1m3.3](sase-1m3.3.md) | Statistics registry, neutral render primitives, palette, and range grammar | ✓ closed | medium | 2026-10-16 | 1 | 1 |
-| [sase-1m3.4](sase-1m3.4.md) | sase-core project\_stats wire, git history walk, cache, and footer attribution | ✓ closed | large | 2026-10-16 | 1 | 0 |
+| [sase-1m3.4](sase-1m3.4.md) | sase-core project\_stats wire, git history walk, cache, and footer attribution | ✓ closed | large | 2026-10-16 | 0 | 0 |
 | [sase-1m3.5](sase-1m3.5.md) | Runs facet over the existing agent\_stats fold | ✓ closed | small | 2026-10-16 | 1 | 2 |
 | [sase-1m3.6](sase-1m3.6.md) | Agent directory join and the committed-plans facet | ✓ closed | medium | 2026-10-16 | 1 | 1 |
-| [sase-1m3.7](sase-1m3.7.md) | Code snapshot, role classifier, tokei gate, and records tier | ✓ closed | large | 2026-10-16 | 1 | 0 |
-| [sase-1m3.8](sase-1m3.8.md) | Python project-stats loader, facade, and view model | ✓ closed | medium | 2026-10-16 | 1 | 0 |
+| [sase-1m3.7](sase-1m3.7.md) | Code snapshot, role classifier, tokei gate, and records tier | ✓ closed | large | 2026-10-16 | 0 | 0 |
+| [sase-1m3.8](sase-1m3.8.md) | Python project-stats loader, facade, and view model | ✓ closed | medium | 2026-10-16 | 0 | 0 |
 | [sase-1m3.9](sase-1m3.9.md) | Shared Rich and Markdown section renderers | ✓ closed | medium | 2026-10-16 | 1 | 1 |
 
 ## Lineage
@@ -210,7 +210,6 @@ flowchart TD
 | [bbugyi200.apollo.sase-1m3.12](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1m3.12.md) | [sase-1m3.12](sase-1m3.12.md) | 1 |
 | [bbugyi200.apollo.sase-1m3.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1m3.2/README.md) | [sase-1m3.2](sase-1m3.2.md) | 1 |
 | [bbugyi200.apollo.sase-1m3.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1m3.3/README.md) | [sase-1m3.3](sase-1m3.3.md) | 1 |
-| [bbugyi200.apollo.sase-1m3.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1m3.4.md) | [sase-1m3.4](sase-1m3.4.md) | 0 |
 | [bbugyi200.apollo.sase-1m3.4.1.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1m3.4.1.1.md) | [sase-1m3.4.1.1](sase-1m3.4.1.1.md) | 1 |
 | [bbugyi200.apollo.sase-1m3.4.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1m3.4.1.2/README.md) | [sase-1m3.4.1.2](sase-1m3.4.1.2.md) | 1 |
 | [bbugyi200.apollo.sase-1m3.4.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1m3.4.1.3/README.md) | [sase-1m3.4.1.3](sase-1m3.4.1.3.md) | 1 |
@@ -218,14 +217,12 @@ flowchart TD
 | [bbugyi200.apollo.sase-1m3.4.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1m3.4.1.land.md) | [sase-1m3.4.1](sase-1m3.4.1.md) | 2 |
 | [bbugyi200.apollo.sase-1m3.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1m3.5/README.md) | [sase-1m3.5](sase-1m3.5.md) | 2 |
 | [bbugyi200.apollo.sase-1m3.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1m3.6/README.md) | [sase-1m3.6](sase-1m3.6.md) | 1 |
-| [bbugyi200.apollo.sase-1m3.7](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1m3.7.md) | [sase-1m3.7](sase-1m3.7.md) | 0 |
 | [bbugyi200.apollo.sase-1m3.7.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1m3.7.1.1/README.md) | [sase-1m3.7.1.1](sase-1m3.7.1.1.md) | 1 |
 | [bbugyi200.apollo.sase-1m3.7.1.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1m3.7.1.2.md) | [sase-1m3.7.1.2](sase-1m3.7.1.2.md) | 1 |
 | [bbugyi200.apollo.sase-1m3.7.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1m3.7.1.3/README.md) | [sase-1m3.7.1.3](sase-1m3.7.1.3.md) | 1 |
 | [bbugyi200.apollo.sase-1m3.7.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1m3.7.1.4/README.md) | [sase-1m3.7.1.4](sase-1m3.7.1.4.md) | 1 |
 | [bbugyi200.apollo.sase-1m3.7.1.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1m3.7.1.5.md) | [sase-1m3.7.1.5](sase-1m3.7.1.5.md) | 2 |
 | [bbugyi200.apollo.sase-1m3.7.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1m3.7.1.land.md) | [sase-1m3.7.1](sase-1m3.7.1.md) | 3 |
-| [bbugyi200.apollo.sase-1m3.8](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1m3.8.md) | [sase-1m3.8](sase-1m3.8.md) | 0 |
 | [bbugyi200.apollo.sase-1m3.9](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1m3.9.md) | [sase-1m3.9](sase-1m3.9.md) | 1 |
 | [bbugyi200.apollo.sase-1m3.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1m3.land.md) | [sase-1m3](README.md) | 2 |
 
@@ -268,20 +265,22 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:8k--1][1] | Confirm completed loader phase closure and unchanged open parent before finalization | 1 |
-| read-by | [agent:sase-1lh.7.5.4.3.1][2] | Need sase-1m3 notes so adopted fixture/config fixes can be recorded without duplicating its lander | 2 |
-| read-by | [agent:sase-1m3.3][3] | Need parent epic DECISIONS, phases, and design | 2 |
-| read-by | [agent:sase-1m3.6][4] | Need parent epic plan and predecessor phase scope | 1 |
-| read-by | [agent:sase-1m3.7.1.land--2][5] | Final verification that only the assigned phase closed and the outer epic remains active | 2 |
-| read-by | [agent:sase-1m3.land--1][6] | verify close landed | 2 |
-| read-by | [agent:sase-1n6.1][7] | Check whether the active stats project work owns the reproduced project-help tests | 2 |
+| read-by | [agent:127.w0--code][1] | Check whether the statistics project epic caused the debounce-order test race fixed by this plan | 1 |
+| read-by | [agent:8k--1][2] | Confirm completed loader phase closure and unchanged open parent before finalization | 1 |
+| read-by | [agent:sase-1lh.7.5.4.3.1][3] | Need sase-1m3 notes so adopted fixture/config fixes can be recorded without duplicating its lander | 2 |
+| read-by | [agent:sase-1m3.3][4] | Need parent epic DECISIONS, phases, and design | 2 |
+| read-by | [agent:sase-1m3.6][5] | Need parent epic plan and predecessor phase scope | 1 |
+| read-by | [agent:sase-1m3.7.1.land--2][6] | Final verification that only the assigned phase closed and the outer epic remains active | 2 |
+| read-by | [agent:sase-1m3.land--1][7] | verify close landed | 2 |
+| read-by | [agent:sase-1n6.1][8] | Check whether the active stats project work owns the reproduced project-help tests | 2 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.8k.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1lh.7.5.4.3.1/README.md
-[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1m3.3/README.md
-[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1m3.6/README.md
-[5]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1m3.7.1.land.md
-[6]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1m3.land.md
-[7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1n6.1/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.127.w0.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.8k.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1lh.7.5.4.3.1/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1m3.3/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1m3.6/README.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1m3.7.1.land.md
+[7]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1m3.land.md
+[8]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1n6.1/README.md
 
 <!-- sase:referenced-by:end -->

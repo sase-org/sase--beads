@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-l2](README.md) / sase-l2.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.zt](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.zt.md) · **Assignee:** `sase-l2.3` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.zt](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.zt.md) · **Assignee:** `sase-l2.3` · **Size:** small
 **Created:** 2026-08-13 14:12:20 EDT · **Closed:** 2026-08-13 15:08:13 EDT
 **Plan:** [202608/research\_artifacts\_rename.md](https://github.com/sase-org/sase--plans/blob/main/202608/research_artifacts_rename.md)
 
@@ -21,9 +21,3 @@ integration-cutover: refresh the live catalog, exercise linked-repository and in
 
 - **Depends on:** [sase-l2.1](sase-l2.1.md) ✓ · ⧖ 2026-08-13
 - **Depends on:** [sase-l2.2](sase-l2.2.md) ✓ · ⧖ 2026-08-13
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-l2.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-l2.3/README.md) | [sase-l2.3](sase-l2.3.md) | 0 |

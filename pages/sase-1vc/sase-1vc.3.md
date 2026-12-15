@@ -34,7 +34,9 @@ monitor_scratch_workspace: resolve a monitor cwd outside every managed checkout 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1vc.3][1] | Need the phase scope, design file, decisions, and prior notes before completing this assigned phase | 1 |
+| read-by | [agent:sase-1vc.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1vc.3/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1vc.land/README.md
 
 <!-- sase:referenced-by:end -->

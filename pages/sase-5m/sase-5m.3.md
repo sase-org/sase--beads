@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-5m](README.md) / sase-5m.3
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-5m.3`
-**Created:** 2026-07-08 23:02:52 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-5m.3`
+**Created:** 2026-07-08 19:02:52 EDT
 **Plan:** [202607/memory\_readme\_infographic.md](https://github.com/sase-org/sase--plans/blob/main/202607/memory_readme_infographic.md)
 
 ## Description
@@ -13,8 +13,8 @@ Using GPT image generation, produce the real memory-directory-map.png: text-free
 
 ## Dependencies
 
-- **Depends on:** [sase-5m.1](sase-5m.1.md) ✓
-- **Blocks:** [sase-5m.4](sase-5m.4.md) ✓
+- **Depends on:** [sase-5m.1](sase-5m.1.md) ✓ · ⧖ 2026-07-08
+- **Blocks:** [sase-5m.4](sase-5m.4.md) ✓ · ⧖ 2026-07-08
 
 ## Agents
 
@@ -24,6 +24,6 @@ Using GPT image generation, produce the real memory-directory-map.png: text-free
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`b09de75`](https://github.com/sase-org/sase/commit/b09de751983a332fae4f4b8b42ee0a2389380ab7) | docs(memory): update memory directory map infographic (sase-5m.3) | [sase-5m.3](sase-5m.3.md) | 2026-07-08 23:38:58 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`b09de75`](https://github.com/sase-org/sase/commit/b09de751983a332fae4f4b8b42ee0a2389380ab7) | docs(memory): update memory directory map infographic (sase-5m.3) | [sase-5m.3](sase-5m.3.md) | 2026-07-08 19:38:58 EDT |

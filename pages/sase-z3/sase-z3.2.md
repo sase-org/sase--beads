@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-z3](README.md) / sase-z3.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0i4](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0i4.md) · **Assignee:** `sase-z3.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0i4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0i4.md) · **Assignee:** `sase-z3.2` · **Size:** medium
 **Created:** 2026-09-09 19:46:30 EDT · **Closed:** 2026-09-09 21:36:44 EDT
 **Plan:** [202609/equals\_model\_shortcuts.md](https://github.com/sase-org/sase--plans/blob/main/202609/equals_model_shortcuts.md)
 

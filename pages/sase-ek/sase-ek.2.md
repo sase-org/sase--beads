@@ -4,7 +4,7 @@
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.si](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.si/README.md) · **Assignee:** `sase-ek.2` · **Size:** small
-**Created:** 2026-08-03 10:33:38 UTC · **Closed:** 2026-08-03 11:08:00 UTC
+**Created:** 2026-08-03 06:33:38 EDT · **Closed:** 2026-08-03 07:08:00 EDT
 **Plan:** [202608/commit\_completion\_excludes\_sidecars.md](https://github.com/sase-org/sase--plans/blob/main/202608/commit_completion_excludes_sidecars.md)
 
 ## Description
@@ -17,8 +17,8 @@ host_repo_kind: carry `RepoRecord.kind` into `ArtifactRefRepository` and its wir
 
 ## Dependencies
 
-- **Depends on:** [sase-ek.1](sase-ek.1.md) ✓
-- **Blocks:** [sase-ek.3](sase-ek.3.md) ◐
+- **Depends on:** [sase-ek.1](sase-ek.1.md) ✓ · ⧖ 2026-08-03
+- **Blocks:** [sase-ek.3](sase-ek.3.md) ✓ · ⧖ 2026-08-03
 
 ## Agents
 
@@ -28,6 +28,6 @@ host_repo_kind: carry `RepoRecord.kind` into `ArtifactRefRepository` and its wir
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`70410a0`](https://github.com/sase-org/sase/commit/70410a05b1a6250bbe6adb86c41a65cbef827e9b) | feat(artifact-refs): propagate repository kind into wire form and parity test | [sase-ek.2](sase-ek.2.md) | 2026-08-03 11:08:56 |
+| sase | [`70410a0`](https://github.com/sase-org/sase/commit/70410a05b1a6250bbe6adb86c41a65cbef827e9b) | feat(artifact-refs): propagate repository kind into wire form and parity test | [sase-ek.2](sase-ek.2.md) | 2026-08-03 07:08:56 EDT |

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-mc.5](sase-mc.5.md) / sase-mc.5.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-mc.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-mc.land.md) · **Assignee:** `sase-mc.5.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-mc.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-mc.land.md) · **Assignee:** `sase-mc.5.2` · **Size:** medium
 **Created:** 2026-08-15 16:13:02 EDT · **Closed:** 2026-08-15 17:33:03 EDT
 **Plan:** [202608/provider\_disable\_completion.md](https://github.com/sase-org/sase--plans/blob/main/202608/provider_disable_completion.md)
 

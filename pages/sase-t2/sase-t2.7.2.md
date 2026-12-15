@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-t2.7](sase-t2.7.md) / sase-t2.7.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-t2.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-t2.land.md) · **Assignee:** `sase-t2.7.2` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-t2.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-t2.land.md) · **Assignee:** `sase-t2.7.2` · **Size:** small
 **Created:** 2026-08-25 09:44:14 EDT · **Closed:** 2026-08-25 10:18:24 EDT
 **Plan:** [202608/legacy\_note\_bytes\_in\_conflict\_resolution.md](https://github.com/sase-org/sase--plans/blob/main/202608/legacy_note_bytes_in_conflict_resolution.md)
 
@@ -21,7 +21,7 @@ memory: rewrite the generated bead memory note's Notes And History section and i
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-t2.7.2](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-t2.7.2.md) | [sase-t2.7.2](sase-t2.7.2.md) | 1 |
+| [bbugyi200.athena.sase-t2.7.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-t2.7.2.md) | [sase-t2.7.2](sase-t2.7.2.md) | 1 |
 
 ## Commits
 

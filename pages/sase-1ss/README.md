@@ -16,7 +16,7 @@
 | implemented-by | [plan:202611/argon_hydrogen_support.md][1] | derived from the plan's `bead_id:` frontmatter field |
 | related | file:explicit:f2c9f2cf6efe4975f5e36cbb | attached via sase artifact create --bead |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202611/argon_hydrogen_support.md
 
@@ -41,7 +41,7 @@ FOLLOW-UP TRIAGE: Every PROPOSED FOLLOW-UP came from sase-1ss.1. Note #1 -> feat
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [sase-1ss.1](sase-1ss.1.md) | Catalog Gemini 4 Hydrogen on Antigravity (sase) | ✓ closed | medium | 2026-11-13 | 1 | 1 |
-| [sase-1ss.2](sase-1ss.2.md) | Default the swarm's Gemini researcher to Hydrogen (sase-research-artifacts) | ✓ closed | small | 2026-11-13 | 1 | 1 |
+| [sase-1ss.2](sase-1ss.2.md) | Default the swarm's Gemini researcher to Hydrogen (sase-research-artifacts) | ✓ closed | small | 2026-11-13 | 0 | 0 |
 
 ## Lineage
 
@@ -60,7 +60,6 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-1ss.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ss.1.md) | [sase-1ss.1](sase-1ss.1.md) | 1 |
-| [bbugyi200.athena.sase-1ss.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ss.2/README.md) | [sase-1ss.2](sase-1ss.2.md) | 1 |
 | [bbugyi200.athena.sase-1ss.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ss.land/README.md) | [sase-1ss](README.md) | 1 |
 
 ## Commits
@@ -68,7 +67,6 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`cf7a09f`](https://github.com/sase-org/sase/commit/cf7a09f15b485b8e1f0b9216b4707aab93f16a5b) | feat(sase-1ss.1): catalog Gemini 4 Hydrogen on Antigravity | [sase-1ss.1](sase-1ss.1.md) | 2026-11-13 19:52:07 EST |
-| sase-research-artifacts | [`sase-research-artifacts@fec2ab7`](https://github.com/sase-org/sase-research-artifacts/commit/fec2ab7b8854be1de45f65001222b22f715481ae) | feat(research-swarm): default Gemini researcher to agy/gemini-4-hydrogen-xhigh | [sase-1ss.2](sase-1ss.2.md) | 2026-11-13 20:12:48 EST |
 | sase--plans | [`sase--plans@7b8b4c8`](https://github.com/sase-org/sase--plans/commit/7b8b4c87e696c99517fafd05d6c11727766841c4) | docs(sase-1ss): mark verified Gemini support plan done | [sase-1ss](README.md) | 2026-11-13 20:48:50 EST |
 
 <!-- sase:referenced-by:start -->
@@ -78,7 +76,9 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1ss.2][1] | need epic decisions and scope | 1 |
+| read-by | [agent:sase-1ss.land][2] | Need the parent link | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ss.2/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ss.land/README.md
 
 <!-- sase:referenced-by:end -->

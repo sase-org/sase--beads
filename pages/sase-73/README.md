@@ -2,10 +2,22 @@
 
 [Bead Pages](../README.md) / sase-73
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com`
-**Created:** 2026-07-19 12:02:44 UTC · **Closed:** 2026-07-19 17:31:20 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com`
+**Created:** 2026-07-19 08:02:44 EDT · **Closed:** 2026-07-19 13:31:20 EDT
 **Plan:** [202607/smart\_summary\_folding.md](https://github.com/sase-org/sase--plans/blob/main/202607/smart_summary_folding.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202607/smart_summary_folding.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202607/smart_summary_folding.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -13,11 +25,11 @@ Agent clan, family, and tribe summary documents in the Agents-tab metadata panel
 
 ## Phases
 
-| Bead | Title | Status | Size | Agents | Commits |
-|---|---|---|---|---:|---:|
-| [sase-73.1](sase-73.1.md) | Tribe document rework and shared fold language | ✓ closed | small | 1 | 1 |
-| [sase-73.2](sase-73.2.md) | Clan and family document rework | ✓ closed | small | 1 | 1 |
-| [sase-73.3](sase-73.3.md) | Cross-kind consistency, goldens, and help sync | ✓ closed | small | 1 | 1 |
+| Bead | Title | Status | Size | Created | Agents | Commits |
+|---|---|---|---|---|---:|---:|
+| [sase-73.1](sase-73.1.md) | Tribe document rework and shared fold language | ✓ closed | small | 2026-07-19 | 1 | 1 |
+| [sase-73.2](sase-73.2.md) | Clan and family document rework | ✓ closed | small | 2026-07-19 | 1 | 1 |
+| [sase-73.3](sase-73.3.md) | Cross-kind consistency, goldens, and help sync | ✓ closed | small | 2026-07-19 | 1 | 1 |
 
 ## Lineage
 
@@ -44,8 +56,8 @@ flowchart TD
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`c433dc7`](https://github.com/sase-org/sase/commit/c433dc7590a64bfa186f311c89b4b75482d63683) | feat(tui): rework tribe summary fold documents (sase-73.1) | [sase-73.1](sase-73.1.md) | 2026-07-19 12:36:08 |
-| [`c85cdd7`](https://github.com/sase-org/sase/commit/c85cdd7a369c9c79aa0be9e7a9044f7597ac41c3) | feat(tui): refine clan and family summaries (sase-73.2) | [sase-73.2](sase-73.2.md) | 2026-07-19 14:28:25 |
-| [`4665110`](https://github.com/sase-org/sase/commit/4665110c7e86f301d45c5288039afa150b39dd32) | test(tui): cover cross-kind summary fold contracts (sase-73.3) | [sase-73.3](sase-73.3.md) | 2026-07-19 15:25:56 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`c433dc7`](https://github.com/sase-org/sase/commit/c433dc7590a64bfa186f311c89b4b75482d63683) | feat(tui): rework tribe summary fold documents (sase-73.1) | [sase-73.1](sase-73.1.md) | 2026-07-19 08:36:08 EDT |
+| sase | [`c85cdd7`](https://github.com/sase-org/sase/commit/c85cdd7a369c9c79aa0be9e7a9044f7597ac41c3) | feat(tui): refine clan and family summaries (sase-73.2) | [sase-73.2](sase-73.2.md) | 2026-07-19 10:28:25 EDT |
+| sase | [`4665110`](https://github.com/sase-org/sase/commit/4665110c7e86f301d45c5288039afa150b39dd32) | test(tui): cover cross-kind summary fold contracts (sase-73.3) | [sase-73.3](sase-73.3.md) | 2026-07-19 11:25:56 EDT |

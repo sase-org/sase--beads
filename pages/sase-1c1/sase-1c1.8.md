@@ -23,8 +23,8 @@ tui-resize-layout: root-cause why a terminal resize sometimes has no effect in t
 
 ## Dependencies
 
-- **Blocks:** [sase-1c1.12](sase-1c1.12.md) ◐ · ⧖ 2026-09-28
-- **Blocks:** [sase-1c1.13](sase-1c1.13.md) ◐ · ⧖ 2026-09-28
+- **Blocks:** [sase-1c1.12](sase-1c1.12.md) ✓ · ⧖ 2026-09-28
+- **Blocks:** [sase-1c1.13](sase-1c1.13.md) ✓ · ⧖ 2026-09-28
 
 ## Agents
 

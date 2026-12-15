@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-xe.16.11](sase-xe.16.11.md) / sase-xe.16.11.5
 
-**Status:** ○ open · **Type:** ↳ phase · **↺ Reopened:** ↺1
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.athena.sase-xe.16.land--1` · **Assignee:** `sase-xe.16.11.5` · **Size:** medium
-**Created:** 2026-09-09 04:38:30 EDT
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase · **↺ Reopened:** ↺1
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-xe.16.land--1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-xe.16.land.md) · **Assignee:** `sase-xe.16.11.5` · **Size:** medium
+**Created:** 2026-09-09 04:38:30 EDT · **Closed:** 2026-09-26 23:16:15 EDT
 **Plan:** [202609/remote\_dispatch\_landing\_remaining.md](https://github.com/sase-org/sase--plans/blob/main/202609/remote_dispatch_landing_remaining.md)
 
 ## Previously Closed
@@ -39,6 +39,8 @@ live-apollo-acceptance: finish the reopened sase-xe.16.10 acceptance using node-
 
 [2026-09-09T16:14:31Z · sase-xe.16.11.land] LAND AUDIT: Reopened after automatic-close note #8 because note #4 explicitly leaves receipt/launch visibility/TUI output/stop unmet; note #3 only proves unavailable content on a stale row. b7c6bc006 improves real envelope traversal, legal requests, basic metadata and canonical project alias resolution, but proposals #5-#7 are required epic work. Fresh audit probes: payload.freshness.partial=True projects partial=False; summary.observed_at_unix=1800000000 projects fleet_observed_at_unix=None; one followed DONE row with host-wide counts.running=9 projects Focus remote running=9; raw worker host objects still fail the Rust count schema on alias and are silently swallowed. Gateway batch_lookup confirms counts are host-wide. catalog_next_cursor chooses one host cursor and _fetch_fleet_catalog broadcasts it to all hosts with a hard three-page stop. Preserve the successful Serve/init/hello evidence from #1-#2, but require matching published builds and same-session live launch receipt, fresh visibility, known recent DONE, follow/output/stop and gateway restart recovery before normal close. The remaining-work child plan owns all repairs; do not create standalone debt for these proposals.
 
+[2026-09-27T03:16:15Z · sase-1aq.10.7.5.3] live_matrix 2026-09-27T03:05Z: requirement-to-evidence matrix. receipt: dispatch-a464978f accepted->success settled (10.2). catalog: Athena finds RUNNING dispatch-39f835d3 by full key (10.7.1, re-verified). follow: ACE follow of apollo row updates follow state, Focus shows star apollo RUNNING (note 3) + attention tests 22 passed. output: bounded content path unit-covered (test_dispatch_content 3 passed); stale-row remote content correctly unavailable (note 3). stop: exact stop killed pid 3844411 outcome=killed; this-turn full-key stop addresses retained DONE row. restart: 10.2 recovery + gateway running 0 restarts, hello ok. explicit pct-id: validation tests 36 passed. picker: no-probe Machines per runbook + tests. freshness: .5.2 index overlay; DONE row retained 2.5h post-kill (no-reap). bridge: bare-sase bridge in service. Serve/init/hello/doctor all ok. Skew + clean-base launch reds recorded as follow-ups, not gates.
+
 ## Dependencies
 
 - **Depends on:** [sase-xe.16.11.4](sase-xe.16.11.4.md) ✓ · ⧖ 2026-09-09
@@ -66,7 +68,9 @@ live-apollo-acceptance: finish the reopened sase-xe.16.10 acceptance using node-
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:research.1p.final][1] | Record the live Apollo acceptance gate that must not pass with empty Fleet or broken Focus | 1 |
+| read-by | [agent:sase-1aq.10.7.2][2] | Need viewer_matrix requirement-to-evidence status | 2 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.research.1p.final/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.1p.final/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1aq.10.7.2/README.md
 
 <!-- sase:referenced-by:end -->

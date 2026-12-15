@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1m3](README.md) / sase-1m3.9
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.1s.linker.w0](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.research.1s.linker.w0.md) · **Assignee:** `sase-1m3.9` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.1s.linker.w0` · **Assignee:** `sase-1m3.9` · **Size:** medium
 **Created:** 2026-10-16 22:05:24 EDT · **Closed:** 2026-10-19 08:48:34 EDT
 **Plan:** [202610/sase\_stats\_project.md](https://github.com/sase-org/sase--plans/blob/main/202610/sase_stats_project.md)
 
@@ -45,6 +45,6 @@ render: add the shared report groupings and legends to the registry, and build p
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1m3.9--1][1] | Need phase scope and design file before close | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1m3.9.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1m3.9.md
 
 <!-- sase:referenced-by:end -->

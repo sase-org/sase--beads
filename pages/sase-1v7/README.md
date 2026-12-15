@@ -39,7 +39,7 @@ Any memory web can declare `roster_loading: on_demand`. Agent instruction bundle
 | [sase-1v7.2](sase-1v7.2.md) | The audited roster:\<web\> read, the bare-web guard, and skill text | ✓ closed | medium | 2026-11-25 | 1 | 1 |
 | [sase-1v7.3](sase-1v7.3.md) | TUI surfaces for on-demand rosters and roster reads | ✓ closed | small | 2026-11-25 | 1 | 1 |
 | [sase-1v7.4](sase-1v7.4.md) | sase's decisions web adopts the on-demand roster | ✓ closed | small | 2026-11-25 | 1 | 1 |
-| [sase-1v7.5](sase-1v7.5.md) | bob-cli's decisions web adopts the on-demand roster | ✓ closed | small | 2026-11-25 | 1 | 0 |
+| [sase-1v7.5](sase-1v7.5.md) | bob-cli's decisions web adopts the on-demand roster | ✓ closed | small | 2026-11-25 | 0 | 0 |
 
 ## Lineage
 
@@ -73,7 +73,6 @@ flowchart TD
 | [bbugyi200.athena.sase-1v7.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1v7.2/README.md) | [sase-1v7.2](sase-1v7.2.md) | 1 |
 | [bbugyi200.athena.sase-1v7.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1v7.3.md) | [sase-1v7.3](sase-1v7.3.md) | 1 |
 | [bbugyi200.athena.sase-1v7.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1v7.4/README.md) | [sase-1v7.4](sase-1v7.4.md) | 1 |
-| [bbugyi200.athena.sase-1v7.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1v7.5/README.md) | [sase-1v7.5](sase-1v7.5.md) | 0 |
 | [bbugyi200.athena.sase-1v7.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1v7.land.md) | [sase-1v7](README.md) | 2 |
 
 ## Commits

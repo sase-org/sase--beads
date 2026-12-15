@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-ap](README.md) / sase-ap.5
 
-**Status:** ✓ closed · **Resolution:** canceled · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ap.5` · **Size:** medium
-**Created:** 2026-07-29 12:27:55 UTC · **Closed:** 2026-07-29 12:35:28 UTC
+**Status:** ✓ closed · **Resolution:** canceled · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ap.5` · **Size:** medium
+**Created:** 2026-07-29 08:27:55 EDT · **Closed:** 2026-07-29 08:35:28 EDT
 **Plan:** [202607/agent\_id\_reference\_syntax.md](https://github.com/sase-org/sase--plans/blob/main/202607/agent_id_reference_syntax.md)
 
 ## Description
@@ -13,9 +13,9 @@ substitute: rewrite every braced marker in every segment to its bound concrete t
 
 ## Dependencies
 
-- **Depends on:** [sase-ap.4](sase-ap.4.md) ✓
-- **Blocks:** [sase-ap.7](sase-ap.7.md) ✓
-- **Blocks:** [sase-ap.8](sase-ap.8.md) ✓
+- **Depends on:** [sase-ap.4](sase-ap.4.md) ✓ · ⧖ 2026-07-29
+- **Blocks:** [sase-ap.7](sase-ap.7.md) ✓ · ⧖ 2026-07-29
+- **Blocks:** [sase-ap.8](sase-ap.8.md) ✓ · ⧖ 2026-07-29
 
 ## Agents
 

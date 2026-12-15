@@ -17,12 +17,6 @@ bob-cli: clear the clippy lint failure around the oversized CaptureError result 
 
 [2026-11-07T19:07:54Z · sase-1rq.3.1.land] Parent-phase acceptance rechecked by child lander: delegated epic sase-1rq.3.1 is closed done and current bob-cli master 63836395ab3351a14a7644f8edd615d33c2ae9cd has first-attempt green CI run 42397613232, all four jobs successful. The original clippy diagnosis was corrected: warnings were advisory; check-scripts and macOS failures were fixed without gate relaxation or quarantine. Reviewed source, all child notes, CI evidence and post-start drift; only release metadata followed the fixes. Full verification and follow-up dispositions (PTY flake sase-1ru; conditional build optimization declined) are in the child close note. SASE closed this phase normally as delegated work landed; the containing epic sase-1rq remains for its own land agent.
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1rq.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1rq.3.md) | [sase-1rq.3](sase-1rq.3.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

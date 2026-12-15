@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-ru](README.md) / sase-ru.12
 
 **Status:** ◐ in_progress · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.09i](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.09i.md) · **Assignee:** `sase-ru.12` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.09i](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.09i.md) · **Assignee:** `sase-ru.12` · **Size:** medium
 **Created:** 2026-08-21 10:44:32 EDT
 **Plan:** [202608/open\_feature\_flag\_closeout.md](https://github.com/sase-org/sase--plans/blob/main/202608/open_feature_flag_closeout.md)
 

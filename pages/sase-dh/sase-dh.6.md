@@ -4,7 +4,7 @@
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.rh](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.rh/README.md) · **Assignee:** `sase-dh.6` · **Size:** medium
-**Created:** 2026-08-01 15:08:06 UTC · **Closed:** 2026-08-01 19:21:25 UTC
+**Created:** 2026-08-01 11:08:06 EDT · **Closed:** 2026-08-01 15:21:25 EDT
 **Plan:** [202608/artifact\_persistence\_sidecars.md](https://github.com/sase-org/sase--plans/blob/main/202608/artifact_persistence_sidecars.md)
 
 ## Description
@@ -21,8 +21,8 @@ migrate: move every existing <YYYYMM>/prompts/*.md into the agents sidecar, repa
 
 ## Dependencies
 
-- **Depends on:** [sase-dh.5](sase-dh.5.md) ✓
-- **Blocks:** [sase-dh.7](sase-dh.7.md) ✓
+- **Depends on:** [sase-dh.5](sase-dh.5.md) ✓ · ⧖ 2026-08-01
+- **Blocks:** [sase-dh.7](sase-dh.7.md) ✓ · ⧖ 2026-08-01
 
 ## Agents
 
@@ -32,6 +32,6 @@ migrate: move every existing <YYYYMM>/prompts/*.md into the agents sidecar, repa
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`fa7e7c8`](https://github.com/sase-org/sase/commit/fa7e7c8a7d58ca15e3a9e906ae90f7e4959972a3) | feat(agent)!: migrate prompts to the agents archive | [sase-dh.6](sase-dh.6.md) | 2026-08-01 19:23:14 |
+| sase | [`fa7e7c8`](https://github.com/sase-org/sase/commit/fa7e7c8a7d58ca15e3a9e906ae90f7e4959972a3) | feat(agent)!: migrate prompts to the agents archive | [sase-dh.6](sase-dh.6.md) | 2026-08-01 15:23:14 EDT |

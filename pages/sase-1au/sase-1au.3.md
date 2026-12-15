@@ -46,7 +46,9 @@ prompts_shell: build a lazy tabbed modal with preserved Stash, History, and orig
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1au.3--2][1] | final declaration recovery | 2 |
+| read-by | [agent:sase-1au.6.land][2] | Need child scope and notes for parent landing recheck | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1au.3.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1au.6.land/README.md
 
 <!-- sase:referenced-by:end -->

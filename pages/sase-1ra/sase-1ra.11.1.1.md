@@ -17,14 +17,8 @@ core_policy: first wait for all four external implementation gates; add the pure
 
 ## Dependencies
 
-- **Depends on:** [sase-1qz.6.1](../sase-1qz/sase-1qz.6.1.md) ◐ · ⧖ 2026-11-03
-- **Depends on:** [sase-1qz.7](../sase-1qz/sase-1qz.7.md) ◐ · ⧖ 2026-11-02
+- **Depends on:** [sase-1qz.6.1](../sase-1qz/sase-1qz.6.1.md) ✓ · ⧖ 2026-11-03
+- **Depends on:** [sase-1qz.7](../sase-1qz/sase-1qz.7.md) ✓ · ⧖ 2026-11-02
 - **Depends on:** [sase-1r2](../sase-1r2/README.md) ◐ · ⧖ 2026-11-03
 - **Blocks:** [sase-1ra.11.1.2](sase-1ra.11.1.2.md) ◐ · ⧖ 2026-11-04
 - **Depends on:** [sase-1ra.9](sase-1ra.9.md) ◐ · ⧖ 2026-11-04
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1ra.11.1.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ra.11.1.1.md) | [sase-1ra.11.1.1](sase-1ra.11.1.1.md) | 0 |

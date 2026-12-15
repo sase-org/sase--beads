@@ -32,9 +32,3 @@ triage: run the contention harness to produce an empirical failure corpus, recon
 - **Blocks:** [sase-h8.5](sase-h8.5.md) ✓ · ⧖ 2026-08-07
 - **Blocks:** [sase-h8.6](sase-h8.6.md) ✓ · ⧖ 2026-08-07
 - **Blocks:** [sase-h8.7](sase-h8.7.md) ✓ · ⧖ 2026-08-07
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-h8.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-h8.3/README.md) | [sase-h8.3](sase-h8.3.md) | 0 |

@@ -34,12 +34,6 @@ runtime-cutover: rename every non-ACE module and identifier. Make session= / ses
 - **Blocks:** [sase-17m.6](sase-17m.6.md) ✓ · ⧖ 2026-09-23
 - **Blocks:** [sase-17m.7](sase-17m.7.md) ✓ · ⧖ 2026-09-23
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-17m.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-17m.4.md) | [sase-17m.4](sase-17m.4.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

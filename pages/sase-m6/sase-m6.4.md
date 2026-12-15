@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-m6](README.md) / sase-m6.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.01u](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.01u.md) · **Assignee:** `sase-m6.4` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.01u](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.01u.md) · **Assignee:** `sase-m6.4` · **Size:** large
 **Created:** 2026-08-14 17:05:46 EDT · **Closed:** 2026-08-14 21:16:50 EDT
 **Plan:** [202608/artifacts\_pane\_contract.md](https://github.com/sase-org/sase--plans/blob/main/202608/artifacts_pane_contract.md)
 
@@ -26,7 +26,7 @@ contract: introduce ArtifactsPaneContract with a closed PaneCapability vocabular
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-m6.4](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-m6.4.md) | [sase-m6.4](sase-m6.4.md) | 1 |
+| [bbugyi200.athena.sase-m6.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-m6.4.md) | [sase-m6.4](sase-m6.4.md) | 1 |
 
 ## Commits
 

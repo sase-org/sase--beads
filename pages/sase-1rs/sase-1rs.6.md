@@ -26,12 +26,6 @@ changesets: implement the changeset v1 document and its validation with precise 
 - **Depends on:** [sase-1rs.4](sase-1rs.4.md) ✓ · ⧖ 2026-11-07
 - **Blocks:** [sase-1rs.8](sase-1rs.8.md) ✓ · ⧖ 2026-11-07
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1rs.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rs.6/README.md) | [sase-1rs.6](sase-1rs.6.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

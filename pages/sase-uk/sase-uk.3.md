@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-uk](README.md) / sase-uk.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0ej](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0ej.md) · **Assignee:** `sase-uk.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0ej](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0ej.md) · **Assignee:** `sase-uk.3` · **Size:** medium
 **Created:** 2026-08-26 17:44:36 EDT · **Closed:** 2026-08-26 19:50:37 EDT
 **Plan:** [202608/link\_traversing\_pager.md](https://github.com/sase-org/sase--plans/blob/main/202608/link_traversing_pager.md)
 

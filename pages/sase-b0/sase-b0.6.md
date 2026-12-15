@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-b0](README.md) / sase-b0.6
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b0.6` · **Size:** medium
-**Created:** 2026-07-29 23:14:11 UTC · **Closed:** 2026-07-30 01:28:16 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b0.6` · **Size:** medium
+**Created:** 2026-07-29 19:14:11 EDT · **Closed:** 2026-07-29 21:28:16 EDT
 **Plan:** [202607/artifacts\_files\_subtab.md](https://github.com/sase-org/sase--plans/blob/main/202607/artifacts_files_subtab.md)
 
 ## Description
@@ -17,8 +17,8 @@ copy-refs: give Files real copy verbs — y reference, Y anchored stored path, a
 
 ## Dependencies
 
-- **Depends on:** [sase-b0.5](sase-b0.5.md) ✓
-- **Blocks:** [sase-b0.7](sase-b0.7.md) ✓
+- **Depends on:** [sase-b0.5](sase-b0.5.md) ✓ · ⧖ 2026-07-29
+- **Blocks:** [sase-b0.7](sase-b0.7.md) ✓ · ⧖ 2026-07-29
 
 ## Agents
 
@@ -28,6 +28,6 @@ copy-refs: give Files real copy verbs — y reference, Y anchored stored path, a
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`fec7898`](https://github.com/sase-org/sase/commit/fec7898b284d148c7c3ac2ba168ca8b6f24dfa3e) | feat(ace): add artifact file copy actions | [sase-b0.6](sase-b0.6.md) | 2026-07-30 01:30:31 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`fec7898`](https://github.com/sase-org/sase/commit/fec7898b284d148c7c3ac2ba168ca8b6f24dfa3e) | feat(ace): add artifact file copy actions | [sase-b0.6](sase-b0.6.md) | 2026-07-29 21:30:31 EDT |

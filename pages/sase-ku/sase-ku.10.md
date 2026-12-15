@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-ku](README.md) / sase-ku.10
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-kp.land.w1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-kp.land.w1.md) · **Assignee:** `sase-ku.10` · **Size:** xsmall
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-kp.land.w1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-kp.land.w1.md) · **Assignee:** `sase-ku.10` · **Size:** xsmall
 **Created:** 2026-08-13 09:03:35 EDT · **Closed:** 2026-08-13 16:23:44 EDT
 **Plan:** [202608/monitor\_hardening.md](https://github.com/sase-org/sase--plans/blob/main/202608/monitor_hardening.md)
 
@@ -40,9 +40,3 @@ HEADS-UP ON WHAT WILL CHANGE UNDER YOU: the proposed plan's 'detach' and 'ack' p
 ## Dependencies
 
 - **Depends on:** [sase-ku.9](sase-ku.9.md) ✓ · ⧖ 2026-08-13
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-ku.10](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-ku.10.md) | [sase-ku.10](sase-ku.10.md) | 0 |

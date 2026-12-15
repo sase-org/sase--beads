@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202611/spotify_agent_access.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 6 automatic references — see [Referenced By](#referenced-by)._
+_Plus 8 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202611/spotify_agent_access.md
 
@@ -29,17 +29,17 @@ SASE agents of any provider can read Bryan's Spotify library through `sase spoti
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [sase-1rs.1](sase-1rs.1.md) | Private repository and SASE project, created through a gate | ✓ closed | small | 2026-11-07 | 1 | 0 |
-| [sase-1rs.10](sase-1rs.10.md) | The /sase\_spotify skill, README, and documentation | ✓ closed | medium | 2026-11-07 | 1 | 0 |
-| [sase-1rs.11](sase-1rs.11.md) | Install on athena and end-to-end acceptance | ◐ in_progress | small | 2026-11-07 | 1 | 0 |
-| [sase-1rs.2](sase-1rs.2.md) | Package skeleton, shared foundation, tooling, and CI | ✓ closed | medium | 2026-11-07 | 1 | 0 |
-| [sase-1rs.3](sase-1rs.3.md) | Setup wizard, PKCE login, and the token broker | ✓ closed | medium | 2026-11-07 | 1 | 0 |
-| [sase-1rs.4](sase-1rs.4.md) | Web API client, cache, library service, privacy guard, and fake Spotify | ✓ closed | medium | 2026-11-07 | 1 | 0 |
-| [sase-1rs.5](sase-1rs.5.md) | Dashboard, playlists, podcasts, search, and doctor | ✓ closed | medium | 2026-11-07 | 1 | 0 |
-| [sase-1rs.6](sase-1rs.6.md) | Changeset document, resolution, diffs, and preview renderers | ✓ closed | medium | 2026-11-07 | 1 | 0 |
-| [sase-1rs.7](sase-1rs.7.md) | Login-expiry watcher, reminders, and phone renewal | ✓ closed | small | 2026-11-07 | 1 | 0 |
-| [sase-1rs.8](sase-1rs.8.md) | Gate-only apply executor | ✓ closed | medium | 2026-11-07 | 1 | 0 |
-| [sase-1rs.9](sase-1rs.9.md) | Changeset gate, propose and history commands | ✓ closed | medium | 2026-11-07 | 1 | 0 |
+| [sase-1rs.1](sase-1rs.1.md) | Private repository and SASE project, created through a gate | ✓ closed | small | 2026-11-07 | 0 | 0 |
+| [sase-1rs.10](sase-1rs.10.md) | The /sase\_spotify skill, README, and documentation | ✓ closed | medium | 2026-11-07 | 0 | 0 |
+| [sase-1rs.11](sase-1rs.11.md) | Install on athena and end-to-end acceptance | ◐ in_progress | small | 2026-11-07 | 0 | 0 |
+| [sase-1rs.2](sase-1rs.2.md) | Package skeleton, shared foundation, tooling, and CI | ✓ closed | medium | 2026-11-07 | 0 | 0 |
+| [sase-1rs.3](sase-1rs.3.md) | Setup wizard, PKCE login, and the token broker | ✓ closed | medium | 2026-11-07 | 0 | 0 |
+| [sase-1rs.4](sase-1rs.4.md) | Web API client, cache, library service, privacy guard, and fake Spotify | ✓ closed | medium | 2026-11-07 | 0 | 0 |
+| [sase-1rs.5](sase-1rs.5.md) | Dashboard, playlists, podcasts, search, and doctor | ✓ closed | medium | 2026-11-07 | 0 | 0 |
+| [sase-1rs.6](sase-1rs.6.md) | Changeset document, resolution, diffs, and preview renderers | ✓ closed | medium | 2026-11-07 | 0 | 0 |
+| [sase-1rs.7](sase-1rs.7.md) | Login-expiry watcher, reminders, and phone renewal | ✓ closed | small | 2026-11-07 | 0 | 0 |
+| [sase-1rs.8](sase-1rs.8.md) | Gate-only apply executor | ✓ closed | medium | 2026-11-07 | 0 | 0 |
+| [sase-1rs.9](sase-1rs.9.md) | Changeset gate, propose and history commands | ✓ closed | medium | 2026-11-07 | 0 | 0 |
 
 ## Lineage
 
@@ -85,41 +85,28 @@ flowchart TD
     n11 -.-> n2
 ```
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1rs.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1rs.1.md) | [sase-1rs.1](sase-1rs.1.md) | 0 |
-| [bbugyi200.athena.sase-1rs.10](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rs.10/README.md) | [sase-1rs.10](sase-1rs.10.md) | 0 |
-| [bbugyi200.athena.sase-1rs.11](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rs.11/README.md) | [sase-1rs.11](sase-1rs.11.md) | 0 |
-| [bbugyi200.athena.sase-1rs.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rs.2/README.md) | [sase-1rs.2](sase-1rs.2.md) | 0 |
-| [bbugyi200.athena.sase-1rs.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rs.3/README.md) | [sase-1rs.3](sase-1rs.3.md) | 0 |
-| [bbugyi200.athena.sase-1rs.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rs.4/README.md) | [sase-1rs.4](sase-1rs.4.md) | 0 |
-| [bbugyi200.athena.sase-1rs.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rs.5/README.md) | [sase-1rs.5](sase-1rs.5.md) | 0 |
-| [bbugyi200.athena.sase-1rs.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rs.6/README.md) | [sase-1rs.6](sase-1rs.6.md) | 0 |
-| [bbugyi200.athena.sase-1rs.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rs.7/README.md) | [sase-1rs.7](sase-1rs.7.md) | 0 |
-| [bbugyi200.athena.sase-1rs.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rs.8/README.md) | [sase-1rs.8](sase-1rs.8.md) | 0 |
-| [bbugyi200.athena.sase-1rs.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rs.9/README.md) | [sase-1rs.9](sase-1rs.9.md) | 0 |
-| [bbugyi200.athena.sase-1rs.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rs.land/README.md) | [sase-1rs](README.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1rs.3][1] | Check sibling phase statuses and notes for auth/api seam coordination | 1 |
-| read-by | [agent:sase-1rs.4][2] | Need epic context and phase notes | 1 |
-| read-by | [agent:sase-1rs.5][3] | Check epic notes and phase states | 1 |
-| read-by | [agent:sase-1rs.6][4] | Check sibling phase status and notes for changesets phase | 1 |
-| read-by | [agent:sase-1rs.7][5] | Need the epic context and sibling phases | 2 |
-| read-by | [agent:sase-1rs.8][6] | Check epic state and sibling phase notes for apply phase | 1 |
+| read-by | [agent:research.4a.mus][1] | research next-7 ranking: spotify epic scope | 1 |
+| read-by | [agent:sase-1rs.10][2] | Check sibling phase notes for skill-docs inputs (probe results, follow-ups) | 1 |
+| read-by | [agent:sase-1rs.3][3] | Check sibling phase statuses and notes for auth/api seam coordination | 1 |
+| read-by | [agent:sase-1rs.4][4] | Need epic context and phase notes | 1 |
+| read-by | [agent:sase-1rs.5][5] | Check epic notes and phase states | 1 |
+| read-by | [agent:sase-1rs.6][6] | Check sibling phase status and notes for changesets phase | 1 |
+| read-by | [agent:sase-1rs.7][7] | Need the epic context and sibling phases | 2 |
+| read-by | [agent:sase-1rs.8][8] | Check epic state and sibling phase notes for apply phase | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rs.3/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rs.4/README.md
-[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rs.5/README.md
-[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rs.6/README.md
-[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rs.7/README.md
-[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rs.8/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.4a.mus/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rs.10/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rs.3/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rs.4/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rs.5/README.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rs.6/README.md
+[7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rs.7/README.md
+[8]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rs.8/README.md
 
 <!-- sase:referenced-by:end -->

@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-ao](README.md) / sase-ao.4
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ao.4` · **Size:** medium
-**Created:** 2026-07-29 11:46:34 UTC · **Closed:** 2026-07-29 12:21:18 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ao.4` · **Size:** medium
+**Created:** 2026-07-29 07:46:34 EDT · **Closed:** 2026-07-29 08:21:18 EDT
 **Plan:** [202607/model\_alias\_completion.md](https://github.com/sase-org/sase--plans/blob/main/202607/model_alias_completion.md)
 
 ## Description
@@ -17,8 +17,8 @@ lsp: consume the new catalog fields in sase-core's xprompt LSP so editors show a
 
 ## Dependencies
 
-- **Depends on:** [sase-ao.2](sase-ao.2.md) ✓
-- **Blocks:** [sase-ao.5](sase-ao.5.md) ✓
+- **Depends on:** [sase-ao.2](sase-ao.2.md) ✓ · ⧖ 2026-07-29
+- **Blocks:** [sase-ao.5](sase-ao.5.md) ✓ · ⧖ 2026-07-29
 
 ## Agents
 
@@ -28,6 +28,6 @@ lsp: consume the new catalog fields in sase-core's xprompt LSP so editors show a
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`sase-core@89420be`](https://github.com/sase-org/sase-core/commit/89420be1a3e2c02a68dbdc49d7384bf014ba8b3f) | feat(lsp): enrich model alias completions | [sase-ao.4](sase-ao.4.md) | 2026-07-29 12:22:29 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@89420be`](https://github.com/sase-org/sase-core/commit/89420be1a3e2c02a68dbdc49d7384bf014ba8b3f) | feat(lsp): enrich model alias completions | [sase-ao.4](sase-ao.4.md) | 2026-07-29 08:22:29 EDT |

@@ -27,3 +27,15 @@ gc-policy: once startup loads finish, run `gc.collect(); gc.freeze()` at idle. R
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-1ex.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ex.9/README.md) | [sase-1ex.9](sase-1ex.9.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.4n.final][1] | Determine whether the original run's work landed before its relaunch hit the closed-bead guard | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.4n.final/README.md
+
+<!-- sase:referenced-by:end -->

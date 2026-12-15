@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1m3](README.md) / sase-1m3.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.1s.linker.w0](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.research.1s.linker.w0.md) · **Assignee:** `sase-1m3.5` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.1s.linker.w0` · **Assignee:** `sase-1m3.5` · **Size:** small
 **Created:** 2026-10-16 22:05:23 EDT · **Closed:** 2026-10-17 03:26:20 EDT
 **Plan:** [202610/sase\_stats\_project.md](https://github.com/sase-org/sase--plans/blob/main/202610/sase_stats_project.md)
 
@@ -46,6 +46,6 @@ core-runs: fill the Runs facet and Patch rows by calling `agent_stats::query_run
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1m3.5][1] | Need the phase scope and design file | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1m3.5/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1m3.5/README.md
 
 <!-- sase:referenced-by:end -->

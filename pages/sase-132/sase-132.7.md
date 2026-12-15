@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-132](README.md) / sase-132.7
 
 **Status:** ◐ in_progress · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0n7](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0n7.md) · **Assignee:** `sase-132.7` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0n7](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0n7.md) · **Assignee:** `sase-132.7` · **Size:** medium
 **Created:** 2026-09-18 15:22:39 EDT
 **Plan:** [202609/tui\_startup\_regression.md](https://github.com/sase-org/sase--plans/blob/main/202609/tui_startup_regression.md)
 

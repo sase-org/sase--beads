@@ -25,12 +25,6 @@ tg_degraded: outbound and receiver track a persisted credential_unavailable or n
 
 - **Depends on:** [sase-1tz.3.1.6](sase-1tz.3.1.6.md) ✓ · ⧖ 2026-11-20
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1tz.3.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1tz.3.1.7/README.md) | [sase-1tz.3.1.7](sase-1tz.3.1.7.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

@@ -14,11 +14,13 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202610/closed_bead_launch_attach.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:sase-1lw][2] | Submission timestamp transport landed in the closed epic; test doubles were not integrated |
 | related | file:explicit:7216f9267aba3db812ee92eb | attached via sase artifact create --bead |
 
 _Plus 1 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202610/closed_bead_launch_attach.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1lw/README.md
 
 <!-- sase:links:end -->
 

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-zw](README.md) / sase-zw.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0ka](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0ka.md) · **Assignee:** `sase-zw.2` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0ka](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0ka.md) · **Assignee:** `sase-zw.2` · **Size:** small
 **Created:** 2026-09-12 13:26:41 EDT · **Closed:** 2026-09-12 15:31:52 EDT
 **Plan:** [202609/bound\_sase\_disk\_footprint.md](https://github.com/sase-org/sase--plans/blob/main/202609/bound_sase_disk_footprint.md)
 

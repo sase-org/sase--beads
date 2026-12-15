@@ -58,12 +58,6 @@ layer still merges its non-command keys.
 
 [2026-11-12T21:52:45Z · sase-1sb.2.1.land] PHASE VERIFIED COMPLETE (sase-1sb.2.1 final lander): child epic sase-1sb.2.1 closed after verification; the store auto-closed this phase on that close. Delegated scope met: digest_trust decision implemented (no user_layers_only branch); command-bearing local commit_hooks, file_hooks (literal+template), and local macro/workflow definitions (incl. nested/parallel/embedded and sparse overrides) execute only with a current human acknowledgment pinned to a SHA-256 digest of the canonical command-bearing projection; any change or revoke blocks until re-acknowledged; non-command local config still merges; acknowledgment is CLI-only (sase config trust allow/status/revoke), refuses agents/monitors and requires a terminal; skip diagnostics name the config path and allow command. Mandatory sunset flag local_config_command_trust created via sase flag new (On default, Off compatibility); both states tested. Evidence: sase tool run check fffa4e1a3a43c60a1170ee3e2eeedcdd pass; 200 focused tests pass; epic-symbols empty. Containing epic sase-1sb left to its own land agent.
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1sb.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1sb.2.md) | [sase-1sb.2](sase-1sb.2.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

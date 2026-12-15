@@ -4,7 +4,7 @@
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.r7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.r7/README.md) · **Assignee:** `sase-dd.7` · **Size:** medium
-**Created:** 2026-08-01 13:54:08 UTC · **Closed:** 2026-08-01 18:15:47 UTC
+**Created:** 2026-08-01 09:54:08 EDT · **Closed:** 2026-08-01 14:15:47 EDT
 **Plan:** [202608/artifacts\_beads\_and\_files\_subtabs.md](https://github.com/sase-org/sase--plans/blob/main/202608/artifacts_beads_and_files_subtabs.md)
 
 ## Description
@@ -33,7 +33,7 @@ polish: document the new layout in the help modal and the ace guide, refresh onb
 
 ## Dependencies
 
-- **Depends on:** [sase-dd.6](sase-dd.6.md) ✓
+- **Depends on:** [sase-dd.6](sase-dd.6.md) ✓ · ⧖ 2026-08-01
 
 ## Agents
 
@@ -43,6 +43,6 @@ polish: document the new layout in the help modal and the ace guide, refresh onb
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`80d44e3`](https://github.com/sase-org/sase/commit/80d44e38414c1ce4258535271208c6c6be38ad9b) | feat(ace): polish beads and nested files views | [sase-dd.7](sase-dd.7.md) | 2026-08-01 18:18:45 |
+| sase | [`80d44e3`](https://github.com/sase-org/sase/commit/80d44e38414c1ce4258535271208c6c6be38ad9b) | feat(ace): polish beads and nested files views | [sase-dd.7](sase-dd.7.md) | 2026-08-01 14:18:45 EDT |

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-z4.6.5.4.6](sase-z4.6.5.4.6.md) / sase-z4.6.5.4.6.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-z4.6.5.4.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-z4.6.5.4.land.md) · **Assignee:** `sase-z4.6.5.4.6.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-z4.6.5.4.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-z4.6.5.4.land.md) · **Assignee:** `sase-z4.6.5.4.6.3` · **Size:** medium
 **Created:** 2026-09-12 06:29:18 EDT · **Closed:** 2026-09-14 07:39:30 EDT
 **Plan:** [202609/weighted\_capacity\_lifecycle\_and\_release.md](https://github.com/sase-org/sase--plans/blob/main/202609/weighted_capacity_lifecycle_and_release.md)
 
@@ -26,7 +26,7 @@ published-proof: establish real containing releases through existing automation,
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-z4.6.5.4.6.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-z4.6.5.4.6.3/README.md) | [sase-z4.6.5.4.6.3](sase-z4.6.5.4.6.3.md) | 2 |
+| [bbugyi200.athena.sase-z4.6.5.4.6.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-z4.6.5.4.6.3/README.md) | [sase-z4.6.5.4.6.3](sase-z4.6.5.4.6.3.md) | 1 |
 | [bbugyi200.athena.toobig-5c.agent.0](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.toobig-5c.agent.0/README.md) | [sase-z4.6.5.4.6.3](sase-z4.6.5.4.6.3.md) | 1 |
 | [bbugyi200.athena.toobig-5c.commit.0](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.toobig-5c.commit.0.md) | [sase-z4.6.5.4.6.3](sase-z4.6.5.4.6.3.md) | 1 |
 | [bbugyi200.athena.toobig-5c.disk\_footprint.0](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.toobig-5c.disk_footprint.0/README.md) | [sase-z4.6.5.4.6.3](sase-z4.6.5.4.6.3.md) | 1 |
@@ -43,4 +43,3 @@ published-proof: establish real containing releases through existing automation,
 | sase | [`f486b2e`](https://github.com/sase-org/sase/commit/f486b2efa105bc40b9baaf669ed1bdb9fab848f6) | refactor(monitor): split followup helpers | [sase-z4.6.5.4.6.3](sase-z4.6.5.4.6.3.md) | 2026-09-14 02:21:05 EDT |
 | sase | [`f36cc14`](https://github.com/sase-org/sase/commit/f36cc145c0cc49bb74370420a7f66b5d24a587f0) | refactor(monitor): split resume.py into focused modules | [sase-z4.6.5.4.6.3](sase-z4.6.5.4.6.3.md) | 2026-09-14 02:49:46 EDT |
 | sase | [`9dbc850`](https://github.com/sase-org/sase/commit/9dbc8500624654c43156beea025b0e9dbfcb3caa) | refactor(ops): split agent command helpers | [sase-z4.6.5.4.6.3](sase-z4.6.5.4.6.3.md) | 2026-09-14 04:14:07 EDT |
-| sase-research-artifacts | [`sase-research-artifacts@9b36ea8`](https://github.com/sase-org/sase-research-artifacts/commit/9b36ea887ccca087fc0e548cd49a8f6dc508fc13) | fix(research): plan swarm queue release smokes | [sase-z4.6.5.4.6.3](sase-z4.6.5.4.6.3.md) | 2026-09-14 07:35:05 EDT |

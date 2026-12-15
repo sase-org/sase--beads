@@ -4,7 +4,7 @@
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.r7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.r7/README.md) · **Assignee:** `sase-dd.1` · **Size:** medium
-**Created:** 2026-08-01 13:52:57 UTC · **Closed:** 2026-08-01 14:42:26 UTC
+**Created:** 2026-08-01 09:52:57 EDT · **Closed:** 2026-08-01 10:42:26 EDT
 **Plan:** [202608/artifacts\_beads\_and\_files\_subtabs.md](https://github.com/sase-org/sase--plans/blob/main/202608/artifacts_beads_and_files_subtabs.md)
 
 ## Description
@@ -21,8 +21,8 @@ shell: retype the Artifacts sub-tabs to commits/beads/bugs/prs/files, mount a ne
 
 ## Dependencies
 
-- **Blocks:** [sase-dd.2](sase-dd.2.md) ✓
-- **Blocks:** [sase-dd.5](sase-dd.5.md) ✓
+- **Blocks:** [sase-dd.2](sase-dd.2.md) ✓ · ⧖ 2026-08-01
+- **Blocks:** [sase-dd.5](sase-dd.5.md) ✓ · ⧖ 2026-08-01
 
 ## Agents
 
@@ -32,6 +32,6 @@ shell: retype the Artifacts sub-tabs to commits/beads/bugs/prs/files, mount a ne
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`9f80b41`](https://github.com/sase-org/sase/commit/9f80b413627c3a2614bbea4b0a58c97be03546b3) | feat(tui): nest artifact file tabs | [sase-dd.1](sase-dd.1.md) | 2026-08-01 14:44:59 |
+| sase | [`9f80b41`](https://github.com/sase-org/sase/commit/9f80b413627c3a2614bbea4b0a58c97be03546b3) | feat(tui): nest artifact file tabs | [sase-dd.1](sase-dd.1.md) | 2026-08-01 10:44:59 EDT |

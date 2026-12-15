@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-au](README.md) / sase-au.3
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-au.3` · **Size:** medium
-**Created:** 2026-07-29 16:26:24 UTC · **Closed:** 2026-07-29 16:40:06 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-au.3` · **Size:** medium
+**Created:** 2026-07-29 12:26:24 EDT · **Closed:** 2026-07-29 12:40:06 EDT
 **Plan:** [202607/xprompt\_statistics.md](https://github.com/sase-org/sase--plans/blob/main/202607/xprompt_statistics.md)
 
 ## Description
@@ -17,7 +17,7 @@ py-stats: add the XPrompts view models, payload builder, and query request knobs
 
 ## Dependencies
 
-- **Blocks:** [sase-au.4](sase-au.4.md) ✓
+- **Blocks:** [sase-au.4](sase-au.4.md) ✓ · ⧖ 2026-07-29
 
 ## Agents
 
@@ -27,6 +27,6 @@ py-stats: add the XPrompts view models, payload builder, and query request knobs
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`6d99736`](https://github.com/sase-org/sase/commit/6d99736516c426d900faa813f2584336fb3cffdc) | feat(stats): add XPrompt statistics view models | [sase-au.3](sase-au.3.md) | 2026-07-29 16:40:55 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`6d99736`](https://github.com/sase-org/sase/commit/6d99736516c426d900faa813f2584336fb3cffdc) | feat(stats): add XPrompt statistics view models | [sase-au.3](sase-au.3.md) | 2026-07-29 12:40:55 EDT |

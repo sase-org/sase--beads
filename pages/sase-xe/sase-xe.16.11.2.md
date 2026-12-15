@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-xe.16.11](sase-xe.16.11.md) / sase-xe.16.11.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.athena.sase-xe.16.land--1` · **Assignee:** `sase-xe.16.11.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-xe.16.land--1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-xe.16.land.md) · **Assignee:** `sase-xe.16.11.2` · **Size:** medium
 **Created:** 2026-09-09 04:38:27 EDT · **Closed:** 2026-09-09 05:31:10 EDT
 **Plan:** [202609/remote\_dispatch\_landing\_remaining.md](https://github.com/sase-org/sase--plans/blob/main/202609/remote_dispatch_landing_remaining.md)
 
@@ -33,7 +33,7 @@ TUI projection and off-thread persistence stay in Python. Do not ratchet sase-co
 ## Dependencies
 
 - **Depends on:** [sase-xe.16.11.1](sase-xe.16.11.1.md) ✓ · ⧖ 2026-09-09
-- **Blocks:** [sase-xe.16.11.3](sase-xe.16.11.3.md) ○ · ⧖ 2026-09-09
+- **Blocks:** [sase-xe.16.11.3](sase-xe.16.11.3.md) ✓ · ⧖ 2026-09-09
 
 ## Agents
 
@@ -46,3 +46,15 @@ TUI projection and off-thread persistence stay in Python. Do not ratchet sase-co
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@06025ba`](https://github.com/sase-org/sase-core/commit/06025baef6985f7a84d997325f774468d8efcaca) | feat(core): derive followed-batch singleton-to-family follow promotions | [sase-xe.16.11.2](sase-xe.16.11.2.md) | 2026-09-09 05:32:12 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1aq.10.7.2][1] | Need full dispatch child chain for viewer_matrix audit | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1aq.10.7.2/README.md
+
+<!-- sase:referenced-by:end -->

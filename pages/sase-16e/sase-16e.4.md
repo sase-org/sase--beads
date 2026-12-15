@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-16e](README.md) / sase-16e.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0pc](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0pc.md) · **Assignee:** `sase-16e.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0pc](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0pc.md) · **Assignee:** `sase-16e.4` · **Size:** medium
 **Created:** 2026-09-22 12:13:32 EDT · **Closed:** 2026-09-22 12:33:41 EDT
 **Plan:** [202609/self\_healing\_workspace\_prep.md](https://github.com/sase-org/sase--plans/blob/main/202609/self_healing_workspace_prep.md)
 
@@ -37,8 +37,10 @@ core-merge: in the sase-core repo, stop the bead event-stream merge from re-sort
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-16e.5][1] | Need core-merge result commit for pin bump | 1 |
+| read-by | [agent:sase-16e.4][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-16e.5][2] | Need core-merge result commit for pin bump | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-16e.5/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-16e.4/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-16e.5/README.md
 
 <!-- sase:referenced-by:end -->

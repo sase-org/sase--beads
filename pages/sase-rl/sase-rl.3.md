@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-rl](README.md) / sase-rl.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.08v](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.08v.md) · **Assignee:** `sase-rl.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.08v](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.08v.md) · **Assignee:** `sase-rl.3` · **Size:** medium
 **Created:** 2026-08-20 14:37:48 EDT · **Closed:** 2026-08-21 06:13:02 EDT
 **Plan:** [202608/targeted\_mini\_xprompt.md](https://github.com/sase-org/sase--plans/blob/main/202608/targeted_mini_xprompt.md)
 

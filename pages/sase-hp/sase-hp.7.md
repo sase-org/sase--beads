@@ -20,9 +20,3 @@ verify: run the full verification gate and drive the real TUI through the comple
 ## Dependencies
 
 - **Depends on:** [sase-hp.6](sase-hp.6.md) ✓ · ⧖ 2026-08-08
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-hp.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-hp.7/README.md) | [sase-hp.7](sase-hp.7.md) | 0 |

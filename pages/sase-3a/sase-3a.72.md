@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-3a](README.md) / sase-3a.72
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com`
-**Created:** 2026-05-13 02:16:59 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com`
+**Created:** 2026-05-12 22:16:59 EDT
 **Plan:** [sdd/plans/202605/pyvision\_test\_only\_public\_symbols\_cleanup.md](https://github.com/sase-org/sase--plans/blob/main/sdd/plans/202605/pyvision_test_only_public_symbols_cleanup.md)
 
 ## Description
@@ -15,12 +15,12 @@ IMPORTANT: Make sure to run the `just pyvision` command after you have removed t
 
 ## Notes
 
-Privatized query_expr_to_wire as _query_expr_to_wire; updated recursive calls and tests in test_core_query_golden_wire.py; removed Justfile epic-symbol entry; 
+[2026-05-13T02:16:59Z · bryanbugyi34@gmail.com] Privatized query_expr_to_wire as _query_expr_to_wire; updated recursive calls and tests in test_core_query_golden_wire.py; removed Justfile epic-symbol entry; 
 ┌───────────────────────────────────────────────────────┐
 │                RUNNING: just pyvision                 │
 └───────────────────────────────────────────────────────┘ still reports unrelated private-function scope violations.
 
 ## Dependencies
 
-- **Depends on:** [sase-3a.69](sase-3a.69.md) ✓
-- **Blocks:** [sase-3a.75](sase-3a.75.md) ✓
+- **Depends on:** [sase-3a.69](sase-3a.69.md) ✓ · ⧖ 2026-05-12
+- **Blocks:** [sase-3a.75](sase-3a.75.md) ✓ · ⧖ 2026-05-12

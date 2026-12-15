@@ -17,6 +17,8 @@ disk-attribution: `sase disk list` and the disk_pressure job cover every registe
 
 [2026-09-27T23:20:09Z · sase-1bf.4--1] Closed by explicit `sase stitch create -B close` after create_commit landed 5db68f77f ("feat(disk): truthful disk attribution under pressure (sase-1bf.4)"). The commit author requested bead completion after verifying the bead scope. Reopen with `sase bead open sase-1bf.4` if more work remains.
 
+[2026-11-19T14:50:02Z · sase-1tz.1.1.5] Confirmed this is a remaining unmet requirement, not a later regression: 5db68f77f2 starts one shared InventoryScanBudget, then visits managed_tmp_rows, sase_state_rows, workspace_rows, Rust targets, and strays in that order. Earlier root and managed-temp scans can therefore exhaust the shared budget before workspace checkout sizing. owner_first now premeasures workspace checkouts and owner roots before that shared budget is used; workspace discovery remains outside this phase.
+
 ## Dependencies
 
 - **Depends on:** [sase-1bf.1](sase-1bf.1.md) ✓ · ⧖ 2026-09-27
@@ -40,8 +42,14 @@ disk-attribution: `sase disk list` and the disk_pressure job cover every registe
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1bf.4--1][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:research.5e.cld][1] | Check whether audit findings (disk attribution, leaked-claim plus-ones) were already addressed | 1 |
+| read-by | [agent:sase-1bf.4--1][2] | Need the phase scope and design file | 2 |
+| read-by | [agent:sase-1tz.1.1.5][3] | Need the prior disk attribution requirement and current resolution before recording the confirmed owner-first regression finding | 1 |
+| read-by | [agent:sase-1tz.1.1.land][4] | Confirm sase-1tz.1.1 coordination note landed on this bead | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1bf.4.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.5e.cld/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1bf.4.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1tz.1.1.5/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1tz.1.1.land/README.md
 
 <!-- sase:referenced-by:end -->

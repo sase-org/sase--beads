@@ -2,10 +2,22 @@
 
 [Bead Pages](../README.md) / sase-ay
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ay.land`
-**Created:** 2026-07-29 22:22:57 UTC · **Closed:** 2026-07-30 00:47:40 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ay.land`
+**Created:** 2026-07-29 18:22:57 EDT · **Closed:** 2026-07-29 20:47:40 EDT
 **Plan:** [202607/at\_reference\_completion\_menu.md](https://github.com/sase-org/sase--plans/blob/main/202607/at_reference_completion_menu.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202607/at_reference_completion_menu.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202607/at_reference_completion_menu.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -17,16 +29,16 @@ Typing `@` in the ACE prompt input or in an LSP-backed editor immediately opens 
 
 ## Phases
 
-| Bead | Title | Status | Size | Agents | Commits |
-|---|---|---|---|---:|---:|
-| [sase-ay.1](sase-ay.1.md) | Shared \`@\` reference menu core | ✓ closed | medium | 1 | 1 |
-| [sase-ay.2](sase-ay.2.md) | PyO3 bindings for the reference menu | ✓ closed | small | 1 | 1 |
-| [sase-ay.3](sase-ay.3.md) | Editor LSP reference completion | ✓ closed | medium | 1 | 1 |
-| [sase-ay.4](sase-ay.4.md) | Completion panel row budget | ✓ closed | small | 1 | 1 |
-| [sase-ay.5](sase-ay.5.md) | Warm local path inventory for the prompt | ✓ closed | medium | 1 | 1 |
-| [sase-ay.6](sase-ay.6.md) | TUI reference menu behavior | ✓ closed | medium | 1 | 1 |
-| [sase-ay.7](sase-ay.7.md) | Grouped menu rendering | ✓ closed | medium | 1 | 1 |
-| [sase-ay.8](sase-ay.8.md) | Documentation and help sync | ✓ closed | small | 1 | 1 |
+| Bead | Title | Status | Size | Created | Agents | Commits |
+|---|---|---|---|---|---:|---:|
+| [sase-ay.1](sase-ay.1.md) | Shared \`@\` reference menu core | ✓ closed | medium | 2026-07-29 | 1 | 1 |
+| [sase-ay.2](sase-ay.2.md) | PyO3 bindings for the reference menu | ✓ closed | small | 2026-07-29 | 1 | 1 |
+| [sase-ay.3](sase-ay.3.md) | Editor LSP reference completion | ✓ closed | medium | 2026-07-29 | 1 | 1 |
+| [sase-ay.4](sase-ay.4.md) | Completion panel row budget | ✓ closed | small | 2026-07-29 | 1 | 1 |
+| [sase-ay.5](sase-ay.5.md) | Warm local path inventory for the prompt | ✓ closed | medium | 2026-07-29 | 1 | 1 |
+| [sase-ay.6](sase-ay.6.md) | TUI reference menu behavior | ✓ closed | medium | 2026-07-29 | 1 | 1 |
+| [sase-ay.7](sase-ay.7.md) | Grouped menu rendering | ✓ closed | medium | 2026-07-29 | 1 | 1 |
+| [sase-ay.8](sase-ay.8.md) | Documentation and help sync | ✓ closed | small | 2026-07-29 | 1 | 1 |
 
 ## Lineage
 
@@ -75,15 +87,15 @@ flowchart TD
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`53b3496`](https://github.com/sase-org/sase/commit/53b34965f1cf960e92935ca1ec999ff9c24ec4f7) | fix(ace): keep completion panel rows within budget | [sase-ay.4](sase-ay.4.md) | 2026-07-29 22:49:21 |
-| [`dc3462d`](https://github.com/sase-org/sase/commit/dc3462d484a7cccabe4173a9182cf12779f2afdd) | perf(tui): warm prompt path inventory off keystrokes | [sase-ay.5](sase-ay.5.md) | 2026-07-29 22:56:09 |
-| [`sase-core@93e6a69`](https://github.com/sase-org/sase-core/commit/93e6a69f8771a0dcf24664b20cbb173213bf6280) | feat(editor): add shared at-reference menu core | [sase-ay.1](sase-ay.1.md) | 2026-07-29 22:56:13 |
-| [`sase-core@e1d7ed4`](https://github.com/sase-org/sase-core/commit/e1d7ed481ffcbcf71055fd23f58d349b7813b15e) | feat(lsp): add unified at-reference completion | [sase-ay.3](sase-ay.3.md) | 2026-07-29 23:11:14 |
-| [`sase-core@dba90da`](https://github.com/sase-org/sase-core/commit/dba90da3b781bc5cd4c59a82d5fc47ceb24f33a2) | feat(py): expose at-reference menu bindings | [sase-ay.2](sase-ay.2.md) | 2026-07-29 23:14:29 |
-| [`9eb1f5d`](https://github.com/sase-org/sase/commit/9eb1f5d29e4182d3a41049ec67e80ca2907b7d93) | feat(tui): unify @ reference completion menu | [sase-ay.6](sase-ay.6.md) | 2026-07-29 23:43:13 |
-| [`fedea3a`](https://github.com/sase-org/sase/commit/fedea3aa9b28d063add5edc2e83fbe108d0bae19) | feat(tui): render grouped @ reference completions | [sase-ay.7](sase-ay.7.md) | 2026-07-30 00:06:55 |
-| [`9d8a700`](https://github.com/sase-org/sase/commit/9d8a70048e5aabeb5c594d1d50e28ba7f36fb84e) | docs: document grouped at-reference completion | [sase-ay.8](sase-ay.8.md) | 2026-07-30 00:27:14 |
-| [`e9b17a8`](https://github.com/sase-org/sase/commit/e9b17a884aa1b0207d61a5f434541dbe6738a34b) | build(deps): require sase-core-rs\>=0.12.15 for the \`@\` reference menu | [sase-ay](README.md) | 2026-07-30 00:52:30 |
-| [`sase--plans@16d740d`](https://github.com/sase-org/sase--plans/commit/16d740dee829d2bbfa8f36f8a0d31b123e5499ba) | docs(plans): close out the \`@\` reference menu plan | [sase-ay](README.md) | 2026-07-30 00:53:09 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`53b3496`](https://github.com/sase-org/sase/commit/53b34965f1cf960e92935ca1ec999ff9c24ec4f7) | fix(ace): keep completion panel rows within budget | [sase-ay.4](sase-ay.4.md) | 2026-07-29 18:49:21 EDT |
+| sase | [`dc3462d`](https://github.com/sase-org/sase/commit/dc3462d484a7cccabe4173a9182cf12779f2afdd) | perf(tui): warm prompt path inventory off keystrokes | [sase-ay.5](sase-ay.5.md) | 2026-07-29 18:56:09 EDT |
+| sase-core | [`sase-core@93e6a69`](https://github.com/sase-org/sase-core/commit/93e6a69f8771a0dcf24664b20cbb173213bf6280) | feat(editor): add shared at-reference menu core | [sase-ay.1](sase-ay.1.md) | 2026-07-29 18:56:13 EDT |
+| sase-core | [`sase-core@e1d7ed4`](https://github.com/sase-org/sase-core/commit/e1d7ed481ffcbcf71055fd23f58d349b7813b15e) | feat(lsp): add unified at-reference completion | [sase-ay.3](sase-ay.3.md) | 2026-07-29 19:11:14 EDT |
+| sase-core | [`sase-core@dba90da`](https://github.com/sase-org/sase-core/commit/dba90da3b781bc5cd4c59a82d5fc47ceb24f33a2) | feat(py): expose at-reference menu bindings | [sase-ay.2](sase-ay.2.md) | 2026-07-29 19:14:29 EDT |
+| sase | [`9eb1f5d`](https://github.com/sase-org/sase/commit/9eb1f5d29e4182d3a41049ec67e80ca2907b7d93) | feat(tui): unify @ reference completion menu | [sase-ay.6](sase-ay.6.md) | 2026-07-29 19:43:13 EDT |
+| sase | [`fedea3a`](https://github.com/sase-org/sase/commit/fedea3aa9b28d063add5edc2e83fbe108d0bae19) | feat(tui): render grouped @ reference completions | [sase-ay.7](sase-ay.7.md) | 2026-07-29 20:06:55 EDT |
+| sase | [`9d8a700`](https://github.com/sase-org/sase/commit/9d8a70048e5aabeb5c594d1d50e28ba7f36fb84e) | docs: document grouped at-reference completion | [sase-ay.8](sase-ay.8.md) | 2026-07-29 20:27:14 EDT |
+| sase | [`e9b17a8`](https://github.com/sase-org/sase/commit/e9b17a884aa1b0207d61a5f434541dbe6738a34b) | build(deps): require sase-core-rs\>=0.12.15 for the \`@\` reference menu | [sase-ay](README.md) | 2026-07-29 20:52:30 EDT |
+| sase--plans | [`sase--plans@16d740d`](https://github.com/sase-org/sase--plans/commit/16d740dee829d2bbfa8f36f8a0d31b123e5499ba) | docs(plans): close out the \`@\` reference menu plan | [sase-ay](README.md) | 2026-07-29 20:53:09 EDT |

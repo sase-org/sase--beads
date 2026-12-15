@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-ax](README.md) / sase-ax.4
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ax.4` · **Size:** small
-**Created:** 2026-07-29 21:06:47 UTC · **Closed:** 2026-07-29 23:21:57 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ax.4` · **Size:** small
+**Created:** 2026-07-29 17:06:47 EDT · **Closed:** 2026-07-29 19:21:57 EDT
 **Plan:** [202607/artifact\_read\_cli.md](https://github.com/sase-org/sase--plans/blob/main/202607/artifact_read_cli.md)
 
 ## Description
@@ -17,7 +17,7 @@ artifact-skill-docs: extend the sase_artifact_file skill template from create-on
 
 ## Dependencies
 
-- **Depends on:** [sase-ax.3](sase-ax.3.md) ✓
+- **Depends on:** [sase-ax.3](sase-ax.3.md) ✓ · ⧖ 2026-07-29
 
 ## Agents
 
@@ -27,6 +27,6 @@ artifact-skill-docs: extend the sase_artifact_file skill template from create-on
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`c40aa7f`](https://github.com/sase-org/sase/commit/c40aa7f9f5b755223e54469ee31693edc24d46f7) | docs: document the sase artifact read commands | [sase-ax.4](sase-ax.4.md) | 2026-07-29 23:22:55 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`c40aa7f`](https://github.com/sase-org/sase/commit/c40aa7f9f5b755223e54469ee31693edc24d46f7) | docs: document the sase artifact read commands | [sase-ax.4](sase-ax.4.md) | 2026-07-29 19:22:55 EDT |

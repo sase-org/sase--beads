@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / sase-1oj
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.ae](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.ae.md) · **Assignee:** `sase-1oj.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.ae` · **Assignee:** `sase-1oj.land`
 **Created:** 2026-10-26 16:07:27 EDT · **Closed:** 2026-10-27 15:19:04 EDT
 **Plan:** [202610/athena\_disk\_write\_diet.md](https://github.com/sase-org/sase--plans/blob/main/202610/athena_disk_write_diet.md)
 
@@ -16,7 +16,7 @@
 | implemented-by | [plan:202610/athena_disk_write_diet.md][1] | derived from the plan's `bead_id:` frontmatter field |
 | related | [bead:sase-1p0][2] | Epic that cut the four targeted write sources; its verify phase sase-1oj.6 measured the remaining writers this task covers |
 
-_Plus 5 automatic references — see [Referenced By](#referenced-by)._
+_Plus 6 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202610/athena_disk_write_diet.md
 [2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1p0/README.md
@@ -82,7 +82,7 @@ For sase-1oj.6: the measurement baseline should use post-restart numbers (conver
 | [sase-1oj.3](sase-1oj.3.md) | Consolidate sase-core integration-test binaries | ✓ closed | medium | 2026-10-26 | 1 | 2 |
 | [sase-1oj.4](sase-1oj.4.md) | Adopt the pruned capacity scan in sase | ✓ closed | small | 2026-10-26 | 1 | 2 |
 | [sase-1oj.5](sase-1oj.5.md) | Stop per-launch Codex thread backfill | ✓ closed | medium | 2026-10-26 | 1 | 1 |
-| [sase-1oj.6](sase-1oj.6.md) | Measure the write reduction on athena | ✓ closed | small | 2026-10-26 | 1 | 0 |
+| [sase-1oj.6](sase-1oj.6.md) | Measure the write reduction on athena | ✓ closed | small | 2026-10-26 | 0 | 0 |
 
 ## Lineage
 
@@ -117,9 +117,8 @@ flowchart TD
 | [bbugyi200.apollo.sase-1oj.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1oj.1/README.md) | [sase-1oj.1](sase-1oj.1.md) | 1 |
 | [bbugyi200.apollo.sase-1oj.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1oj.2/README.md) | [sase-1oj.2](sase-1oj.2.md) | 1 |
 | [bbugyi200.apollo.sase-1oj.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1oj.3/README.md) | [sase-1oj.3](sase-1oj.3.md) | 2 |
-| [bbugyi200.apollo.sase-1oj.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1oj.4.md) | [sase-1oj.4](sase-1oj.4.md) | 2 |
+| [bbugyi200.apollo.sase-1oj.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1oj.4/README.md) | [sase-1oj.4](sase-1oj.4.md) | 2 |
 | [bbugyi200.apollo.sase-1oj.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1oj.5.md) | [sase-1oj.5](sase-1oj.5.md) | 1 |
-| [bbugyi200.apollo.sase-1oj.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1oj.6/README.md) | [sase-1oj.6](sase-1oj.6.md) | 0 |
 | [bbugyi200.apollo.sase-1oj.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1oj.land/README.md) | [sase-1oj](README.md) | 2 |
 
 ## Commits
@@ -145,13 +144,15 @@ flowchart TD
 | read-by | [agent:sase-1oi.land][1] | Need causal capacity pruning epic and current ownership before follow-up disposition | 1 |
 | read-by | [agent:sase-1oj.2][2] | Need epic plan, phase notes, constraints and design details for assigned phase | 1 |
 | read-by | [agent:sase-1oj.4][3] | Need parent epic status and remaining phases | 1 |
-| read-by | [agent:sase-1om.3][4] | See if pruned-scan epic tracked the capacity_blocked_waiter failure | 1 |
-| read-by | [agent:sase-1ou.1][5] | classify exceedance owner bead status | 1 |
+| read-by | [agent:sase-1oj.land][4] | Need the epic scope, children, and linked plan file | 1 |
+| read-by | [agent:sase-1om.3][5] | See if pruned-scan epic tracked the capacity_blocked_waiter failure | 1 |
+| read-by | [agent:sase-1ou.1][6] | classify exceedance owner bead status | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1oi.land/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1oj.2/README.md
-[3]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1oj.4.md
-[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1om.3/README.md
-[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1ou.1/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1oi.land/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1oj.2/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1oj.4/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1oj.land/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1om.3/README.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ou.1/README.md
 
 <!-- sase:referenced-by:end -->

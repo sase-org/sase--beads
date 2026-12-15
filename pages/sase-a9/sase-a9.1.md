@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-a9](README.md) / sase-a9.1
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-a9.1` · **Size:** medium
-**Created:** 2026-07-27 20:35:29 UTC · **Closed:** 2026-07-27 21:31:41 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-a9.1` · **Size:** medium
+**Created:** 2026-07-27 16:35:29 EDT · **Closed:** 2026-07-27 17:31:41 EDT
 **Plan:** [202607/agent\_page\_artifacts.md](https://github.com/sase-org/sase--plans/blob/main/202607/agent_page_artifacts.md)
 
 ## Description
@@ -17,9 +17,9 @@ shell: split the browsing renderer into focused modules, add breadcrumb navigati
 
 ## Dependencies
 
-- **Blocks:** [sase-a9.2](sase-a9.2.md) ✓
-- **Blocks:** [sase-a9.3](sase-a9.3.md) ✓
-- **Blocks:** [sase-a9.4](sase-a9.4.md) ✓
+- **Blocks:** [sase-a9.2](sase-a9.2.md) ✓ · ⧖ 2026-07-27
+- **Blocks:** [sase-a9.3](sase-a9.3.md) ✓ · ⧖ 2026-07-27
+- **Blocks:** [sase-a9.4](sase-a9.4.md) ✓ · ⧖ 2026-07-27
 
 ## Agents
 
@@ -29,6 +29,6 @@ shell: split the browsing renderer into focused modules, add breadcrumb navigati
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`dbddc16`](https://github.com/sase-org/sase/commit/dbddc16c12396524ab7dec8c81a1fa1e33019d53) | feat(agents): add page breadcrumbs and golden refresh (sase-a9.1) | [sase-a9.1](sase-a9.1.md) | 2026-07-27 21:00:26 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`dbddc16`](https://github.com/sase-org/sase/commit/dbddc16c12396524ab7dec8c81a1fa1e33019d53) | feat(agents): add page breadcrumbs and golden refresh (sase-a9.1) | [sase-a9.1](sase-a9.1.md) | 2026-07-27 17:00:26 EDT |

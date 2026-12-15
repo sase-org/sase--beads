@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202610/commit_stage_async_publication.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 5 automatic references — see [Referenced By](#referenced-by)._
+_Plus 8 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202610/commit_stage_async_publication.md
 
@@ -94,7 +94,6 @@ flowchart TD
 | [bbugyi200.athena.sase-1pt.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1pt.6/README.md) | [sase-1pt.6](sase-1pt.6.md) | 1 |
 | [bbugyi200.athena.sase-1pt.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1pt.7/README.md) | [sase-1pt.7](sase-1pt.7.md) | 1 |
 | [bbugyi200.athena.sase-1pt.9.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1pt.9.1/README.md) | [sase-1pt.9.1](sase-1pt.9.1.md) | 1 |
-| [bbugyi200.athena.sase-1pt.9.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1pt.9.2.md) | [sase-1pt.9.2](sase-1pt.9.2.md) | 0 |
 | [bbugyi200.athena.sase-1pt.9.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1pt.9.land.md) | [sase-1pt.9](sase-1pt.9.md) | 2 |
 
 ## Commits
@@ -119,15 +118,21 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:162][1] | Comparing epic sase-1pt against sase-1pu.5.1 to check for a conflict | 1 |
-| read-by | [agent:research.5l.grk][2] | Need the open publication-enqueue epic and the stale-revision repair epic status to recommend a fix path | 2 |
-| read-by | [agent:sase-1ou.6.land--3][3] | Identify actual causal owners and completed repairs for CI and baseline findings | 1 |
-| read-by | [agent:sase-1pt.3][4] | Need parent epic scope and decisions | 1 |
-| read-by | [agent:sase-1pt.9.1][5] | Need parent epic decisions and phase context before implementation | 1 |
+| read-by | [agent:research.39.cld][2] | research: understand the epic that made agent sidecar publication async to decide whether to revert it | 1 |
+| read-by | [agent:research.39.gem][3] | Understand epic motivation | 1 |
+| read-by | [agent:research.39.grk][4] | Cite epic and phase evidence for async publication and live errors | 2 |
+| read-by | [agent:research.5l.grk][5] | Need the open publication-enqueue epic and the stale-revision repair epic status to recommend a fix path | 2 |
+| read-by | [agent:sase-1ou.6.land--3][6] | Identify actual causal owners and completed repairs for CI and baseline findings | 1 |
+| read-by | [agent:sase-1pt.3][7] | Need parent epic scope and decisions | 1 |
+| read-by | [agent:sase-1pt.9.1][8] | Need parent epic decisions and phase context before implementation | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.162/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.5l.grk/README.md
-[3]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ou.6.land.md
-[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1pt.3/README.md
-[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1pt.9.1/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.39.cld/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.39.gem/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.39.grk/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.5l.grk/README.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ou.6.land.md
+[7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1pt.3/README.md
+[8]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1pt.9.1/README.md
 
 <!-- sase:referenced-by:end -->

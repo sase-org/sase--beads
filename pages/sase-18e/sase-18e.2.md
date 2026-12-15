@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-18e](README.md) / sase-18e.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0re](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0re.md) · **Assignee:** `sase-18e.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0re](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0re.md) · **Assignee:** `sase-18e.2` · **Size:** medium
 **Created:** 2026-09-24 16:48:55 EDT · **Closed:** 2026-09-24 18:09:55 EDT
 **Plan:** [202609/codex\_monitor\_handoff\_cutoff.md](https://github.com/sase-org/sase--plans/blob/main/202609/codex_monitor_handoff_cutoff.md)
 

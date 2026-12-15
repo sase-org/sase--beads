@@ -3,8 +3,8 @@
 [Bead Pages](../README.md) / [sase-rr](README.md) / sase-rr.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.096](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.096.md) · **Assignee:** `sase-rr.4` · **Size:** medium
-**Created:** 2026-08-21 13:05:43 UTC · **Closed:** 2026-08-21 19:27:10 UTC
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.096](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.096.md) · **Assignee:** `sase-rr.4` · **Size:** medium
+**Created:** 2026-08-21 09:05:43 EDT · **Closed:** 2026-08-21 15:27:10 EDT
 **Plan:** [202608/retire\_pluggable\_finalizers.md](https://github.com/sase-org/sase--plans/blob/main/202608/retire_pluggable_finalizers.md)
 
 ## Description
@@ -31,4 +31,4 @@ e2e-acceptance: exercise the combined unconditional path through disposable repo
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`2800900`](https://github.com/sase-org/sase/commit/28009002d5da032104d57805a6df293ffeca6b3e) | fix(finalizers): prove live e2e acceptance and validate external payloads | [sase-rr.4](sase-rr.4.md) | 2026-08-21 19:28:17 UTC |
+| sase | [`2800900`](https://github.com/sase-org/sase/commit/28009002d5da032104d57805a6df293ffeca6b3e) | fix(finalizers): prove live e2e acceptance and validate external payloads | [sase-rr.4](sase-rr.4.md) | 2026-08-21 15:28:17 EDT |

@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-bd](README.md) / sase-bd.1
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-bd.1` · **Size:** medium
-**Created:** 2026-07-30 17:43:47 UTC · **Closed:** 2026-07-30 17:55:19 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-bd.1` · **Size:** medium
+**Created:** 2026-07-30 13:43:47 EDT · **Closed:** 2026-07-30 13:55:19 EDT
 **Plan:** [202607/bead\_close\_integrity.md](https://github.com/sase-org/sase--plans/blob/main/202607/bead_close_integrity.md)
 
 ## Description
@@ -17,9 +17,9 @@ core-close-interval: make `apply_event` treat a close of an already-closed bead 
 
 ## Dependencies
 
-- **Blocks:** [sase-bd.2](sase-bd.2.md) ✓
-- **Blocks:** [sase-bd.5](sase-bd.5.md) ✓
-- **Blocks:** [sase-bd.6](sase-bd.6.md) ✓
+- **Blocks:** [sase-bd.2](sase-bd.2.md) ✓ · ⧖ 2026-07-30
+- **Blocks:** [sase-bd.5](sase-bd.5.md) ✓ · ⧖ 2026-07-30
+- **Blocks:** [sase-bd.6](sase-bd.6.md) ✓ · ⧖ 2026-07-30
 
 ## Agents
 
@@ -29,6 +29,6 @@ core-close-interval: make `apply_event` treat a close of an already-closed bead 
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase-core | [`sase-core@160ff9e`](https://github.com/sase-org/sase-core/commit/160ff9e7616fae351febd676792970e3dd654cc7) | fix(bead): preserve the first close in event reduction | [sase-bd.1](sase-bd.1.md) | 2026-07-30 17:55:34 |
+| sase-core | [`sase-core@160ff9e`](https://github.com/sase-org/sase-core/commit/160ff9e7616fae351febd676792970e3dd654cc7) | fix(bead): preserve the first close in event reduction | [sase-bd.1](sase-bd.1.md) | 2026-07-30 13:55:34 EDT |

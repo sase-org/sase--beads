@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-xz](README.md) / sase-xz.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.03g](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.03g.md) · **Assignee:** `sase-xz.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.03g](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.03g.md) · **Assignee:** `sase-xz.1` · **Size:** medium
 **Created:** 2026-09-07 10:51:41 EDT · **Closed:** 2026-09-07 11:44:54 EDT
 **Plan:** [202609/pager\_filetype\_syntax.md](https://github.com/sase-org/sase--plans/blob/main/202609/pager_filetype_syntax.md)
 

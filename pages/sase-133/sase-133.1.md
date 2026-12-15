@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-133](README.md) / sase-133.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0na](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0na.md) · **Assignee:** `sase-133.1` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0na](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0na.md) · **Assignee:** `sase-133.1` · **Size:** large
 **Created:** 2026-09-18 16:37:58 EDT · **Closed:** 2026-09-18 17:40:28 EDT
 **Plan:** [202609/remote\_dispatch\_agents\_tab\_parity.md](https://github.com/sase-org/sase--plans/blob/main/202609/remote_dispatch_agents_tab_parity.md)
 
@@ -25,7 +25,7 @@ owner-served-set-parity: make the gateway snapshot serve exactly the rows the ow
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-133.1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-133.1.md) | [sase-133.1](sase-133.1.md) | 1 |
+| [bbugyi200.athena.sase-133.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-133.1.md) | [sase-133.1](sase-133.1.md) | 1 |
 
 ## Commits
 

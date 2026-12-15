@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-2s](README.md) / sase-2s.10
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com`
-**Created:** 2026-05-10 17:30:10 UTC · **Closed:** 2026-05-10 18:20:22 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com`
+**Created:** 2026-05-10 13:30:10 EDT · **Closed:** 2026-05-10 14:20:22 EDT
 **Plan:** [202605/diagram\_review.md](https://github.com/sase-org/sase--plans/blob/main/202605/diagram_review.md)
 
 ## Description
@@ -13,15 +13,15 @@ Inspect docs/images/zorg-zettel-vision*.png (and prompt sidecar if present) for 
 
 ## Notes
 
-COMMIT: bfde73fa
+[2026-05-10T17:30:10Z · bryanbugyi34@gmail.com] COMMIT: bfde73fa
 
 ## Dependencies
 
-- **Blocks:** [sase-2s.16](sase-2s.16.md) ✓
-- **Blocks:** [sase-2s.20](sase-2s.20.md) ✓
+- **Blocks:** [sase-2s.16](sase-2s.16.md) ✓ · ⧖ 2026-05-10
+- **Blocks:** [sase-2s.20](sase-2s.20.md) ✓ · ⧖ 2026-05-10
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`ddd007c`](https://github.com/sase-org/sase/commit/ddd007c496705c6edfa02f71638f6176e3f6374a) | chore: Add critique for zorg-zettel-vision diagram (sase-2s.10) | [sase-2s.10](sase-2s.10.md) | 2026-05-10 18:20:39 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`ddd007c`](https://github.com/sase-org/sase/commit/ddd007c496705c6edfa02f71638f6176e3f6374a) | chore: Add critique for zorg-zettel-vision diagram (sase-2s.10) | [sase-2s.10](sase-2s.10.md) | 2026-05-10 14:20:39 EDT |

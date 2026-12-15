@@ -42,7 +42,9 @@ legacy-reply-visual: inspect the still-reachable legacy followup_agents Reply he
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-19x.11.2][1] | full description and notes for legacy-reply-visual phase | 2 |
+| read-by | [agent:sase-19x.11.5.land][2] | Need parent descendant scope and all notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-19x.11.2/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-19x.11.5.land/README.md
 
 <!-- sase:referenced-by:end -->

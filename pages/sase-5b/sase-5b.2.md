@@ -2,14 +2,14 @@
 
 [Bead Pages](../README.md) / [sase-5b](README.md) / sase-5b.2
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-5b.2`
-**Created:** 2026-06-26 19:51:45 UTC · **Closed:** 2026-06-26 20:45:55 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-5b.2`
+**Created:** 2026-06-26 15:51:45 EDT · **Closed:** 2026-06-26 16:45:55 EDT
 **Plan:** [202606/inline\_short\_term\_memory.md](https://github.com/sase-org/sase--plans/blob/main/202606/inline_short_term_memory.md)
 
 ## Notes
 
-COMMIT: 7ecd0292e
+[2026-07-27T21:37:47Z · sase-a1.land] COMMIT: 7ecd0292e
 
 [2026-07-27T21:37:47Z · sase-a1.land] [2026-06-26T20:43:55Z · bryanbugyi34@gmail.com] (restored 2026-07-27) Phase 2 complete: short-term memory is inlined into managed + minimal AGENTS.md.
 
@@ -27,8 +27,8 @@ CAVEAT for Phase 3/4: plan Gotcha #7 is wrong — 'just check' DOES gate on 'sas
 
 ## Dependencies
 
-- **Depends on:** [sase-5b.1](sase-5b.1.md) ✓
-- **Blocks:** [sase-5b.3](sase-5b.3.md) ✓
+- **Depends on:** [sase-5b.1](sase-5b.1.md) ✓ · ⧖ 2026-06-26
+- **Blocks:** [sase-5b.3](sase-5b.3.md) ✓ · ⧖ 2026-06-26
 
 ## Agents
 
@@ -38,6 +38,6 @@ CAVEAT for Phase 3/4: plan Gotcha #7 is wrong — 'just check' DOES gate on 'sas
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`41de8f1`](https://github.com/sase-org/sase/commit/41de8f1b3ee20673802a4a6817a65bb354f3a3ba) | feat(memory): inline short-term memory into \`AGENTS.md\` (sase-5b.2) | [sase-5b.2](sase-5b.2.md) | 2026-06-26 20:47:21 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`41de8f1`](https://github.com/sase-org/sase/commit/41de8f1b3ee20673802a4a6817a65bb354f3a3ba) | feat(memory): inline short-term memory into \`AGENTS.md\` (sase-5b.2) | [sase-5b.2](sase-5b.2.md) | 2026-06-26 16:47:21 EDT |

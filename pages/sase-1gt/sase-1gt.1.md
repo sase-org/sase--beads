@@ -36,7 +36,9 @@ release-metadata: make tools/ratchet_core_window ignore the uv lockfile `revisio
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1gt.1--1][1] | Need phase scope | 1 |
+| read-by | [agent:sase-1gt.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1gt.1.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1gt.land/README.md
 
 <!-- sase:referenced-by:end -->

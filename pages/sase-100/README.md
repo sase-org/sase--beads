@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / sase-100
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.athena.0kb` · **Assignee:** `sase-100.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0kb](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0kb.md) · **Assignee:** `sase-100.land`
 **Created:** 2026-09-12 14:56:17 EDT · **Closed:** 2026-09-13 15:51:29 EDT
 **Plan:** [202609/refresh\_panel.md](https://github.com/sase-org/sase--plans/blob/main/202609/refresh_panel.md)
 

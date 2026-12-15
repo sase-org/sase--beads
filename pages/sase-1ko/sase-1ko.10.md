@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1ko](README.md) / sase-1ko.10
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.13.linker.w0](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.research.13.linker.w0.md) · **Assignee:** `sase-1ko.10` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.13.linker.w0` · **Assignee:** `sase-1ko.10` · **Size:** medium
 **Created:** 2026-10-13 18:10:37 EDT · **Closed:** 2026-10-14 09:21:07 EDT
 **Plan:** [202610/e3\_explicit\_delivery\_cutover.md](https://github.com/sase-org/sase--plans/blob/main/202610/e3_explicit_delivery_cutover.md)
 
@@ -55,7 +55,7 @@ record: prove every exit criterion with harness probes in both flag states (plus
 | read-by | [agent:sase-1kj.8.1.land--3][1] | Need active acceptance-phase scope before recording instruction-delivery Symvision findings | 1 |
 | read-by | [agent:toobig-7y.verify.0][2] | Need the acceptance phase scope for the repeated _RunManifest conformance-test import failure | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1kj.8.1.land.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.toobig-7y.verify.0/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1kj.8.1.land.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.toobig-7y.verify.0/README.md
 
 <!-- sase:referenced-by:end -->

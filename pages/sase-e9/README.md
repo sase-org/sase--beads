@@ -4,8 +4,20 @@
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.rw](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.rw/README.md) · **Assignee:** `sase-e9.land`
-**Created:** 2026-08-02 14:11:35 UTC · **Closed:** 2026-08-02 17:38:41 UTC
+**Created:** 2026-08-02 10:11:35 EDT · **Closed:** 2026-08-02 13:38:41 EDT
 **Plan:** [202608/just\_test\_contention\_flakes.md](https://github.com/sase-org/sase--plans/blob/main/202608/just_test_contention_flakes.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/just_test_contention_flakes.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/just_test_contention_flakes.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -19,13 +31,15 @@
 
 [2026-08-02T17:52:11Z · sase-e9.land] POST-CLOSE INTEGRATION ADDENDUM: origin/master advanced after the close by d26d6635f (rich xprompt show renderer) and aab489997 (prompt-commit inventory binding/worker lifecycle plus dependency floor). Reviewed both full diffs. Neither touches or duplicates e9's suite-gate or visual-convergence implementation; their Justfile changes only update xprompt/e6 Symvision exemptions. aab489997 canonically includes the same stale e6 exemption cleanup found by e9's post-close Symvision run, so the duplicate local hunk was dropped and master was fast-forwarded cleanly. On integrated HEAD aab489997, fresh just install and full just check pass, including Symvision, SASE validation, committed plans, and the complete test lane.
 
+[2026-08-02T17:59:11Z · sase-e9.land] FINAL INTEGRATION ADDENDUM: bcefbb8e4 (remove Statistics runs/runtime tabs) landed after the first addendum and directly changed Statistics visual tests and goldens. Reviewed the diff: the surviving 13 Statistics PNG cases continue to use e9's autouse animation disablement and wait_for_visual_idle convergence barrier; the two removed cases needed no replacement. Fast-forwarded to bcefbb8e4, ran the complete Statistics visual snapshot file with 24 workers (13 passed in 7.54 seconds), then ran full just check successfully through every static, validation, and test gate. No integration code change was required.
+
 ## Phases
 
-| Bead | Title | Status | Size | Agents | Commits |
-|---|---|---|---|---:|---:|
-| [sase-e9.1](sase-e9.1.md) | Load-tolerant suite-gate integration budgets | ✓ closed | small | 1 | 1 |
-| [sase-e9.2](sase-e9.2.md) | Close the ACE visual convergence gap | ✓ closed | medium | 1 | 1 |
-| [sase-e9.3](sase-e9.3.md) | Revalidate and record the contention baseline | ✓ closed | small | 1 | 1 |
+| Bead | Title | Status | Size | Created | Agents | Commits |
+|---|---|---|---|---|---:|---:|
+| [sase-e9.1](sase-e9.1.md) | Load-tolerant suite-gate integration budgets | ✓ closed | small | 2026-08-02 | 1 | 1 |
+| [sase-e9.2](sase-e9.2.md) | Close the ACE visual convergence gap | ✓ closed | medium | 2026-08-02 | 1 | 1 |
+| [sase-e9.3](sase-e9.3.md) | Revalidate and record the contention baseline | ✓ closed | small | 2026-08-02 | 1 | 1 |
 
 ## Lineage
 
@@ -53,9 +67,9 @@ flowchart TD
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`adfa350`](https://github.com/sase-org/sase/commit/adfa3504327d8251e8606bfb213ad53926145189) | test(visual): stabilize PNG convergence under contention | [sase-e9.2](sase-e9.2.md) | 2026-08-02 15:12:45 |
-| sase | [`abbeb36`](https://github.com/sase-org/sase/commit/abbeb36d9033a6e5fa7e758930b6ad5ae3ccd5a2) | test: make suite-gate integration budgets load-tolerant | [sase-e9.1](sase-e9.1.md) | 2026-08-02 15:19:04 |
-| sase | [`f55b797`](https://github.com/sase-org/sase/commit/f55b79787d72807b407c20246c55e3aae20329bd) | test: stabilize visual snapshots under contention | [sase-e9.3](sase-e9.3.md) | 2026-08-02 17:24:08 |
-| sase--plans | [`sase--plans@f07bb02`](https://github.com/sase-org/sase--plans/commit/f07bb021c8be53a39325947059b41e2c16eae50d) | docs: mark just test contention epic complete | [sase-e9](README.md) | 2026-08-02 17:52:43 |
+| sase | [`adfa350`](https://github.com/sase-org/sase/commit/adfa3504327d8251e8606bfb213ad53926145189) | test(visual): stabilize PNG convergence under contention | [sase-e9.2](sase-e9.2.md) | 2026-08-02 11:12:45 EDT |
+| sase | [`abbeb36`](https://github.com/sase-org/sase/commit/abbeb36d9033a6e5fa7e758930b6ad5ae3ccd5a2) | test: make suite-gate integration budgets load-tolerant | [sase-e9.1](sase-e9.1.md) | 2026-08-02 11:19:04 EDT |
+| sase | [`f55b797`](https://github.com/sase-org/sase/commit/f55b79787d72807b407c20246c55e3aae20329bd) | test: stabilize visual snapshots under contention | [sase-e9.3](sase-e9.3.md) | 2026-08-02 13:24:08 EDT |
+| sase--plans | [`sase--plans@f07bb02`](https://github.com/sase-org/sase--plans/commit/f07bb021c8be53a39325947059b41e2c16eae50d) | docs: mark just test contention epic complete | [sase-e9](README.md) | 2026-08-02 13:52:43 EDT |

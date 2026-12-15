@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-6s](README.md) / sase-6s.3
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-6s.3`
-**Created:** 2026-07-18 12:19:08 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-6s.3`
+**Created:** 2026-07-18 08:19:08 EDT
 **Plan:** [202607/commits\_filter\_bar.md](https://github.com/sase-org/sase--plans/blob/main/202607/commits_filter_bar.md)
 
 ## Description
@@ -13,12 +13,12 @@
 
 ## Notes
 
-COMMIT: b6a474544
+[2026-07-18T13:44:16Z · bryanbugyi34@gmail.com] COMMIT: b6a474544
 
 ## Dependencies
 
-- **Depends on:** [sase-6s.2](sase-6s.2.md) ✓
-- **Blocks:** [sase-6s.4](sase-6s.4.md) ✓
+- **Depends on:** [sase-6s.2](sase-6s.2.md) ✓ · ⧖ 2026-07-18
+- **Blocks:** [sase-6s.4](sase-6s.4.md) ✓ · ⧖ 2026-07-18
 
 ## Agents
 
@@ -28,6 +28,6 @@ COMMIT: b6a474544
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`a18747f`](https://github.com/sase-org/sase/commit/a18747fccf77f5e36b75428a741e82cd3b090685) | feat(tui): integrate live commit filter bar (sase-6s.3) | [sase-6s.3](sase-6s.3.md) | 2026-07-18 13:44:21 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`a18747f`](https://github.com/sase-org/sase/commit/a18747fccf77f5e36b75428a741e82cd3b090685) | feat(tui): integrate live commit filter bar (sase-6s.3) | [sase-6s.3](sase-6s.3.md) | 2026-07-18 09:44:21 EDT |

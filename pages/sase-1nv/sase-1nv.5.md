@@ -17,7 +17,7 @@
 | related | file:explicit:ddc1ff91f98de4e168df0d63 | attached via sase artifact create --bead |
 | related | research:202610/publication_recovery_acceptance.md | Records the installed repair results, acceptance checks, canary outcomes, and remaining check-1 blocker |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -38,22 +38,20 @@ pub-closeout: install the fixes on both hosts, run the repair, prove checks 1 an
 - **Depends on:** [sase-1nv.2](sase-1nv.2.md) ✓ · ⧖ 2026-10-24
 - **Depends on:** [sase-1nv.4](sase-1nv.4.md) ✓ · ⧖ 2026-10-24
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1nv.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1nv.5.md) | [sase-1nv.5](sase-1nv.5.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1nv.5--j][1] | Need the phase scope, notes, and design file before resuming work | 4 |
-| read-by | [agent:sase-1nv.5.1.1][2] | Need the enclosing phase and its remaining work | 1 |
+| read-by | [agent:17s][1] | Research: find which stranded beads block the WAITING sase-1nv/sase-1nf landers since Nov 1 | 1 |
+| read-by | [agent:research.5l.grk][2] | Need the open publication-enqueue epic and the stale-revision repair epic status to recommend a fix path | 1 |
+| read-by | [agent:sase-1nv.5--j][3] | Need the phase scope, notes, and design file before resuming work | 4 |
+| read-by | [agent:sase-1nv.5.1.1][4] | Need the enclosing phase and its remaining work | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1nv.5.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1nv.5.1.1/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.17s/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.5l.grk/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1nv.5.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1nv.5.1.1/README.md
 
 <!-- sase:referenced-by:end -->

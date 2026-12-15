@@ -25,12 +25,6 @@ guides-daily: write the five daily-work guides, extracting how-to narrative from
 - **Depends on:** [sase-1le.13](sase-1le.13.md) ✓ · ⧖ 2026-10-15
 - **Blocks:** [sase-1le.18](sase-1le.18.md) ✓ · ⧖ 2026-10-15
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1le.14](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1le.14.md) | [sase-1le.14](sase-1le.14.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

@@ -7,6 +7,22 @@
 **Created:** 2026-08-10 16:17:50 EDT · **Closed:** 2026-08-10 20:17:38 EDT
 **Plan:** [202608/stitch\_rename.md](https://github.com/sase-org/sase--plans/blob/main/202608/stitch_rename.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/stitch_rename.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:sase-jh][2] | the epic that renamed `sase vcs` to `sase stitch` and deliberately deferred this relocation; its plan sase/repos/plans/202608/stitch_rename.md documents the wart under 'Known design wart to flag, not fix'. |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/stitch_rename.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-jh/README.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 `sase stitch` is the CLI command for the repository constellation and cross-repo timeline (with `sase vcs` still accepted as a legacy alias), and the ACE Artifacts tab's second pane is named "Stitches" end to end — label, sub-tab identifier, DOM ids, keymap action ids, and config keys — with legacy keymap/config names still honored and warned about.
@@ -91,3 +107,15 @@ flowchart TD
 | sase | [`9c46891`](https://github.com/sase-org/sase/commit/9c46891c5e43af06aee3fab1ffab7004000261f1) | feat(ace): rename Artifacts commits pane to Stitches | [sase-j8.4](sase-j8.4.md) | 2026-08-10 19:36:35 EDT |
 | sase | [`2f85bf0`](https://github.com/sase-org/sase/commit/2f85bf025bf173bc336d5204e756fcf969b33aa8) | test(ace): update stale commits sub-tab references after Stitches rename | [sase-j8](README.md) | 2026-08-10 20:19:58 EDT |
 | sase--plans | [`sase--plans@a56c8d7`](https://github.com/sase-org/sase--plans/commit/a56c8d743610c280e396a812c35cd6edf063a5ec) | docs(plans): mark stitch rename plan done | [sase-j8](README.md) | 2026-08-10 20:21:44 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.4e.cld][1] | Need the commits->stitches rename epic rationale to critique renaming Stitch back to Commits | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.4e.cld/README.md
+
+<!-- sase:referenced-by:end -->

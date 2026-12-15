@@ -2,10 +2,18 @@
 
 [Bead Pages](../README.md) / [sase-b4](README.md) / sase-b4.3
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b4.3` · **Size:** xsmall
-**Created:** 2026-07-30 11:15:12 UTC · **Closed:** 2026-07-30 12:28:35 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase · **↺ Reopened:** ↺1
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b4.3` · **Size:** xsmall
+**Created:** 2026-07-30 07:15:12 EDT · **Closed:** 2026-07-30 08:28:35 EDT
 **Plan:** [202607/at\_reference\_file\_row\_gate.md](https://github.com/sase-org/sase--plans/blob/main/202607/at_reference_file_row_gate.md)
+
+## Previously Closed
+
+> ↺ Closed 2026-07-30T11:57:42Z · done
+>
+> (none)
+>
+> Reopened 2026-07-30T12:09:40Z by `sase bead open`
 
 ## Description
 
@@ -21,11 +29,5 @@ core-floor: raise the published `sase-core-rs` dependency window in `pyproject.t
 
 ## Dependencies
 
-- **Depends on:** [sase-b4.1](sase-b4.1.md) ✓
-- **Depends on:** [sase-b4.2](sase-b4.2.md) ✓
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-b4.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-b4.3/README.md) | [sase-b4.3](sase-b4.3.md) | 0 |
+- **Depends on:** [sase-b4.1](sase-b4.1.md) ✓ · ⧖ 2026-07-30
+- **Depends on:** [sase-b4.2](sase-b4.2.md) ✓ · ⧖ 2026-07-30

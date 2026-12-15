@@ -20,9 +20,3 @@ core-cut: re-inventory published core and active cuts, dispatch the guarded rele
 ## Dependencies
 
 - **Blocks:** [sase-1nn.8.4.3.5.3](sase-1nn.8.4.3.5.3.md) ✓ · ⧖ 2026-10-24
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1nn.8.4.3.5.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1nn.8.4.3.5.2/README.md) | [sase-1nn.8.4.3.5.2](sase-1nn.8.4.3.5.2.md) | 0 |

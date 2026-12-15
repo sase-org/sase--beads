@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-1aq.10.7](sase-1aq.10.7.md) / sase-1aq.10.7.5
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.sase-1aq.10.7.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1aq.10.7.land.md) · **Assignee:** `sase-1aq.10.7.5.land`
-**Created:** 2026-09-26 21:57:07 EDT
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.sase-1aq.10.7.land` · **Assignee:** `sase-1aq.10.7.5.land`
+**Created:** 2026-09-26 21:57:07 EDT · **Closed:** 2026-09-27 06:35:42 EDT
 **Plan:** [202609/1aq\_close\_original\_gates.md](https://github.com/sase-org/sase--plans/blob/main/202609/1aq_close_original_gates.md)
 
 <!-- sase:links:start -->
@@ -45,11 +45,11 @@ PROPOSED FOLLOW-UP dispositions:
 - .5.5 #2: new sase-1aw (cache-only reads reported as ok).
 - .5.5 #4: new sase-1ax (machines_pane flake).
 
-## Agents
+[2026-09-27T10:35:42Z · sase-1aq.10.7.5.7.4.land] Rechecked after child sase-1aq.10.7.5.7 closed. The prior land audit's remaining work was the undeployed exact_ops_receipts contract (hosts missing 700b37b384 and b57cd21, live_matrix reused pre-epic evidence) plus two defects in 700b37b384. Child .7 landed the cleanup as 48c3e0ddc5 (acceptance_window is computed before the request and passed as timeout_seconds; kill_named_agent takes retain_for_retry with no TypeError fallback), deployed a matched pair, and proved the contract live. Its own child .4 then committed the claims-cache recheck as sase-core da93d01 and reconverged both hosts onto sase ee40b1444 / sase-core-rs 0.34.73+52.g953f08e23, which contains that fix and the receipt contract. Fresh RUNNING rows stay visible from Athena. Evidence file:explicit:57ab136da98adf4847356be3 and file:explicit:1b071b131efc527dce16b7a1.
 
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.sase-1aq.10.7.5.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1aq.10.7.5.land.md) | [sase-1aq.10.7.5](sase-1aq.10.7.5.md) | 0 |
+All six phases stay closed. Original targets are closed: sase-1aq.5-.9, the sase-xe.16 chain through .16.11.7.14.6.7.6, sase-133/.5/.5.4, sase-1ae/.4/.5, and sase-ya. Phase notes were re-read. Follow-up routing from the prior land note still holds: mypy reds on sase-1ab and sase-19i.7.3.3.3.3; clippy gate is sase-1an (not +1'd again; sase-core CI 36310766989 passed clippy on fe1e065); stale-binding and check-timeout proposals were the 0.34.71 workspace binding and were declined after rebuild; sase skew, bridge dirt, and Athena gate_shell_id were the child matched_deploy, which finished; fleet golden drift was declined after a clean fix-tui-screenshots check; sase-1av, sase-1aw, and sase-1ax were filed for attention paging, cache-only freshness, and the machines-pane flake.
+
+Post-child drift outside that child is docs, ACE TUI splits, the v0.35.0 release, and agent-scan finalizer_status (f4f2e96). None reverts the receipt or claims-cache behavior. No --epic-symbol entries.
 
 <!-- sase:referenced-by:start -->
 
@@ -60,7 +60,7 @@ PROPOSED FOLLOW-UP dispositions:
 | read-by | [agent:sase-1aq.10.7.5.5][1] | ancestor_landing audit: confirm sibling phase closure | 1 |
 | read-by | [agent:sase-1aq.10.7.5.6][2] | phase detail | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1aq.10.7.5.5/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1aq.10.7.5.6/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1aq.10.7.5.5/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1aq.10.7.5.6/README.md
 
 <!-- sase:referenced-by:end -->

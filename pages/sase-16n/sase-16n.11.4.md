@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-16n.11](sase-16n.11.md) / sase-16n.11.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-16n.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-16n.land.md) · **Assignee:** `sase-16n.11.4` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-16n.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-16n.land.md) · **Assignee:** `sase-16n.11.4` · **Size:** small
 **Created:** 2026-09-23 08:51:49 EDT · **Closed:** 2026-09-23 13:30:10 EDT
 **Plan:** [202609/project\_tags\_landing\_gaps.md](https://github.com/sase-org/sase--plans/blob/main/202609/project_tags_landing_gaps.md)
 
@@ -45,6 +45,6 @@ tag-goldens: pin a fixture tag catalog in the visual harness, add prompt-highlig
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-16n.11.4--2][1] | Need the phase scope and design file | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-16n.11.4.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-16n.11.4.md
 
 <!-- sase:referenced-by:end -->

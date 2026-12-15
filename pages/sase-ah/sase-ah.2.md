@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-ah](README.md) / sase-ah.2
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ah.2` · **Size:** medium
-**Created:** 2026-07-28 18:19:17 UTC · **Closed:** 2026-07-28 18:45:38 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ah.2` · **Size:** medium
+**Created:** 2026-07-28 14:19:17 EDT · **Closed:** 2026-07-28 14:45:38 EDT
 **Plan:** [202607/agent\_publication\_reliability.md](https://github.com/sase-org/sase--plans/blob/main/202607/agent_publication_reliability.md)
 
 ## Description
@@ -17,7 +17,7 @@ terminal-disposition: add a durable terminal disposition to the publication outb
 
 ## Dependencies
 
-- **Blocks:** [sase-ah.3](sase-ah.3.md) ✓
+- **Blocks:** [sase-ah.3](sase-ah.3.md) ✓ · ⧖ 2026-07-28
 
 ## Agents
 
@@ -27,6 +27,6 @@ terminal-disposition: add a durable terminal disposition to the publication outb
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`d8afeb7`](https://github.com/sase-org/sase/commit/d8afeb7b0c0331c24d9bdcf7a4c78679020c9548) | fix(agents-sync): retire terminal publication requests (sase-ah.2) | [sase-ah.2](sase-ah.2.md) | 2026-07-28 18:47:14 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`d8afeb7`](https://github.com/sase-org/sase/commit/d8afeb7b0c0331c24d9bdcf7a4c78679020c9548) | fix(agents-sync): retire terminal publication requests (sase-ah.2) | [sase-ah.2](sase-ah.2.md) | 2026-07-28 14:47:14 EDT |

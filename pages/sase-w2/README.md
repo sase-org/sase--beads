@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-w2
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.8--1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.apollo.8.md) · **Assignee:** `sase-w2.land`
-**Created:** 2026-09-03 12:31:52 EDT
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.8--1` · **Assignee:** `sase-w2.land`
+**Created:** 2026-09-03 12:31:52 EDT · **Closed:** 2026-09-04 04:11:04 EDT
 **Plan:** [202609/athena\_agent\_sync\_repair.md](https://github.com/sase-org/sase--plans/blob/main/202609/athena_agent_sync_repair.md)
 
 <!-- sase:links:start -->
@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202609/athena_agent_sync_repair.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/sase-org/sase--plans/blob/main/202609/athena_agent_sync_repair.md
 
 <!-- sase:links:end -->
@@ -22,6 +24,10 @@
 ## Description
 
 Agents synced from another machine import over the v2 transport as dismissed, fully revivable, correctly grouped records with owner-scoped names, and machines wedged on the legacy v1 import path heal in place on their next sync.
+
+## Notes
+
+[2026-09-04T08:11:04Z · sase-w2.land] Auto-closed by `sase stitch create` after create_commit landed 239f9bf4c ("refactor(agents-sync): dedupe _source_run_id and raise sase-core-rs floor"). No verification is implied by this note. Reopen with `sase bead open sase-w2`, or pass `-B|--do-not-close-bead` on mid-flight commits.
 
 ## Phases
 
@@ -40,7 +46,7 @@ Agents synced from another machine import over the v2 transport as dismissed, fu
 
 ```mermaid
 flowchart TD
-    n0["sase-w2: Athena agent sync repair [in_progress]"]
+    n0["sase-w2: Athena agent sync repair [closed]"]
     n1["sase-w2.1: Persist the full durable record through TUI dismissal [closed]"]
     n2["sase-w2.2: Capture revival inputs when the run starts [closed]"]
     n3["sase-w2.3: Make sidecar validation and import scale [closed]"]
@@ -95,3 +101,15 @@ flowchart TD
 | sase | [`5ab116d`](https://github.com/sase-org/sase/commit/5ab116df73f32f87c73174881b13e70b3d27e296) | feat(ace): group imported families and surface owner badges | [sase-w2.8](sase-w2.8.md) | 2026-09-04 03:27:49 EDT |
 | sase-core | [`sase-core@cb2362c`](https://github.com/sase-org/sase-core/commit/cb2362ca9155cfac2ad85ef1b5a9d6bb983967f7) | feat(agent): persist imported\_source\_owner through scan wire | [sase-w2.8](sase-w2.8.md) | 2026-09-04 03:30:35 EDT |
 | sase | [`239f9bf`](https://github.com/sase-org/sase/commit/239f9bf4c422df79388c2a4c4f2918383c3393d1) | refactor(agents-sync): dedupe \_source\_run\_id and raise sase-core-rs floor | [sase-w2](README.md) | 2026-09-04 04:08:28 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1wv.land][1] | Check whether the epic that introduced the code behind a sase-1wv follow-up is still active | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1wv.land/README.md
+
+<!-- sase:referenced-by:end -->

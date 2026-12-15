@@ -21,12 +21,6 @@ release: drive or watch release PR #322 through release.yml to PyPI, with a watc
 
 - **Depends on:** [sase-1r2.7](sase-1r2.7.md) ✓ · ⧖ 2026-11-03
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1r2.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1r2.8/README.md) | [sase-1r2.8](sase-1r2.8.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

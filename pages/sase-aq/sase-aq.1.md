@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-aq](README.md) / sase-aq.1
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-aq.1` · **Size:** medium
-**Created:** 2026-07-29 13:07:25 UTC · **Closed:** 2026-07-29 13:16:53 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-aq.1` · **Size:** medium
+**Created:** 2026-07-29 09:07:25 EDT · **Closed:** 2026-07-29 09:16:53 EDT
 **Plan:** [202607/agent\_name\_key\_markers.md](https://github.com/sase-org/sase--plans/blob/main/202607/agent_name_key_markers.md)
 
 ## Description
@@ -19,7 +19,7 @@ grammar: teach `sase_core::agent_name_template` the `{@<id>}` / `{@<id>!}` marke
 
 ## Dependencies
 
-- **Blocks:** [sase-aq.2](sase-aq.2.md) ✓
+- **Blocks:** [sase-aq.2](sase-aq.2.md) ✓ · ⧖ 2026-07-29
 
 ## Agents
 
@@ -29,6 +29,6 @@ grammar: teach `sase_core::agent_name_template` the `{@<id>}` / `{@<id>!}` marke
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`sase-core@8facc89`](https://github.com/sase-org/sase-core/commit/8facc89d62a65a932adaa9020749f2042f1b06b4) | feat: add keyed agent name template markers | [sase-aq.1](sase-aq.1.md) | 2026-07-29 13:18:36 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@8facc89`](https://github.com/sase-org/sase-core/commit/8facc89d62a65a932adaa9020749f2042f1b06b4) | feat: add keyed agent name template markers | [sase-aq.1](sase-aq.1.md) | 2026-07-29 09:18:36 EDT |

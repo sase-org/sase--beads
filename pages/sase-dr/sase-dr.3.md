@@ -4,7 +4,7 @@
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.rl](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.rl/README.md) · **Assignee:** `sase-dr.3` · **Size:** medium
-**Created:** 2026-08-01 17:10:59 UTC · **Closed:** 2026-08-01 18:30:36 UTC
+**Created:** 2026-08-01 13:10:59 EDT · **Closed:** 2026-08-01 14:30:36 EDT
 **Plan:** [202608/task\_bead\_plus\_one.md](https://github.com/sase-org/sase--plans/blob/main/202608/task_bead_plus_one.md)
 
 ## Description
@@ -25,8 +25,8 @@ surface-polish: render +1 counts and evidence beautifully in CLI, TUI, triage, m
 
 ## Dependencies
 
-- **Depends on:** [sase-dr.1](sase-dr.1.md) ✓
-- **Blocks:** [sase-dr.5](sase-dr.5.md) ✓
+- **Depends on:** [sase-dr.1](sase-dr.1.md) ✓ · ⧖ 2026-08-01
+- **Blocks:** [sase-dr.5](sase-dr.5.md) ✓ · ⧖ 2026-08-01
 
 ## Agents
 
@@ -36,7 +36,7 @@ surface-polish: render +1 counts and evidence beautifully in CLI, TUI, triage, m
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`d63a86b`](https://github.com/sase-org/sase/commit/d63a86bfddc4558ddd91c69850f3d35b8ab86d6d) | feat(beads): present task corroboration across user surfaces | [sase-dr.3](sase-dr.3.md) | 2026-08-01 18:34:11 |
-| sase | [`0f1f286`](https://github.com/sase-org/sase/commit/0f1f28699598bb86bed8de5ec2c42f2463c6ee21) | test(ace): refresh task triage presentation golden | [sase-dr.3](sase-dr.3.md) | 2026-08-01 18:37:09 |
+| sase | [`d63a86b`](https://github.com/sase-org/sase/commit/d63a86bfddc4558ddd91c69850f3d35b8ab86d6d) | feat(beads): present task corroboration across user surfaces | [sase-dr.3](sase-dr.3.md) | 2026-08-01 14:34:11 EDT |
+| sase | [`0f1f286`](https://github.com/sase-org/sase/commit/0f1f28699598bb86bed8de5ec2c42f2463c6ee21) | test(ace): refresh task triage presentation golden | [sase-dr.3](sase-dr.3.md) | 2026-08-01 14:37:09 EDT |

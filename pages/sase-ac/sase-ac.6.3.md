@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-ac.6](sase-ac.6.md) / sase-ac.6.3
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ac.6.3` · **Size:** medium
-**Created:** 2026-07-28 13:14:30 UTC · **Closed:** 2026-07-28 13:36:04 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ac.6.3` · **Size:** medium
+**Created:** 2026-07-28 09:14:30 EDT · **Closed:** 2026-07-28 09:36:04 EDT
 **Plan:** [202607/xprompt\_identity\_landing.md](https://github.com/sase-org/sase--plans/blob/main/202607/xprompt_identity_landing.md)
 
 ## Description
@@ -17,7 +17,7 @@ workflow_identity: give `get_all_workflows()` the same canonical-identity and re
 
 ## Dependencies
 
-- **Blocks:** [sase-ac.6.5](sase-ac.6.5.md) ✓
+- **Blocks:** [sase-ac.6.5](sase-ac.6.5.md) ✓ · ⧖ 2026-07-28
 
 ## Agents
 
@@ -27,6 +27,6 @@ workflow_identity: give `get_all_workflows()` the same canonical-identity and re
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`699456a`](https://github.com/sase-org/sase/commit/699456a521e25e0aaa38f4e289db38e71a6488a6) | fix(xprompt): canonicalize workflow project identity (sase-ac.6.3) | [sase-ac.6.3](sase-ac.6.3.md) | 2026-07-28 13:37:41 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`699456a`](https://github.com/sase-org/sase/commit/699456a521e25e0aaa38f4e289db38e71a6488a6) | fix(xprompt): canonicalize workflow project identity (sase-ac.6.3) | [sase-ac.6.3](sase-ac.6.3.md) | 2026-07-28 09:37:41 EDT |

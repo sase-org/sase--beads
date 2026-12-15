@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-lb.1](sase-lb.1.md) / sase-lb.1.7
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.015](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.015.md) · **Assignee:** `sase-lb.1.7` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.015](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.015.md) · **Assignee:** `sase-lb.1.7` · **Size:** small
 **Created:** 2026-08-14 11:11:42 EDT · **Closed:** 2026-08-14 12:47:42 EDT
 **Plan:** [202608/workspace\_claim\_invariant.md](https://github.com/sase-org/sase--plans/blob/main/202608/workspace_claim_invariant.md)
 

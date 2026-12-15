@@ -3,9 +3,23 @@
 [Bead Pages](../README.md) / sase-19f
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.1o](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.1o.md) · **Assignee:** `sase-19f.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.1o` · **Assignee:** `sase-19f.land`
 **Created:** 2026-09-25 12:24:33 EDT · **Closed:** 2026-09-26 09:43:25 EDT
 **Plan:** [202609/queue\_capacity\_multiplier.md](https://github.com/sase-org/sase--plans/blob/main/202609/queue_capacity_multiplier.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/queue_capacity_multiplier.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 7 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/queue_capacity_multiplier.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -32,8 +46,8 @@ The `%queue` / `%q` capacity argument accepts a multiplier `<M>x` (at most two d
 | [sase-19f.1](sase-19f.1.md) | Rust multiplier syntax, formatting, launch wires, and editor metadata | ✓ closed | medium | 2026-09-25 | 1 | 1 |
 | [sase-19f.2](sase-19f.2.md) | Rust admission resolution, scan records, and fleet contract | ✓ closed | medium | 2026-09-25 | 1 | 1 |
 | [sase-19f.3](sase-19f.3.md) | sase launch, persistence, admission, and continuation plumbing | ✓ closed | medium | 2026-09-25 | 1 | 1 |
-| [sase-19f.4](sase-19f.4.md) | TUI and CLI display plus capacity editing surfaces | ✓ closed | medium | 2026-09-25 | 1 | 0 |
-| [sase-19f.5](sase-19f.5.md) | Research swarm authors a 1.5x capacity multiplier | ✓ closed | small | 2026-09-25 | 1 | 0 |
+| [sase-19f.4](sase-19f.4.md) | TUI and CLI display plus capacity editing surfaces | ✓ closed | medium | 2026-09-25 | 0 | 0 |
+| [sase-19f.5](sase-19f.5.md) | Research swarm authors a 1.5x capacity multiplier | ✓ closed | small | 2026-09-25 | 0 | 0 |
 
 ## Lineage
 
@@ -77,15 +91,11 @@ flowchart TD
 | [bbugyi200.apollo.sase-19f.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-19f.1/README.md) | [sase-19f.1](sase-19f.1.md) | 1 |
 | [bbugyi200.apollo.sase-19f.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-19f.2/README.md) | [sase-19f.2](sase-19f.2.md) | 1 |
 | [bbugyi200.apollo.sase-19f.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-19f.3.md) | [sase-19f.3](sase-19f.3.md) | 1 |
-| [bbugyi200.apollo.sase-19f.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-19f.4.md) | [sase-19f.4](sase-19f.4.md) | 0 |
-| [bbugyi200.apollo.sase-19f.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-19f.5.md) | [sase-19f.5](sase-19f.5.md) | 0 |
 | [bbugyi200.apollo.sase-19f.6.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-19f.6.1.md) | [sase-19f.6.1](sase-19f.6.1.md) | 1 |
 | [bbugyi200.apollo.sase-19f.6.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-19f.6.2/README.md) | [sase-19f.6.2](sase-19f.6.2.md) | 1 |
 | [bbugyi200.apollo.sase-19f.6.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-19f.6.3.md) | [sase-19f.6.3](sase-19f.6.3.md) | 1 |
 | [bbugyi200.apollo.sase-19f.6.4.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-19f.6.4.1.md) | [sase-19f.6.4.1](sase-19f.6.4.1.md) | 1 |
 | [bbugyi200.apollo.sase-19f.6.4.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-19f.6.4.land/README.md) | [sase-19f.6.4](sase-19f.6.4.md) | 1 |
-| [bbugyi200.apollo.sase-19f.6.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-19f.6.land.md) | [sase-19f.6](sase-19f.6.md) | 0 |
-| [bbugyi200.apollo.sase-19f.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-19f.land.md) | [sase-19f](README.md) | 0 |
 
 ## Commits
 
@@ -106,10 +116,20 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-17m.land][1] | Check whether active epic owns clean-HEAD test failures found while landing sase-17m | 1 |
-| read-by | [agent:sase-19i.4--5][2] | Need the epic scope | 1 |
+| read-by | [agent:research.d.cld][1] | Audit memory beads: check whether the queue multiplier epic is still in flight before recommending an xprompts.md %queue edit | 1 |
+| read-by | [agent:research.d.final][2] | Check epic status for memory bead dependencies in consolidated audit | 4 |
+| read-by | [agent:research.q.grk][3] | Queue multiplier landed as capacity substrate for E7 | 1 |
+| read-by | [agent:sase-17m.land][4] | Check whether active epic owns clean-HEAD test failures found while landing sase-17m | 1 |
+| read-by | [agent:sase-19f.6.3--1][5] | triage symvision owner status | 2 |
+| read-by | [agent:sase-19f.6.4.land][6] | Need ancestor scope, descendants, notes, and linked plan for readiness after child closes | 3 |
+| read-by | [agent:sase-19i.4--5][7] | Need the epic scope | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-17m.land/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-19i.4.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.d.cld/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.d.final/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.q.grk/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-17m.land/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-19f.6.3.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-19f.6.4.land/README.md
+[7]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-19i.4.md
 
 <!-- sase:referenced-by:end -->

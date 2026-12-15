@@ -43,7 +43,9 @@ presenter: build the pure Rich Text presenter for question rounds and replace th
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1o5.3][1] | Need phase scope, epic notes, and prior work | 3 |
+| read-by | [agent:sase-1o5.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1o5.3/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1o5.land/README.md
 
 <!-- sase:referenced-by:end -->

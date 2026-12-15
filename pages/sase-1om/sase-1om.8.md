@@ -41,8 +41,10 @@ occupancy-marks: attach accounting entries to Agent rows, draw a charged-now mar
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1om.8--2][1] | check remaining work and notes before close | 4 |
+| read-by | [agent:17s][1] | Research: determine whether beads stranded by the Nov 1 reboot were ever recovered | 1 |
+| read-by | [agent:sase-1om.8--2][2] | check remaining work and notes before close | 4 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1om.8.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.17s/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1om.8.md
 
 <!-- sase:referenced-by:end -->

@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-9r](README.md) / sase-9r.4
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-9r.4` · **Size:** small
-**Created:** 2026-07-26 10:48:43 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-9r.4` · **Size:** small
+**Created:** 2026-07-26 06:48:43 EDT
 **Plan:** [202607/sdd\_clone\_integration\_race.md](https://github.com/sase-org/sase--plans/blob/main/202607/sdd_clone_integration_race.md)
 
 ## Description
@@ -13,7 +13,7 @@
 
 ## Notes
 
-Implemented SDD git rerere hardening for machine-managed stores:
+[2026-07-26T11:23:58Z · bryanbugyi34@gmail.com] Implemented SDD git rerere hardening for machine-managed stores:
 - run_sdd_git now invokes git with -c rerere.enabled=false and -c rerere.autoupdate=false.
 - bead conflict resolver direct git calls use the same SDD git argv builder, including git add during semantic conflict repair.
 - Added regressions proving ambient rerere config is overridden and machine-managed integration does not leave rr-cache files behind.
@@ -31,10 +31,10 @@ Verification:
 
 ## Dependencies
 
-- **Blocks:** [sase-9r.8](sase-9r.8.md) ✓
+- **Blocks:** [sase-9r.8](sase-9r.8.md) ✓ · ⧖ 2026-07-26
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`b8ec882`](https://github.com/sase-org/sase/commit/b8ec882ce10a20b445845667fd923792b7e19f94) | fix(sdd): ignore rerere for managed git commands (sase-9r.4) | [sase-9r.4](sase-9r.4.md) | 2026-07-26 11:30:53 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`b8ec882`](https://github.com/sase-org/sase/commit/b8ec882ce10a20b445845667fd923792b7e19f94) | fix(sdd): ignore rerere for managed git commands (sase-9r.4) | [sase-9r.4](sase-9r.4.md) | 2026-07-26 07:30:53 EDT |

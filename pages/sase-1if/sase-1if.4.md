@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1if](README.md) / sase-1if.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.0n.linker.w0](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.research.0n.linker.w0.md) · **Assignee:** `sase-1if.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.0n.linker.w0` · **Assignee:** `sase-1if.4` · **Size:** medium
 **Created:** 2026-10-08 15:26:24 EDT · **Closed:** 2026-10-08 21:47:41 EDT
 **Plan:** [202610/plugin\_commands.md](https://github.com/sase-org/sase--plans/blob/main/202610/plugin_commands.md)
 
@@ -40,8 +40,12 @@ completion: merge separately walked plugin parsers into a runtime completion spe
 | --- | --- | --- | ---: |
 | read-by | [agent:5y--2][1] | finish verification after timed-out check monitors | 1 |
 | read-by | [agent:sase-1if.4--1][2] | Need phase scope for check report | 1 |
+| read-by | [agent:sase-1if.land][3] | Need the child scope and notes | 1 |
+| read-by | [agent:sase-1jw.2][4] | Need existing task context for completion and git identity check failures | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.5y.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1if.4.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.5y.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1if.4.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1if.land/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1jw.2/README.md
 
 <!-- sase:referenced-by:end -->

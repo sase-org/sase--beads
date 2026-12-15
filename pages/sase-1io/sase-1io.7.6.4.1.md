@@ -19,7 +19,7 @@ mount-race: stop the unchanged update-completion path from starting a catalog lo
 
 ## Dependencies
 
-- **Blocks:** [sase-1io.7.6.4.2](sase-1io.7.6.4.2.md) ◐ · ⧖ 2026-10-10
+- **Blocks:** [sase-1io.7.6.4.2](sase-1io.7.6.4.2.md) ✓ · ⧖ 2026-10-10
 
 ## Agents
 
@@ -32,3 +32,15 @@ mount-race: stop the unchanged update-completion path from starting a catalog lo
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`6846614`](https://github.com/sase-org/sase/commit/68466146bff9b1ff16b7145df344a90224b397d5) | fix(plugins-browser): skip unchanged-completion catalog reload once the pane is popped | [sase-1io.7.6.4.1](sase-1io.7.6.4.1.md) | 2026-10-10 09:58:52 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1io.7.6.4.1][1] | Need the phase scope and design file | 4 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1io.7.6.4.1/README.md
+
+<!-- sase:referenced-by:end -->

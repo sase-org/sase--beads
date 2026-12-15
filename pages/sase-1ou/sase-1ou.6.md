@@ -19,7 +19,7 @@
 | related | file:explicit:c6f1c46fbe473d24b4235abb | attached via sase artifact create --bead |
 | related | file:explicit:fc9bf5b7e1fe28b8aee89a16 | attached via sase artifact create --bead |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202610/files_spread_ci_landing.md
 
@@ -70,7 +70,9 @@ Files spread ctrl+j and cycle_card navigation always converges on the live page 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1ou.6.1][1] | Need parent epic DECISIONS, remaining work, and design context | 2 |
+| read-by | [agent:sase-1ou.6.land--3][2] | Final descendant, resolution, and new-note readiness audit before parent close | 4 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ou.6.1/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ou.6.land.md
 
 <!-- sase:referenced-by:end -->

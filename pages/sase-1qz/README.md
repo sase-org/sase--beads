@@ -17,7 +17,7 @@
 | related | [bead:sase-1rj][2] | Agent Hijack epic whose land triage filed this follow-up; its plan plan:202611/agent_hijack.md defines the hijack and recovery contract |
 | related | [bead:sase-1rk][3] | Agent Hijack epic whose land triage filed this follow-up; its plan plan:202611/agent_hijack.md defines the hijack and recovery contract |
 
-_Plus 13 automatic references — see [Referenced By](#referenced-by)._
+_Plus 16 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202611/agent_hijack.md
 [2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1rj/README.md
@@ -45,7 +45,7 @@ A user can hijack a stalled sase agent (,k, the kill dialog's h, or `sase agent 
 |---|---|---|---|---|---:|---:|
 | [sase-1qz.1](sase-1qz.1.md) | sase-core: hijack statuses, ledger wire, and eligibility | ✓ closed | medium | 2026-11-02 | 1 | 2 |
 | [sase-1qz.10](sase-1qz.10.md) | Instruct and Edit through the prompt bar | ✓ closed | medium | 2026-11-02 | 1 | 1 |
-| [sase-1qz.11](sase-1qz.11.md) | Remove the flag, document, and prove it end to end | ✓ closed | medium | 2026-11-02 | 1 | 0 |
+| [sase-1qz.11](sase-1qz.11.md) | Remove the flag, document, and prove it end to end | ✓ closed | medium | 2026-11-02 | 0 | 0 |
 | [sase-1qz.2](sase-1qz.2.md) | sase-core: escalation policy, continuation prompt, and config | ✓ closed | medium | 2026-11-02 | 1 | 2 |
 | [sase-1qz.3](sase-1qz.3.md) | Runner settlement that keeps custody | ✓ closed | medium | 2026-11-02 | 1 | 1 |
 | [sase-1qz.4](sase-1qz.4.md) | The stop protocol and \`sase agent hijack\` | ✓ closed | medium | 2026-11-02 | 1 | 1 |
@@ -153,7 +153,6 @@ flowchart TD
 | [bbugyi200.apollo.sase-1qz.6.1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1qz.6.1.3.md) | [sase-1qz.6.1.3](sase-1qz.6.1.3.md) | 1 |
 | [bbugyi200.apollo.sase-1qz.8](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1qz.8.md) | [sase-1qz.8](sase-1qz.8.md) | 1 |
 | [bbugyi200.athena.sase-1qz.10](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1qz.10/README.md) | [sase-1qz.10](sase-1qz.10.md) | 1 |
-| [bbugyi200.athena.sase-1qz.11](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1qz.11.md) | [sase-1qz.11](sase-1qz.11.md) | 0 |
 | [bbugyi200.athena.sase-1qz.6.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1qz.6.1.2/README.md) | [sase-1qz.6.1.2](sase-1qz.6.1.2.md) | 0 |
 | [bbugyi200.athena.sase-1qz.6.1.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1qz.6.1.4.md) | [sase-1qz.6.1.4](sase-1qz.6.1.4.md) | 1 |
 | [bbugyi200.athena.sase-1qz.6.1.4.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1qz.6.1.4.1.1/README.md) | [sase-1qz.6.1.4.1.1](sase-1qz.6.1.4.1.1.md) | 1 |
@@ -221,13 +220,16 @@ flowchart TD
 | read-by | [agent:research.3a.final][4] | Check active epic phase scopes for conflict screening of task bead recommendations | 1 |
 | read-by | [agent:research.3a.gem][5] | Inspect scope and conflicts for research recommendation | 2 |
 | read-by | [agent:research.3a.grk][6] | Need live epic scopes and high-impact candidate task details to rank work without colliding with in-flight epics | 1 |
-| read-by | [agent:sase-1qz.10][7] | Need epic scope for phase context | 1 |
-| read-by | [agent:sase-1qz.2--3][8] | Need epic DECISIONS and plan | 1 |
-| read-by | [agent:sase-1qz.6.1.4.1.3][9] | Need final decisions governing this recovery epic | 1 |
-| read-by | [agent:sase-1qz.7][10] | Need epic plan for phase 1qz.7 | 2 |
-| read-by | [agent:sase-1rd.land][11] | Need ownership of marker-audit proposal and recovery integration scope | 1 |
-| read-by | [agent:toobig-9d.test_agent_hijack_recover.0][12] | Check whether the active hijack recovery epic caused the unrelated macro terminology failure | 1 |
-| read-by | [agent:toobig-9m.agent_artifact_run_trash.0][13] | Need epic scope to judge whether the hijack e2e test-waits failure belongs on the live Agent Hijack epic | 1 |
+| read-by | [agent:research.4a.grk][7] | Need hijack/publication/TUI epic status and remaining small-CI candidate details | 1 |
+| read-by | [agent:research.4u.cld][8] | Understand original Agent Hijack epic scope and out-of-scope items for hijack reliability research | 1 |
+| read-by | [agent:sase-1qz.10][9] | Need epic scope for phase context | 1 |
+| read-by | [agent:sase-1qz.2--3][10] | Need epic DECISIONS and plan | 1 |
+| read-by | [agent:sase-1qz.6.1.4.1.3][11] | Need final decisions governing this recovery epic | 1 |
+| read-by | [agent:sase-1qz.7][12] | Need epic plan for phase 1qz.7 | 2 |
+| read-by | [agent:sase-1qz.land][13] | Confirm triage note rendered from file | 4 |
+| read-by | [agent:sase-1rd.land][14] | Need ownership of marker-audit proposal and recovery integration scope | 1 |
+| read-by | [agent:toobig-9d.test_agent_hijack_recover.0][15] | Check whether the active hijack recovery epic caused the unrelated macro terminology failure | 1 |
+| read-by | [agent:toobig-9m.agent_artifact_run_trash.0][16] | Need epic scope to judge whether the hijack e2e test-waits failure belongs on the live Agent Hijack epic | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.18n/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.3a.cdx/README.md
@@ -235,12 +237,15 @@ flowchart TD
 [4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.3a.final/README.md
 [5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.3a.gem/README.md
 [6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.3a.grk/README.md
-[7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1qz.10/README.md
-[8]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1qz.2.md
-[9]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1qz.6.1.4.1.3/README.md
-[10]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1qz.7/README.md
-[11]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1rd.land.md
-[12]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.toobig-9d.test_agent_hijack_recover.0/README.md
-[13]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.toobig-9m.agent_artifact_run_trash.0/README.md
+[7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.4a.grk/README.md
+[8]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.4u.cld/README.md
+[9]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1qz.10/README.md
+[10]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1qz.2.md
+[11]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1qz.6.1.4.1.3/README.md
+[12]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1qz.7/README.md
+[13]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1qz.land/README.md
+[14]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1rd.land.md
+[15]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.toobig-9d.test_agent_hijack_recover.0/README.md
+[16]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.toobig-9m.agent_artifact_run_trash.0/README.md
 
 <!-- sase:referenced-by:end -->

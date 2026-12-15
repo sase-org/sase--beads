@@ -4,7 +4,7 @@
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.ry](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.ry/README.md) · **Assignee:** `sase-e8.6` · **Size:** small
-**Created:** 2026-08-02 14:05:43 UTC · **Closed:** 2026-08-02 16:42:38 UTC
+**Created:** 2026-08-02 10:05:43 EDT · **Closed:** 2026-08-02 12:42:38 EDT
 **Plan:** [202608/commit\_ref\_completion.md](https://github.com/sase-org/sase--plans/blob/main/202608/commit_ref_completion.md)
 
 ## Description
@@ -19,8 +19,8 @@ docs_verify: correct the editor and getting-started documentation that still say
 
 ## Dependencies
 
-- **Depends on:** [sase-e8.4](sase-e8.4.md) ✓
-- **Depends on:** [sase-e8.5](sase-e8.5.md) ✓
+- **Depends on:** [sase-e8.4](sase-e8.4.md) ✓ · ⧖ 2026-08-02
+- **Depends on:** [sase-e8.5](sase-e8.5.md) ✓ · ⧖ 2026-08-02
 
 ## Agents
 
@@ -30,6 +30,6 @@ docs_verify: correct the editor and getting-started documentation that still say
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`dfab05f`](https://github.com/sase-org/sase/commit/dfab05f8c81d13b851aa8669ba06a80b2f3cf302) | docs: document commit reference completion | [sase-e8.6](sase-e8.6.md) | 2026-08-02 16:44:49 |
+| sase | [`dfab05f`](https://github.com/sase-org/sase/commit/dfab05f8c81d13b851aa8669ba06a80b2f3cf302) | docs: document commit reference completion | [sase-e8.6](sase-e8.6.md) | 2026-08-02 12:44:49 EDT |

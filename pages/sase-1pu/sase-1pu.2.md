@@ -37,8 +37,10 @@ waiter-wake-recovery: reproduce the wake-time NameCollisionError after a long wa
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1pu.2--1][1] | Verify the assigned phase closure before final declaration | 2 |
+| read-by | [agent:research.30.cld][1] | research: phase timing in backlog epic chain | 1 |
+| read-by | [agent:sase-1pu.2--1][2] | Verify the assigned phase closure before final declaration | 2 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1pu.2.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.30.cld/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1pu.2.md
 
 <!-- sase:referenced-by:end -->

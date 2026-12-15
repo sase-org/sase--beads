@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1ml](README.md) / sase-1ml.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.21.linker.w0](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.research.21.linker.w0.md) · **Assignee:** `sase-1ml.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.21.linker.w0` · **Assignee:** `sase-1ml.2` · **Size:** medium
 **Created:** 2026-10-18 11:53:27 EDT · **Closed:** 2026-10-18 15:24:32 EDT
 **Plan:** [202610/research\_swarm\_mermaid\_diagrams.md](https://github.com/sase-org/sase--plans/blob/main/202610/research_swarm_mermaid_diagrams.md)
 
@@ -23,18 +23,6 @@ swarm-diagram-handoff: add the nullable `diagrams` swarm input, run `#research/d
 
 - **Depends on:** [sase-1ml.1](sase-1ml.1.md) ✓ · ⧖ 2026-10-18
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.sase-1ml.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1ml.2/README.md) | [sase-1ml.2](sase-1ml.2.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| sase-research-artifacts | [`sase-research-artifacts@da1c380`](https://github.com/sase-org/sase-research-artifacts/commit/da1c3809ca8880ae6d54c08f6bcb05a141db5f22) | feat(research-swarm): add diagrams flag and linker placement | [sase-1ml.2](sase-1ml.2.md) | 2026-10-18 15:27:00 EDT |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -42,7 +30,9 @@ swarm-diagram-handoff: add the nullable `diagrams` swarm input, run `#research/d
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1ml.2][1] | Need full phase description, notes, and remaining work | 5 |
+| read-by | [agent:sase-1ml.land][2] | Need the child scope and notes | 2 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1ml.2/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ml.2/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ml.land/README.md
 
 <!-- sase:referenced-by:end -->

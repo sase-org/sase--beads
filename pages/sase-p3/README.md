@@ -2,10 +2,22 @@
 
 [Bead Pages](../README.md) / sase-p3
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.05c](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.05c.md) · **Assignee:** `sase-p3.land`
-**Created:** 2026-08-17 18:50:03 EDT
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.05c](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.05c.md) · **Assignee:** `sase-p3.land`
+**Created:** 2026-08-17 18:50:03 EDT · **Closed:** 2026-08-18 19:53:59 EDT
 **Plan:** [202608/task\_bead\_types.md](https://github.com/sase-org/sase--plans/blob/main/202608/task_bead_types.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/task_bead_types.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/task_bead_types.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -60,7 +72,7 @@ WHY IT SURVIVED VERIFICATION: the visual suite is excluded from 'just test', 'ju
 
 REPRODUCTION: SASE_PYTEST_WORKERS=1 just test-visual tests/ace/tui/visual/t
 
-… and 12527 more characters
+… and 19941 more characters
 
 ## Phases
 
@@ -85,14 +97,14 @@ REPRODUCTION: SASE_PYTEST_WORKERS=1 just test-visual tests/ace/tui/visual/t
 
 ```mermaid
 flowchart TD
-    n0["sase-p3: Plugin-extensible task bead types [in_progress]"]
+    n0["sase-p3: Plugin-extensible task bead types [closed]"]
     n1["sase-p3.1: Task type on the bead wire and store [closed]"]
     n2["sase-p3.10: Committed catalog snapshot and the generated task-type memory note [closed]"]
     n3["sase-p3.11: Missing-plugin gate offering to install [closed]"]
     n4["sase-p3.12: The `github` task type and mirror wiring [closed]"]
     n5["sase-p3.13: Make `task_type` required end to end [closed]"]
     n6["sase-p3.14: Documentation, glossary, and end-to-end verification [closed]"]
-    n7["sase-p3.15: Repair the required-plugin install path [in_progress]"]
+    n7["sase-p3.15: Repair the required-plugin install path [closed]"]
     n8["sase-p3.15.1: Make `_setup-required-plugins` install what the project declares, verified [closed]"]
     n9["sase-p3.15.2: Stop required-plugin config from leaking into test runs [closed]"]
     n10["sase-p3.15.3: Publish sase-research-artifacts and retire the git fallback [closed]"]
@@ -158,16 +170,14 @@ flowchart TD
 | [bbugyi200.athena.sase-p3.15.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-p3.15.1/README.md) | [sase-p3.15.1](sase-p3.15.1.md) | 1 |
 | [bbugyi200.athena.sase-p3.15.2](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-p3.15.2.md) | [sase-p3.15.2](sase-p3.15.2.md) | 1 |
 | [bbugyi200.athena.sase-p3.15.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-p3.15.3/README.md) | [sase-p3.15.3](sase-p3.15.3.md) | 1 |
-| [bbugyi200.athena.sase-p3.15.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-p3.15.land/README.md) | [sase-p3.15](sase-p3.15.md) | 0 |
 | [bbugyi200.athena.sase-p3.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-p3.2/README.md) | [sase-p3.2](sase-p3.2.md) | 1 |
-| [bbugyi200.athena.sase-p3.3](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-p3.3.md) | [sase-p3.3](sase-p3.3.md) | 1 |
+| [bbugyi200.athena.sase-p3.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-p3.3.md) | [sase-p3.3](sase-p3.3.md) | 1 |
 | [bbugyi200.athena.sase-p3.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-p3.4/README.md) | [sase-p3.4](sase-p3.4.md) | 1 |
 | [bbugyi200.athena.sase-p3.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-p3.5/README.md) | [sase-p3.5](sase-p3.5.md) | 1 |
 | [bbugyi200.athena.sase-p3.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-p3.6/README.md) | [sase-p3.6](sase-p3.6.md) | 1 |
 | [bbugyi200.athena.sase-p3.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-p3.7/README.md) | [sase-p3.7](sase-p3.7.md) | 1 |
 | [bbugyi200.athena.sase-p3.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-p3.8/README.md) | [sase-p3.8](sase-p3.8.md) | 1 |
 | [bbugyi200.athena.sase-p3.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-p3.9/README.md) | [sase-p3.9](sase-p3.9.md) | 1 |
-| [bbugyi200.athena.sase-p3.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-p3.land.md) | [sase-p3](README.md) | 0 |
 
 ## Commits
 

@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-ba](README.md) / sase-ba.1
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ba.1` · **Size:** medium
-**Created:** 2026-07-30 14:39:48 UTC · **Closed:** 2026-07-30 15:06:47 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ba.1` · **Size:** medium
+**Created:** 2026-07-30 10:39:48 EDT · **Closed:** 2026-07-30 11:06:47 EDT
 **Plan:** [202607/artifact\_store\_lifecycle.md](https://github.com/sase-org/sase--plans/blob/main/202607/artifact_store_lifecycle.md)
 
 ## Description
@@ -17,7 +17,7 @@ core-lifecycle: add a pure store-economics aggregator, a pure retention planner,
 
 ## Dependencies
 
-- **Blocks:** [sase-ba.2](sase-ba.2.md) ✓
+- **Blocks:** [sase-ba.2](sase-ba.2.md) ✓ · ⧖ 2026-07-30
 
 ## Agents
 
@@ -27,6 +27,6 @@ core-lifecycle: add a pure store-economics aggregator, a pure retention planner,
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase-core | [`sase-core@95f8440`](https://github.com/sase-org/sase-core/commit/95f8440f4212c272be32a967c98b34784d05e56b) | feat: add artifact store lifecycle primitives | [sase-ba.1](sase-ba.1.md) | 2026-07-30 15:09:03 |
+| sase-core | [`sase-core@95f8440`](https://github.com/sase-org/sase-core/commit/95f8440f4212c272be32a967c98b34784d05e56b) | feat: add artifact store lifecycle primitives | [sase-ba.1](sase-ba.1.md) | 2026-07-30 11:09:03 EDT |

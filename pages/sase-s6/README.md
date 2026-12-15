@@ -3,9 +3,25 @@
 [Bead Pages](../README.md) / sase-s6
 
 **Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0b8](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0b8.md) · **Assignee:** `sase-s6.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0b8](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0b8.md) · **Assignee:** `sase-s6.land`
 **Created:** 2026-08-22 14:14:56 EDT
 **Plan:** [202608/typed\_launch\_units.md](https://github.com/sase-org/sase--plans/blob/main/202608/typed_launch_units.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/typed_launch_units.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:sase-wk][2] | sase-s6 phase 3 built the durable launch admission coordinator whose detached lifetime creates the un-abortable gated-unit window this task closes |
+
+_Plus 9 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/typed_launch_units.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-wk/README.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -31,6 +47,10 @@ SASE accepts typed Agent and stand-alone Proc launch units with durable %if admi
 
 [2026-08-23T13:00:48Z · 0bn] DISCOVERED ISSUE (tests, independent corroboration of 0bf--1): family_monitor_phase_order just test-scoped at HEAD 1dd58f06c escalated to the full suite and failed only tests/test_launch_admission_mixed_matrix.py::test_plan_digest_mismatch_is_rejected (DID NOT RAISE LaunchRequestError). 36220 passed, 13 skipped. Same leftover split: digest-mismatch validation lives in unused launch_admission.py:_typed_plan_from_request and is not called from launch_admission_engine.py:typed_plan_from_request. Not caused by the family-shell projection diff.
 
+[2026-08-23T14:10:30Z · 0bm--1] REPAIR: check-full failed at just selection-health --fail-on-new-flake on five nodes. Root cause for tests/test_launch_admission_mixed_matrix.py::test_plan_digest_mismatch_is_rejected is the leftover split already noted by 0bf--1: typed_plan_from_request in launch_admission_engine.py dropped plan_digest mismatch rejection, so the test DID NOT RAISE. Direct typed-launch work restored that check on the live path and deleted unused launch_admission.py:_typed_plan_from_request. The four test_xprompt_directive_completion_parity.py nodes shared the same <=5-failure full-run records (sase_19/20/26 at afe374f93); they pass after just install on this tree (sase_core 0.31.6, 121 focused tests green). Retired all five with # fixed-at: 2026-08-23T14:
+
+… and 9473 more characters
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -42,7 +62,7 @@ SASE accepts typed Agent and stand-alone Proc launch units with durable %if admi
 | [sase-s6.5](sase-s6.5.md) | Native stand-alone proc runtime | ✓ closed | medium | 2026-08-22 | 1 | 2 |
 | [sase-s6.6](sase-s6.6.md) | Prompt-widget and LSP authoring experience | ✓ closed | medium | 2026-08-22 | 1 | 2 |
 | [sase-s6.7](sase-s6.7.md) | Beautiful stand-alone proc shells in the Agents tab | ✓ closed | medium | 2026-08-22 | 1 | 1 |
-| [sase-s6.8](sase-s6.8.md) | Integrated rollout, documentation, and verification | ✓ closed | medium | 2026-08-22 | 1 | 2 |
+| [sase-s6.8](sase-s6.8.md) | Integrated rollout, documentation, and verification | ✓ closed | medium | 2026-08-22 | 0 | 2 |
 
 ## Lineage
 
@@ -89,7 +109,6 @@ flowchart TD
 | [bbugyi200.athena.sase-s6.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-s6.5/README.md) | [sase-s6.5](sase-s6.5.md) | 2 |
 | [bbugyi200.athena.sase-s6.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-s6.6/README.md) | [sase-s6.6](sase-s6.6.md) | 2 |
 | [bbugyi200.athena.sase-s6.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-s6.7/README.md) | [sase-s6.7](sase-s6.7.md) | 1 |
-| [bbugyi200.athena.sase-s6.8](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-s6.8.md) | [sase-s6.8](sase-s6.8.md) | 0 |
 | [bbugyi200.athena.sase-s6.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-s6.land/README.md) | [sase-s6](README.md) | 1 |
 
 ## Commits
@@ -112,3 +131,31 @@ flowchart TD
 | sase-core | [`sase-core@b39dfbf`](https://github.com/sase-org/sase-core/commit/b39dfbf976f596d257b413b064cac51dc9d08c2c) | fix: false invalid-if-form diagnostic (sase-s6.8) | [sase-s6.8](sase-s6.8.md) | 2026-08-23 07:07:41 EDT |
 | sase | [`afe374f`](https://github.com/sase-org/sase/commit/afe374f93d474b03e817841b296ea51848a04af7) | doc: Integrated rollout, documentation, and verification  (sase-s6.8) | [sase-s6.8](sase-s6.8.md) | 2026-08-23 07:09:34 EDT |
 | sase | [`0c648e0`](https://github.com/sase-org/sase/commit/0c648e0337e916cea611e7e2bff92c358d0137fc) | fix(ace): group stand-alone proc shells under their project | [sase-s6](README.md) | 2026-08-23 09:26:33 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.37.final][1] | Need the epic scope to judge whether in-plan agent waits resolving at launch belong to it | 1 |
+| read-by | [agent:research.9.cld][2] | Understand %proc typed launch units epic and flag retirement for %proc->%tool research | 1 |
+| read-by | [agent:research.9.final][3] | Confirm typed-launch-units epic status before sequencing %tool | 1 |
+| read-by | [agent:research.9.gem][4] | Understand typed launch units and %proc origin | 1 |
+| read-by | [agent:research.9.mus][5] | proc-to-tool rename research: current proc directive epic status | 1 |
+| read-by | [agent:research.d.cld][6] | Audit memory beads: check epic status | 2 |
+| read-by | [agent:research.d.final][7] | Check whether epics blocking memory beads sase-134/sase-ya/sase-sa/sase-16r have closed, for consolidated memory bead audit | 4 |
+| read-by | [agent:research.d.grk][8] | Need typed-launch-units epic status for Proc Shell glossary audit | 1 |
+| read-by | [agent:research.q.cld][9] | Check prerequisite/status for E6-E8 re-evaluation | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.37.final/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.9.cld/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.9.final/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.9.gem/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.9.mus/README.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.d.cld/README.md
+[7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.d.final/README.md
+[8]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.d.grk/README.md
+[9]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.q.cld/README.md
+
+<!-- sase:referenced-by:end -->

@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-aq](README.md) / sase-aq.3
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-aq.3` · **Size:** medium
-**Created:** 2026-07-29 13:07:34 UTC · **Closed:** 2026-07-29 14:03:10 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-aq.3` · **Size:** medium
+**Created:** 2026-07-29 09:07:34 EDT · **Closed:** 2026-07-29 10:03:10 EDT
 **Plan:** [202607/agent\_name\_key\_markers.md](https://github.com/sase-org/sase--plans/blob/main/202607/agent_name_key_markers.md)
 
 ## Description
@@ -19,8 +19,8 @@ resolve: add a keyed marker resolver that allocates one token per key under the 
 
 ## Dependencies
 
-- **Depends on:** [sase-aq.2](sase-aq.2.md) ✓
-- **Blocks:** [sase-aq.4](sase-aq.4.md) ✓
+- **Depends on:** [sase-aq.2](sase-aq.2.md) ✓ · ⧖ 2026-07-29
+- **Blocks:** [sase-aq.4](sase-aq.4.md) ✓ · ⧖ 2026-07-29
 
 ## Agents
 
@@ -30,6 +30,6 @@ resolve: add a keyed marker resolver that allocates one token per key under the 
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`6209176`](https://github.com/sase-org/sase/commit/6209176ae2b38de2c5a4fd5bdf18909d647b2619) | feat(agent): resolve keyed name markers at launch | [sase-aq.3](sase-aq.3.md) | 2026-07-29 14:04:43 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`6209176`](https://github.com/sase-org/sase/commit/6209176ae2b38de2c5a4fd5bdf18909d647b2619) | feat(agent): resolve keyed name markers at launch | [sase-aq.3](sase-aq.3.md) | 2026-07-29 10:04:43 EDT |

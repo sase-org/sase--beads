@@ -7,6 +7,20 @@
 **Created:** 2026-08-11 13:20:33 EDT · **Closed:** 2026-08-12 12:11:58 EDT
 **Plan:** [202608/artifact\_ref\_contract.md](https://github.com/sase-org/sase--plans/blob/main/202608/artifact_ref_contract.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/artifact_ref_contract.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:sase-k1][2] | This was discovered while closing the lazy document-sidecar gap in the artifact-reference contract, but the clone-source optimization affects all SDD sidecar materialization rather than only prompt refs. |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/artifact_ref_contract.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-k1/README.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Artifact references stop being xprompts and become a first-class, versioned ref contract: five builtin kinds (`@stitch`, `@patch`, `@bead`, `@agent`, `@file`) plus artifact-repo document kinds (`@plan`, `@research`, ...) configured inline or with `use: <provider>` from an installed plugin. Every ref expands deterministically, is recorded per occurrence against the agent that used it, publishes as a numbered Markdown reference link, writes a `Referenced By` table back into the cited artifact, and gets a generated "Artifacts" sub-tab in ACE.
@@ -100,14 +114,14 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-js.1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-js.1.md) | [sase-js.1](sase-js.1.md) | 2 |
+| [bbugyi200.athena.sase-js.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-js.1.md) | [sase-js.1](sase-js.1.md) | 2 |
 | [bbugyi200.athena.sase-js.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-js.2/README.md) | [sase-js.2](sase-js.2.md) | 2 |
-| [bbugyi200.athena.sase-js.3](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-js.3.md) | [sase-js.3](sase-js.3.md) | 1 |
-| [bbugyi200.athena.sase-js.4](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-js.4.md) | [sase-js.4](sase-js.4.md) | 1 |
-| [bbugyi200.athena.sase-js.5](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-js.5.md) | [sase-js.5](sase-js.5.md) | 2 |
-| [bbugyi200.athena.sase-js.6](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-js.6.md) | [sase-js.6](sase-js.6.md) | 2 |
-| [bbugyi200.athena.sase-js.7](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-js.7.md) | [sase-js.7](sase-js.7.md) | 1 |
-| [bbugyi200.athena.sase-js.8](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-js.8.md) | [sase-js.8](sase-js.8.md) | 0 |
+| [bbugyi200.athena.sase-js.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-js.3.md) | [sase-js.3](sase-js.3.md) | 1 |
+| [bbugyi200.athena.sase-js.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-js.4.md) | [sase-js.4](sase-js.4.md) | 1 |
+| [bbugyi200.athena.sase-js.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-js.5.md) | [sase-js.5](sase-js.5.md) | 2 |
+| [bbugyi200.athena.sase-js.6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-js.6.md) | [sase-js.6](sase-js.6.md) | 2 |
+| [bbugyi200.athena.sase-js.7](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-js.7.md) | [sase-js.7](sase-js.7.md) | 1 |
+| [bbugyi200.athena.sase-js.8](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-js.8.md) | [sase-js.8](sase-js.8.md) | 0 |
 | [bbugyi200.athena.sase-js.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-js.9/README.md) | [sase-js.9](sase-js.9.md) | 1 |
 | [bbugyi200.athena.sase-js.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-js.land.md) | [sase-js](README.md) | 3 |
 

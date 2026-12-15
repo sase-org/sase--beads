@@ -16,7 +16,7 @@
 | implemented-by | [plan:202611/interaction_latency.md][1] | derived from the plan's `bead_id:` frontmatter field |
 | related | [bead:sase-1tt][2] | Epic whose land agent found the share-back defects and is fixing them in a remediation tale; that tale changes the same _loading_graph share-back code |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202611/interaction_latency.md
 [2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1tt/README.md
@@ -89,8 +89,10 @@ Existing follow-up triage remains as recorded here: +1 on sase-1gf, sase-lx, and
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1t3.13.1.2][1] | Need parent epic decisions and parent phase context for the assigned child phase | 1 |
 | read-by | [agent:sase-1t3.13.1.3--1][2] | Need parent epic decisions governing this phase | 1 |
+| read-by | [agent:sase-1t3.land][3] | Confirm nested child epic landing triaged its proposed follow-ups | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1t3.13.1.2/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1t3.13.1.3.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1t3.land/README.md
 
 <!-- sase:referenced-by:end -->

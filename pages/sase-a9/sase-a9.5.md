@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-a9](README.md) / sase-a9.5
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-a9.5` · **Size:** small
-**Created:** 2026-07-27 20:35:57 UTC · **Closed:** 2026-07-28 10:12:53 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-a9.5` · **Size:** small
+**Created:** 2026-07-27 16:35:57 EDT · **Closed:** 2026-07-28 06:12:53 EDT
 **Plan:** [202607/agent\_page\_artifacts.md](https://github.com/sase-org/sase--plans/blob/main/202607/agent_page_artifacts.md)
 
 ## Description
@@ -17,9 +17,9 @@ polish: add the all-sections integration golden, reconcile section order and anc
 
 ## Dependencies
 
-- **Depends on:** [sase-a9.2](sase-a9.2.md) ✓
-- **Depends on:** [sase-a9.3](sase-a9.3.md) ✓
-- **Depends on:** [sase-a9.4](sase-a9.4.md) ✓
+- **Depends on:** [sase-a9.2](sase-a9.2.md) ✓ · ⧖ 2026-07-27
+- **Depends on:** [sase-a9.3](sase-a9.3.md) ✓ · ⧖ 2026-07-27
+- **Depends on:** [sase-a9.4](sase-a9.4.md) ✓ · ⧖ 2026-07-27
 
 ## Agents
 
@@ -29,6 +29,6 @@ polish: add the all-sections integration golden, reconcile section order and anc
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`9a7fb3f`](https://github.com/sase-org/sase/commit/9a7fb3fbe157c7c5e87bbdb35656ef0a5f18ebdd) | feat(agents-sync): stabilize sidecar page anatomy (sase-a9.5) | [sase-a9.5](sase-a9.5.md) | 2026-07-28 10:14:56 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`9a7fb3f`](https://github.com/sase-org/sase/commit/9a7fb3fbe157c7c5e87bbdb35656ef0a5f18ebdd) | feat(agents-sync): stabilize sidecar page anatomy (sase-a9.5) | [sase-a9.5](sase-a9.5.md) | 2026-07-28 06:14:56 EDT |

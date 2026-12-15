@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-a5](README.md) / sase-a5.5
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-a5.5` · **Size:** medium
-**Created:** 2026-07-27 18:22:05 UTC · **Closed:** 2026-07-27 21:06:21 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-a5.5` · **Size:** medium
+**Created:** 2026-07-27 14:22:05 EDT · **Closed:** 2026-07-27 17:06:21 EDT
 **Plan:** [202607/agents\_view\_hints\_perf.md](https://github.com/sase-org/sase--plans/blob/main/202607/agents_view_hints_perf.md)
 
 ## Description
@@ -17,9 +17,9 @@ dedupe: skip the full hint document rebuild on Agents-tab refreshes and header-e
 
 ## Dependencies
 
-- **Depends on:** [sase-a5.3](sase-a5.3.md) ✓
-- **Depends on:** [sase-a5.4](sase-a5.4.md) ✓
-- **Blocks:** [sase-a5.6](sase-a5.6.md) ✓
+- **Depends on:** [sase-a5.3](sase-a5.3.md) ✓ · ⧖ 2026-07-27
+- **Depends on:** [sase-a5.4](sase-a5.4.md) ✓ · ⧖ 2026-07-27
+- **Blocks:** [sase-a5.6](sase-a5.6.md) ✓ · ⧖ 2026-07-27
 
 ## Agents
 
@@ -29,6 +29,6 @@ dedupe: skip the full hint document rebuild on Agents-tab refreshes and header-e
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`41ba006`](https://github.com/sase-org/sase/commit/41ba006bd4c6f41a041abae4508d2ed90c5c8f24) | perf(tui): skip unchanged hint document renders (sase-a5.5) | [sase-a5.5](sase-a5.5.md) | 2026-07-27 21:07:34 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`41ba006`](https://github.com/sase-org/sase/commit/41ba006bd4c6f41a041abae4508d2ed90c5c8f24) | perf(tui): skip unchanged hint document renders (sase-a5.5) | [sase-a5.5](sase-a5.5.md) | 2026-07-27 17:07:34 EDT |

@@ -1,0 +1,54 @@
+# Bead: sase-138 — Selection-health flake: fleet agents run-start time for active duration
+
+[Bead Pages](../README.md) / sase-138
+
+**Status:** ✓ closed · **Resolution:** canceled · **Type:** ◆ task · **Task type:** ≈ flake · **+1 reports:** +1
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0nh--4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0nh.md) · **Size:** large
+**Created:** 2026-09-19 03:45:07 EDT · **Closed:** 2026-10-27 09:01:39 EDT
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:sase-13f][1] | Both fleet-projection nodes failed in the same two eligible full-run records (20260919T002351Z and 20260919T014635Z). |
+
+[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-13f/README.md
+
+<!-- sase:links:end -->
+
+## Description
+
+\## Flake report
+
+- **Test:** `tests/ace/tui/test_fleet_agents_projection_metadata.py::test_project_fleet_agents_sets_run_start_time_for_active_duration
+`
+- **Repro:** `just selection-health --fail-on-new-flake`
+
+On 2026-09-19, just selection-health --fail-on-new-flake reports this node exceeds
+tests/reproducible_flake_baseline.txt. Gate evidence after effective-after
+2026-08-15T17:22:27Z has 2 full-run failure records across 2 distinct changed-file
+sets, with dirty-audit and fixed-at evidence discounted: first
+20260919T002351Z-67614ee2b01e-1307288-full-run.json, last
+20260919T014635Z-3538713c0d28-3142122-full-run.json. The numbered-notification-tabs landing diff does
+not touch this test; no serial root-cause repro was attempted in this baseline hygiene
+pass.
+
+## Notes
+
+[2026-10-27T13:01:39Z · sase-1oh.land--1] Dormant-flake close (epic sase-1oh landing, decision dormant_flakes=close; sase-1oh.land follow-up, 2026-10-27). Not reproducing: test_project_fleet_agents_sets_run_start_time_for_active_duration has 0 gate-countable failures in the 1,071 full-lane selection-health records of the last 30 days (~/.sase/test-selection/gh_sase-org__sase, 2026-09-27..2026-10-27). The node still exists, and any tests/reproducible_flake_baseline.txt entry stays in place. +1 to reopen.
+
+## +1 Evidence
+
+> **+1** by `sase-12z.5.2--a` · 2026-09-19 06:48:10 EDT
+> **Observed since:** 2026-09-19 06:38:39 EDT
+>
+> Independent reproduction: just check-full ffyrykbta25b flake baseline gate 2026-09-19T10:37Z reported this node among 12 exceeding tests/reproducible_flake_baseline.txt (records after 2026-08-15T17:22:27Z, at most 5 failures per run). This workspace did not rebase onto origin; visual-integration sase-12z.5.2 now lists the node against this existing flake task.
+
+## Lineage
+
+```mermaid
+flowchart TD
+    n0["sase-138: Selection-health flake: fleet agents run-start time for active duration [closed]"]
+```

@@ -3,9 +3,25 @@
 [Bead Pages](../README.md) / sase-165
 
 **Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0p2](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0p2.md) · **Assignee:** `sase-165.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0p2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0p2.md) · **Assignee:** `sase-165.land`
 **Created:** 2026-09-22 08:18:20 EDT
 **Plan:** [202609/sase\_core\_p0\_agent\_maintainability.md](https://github.com/sase-org/sase--plans/blob/main/202609/sase_core_p0_agent_maintainability.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/sase_core_p0_agent_maintainability.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:sase-1sp][2] | Preserve the incremental wrapper routing implemented by phase sase-165.7 while repairing the older transport-failure branch |
+
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/sase_core_p0_agent_maintainability.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1sp/README.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -25,7 +41,7 @@ Every agent that touches sase-core gets a concise, accurate guide without being 
 | [sase-165.4](sase-165.4.md) | Core pin ratchet workflow opens its PR | ✓ closed | small | 2026-09-22 | 1 | 1 |
 | [sase-165.5](sase-165.5.md) | Dev extension rebuilds when linked sase-core source changes | ✓ closed | medium | 2026-09-22 | 1 | 1 |
 | [sase-165.6](sase-165.6.md) | Managed-tmp reaper covers the root agents actually use | ✓ closed | medium | 2026-09-22 | 1 | 1 |
-| [sase-165.7](sase-165.7.md) | Incremental check/clippy through the athena rustc wrapper | ✓ closed | medium | 2026-09-22 | 1 | 2 |
+| [sase-165.7](sase-165.7.md) | Incremental check/clippy through the athena rustc wrapper | ✓ closed | medium | 2026-09-22 | 1 | 1 |
 
 ## Lineage
 
@@ -60,8 +76,8 @@ flowchart TD
 | [bbugyi200.athena.sase-165.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-165.4/README.md) | [sase-165.4](sase-165.4.md) | 1 |
 | [bbugyi200.athena.sase-165.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-165.5/README.md) | [sase-165.5](sase-165.5.md) | 1 |
 | [bbugyi200.athena.sase-165.6](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-165.6.md) | [sase-165.6](sase-165.6.md) | 1 |
-| [bbugyi200.athena.sase-165.7](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-165.7.md) | [sase-165.7](sase-165.7.md) | 2 |
-| [bbugyi200.athena.sase-165.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-165.land.md) | [sase-165](README.md) | 2 |
+| [bbugyi200.athena.sase-165.7](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-165.7.md) | [sase-165.7](sase-165.7.md) | 1 |
+| [bbugyi200.athena.sase-165.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-165.land.md) | [sase-165](README.md) | 2 |
 
 ## Commits
 
@@ -74,6 +90,21 @@ flowchart TD
 | sase | [`529d7d3`](https://github.com/sase-org/sase/commit/529d7d325f050dc8af08d55d49e8251df4492160) | feat(reaper): capture SASE\_TMPDIR in service env and warn on managed-root mismatch | [sase-165.6](sase-165.6.md) | 2026-09-22 10:51:48 EDT |
 | sase-core | [`sase-core@035851e`](https://github.com/sase-org/sase-core/commit/035851e0dad8a7ce00bf00735014e5d473c8786a) | docs(core): agent guide, provider shims, module map, README | [sase-165.2](sase-165.2.md) | 2026-09-22 11:15:24 EDT |
 | sase | [`e081abe`](https://github.com/sase-org/sase/commit/e081abe1cb9168a20b9ff5a989956d0beb1d96c8) | feat(config): add managed\_tmp.agent\_cargo\_incremental opt-in for agent cargo incremental | [sase-165.7](sase-165.7.md) | 2026-09-22 11:36:45 EDT |
-| chezmoi | [`chezmoi@034c594`](https://github.com/bbugyi200/dotfiles/commit/034c594bd4621a306688adad76f306ce8544de36) | feat(cargo): split incremental units via sase-rustc-wrapper for sccache | [sase-165.7](sase-165.7.md) | 2026-09-22 11:40:24 EDT |
 | sase | [`8d085d0`](https://github.com/sase-org/sase/commit/8d085d03c641a4904a06433bca64619e0cd45472) | fix: widen dev-extension freshness identity INPUT\_PATHS to Cargo.toml, Cargo.lock, rust-toolchain.toml and crates/ | [sase-165](README.md) | 2026-09-22 13:15:50 EDT |
 | sase-core | [`sase-core@b1d2881`](https://github.com/sase-org/sase-core/commit/b1d28818c48c657dccb45801edeb9d9ee4c930fb) | docs(core): name the features gate in the just check step list | [sase-165](README.md) | 2026-09-22 13:18:53 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.13.final][1] | Check whether sase-core instruction-delivery epic overlaps E3 | 1 |
+| read-by | [agent:research.2g.final.f0][2] | Flake bead statuses and P0 epic state for P1 guardrails consolidation | 2 |
+| read-by | [agent:research.3p.final][3] | Check in-progress sase-core instruction-delivery epic overlap with migration scope | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.13.final/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.2g.final.f0/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.3p.final/README.md
+
+<!-- sase:referenced-by:end -->

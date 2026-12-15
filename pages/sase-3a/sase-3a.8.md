@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-3a](README.md) / sase-3a.8
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com`
-**Created:** 2026-05-13 02:10:08 UTC · **Closed:** 2026-05-13 05:05:13 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com`
+**Created:** 2026-05-12 22:10:08 EDT · **Closed:** 2026-05-13 01:05:13 EDT
 **Plan:** [sdd/plans/202605/pyvision\_test\_only\_public\_symbols\_cleanup.md](https://github.com/sase-org/sase--plans/blob/main/sdd/plans/202605/pyvision_test_only_public_symbols_cleanup.md)
 
 ## Description
@@ -15,15 +15,15 @@ IMPORTANT: Make sure to run the `just pyvision` command after you have removed t
 
 ## Notes
 
-COMMIT: ff4dce47a
+[2026-05-13T02:10:08Z · bryanbugyi34@gmail.com] COMMIT: ff4dce47a
 
 ## Dependencies
 
-- **Blocks:** [sase-3a.11](sase-3a.11.md) ✓
-- **Depends on:** [sase-3a.5](sase-3a.5.md) ✓
+- **Blocks:** [sase-3a.11](sase-3a.11.md) ✓ · ⧖ 2026-05-12
+- **Depends on:** [sase-3a.5](sase-3a.5.md) ✓ · ⧖ 2026-05-12
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`10fef43`](https://github.com/sase-org/sase/commit/10fef435a90b66c07ac465b71759ac314dc09d48) | ref: make NotificationStoreStatsWire private (sase-3a.8) | [sase-3a.8](sase-3a.8.md) | 2026-05-13 05:05:52 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`10fef43`](https://github.com/sase-org/sase/commit/10fef435a90b66c07ac465b71759ac314dc09d48) | ref: make NotificationStoreStatsWire private (sase-3a.8) | [sase-3a.8](sase-3a.8.md) | 2026-05-13 01:05:52 EDT |

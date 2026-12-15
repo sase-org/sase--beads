@@ -33,12 +33,6 @@ pub-recover: on both hosts, back up unique unpublished content, retry quarantine
 
 - **Depends on:** [sase-1nf.10](sase-1nf.10.md) ◐ · ⧖ 2026-10-20
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1nf.11](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1nf.11/README.md) | [sase-1nf.11](sase-1nf.11.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

@@ -42,8 +42,12 @@ apollo-prompt-render: the ACE prompt-render and hint widget tests behind sase-1i
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1qt.1--2][1] | Closeout read before noting and closing tale | 1 |
+| read-by | [agent:research.30.cdx][1] | Check recurrence counts and the host-specific root cause against actual seed evidence | 1 |
+| read-by | [agent:research.30.cld][2] | research: phase close timing in backlog epic chain | 1 |
+| read-by | [agent:sase-1qt.1--2][3] | Closeout read before noting and closing tale | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1qt.1.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.30.cdx/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.30.cld/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1qt.1.md
 
 <!-- sase:referenced-by:end -->

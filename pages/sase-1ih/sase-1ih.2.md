@@ -39,7 +39,13 @@ core-glance-join: add optional `join_kind`/`join_id` to the sase-core live-glanc
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1ih.2--1][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-1kj.2][2] | Need coordination status for ToolRun live glance overlap | 1 |
+| read-by | [agent:sase-1ou.6.land--3][3] | Verify newer phase evidence and absorbed node aliases before closing dormant flake reports | 1 |
+| read-by | [agent:sase-1sd.3][4] | Need live example beads and sase-1ra.8 scope so monitor-ownership does not merge staged-monitor repair | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ih.2.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1kj.2/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ou.6.land.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1sd.3/README.md
 
 <!-- sase:referenced-by:end -->

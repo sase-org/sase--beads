@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-133
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0na](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0na.md) · **Assignee:** `sase-133.land`
-**Created:** 2026-09-18 16:37:57 EDT
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0na](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0na.md) · **Assignee:** `sase-133.land`
+**Created:** 2026-09-18 16:37:57 EDT · **Closed:** 2026-09-27 00:08:20 EDT
 **Plan:** [202609/remote\_dispatch\_agents\_tab\_parity.md](https://github.com/sase-org/sase--plans/blob/main/202609/remote_dispatch_agents_tab_parity.md)
 
 <!-- sase:links:start -->
@@ -18,6 +18,8 @@
 | related | file:explicit:6afea0b63a45b9273428ffc2 | attached via sase artifact create --bead |
 | related | file:explicit:d1d475c9a14db30b47241095 | attached via sase artifact create --bead |
 | related | file:explicit:dfc574b713144c3e3c3636ec | attached via sase artifact create --bead |
+
+_Plus 8 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202609/remote_dispatch_agents_tab_parity.md
 
@@ -47,6 +49,8 @@ NEXT: propose a remaining-work child epic with parent_bead: sase-133. Keep this 
 
 SETTLED CAPTURE REFS: owner file:explicit:dfc574b713144c3e3c3636ec; viewer file:explicit:6afea0b63a45b9273428ffc2. Both PNGs visually inspected; same 160x60 geometry and status grouping. Viewer screenshot has a nonblocking update toast, but identities, row statuses, filter, and all tribe banners remain readable. No gate was resolved for the captures.
 
+[2026-09-27T04:08:20Z · sase-1aq.10.7.5.5] ancestor_landing land audit 2026-09-27: all 4 phases closed; child epic sase-133.5 landed and closed this turn; no live owner; epic-symbols clean; tree clean. Note #1 (2026-09-19 NOT-READY audit: production-row gap + false version skew): addressed by child sase-133.5 chain (.5.2 real-owner rendering, .5.3 schema separation) + .5.4 same-build parity proof (no skew, gateway 0.34.73 fleet v6). Requirement-to-evidence: served-set/wire/render/screenshot-driving -> .1-.4 closed; end-to-end parity -> sase-133.5 landed. Plan remote_dispatch_agents_tab_parity.md -> done. Unblocks sase-ya and sase-1ae.4 for dispatch_memory.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -60,16 +64,16 @@ SETTLED CAPTURE REFS: owner file:explicit:dfc574b713144c3e3c3636ec; viewer file:
 
 ```mermaid
 flowchart TD
-    n0["sase-133: Remote dispatch Agents-tab parity [in_progress]"]
+    n0["sase-133: Remote dispatch Agents-tab parity [closed]"]
     n1["sase-133.1: Owner served-set parity [closed]"]
     n2["sase-133.2: Wire presentation facts [closed]"]
     n3["sase-133.3: Viewer remote-node render parity [closed]"]
     n4["sase-133.4: sase screenshot text-input driving [closed]"]
-    n5["sase-133.5: Complete remote Agents parity from real owner state [in_progress]"]
+    n5["sase-133.5: Complete remote Agents parity from real owner state [closed]"]
     n6["sase-133.5.1: Share the real owner roster and retain visible family shells [closed]"]
     n7["sase-133.5.2: Resolve production family presentation facts [closed]"]
     n8["sase-133.5.3: Distinguish capability and fleet data versions [closed]"]
-    n9["sase-133.5.4: Prove production and live cross-machine parity [in_progress]"]
+    n9["sase-133.5.4: Prove production and live cross-machine parity [closed]"]
     n0 --> n1
     n0 --> n2
     n0 --> n3
@@ -86,20 +90,24 @@ flowchart TD
     n8 -.-> n9
 ```
 
+## Dependencies
+
+- **Blocks:** [sase-1ae.4](../sase-1ae/sase-1ae.4.md) ✓ · ⧖ 2026-09-26
+- **Blocks:** [sase-ya](../sase-ya/README.md) ✓ · ⧖ 2026-09-07
+
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-133.1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-133.1.md) | [sase-133.1](sase-133.1.md) | 1 |
-| [bbugyi200.athena.sase-133.2](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-133.2.md) | [sase-133.2](sase-133.2.md) | 2 |
-| [bbugyi200.athena.sase-133.3](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-133.3.md) | [sase-133.3](sase-133.3.md) | 1 |
+| [bbugyi200.athena.sase-133.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-133.1.md) | [sase-133.1](sase-133.1.md) | 1 |
+| [bbugyi200.athena.sase-133.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-133.2.md) | [sase-133.2](sase-133.2.md) | 2 |
+| [bbugyi200.athena.sase-133.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-133.3.md) | [sase-133.3](sase-133.3.md) | 1 |
 | [bbugyi200.athena.sase-133.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-133.4/README.md) | [sase-133.4](sase-133.4.md) | 1 |
-| [bbugyi200.athena.sase-133.5.1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-133.5.1.md) | [sase-133.5.1](sase-133.5.1.md) | 2 |
-| [bbugyi200.athena.sase-133.5.2](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-133.5.2.md) | [sase-133.5.2](sase-133.5.2.md) | 2 |
+| [bbugyi200.athena.sase-133.5.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-133.5.1.md) | [sase-133.5.1](sase-133.5.1.md) | 2 |
+| [bbugyi200.athena.sase-133.5.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-133.5.2.md) | [sase-133.5.2](sase-133.5.2.md) | 2 |
 | [bbugyi200.athena.sase-133.5.3](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-133.5.3.md) | [sase-133.5.3](sase-133.5.3.md) | 2 |
 | [bbugyi200.athena.sase-133.5.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-133.5.4/README.md) | [sase-133.5.4](sase-133.5.4.md) | 3 |
 | [bbugyi200.athena.sase-133.5.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-133.5.land/README.md) | [sase-133.5](sase-133.5.md) | 0 |
-| [bbugyi200.athena.sase-133.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-133.land.md) | [sase-133](README.md) | 0 |
 
 ## Commits
 
@@ -119,3 +127,29 @@ flowchart TD
 | sase | [`52b0283`](https://github.com/sase-org/sase/commit/52b0283947e67c25ac4b155c2ba138e5575f38e1) | test(fleet): add rendered-row parity oracle and fix screenshot slash key examples | [sase-133.5.4](sase-133.5.4.md) | 2026-09-20 09:49:11 EDT |
 | sase | [`e99bd48`](https://github.com/sase-org/sase/commit/e99bd48ac4f8bbff3c7bfea89df34dd16d847df0) | test(fleet): run the parity oracle on the production family shape and add a fixed-clock production-derived visual | [sase-133.5.4](sase-133.5.4.md) | 2026-09-20 11:27:07 EDT |
 | sase-core | [`sase-core@24399f1`](https://github.com/sase-org/sase-core/commit/24399f14a54346584797ff5d21542d4a303d2f79) | fix(fleet): present completed root-less plan-chain families and drop marker-less records | [sase-133.5.4](sase-133.5.4.md) | 2026-09-20 11:30:15 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:0sz][1] | Trace the unresolved remote-dispatch and memory-task blockers | 1 |
+| read-by | [agent:research.46.cld][2] | Research remote-machine TUI parity: need current parity epic scope and the apollo stampede context | 1 |
+| read-by | [agent:research.46.final][3] | Check fleet reliability bead status for research.46 consolidation | 1 |
+| read-by | [agent:research.46.grk][4] | Need existing remote Agents-tab parity scope, remaining fleet gaps, and resource-related beads before recommending MacBook TUI driver design | 1 |
+| read-by | [agent:research.d.final][5] | Check child/land state of epics blocking memory beads for consolidated audit | 4 |
+| read-by | [agent:sase-1aq.10.5][6] | publish_memory gate check on landed contracts | 1 |
+| read-by | [agent:sase-1aq.10.7.5.5][7] | ancestor_landing audit: dispose follow-ups and check blockers | 2 |
+| read-by | [agent:sase-1aq.10.7.5.6][8] | dispatch_memory scope check | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.0sz/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.46.cld/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.46.final/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.46.grk/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.d.final/README.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1aq.10.5/README.md
+[7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1aq.10.7.5.5/README.md
+[8]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1aq.10.7.5.6/README.md
+
+<!-- sase:referenced-by:end -->

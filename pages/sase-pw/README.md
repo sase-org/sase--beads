@@ -3,9 +3,21 @@
 [Bead Pages](../README.md) / sase-pw
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.062.f1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.062.f1.md) · **Assignee:** `sase-pw.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.062.f1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.062.f1.md) · **Assignee:** `sase-pw.land`
 **Created:** 2026-08-18 11:30:28 EDT · **Closed:** 2026-08-18 17:01:50 EDT
 **Plan:** [202608/current\_project.md](https://github.com/sase-org/sase--plans/blob/main/202608/current_project.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/current_project.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/current_project.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -104,7 +116,7 @@ flowchart TD
 | [bbugyi200.athena.sase-pw.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-pw.6/README.md) | [sase-pw.6](sase-pw.6.md) | 1 |
 | [bbugyi200.athena.sase-pw.7](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-pw.7.md) | [sase-pw.7](sase-pw.7.md) | 1 |
 | [bbugyi200.athena.sase-pw.8](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-pw.8.md) | [sase-pw.8](sase-pw.8.md) | 1 |
-| [bbugyi200.athena.sase-pw.9](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-pw.9.md) | [sase-pw.9](sase-pw.9.md) | 1 |
+| [bbugyi200.athena.sase-pw.9](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-pw.9.md) | [sase-pw.9](sase-pw.9.md) | 1 |
 | [bbugyi200.athena.sase-pw.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-pw.land/README.md) | [sase-pw](README.md) | 1 |
 
 ## Commits

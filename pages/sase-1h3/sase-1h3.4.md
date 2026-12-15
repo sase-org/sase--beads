@@ -41,7 +41,9 @@ render-cli: add the render subcommand (agent, fact, json, no-cache, parity, sect
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1h3.4][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:sase-1h3.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1h3.4/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1h3.land/README.md
 
 <!-- sase:referenced-by:end -->

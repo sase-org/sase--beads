@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-1lh.7.5.4.3.3](sase-1lh.7.5.4.3.3.md) / sase-1lh.7.5.4.3.3.4
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** superseded · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-1lh.7.5.4.3.3.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1lh.7.5.4.3.3.land.md) · **Assignee:** `sase-1lh.7.5.4.3.3.4.land`
-**Created:** 2026-10-17 17:10:44 EDT
+**Created:** 2026-10-17 17:10:44 EDT · **Closed:** 2026-10-19 08:50:58 EDT
 **Plan:** [202610/finish\_release\_gate\_fixtures.md](https://github.com/sase-org/sase--plans/blob/main/202610/finish_release_gate_fixtures.md)
 
 <!-- sase:links:start -->
@@ -41,11 +41,7 @@ FOLLOW-UP TRIAGE via sase_new_task: all-status searches, last-week task sweep, a
 
 EPIC SYMBOLS: sase bead epic-symbols sase-1lh.7.5.4.3.3.4 is empty. No tracked source edits and no check-full run. This epic and all ancestors remain open; no plan marked done. Remaining plan has only core variadic promotion, a subsequent committed pin/compatibility phase, and a no-edit publication watch. The separate commit boundaries are required for real release proof; one tale cannot close this release scope in its coder turn. Original plan/parent closeout stays with the successful child landing continuation.
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1lh.7.5.4.3.3.4.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1lh.7.5.4.3.3.4.land.md) | [sase-1lh.7.5.4.3.3.4](sase-1lh.7.5.4.3.3.4.md) | 0 |
+[2026-10-19T12:50:58Z · sase-1mk.9.7.land] SUPERSEDED AFTER RELEASE PROOF: sase v0.18.0 is published and the compatible core, gates, install, corrected watcher, and required checks are verified. Stale release scope is superseded; preserved completed/canceled history and unrelated tracked work remain. Evidence: file:explicit:9081ec33b5a3236258f4df39.
 
 <!-- sase:referenced-by:start -->
 

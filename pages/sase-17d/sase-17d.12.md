@@ -7,6 +7,20 @@
 **Created:** 2026-09-25 08:46:12 EDT · **Closed:** 2026-09-25 19:49:18 EDT
 **Plan:** [202609/finish\_agent\_decks\_landing.md](https://github.com/sase-org/sase--plans/blob/main/202609/finish_agent_decks_landing.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/finish_agent_decks_landing.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/finish_agent_decks_landing.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 The Files deck really spreads in the live app, the deck visual tests that are broken at master pass again, live spread screenshots of Main, a spread/paged split and Files have been inspected and any separator or title-pill defects fixed, and before/after j/k bench numbers for the SINGLE and LEFT_RIGHT layouts are recorded with every budget miss explained, so the land agent of epic sase-17d can close it.
@@ -42,3 +56,17 @@ Follow-ups from sase-17d.12.2:
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase--plans | [`sase--plans@acdfd70`](https://github.com/sase-org/sase--plans/commit/acdfd702ede9db7f2fb21ced9be923e4760f53db) | docs(plans): mark agent deck epic plans done | [sase-17d.12](sase-17d.12.md) | 2026-09-25 20:01:10 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-17d.12.land][1] | Need the epic scope, children, and linked plan file | 1 |
+| read-by | [agent:sase-17x.13.10.land][2] | Is the epic owning 59bf17d53 (stale agents_decks_context_reply_no_files golden) still active? | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-17d.12.land/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-17x.13.10.land/README.md
+
+<!-- sase:referenced-by:end -->

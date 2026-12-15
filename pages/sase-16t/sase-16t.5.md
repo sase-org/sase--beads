@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-16t](README.md) / sase-16t.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0pq](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0pq.md) · **Assignee:** `sase-16t.5` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0pq](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0pq.md) · **Assignee:** `sase-16t.5` · **Size:** medium
 **Created:** 2026-09-23 08:23:35 EDT · **Closed:** 2026-09-23 12:24:22 EDT
 **Plan:** [202609/artifact\_link\_jumps.md](https://github.com/sase-org/sase--plans/blob/main/202609/artifact_link_jumps.md)
 
@@ -40,8 +40,12 @@ flat-panes: add hood/family context queries for the Artifacts Agent pane and cre
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-16t.5][1] | check close status for finalizer | 2 |
+| read-by | [agent:research.m.final][1] | Check whether Agents-tab reveal of hood/family context queries already exists for link-follow | 1 |
+| read-by | [agent:sase-16t.5][2] | check close status for finalizer | 2 |
+| read-by | [agent:sase-16t.land][3] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-16t.5/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.m.final/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-16t.5/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-16t.land/README.md
 
 <!-- sase:referenced-by:end -->

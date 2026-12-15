@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-l2](README.md) / sase-l2.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.zt](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.zt.md) · **Assignee:** `sase-l2.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.zt](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.zt.md) · **Assignee:** `sase-l2.1` · **Size:** medium
 **Created:** 2026-08-13 14:12:05 EDT · **Closed:** 2026-08-13 14:30:07 EDT
 **Plan:** [202608/research\_artifacts\_rename.md](https://github.com/sase-org/sase--plans/blob/main/202608/research_artifacts_rename.md)
 
@@ -21,9 +21,3 @@ plugin-identity: migrate the renamed repository's distribution, import package, 
 
 - **Blocks:** [sase-l2.2](sase-l2.2.md) ✓ · ⧖ 2026-08-13
 - **Blocks:** [sase-l2.3](sase-l2.3.md) ✓ · ⧖ 2026-08-13
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-l2.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-l2.1/README.md) | [sase-l2.1](sase-l2.1.md) | 0 |

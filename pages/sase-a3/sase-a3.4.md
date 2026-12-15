@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-a3](README.md) / sase-a3.4
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-a3.4` · **Size:** small
-**Created:** 2026-07-27 17:45:54 UTC · **Closed:** 2026-07-27 19:54:29 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-a3.4` · **Size:** small
+**Created:** 2026-07-27 13:45:54 EDT · **Closed:** 2026-07-27 15:54:29 EDT
 **Plan:** [202607/bead\_dep\_subcommands.md](https://github.com/sase-org/sase--plans/blob/main/202607/bead_dep_subcommands.md)
 
 ## Description
@@ -17,8 +17,8 @@ land: reconcile the docs, the generated skill, and `bead onboard` around the fin
 
 ## Dependencies
 
-- **Depends on:** [sase-a3.2](sase-a3.2.md) ✓
-- **Depends on:** [sase-a3.3](sase-a3.3.md) ✓
+- **Depends on:** [sase-a3.2](sase-a3.2.md) ✓ · ⧖ 2026-07-27
+- **Depends on:** [sase-a3.3](sase-a3.3.md) ✓ · ⧖ 2026-07-27
 
 ## Agents
 
@@ -28,6 +28,6 @@ land: reconcile the docs, the generated skill, and `bead onboard` around the fin
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`830245c`](https://github.com/sase-org/sase/commit/830245c8cdf01ef0f60c3b86346fba02a0b6d68a) | fix(bead): require core dependency removal support (sase-a3.4) | [sase-a3.4](sase-a3.4.md) | 2026-07-27 19:56:57 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`830245c`](https://github.com/sase-org/sase/commit/830245c8cdf01ef0f60c3b86346fba02a0b6d68a) | fix(bead): require core dependency removal support (sase-a3.4) | [sase-a3.4](sase-a3.4.md) | 2026-07-27 15:56:57 EDT |

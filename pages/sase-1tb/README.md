@@ -16,7 +16,7 @@
 | implemented-by | [plan:202611/fast_video_artifact_pane.md][1] | derived from the plan's `bead_id:` frontmatter field |
 | related | [bead:sase-1td][2] | Deferred by epic sase-1tb (plan Deferred list); builds on its inspect-first viewer, frame cache, and motion backends |
 
-_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202611/fast_video_artifact_pane.md
 [2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1td/README.md
@@ -121,9 +121,11 @@ flowchart TD
 | read-by | [agent:sase-1tb.2][1] | Need epic DECISIONS block | 2 |
 | read-by | [agent:sase-1tb.3][2] | Need parent epic DECISIONS and phase list for sase-1tb.3 | 1 |
 | read-by | [agent:sase-1tb.4--1][3] | need epic close flow for phase with upstream epic-symbols | 1 |
+| read-by | [agent:sase-1tb.land--2][4] | Check epic open/closed status before close | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1tb.2/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1tb.3/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1tb.4.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1tb.land.md
 
 <!-- sase:referenced-by:end -->

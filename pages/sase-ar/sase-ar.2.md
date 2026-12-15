@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-ar](README.md) / sase-ar.2
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ar.2` · **Size:** medium
-**Created:** 2026-07-29 13:50:00 UTC · **Closed:** 2026-07-29 14:29:42 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ar.2` · **Size:** medium
+**Created:** 2026-07-29 09:50:00 EDT · **Closed:** 2026-07-29 10:29:42 EDT
 **Plan:** [202607/axe\_chop\_reports.md](https://github.com/sase-org/sase--plans/blob/main/202607/axe_chop_reports.md)
 
 ## Description
@@ -17,8 +17,8 @@ sdk: add a typed `ChopReport` builder plus `ChopResultBuilder.report` to the pub
 
 ## Dependencies
 
-- **Depends on:** [sase-ar.1](sase-ar.1.md) ✓
-- **Blocks:** [sase-ar.5](sase-ar.5.md) ✓
+- **Depends on:** [sase-ar.1](sase-ar.1.md) ✓ · ⧖ 2026-07-29
+- **Blocks:** [sase-ar.5](sase-ar.5.md) ✓ · ⧖ 2026-07-29
 
 ## Agents
 
@@ -28,6 +28,6 @@ sdk: add a typed `ChopReport` builder plus `ChopResultBuilder.report` to the pub
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`5885890`](https://github.com/sase-org/sase/commit/58858901b857cfb9b3831cb61bb8c00e1bfbfd78) | feat(chops): add typed report builder | [sase-ar.2](sase-ar.2.md) | 2026-07-29 14:30:54 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`5885890`](https://github.com/sase-org/sase/commit/58858901b857cfb9b3831cb61bb8c00e1bfbfd78) | feat(chops): add typed report builder | [sase-ar.2](sase-ar.2.md) | 2026-07-29 10:30:54 EDT |

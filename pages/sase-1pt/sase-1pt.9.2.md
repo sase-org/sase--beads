@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | related | file:explicit:7016ae2d8528704b800b8bff | attached via sase artifact create --bead |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 <!-- sase:links:end -->
 
 ## Description
@@ -31,8 +33,14 @@ installed-reprove: get a human-approved athena reinstall that contains publisher
 
 - **Depends on:** [sase-1pt.9.1](sase-1pt.9.1.md) ✓ · ⧖ 2026-10-30
 
-## Agents
+<!-- sase:referenced-by:start -->
 
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1pt.9.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1pt.9.2.md) | [sase-1pt.9.2](sase-1pt.9.2.md) | 0 |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:17s][1] | Research: determine whether beads stranded by the Nov 1 reboot were ever recovered | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.17s/README.md
+
+<!-- sase:referenced-by:end -->

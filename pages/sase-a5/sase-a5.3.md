@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-a5](README.md) / sase-a5.3
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-a5.3` · **Size:** medium
-**Created:** 2026-07-27 18:21:43 UTC · **Closed:** 2026-07-27 20:10:36 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-a5.3` · **Size:** medium
+**Created:** 2026-07-27 14:21:43 EDT · **Closed:** 2026-07-27 16:10:36 EDT
 **Plan:** [202607/agents\_view\_hints\_perf.md](https://github.com/sase-org/sase--plans/blob/main/202607/agents_view_hints_perf.md)
 
 ## Description
@@ -17,8 +17,8 @@ offpump: restructure the view-files action so the hint input bar mounts first an
 
 ## Dependencies
 
-- **Depends on:** [sase-a5.1](sase-a5.1.md) ✓
-- **Blocks:** [sase-a5.5](sase-a5.5.md) ✓
+- **Depends on:** [sase-a5.1](sase-a5.1.md) ✓ · ⧖ 2026-07-27
+- **Blocks:** [sase-a5.5](sase-a5.5.md) ✓ · ⧖ 2026-07-27
 
 ## Agents
 
@@ -28,6 +28,6 @@ offpump: restructure the view-files action so the hint input bar mounts first an
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`419790e`](https://github.com/sase-org/sase/commit/419790e846b17308052b65ce0d22096d7094ce59) | perf(tui): defer agent hint document rendering (sase-a5.3) | [sase-a5.3](sase-a5.3.md) | 2026-07-27 20:12:59 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`419790e`](https://github.com/sase-org/sase/commit/419790e846b17308052b65ce0d22096d7094ce59) | perf(tui): defer agent hint document rendering (sase-a5.3) | [sase-a5.3](sase-a5.3.md) | 2026-07-27 16:12:59 EDT |

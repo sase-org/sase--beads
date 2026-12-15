@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1m3.7.1](sase-1m3.7.1.md) / sase-1m3.7.1.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.sase-1m3.7](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1m3.7.md) · **Assignee:** `sase-1m3.7.1.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.sase-1m3.7` · **Assignee:** `sase-1m3.7.1.4` · **Size:** medium
 **Created:** 2026-10-17 02:56:52 EDT · **Closed:** 2026-10-18 08:41:13 EDT
 **Plan:** [202610/project\_stats\_code\_records.md](https://github.com/sase-org/sase--plans/blob/main/202610/project_stats_code_records.md)
 
@@ -42,7 +42,7 @@ query-integration: populate project, repository, and portfolio code results, att
 | read-by | [agent:sase-1m3.7.1.4][1] | Need full notes, decisions, remaining work, and design file | 5 |
 | read-by | [agent:sase-1m3.7.1.land--2][2] | Need verification evidence for the completed integration phase closeout | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1m3.7.1.4/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1m3.7.1.land.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1m3.7.1.4/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1m3.7.1.land.md
 
 <!-- sase:referenced-by:end -->

@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-bb](README.md) / sase-bb.6
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-bb.6` · **Size:** small
-**Created:** 2026-07-30 14:54:03 UTC · **Closed:** 2026-07-30 20:30:26 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-bb.6` · **Size:** small
+**Created:** 2026-07-30 10:54:03 EDT · **Closed:** 2026-07-30 16:30:26 EDT
 **Plan:** [202607/spec\_artifact\_references.md](https://github.com/sase-org/sase--plans/blob/main/202607/spec_artifact_references.md)
 
 ## Description
@@ -21,8 +21,8 @@ docs: document the bead field and the ChangeSpec section, update the affected sk
 
 ## Dependencies
 
-- **Depends on:** [sase-bb.4](sase-bb.4.md) ✓
-- **Depends on:** [sase-bb.5](sase-bb.5.md) ✓
+- **Depends on:** [sase-bb.4](sase-bb.4.md) ✓ · ⧖ 2026-07-30
+- **Depends on:** [sase-bb.5](sase-bb.5.md) ✓ · ⧖ 2026-07-30
 
 ## Agents
 
@@ -32,6 +32,6 @@ docs: document the bead field and the ChangeSpec section, update the affected sk
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`84d47aa`](https://github.com/sase-org/sase/commit/84d47aa78bf75e88486e4ace484d782b74139fe6) | docs: document artifact reference persistence | [sase-bb.6](sase-bb.6.md) | 2026-07-30 20:34:11 |
+| sase | [`84d47aa`](https://github.com/sase-org/sase/commit/84d47aa78bf75e88486e4ace484d782b74139fe6) | docs: document artifact reference persistence | [sase-bb.6](sase-bb.6.md) | 2026-07-30 16:34:11 EDT |

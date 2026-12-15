@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-mi](README.md) / sase-mi.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.02y](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.02y.md) · **Assignee:** `sase-mi.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.02y](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.02y.md) · **Assignee:** `sase-mi.1` · **Size:** medium
 **Created:** 2026-08-15 20:00:58 EDT · **Closed:** 2026-08-15 20:26:33 EDT
 **Plan:** [202608/high\_impact\_task\_bead\_sweep.md](https://github.com/sase-org/sase--plans/blob/main/202608/high_impact_task_bead_sweep.md)
 
@@ -26,9 +26,3 @@ audit_ready_queue: Revalidate every non-in-progress task bead, close only eviden
 - **Blocks:** [sase-mi.3](sase-mi.3.md) ✓ · ⧖ 2026-08-15
 - **Blocks:** [sase-mi.4](sase-mi.4.md) ✓ · ⧖ 2026-08-15
 - **Blocks:** [sase-mi.5](sase-mi.5.md) ✓ · ⧖ 2026-08-15
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-mi.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-mi.1/README.md) | [sase-mi.1](sase-mi.1.md) | 0 |

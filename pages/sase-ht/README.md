@@ -2,9 +2,21 @@
 
 [Bead Pages](../README.md) / sase-ht
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.w4](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.w4.md) · **Assignee:** `sase-ht` · **Size:** small
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** · untyped
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.w4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.w4.md) · **Assignee:** `sase-ht` · **Size:** small
 **Created:** 2026-08-08 17:50:47 EDT · **Closed:** 2026-08-08 18:10:21 EDT
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:sase-l0][1] | closed task fixed --no-commit/no-publish propagation for repo initialization sidecar publishing. This report is a separate command path: 'sase memory init --no-commit' still creates a git commit in the workspace-0 chezmoi source clone. |
+
+[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-l0/README.md
+
+<!-- sase:links:end -->
 
 ## Description
 

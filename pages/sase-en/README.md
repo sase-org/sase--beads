@@ -7,6 +7,18 @@
 **Created:** 2026-08-03 08:39:41 EDT · **Closed:** 2026-08-03 11:37:12 EDT
 **Plan:** [202608/bead\_show\_speed.md](https://github.com/sase-org/sase--plans/blob/main/202608/bead_show_speed.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/bead_show_speed.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/bead_show_speed.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 `sase bead show` returns in well under a second instead of ~1.8 s (and ~3.2 s for beads that carry refs), with byte-identical output at every format, style, and wrap setting, by removing a 418-call subprocess storm, the full-CLI parser import, and two redundant full bead-store reductions.
@@ -17,12 +29,12 @@
 
 ## Phases
 
-| Bead | Title | Status | Size | Agents | Commits |
-|---|---|---|---|---:|---:|
-| [sase-en.1](sase-en.1.md) | Stop re-probing git remotes and re-merging config in repo inventory | ✓ closed | medium | 1 | 1 |
-| [sase-en.2](sase-en.2.md) | Build only the invoked command's subparser | ✓ closed | medium | 1 | 1 |
-| [sase-en.3](sase-en.3.md) | Resolve bead detail from one bead-store read | ✓ closed | medium | 1 | 2 |
-| [sase-en.4](sase-en.4.md) | End-to-end budget guard and documentation | ✓ closed | small | 1 | 1 |
+| Bead | Title | Status | Size | Created | Agents | Commits |
+|---|---|---|---|---|---:|---:|
+| [sase-en.1](sase-en.1.md) | Stop re-probing git remotes and re-merging config in repo inventory | ✓ closed | medium | 2026-08-03 | 1 | 1 |
+| [sase-en.2](sase-en.2.md) | Build only the invoked command's subparser | ✓ closed | medium | 2026-08-03 | 1 | 1 |
+| [sase-en.3](sase-en.3.md) | Resolve bead detail from one bead-store read | ✓ closed | medium | 2026-08-03 | 1 | 2 |
+| [sase-en.4](sase-en.4.md) | End-to-end budget guard and documentation | ✓ closed | small | 2026-08-03 | 1 | 1 |
 
 ## Lineage
 
@@ -44,7 +56,7 @@ flowchart TD
 
 ## Dependencies
 
-- **Blocks:** [sase-ey](../sase-ey/README.md) ◇
+- **Blocks:** [sase-ey](../sase-ey/README.md) ✓ · ⧖ 2026-08-03
 
 ## Agents
 
@@ -54,6 +66,7 @@ flowchart TD
 | [bbugyi200.athena.sase-en.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-en.2/README.md) | [sase-en.2](sase-en.2.md) | 1 |
 | [bbugyi200.athena.sase-en.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-en.3/README.md) | [sase-en.3](sase-en.3.md) | 2 |
 | [bbugyi200.athena.sase-en.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-en.4/README.md) | [sase-en.4](sase-en.4.md) | 1 |
+| [bbugyi200.athena.sase-en.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-en.land.md) | [sase-en](README.md) | 1 |
 
 ## Commits
 
@@ -64,3 +77,4 @@ flowchart TD
 | sase | [`7a66461`](https://github.com/sase-org/sase/commit/7a66461b98890f66413bfbc67bc7a6d90b2c736f) | perf(bead): resolve detail from one core snapshot | [sase-en.3](sase-en.3.md) | 2026-08-03 09:38:10 EDT |
 | sase | [`e5208ec`](https://github.com/sase-org/sase/commit/e5208ec977cbe6974ccfa32526f4197b697caf1e) | perf(cli): build only the invoked command parser | [sase-en.2](sase-en.2.md) | 2026-08-03 09:40:20 EDT |
 | sase | [`18d438b`](https://github.com/sase-org/sase/commit/18d438bc066a15569c2f2faa393ffa4e1aa94f11) | test(bead): guard the show speedup's end-to-end budget | [sase-en.4](sase-en.4.md) | 2026-08-03 10:11:46 EDT |
+| sase--plans | [`sase--plans@9ba74ba`](https://github.com/sase-org/sase--plans/commit/9ba74baba1f2bc7caf8fc0771aa0297be835c237) | docs: mark bead show speed plan done | [sase-en](README.md) | 2026-08-03 11:40:56 EDT |

@@ -7,6 +7,20 @@
 **Created:** 2026-08-10 19:13:02 EDT · **Closed:** 2026-08-11 13:22:22 EDT
 **Plan:** [202608/external\_artifact\_ingestion.md](https://github.com/sase-org/sase--plans/blob/main/202608/external_artifact_ingestion.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/external_artifact_ingestion.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:sase-jr][2] | epic sase-jd (Mirror external issues into beads and external PRs into Patches) is where this surfaced; its phase sase-jd.3 added the PR_ORIGIN Patch field and filed the PROPOSED FOLLOW-UP. The land agent added PR_ORIGIN styling to sase-n... |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/external_artifact_ingestion.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-jr/README.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Every issue in an enabled project's external tracker has a corresponding bead and every PR not created by SASE's tracked workflow has a corresponding Patch, kept current continuously by AXE on every enabled project on the machine, and the Artifacts tab presents those relationships on one integrated surface whose sub-tabs are Stitches, Patches, Beads, Files.
@@ -89,15 +103,15 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-jd.1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-jd.1.md) | [sase-jd.1](sase-jd.1.md) | 2 |
+| [bbugyi200.athena.sase-jd.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-jd.1.md) | [sase-jd.1](sase-jd.1.md) | 2 |
 | [bbugyi200.athena.sase-jd.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-jd.2/README.md) | [sase-jd.2](sase-jd.2.md) | 1 |
 | [bbugyi200.athena.sase-jd.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-jd.3/README.md) | [sase-jd.3](sase-jd.3.md) | 2 |
 | [bbugyi200.athena.sase-jd.4](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-jd.4.md) | [sase-jd.4](sase-jd.4.md) | 2 |
-| [bbugyi200.athena.sase-jd.5](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-jd.5.md) | [sase-jd.5](sase-jd.5.md) | 2 |
-| [bbugyi200.athena.sase-jd.6](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-jd.6.md) | [sase-jd.6](sase-jd.6.md) | 1 |
+| [bbugyi200.athena.sase-jd.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-jd.5.md) | [sase-jd.5](sase-jd.5.md) | 2 |
+| [bbugyi200.athena.sase-jd.6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-jd.6.md) | [sase-jd.6](sase-jd.6.md) | 1 |
 | [bbugyi200.athena.sase-jd.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-jd.7/README.md) | [sase-jd.7](sase-jd.7.md) | 2 |
 | [bbugyi200.athena.sase-jd.8](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-jd.8.md) | [sase-jd.8](sase-jd.8.md) | 1 |
-| [bbugyi200.athena.sase-jd.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-jd.land/README.md) | [sase-jd](README.md) | 3 |
+| [bbugyi200.athena.sase-jd.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-jd.land/README.md) | [sase-jd](README.md) | 2 |
 
 ## Commits
 
@@ -117,5 +131,4 @@ flowchart TD
 | sase | [`265fdbe`](https://github.com/sase-org/sase/commit/265fdbed82ef1638cd55bd449dd52943c33666cf) | feat(beads): mirror external tracker issues into task beads | [sase-jd.4](sase-jd.4.md) | 2026-08-11 07:51:25 EDT |
 | sase | [`b5786b5`](https://github.com/sase-org/sase/commit/b5786b57f22a316af7edb5fc35789b65672d96c7) | feat(ace)!: retire the Bugs sub-tab and rename Artifacts PRs to Patches | [sase-jd.8](sase-jd.8.md) | 2026-08-11 11:36:05 EDT |
 | sase | [`48617f3`](https://github.com/sase-org/sase/commit/48617f3eec9d9209ddba540ebcde5d8ff65345dd) | feat(external-mirror): add pr\_authors knob and drop abandoned PR-mirror draft | [sase-jd](README.md) | 2026-08-11 13:23:46 EDT |
-| sase-nvim | [`sase-nvim@2250bbf`](https://github.com/sase-org/sase-nvim/commit/2250bbfc5a537c723809eb7d4b04ff3fb28c0ca5) | feat(syntax): highlight the PR\_ORIGIN Patch field | [sase-jd](README.md) | 2026-08-11 13:24:31 EDT |
 | sase--plans | [`sase--plans@ab74aa1`](https://github.com/sase-org/sase--plans/commit/ab74aa1675423fb41d5c3c2c2fdfbae87e854006) | docs(plans): mark external artifact ingestion done | [sase-jd](README.md) | 2026-08-11 13:26:11 EDT |

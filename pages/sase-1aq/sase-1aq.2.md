@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1aq](README.md) / sase-1aq.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.athena.0sw` · **Assignee:** `sase-1aq.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0sw](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0sw.md) · **Assignee:** `sase-1aq.2` · **Size:** medium
 **Created:** 2026-09-26 11:53:27 EDT · **Closed:** 2026-09-26 13:07:08 EDT
 **Plan:** [202609/finish\_blocking\_epics\_and\_memory.md](https://github.com/sase-org/sase--plans/blob/main/202609/finish_blocking_epics_and_memory.md)
 

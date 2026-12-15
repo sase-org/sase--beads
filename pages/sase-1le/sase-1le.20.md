@@ -25,12 +25,6 @@ decompose: author and run a sub-epic that moves every remaining root page into r
 - **Depends on:** [sase-1le.19](sase-1le.19.md) ✓ · ⧖ 2026-10-15
 - **Depends on:** [sase-1le.6](sase-1le.6.md) ✓ · ⧖ 2026-10-15
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1le.20](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1le.20.md) | [sase-1le.20](sase-1le.20.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

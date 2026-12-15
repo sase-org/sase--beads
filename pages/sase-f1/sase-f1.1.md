@@ -19,7 +19,7 @@ seam: split the defaults parser from the cached resource loader, add fallback-re
 
 ## Dependencies
 
-- **Blocks:** [sase-f1.4](sase-f1.4.md) ✓
+- **Blocks:** [sase-f1.4](sase-f1.4.md) ✓ · ⧖ 2026-08-03
 
 ## Agents
 

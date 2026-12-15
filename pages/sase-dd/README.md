@@ -4,8 +4,20 @@
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.r7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.r7/README.md) · **Assignee:** `sase-dd.land`
-**Created:** 2026-08-01 13:52:32 UTC · **Closed:** 2026-08-01 18:42:15 UTC
+**Created:** 2026-08-01 09:52:32 EDT · **Closed:** 2026-08-01 14:42:15 EDT
 **Plan:** [202608/artifacts\_beads\_and\_files\_subtabs.md](https://github.com/sase-org/sase--plans/blob/main/202608/artifacts_beads_and_files_subtabs.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/artifacts_beads_and_files_subtabs.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/artifacts_beads_and_files_subtabs.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -17,15 +29,15 @@ The Artifacts tab exposes a bead-only Beads sub-tab with full task-bead triage, 
 
 ## Phases
 
-| Bead | Title | Status | Size | Agents | Commits |
-|---|---|---|---|---:|---:|
-| [sase-dd.1](sase-dd.1.md) | Sub-tab taxonomy, nested Files container, and keymap surface | ✓ closed | medium | 1 | 1 |
-| [sase-dd.2](sase-dd.2.md) | Read-only Beads pane | ✓ closed | medium | 1 | 1 |
-| [sase-dd.3](sase-dd.3.md) | Bead filter query and inline filter bar | ✓ closed | small | 1 | 1 |
-| [sase-dd.4](sase-dd.4.md) | Bead mutations, close-with-reason, and triage-gate settlement | ✓ closed | medium | 1 | 1 |
-| [sase-dd.5](sase-dd.5.md) | Plans sub-sub-tab dedicated to plan documents | ✓ closed | medium | 1 | 1 |
-| [sase-dd.6](sase-dd.6.md) | Bidirectional bead and plan jumps with conditional footer hints | ✓ closed | small | 1 | 1 |
-| [sase-dd.7](sase-dd.7.md) | Help, docs, onboarding, and visual snapshots | ✓ closed | medium | 1 | 1 |
+| Bead | Title | Status | Size | Created | Agents | Commits |
+|---|---|---|---|---|---:|---:|
+| [sase-dd.1](sase-dd.1.md) | Sub-tab taxonomy, nested Files container, and keymap surface | ✓ closed | medium | 2026-08-01 | 1 | 1 |
+| [sase-dd.2](sase-dd.2.md) | Read-only Beads pane | ✓ closed | medium | 2026-08-01 | 1 | 1 |
+| [sase-dd.3](sase-dd.3.md) | Bead filter query and inline filter bar | ✓ closed | small | 2026-08-01 | 1 | 1 |
+| [sase-dd.4](sase-dd.4.md) | Bead mutations, close-with-reason, and triage-gate settlement | ✓ closed | medium | 2026-08-01 | 1 | 1 |
+| [sase-dd.5](sase-dd.5.md) | Plans sub-sub-tab dedicated to plan documents | ✓ closed | medium | 2026-08-01 | 1 | 1 |
+| [sase-dd.6](sase-dd.6.md) | Bidirectional bead and plan jumps with conditional footer hints | ✓ closed | small | 2026-08-01 | 1 | 1 |
+| [sase-dd.7](sase-dd.7.md) | Help, docs, onboarding, and visual snapshots | ✓ closed | medium | 2026-08-01 | 1 | 1 |
 
 ## Lineage
 
@@ -71,13 +83,13 @@ flowchart TD
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`9f80b41`](https://github.com/sase-org/sase/commit/9f80b413627c3a2614bbea4b0a58c97be03546b3) | feat(tui): nest artifact file tabs | [sase-dd.1](sase-dd.1.md) | 2026-08-01 14:44:59 |
-| sase | [`4d7b6fa`](https://github.com/sase-org/sase/commit/4d7b6fae40375402736182a4c8078a41826f96a9) | feat(tui): dedicate Plans pane to plan documents | [sase-dd.5](sase-dd.5.md) | 2026-08-01 15:32:03 |
-| sase | [`2e1264e`](https://github.com/sase-org/sase/commit/2e1264eed3c42450b5dab0b3e303353291a839a3) | feat: add read-only Artifacts Beads pane | [sase-dd.2](sase-dd.2.md) | 2026-08-01 15:37:29 |
-| sase | [`eb3433e`](https://github.com/sase-org/sase/commit/eb3433ec94119a9765beae732e8b562f0ff0aee7) | feat(tui): add Beads mutation workflows | [sase-dd.4](sase-dd.4.md) | 2026-08-01 16:25:01 |
-| sase | [`c194459`](https://github.com/sase-org/sase/commit/c1944592a025e618ab4a6168815c3c7ea73ff052) | feat(artifacts): add Beads pane filtering | [sase-dd.3](sase-dd.3.md) | 2026-08-01 16:49:09 |
-| sase | [`db504de`](https://github.com/sase-org/sase/commit/db504de6e348401c3fa960cef38980afd4a8b1e6) | feat(artifacts): link Beads and Plans panes | [sase-dd.6](sase-dd.6.md) | 2026-08-01 17:14:52 |
-| sase | [`80d44e3`](https://github.com/sase-org/sase/commit/80d44e38414c1ce4258535271208c6c6be38ad9b) | feat(ace): polish beads and nested files views | [sase-dd.7](sase-dd.7.md) | 2026-08-01 18:18:45 |
-| sase--plans | [`sase--plans@c777ad5`](https://github.com/sase-org/sase--plans/commit/c777ad53543345acc8f8689d9d8337f32652eddc) | chore(plans): mark sase-dd epic complete | [sase-dd](README.md) | 2026-08-01 18:44:36 |
+| sase | [`9f80b41`](https://github.com/sase-org/sase/commit/9f80b413627c3a2614bbea4b0a58c97be03546b3) | feat(tui): nest artifact file tabs | [sase-dd.1](sase-dd.1.md) | 2026-08-01 10:44:59 EDT |
+| sase | [`4d7b6fa`](https://github.com/sase-org/sase/commit/4d7b6fae40375402736182a4c8078a41826f96a9) | feat(tui): dedicate Plans pane to plan documents | [sase-dd.5](sase-dd.5.md) | 2026-08-01 11:32:03 EDT |
+| sase | [`2e1264e`](https://github.com/sase-org/sase/commit/2e1264eed3c42450b5dab0b3e303353291a839a3) | feat: add read-only Artifacts Beads pane | [sase-dd.2](sase-dd.2.md) | 2026-08-01 11:37:29 EDT |
+| sase | [`eb3433e`](https://github.com/sase-org/sase/commit/eb3433ec94119a9765beae732e8b562f0ff0aee7) | feat(tui): add Beads mutation workflows | [sase-dd.4](sase-dd.4.md) | 2026-08-01 12:25:01 EDT |
+| sase | [`c194459`](https://github.com/sase-org/sase/commit/c1944592a025e618ab4a6168815c3c7ea73ff052) | feat(artifacts): add Beads pane filtering | [sase-dd.3](sase-dd.3.md) | 2026-08-01 12:49:09 EDT |
+| sase | [`db504de`](https://github.com/sase-org/sase/commit/db504de6e348401c3fa960cef38980afd4a8b1e6) | feat(artifacts): link Beads and Plans panes | [sase-dd.6](sase-dd.6.md) | 2026-08-01 13:14:52 EDT |
+| sase | [`80d44e3`](https://github.com/sase-org/sase/commit/80d44e38414c1ce4258535271208c6c6be38ad9b) | feat(ace): polish beads and nested files views | [sase-dd.7](sase-dd.7.md) | 2026-08-01 14:18:45 EDT |
+| sase--plans | [`sase--plans@c777ad5`](https://github.com/sase-org/sase--plans/commit/c777ad53543345acc8f8689d9d8337f32652eddc) | chore(plans): mark sase-dd epic complete | [sase-dd](README.md) | 2026-08-01 14:44:36 EDT |

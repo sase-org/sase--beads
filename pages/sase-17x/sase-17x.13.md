@@ -7,6 +7,20 @@
 **Created:** 2026-09-24 20:28:39 EDT · **Closed:** 2026-09-25 21:13:49 EDT
 **Plan:** [202609/command\_line\_landing\_fixes.md](https://github.com/sase-org/sase--plans/blob/main/202609/command_line_landing_fixes.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/command_line_landing_fixes.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/command_line_landing_fixes.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 The `:` Command Line from epic sase-17x behaves as its plan specifies. Every key in the Keys table works and is configurable under `ace.keymaps.command_line`. No action crashes or silently fails. Completion reaches every candidate and every entity kind. No synchronous disk I/O runs on the UI thread. The chrome and popup match the UX specification. The missing PNG goldens exist, and CI builds a sase-core that exposes `CommandLineGrammar`.
@@ -32,20 +46,18 @@ Rechecked:
 - Post-child drift: origin/master through 013a17072 has no commit touching command_line code, its tests, or its goldens.
 - Epic symbols: none for sase-17x.13. just symvision is clean.
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-17x.13.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-17x.13.land.md) | [sase-17x.13](sase-17x.13.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-18d.7.land][1] | Check whether the active command-line epic owns the unused CdResolution/PathCompletionRequest symbols | 1 |
+| read-by | [agent:research.d.cld][1] | Audit memory beads: check whether the epic that proposed a memory follow-up has landed | 2 |
+| read-by | [agent:sase-17x.13.10.land][2] | Parent plan of sase-17x.13.10: review landing note, descendants, and plan before closing | 1 |
+| read-by | [agent:sase-18d.7.land][3] | Check whether the active command-line epic owns the unused CdResolution/PathCompletionRequest symbols | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-18d.7.land/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.d.cld/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-17x.13.10.land/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-18d.7.land/README.md
 
 <!-- sase:referenced-by:end -->

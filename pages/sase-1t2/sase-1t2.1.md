@@ -45,7 +45,9 @@ core_decision_v2: in sase-core, add the v2 eligibility facts/decision wires (sep
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1t2.1][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:sase-1t2.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1t2.1/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1t2.land/README.md
 
 <!-- sase:referenced-by:end -->

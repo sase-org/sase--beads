@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-142.5](sase-142.5.md) / sase-142.5.2
 
 **Status:** ◐ in_progress · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-142.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-142.land.md) · **Assignee:** `sase-142.5.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-142.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-142.land.md) · **Assignee:** `sase-142.5.2` · **Size:** medium
 **Created:** 2026-09-20 17:09:29 EDT
 **Plan:** [202609/reachable\_row\_insert.md](https://github.com/sase-org/sase--plans/blob/main/202609/reachable_row_insert.md)
 
@@ -41,3 +41,15 @@ TESTS: tests/ace/tui/widgets/test_agent_list_try_insert_rows.py gains test_an_ar
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`baf07cf`](https://github.com/sase-org/sase/commit/baf07cf13ceb9bada37390b98b61cab188f086f2) | test(tui): pin the whole-family row-insert decline behind its banner invariant | [sase-142.5.2](sase-142.5.2.md) | 2026-09-20 19:18:45 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.29.cld][1] | Audit whether beads whose agents were killed mid-wait were left open (headless early-exit research) | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.29.cld/README.md
+
+<!-- sase:referenced-by:end -->

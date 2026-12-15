@@ -4,7 +4,7 @@
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-bv.3` · **Size:** medium
-**Created:** 2026-07-31 13:12:40 UTC · **Closed:** 2026-07-31 14:40:32 UTC
+**Created:** 2026-07-31 09:12:40 EDT · **Closed:** 2026-07-31 10:40:32 EDT
 **Plan:** [202607/bead\_created\_by\_attribution.md](https://github.com/sase-org/sase--plans/blob/main/202607/bead_created_by_attribution.md)
 
 ## Description
@@ -19,7 +19,7 @@ wiring: stamp `proposed_by` into plan frontmatter at `sase plan propose`, and pa
 
 ## Dependencies
 
-- **Depends on:** [sase-bv.2](sase-bv.2.md) ✓
+- **Depends on:** [sase-bv.2](sase-bv.2.md) ✓ · ⧖ 2026-07-31
 
 ## Agents
 
@@ -29,6 +29,6 @@ wiring: stamp `proposed_by` into plan frontmatter at `sase plan propose`, and pa
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`b2b1e73`](https://github.com/sase-org/sase/commit/b2b1e73d9210383f11b4e61a5ef08fd8bc3a63fc) | feat(beads): attribute creation to the responsible agent | [sase-bv.3](sase-bv.3.md) | 2026-07-31 14:41:56 |
+| sase | [`b2b1e73`](https://github.com/sase-org/sase/commit/b2b1e73d9210383f11b4e61a5ef08fd8bc3a63fc) | feat(beads): attribute creation to the responsible agent | [sase-bv.3](sase-bv.3.md) | 2026-07-31 10:41:56 EDT |

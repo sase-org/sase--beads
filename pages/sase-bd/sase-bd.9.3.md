@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-bd.9](sase-bd.9.md) / sase-bd.9.3
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-bd.9.3` · **Size:** small
-**Created:** 2026-07-30 20:15:19 UTC · **Closed:** 2026-07-30 21:04:42 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-bd.9.3` · **Size:** small
+**Created:** 2026-07-30 16:15:19 EDT · **Closed:** 2026-07-30 17:04:42 EDT
 **Plan:** [202607/bead\_close\_integrity\_landing.md](https://github.com/sase-org/sase--plans/blob/main/202607/bead_close_integrity_landing.md)
 
 ## Description
@@ -17,8 +17,8 @@ floor-bump: raise the `sase-core-rs` window to the newly published release, refr
 
 ## Dependencies
 
-- **Depends on:** [sase-bd.9.2](sase-bd.9.2.md) ✓
-- **Blocks:** [sase-bd.9.5](sase-bd.9.5.md) ◐
+- **Depends on:** [sase-bd.9.2](sase-bd.9.2.md) ✓ · ⧖ 2026-07-30
+- **Blocks:** [sase-bd.9.5](sase-bd.9.5.md) ✓ · ⧖ 2026-07-30
 
 ## Agents
 
@@ -28,6 +28,6 @@ floor-bump: raise the `sase-core-rs` window to the newly published release, refr
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`f115e8f`](https://github.com/sase-org/sase/commit/f115e8f7adac806b0545e5718948f01e55ecd1e5) | build(deps): require sase-core-rs 0.15.0 | [sase-bd.9.3](sase-bd.9.3.md) | 2026-07-30 21:06:38 |
+| sase | [`f115e8f`](https://github.com/sase-org/sase/commit/f115e8f7adac806b0545e5718948f01e55ecd1e5) | build(deps): require sase-core-rs 0.15.0 | [sase-bd.9.3](sase-bd.9.3.md) | 2026-07-30 17:06:38 EDT |

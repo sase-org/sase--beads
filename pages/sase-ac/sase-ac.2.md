@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-ac](README.md) / sase-ac.2
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ac.2` · **Size:** medium
-**Created:** 2026-07-28 11:41:25 UTC · **Closed:** 2026-07-28 12:26:38 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ac.2` · **Size:** medium
+**Created:** 2026-07-28 07:41:25 EDT · **Closed:** 2026-07-28 08:26:38 EDT
 **Plan:** [202607/xprompt\_project\_identity.md](https://github.com/sase-org/sase--plans/blob/main/202607/xprompt_project_identity.md)
 
 ## Description
@@ -17,9 +17,9 @@ catalog: make the xprompt catalog namespace, tag, and filter project-local xprom
 
 ## Dependencies
 
-- **Depends on:** [sase-ac.1](sase-ac.1.md) ✓
-- **Blocks:** [sase-ac.4](sase-ac.4.md) ✓
-- **Blocks:** [sase-ac.5](sase-ac.5.md) ✓
+- **Depends on:** [sase-ac.1](sase-ac.1.md) ✓ · ⧖ 2026-07-28
+- **Blocks:** [sase-ac.4](sase-ac.4.md) ✓ · ⧖ 2026-07-28
+- **Blocks:** [sase-ac.5](sase-ac.5.md) ✓ · ⧖ 2026-07-28
 
 ## Agents
 
@@ -29,6 +29,6 @@ catalog: make the xprompt catalog namespace, tag, and filter project-local xprom
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`40f2d52`](https://github.com/sase-org/sase/commit/40f2d526e6b1e0b992dbc3e80c8cee66d5750ac6) | fix(xprompt): canonicalize project catalog namespaces (sase-ac.2) | [sase-ac.2](sase-ac.2.md) | 2026-07-28 12:27:56 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`40f2d52`](https://github.com/sase-org/sase/commit/40f2d526e6b1e0b992dbc3e80c8cee66d5750ac6) | fix(xprompt): canonicalize project catalog namespaces (sase-ac.2) | [sase-ac.2](sase-ac.2.md) | 2026-07-28 08:27:56 EDT |

@@ -3,9 +3,21 @@
 [Bead Pages](../README.md) / [sase-m9.1](sase-m9.1.md) / sase-m9.1.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-m9.1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-m9.1.md) · **Assignee:** `sase-m9.1.1.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-m9.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-m9.1.md) · **Assignee:** `sase-m9.1.1.land`
 **Created:** 2026-08-14 19:23:30 EDT · **Closed:** 2026-08-14 21:36:04 EDT
 **Plan:** [202608/shell\_taxonomy.md](https://github.com/sase-org/sase--plans/blob/main/202608/shell_taxonomy.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/shell_taxonomy.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/shell_taxonomy.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -21,7 +33,7 @@ Replace the agent-lane term with the canonical sase-agent and sase-shell model, 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-m9.1.1.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-m9.1.1.land.md) | [sase-m9.1.1](sase-m9.1.1.md) | 1 |
+| [bbugyi200.athena.sase-m9.1.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-m9.1.1.land.md) | [sase-m9.1.1](sase-m9.1.1.md) | 1 |
 
 ## Commits
 

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-124.8](sase-124.8.md) / sase-124.8.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-124.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-124.land.md) · **Assignee:** `sase-124.8.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-124.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-124.land.md) · **Assignee:** `sase-124.8.2` · **Size:** medium
 **Created:** 2026-09-17 17:43:31 EDT · **Closed:** 2026-09-17 19:33:01 EDT
 **Plan:** [202609/finish\_agents\_freshness.md](https://github.com/sase-org/sase--plans/blob/main/202609/finish_agents_freshness.md)
 

@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-9t](README.md) / sase-9t.1
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-9t.1` · **Size:** medium
-**Created:** 2026-07-26 12:53:16 UTC · **Closed:** 2026-07-26 13:10:30 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-9t.1` · **Size:** medium
+**Created:** 2026-07-26 08:53:16 EDT · **Closed:** 2026-07-26 09:10:30 EDT
 **Plan:** [sase/repos/plans/202607/axe\_required\_descriptions.md](https://github.com/sase-org/sase--plans/blob/main/sase/repos/plans/202607/axe_required_descriptions.md)
 
 ## Description
@@ -13,7 +13,7 @@
 
 ## Dependencies
 
-- **Blocks:** [sase-9t.2](sase-9t.2.md) ✓
+- **Blocks:** [sase-9t.2](sase-9t.2.md) ✓ · ⧖ 2026-07-26
 
 ## Agents
 
@@ -23,6 +23,6 @@
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`sase-core@8b76c42`](https://github.com/sase-org/sase-core/commit/8b76c424578cb99e2eacdee389634d8f2dec5892) | feat(axe): support required config descriptions (sase-9t.1) | [sase-9t.1](sase-9t.1.md) | 2026-07-26 13:04:34 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@8b76c42`](https://github.com/sase-org/sase-core/commit/8b76c424578cb99e2eacdee389634d8f2dec5892) | feat(axe): support required config descriptions (sase-9t.1) | [sase-9t.1](sase-9t.1.md) | 2026-07-26 09:04:34 EDT |

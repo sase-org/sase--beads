@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-ac](README.md) / sase-ac.1
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ac.1` · **Size:** small
-**Created:** 2026-07-28 11:41:16 UTC · **Closed:** 2026-07-28 12:04:44 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ac.1` · **Size:** small
+**Created:** 2026-07-28 07:41:16 EDT · **Closed:** 2026-07-28 08:04:44 EDT
 **Plan:** [202607/xprompt\_project\_identity.md](https://github.com/sase-org/sase--plans/blob/main/202607/xprompt_project_identity.md)
 
 ## Description
@@ -17,8 +17,8 @@ identity: add a single Python helper that normalizes any project spelling (direc
 
 ## Dependencies
 
-- **Blocks:** [sase-ac.2](sase-ac.2.md) ✓
-- **Blocks:** [sase-ac.3](sase-ac.3.md) ✓
+- **Blocks:** [sase-ac.2](sase-ac.2.md) ✓ · ⧖ 2026-07-28
+- **Blocks:** [sase-ac.3](sase-ac.3.md) ✓ · ⧖ 2026-07-28
 
 ## Agents
 
@@ -28,6 +28,6 @@ identity: add a single Python helper that normalizes any project spelling (direc
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`370f260`](https://github.com/sase-org/sase/commit/370f2607f684d68272b2416a313133c8d7058e59) | feat(xprompt): add canonical project identity helpers (sase-ac.1) | [sase-ac.1](sase-ac.1.md) | 2026-07-28 12:07:40 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`370f260`](https://github.com/sase-org/sase/commit/370f2607f684d68272b2416a313133c8d7058e59) | feat(xprompt): add canonical project identity helpers (sase-ac.1) | [sase-ac.1](sase-ac.1.md) | 2026-07-28 08:07:40 EDT |

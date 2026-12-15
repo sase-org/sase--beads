@@ -4,7 +4,7 @@
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.r3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.r3/README.md) · **Assignee:** `sase-d9.1` · **Size:** medium
-**Created:** 2026-08-01 12:36:30 UTC · **Closed:** 2026-08-01 13:06:29 UTC
+**Created:** 2026-08-01 08:36:30 EDT · **Closed:** 2026-08-01 09:06:29 EDT
 **Plan:** [202608/clan\_summary\_view\_hints.md](https://github.com/sase-org/sase--plans/blob/main/202608/clan_summary_view_hints.md)
 
 ## Description
@@ -21,9 +21,9 @@ plumbing: thread HeaderHintState, the cached clan section snapshot, and panel fo
 
 ## Dependencies
 
-- **Blocks:** [sase-d9.2](sase-d9.2.md) ✓
-- **Blocks:** [sase-d9.3](sase-d9.3.md) ✓
-- **Blocks:** [sase-d9.4](sase-d9.4.md) ✓
+- **Blocks:** [sase-d9.2](sase-d9.2.md) ✓ · ⧖ 2026-08-01
+- **Blocks:** [sase-d9.3](sase-d9.3.md) ✓ · ⧖ 2026-08-01
+- **Blocks:** [sase-d9.4](sase-d9.4.md) ✓ · ⧖ 2026-08-01
 
 ## Agents
 
@@ -33,6 +33,6 @@ plumbing: thread HeaderHintState, the cached clan section snapshot, and panel fo
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`dd862b7`](https://github.com/sase-org/sase/commit/dd862b7670deba99fd70f41d0a9d0cb567a22ad7) | feat(tui): add file hints to clan summaries | [sase-d9.1](sase-d9.1.md) | 2026-08-01 13:08:31 |
+| sase | [`dd862b7`](https://github.com/sase-org/sase/commit/dd862b7670deba99fd70f41d0a9d0cb567a22ad7) | feat(tui): add file hints to clan summaries | [sase-d9.1](sase-d9.1.md) | 2026-08-01 09:08:31 EDT |

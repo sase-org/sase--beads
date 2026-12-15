@@ -19,10 +19,10 @@ commit: convert `sase commit` and every remaining synchronous agents/beads sidec
 
 ## Dependencies
 
-- **Depends on:** [sase-ej.2](sase-ej.2.md) ✓
-- **Depends on:** [sase-ej.3](sase-ej.3.md) ✓
-- **Blocks:** [sase-ej.5](sase-ej.5.md) ✓
-- **Blocks:** [sase-ej.6](sase-ej.6.md) ◐
+- **Depends on:** [sase-ej.2](sase-ej.2.md) ✓ · ⧖ 2026-08-03
+- **Depends on:** [sase-ej.3](sase-ej.3.md) ✓ · ⧖ 2026-08-03
+- **Blocks:** [sase-ej.5](sase-ej.5.md) ✓ · ⧖ 2026-08-03
+- **Blocks:** [sase-ej.6](sase-ej.6.md) ✓ · ⧖ 2026-08-03
 
 ## Agents
 

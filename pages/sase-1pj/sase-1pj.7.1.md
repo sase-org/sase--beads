@@ -49,12 +49,6 @@ A terminal handoff that leaves session-owned uncommitted work without a same-wor
 
 … and 1582 more characters
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1pj.7.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1pj.7.1.land.md) | [sase-1pj.7.1](sase-1pj.7.1.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

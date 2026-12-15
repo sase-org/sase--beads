@@ -3,9 +3,21 @@
 [Bead Pages](../README.md) / [sase-n8](README.md) / sase-n8.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.03t](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.03t.md) · **Assignee:** `sase-n8.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.03t](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.03t.md) · **Assignee:** `sase-n8.3` · **Size:** medium
 **Created:** 2026-08-16 11:31:32 EDT · **Closed:** 2026-08-16 13:35:39 EDT
 **Plan:** [202608/launch\_control\_alias\_history.md](https://github.com/sase-org/sase--plans/blob/main/202608/launch_control_alias_history.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:sase-xk][1] | original var fixed-at entry names this closed phase's 57c71d17a repair, but later evidence remains |
+
+[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-xk/README.md
+
+<!-- sase:links:end -->
 
 ## Description
 

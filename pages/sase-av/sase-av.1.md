@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-av](README.md) / sase-av.1
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-av.1` · **Size:** large
-**Created:** 2026-07-29 16:45:28 UTC · **Closed:** 2026-07-29 17:13:28 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-av.1` · **Size:** large
+**Created:** 2026-07-29 12:45:28 EDT · **Closed:** 2026-07-29 13:13:28 EDT
 **Plan:** [202607/artifact\_refs\_and\_prompt\_bar.md](https://github.com/sase-org/sase--plans/blob/main/202607/artifact_refs_and_prompt_bar.md)
 
 ## Description
@@ -19,18 +19,17 @@ ref-core: add the `artifact_ref` module to the Rust core — parse, render, cano
 
 ## Dependencies
 
-- **Blocks:** [sase-av.2](sase-av.2.md) ✓
-- **Blocks:** [sase-av.7](sase-av.7.md) ✓
+- **Blocks:** [sase-av.2](sase-av.2.md) ✓ · ⧖ 2026-07-29
+- **Blocks:** [sase-av.7](sase-av.7.md) ✓ · ⧖ 2026-07-29
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-av.1--code](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-av.1.md#member-code) | [sase-av.1](sase-av.1.md) | 1 |
-| [bbugyi200.athena.sase-av.1--plan](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-av.1.md#member-plan) | [sase-av.1](sase-av.1.md) | 0 |
+| [bbugyi200.athena.sase-av.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-av.1.md) | [sase-av.1](sase-av.1.md) | 1 |
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`sase-core@6c2adc4`](https://github.com/sase-org/sase-core/commit/6c2adc420a5ee24aecfe5fae305e2c869ab7b627) | feat: add core artifact reference APIs | [sase-av.1](sase-av.1.md) | 2026-07-29 17:15:02 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@6c2adc4`](https://github.com/sase-org/sase-core/commit/6c2adc420a5ee24aecfe5fae305e2c869ab7b627) | feat: add core artifact reference APIs | [sase-av.1](sase-av.1.md) | 2026-07-29 13:15:02 EDT |

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-r0](README.md) / sase-r0.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.07y](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.07y.md) · **Assignee:** `sase-r0.2` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.07y](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.07y.md) · **Assignee:** `sase-r0.2` · **Size:** small
 **Created:** 2026-08-19 11:57:00 EDT · **Closed:** 2026-08-19 12:54:21 EDT
 **Plan:** [202608/tmux\_agent\_launcher.md](https://github.com/sase-org/sase--plans/blob/main/202608/tmux_agent_launcher.md)
 

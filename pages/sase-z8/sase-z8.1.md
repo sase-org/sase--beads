@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-z8](README.md) / sase-z8.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0i9](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0i9.md) · **Assignee:** `sase-z8.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0i9](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0i9.md) · **Assignee:** `sase-z8.1` · **Size:** medium
 **Created:** 2026-09-10 09:46:04 EDT · **Closed:** 2026-09-10 10:28:06 EDT
 **Plan:** [202609/completion\_freshness.md](https://github.com/sase-org/sase--plans/blob/main/202609/completion_freshness.md)
 
@@ -17,8 +17,8 @@ completion_freshness: add content-based diagnostics, reliable installation, expl
 
 ## Dependencies
 
-- **Blocks:** [sase-z8.2](sase-z8.2.md) ◐ · ⧖ 2026-09-10
-- **Blocks:** [sase-z8.3](sase-z8.3.md) ◐ · ⧖ 2026-09-10
+- **Blocks:** [sase-z8.2](sase-z8.2.md) ✓ · ⧖ 2026-09-10
+- **Blocks:** [sase-z8.3](sase-z8.3.md) ✓ · ⧖ 2026-09-10
 
 ## Agents
 

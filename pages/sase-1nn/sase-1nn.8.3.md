@@ -86,12 +86,6 @@ sase monitor start -C "$PWD" -r 'Watch sase v0.18.1 through ci_watch, Publish, a
 - **Depends on:** [sase-1nn.8.1](sase-1nn.8.1.md) ✓ · ⧖ 2026-10-23
 - **Depends on:** [sase-1nn.8.2](sase-1nn.8.2.md) ✓ · ⧖ 2026-10-23
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1nn.8.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1nn.8.3.md) | [sase-1nn.8.3](sase-1nn.8.3.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

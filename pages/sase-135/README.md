@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / sase-135
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0nm](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0nm.md) · **Assignee:** `sase-135.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0nm](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0nm.md) · **Assignee:** `sase-135.land`
 **Created:** 2026-09-18 22:19:17 EDT · **Closed:** 2026-09-20 12:24:34 EDT
 **Plan:** [202609/tool\_e1\_named\_tools.md](https://github.com/sase-org/sase--plans/blob/main/202609/tool_e1_named_tools.md)
 
@@ -14,6 +14,8 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202609/tool_e1_named_tools.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 11 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202609/tool_e1_named_tools.md
 
@@ -138,3 +140,35 @@ flowchart TD
 | sase-core | [`sase-core@1db3b29`](https://github.com/sase-org/sase-core/commit/1db3b298f5f1ff35148ba808802252dd7d225726) | feat(tool-run): apply the aggregate log\_max\_bytes retention target | [sase-135.7](sase-135.7.md) | 2026-09-20 10:37:53 EDT |
 | sase | [`a357c83`](https://github.com/sase-org/sase/commit/a357c83dcb80c3a090a89d804ec38d6b411d5f4b) | fix(tool): reconcile the E1 landing with the contract manifest and a bare python | [sase-135](README.md) | 2026-09-20 12:31:28 EDT |
 | sase--plans | [`sase--plans@3e37547`](https://github.com/sase-org/sase--plans/commit/3e37547bbdef8c8ba687f77448583dd9c652d1d6) | chore(plans): mark the E1 named-tools epic plan done | [sase-135](README.md) | 2026-09-20 12:34:23 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.28.cld][1] | Context for sase tool enforcement + monitor wrapping research | 1 |
+| read-by | [agent:research.28.final][2] | Context on the landed E1 sase tool epic for next-steps research | 1 |
+| read-by | [agent:research.28.mus][3] | Research sase tool enforcement and monitor wrapping next steps | 1 |
+| read-by | [agent:research.2i.cdx][4] | Assess delivered E1 contracts, evidence, and follow-ups before refining E3 and E4 | 1 |
+| read-by | [agent:research.2i.cld][5] | E1 landed scope, to assess what E3/E4 can build on | 1 |
+| read-by | [agent:research.2i.mus][6] | Research E3/E4: need E1 completion status as prerequisite | 1 |
+| read-by | [agent:research.d.cld][7] | Audit memory beads: check whether the epic that proposed a memory follow-up has landed | 1 |
+| read-by | [agent:research.q.cdx][8] | Verify current E1-E5 completion, shipped functionality, acceptance evidence, and remaining gaps before valuing E6-E8 | 1 |
+| read-by | [agent:research.q.cld][9] | Check prerequisite/status for E6-E8 re-evaluation | 3 |
+| read-by | [agent:research.q.grk][10] | Confirm E1-E5 epic status and remaining work before evaluating E6-E8 | 1 |
+| read-by | [agent:sase-14n.15.land][11] | Parent epic readiness recheck | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.28.cld/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.28.final/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.28.mus/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.2i.cdx/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.2i.cld/README.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.2i.mus/README.md
+[7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.d.cld/README.md
+[8]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.q.cdx/README.md
+[9]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.q.cld/README.md
+[10]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.q.grk/README.md
+[11]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-14n.15.land/README.md
+
+<!-- sase:referenced-by:end -->

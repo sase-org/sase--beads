@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-b5](README.md) / sase-b5.5
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b5.5` · **Size:** small
-**Created:** 2026-07-30 11:20:34 UTC · **Closed:** 2026-07-30 13:30:32 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b5.5` · **Size:** small
+**Created:** 2026-07-30 07:20:34 EDT · **Closed:** 2026-07-30 09:30:32 EDT
 **Plan:** [202607/bead\_page\_association\_anchors.md](https://github.com/sase-org/sase--plans/blob/main/202607/bead_page_association_anchors.md)
 
 ## Description
@@ -17,9 +17,9 @@ repair: republish every generated bead page from the corrected projection, confi
 
 ## Dependencies
 
-- **Depends on:** [sase-b5.2](sase-b5.2.md) ✓
-- **Depends on:** [sase-b5.3](sase-b5.3.md) ✓
-- **Depends on:** [sase-b5.4](sase-b5.4.md) ✓
+- **Depends on:** [sase-b5.2](sase-b5.2.md) ✓ · ⧖ 2026-07-30
+- **Depends on:** [sase-b5.3](sase-b5.3.md) ✓ · ⧖ 2026-07-30
+- **Depends on:** [sase-b5.4](sase-b5.4.md) ✓ · ⧖ 2026-07-30
 
 ## Agents
 
@@ -29,6 +29,6 @@ repair: republish every generated bead page from the corrected projection, confi
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`f62e8cd`](https://github.com/sase-org/sase/commit/f62e8cd01713c934cb6e5fcf0374667805a78ceb) | feat(bead-pages): guard against misattributed commit links | [sase-b5.5](sase-b5.5.md) | 2026-07-30 13:31:35 |
+| sase | [`f62e8cd`](https://github.com/sase-org/sase/commit/f62e8cd01713c934cb6e5fcf0374667805a78ceb) | feat(bead-pages): guard against misattributed commit links | [sase-b5.5](sase-b5.5.md) | 2026-07-30 09:31:35 EDT |

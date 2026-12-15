@@ -26,7 +26,7 @@ agent-guidance: teach agents the `copy` field through the sase_questions skill s
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1vd.7](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1vd.7.md) | [sase-1vd.7](sase-1vd.7.md) | 1 |
+| [bbugyi200.athena.sase-1vd.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1vd.7/README.md) | [sase-1vd.7](sase-1vd.7.md) | 1 |
 
 ## Commits
 
@@ -41,7 +41,9 @@ agent-guidance: teach agents the `copy` field through the sase_questions skill s
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1vd.7][1] | Need the phase scope, design file, prior notes, and governing decisions before implementation | 1 |
+| read-by | [agent:sase-1vd.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1vd.7.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1vd.land/README.md
 
 <!-- sase:referenced-by:end -->

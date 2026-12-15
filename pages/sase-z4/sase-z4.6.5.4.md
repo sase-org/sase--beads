@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-z4.6.5](sase-z4.6.5.md) / sase-z4.6.5.4
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-z4.6.5.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-z4.6.5.land.md) · **Assignee:** `sase-z4.6.5.4.land`
-**Created:** 2026-09-10 17:42:13 EDT
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-z4.6.5.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-z4.6.5.land.md) · **Assignee:** `sase-z4.6.5.4.land`
+**Created:** 2026-09-10 17:42:13 EDT · **Closed:** 2026-09-14 08:47:41 EDT
 **Plan:** [202609/weighted\_capacity\_remaining\_acceptance.md](https://github.com/sase-org/sase--plans/blob/main/202609/weighted_capacity_remaining_acceptance.md)
 
 <!-- sase:links:start -->
@@ -45,8 +45,10 @@ VERIFICATION LIMIT: local venv is stale core 0.32.61 and missing agent_artifact_
 
 [2026-09-14T12:27:13Z · sase-z4.6.5.4.6.land] RESUMED LANDING 2026-09-14 (sase-z4.6.5.4.6.land) after child epic sase-z4.6.5.4.6 closed. NOT CLOSED: stopping here as ambiguous. VERIFIED COMPLETE: core-pin (the tree consumes core 0.34.26 with floor >=0.34.26; lineage wire and schema checks pass in the focused suites). monitor-gate-acceptance (child de85730bf6: real --next settlement, weight-2 timeout/crash reclaim, %auto shell gate claim reuse; all pass). snapshot-parity (tests/test_capacity_snapshot_parity.py passes at 8bd8fb891d). capacity-visual-corpus (the capacity strip still matches its goldens). The agents-pane visual lane IS red (local 114 failed; Full CI 34808346506 120 failed), but the diffs are footer keymap hints from 5be4f6ae32/a59ded7669 plus a model-alias ×2 chip, not the strip; filed as task sase-10u. Historical audit dispositions rechecked: the parent's .2 #1 / .3 #3 fleet, sdd_store, completion snapshot, display diff and marker-mutation nodes all pass now (263 passed in that run; the only failures are 2 new sase-10h zero-weight tests, noted on sase-10h). The .4 #1 body drift is superseded by the new footer-drift task plus the existing sase-x5 backlog. Epic symbols: none. BLOCKER: published-floors requires real published containing releases and a wheel-only minimum smoke, and this plan forbids treating source checkouts as release proof. PyPI still serves sase 0.17.1 and sase-research-artifacts 0.2.0 (release PRs #299 and #2 are open; research CI is now green). The user closed child phase sase-z4.6.5.4.6.3 saying releases are blocked until they fix the test suite and to verify another way; that source-integration proof is recorded on sase-z4.6.5.4.6 and sase-z5. Closing this epic, and then sase-z4.6.5 / sase-z4.6 / sase-z4, needs a user decision: accept the source-integration proof in place of published-wheel proof, or leave this open until SASE 0.17.2 and research 0.3.0 publish and the wheel-only smoke runs.
 
+[2026-09-14T12:47:41Z · sase-z4.6.5.4.6.land.f0] Closed by explicit user decision on 2026-09-14 accepting source-integration proof in place of the still-unavailable published SASE 0.17.2 and research 0.3.0 wheel cohort; publication is not claimed. Rechecked all five phases, child epic sase-z4.6.5.4.6, their notes, the linked plan, source, feature commits, and post-child drift through cb1076e855. Verified current core floor 0.34.26, authoritative lineage, real weight-2 monitor --next settlement, timeout/crash isolation, creation-time auto-gate claim reuse, non-blocking full-capacity gate answers, explicit-zero preservation, snapshot parity, deliberate capacity-strip goldens, research package compatibility, retired flag, and the repaired split audit paths. Focused current-tree regression: 100 passed, 1 skipped, 1 known failure in the later sase-10h zero-weight epic-monitor work; that deterministic failure is already recorded on active owner sase-10h and the original weighted lifecycle tests pass. The two commits after the child audit are compatible import/wait-notification changes. All proposed follow-ups retain their recorded dispositions; unrelated visual drift remains sase-10u and sase-x5. No epic-symbol entries.
+
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-z4.6.5.4.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-z4.6.5.4.land.md) | [sase-z4.6.5.4](sase-z4.6.5.4.md) | 0 |
+| [bbugyi200.athena.sase-z4.6.5.4.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-z4.6.5.4.land.md) | [sase-z4.6.5.4](sase-z4.6.5.4.md) | 0 |

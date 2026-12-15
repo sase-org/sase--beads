@@ -2,14 +2,14 @@
 
 [Bead Pages](../README.md) / [sase-4b](README.md) / sase-4b.1
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-4b.1`
-**Created:** 2026-06-03 19:57:02 UTC · **Closed:** 2026-06-03 20:14:02 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-4b.1`
+**Created:** 2026-06-03 15:57:02 EDT · **Closed:** 2026-06-03 16:13:13 EDT
 **Plan:** [202606/bob\_dataview\_reads.md](https://github.com/sase-org/sase--plans/blob/main/202606/bob_dataview_reads.md)
 
 ## Notes
 
-COMMIT: a478dd938 (Bob vault); SASE closeout: c133cc7b8
+[2026-07-27T19:11:49Z · sase-a1.6] COMMIT: a478dd938 (Bob vault); SASE closeout: c133cc7b8
 
 [2026-07-27T19:11:32Z · sase-a1.6] [2026-06-03T20:13:01Z · bryanbugyi34@gmail.com] (restored 2026-07-27) Phase 1 migration complete.
 
@@ -40,4 +40,4 @@ Verification:
 
 ## Dependencies
 
-- **Blocks:** [sase-4b.2](sase-4b.2.md) ✓
+- **Blocks:** [sase-4b.2](sase-4b.2.md) ✓ · ⧖ 2026-06-03

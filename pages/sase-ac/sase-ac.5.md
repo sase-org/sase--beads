@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-ac](README.md) / sase-ac.5
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ac.5` · **Size:** medium
-**Created:** 2026-07-28 11:41:49 UTC · **Closed:** 2026-07-28 12:41:06 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ac.5` · **Size:** medium
+**Created:** 2026-07-28 07:41:49 EDT · **Closed:** 2026-07-28 08:41:06 EDT
 **Plan:** [202607/xprompt\_project\_identity.md](https://github.com/sase-org/sase--plans/blob/main/202607/xprompt_project_identity.md)
 
 ## Description
@@ -19,7 +19,7 @@ core_parity: apply the same canonical-name namespacing and filtering to the Rust
 
 ## Dependencies
 
-- **Depends on:** [sase-ac.2](sase-ac.2.md) ✓
+- **Depends on:** [sase-ac.2](sase-ac.2.md) ✓ · ⧖ 2026-07-28
 
 ## Agents
 
@@ -29,6 +29,6 @@ core_parity: apply the same canonical-name namespacing and filtering to the Rust
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`sase-core@2034123`](https://github.com/sase-org/sase-core/commit/20341233d36bd492497a715fe0ac25985dd4eb28) | fix(xprompt): canonicalize project identities in catalog (sase-ac.5) | [sase-ac.5](sase-ac.5.md) | 2026-07-28 12:43:17 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@2034123`](https://github.com/sase-org/sase-core/commit/20341233d36bd492497a715fe0ac25985dd4eb28) | fix(xprompt): canonicalize project identities in catalog (sase-ac.5) | [sase-ac.5](sase-ac.5.md) | 2026-07-28 08:43:17 EDT |

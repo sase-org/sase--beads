@@ -2,10 +2,22 @@
 
 [Bead Pages](../README.md) / sase-at
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-at.land`
-**Created:** 2026-07-29 14:54:50 UTC · **Closed:** 2026-07-29 16:52:12 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-at.land`
+**Created:** 2026-07-29 10:54:50 EDT · **Closed:** 2026-07-29 12:52:12 EDT
 **Plan:** [202607/notification\_release\_report.md](https://github.com/sase-org/sase--plans/blob/main/202607/notification_release_report.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202607/notification_release_report.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202607/notification_release_report.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -21,12 +33,12 @@ Selecting a ci_watch release notification in ACE opens a beautiful, current repo
 
 ## Phases
 
-| Bead | Title | Status | Size | Agents | Commits |
-|---|---|---|---|---:|---:|
-| [sase-at.1](sase-at.1.md) | ViewReport action contract and report loader | ✓ closed | medium | 1 | 1 |
-| [sase-at.2](sase-at.2.md) | Report preview pane and full-screen report modal | ✓ closed | medium | 1 | 1 |
-| [sase-at.3](sase-at.3.md) | ci\_watch release ledger, published report, and notification wiring | ✓ closed | medium | 1 | 0 |
-| [sase-at.4](sase-at.4.md) | Documentation and end-to-end verification | ✓ closed | small | 1 | 2 |
+| Bead | Title | Status | Size | Created | Agents | Commits |
+|---|---|---|---|---|---:|---:|
+| [sase-at.1](sase-at.1.md) | ViewReport action contract and report loader | ✓ closed | medium | 2026-07-29 | 1 | 1 |
+| [sase-at.2](sase-at.2.md) | Report preview pane and full-screen report modal | ✓ closed | medium | 2026-07-29 | 1 | 1 |
+| [sase-at.3](sase-at.3.md) | ci\_watch release ledger, published report, and notification wiring | ✓ closed | medium | 2026-07-29 | 0 | 0 |
+| [sase-at.4](sase-at.4.md) | Documentation and end-to-end verification | ✓ closed | small | 2026-07-29 | 1 | 2 |
 
 ## Lineage
 
@@ -53,17 +65,16 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.sase-at.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-at.1/README.md) | [sase-at.1](sase-at.1.md) | 1 |
 | [bbugyi200.athena.sase-at.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-at.2/README.md) | [sase-at.2](sase-at.2.md) | 1 |
-| [bbugyi200.athena.sase-at.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-at.3/README.md) | [sase-at.3](sase-at.3.md) | 0 |
 | [bbugyi200.athena.sase-at.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-at.4/README.md) | [sase-at.4](sase-at.4.md) | 2 |
 | [bbugyi200.athena.sase-at.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-at.land/README.md) | [sase-at](README.md) | 2 |
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`73cc28b`](https://github.com/sase-org/sase/commit/73cc28b7c5e6df26486971d62e2a4ac55debcf26) | feat(notifications): add generic report action contract | [sase-at.1](sase-at.1.md) | 2026-07-29 15:13:58 |
-| [`1a4ad18`](https://github.com/sase-org/sase/commit/1a4ad1828148b7ae17fd9eaca457c82793224246) | feat(tui): add notification report viewer | [sase-at.2](sase-at.2.md) | 2026-07-29 15:42:29 |
-| [`7396862`](https://github.com/sase-org/sase/commit/7396862437c034428ca25b4244beb4f0f92d325b) | docs: document the ViewReport notification action | [sase-at.4](sase-at.4.md) | 2026-07-29 16:30:51 |
-| [`sase--plans@11fd5eb`](https://github.com/sase-org/sase--plans/commit/11fd5eba9c8c1cf39145e34637d75a85d55f0eb8) | docs: restore missing PROMPT backlinks on two plans | [sase-at.4](sase-at.4.md) | 2026-07-29 16:31:51 |
-| [`8013915`](https://github.com/sase-org/sase/commit/8013915ac54bb5dbd2730c101c27c3b3fee77712) | build: sync lockfile package version | [sase-at](README.md) | 2026-07-29 17:00:33 |
-| [`sase--plans@89409db`](https://github.com/sase-org/sase--plans/commit/89409db57f4c59af6dee7f6ff5a60768dde6f49a) | docs: finalize notification report epic plan | [sase-at](README.md) | 2026-07-29 17:01:42 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`73cc28b`](https://github.com/sase-org/sase/commit/73cc28b7c5e6df26486971d62e2a4ac55debcf26) | feat(notifications): add generic report action contract | [sase-at.1](sase-at.1.md) | 2026-07-29 11:13:58 EDT |
+| sase | [`1a4ad18`](https://github.com/sase-org/sase/commit/1a4ad1828148b7ae17fd9eaca457c82793224246) | feat(tui): add notification report viewer | [sase-at.2](sase-at.2.md) | 2026-07-29 11:42:29 EDT |
+| sase | [`7396862`](https://github.com/sase-org/sase/commit/7396862437c034428ca25b4244beb4f0f92d325b) | docs: document the ViewReport notification action | [sase-at.4](sase-at.4.md) | 2026-07-29 12:30:51 EDT |
+| sase--plans | [`sase--plans@11fd5eb`](https://github.com/sase-org/sase--plans/commit/11fd5eba9c8c1cf39145e34637d75a85d55f0eb8) | docs: restore missing PROMPT backlinks on two plans | [sase-at.4](sase-at.4.md) | 2026-07-29 12:31:51 EDT |
+| sase | [`8013915`](https://github.com/sase-org/sase/commit/8013915ac54bb5dbd2730c101c27c3b3fee77712) | build: sync lockfile package version | [sase-at](README.md) | 2026-07-29 13:00:33 EDT |
+| sase--plans | [`sase--plans@89409db`](https://github.com/sase-org/sase--plans/commit/89409db57f4c59af6dee7f6ff5a60768dde6f49a) | docs: finalize notification report epic plan | [sase-at](README.md) | 2026-07-29 13:01:42 EDT |

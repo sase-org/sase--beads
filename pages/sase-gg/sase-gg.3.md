@@ -19,7 +19,7 @@ detailrace: stop assuming two keypresses land inside the 150 ms debounce window;
 
 ## Dependencies
 
-- **Blocks:** [sase-gg.5](sase-gg.5.md) ◐ · ⧖ 2026-08-06
+- **Blocks:** [sase-gg.5](sase-gg.5.md) ✓ · ⧖ 2026-08-06
 
 ## Agents
 

@@ -2,14 +2,14 @@
 
 [Bead Pages](../README.md) / [sase-4z](README.md) / sase-4z.3
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-4z.3`
-**Created:** 2026-06-19 13:54:32 UTC · **Closed:** 2026-06-19 15:03:42 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-4z.3`
+**Created:** 2026-06-19 09:54:32 EDT · **Closed:** 2026-06-19 11:03:07 EDT
 **Plan:** /home/bryan/.sase/plans/202606/vcs\_project\_plus\_completion.md
 
 ## Notes
 
-COMMIT: a2c2c9e00
+[2026-07-27T21:35:54Z · sase-a1.land] COMMIT: a2c2c9e00
 
 [2026-07-27T21:35:54Z · sase-a1.land] [2026-06-19T15:02:55Z · bryanbugyi34@gmail.com] (restored 2026-07-27) Phase 3 implemented in ../sase-core (crates sase_core + sase_xprompt_lsp).
 
@@ -22,8 +22,8 @@ Tests (Rust): the shared golden-vector table asserted byte-identical via both th
 
 ## Dependencies
 
-- **Depends on:** [sase-4z.1](sase-4z.1.md) ✓
-- **Blocks:** [sase-4z.4](sase-4z.4.md) ✓
+- **Depends on:** [sase-4z.1](sase-4z.1.md) ✓ · ⧖ 2026-06-19
+- **Blocks:** [sase-4z.4](sase-4z.4.md) ✓ · ⧖ 2026-06-19
 
 ## Agents
 
@@ -33,6 +33,6 @@ Tests (Rust): the shared golden-vector table asserted byte-identical via both th
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`sase-core@ec412ca`](https://github.com/sase-org/sase-core/commit/ec412ca7eb5dbb04310f11eefec102e8ea467afc) | feat(editor): add vcs\_project completion context, builder, and transform (sase-4z.3) | [sase-4z.3](sase-4z.3.md) | 2026-06-19 15:05:09 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@ec412ca`](https://github.com/sase-org/sase-core/commit/ec412ca7eb5dbb04310f11eefec102e8ea467afc) | feat(editor): add vcs\_project completion context, builder, and transform (sase-4z.3) | [sase-4z.3](sase-4z.3.md) | 2026-06-19 11:05:09 EDT |

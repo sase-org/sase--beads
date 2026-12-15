@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-6c](README.md) / sase-6c.5
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-6c.5`
-**Created:** 2026-07-16 15:13:43 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-6c.5`
+**Created:** 2026-07-16 11:13:43 EDT
 **Plan:** [202607/tui\_pump\_stalls\_and\_startup.md](https://github.com/sase-org/sase--plans/blob/main/202607/tui_pump_stalls_and_startup.md)
 
 ## Description
@@ -13,7 +13,7 @@ Phase `verify` in approved epic plan `sase/repos/plans/202607/tui_pump_stalls_an
 
 ## Notes
 
-\## Verification Summary: End-to-end freeze and startup verification
+[2026-07-16T15:55:37Z · bryanbugyi34@gmail.com] ## Verification Summary: End-to-end freeze and startup verification
 
 **Status**: ✅ All verification tests PASSED
 
@@ -78,7 +78,7 @@ The verification confirms that typing, navigation, and startup responsiveness im
 
 ## Dependencies
 
-- **Depends on:** [sase-6c.1](sase-6c.1.md) ✓
-- **Depends on:** [sase-6c.2](sase-6c.2.md) ✓
-- **Depends on:** [sase-6c.3](sase-6c.3.md) ✓
-- **Depends on:** [sase-6c.4](sase-6c.4.md) ✓
+- **Depends on:** [sase-6c.1](sase-6c.1.md) ✓ · ⧖ 2026-07-16
+- **Depends on:** [sase-6c.2](sase-6c.2.md) ✓ · ⧖ 2026-07-16
+- **Depends on:** [sase-6c.3](sase-6c.3.md) ✓ · ⧖ 2026-07-16
+- **Depends on:** [sase-6c.4](sase-6c.4.md) ✓ · ⧖ 2026-07-16

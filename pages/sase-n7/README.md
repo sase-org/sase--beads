@@ -3,9 +3,25 @@
 [Bead Pages](../README.md) / sase-n7
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.03q](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.03q.md) · **Assignee:** `sase-n7.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.03q](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.03q.md) · **Assignee:** `sase-n7.land`
 **Created:** 2026-08-16 11:15:59 EDT · **Closed:** 2026-08-16 14:04:10 EDT
 **Plan:** [202608/tui\_startup\_monitor\_reconcile.md](https://github.com/sase-org/sase--plans/blob/main/202608/tui_startup_monitor_reconcile.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/tui_startup_monitor_reconcile.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:sase-ne][2] | the epic that surfaced this. Its phases bounded the reconciliation candidate query (9fe82045d) and moved the pass off the synchronous ACE disk load (39bdd6772), which is why this residual O(archive) call is no longer a startup stall and... |
+| related | [bead:sase-nj][3] | closed epic that caused this. Phase sase-n7.4 (39bdd6772) created the background reconciliation caller and phase sase-n7.2/n7.3 wrote the process-global counters that assume no concurrent caller. Its land agent recorded this diagnosis bu... |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/tui_startup_monitor_reconcile.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-ne/README.md
+[3]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-nj/README.md
+
+<!-- sase:links:end -->
 
 ## Description
 

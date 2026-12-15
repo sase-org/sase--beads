@@ -2,9 +2,29 @@
 
 [Bead Pages](../README.md) / sase-mk
 
-**Status:** ◐ in_progress · **Type:** ◆ task · **+1 reports:** +2
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.034](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.034.md) · **Assignee:** `sase-mk` · **Size:** small
-**Created:** 2026-08-15 21:04:20 EDT
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** · untyped · **+1 reports:** +2
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.034](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.034.md) · **Assignee:** `sase-mk` · **Size:** small
+**Created:** 2026-08-15 21:04:20 EDT · **Closed:** 2026-08-24 13:30:30 EDT
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:sase-mq][1] | in-progress task for a different root cause in the same gate (private ACE provider-routing symbols imported by non-test files); its failure is currently masked because this epic-symbol validation error aborts symvision first. Same recurr... |
+| related | [bead:sase-o7][2] | in-progress bead for a different standing symvision red on master (private ACE provider-routing symbols imported by non-test files). Not a duplicate: that one is about symbol visibility, this one is about whitelist lifecycle. Named becau... |
+| related | [bead:sase-pm][3] | also a pre-existing symvision failure on master, but the opposite rule (private symbols imported by non-test files in the ACE provider-routing modules). Fixes could touch the same gate but not the same symbols; sase-mk is still in progress. |
+| related | [bead:sase-ta][4] | same Symvision private-import gate blocker pattern, but different symbols/files |
+| related | [bead:sase-tb][5] | Earlier instance of the same symvision private-import gate blocker in other modules; useful precedent for how the promote-or-inline decision was made |
+
+[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-mq/README.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-o7/README.md
+[3]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-pm/README.md
+[4]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-ta/README.md
+[5]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-tb/README.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -50,7 +70,7 @@ Likely fix: either make the listed private symbols public (with a real docstring
 
 ```mermaid
 flowchart TD
-    n0["sase-mk: Pre-existing symvision lint failure on master: private ACE provider-routing/misc symbols imported by non-test files [in_progress]"]
+    n0["sase-mk: Pre-existing symvision lint failure on master: private ACE provider-routing/misc symbols imported by non-test files [closed]"]
 ```
 
 ## Agents

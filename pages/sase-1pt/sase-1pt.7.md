@@ -42,10 +42,12 @@ enqueue-only: replace the commit path's prompt-archive publish and both drains w
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1pt.6][1] | Verify the later enqueue-only phase is still open before reserving publisher API use | 1 |
-| read-by | [agent:sase-1pt.7][2] | Need the phase scope and design file | 1 |
+| read-by | [agent:research.39.grk][1] | Need the phase that switched commit workflow to background enqueue | 2 |
+| read-by | [agent:sase-1pt.6][2] | Verify the later enqueue-only phase is still open before reserving publisher API use | 1 |
+| read-by | [agent:sase-1pt.7][3] | Need the phase scope and design file | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1pt.6/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1pt.7/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.39.grk/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1pt.6/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1pt.7/README.md
 
 <!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-18f](README.md) / sase-18f.6
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0rh](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0rh.md) · **Assignee:** `sase-18f.6` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0rh](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0rh.md) · **Assignee:** `sase-18f.6` · **Size:** small
 **Created:** 2026-09-24 17:19:00 EDT · **Closed:** 2026-09-24 18:13:36 EDT
 **Plan:** [202609/green\_just\_check.md](https://github.com/sase-org/sase--plans/blob/main/202609/green_just_check.md)
 

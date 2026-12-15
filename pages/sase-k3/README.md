@@ -7,6 +7,18 @@
 **Created:** 2026-08-12 11:36:00 EDT · **Closed:** 2026-08-12 15:17:15 EDT
 **Plan:** [202608/ace\_startup\_critical\_path.md](https://github.com/sase-org/sase--plans/blob/main/202608/ace_startup_critical_path.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/ace_startup_critical_path.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/ace_startup_critical_path.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Warm `sase ace` time-to-interactive drops from roughly 3.5–4 s to under 2 s on athena, the part of startup that grows with every dismissed agent stops growing, and a durable startup telemetry record makes both claims checkable in a real terminal instead of modelled from component measurements.

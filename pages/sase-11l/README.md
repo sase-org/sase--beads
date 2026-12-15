@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-11l
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0ls](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0ls.md) · **Assignee:** `sase-11l.land`
-**Created:** 2026-09-15 22:45:58 EDT
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0ls](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0ls.md) · **Assignee:** `sase-11l.land`
+**Created:** 2026-09-15 22:45:58 EDT · **Closed:** 2026-09-26 12:43:06 EDT
 **Plan:** [202609/hold\_directive.md](https://github.com/sase-org/sase--plans/blob/main/202609/hold_directive.md)
 
 <!-- sase:links:start -->
@@ -14,6 +14,8 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202609/hold_directive.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 7 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202609/hold_directive.md
 
@@ -48,6 +50,8 @@ All nine PROPOSED FOLLOW-UP outcomes, to preserve in the eventual close note:
 
 The task triage included all-status searches, the last-week task sweep, and all active-epic descriptions. After the child lands, re-read this audit, descendants/notes, linked plans and post-child drift, then perform the original normal landing only when complete. Do not force-close this epic to bypass readiness.
 
+[2026-09-26T16:43:06Z · sase-1aq.2] LANDING CLOSE 2026-09-26 (sase-1aq.2, recovering abandoned lander sase-11l.land idle 8d): phases .1-.10 CLOSED (original), repair epic sase-11l.11 CLOSED this turn with current-tree verification (115 focused hold tests pass; installed core 0.34.73 exposes selector + deadlock bindings; source pin 9f86897f; floor >=0.34.71; no epic-symbols). Phase-10 concern (epic note #1) resolved long ago: core removal in 8d5341a, Python removal in a60210501. Preserved nine follow-up dispositions from 2026-09-18 audit: (1) libpython -> sase-xv owns; (2) missing research -> corroborated sase-u3, report intact; (3) usage-probe temp guard -> fixed 2c46c84b7; (4) sase_questions phrase -> fixed e17d4e0c0/fb1e7f576, evidence to sase-11z; (5) persistent capture counts -> was required, now landed in .11.3; (6) memory docs -> READY task sase-134 (blocked on this close, now unblocked); (7) stale core floor -> now >=0.34.71 published complete (sase-10d/sase-12y.4 own remainder); (8) twelve historical failures -> sase-120/121/12c/12d/12e/12g/12h own listed nodes, five repaired; (9) moved config-test node -> fixed 88175f34f, evidence to sase-122. Release identity: source pin 9f86897f, sase-core-rs 0.34.73, floor >=0.34.71,<0.35.0. Linked plans hold_directive.md + hold_landing_repairs.md (+ nested surface/launch_arming) marked done.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -57,7 +61,7 @@ The task triage included all-status searches, the last-week task sweep, and all 
 | [sase-11l.2](sase-11l.2.md) | Rust hold-record store and bindings | ✓ closed | large | 2026-09-15 | 1 | 2 |
 | [sase-11l.3](sase-11l.3.md) | hold-barrier blocker at runner-slot admission | ✓ closed | large | 2026-09-15 | 1 | 2 |
 | [sase-11l.4](sase-11l.4.md) | sase agent hold command group | ✓ closed | large | 2026-09-15 | 1 | 1 |
-| [sase-11l.5](sase-11l.5.md) | The %hold prompt directive | ✓ closed | large | 2026-09-15 | 1 | 0 |
+| [sase-11l.5](sase-11l.5.md) | The %hold prompt directive | ✓ closed | large | 2026-09-15 | 0 | 0 |
 | [sase-11l.6](sase-11l.6.md) | Completion and LSP for %hold | ✓ closed | medium | 2026-09-15 | 1 | 2 |
 | [sase-11l.7](sase-11l.7.md) | Hold un-dispatched proc units | ✓ closed | medium | 2026-09-15 | 1 | 2 |
 | [sase-11l.8](sase-11l.8.md) | TUI, doctor, and deadlock visibility | ✓ closed | medium | 2026-09-15 | 1 | 1 |
@@ -67,10 +71,10 @@ The task triage included all-status searches, the last-week task sweep, and all 
 
 ```mermaid
 flowchart TD
-    n0["sase-11l: %hold: a reverse-%wait admission barrier [in_progress]"]
+    n0["sase-11l: %hold: a reverse-%wait admission barrier [closed]"]
     n1["sase-11l.1: Allow %queue capacity on proc units [closed]"]
     n2["sase-11l.10: Remove the agent_holds flag and close out [closed]"]
-    n3["sase-11l.11: Complete hold admission and visibility after the landing audit [in_progress]"]
+    n3["sase-11l.11: Complete hold admission and visibility after the landing audit [closed]"]
     n4["sase-11l.11.1: Unify hold selectors and effective tribe identity [closed]"]
     n5["sase-11l.11.2: Order hold arming with agent and proc admission [closed]"]
     n6["sase-11l.11.3: Persist capture summaries and report expiry releases [closed]"]
@@ -145,13 +149,14 @@ flowchart TD
 
 ## Dependencies
 
-- **Blocks:** [sase-134](../sase-134/README.md) ◇ · ⧖ 2026-09-18
+- **Blocks:** [sase-134](../sase-134/README.md) ✓ · ⧖ 2026-09-18
+- **Blocks:** [sase-1ae.4](../sase-1ae/sase-1ae.4.md) ✓ · ⧖ 2026-09-26
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-11l.1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-11l.1.md) | [sase-11l.1](sase-11l.1.md) | 2 |
+| [bbugyi200.athena.sase-11l.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-11l.1.md) | [sase-11l.1](sase-11l.1.md) | 2 |
 | [bbugyi200.athena.sase-11l.10](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-11l.10.md) | [sase-11l.10](sase-11l.10.md) | 1 |
 | [bbugyi200.athena.sase-11l.11.1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-11l.11.1.md) | [sase-11l.11.1](sase-11l.11.1.md) | 2 |
 | [bbugyi200.athena.sase-11l.11.2](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-11l.11.2.md) | [sase-11l.11.2](sase-11l.11.2.md) | 1 |
@@ -159,23 +164,19 @@ flowchart TD
 | [bbugyi200.athena.sase-11l.11.4](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-11l.11.4.md) | [sase-11l.11.4](sase-11l.11.4.md) | 2 |
 | [bbugyi200.athena.sase-11l.11.5.1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-11l.11.5.1.md) | [sase-11l.11.5.1](sase-11l.11.5.1.md) | 1 |
 | [bbugyi200.athena.sase-11l.11.5.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-11l.11.5.land.md) | [sase-11l.11.5](sase-11l.11.5.md) | 2 |
-| [bbugyi200.athena.sase-11l.11.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-11l.11.land.md) | [sase-11l.11](sase-11l.11.md) | 0 |
 | [bbugyi200.athena.sase-11l.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-11l.2/README.md) | [sase-11l.2](sase-11l.2.md) | 2 |
-| [bbugyi200.athena.sase-11l.3](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-11l.3.md) | [sase-11l.3](sase-11l.3.md) | 2 |
-| [bbugyi200.athena.sase-11l.4](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-11l.4.md) | [sase-11l.4](sase-11l.4.md) | 1 |
-| [bbugyi200.athena.sase-11l.5](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-11l.5.md) | [sase-11l.5](sase-11l.5.md) | 0 |
-| [bbugyi200.athena.sase-11l.5.1.1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-11l.5.1.1.md) | [sase-11l.5.1.1](sase-11l.5.1.1.md) | 2 |
-| [bbugyi200.athena.sase-11l.5.1.2](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-11l.5.1.2.md) | [sase-11l.5.1.2](sase-11l.5.1.2.md) | 0 |
+| [bbugyi200.athena.sase-11l.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-11l.3.md) | [sase-11l.3](sase-11l.3.md) | 2 |
+| [bbugyi200.athena.sase-11l.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-11l.4.md) | [sase-11l.4](sase-11l.4.md) | 1 |
+| [bbugyi200.athena.sase-11l.5.1.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-11l.5.1.1.md) | [sase-11l.5.1.1](sase-11l.5.1.1.md) | 2 |
 | [bbugyi200.athena.sase-11l.5.1.2.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-11l.5.1.2.1.1/README.md) | [sase-11l.5.1.2.1.1](sase-11l.5.1.2.1.1.md) | 1 |
 | [bbugyi200.athena.sase-11l.5.1.2.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-11l.5.1.2.1.2/README.md) | [sase-11l.5.1.2.1.2](sase-11l.5.1.2.1.2.md) | 1 |
 | [bbugyi200.athena.sase-11l.5.1.2.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-11l.5.1.2.1.4/README.md) | [sase-11l.5.1.2.1.4](sase-11l.5.1.2.1.4.md) | 1 |
-| [bbugyi200.athena.sase-11l.5.1.2.1.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-11l.5.1.2.1.land.md) | [sase-11l.5.1.2.1](sase-11l.5.1.2.1.md) | 1 |
+| [bbugyi200.athena.sase-11l.5.1.2.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-11l.5.1.2.1.land.md) | [sase-11l.5.1.2.1](sase-11l.5.1.2.1.md) | 1 |
 | [bbugyi200.athena.sase-11l.5.1.3](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-11l.5.1.3.md) | [sase-11l.5.1.3](sase-11l.5.1.3.md) | 1 |
 | [bbugyi200.athena.sase-11l.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-11l.6/README.md) | [sase-11l.6](sase-11l.6.md) | 2 |
 | [bbugyi200.athena.sase-11l.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-11l.7/README.md) | [sase-11l.7](sase-11l.7.md) | 2 |
 | [bbugyi200.athena.sase-11l.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-11l.8/README.md) | [sase-11l.8](sase-11l.8.md) | 1 |
 | [bbugyi200.athena.sase-11l.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-11l.9/README.md) | [sase-11l.9](sase-11l.9.md) | 2 |
-| [bbugyi200.athena.sase-11l.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-11l.land.md) | [sase-11l](README.md) | 0 |
 
 ## Commits
 
@@ -213,3 +214,27 @@ flowchart TD
 | sase | [`0fc51c2`](https://github.com/sase-org/sase/commit/0fc51c29981ff59c742ae5261267a1acd9e2d2fb) | chore(core): ratchet hold-deadlock source pin | [sase-11l.11.5.1](sase-11l.11.5.1.md) | 2026-09-19 06:09:20 EDT |
 | sase | [`48d0a69`](https://github.com/sase-org/sase/commit/48d0a69287b73187704633273473296143167e58) | chore(hold): persist sase-11l.11 land continuation checkpoint | [sase-11l.11.5](sase-11l.11.5.md) | 2026-09-19 08:32:28 EDT |
 | sase--plans | [`sase--plans@1e7b8ca`](https://github.com/sase-org/sase--plans/commit/1e7b8ca4c388fc6d73728545b4dcc71b37a22a04) | docs(plan): mark hold\_deadlock\_core\_pin done | [sase-11l.11.5](sase-11l.11.5.md) | 2026-09-19 08:35:55 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.d.cld][1] | Audit memory beads: check epic status | 2 |
+| read-by | [agent:research.d.final][2] | Check whether epics blocking memory beads sase-134/sase-ya/sase-sa/sase-16r have closed, for consolidated memory bead audit | 2 |
+| read-by | [agent:research.d.gem][3] | Checking sase-11l completion status for sase-134 audit | 1 |
+| read-by | [agent:research.d.grk][4] | Need hold epic phase statuses to time the %hold memory recommendation | 3 |
+| read-by | [agent:research.q.cdx][5] | Check whether the prerequisite capacity, fleet, service, and refresh contracts for roadmap E7-E8 have settled | 1 |
+| read-by | [agent:research.q.grk][6] | Check original capacity epic disposition and E7/E8 prerequisite epics | 1 |
+| read-by | [agent:sase-1aq.10.5][7] | publish_memory gate check on landed contracts | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.d.cld/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.d.final/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.d.gem/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.d.grk/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.q.cdx/README.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.q.grk/README.md
+[7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1aq.10.5/README.md
+
+<!-- sase:referenced-by:end -->

@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-6k](README.md) / sase-6k.5
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-6k.5`
-**Created:** 2026-07-17 15:25:55 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-6k.5`
+**Created:** 2026-07-17 11:25:55 EDT
 **Plan:** [202607/telemetry\_inhouse\_graphs.md](https://github.com/sase-org/sase--plans/blob/main/202607/telemetry_inhouse_graphs.md)
 
 ## Description
@@ -13,13 +13,15 @@
 
 ## Notes
 
-COMMIT: 24b65eba0
+[2026-07-17T18:08:23Z · bryanbugyi34@gmail.com] COMMIT: 24b65eba0
+
+[2026-07-30T22:02:12Z · bryanbugyi34@gmail.com] [2026-07-17T18:03:27Z · bryanbugyi34@gmail.com] (restored 2026-07-30) Implemented the Admin Center Telemetry tab with lazy worker-backed local-store loading, stat tiles, eight subsystem chart sets, time-range/subsystem controls, visibility-gated refresh, command/help integration, unit coverage, and loading/empty/populated PNG snapshots. Full just check passes.
 
 ## Dependencies
 
-- **Depends on:** [sase-6k.2](sase-6k.2.md) ✓
-- **Depends on:** [sase-6k.3](sase-6k.3.md) ✓
-- **Blocks:** [sase-6k.6](sase-6k.6.md) ✓
+- **Depends on:** [sase-6k.2](sase-6k.2.md) ✓ · ⧖ 2026-07-17
+- **Depends on:** [sase-6k.3](sase-6k.3.md) ✓ · ⧖ 2026-07-17
+- **Blocks:** [sase-6k.6](sase-6k.6.md) ✓ · ⧖ 2026-07-17
 
 ## Agents
 
@@ -29,6 +31,6 @@ COMMIT: 24b65eba0
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`79f0a1b`](https://github.com/sase-org/sase/commit/79f0a1b4730c5d2b0d5ce04748abbfe9f63c4d8a) | feat(tui): add Admin Center telemetry dashboard (sase-6k.5) | [sase-6k.5](sase-6k.5.md) | 2026-07-17 18:08:30 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`79f0a1b`](https://github.com/sase-org/sase/commit/79f0a1b4730c5d2b0d5ce04748abbfe9f63c4d8a) | feat(tui): add Admin Center telemetry dashboard (sase-6k.5) | [sase-6k.5](sase-6k.5.md) | 2026-07-17 14:08:30 EDT |

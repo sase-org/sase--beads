@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-bd](README.md) / sase-bd.6
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-bd.6` · **Size:** small
-**Created:** 2026-07-30 17:45:03 UTC · **Closed:** 2026-07-30 18:35:15 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-bd.6` · **Size:** small
+**Created:** 2026-07-30 13:45:03 EDT · **Closed:** 2026-07-30 14:35:15 EDT
 **Plan:** [202607/bead\_close\_integrity.md](https://github.com/sase-org/sase--plans/blob/main/202607/bead_close_integrity.md)
 
 ## Description
@@ -17,8 +17,8 @@ history-notes: label close events the reducer treated as redundant so a timeline
 
 ## Dependencies
 
-- **Depends on:** [sase-bd.1](sase-bd.1.md) ✓
-- **Blocks:** [sase-bd.7](sase-bd.7.md) ✓
+- **Depends on:** [sase-bd.1](sase-bd.1.md) ✓ · ⧖ 2026-07-30
+- **Blocks:** [sase-bd.7](sase-bd.7.md) ✓ · ⧖ 2026-07-30
 
 ## Agents
 
@@ -28,6 +28,6 @@ history-notes: label close events the reducer treated as redundant so a timeline
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`6521dd3`](https://github.com/sase-org/sase/commit/6521dd3c28b95ef49731a154f87ced3c5dc500a7) | feat(bead): label redundant close history | [sase-bd.6](sase-bd.6.md) | 2026-07-30 18:37:48 |
+| sase | [`6521dd3`](https://github.com/sase-org/sase/commit/6521dd3c28b95ef49731a154f87ced3c5dc500a7) | feat(bead): label redundant close history | [sase-bd.6](sase-bd.6.md) | 2026-07-30 14:37:48 EDT |

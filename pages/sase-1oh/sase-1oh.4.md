@@ -17,12 +17,6 @@ stranded-close: when the host commit finalizer fails to land the work of a turn 
 
 Source-task sase-yo evidence for the outer lander: a failed host commit now reopens every still-current done close from that run, including parent plans in a phase/plan chain, with one CompletionFailureRecovered fact and STITCH FAILED note per episode; current-repo landing proof is required before suppression; recovery-store commit retries independently of already_applied; diagnostics are redacted. Leave sase-yo and outer epic sase-1oh open. Follow-ups remain sase-1on, sase-1oo, sase-1oj. Parent decisions secret_scan=build and dormant_flakes=close honored. No memory edits.
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1oh.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1oh.4.md) | [sase-1oh.4](sase-1oh.4.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

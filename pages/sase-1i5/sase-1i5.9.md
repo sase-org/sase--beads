@@ -22,8 +22,14 @@ release: publish a sase-core release containing sase's pin, ratchet the release 
 - **Depends on:** [sase-1i5.7](sase-1i5.7.md) ✓ · ⧖ 2026-10-08
 - **Depends on:** [sase-1i5.8](sase-1i5.8.md) ✓ · ⧖ 2026-10-08
 
-## Agents
+<!-- sase:referenced-by:start -->
 
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1i5.9](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1i5.9.md) | [sase-1i5.9](sase-1i5.9.md) | 0 |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.3a.grk][1] | Need remaining candidate details, umbrella j0 state, leftover 1i5.9 release phase, and 1qu leftover from j7 | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.3a.grk/README.md
+
+<!-- sase:referenced-by:end -->

@@ -43,9 +43,3 @@ Actions taken: sase-ct left IN_PROGRESS (not closed) per plan:202608/flake_class
 - **Depends on:** [sase-h8.10.1](sase-h8.10.1.md) ✓ · ⧖ 2026-08-08
 - **Depends on:** [sase-h8.10.2](sase-h8.10.2.md) ✓ · ⧖ 2026-08-08
 - **Depends on:** [sase-h8.10.3](sase-h8.10.3.md) ✓ · ⧖ 2026-08-08
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-h8.10.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-h8.10.4/README.md) | [sase-h8.10.4](sase-h8.10.4.md) | 0 |

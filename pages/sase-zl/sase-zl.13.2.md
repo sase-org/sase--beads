@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-zl.13](sase-zl.13.md) / sase-zl.13.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-zl.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-zl.land.md) · **Assignee:** `sase-zl.13.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-zl.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-zl.land.md) · **Assignee:** `sase-zl.13.2` · **Size:** medium
 **Created:** 2026-09-11 23:43:27 EDT · **Closed:** 2026-09-12 02:08:12 EDT
 **Plan:** [202609/monitor\_continuation\_landing\_repairs.md](https://github.com/sase-org/sase--plans/blob/main/202609/monitor_continuation_landing_repairs.md)
 

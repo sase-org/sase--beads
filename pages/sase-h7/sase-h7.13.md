@@ -7,6 +7,18 @@
 **Created:** 2026-08-07 23:11:52 EDT · **Closed:** 2026-08-08 00:45:13 EDT
 **Plan:** [202608/gate\_inputs\_landing.md](https://github.com/sase-org/sase--plans/blob/main/202608/gate_inputs_landing.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/gate_inputs_landing.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/gate_inputs_landing.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 The gate input-collection epic lands green: a custom gate whose option declares a raw required property is creatable and answerable again instead of rejected at creation, sase-telegram's custom-gate suite passes against this repo's validation, the conformance matrix asserts the mobile leg the epic actually shipped, submitted secrets stay out of journal.jsonl, and the epic's two input-enforcement layers agree.

@@ -15,12 +15,6 @@ watchdog: install a self-removing hourly crontab watchdog that relaunches this e
 
 [2026-11-03T16:22:29Z · sase-1r2.1] Installed self-removing hourly crontab watchdog for epic sase-1r2. Proven: sh -n ok; WATCHDOG_DRY=1 with boot_id=test found live agent sase-1r2.land and reported no action; real run exited 0 with "same boot; no action"; crontab diff is exactly one added line (23 * * * * ... # sase-epic-watchdog:sase-1r2). epic-symbols empty. Removal: sh /home/bryan/.local/state/sase-epic-watchdog/sase-1r2/watchdog.sh remove
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1r2.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1r2.1/README.md) | [sase-1r2.1](sase-1r2.1.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

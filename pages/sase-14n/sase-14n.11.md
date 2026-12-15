@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-14n](README.md) / sase-14n.11
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0oe](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0oe.md) · **Assignee:** `sase-14n.11` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0oe](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0oe.md) · **Assignee:** `sase-14n.11` · **Size:** medium
 **Created:** 2026-09-20 17:14:19 EDT · **Closed:** 2026-09-20 19:43:43 EDT
 **Plan:** [202609/fix\_triaged\_bug\_and\_ci\_beads.md](https://github.com/sase-org/sase--plans/blob/main/202609/fix_triaged_bug_and_ci_beads.md)
 
@@ -32,3 +32,15 @@ doctor_pools: expand each alias pool's members in the model-advisory check so it
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`4703e91`](https://github.com/sase-org/sase/commit/4703e9107b8fc2ce7a136f67955f8c2d3dce166a) | fix(doctor): warn on every advisory-flagged alias pool member | [sase-14n.11](sase-14n.11.md) | 2026-09-20 19:45:30 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.29.cld][1] | Verify a successful Muse post-turn wake closed its bead (headless early-exit research) | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.29.cld/README.md
+
+<!-- sase:referenced-by:end -->

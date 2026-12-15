@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | related | [bead:sase-1fy][1] | Proposing phase: note #1 recorded the five xdist failures and the FrontmatterPanel.on_mount teardown errors |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1fy/README.md
 
@@ -39,20 +39,16 @@ streaming-validation: exercise a gated fake Muse through the mounted TUI, captur
 - **Depends on:** [sase-1fu.2](sase-1fu.2.md) ✓ · ⧖ 2026-10-03
 - **Depends on:** [sase-1fu.3](sase-1fu.3.md) ✓ · ⧖ 2026-10-03
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1fu.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1fu.4.md) | [sase-1fu.4](sase-1fu.4.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1fu.4--5][1] | Verify the clean-base check follow-up note before phase closure | 3 |
+| read-by | [agent:research.0r.grk][1] | Need verification phase notes for Muse streaming path | 1 |
+| read-by | [agent:sase-1fu.4--5][2] | Verify the clean-base check follow-up note before phase closure | 3 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1fu.4.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.0r.grk/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1fu.4.md
 
 <!-- sase:referenced-by:end -->

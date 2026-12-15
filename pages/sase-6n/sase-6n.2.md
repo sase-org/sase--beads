@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-6n](README.md) / sase-6n.2
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-6n.2`
-**Created:** 2026-07-17 21:34:56 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-6n.2`
+**Created:** 2026-07-17 17:34:56 EDT
 **Plan:** [202607/agent\_clans\_families\_tribes.md](https://github.com/sase-org/sase--plans/blob/main/202607/agent_clans_families_tribes.md)
 
 ## Description
@@ -13,14 +13,16 @@
 
 ## Notes
 
-COMMIT: f3bc42caa
+[2026-07-17T22:42:49Z · bryanbugyi34@gmail.com] COMMIT: f3bc42caa
+
+[2026-07-30T22:02:47Z · bryanbugyi34@gmail.com] [2026-07-17T22:41:38Z · bryanbugyi34@gmail.com] (restored 2026-07-30) COMMIT: 089907e6e
 
 ## Dependencies
 
-- **Depends on:** [sase-6n.1](sase-6n.1.md) ✓
-- **Blocks:** [sase-6n.4](sase-6n.4.md) ✓
-- **Blocks:** [sase-6n.5](sase-6n.5.md) ✓
-- **Blocks:** [sase-6n.6](sase-6n.6.md) ✓
+- **Depends on:** [sase-6n.1](sase-6n.1.md) ✓ · ⧖ 2026-07-17
+- **Blocks:** [sase-6n.4](sase-6n.4.md) ✓ · ⧖ 2026-07-17
+- **Blocks:** [sase-6n.5](sase-6n.5.md) ✓ · ⧖ 2026-07-17
+- **Blocks:** [sase-6n.6](sase-6n.6.md) ✓ · ⧖ 2026-07-17
 
 ## Agents
 
@@ -30,6 +32,6 @@ COMMIT: f3bc42caa
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`f3bc42c`](https://github.com/sase-org/sase/commit/f3bc42caaee2d60fdfa1fee6e49d9c8ed7631fc5) | feat(xprompt)!: replace parallel family launches with clans (sase-6n.2) | [sase-6n.2](sase-6n.2.md) | 2026-07-17 22:42:43 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`f3bc42c`](https://github.com/sase-org/sase/commit/f3bc42caaee2d60fdfa1fee6e49d9c8ed7631fc5) | feat(xprompt)!: replace parallel family launches with clans (sase-6n.2) | [sase-6n.2](sase-6n.2.md) | 2026-07-17 18:42:43 EDT |

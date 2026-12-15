@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-5l](README.md) / sase-5l.10
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-5l.10`
-**Created:** 2026-07-08 05:13:57 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-5l.10`
+**Created:** 2026-07-08 01:13:57 EDT
 **Plan:** [sdd/plans/202607/sase\_doctor\_diagnostics.md](https://github.com/sase-org/sase--plans/blob/main/sdd/plans/202607/sase_doctor_diagnostics.md)
 
 ## Description
@@ -13,12 +13,14 @@ Add two deep, conditional chezmoi checks. resources.chezmoi: SKIP unless use_che
 
 ## Notes
 
-COMMIT: 1db06a547
+[2026-07-08T20:39:16Z · bryanbugyi34@gmail.com] COMMIT: 1db06a547
+
+[2026-07-30T21:45:00Z · bryanbugyi34@gmail.com] [2026-07-08T20:35:55Z · bryanbugyi34@gmail.com] (restored 2026-07-30) Implemented resources.chezmoi and config.skills.applied deep checks with focused tests. Validation: focused pytest passed; just check passes fmt/ruff/mypy then fails on existing pyvision private-import audit outside the files touched for this bead.
 
 ## Dependencies
 
-- **Blocks:** [sase-5l.11](sase-5l.11.md) ✓
-- **Depends on:** [sase-5l.9](sase-5l.9.md) ✓
+- **Blocks:** [sase-5l.11](sase-5l.11.md) ✓ · ⧖ 2026-07-08
+- **Depends on:** [sase-5l.9](sase-5l.9.md) ✓ · ⧖ 2026-07-08
 
 ## Agents
 
@@ -28,6 +30,6 @@ COMMIT: 1db06a547
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`1db06a5`](https://github.com/sase-org/sase/commit/1db06a547c618912538a50434fb646b933a7fe38) | feat(doctor): add deep chezmoi skill diagnostics (sase-5l.10) | [sase-5l.10](sase-5l.10.md) | 2026-07-08 20:39:16 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`1db06a5`](https://github.com/sase-org/sase/commit/1db06a547c618912538a50434fb646b933a7fe38) | feat(doctor): add deep chezmoi skill diagnostics (sase-5l.10) | [sase-5l.10](sase-5l.10.md) | 2026-07-08 16:39:16 EDT |

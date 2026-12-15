@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-124](README.md) / sase-124.7
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0mc](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0mc.md) · **Assignee:** `sase-124.7` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0mc](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0mc.md) · **Assignee:** `sase-124.7` · **Size:** medium
 **Created:** 2026-09-17 10:59:47 EDT · **Closed:** 2026-09-17 16:59:39 EDT
 **Plan:** [202609/agents\_tab\_freshness.md](https://github.com/sase-org/sase--plans/blob/main/202609/agents_tab_freshness.md)
 
@@ -31,9 +31,3 @@ verify: capture before/after trace, perf, and stall data on athena against the a
 - **Depends on:** [sase-124.4](sase-124.4.md) ✓ · ⧖ 2026-09-17
 - **Depends on:** [sase-124.5](sase-124.5.md) ✓ · ⧖ 2026-09-17
 - **Depends on:** [sase-124.6](sase-124.6.md) ✓ · ⧖ 2026-09-17
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-124.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-124.7/README.md) | [sase-124.7](sase-124.7.md) | 0 |

@@ -34,3 +34,15 @@ goldens: regenerate the six agents_deck_view PNG goldens with the targeted updat
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`0e50e69`](https://github.com/sase-org/sase/commit/0e50e69ace0599efe0fa9ebb18d0a56129a6a964) | test(ace-tui): rebaseline six agents\_deck\_view PNG goldens (sase-1b1.8.4.2) | [sase-1b1.8.4.2](sase-1b1.8.4.2.md) | 2026-09-27 19:13:16 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1b1.8.4.land][1] | Need the child scope and notes | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1b1.8.4.land/README.md
+
+<!-- sase:referenced-by:end -->

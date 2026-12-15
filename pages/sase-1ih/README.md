@@ -14,16 +14,22 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202610/tools_bg_split_tool_run_visibility.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:sase-1yp][2] | In-progress epic touches ToolRun glance surfaces and test_ace_png_snapshots_tool_runs_header.py; coordinate to avoid colliding edits and golden churn |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202610/tools_bg_split_tool_run_visibility.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1yp/README.md
 
 <!-- sase:links:end -->
 
 ## Description
 
 The top bar tells the truth: a `tools:` group shows every live `sase tool` run on the machine with the ⚒ identity (ledger-sourced, fresh on every tab, never a false zero), and `bg:` shows only the TUI's own background procs. Each run is drawn exactly once. Every Agents-tab surface (concrete rows, session containers, local clan rows, tribe titles including rail and collapsed titles, and selection headers) shows ⚒ where the work is happening.
+
+## Notes
+
+[2026-10-30T08:44:55Z · sase-1ou.6.land--3] DISCOVERED ISSUE relayed by sase-1ou.6.land--3: both scheduled Full CI 40976564464/f94ad24a4a and 41011050293/20dc76bd09 fail tests/ace/tui/visual/test_ace_png_snapshots_tool_runs_header.py::test_tool_runs_header_chips_png_snapshots at line138 waiting for the header state. Complete capture logs and manifests contain this same failing node (both runs: 7 failed, 1397 passed, 1 skipped). The latest change to this test is this epic's c04b04d9e6 (sase-1ih.3), which moved patch_startup_loaders ahead of seeding because the helper clears the glance snapshot. The header tools/bg split is this epic's scope, so record this residual acceptance evidence here rather than creating a duplicate unrelated task. The source is untouched by the Files repair. CI artifact ids 12944447782 and 12959522056 retain full manifests/capture logs; console output truncates the failure. Investigate current seed/loader ownership and actual header state before changing waits or goldens.
 
 ## Phases
 
@@ -32,8 +38,8 @@ The top bar tells the truth: a `tools:` group shows every live `sase tool` run o
 | [sase-1ih.1](sase-1ih.1.md) | Tool-run proc facts (session stamping and join tags) | ✓ closed | small | 2026-10-08 | 1 | 1 |
 | [sase-1ih.2](sase-1ih.2.md) | Join fact on the ToolRun live glance (sase-core plus mirror) | ◐ in_progress | medium | 2026-10-08 | 1 | 2 |
 | [sase-1ih.3](sase-1ih.3.md) | Top-bar tools and bg split with tab-independent glance refresh | ✓ closed | medium | 2026-10-08 | 1 | 1 |
-| [sase-1ih.4](sase-1ih.4.md) | Agents-tab attribution index and container rollups | ◐ in_progress | medium | 2026-10-08 | 1 | 0 |
-| [sase-1ih.5](sase-1ih.5.md) | Tribe titles, rail titles, clan and tribe headers, docs and help | ◐ in_progress | medium | 2026-10-08 | 1 | 0 |
+| [sase-1ih.4](sase-1ih.4.md) | Agents-tab attribution index and container rollups | ◐ in_progress | medium | 2026-10-08 | 0 | 0 |
+| [sase-1ih.5](sase-1ih.5.md) | Tribe titles, rail titles, clan and tribe headers, docs and help | ◐ in_progress | medium | 2026-10-08 | 0 | 0 |
 
 ## Lineage
 
@@ -63,9 +69,6 @@ flowchart TD
 | [bbugyi200.athena.sase-1ih.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ih.1/README.md) | [sase-1ih.1](sase-1ih.1.md) | 1 |
 | [bbugyi200.athena.sase-1ih.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ih.2.md) | [sase-1ih.2](sase-1ih.2.md) | 2 |
 | [bbugyi200.athena.sase-1ih.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ih.3.md) | [sase-1ih.3](sase-1ih.3.md) | 1 |
-| [bbugyi200.athena.sase-1ih.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ih.4/README.md) | [sase-1ih.4](sase-1ih.4.md) | 0 |
-| [bbugyi200.athena.sase-1ih.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ih.5/README.md) | [sase-1ih.5](sase-1ih.5.md) | 0 |
-| [bbugyi200.athena.sase-1ih.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ih.land/README.md) | [sase-1ih](README.md) | 0 |
 
 ## Commits
 
@@ -83,7 +86,11 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1ih.1][1] | Need parent epic DECISIONS and phase scope | 2 |
+| read-by | [agent:sase-1ih.3--3][2] | Honor epic DECISIONS | 1 |
+| read-by | [agent:sase-1ou.6.land--3][3] | Verify causal ownership of the repeated tools/bg header visual timeout introduced by c04b04d9e6 | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ih.1/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ih.3.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ou.6.land.md
 
 <!-- sase:referenced-by:end -->

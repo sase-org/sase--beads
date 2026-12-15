@@ -2,10 +2,22 @@
 
 [Bead Pages](../README.md) / sase-hi
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** canceled · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-hf.land.w2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-hf.land.w2/README.md) · **Assignee:** `sase-hi.land`
-**Created:** 2026-08-08 11:49:49 EDT
+**Created:** 2026-08-08 11:49:49 EDT · **Closed:** 2026-08-08 16:23:46 EDT
 **Plan:** [202608/xprompt\_skill\_singular\_namespace.md](https://github.com/sase-org/sase--plans/blob/main/202608/xprompt_skill_singular_namespace.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/xprompt_skill_singular_namespace.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/xprompt_skill_singular_namespace.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -27,14 +39,14 @@ Xprompt-backed skills expand through the singular #skill/ namespace while user a
 
 ```mermaid
 flowchart TD
-    n0["sase-hi: Singular xprompt skill references and builtin source exception [in_progress]"]
+    n0["sase-hi: Singular xprompt skill references and builtin source exception [closed]"]
     n1["sase-hi.1: Shared skill reference and directory contracts [closed]"]
     n2["sase-hi.2: Python builtin source layout and loading [closed]"]
     n3["sase-hi.3: User-facing cutover and end-to-end verification [closed]"]
-    n4["sase-hi.4: Finish and land the singular xprompt skill namespace epic [in_progress]"]
+    n4["sase-hi.4: Finish and land the singular xprompt skill namespace epic [closed]"]
     n5["sase-hi.4.1: Publish and verify the compatible core binding [closed]"]
     n6["sase-hi.4.2: Adopt the release and integrate the latest primary tree [closed]"]
-    n7["sase-hi.4.3: Verify, close, clean, and complete the epic [in_progress]"]
+    n7["sase-hi.4.3: Verify, close, clean, and complete the epic [closed]"]
     n0 --> n1
     n0 --> n2
     n0 --> n3
@@ -56,11 +68,8 @@ flowchart TD
 | [bbugyi200.athena.sase-hi.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-hi.1/README.md) | [sase-hi.1](sase-hi.1.md) | 1 |
 | [bbugyi200.athena.sase-hi.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-hi.2/README.md) | [sase-hi.2](sase-hi.2.md) | 1 |
 | [bbugyi200.athena.sase-hi.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-hi.3/README.md) | [sase-hi.3](sase-hi.3.md) | 1 |
-| [bbugyi200.athena.sase-hi.4.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-hi.4.1/README.md) | [sase-hi.4.1](sase-hi.4.1.md) | 0 |
 | [bbugyi200.athena.sase-hi.4.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-hi.4.2/README.md) | [sase-hi.4.2](sase-hi.4.2.md) | 1 |
-| [bbugyi200.athena.sase-hi.4.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-hi.4.3/README.md) | [sase-hi.4.3](sase-hi.4.3.md) | 0 |
 | [bbugyi200.athena.sase-hi.4.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-hi.4.land/README.md) | [sase-hi.4](sase-hi.4.md) | 0 |
-| [bbugyi200.athena.sase-hi.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-hi.land/README.md) | [sase-hi](README.md) | 0 |
 
 ## Commits
 

@@ -3,9 +3,24 @@
 [Bead Pages](../README.md) / sase-rn
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.08y](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.08y.md) · **Assignee:** `sase-rn.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.08y](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.08y.md) · **Assignee:** `sase-rn.land`
 **Created:** 2026-08-20 16:34:59 EDT · **Closed:** 2026-08-20 19:53:20 EDT
 **Plan:** [202608/pluggable\_finalizers.md](https://github.com/sase-org/sase--plans/blob/main/202608/pluggable_finalizers.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/pluggable_finalizers.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | research:202608/finalizer_completion_contracts/finalizer_completion_contracts.md | Analyzes the shipped pluggable finalizer protocol |
+| related | research:202608/finalizer_completion_contracts/finalizer_completion_contracts__b.md | closed epic that shipped the pluggable finalizer protocol |
+| related | research:202608/finalizer_integrity_and_capabilities/finalizer_integrity_and_capabilities__b.md | Audits the landed host-owned pluggable finalizer protocol |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/pluggable_finalizers.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -66,7 +81,7 @@ flowchart TD
 | [bbugyi200.athena.sase-rn.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-rn.5/README.md) | [sase-rn.5](sase-rn.5.md) | 1 |
 | [bbugyi200.athena.sase-rn.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-rn.6/README.md) | [sase-rn.6](sase-rn.6.md) | 1 |
 | [bbugyi200.athena.sase-rn.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-rn.7/README.md) | [sase-rn.7](sase-rn.7.md) | 1 |
-| [bbugyi200.athena.sase-rn.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-rn.land.md) | [sase-rn](README.md) | 1 |
+| [bbugyi200.athena.sase-rn.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-rn.land.md) | [sase-rn](README.md) | 1 |
 
 ## Commits
 

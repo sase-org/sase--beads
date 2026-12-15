@@ -14,10 +14,12 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202611/gate_turn_carry_and_failed_execution.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:sase-1uv][2] | Epic sase-1ut land da2165b80f added +3,996 first-paint bytes, mostly sase.core.agent_scan_wire_agent_session_turn |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202611/gate_turn_carry_and_failed_execution.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1uv/README.md
 
 <!-- sase:links:end -->
 
@@ -78,7 +80,9 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1ut.2][1] | need parent epic scope | 1 |
+| read-by | [agent:sase-1uu.land][2] | Check whether the epic that grew notification-gates.md past the word cap is still active | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ut.2/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1uu.land/README.md
 
 <!-- sase:referenced-by:end -->

@@ -57,7 +57,9 @@ spread-live-inspection: capture live sase screenshot PNGs of a single spread Mai
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-17d.12.2--3][1] | Need current bead status and close notes | 1 |
+| read-by | [agent:sase-17d.12.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-17d.12.2.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-17d.12.land/README.md
 
 <!-- sase:referenced-by:end -->

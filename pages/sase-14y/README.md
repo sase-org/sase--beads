@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / sase-14y
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.0s.f0.f0.w2](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.apollo.0s.f0.f0.w2.md) · **Assignee:** `sase-14y.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.0s.f0.f0.w2` · **Assignee:** `sase-14y.land`
 **Created:** 2026-09-20 22:21:51 EDT · **Closed:** 2026-09-21 20:02:28 EDT
 **Plan:** [202609/launch\_context\_row.md](https://github.com/sase-org/sase--plans/blob/main/202609/launch_context_row.md)
 
@@ -14,6 +14,8 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202609/launch_context_row.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202609/launch_context_row.md
 
@@ -32,7 +34,7 @@ The launch-default model/effort and current-project chips leave the crowded top 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [sase-14y.1](sase-14y.1.md) | One shared launch-context source | ✓ closed | medium | 2026-09-20 | 1 | 1 |
-| [sase-14y.2](sase-14y.2.md) | Labeled launch-context cluster on every tab's status row | ✓ closed | medium | 2026-09-20 | 1 | 0 |
+| [sase-14y.2](sase-14y.2.md) | Labeled launch-context cluster on every tab's status row | ✓ closed | medium | 2026-09-20 | 0 | 0 |
 
 ## Lineage
 
@@ -51,7 +53,6 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.sase-14y.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-14y.1/README.md) | [sase-14y.1](sase-14y.1.md) | 1 |
-| [bbugyi200.apollo.sase-14y.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-14y.2/README.md) | [sase-14y.2](sase-14y.2.md) | 0 |
 | [bbugyi200.apollo.sase-14y.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-14y.land/README.md) | [sase-14y](README.md) | 1 |
 
 ## Commits
@@ -60,3 +61,15 @@ flowchart TD
 |---|---|---|---|---|
 | sase | [`42acc29`](https://github.com/sase-org/sase/commit/42acc29794b3a3dadc7e8a000c767a7f1d1074d0) | refactor(tui): share launch-context polling through LaunchContextSource | [sase-14y.1](sase-14y.1.md) | 2026-09-21 00:52:21 EDT |
 | sase--plans | [`sase--plans@dfc53ac`](https://github.com/sase-org/sase--plans/commit/dfc53ac6ea89c222321f0e15906f8c60ba71ed61) | chore(plans): mark launch\_context\_row epic plan done after sase-14y landing | [sase-14y](README.md) | 2026-09-21 20:08:20 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-14y.land][1] | Need the parent link | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-14y.land/README.md
+
+<!-- sase:referenced-by:end -->

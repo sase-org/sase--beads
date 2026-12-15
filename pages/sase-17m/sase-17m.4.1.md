@@ -7,6 +7,20 @@
 **Created:** 2026-09-24 13:32:27 EDT · **Closed:** 2026-09-24 23:57:02 EDT
 **Plan:** [202609/agent\_session\_runtime\_cutover.md](https://github.com/sase-org/sase--plans/blob/main/202609/agent_session_runtime_cutover.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/agent_session_runtime_cutover.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/agent_session_runtime_cutover.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Outside src/sase/ace, sase names the former agent-family concept "agent session" in every module, identifier, comment, message, and test. %id(..., session=), agent queries session:/kind:session, --next-fork session, gate spec "fork": "session", and SASE_AGENT_SESSION_ATTACH are the canonical user syntax. The retired spellings keep working only behind the legacy_agent_family_syntax sunset flag. CLI help, JSON output, the editor bridge, and the skill sources use the new vocabulary, and `sase tool run check` passes.

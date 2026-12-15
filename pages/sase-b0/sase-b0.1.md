@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-b0](README.md) / sase-b0.1
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b0.1` · **Size:** medium
-**Created:** 2026-07-29 23:13:48 UTC · **Closed:** 2026-07-29 23:48:42 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b0.1` · **Size:** medium
+**Created:** 2026-07-29 19:13:48 EDT · **Closed:** 2026-07-29 19:48:42 EDT
 **Plan:** [202607/artifacts\_files\_subtab.md](https://github.com/sase-org/sase--plans/blob/main/202607/artifacts_files_subtab.md)
 
 ## Description
@@ -19,7 +19,7 @@ scaffold: register `files` in the shared Artifacts sub-tab constants, compose a 
 
 ## Dependencies
 
-- **Blocks:** [sase-b0.2](sase-b0.2.md) ✓
+- **Blocks:** [sase-b0.2](sase-b0.2.md) ✓ · ⧖ 2026-07-29
 
 ## Agents
 
@@ -29,6 +29,6 @@ scaffold: register `files` in the shared Artifacts sub-tab constants, compose a 
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`49e6b4c`](https://github.com/sase-org/sase/commit/49e6b4cd17708195e8843d3806c98551f3846244) | feat(tui): scaffold artifacts files tab | [sase-b0.1](sase-b0.1.md) | 2026-07-29 23:50:34 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`49e6b4c`](https://github.com/sase-org/sase/commit/49e6b4cd17708195e8843d3806c98551f3846244) | feat(tui): scaffold artifacts files tab | [sase-b0.1](sase-b0.1.md) | 2026-07-29 19:50:34 EDT |

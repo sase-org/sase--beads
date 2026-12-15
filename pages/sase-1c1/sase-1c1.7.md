@@ -17,8 +17,8 @@ tui-scroll-settle: root-cause the asynchronous pin settle behind the header half
 
 ## Dependencies
 
-- **Blocks:** [sase-1c1.12](sase-1c1.12.md) ◐ · ⧖ 2026-09-28
-- **Blocks:** [sase-1c1.13](sase-1c1.13.md) ◐ · ⧖ 2026-09-28
+- **Blocks:** [sase-1c1.12](sase-1c1.12.md) ✓ · ⧖ 2026-09-28
+- **Blocks:** [sase-1c1.13](sase-1c1.13.md) ✓ · ⧖ 2026-09-28
 
 ## Agents
 
@@ -39,7 +39,9 @@ tui-scroll-settle: root-cause the asynchronous pin settle behind the header half
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1c1.7--1][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-1mk.3][2] | Need the earlier files Ctrl-J race fix and why it failed under load | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1c1.7.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1mk.3/README.md
 
 <!-- sase:referenced-by:end -->

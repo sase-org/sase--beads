@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-yy](README.md) / sase-yy.7
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.09d.f1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.09d.f1.md) · **Assignee:** `sase-yy.7` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.09d.f1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.09d.f1.md) · **Assignee:** `sase-yy.7` · **Size:** medium
 **Created:** 2026-09-09 11:48:20 EDT · **Closed:** 2026-09-10 14:05:49 EDT
 **Plan:** [202609/artifact\_link\_events\_v2.md](https://github.com/sase-org/sase--plans/blob/main/202609/artifact_link_events_v2.md)
 

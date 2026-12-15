@@ -41,8 +41,10 @@ gate-fixes: fix the lint and eight fast-suite failures that turn every Master Ga
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1io.3][1] | Need the phase scope and design file | 3 |
 | read-by | [agent:sase-1io.5][2] | release-gates needs gate-fixes close state | 1 |
+| read-by | [agent:sase-1le.20.1.21][3] | Check existing triage for the handoff notification test failure | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1io.3/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1io.5/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1le.20.1.21/README.md
 
 <!-- sase:referenced-by:end -->

@@ -4,7 +4,7 @@
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.r7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.r7/README.md) · **Assignee:** `sase-dd.4` · **Size:** medium
-**Created:** 2026-08-01 13:53:44 UTC · **Closed:** 2026-08-01 16:23:31 UTC
+**Created:** 2026-08-01 09:53:44 EDT · **Closed:** 2026-08-01 12:23:31 EDT
 **Plan:** [202608/artifacts\_beads\_and\_files\_subtabs.md](https://github.com/sase-org/sase--plans/blob/main/202608/artifacts_beads_and_files_subtabs.md)
 
 ## Description
@@ -19,8 +19,8 @@ beads_actions: run every bead write as a tracked background task through the sha
 
 ## Dependencies
 
-- **Depends on:** [sase-dd.2](sase-dd.2.md) ✓
-- **Blocks:** [sase-dd.6](sase-dd.6.md) ✓
+- **Depends on:** [sase-dd.2](sase-dd.2.md) ✓ · ⧖ 2026-08-01
+- **Blocks:** [sase-dd.6](sase-dd.6.md) ✓ · ⧖ 2026-08-01
 
 ## Agents
 
@@ -30,6 +30,6 @@ beads_actions: run every bead write as a tracked background task through the sha
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`eb3433e`](https://github.com/sase-org/sase/commit/eb3433ec94119a9765beae732e8b562f0ff0aee7) | feat(tui): add Beads mutation workflows | [sase-dd.4](sase-dd.4.md) | 2026-08-01 16:25:01 |
+| sase | [`eb3433e`](https://github.com/sase-org/sase/commit/eb3433ec94119a9765beae732e8b562f0ff0aee7) | feat(tui): add Beads mutation workflows | [sase-dd.4](sase-dd.4.md) | 2026-08-01 12:25:01 EDT |

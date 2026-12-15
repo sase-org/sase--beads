@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-as](README.md) / sase-as.6
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-as.6` · **Size:** medium
-**Created:** 2026-07-29 14:31:19 UTC · **Closed:** 2026-07-29 15:30:38 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-as.6` · **Size:** medium
+**Created:** 2026-07-29 10:31:19 EDT · **Closed:** 2026-07-29 11:30:38 EDT
 **Plan:** [202607/artifact\_tranche\_zero\_and\_generic\_sidecar\_roles.md](https://github.com/sase-org/sase--plans/blob/main/202607/artifact_tranche_zero_and_generic_sidecar_roles.md)
 
 ## Description
@@ -17,7 +17,7 @@ role-consumers: replace every remaining literal `("plans", "research", "beads")`
 
 ## Dependencies
 
-- **Depends on:** [sase-as.5](sase-as.5.md) ✓
+- **Depends on:** [sase-as.5](sase-as.5.md) ✓ · ⧖ 2026-07-29
 
 ## Agents
 
@@ -27,6 +27,6 @@ role-consumers: replace every remaining literal `("plans", "research", "beads")`
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`107904b`](https://github.com/sase-org/sase/commit/107904b6bea97c5d036921b2fbbc7ee92e7ceb0e) | feat(sdd): route document sidecars through role registry | [sase-as.6](sase-as.6.md) | 2026-07-29 15:32:05 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`107904b`](https://github.com/sase-org/sase/commit/107904b6bea97c5d036921b2fbbc7ee92e7ceb0e) | feat(sdd): route document sidecars through role registry | [sase-as.6](sase-as.6.md) | 2026-07-29 11:32:05 EDT |

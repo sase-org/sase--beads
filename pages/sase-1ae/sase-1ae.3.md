@@ -20,7 +20,7 @@ decisions: add two accepted strands, mark the old record superseded in part, reg
 ## Dependencies
 
 - **Depends on:** [sase-1ae.2](sase-1ae.2.md) ✓ · ⧖ 2026-09-26
-- **Blocks:** [sase-1ae.4](sase-1ae.4.md) ◐ · ⧖ 2026-09-26
+- **Blocks:** [sase-1ae.4](sase-1ae.4.md) ✓ · ⧖ 2026-09-26
 
 ## Agents
 
@@ -33,3 +33,17 @@ decisions: add two accepted strands, mark the old record superseded in part, reg
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`7eceb61`](https://github.com/sase-org/sase/commit/7eceb61ad9f37a21713fe9c6e3852e3a6c219e88) | docs(memory): record machine-link and explicit-handoff decisions | [sase-1ae.3](sase-1ae.3.md) | 2026-09-26 08:33:35 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1ae.3][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:sase-1aq.10.7.5.6][2] | dispatch_memory land audit for follow-ups | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ae.3/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1aq.10.7.5.6/README.md
+
+<!-- sase:referenced-by:end -->

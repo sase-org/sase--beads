@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-16z.9](sase-16z.9.md) / sase-16z.9.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-16z.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-16z.land.md) · **Assignee:** `sase-16z.9.3` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-16z.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-16z.land.md) · **Assignee:** `sase-16z.9.3` · **Size:** small
 **Created:** 2026-09-23 16:32:22 EDT · **Closed:** 2026-09-23 17:43:16 EDT
 **Plan:** [202609/usage\_collection\_landing\_fixes.md](https://github.com/sase-org/sase--plans/blob/main/202609/usage_collection_landing_fixes.md)
 
@@ -41,7 +41,9 @@ header-floor-freshness: move the sase-core pin past core-indicator-floors, pass 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-16z.9.3][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-16z.9.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-16z.9.3/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-16z.9.land/README.md
 
 <!-- sase:referenced-by:end -->

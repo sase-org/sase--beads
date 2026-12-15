@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1df](README.md) / sase-1df.9
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.3g](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.3g.md) · **Assignee:** `sase-1df.9` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.3g` · **Assignee:** `sase-1df.9` · **Size:** small
 **Created:** 2026-09-30 08:47:33 EDT · **Closed:** 2026-09-30 13:32:55 EDT
 **Plan:** [202609/jinja\_variable\_completion.md](https://github.com/sase-org/sase--plans/blob/main/202609/jinja_variable_completion.md)
 
@@ -42,6 +42,6 @@ parity: prove the LSP binary and the Python adapter return identical ordered can
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1df.9--2][1] | Need the phase scope and design file | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1df.9.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1df.9.md
 
 <!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-18d.7](sase-18d.7.md) / sase-18d.7.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-18d.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-18d.land.md) · **Assignee:** `sase-18d.7.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-18d.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-18d.land.md) · **Assignee:** `sase-18d.7.1` · **Size:** medium
 **Created:** 2026-09-24 22:00:17 EDT · **Closed:** 2026-09-24 23:51:01 EDT
 **Plan:** [202609/x\_kill\_e2e\_completion.md](https://github.com/sase-org/sase--plans/blob/main/202609/x_kill_e2e_completion.md)
 
@@ -44,7 +44,9 @@ clan_race: Drive the mounted Agents tab with on-disk agents through a clan x, an
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-18d.7.1][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-18d.7.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-18d.7.1/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-18d.7.land/README.md
 
 <!-- sase:referenced-by:end -->

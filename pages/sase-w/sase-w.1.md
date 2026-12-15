@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-w](README.md) / sase-w.1
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-w.1`
-**Created:** 2026-04-27 16:16:23 UTC · **Closed:** 2026-04-27 16:38:03 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-w.1`
+**Created:** 2026-04-27 12:16:23 EDT · **Closed:** 2026-04-27 12:38:03 EDT
 **Plan:** [202604/tui\_perf\_overhaul\_1.md](https://github.com/sase-org/sase--plans/blob/main/202604/tui_perf_overhaul_1.md)
 
 ## Description
@@ -13,14 +13,14 @@ Add SASE_TUI_TRACE=1 scoped span recorder (tui_trace) emitting JSONL spans for h
 
 ## Notes
 
-COMMIT: 5a9450dd
+[2026-04-27T16:16:23Z · bryanbugyi34@gmail.com] COMMIT: 5a9450dd
 
 ## Dependencies
 
-- **Blocks:** [sase-w.2](sase-w.2.md) ✓
+- **Blocks:** [sase-w.2](sase-w.2.md) ✓ · ⧖ 2026-04-27
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`a23eca4`](https://github.com/sase-org/sase/commit/a23eca45ecc4f80387eb7d67d6c2784c0984021a) | feat(ace/tui/perf): Add SASE\_TUI\_TRACE span recorder + benchmark harness (sase-w.1) | [sase-w.1](sase-w.1.md) | 2026-04-27 16:37:46 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`a23eca4`](https://github.com/sase-org/sase/commit/a23eca45ecc4f80387eb7d67d6c2784c0984021a) | feat(ace/tui/perf): Add SASE\_TUI\_TRACE span recorder + benchmark harness (sase-w.1) | [sase-w.1](sase-w.1.md) | 2026-04-27 12:37:46 EDT |

@@ -3,8 +3,8 @@
 [Bead Pages](../README.md) / [sase-s5](README.md) / sase-s5.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0b7](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0b7.md) · **Assignee:** `sase-s5.3` · **Size:** small
-**Created:** 2026-08-22 17:48:14 UTC · **Closed:** 2026-08-22 18:49:51 UTC
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0b7](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0b7.md) · **Assignee:** `sase-s5.3` · **Size:** small
+**Created:** 2026-08-22 13:48:14 EDT · **Closed:** 2026-08-22 14:49:51 EDT
 **Plan:** [202608/file\_hook\_producer\_filter.md](https://github.com/sase-org/sase--plans/blob/main/202608/file_hook_producer_filter.md)
 
 ## Description
@@ -30,4 +30,4 @@ e2e-verification: exercise artifact creation, commit dispatch, finalizer reconci
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`176247a`](https://github.com/sase-org/sase/commit/176247aa0d9aee43fb1b3b7b8e9c3db988437806) | test(file-hooks): prove research-highlights runs once on the canonical path | [sase-s5.3](sase-s5.3.md) | 2026-08-22 18:50:53 UTC |
+| sase | [`176247a`](https://github.com/sase-org/sase/commit/176247aa0d9aee43fb1b3b7b8e9c3db988437806) | test(file-hooks): prove research-highlights runs once on the canonical path | [sase-s5.3](sase-s5.3.md) | 2026-08-22 14:50:53 EDT |

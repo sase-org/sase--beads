@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-xe.16.11.7.14](sase-xe.16.11.7.14.md) / sase-xe.16.11.7.14.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.athena.0it` · **Assignee:** `sase-xe.16.11.7.14.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0it](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0it.md) · **Assignee:** `sase-xe.16.11.7.14.4` · **Size:** medium
 **Created:** 2026-09-10 13:39:06 EDT · **Closed:** 2026-09-10 19:06:02 EDT
 **Plan:** [202609/fleet\_stale\_remote\_rows.md](https://github.com/sase-org/sase--plans/blob/main/202609/fleet_stale_remote_rows.md)
 
@@ -35,3 +35,15 @@ viewer-honesty: make status projection consult liveness and connection health, s
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`cef3ea9`](https://github.com/sase-org/sase/commit/cef3ea98d969fc3af9f74daacc590aa59b9ab4a3) | feat(ace-tui): make fleet viewer status and banners liveness-honest | [sase-xe.16.11.7.14.4](sase-xe.16.11.7.14.4.md) | 2026-09-10 19:07:21 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1aq.10.7.2][1] | Need stale-row chain for viewer_matrix audit | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1aq.10.7.2/README.md
+
+<!-- sase:referenced-by:end -->

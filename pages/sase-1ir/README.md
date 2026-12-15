@@ -7,6 +7,20 @@
 **Created:** 2026-10-09 05:21:57 EDT · **Closed:** 2026-10-09 05:45:03 EDT
 **Plan:** [202610/epic.md](https://github.com/sase-org/sase--plans/blob/main/202610/epic.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202610/epic.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202610/epic.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Deliver the approved implementation in ordered phases
@@ -21,7 +35,7 @@ Deliver the approved implementation in ordered phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [sase-1ir.1](sase-1ir.1.md) | Implement the requested change | ✓ closed | small | 2026-10-09 | 1 | 0 |
+| [sase-1ir.1](sase-1ir.1.md) | Implement the requested change | ✓ closed | small | 2026-10-09 | 0 | 0 |
 
 ## Lineage
 
@@ -36,7 +50,6 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1ir.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ir.1/README.md) | [sase-1ir.1](sase-1ir.1.md) | 0 |
 | [bbugyi200.athena.sase-1ir.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ir.land/README.md) | [sase-1ir](README.md) | 1 |
 
 ## Commits
@@ -44,3 +57,15 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase--plans | [`sase--plans@7fa232b`](https://github.com/sase-org/sase--plans/commit/7fa232bd2eaff10135c8d8985aa63ec05033e96d) | chore(sase-1ir): mark verified fixture epic plan done | [sase-1ir](README.md) | 2026-10-09 06:02:50 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1ir.land][1] | Need the epic scope, children, and linked plan file | 3 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ir.land/README.md
+
+<!-- sase:referenced-by:end -->

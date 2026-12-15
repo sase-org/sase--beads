@@ -78,12 +78,6 @@ watch: verify the repair commit reached master, refresh the release PR when need
 
 - **Depends on:** [sase-1nn.8.4.1](sase-1nn.8.4.1.md) ✓ · ⧖ 2026-10-24
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1nn.8.4.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1nn.8.4.2.md) | [sase-1nn.8.4.2](sase-1nn.8.4.2.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

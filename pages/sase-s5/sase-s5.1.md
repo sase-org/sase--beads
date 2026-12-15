@@ -3,8 +3,8 @@
 [Bead Pages](../README.md) / [sase-s5](README.md) / sase-s5.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0b7](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0b7.md) · **Assignee:** `sase-s5.1` · **Size:** medium
-**Created:** 2026-08-22 17:48:13 UTC · **Closed:** 2026-08-22 18:14:02 UTC
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0b7](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0b7.md) · **Assignee:** `sase-s5.1` · **Size:** medium
+**Created:** 2026-08-22 13:48:13 EDT · **Closed:** 2026-08-22 14:14:02 EDT
 **Plan:** [202608/file\_hook\_producer\_filter.md](https://github.com/sase-org/sase--plans/blob/main/202608/file_hook_producer_filter.md)
 
 ## Description
@@ -30,4 +30,4 @@ core-producer-filter: extend the file-hook configuration and dispatch contract w
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`740df45`](https://github.com/sase-org/sase/commit/740df4518679807b4e8667b71f85d72cbdd0245d) | feat(file-hooks): add producer-aware file-hook filtering | [sase-s5.1](sase-s5.1.md) | 2026-08-22 18:15:09 UTC |
+| sase | [`740df45`](https://github.com/sase-org/sase/commit/740df4518679807b4e8667b71f85d72cbdd0245d) | feat(file-hooks): add producer-aware file-hook filtering | [sase-s5.1](sase-s5.1.md) | 2026-08-22 14:15:09 EDT |

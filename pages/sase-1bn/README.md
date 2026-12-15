@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / sase-1bn
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.2h](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.2h.md) · **Assignee:** `sase-1bn.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.2h` · **Assignee:** `sase-1bn.land`
 **Created:** 2026-09-27 17:33:09 EDT · **Closed:** 2026-09-28 02:20:27 EDT
 **Plan:** [202609/agents\_node\_rail\_and\_zoom.md](https://github.com/sase-org/sase--plans/blob/main/202609/agents_node_rail_and_zoom.md)
 
@@ -137,6 +137,6 @@ flowchart TD
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1b2.land][1] | Route symvision unused publics in _agent_list_render_rail.py found after closing sase-1b2 | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1b2.land/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1b2.land/README.md
 
 <!-- sase:referenced-by:end -->

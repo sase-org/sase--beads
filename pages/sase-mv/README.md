@@ -2,7 +2,7 @@
 
 [Bead Pages](../README.md) / sase-mv
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **+1 reports:** +20 · **↺ Reopened:** ↺1
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** · untyped · **+1 reports:** +20 · **↺ Reopened:** ↺1
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-mj.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-mj.land/README.md) · **Assignee:** `sase-mv` · **Size:** large
 **Created:** 2026-08-16 00:34:50 EDT · **Closed:** 2026-08-17 11:25:58 EDT
 
@@ -13,6 +13,38 @@
 > (none)
 >
 > Reopened 2026-08-17T08:56:27Z by a +1 from @sase-ns.6.6.4--1
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:sase-1q6][1] | Same tests/test_config_cache.py file and full-lane/pass-isolation shape; this node is a 2s join timeout under load, not the closed cache-poisoning class. |
+| related | [bead:sase-ct][2] | retired umbrella for 'ACE TUI tests that fail under the full parallel run and pass in isolation'. Its close reason forbids +1/reopen and routes exactly this shape of report to a narrow node-specific task, which is why this bead exists in... |
+| related | [bead:sase-j7][3] | in-progress epic 'Fix the sase-ct flake class at its root - process-global state leaking between tests', all five phases closed and awaiting its land agent. This node is the same class (process-global config cache, green in isolation and... |
+| related | [bead:sase-mp][4] | the other failure in the same escalated full-suite run (tests/ace/tui/test_top_bar_order.py::test_override_pills_keep_narrow_top_bar_in_bounds). Not the same defect: sase-mp is deterministic monkeypatch/production drift, this bead is a c... |
+| related | [bead:sase-n5][5] | same check-full run's gw8 config-cache cascade leaked the host athena overlay (llm_provider.default_model, id.machine_name). If that leak can also change Models panel row order, sase-n5 may be a sibling symptom rather than a distinct hig... |
+| related | [bead:sase-nf][6] | the other node routed out of the same sase-n7 phase runs (tests/test_config.py config-cache class). Same 'red only in the full parallel lane' class but a different subsystem and a different likely root cause, so it was corroborated there... |
+| related | [bead:sase-nn][7] | same mechanism (fails under full parallel lane, passes in isolation) on a different test node. |
+| related | [bead:sase-nv][8] | the config-cache flake whose fix (commit 3a22ff04f, epic sase-ns) turned nine of the thirteen gated node IDs into historical-only evidence. Its filing note (SCOPE WIDENING, sase-mj.land) records why an effective-after bump was declined a... |
+| related | [bead:sase-oh][9] | sibling flake-baseline node from the same run (config-cache selector invalidation). Separate defect; process-global config cache, not Models-panel modal timing. |
+| related | [bead:sase-oj][10] | discovered while implementing the config-cache ambient-reader plan; confirmed pre-existing via git stash. Not a config-cache flake. |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1q6/README.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-ct/README.md
+[3]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-j7/README.md
+[4]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-mp/README.md
+[5]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-n5/README.md
+[6]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-nf/README.md
+[7]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-nn/README.md
+[8]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-nv/README.md
+[9]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-oh/README.md
+[10]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-oj/README.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -76,7 +108,7 @@ CAVEAT recorded, not hidden: just selection-health --fail-on-new-flake still nam
 
 Dominant named leak: sase-ace-proc-observer (7832 calls, 19 cross-test threads, 94 poisoning records). Stack is ProcObserver._build_s
 
-… and 4708 more characters
+… and 4963 more characters
 
 ## +1 Evidence
 
@@ -247,10 +279,22 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-mv](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-mv.md) | [sase-mv](README.md) | 1 |
+| [bbugyi200.athena.sase-mv](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-mv.md) | [sase-mv](README.md) | 1 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`2959d39`](https://github.com/sase-org/sase/commit/2959d3992cc03570bf45db718c1bdaa65a2e51d1) | fix(ace-tui): stop leaked proc-observer threads between tests | [sase-mv](README.md) | 2026-08-17 11:32:01 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1q4.2][1] | Need prior config-cache flake bead to judge duplicate | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1q4.2/README.md
+
+<!-- sase:referenced-by:end -->

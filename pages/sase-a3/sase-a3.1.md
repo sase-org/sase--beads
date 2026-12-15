@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-a3](README.md) / sase-a3.1
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-a3.1` · **Size:** medium
-**Created:** 2026-07-27 17:45:35 UTC · **Closed:** 2026-07-27 18:31:27 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-a3.1` · **Size:** medium
+**Created:** 2026-07-27 13:45:35 EDT · **Closed:** 2026-07-27 14:31:27 EDT
 **Plan:** [202607/bead\_dep\_subcommands.md](https://github.com/sase-org/sase--plans/blob/main/202607/bead_dep_subcommands.md)
 
 ## Description
@@ -13,7 +13,7 @@ graph: add the shared read-side dependency adapter and ship `sase bead dep list`
 
 ## Dependencies
 
-- **Blocks:** [sase-a3.3](sase-a3.3.md) ✓
+- **Blocks:** [sase-a3.3](sase-a3.3.md) ✓ · ⧖ 2026-07-27
 
 ## Agents
 
@@ -23,6 +23,6 @@ graph: add the shared read-side dependency adapter and ship `sase bead dep list`
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`87bc8f7`](https://github.com/sase-org/sase/commit/87bc8f72f5c917ee898a1da18218ff4710d7b0a6) | feat(beads): list dependency graph edges (sase-a3.1) | [sase-a3.1](sase-a3.1.md) | 2026-07-27 18:33:28 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`87bc8f7`](https://github.com/sase-org/sase/commit/87bc8f72f5c917ee898a1da18218ff4710d7b0a6) | feat(beads): list dependency graph edges (sase-a3.1) | [sase-a3.1](sase-a3.1.md) | 2026-07-27 14:33:28 EDT |

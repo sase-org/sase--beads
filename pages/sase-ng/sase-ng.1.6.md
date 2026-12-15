@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-ng.1](sase-ng.1.md) / sase-ng.1.6
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-ng](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-ng.md) · **Assignee:** `sase-ng.1.6` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-ng](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-ng.md) · **Assignee:** `sase-ng.1.6` · **Size:** small
 **Created:** 2026-08-17 15:16:52 EDT · **Closed:** 2026-08-17 18:42:06 EDT
 **Plan:** [202608/retire\_dead\_ace\_launch\_cleanup\_bodies.md](https://github.com/sase-org/sase--plans/blob/main/202608/retire_dead_ace_launch_cleanup_bodies.md)
 
@@ -30,4 +30,4 @@ sweep: re-run the whole-repo lint and full test suite, resolve any remaining orp
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-ng.1.6](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-ng.1.6.md) | [sase-ng.1.6](sase-ng.1.6.md) | 0 |
+| [bbugyi200.athena.sase-ng.1.6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-ng.1.6.md) | [sase-ng.1.6](sase-ng.1.6.md) | 0 |

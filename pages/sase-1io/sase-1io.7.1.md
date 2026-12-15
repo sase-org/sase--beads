@@ -7,6 +7,20 @@
 **Created:** 2026-10-09 06:48:48 EDT · **Closed:** 2026-10-09 07:52:22 EDT
 **Plan:** [202610/finish\_release\_v0\_18\_0.md](https://github.com/sase-org/sase--plans/blob/main/202610/finish_release_v0_18_0.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:sase-1pl][1] | Closed concurrent-access hardening of the same read-model cache; this failure recurs after it |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1pl/README.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 core-cache-race: stop unlinking or implicitly recreating a live SQLite read-model cache, keep cache faults from failing mutations, prove it with a stress run, and drop the now-redundant lock_wait_ms golden helper.

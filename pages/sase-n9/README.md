@@ -3,9 +3,21 @@
 [Bead Pages](../README.md) / sase-n9
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.03u](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.03u.md) · **Assignee:** `sase-n9.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.03u](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.03u.md) · **Assignee:** `sase-n9.land`
 **Created:** 2026-08-16 11:59:35 EDT · **Closed:** 2026-08-16 15:10:07 EDT
 **Plan:** [202608/agent\_family\_completion\_previews.md](https://github.com/sase-org/sase--plans/blob/main/202608/agent_family_completion_previews.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/agent_family_completion_previews.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/agent_family_completion_previews.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -19,6 +31,8 @@ Agent-family completion entries in the ACE prompt input and in external editors 
 
 [2026-08-16T19:10:07Z · sase-n9.land] lspdoc phase implemented in sase-core: AgentCompletionEntry gained a documentation field (serde default), build_agent_completion_candidates passes it through as Some(...) when non-empty, exhaustive struct literals updated, unit test + wait_completion_uses_kind_aware_agent_catalog extended to cover documentation passthrough. just check (fmt, clippy, full test suite) passed clean.
 
+[2026-08-16T19:12:39Z · sase-n8.6] DISCOVERED ISSUE (while implementing unrelated plan launch_control_alias_history_panel.md): 'just _lint-symvision' fails on a clean master checkout (a892dce3a, verified via git stash) because the Justfile still names two temporary epic symbols under this epic's closed phases: --epic-symbol "sase-n9(agent_family_plan_preview_detail)" and --epic-symbol "sase-n9(agent_family_plan_preview_documentation)", both reported by symvision as 'already properly used - remove this unnecessary --epic-symbol entry.' This blocks every agent's mandatory 'just check' regardless of diff. Land verification for this epic is still blocked pending sase-n9.4 (lspdoc) child-plan work, so this epic remains the credible causal owner; the fix is simply removing those two Justfile lines once confirmed the symbols have real non-test consumers (already indicated by symvision's own message).
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -26,7 +40,7 @@ Agent-family completion entries in the ACE prompt input and in external editors 
 | [sase-n9.1](sase-n9.1.md) | Shared family plan-preview value and TUI resolution cache | ✓ closed | medium | 2026-08-16 | 1 | 1 |
 | [sase-n9.2](sase-n9.2.md) | Prompt-input completion rows and panel subtitle | ✓ closed | medium | 2026-08-16 | 1 | 1 |
 | [sase-n9.3](sase-n9.3.md) | Editor-helper agent catalog detail and documentation | ✓ closed | medium | 2026-08-16 | 1 | 1 |
-| [sase-n9.4](sase-n9.4.md) | sase-core LSP documentation passthrough | ✓ closed | small | 2026-08-16 | 1 | 0 |
+| [sase-n9.4](sase-n9.4.md) | sase-core LSP documentation passthrough | ✓ closed | small | 2026-08-16 | 0 | 0 |
 
 ## Lineage
 
@@ -53,8 +67,7 @@ flowchart TD
 | [bbugyi200.athena.sase-n9.1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-n9.1.md) | [sase-n9.1](sase-n9.1.md) | 1 |
 | [bbugyi200.athena.sase-n9.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-n9.2/README.md) | [sase-n9.2](sase-n9.2.md) | 1 |
 | [bbugyi200.athena.sase-n9.3](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-n9.3.md) | [sase-n9.3](sase-n9.3.md) | 1 |
-| [bbugyi200.athena.sase-n9.4](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-n9.4.md) | [sase-n9.4](sase-n9.4.md) | 0 |
-| [bbugyi200.athena.sase-n9.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-n9.land.md) | [sase-n9](README.md) | 1 |
+| [bbugyi200.athena.sase-n9.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-n9.land.md) | [sase-n9](README.md) | 1 |
 
 ## Commits
 

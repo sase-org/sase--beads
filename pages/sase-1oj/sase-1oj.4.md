@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1oj](README.md) / sase-1oj.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase · **↺ Reopened:** ↺2
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.ae](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.ae.md) · **Assignee:** `sase-1oj.4` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.ae` · **Assignee:** `sase-1oj.4` · **Size:** small
 **Created:** 2026-10-26 16:07:28 EDT · **Closed:** 2026-10-26 23:43:53 EDT
 **Plan:** [202610/athena\_disk\_write\_diet.md](https://github.com/sase-org/sase--plans/blob/main/202610/athena_disk_write_diet.md)
 
@@ -29,7 +29,7 @@
 | --- | --- | --- |
 | related | [bead:sase-1oy][1] | Phase whose check run (ToolRun 5721d601) first proposed this unmatched sudo settlement failure |
 
-_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1oy/README.md
 
@@ -61,7 +61,7 @@ sase-capacity-adopt: ratchet sase-core-revision.txt past both core phases, add a
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.sase-1oj.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1oj.4.md) | [sase-1oj.4](sase-1oj.4.md) | 2 |
+| [bbugyi200.apollo.sase-1oj.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1oj.4/README.md) | [sase-1oj.4](sase-1oj.4.md) | 2 |
 
 ## Commits
 
@@ -78,11 +78,14 @@ sase-capacity-adopt: ratchet sase-core-revision.txt past both core phases, add a
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1oi.land][1] | Need capacity adoption fixes for proposed follow-ups | 1 |
 | read-by | [agent:sase-1oj.4][2] | Need the phase scope and design file | 2 |
-| read-by | [agent:sase-1oj.4--2][2] | Need the phase scope and design file | 1 |
-| read-by | [agent:sase-1om.6--2][3] | Confirm the pruned capacity scan dependency landed before this phase relies on its cache | 1 |
+| read-by | [agent:sase-1oj.4--2][3] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-1oj.land][4] | Need the child scope and notes | 1 |
+| read-by | [agent:sase-1om.6--2][5] | Confirm the pruned capacity scan dependency landed before this phase relies on its cache | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1oi.land/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1oj.4.md
-[3]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1om.6.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1oi.land/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1oj.4/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1oj.4.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1oj.land/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1om.6.md
 
 <!-- sase:referenced-by:end -->

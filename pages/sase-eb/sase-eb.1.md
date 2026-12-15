@@ -3,8 +3,8 @@
 [Bead Pages](../README.md) / [sase-eb](README.md) / sase-eb.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.athena.s3` · **Assignee:** `sase-eb.1` · **Size:** medium
-**Created:** 2026-08-02 15:49:42 UTC · **Closed:** 2026-08-02 16:57:41 UTC
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.s3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.s3/README.md) · **Assignee:** `sase-eb.1` · **Size:** medium
+**Created:** 2026-08-02 11:49:42 EDT · **Closed:** 2026-08-02 12:57:41 EDT
 **Plan:** [202608/xprompt\_show.md](https://github.com/sase-org/sase--plans/blob/main/202608/xprompt_show.md)
 
 ## Description
@@ -21,7 +21,7 @@ highlight: add the frontend-agnostic highlight role model, an overlap-flattening
 
 ## Dependencies
 
-- **Blocks:** [sase-eb.3](sase-eb.3.md) ✓
+- **Blocks:** [sase-eb.3](sase-eb.3.md) ✓ · ⧖ 2026-08-02
 
 ## Agents
 
@@ -31,6 +31,6 @@ highlight: add the frontend-agnostic highlight role model, an overlap-flattening
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| gh\_sase-org\_\_sase | [`eccca60`](https://github.com/sase-org/sase/commit/eccca60200fec18d23d3640202e6ac91b773444b) | feat(xprompt): add shared highlighting core | [sase-eb.1](sase-eb.1.md) | 2026-08-02 17:00:36 |
+| sase | [`eccca60`](https://github.com/sase-org/sase/commit/eccca60200fec18d23d3640202e6ac91b773444b) | feat(xprompt): add shared highlighting core | [sase-eb.1](sase-eb.1.md) | 2026-08-02 13:00:36 EDT |

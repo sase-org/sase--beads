@@ -7,6 +7,18 @@
 **Created:** 2026-08-09 10:21:54 EDT · **Closed:** 2026-08-09 12:03:40 EDT
 **Plan:** [202608/memory\_config\_section.md](https://github.com/sase-org/sase--plans/blob/main/202608/memory_config_section.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/memory_config_section.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/memory_config_section.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 `memory.glossary` and `memory.h1_title` are the canonical config paths across the schema, the readers, the Rust layer diagnostics, the docs, and every real config file SASE owns, while the legacy top-level `glossary` and `amd_h1_title` keys keep working as deprecated aliases so no repository silently loses its glossary or its generated AGENTS.md title during the migration.
@@ -51,7 +63,7 @@ CAVEAT the owner should know: to get past the 'SASE validation' gate I ran 'sase
 | [sase-ia.2](sase-ia.2.md) | Config schema, deprecation registry, and packaged defaults | ✓ closed | small | 2026-08-09 | 1 | 1 |
 | [sase-ia.3](sase-ia.3.md) | Nested reads with legacy fallback | ✓ closed | medium | 2026-08-09 | 1 | 1 |
 | [sase-ia.4](sase-ia.4.md) | Migrate sase's own config and documentation | ✓ closed | medium | 2026-08-09 | 1 | 1 |
-| [sase-ia.5](sase-ia.5.md) | Migrate downstream repository configs | ✓ closed | small | 2026-08-09 | 1 | 1 |
+| [sase-ia.5](sase-ia.5.md) | Migrate downstream repository configs | ✓ closed | small | 2026-08-09 | 0 | 0 |
 
 ## Lineage
 
@@ -83,7 +95,6 @@ flowchart TD
 | [bbugyi200.athena.sase-ia.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-ia.2/README.md) | [sase-ia.2](sase-ia.2.md) | 1 |
 | [bbugyi200.athena.sase-ia.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-ia.3/README.md) | [sase-ia.3](sase-ia.3.md) | 1 |
 | [bbugyi200.athena.sase-ia.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-ia.4/README.md) | [sase-ia.4](sase-ia.4.md) | 1 |
-| [bbugyi200.athena.sase-ia.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-ia.5/README.md) | [sase-ia.5](sase-ia.5.md) | 1 |
 | [bbugyi200.athena.sase-ia.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-ia.land/README.md) | [sase-ia](README.md) | 1 |
 
 ## Commits
@@ -93,6 +104,5 @@ flowchart TD
 | sase-core | [`sase-core@480299b`](https://github.com/sase-org/sase-core/commit/480299b44ecea17c3864174f42b6d21cd0c9c146) | fix(config): diagnose nested glossary scope | [sase-ia.1](sase-ia.1.md) | 2026-08-09 10:32:17 EDT |
 | sase | [`069d09c`](https://github.com/sase-org/sase/commit/069d09c90380d477a9a5bab6b84faadfcfa1815f) | feat(config): add memory.h1\_title and memory.glossary, deprecate legacy top-level keys | [sase-ia.2](sase-ia.2.md) | 2026-08-09 10:55:27 EDT |
 | sase | [`3ec0251`](https://github.com/sase-org/sase/commit/3ec02513e7da173b4a4d095e3d415861bf89230c) | feat(memory): read glossary settings from nested config | [sase-ia.3](sase-ia.3.md) | 2026-08-09 11:05:23 EDT |
-| sase-nvim | [`sase-nvim@5c1b032`](https://github.com/sase-org/sase-nvim/commit/5c1b032ee9a3de772f50e8e0c7584368e65f3b6e) | docs: update glossary smoke-check to reference nested memory.glossary key | [sase-ia.5](sase-ia.5.md) | 2026-08-09 11:23:09 EDT |
 | sase | [`b0a77ac`](https://github.com/sase-org/sase/commit/b0a77aca283fa5708fb9f68c5f46d9fb16b73b1e) | chore(memory): migrate project config to nested memory keys | [sase-ia.4](sase-ia.4.md) | 2026-08-09 11:29:51 EDT |
 | sase--plans | [`sase--plans@a71c3a3`](https://github.com/sase-org/sase--plans/commit/a71c3a3f6b340591d0be716912437644a5841425) | docs(plan): mark the memory config section plan done | [sase-ia](README.md) | 2026-08-09 12:06:51 EDT |

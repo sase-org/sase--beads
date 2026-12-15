@@ -20,9 +20,3 @@ core-ci: rerun or repair sase-core's red master CI run 42673707335 so tools/rele
 ## Dependencies
 
 - **Blocks:** [sase-1s7.5](sase-1s7.5.md) ✓ · ⧖ 2026-11-10
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1s7.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1s7.3.md) | [sase-1s7.3](sase-1s7.3.md) | 0 |

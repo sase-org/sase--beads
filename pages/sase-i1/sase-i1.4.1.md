@@ -18,9 +18,3 @@ published-floor: require the already-published regex-capable core, refresh the l
 ## Dependencies
 
 - **Blocks:** [sase-i1.4.3](sase-i1.4.3.md) ✓ · ⧖ 2026-08-09
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-i1.4.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-i1.4.1/README.md) | [sase-i1.4.1](sase-i1.4.1.md) | 0 |

@@ -4,7 +4,7 @@
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.qw](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.qw/README.md) · **Assignee:** `sase-cz.1` · **Size:** medium
-**Created:** 2026-08-01 11:03:46 UTC · **Closed:** 2026-08-01 11:24:07 UTC
+**Created:** 2026-08-01 07:03:46 EDT · **Closed:** 2026-08-01 07:24:07 EDT
 **Plan:** [202608/bead\_notification\_panel.md](https://github.com/sase-org/sase--plans/blob/main/202608/bead_notification_panel.md)
 
 ## Description
@@ -23,9 +23,9 @@ contract: add the `presentation.panel` and `presentation.origin_agent` gate requ
 
 ## Dependencies
 
-- **Blocks:** [sase-cz.2](sase-cz.2.md) ✓
-- **Blocks:** [sase-cz.3](sase-cz.3.md) ✓
-- **Blocks:** [sase-cz.4](sase-cz.4.md) ✓
+- **Blocks:** [sase-cz.2](sase-cz.2.md) ✓ · ⧖ 2026-08-01
+- **Blocks:** [sase-cz.3](sase-cz.3.md) ✓ · ⧖ 2026-08-01
+- **Blocks:** [sase-cz.4](sase-cz.4.md) ✓ · ⧖ 2026-08-01
 
 ## Agents
 
@@ -35,6 +35,6 @@ contract: add the `presentation.panel` and `presentation.origin_agent` gate requ
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`d02ab49`](https://github.com/sase-org/sase/commit/d02ab49e58e81a1860c2f11f83c5a61c76c94e2a) | feat(gates): add generic presentation metadata | [sase-cz.1](sase-cz.1.md) | 2026-08-01 11:25:51 |
+| sase | [`d02ab49`](https://github.com/sase-org/sase/commit/d02ab49e58e81a1860c2f11f83c5a61c76c94e2a) | feat(gates): add generic presentation metadata | [sase-cz.1](sase-cz.1.md) | 2026-08-01 07:25:51 EDT |

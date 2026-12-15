@@ -4,7 +4,7 @@
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.qu](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.qu/README.md) · **Assignee:** `sase-cy.1` · **Size:** medium
-**Created:** 2026-08-01 10:45:54 UTC · **Closed:** 2026-08-01 11:16:46 UTC
+**Created:** 2026-08-01 06:45:54 EDT · **Closed:** 2026-08-01 07:16:46 EDT
 **Plan:** [202608/reliable\_notification\_snoozing.md](https://github.com/sase-org/sase--plans/blob/main/202608/reliable_notification_snoozing.md)
 
 ## Description
@@ -23,8 +23,8 @@ core-expiry: make the Rust notification store own validated deadlines, atomic ac
 
 ## Dependencies
 
-- **Blocks:** [sase-cy.2](sase-cy.2.md) ✓
-- **Blocks:** [sase-cy.3](sase-cy.3.md) ✓
+- **Blocks:** [sase-cy.2](sase-cy.2.md) ✓ · ⧖ 2026-08-01
+- **Blocks:** [sase-cy.3](sase-cy.3.md) ✓ · ⧖ 2026-08-01
 
 ## Agents
 
@@ -34,7 +34,7 @@ core-expiry: make the Rust notification store own validated deadlines, atomic ac
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase-core | [`sase-core@a856b66`](https://github.com/sase-org/sase-core/commit/a856b6650ddade77956ed06ca706de5d5bde1438) | feat(notifications): define canonical snooze expiry state | [sase-cy.1](sase-cy.1.md) | 2026-08-01 11:18:36 |
-| sase | [`09517a0`](https://github.com/sase-org/sase/commit/09517a0fb011f0922e132d34591c2ec380911c6d) | feat(notifications): expose canonical snooze snapshots | [sase-cy.1](sase-cy.1.md) | 2026-08-01 11:19:33 |
+| sase-core | [`sase-core@a856b66`](https://github.com/sase-org/sase-core/commit/a856b6650ddade77956ed06ca706de5d5bde1438) | feat(notifications): define canonical snooze expiry state | [sase-cy.1](sase-cy.1.md) | 2026-08-01 07:18:36 EDT |
+| sase | [`09517a0`](https://github.com/sase-org/sase/commit/09517a0fb011f0922e132d34591c2ec380911c6d) | feat(notifications): expose canonical snooze snapshots | [sase-cy.1](sase-cy.1.md) | 2026-08-01 07:19:33 EDT |

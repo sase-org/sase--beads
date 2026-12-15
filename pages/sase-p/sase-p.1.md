@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-p](README.md) / sase-p.1
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com`
-**Created:** 2026-04-25 02:43:04 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com`
+**Created:** 2026-04-24 22:43:04 EDT
 **Plan:** [202604/retired\_chat\_plugin.md](https://github.com/sase-org/sase--plans/blob/main/202604/retired_chat_plugin.md)
 
 ## Description
@@ -13,4 +13,4 @@ Repo: retired chat plugin. Stand up pyproject.toml/Justfile/CLAUDE.md/AGENTS.md/
 
 ## Dependencies
 
-- **Blocks:** [sase-p.2](sase-p.2.md) ✓
+- **Blocks:** [sase-p.2](sase-p.2.md) ✓ · ⧖ 2026-04-24

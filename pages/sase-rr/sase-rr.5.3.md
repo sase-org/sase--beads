@@ -3,8 +3,8 @@
 [Bead Pages](../README.md) / [sase-rr.5](sase-rr.5.md) / sase-rr.5.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-rr.land--2](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-rr.land.md) · **Assignee:** `sase-rr.5.3` · **Size:** medium
-**Created:** 2026-08-21 20:27:13 UTC · **Closed:** 2026-08-21 22:18:11 UTC
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-rr.land--2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-rr.land.md) · **Assignee:** `sase-rr.5.3` · **Size:** medium
+**Created:** 2026-08-21 16:27:13 EDT · **Closed:** 2026-08-21 18:18:11 EDT
 **Plan:** [202608/finalizer\_integrity\_closeout.md](https://github.com/sase-org/sase--plans/blob/main/202608/finalizer_integrity_closeout.md)
 
 ## Description
@@ -39,5 +39,5 @@ execution-ledger: centralize whole-instance attempt, status, output, timeout, an
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`6639a28`](https://github.com/sase-org/sase/commit/6639a28016163be274ace52c293bd7aeebfb8470) | feat(finalizers): enforce bounded attempts and immutable evidence | [sase-rr.5.3](sase-rr.5.3.md) | 2026-08-21 22:22:29 UTC |
-| sase-core | [`sase-core@fee049e`](https://github.com/sase-org/sase-core/commit/fee049e54580fe256070c400f693a4a4d67129e3) | feat(finalizer): validate unique increasing attempt ledgers | [sase-rr.5.3](sase-rr.5.3.md) | 2026-08-21 22:23:27 UTC |
+| sase | [`6639a28`](https://github.com/sase-org/sase/commit/6639a28016163be274ace52c293bd7aeebfb8470) | feat(finalizers): enforce bounded attempts and immutable evidence | [sase-rr.5.3](sase-rr.5.3.md) | 2026-08-21 18:22:29 EDT |
+| sase-core | [`sase-core@fee049e`](https://github.com/sase-org/sase-core/commit/fee049e54580fe256070c400f693a4a4d67129e3) | feat(finalizer): validate unique increasing attempt ledgers | [sase-rr.5.3](sase-rr.5.3.md) | 2026-08-21 18:23:27 EDT |

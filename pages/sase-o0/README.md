@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / sase-o0
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** · untyped · **+1 reports:** +5 · **↺ Reopened:** ↺1
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-ns.6.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-ns.6.land.md) · **Assignee:** `sase-o0` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-ns.6.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-ns.6.land.md) · **Assignee:** `sase-o0` · **Size:** medium
 **Created:** 2026-08-16 22:05:39 EDT · **Closed:** 2026-09-06 15:37:43 EDT
 
 ## Previously Closed
@@ -25,6 +25,8 @@
 | related | [bead:sase-nb][3] | in-progress feature-flag epic that added a Flags line to bead views; it may be the fix behind test_bead_cli_golden_contract[stats] in the audit list above. |
 | related | [bead:sase-nv][4] | closed task that built the '# fixed-at:' mechanism this task applies. Its remediation (add the directive) is done; this task is the separate work of declaring the already-landed fixes that predate the syntax. |
 | related | [bead:sase-xk][5] | split out from sase-o0 closeout because post-fix var failures are not fixed-at-grade retirement evidence |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-j7/README.md
 [2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-mp/README.md
@@ -191,3 +193,15 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`71fbcd9`](https://github.com/sase-org/sase/commit/71fbcd986d9d4c3effec7b21dcbd49e98e5b916e) | test(selection): retire fixed flake-baseline evidence | [sase-o0](README.md) | 2026-09-06 15:39:41 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1pj.5.1.3][1] | Verify the current tracker for the clean-base completion snapshot drift | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1pj.5.1.3/README.md
+
+<!-- sase:referenced-by:end -->

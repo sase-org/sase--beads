@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / sase-14j
 
 **Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0oa](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0oa.md) · **Assignee:** `sase-14j.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0oa](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0oa.md) · **Assignee:** `sase-14j.land`
 **Created:** 2026-09-20 16:31:04 EDT
 **Plan:** [202609/agent\_bead\_touches.md](https://github.com/sase-org/sase--plans/blob/main/202609/agent_bead_touches.md)
 
@@ -14,8 +14,12 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202609/agent_bead_touches.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:sase-15z][2] | sase-14j's DISCOVERED ISSUE covers the ('touched','verb') entry of the same free-text classification test |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202609/agent_bead_touches.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-15z/README.md
 
 <!-- sase:links:end -->
 
@@ -54,13 +58,17 @@ by epic sase-14l; recorded here because this epic owns the capability.
 (4) Three Agents-tab PNG goldens (agents_task_bead_notes / agents_phase_bead_context / agents_phase_bead_and_plan_context 120x40) were never regenerated after 2b3b37e89.
 FOLLOW-UP DISPOSITIONS so far: filed sase-159 (link_added/link_removed actor is always the owner) and sase-15a (note/+1 actors are bare local names; root cause resolve_mutation_author), both from the plan's 'Memory and follow-ups'. +1'd sase-14q for sase-14j.5 note #3 (proc gear badge in goldens). Declined sase-14j.4 #1 and sase-14j.5 #2: the sase-14l.3 epic-symbol was already retired by d79525c55. sase-14j.4 #2 and epic note #2(2) (stale sase_core_rs wheel): the local wheel now exposes the bindings, and the CI side is item (2). Declined sase-14j.1 #2 (touch status can lag a +1 reopen): no surface keys behavior off status, which is emitted only in JSON and is documented as last-known from reduced events; revisit if a consumer starts keying off it. Epic note #1 (core floor probe) is now advisory since f43d6e4fe; the published-floor gap closes when sase-core cuts a release containing 9a5c568 and the release floor ratchets, which is release workflow, not landing work. Items (1)-(4) cover sase-14j.1 #1, sase-14j.5 #1, sase-14j.6 #1, and epic note #2(1).
 
+[2026-09-21T17:03:04Z · sase-14s.land] DISCOVERED ISSUE (sase-14s land agent, sase master 319fe6b246): tests/test_bead/test_cli_at_path_values.py::test_every_bead_free_text_option_is_classified fails deterministically (reproduced solo: 1 failed) with 'Unclassified free-text bead option(s); put each in _EXPANDED_FREE_TEXT or _DELIBERATELY_LITERAL_FREE_TEXT: [("touched", "verb")]'. The new sase bead touched --verb option (src/sase/bead/cli_touched.py, landed in 319fe6b246) was never classified in the test's _EXPANDED_FREE_TEXT/_DELIBERATELY_LITERAL_FREE_TEXT sets (test file lines ~474/489). Fix: classify ('touched','verb') — almost certainly _DELIBERATELY_LITERAL_FREE_TEXT since it is an enum-like filter, not prose.
+
+[2026-09-22T16:36:54Z · sase-165.6.f0] The DISCOVERED ISSUE test for ('touched','verb') is now fixed on master: test_every_bead_free_text_option_is_classified classifies (touched,verb) alongside (read,project) as deliberately literal (fix_ten_master_check_failures item 1, verified in check f22c65d1f9cb614b29992f26341a7f86).
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [sase-14j.1](sase-14j.1.md) | Reduce bead event streams into an actor-keyed touch index in sase-core | ✓ closed | medium | 2026-09-20 | 1 | 1 |
 | [sase-14j.2](sase-14j.2.md) | Adopt the touch index in Python and keep it fresh off the hot path | ✓ closed | medium | 2026-09-20 | 1 | 1 |
-| [sase-14j.3](sase-14j.3.md) | sase bead touched | ✓ closed | small | 2026-09-20 | 1 | 0 |
+| [sase-14j.3](sase-14j.3.md) | sase bead touched | ✓ closed | small | 2026-09-20 | 0 | 0 |
 | [sase-14j.4](sase-14j.4.md) | Resolve per-agent bead touches for the metadata panel | ✓ closed | medium | 2026-09-20 | 1 | 1 |
 | [sase-14j.5](sase-14j.5.md) | Render the Beads sub-section | ✓ closed | medium | 2026-09-20 | 1 | 1 |
 | [sase-14j.6](sase-14j.6.md) | Record agent bead views so unaudited reads are not silently missing | ✓ closed | small | 2026-09-20 | 1 | 1 |
@@ -95,11 +103,10 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.sase-14j.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-14j.1/README.md) | [sase-14j.1](sase-14j.1.md) | 1 |
 | [bbugyi200.athena.sase-14j.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-14j.2/README.md) | [sase-14j.2](sase-14j.2.md) | 1 |
-| [bbugyi200.athena.sase-14j.3](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-14j.3.md) | [sase-14j.3](sase-14j.3.md) | 0 |
 | [bbugyi200.athena.sase-14j.4](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-14j.4.md) | [sase-14j.4](sase-14j.4.md) | 1 |
 | [bbugyi200.athena.sase-14j.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-14j.5/README.md) | [sase-14j.5](sase-14j.5.md) | 1 |
 | [bbugyi200.athena.sase-14j.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-14j.6/README.md) | [sase-14j.6](sase-14j.6.md) | 1 |
-| [bbugyi200.athena.sase-14j.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-14j.land.md) | [sase-14j](README.md) | 1 |
+| [bbugyi200.athena.sase-14j.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-14j.land.md) | [sase-14j](README.md) | 1 |
 
 ## Commits
 
@@ -111,3 +118,15 @@ flowchart TD
 | sase | [`2b3b37e`](https://github.com/sase-org/sase/commit/2b3b37e8977acdbd81cb51f0146fdab9902b7f06) | feat(agents): render Beads sub-section in ARTIFACTS lane | [sase-14j.5](sase-14j.5.md) | 2026-09-20 22:20:12 EDT |
 | sase | [`da766b8`](https://github.com/sase-org/sase/commit/da766b87a17b6fdbb1402fef50b4d28fc460e44c) | feat(beads): record agent bead show views as weaker viewed touches | [sase-14j.6](sase-14j.6.md) | 2026-09-21 08:59:35 EDT |
 | sase | [`319fe6b`](https://github.com/sase-org/sase/commit/319fe6b246fa09f4c8fa509a98f4a8b9e4c9f10f) | feat(beads): land sase bead touched with panel-agreeing rows, core pin, and Beads goldens | [sase-14j](README.md) | 2026-09-21 10:55:32 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-15b.land][1] | Check whether its DISCOVERED ISSUE already covers the read-command free-text options | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-15b.land/README.md
+
+<!-- sase:referenced-by:end -->

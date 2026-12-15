@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / sase-14s
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0oh](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0oh.md) · **Assignee:** `sase-14s.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0oh](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0oh.md) · **Assignee:** `sase-14s.land`
 **Created:** 2026-09-20 19:06:06 EDT · **Closed:** 2026-09-21 13:04:01 EDT
 **Plan:** [202609/sase\_core\_big\_file\_split.md](https://github.com/sase-org/sase--plans/blob/main/202609/sase_core_big_file_split.md)
 
@@ -14,6 +14,8 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202609/sase_core_big_file_split.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202609/sase_core_big_file_split.md
 
@@ -110,3 +112,17 @@ flowchart TD
 | sase-core | [`sase-core@5154900`](https://github.com/sase-org/sase-core/commit/51549000a1cfa59e4b6806a39ed5595bba93dde1) | refactor(sase\_gateway): split sudo\_runner.rs into \<=701-line module tree | [sase-14s.10](sase-14s.10.md) | 2026-09-21 11:29:34 EDT |
 | sase | [`af6b1f4`](https://github.com/sase-org/sase/commit/af6b1f475ca6d4c8a11bad0fd461ec560f0be93b) | fix(tools): diagnose core-floor bindings across the split sase\_core\_py module tree | [sase-14s](README.md) | 2026-09-21 13:07:21 EDT |
 | sase--plans | [`sase--plans@f362ae4`](https://github.com/sase-org/sase--plans/commit/f362ae462815b3adc84b23d309f882e204165cac) | chore(plans): mark sase\_core\_big\_file\_split plan done after sase-14s landed | [sase-14s](README.md) | 2026-09-21 13:10:42 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.24.cld][1] | Context for sase-core Rust file size reduction epic (maintainability research) | 2 |
+| read-by | [agent:sase-15b.land][2] | Precedent for how the prior split epic's land agent handled follow-ups | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.24.cld/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-15b.land/README.md
+
+<!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-nb](README.md) / sase-nb.6
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.03v](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.03v.md) · **Assignee:** `sase-nb.6` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.03v](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.03v.md) · **Assignee:** `sase-nb.6` · **Size:** large
 **Created:** 2026-08-16 12:25:48 EDT · **Closed:** 2026-08-16 18:51:12 EDT
 **Plan:** [202608/feature\_flags.md](https://github.com/sase-org/sase--plans/blob/main/202608/feature_flags.md)
 
@@ -27,7 +27,7 @@ gate: add the trusted FlagTriage gate contract with its Remove, Extend, Keep, an
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-nb.6](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-nb.6.md) | [sase-nb.6](sase-nb.6.md) | 1 |
+| [bbugyi200.athena.sase-nb.6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-nb.6.md) | [sase-nb.6](sase-nb.6.md) | 1 |
 
 ## Commits
 

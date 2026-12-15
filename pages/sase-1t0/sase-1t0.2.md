@@ -28,3 +28,15 @@ pubnoise: treat a young unresolved prompt archive as a deferral (no error, no at
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`974c600`](https://github.com/sase-org/sase/commit/974c600c6a29cf25b123ab3ae3aa381bdfcbf522) | feat(agents-sync): grace unresolved deferred prompt archives | [sase-1t0.2](sase-1t0.2.md) | 2026-11-15 13:28:13 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1t0.land--1][1] | Confirm child-note outcomes and tracked follow-up at landing | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1t0.land.md
+
+<!-- sase:referenced-by:end -->

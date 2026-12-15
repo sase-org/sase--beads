@@ -72,9 +72,3 @@ The trace harness does not report process RSS or heap heartbeats, so this run ma
 - **Depends on:** [sase-1t3.13.1.2](sase-1t3.13.1.2.md) ✓ · ⧖ 2026-11-18
 - **Depends on:** [sase-1t3.13.1.3](sase-1t3.13.1.3.md) ✓ · ⧖ 2026-11-18
 - **Depends on:** [sase-1t3.13.1.4](sase-1t3.13.1.4.md) ✓ · ⧖ 2026-11-18
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1t3.13.1.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1t3.13.1.5.md) | [sase-1t3.13.1.5](sase-1t3.13.1.5.md) | 0 |

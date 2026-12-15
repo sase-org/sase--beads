@@ -16,7 +16,7 @@
 | implemented-by | [plan:202611/auto_restart_update_skew_fixes.md][1] | derived from the plan's `bead_id:` frontmatter field |
 | related | file:explicit:9023ae26f2429704cab3f420 | attached via sase artifact create --bead |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202611/auto_restart_update_skew_fixes.md
 
@@ -98,7 +98,9 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1se.1][1] | need epic scope and decisions | 1 |
+| read-by | [agent:sase-1se.land--1][2] | Confirm no parent link after close | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1se.1/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1se.land.md
 
 <!-- sase:referenced-by:end -->

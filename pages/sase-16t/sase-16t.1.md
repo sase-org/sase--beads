@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-16t](README.md) / sase-16t.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0pq](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0pq.md) · **Assignee:** `sase-16t.1` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0pq](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0pq.md) · **Assignee:** `sase-16t.1` · **Size:** small
 **Created:** 2026-09-23 08:23:30 EDT · **Closed:** 2026-09-23 08:40:17 EDT
 **Plan:** [202609/artifact\_link\_jumps.md](https://github.com/sase-org/sase--plans/blob/main/202609/artifact_link_jumps.md)
 
@@ -41,8 +41,10 @@ core-glob: in the linked sase-core repo, make `*` a wildcard inside string-field
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-16t.1][1] | Need the phase scope and design file | 1 |
 | read-by | [agent:sase-16t.2][2] | check core-glob status | 1 |
+| read-by | [agent:sase-16t.land][3] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-16t.1/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-16t.2/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-16t.land/README.md
 
 <!-- sase:referenced-by:end -->

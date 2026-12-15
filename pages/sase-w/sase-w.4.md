@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-w](README.md) / sase-w.4
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-w.4`
-**Created:** 2026-04-27 16:16:55 UTC · **Closed:** 2026-04-27 17:28:44 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-w.4`
+**Created:** 2026-04-27 12:16:55 EDT · **Closed:** 2026-04-27 13:28:44 EDT
 **Plan:** [202604/tui\_perf\_overhaul\_1.md](https://github.com/sase-org/sase--plans/blob/main/202604/tui_perf_overhaul_1.md)
 
 ## Description
@@ -13,15 +13,15 @@ Add AgentPanelIndex in src/sase/ace/tui/models/agent_panel_index.py (built once 
 
 ## Notes
 
-COMMIT: f9963f29
+[2026-04-27T16:16:55Z · bryanbugyi34@gmail.com] COMMIT: f9963f29
 
 ## Dependencies
 
-- **Depends on:** [sase-w.3](sase-w.3.md) ✓
-- **Blocks:** [sase-w.5](sase-w.5.md) ✓
+- **Depends on:** [sase-w.3](sase-w.3.md) ✓ · ⧖ 2026-04-27
+- **Blocks:** [sase-w.5](sase-w.5.md) ✓ · ⧖ 2026-04-27
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`0ba3d9c`](https://github.com/sase-org/sase/commit/0ba3d9c479c02760dfffa48dcddeaa8be794abc4) | feat(ace/tui/perf): AgentPanelIndex + O(1) agent-list row lookups (sase-w.4) | [sase-w.4](sase-w.4.md) | 2026-04-27 17:28:48 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`0ba3d9c`](https://github.com/sase-org/sase/commit/0ba3d9c479c02760dfffa48dcddeaa8be794abc4) | feat(ace/tui/perf): AgentPanelIndex + O(1) agent-list row lookups (sase-w.4) | [sase-w.4](sase-w.4.md) | 2026-04-27 13:28:48 EDT |

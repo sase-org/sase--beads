@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-ab](README.md) / sase-ab.3
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ab.3` · **Size:** medium
-**Created:** 2026-07-28 11:36:43 UTC · **Closed:** 2026-07-28 12:23:52 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ab.3` · **Size:** medium
+**Created:** 2026-07-28 07:36:43 EDT · **Closed:** 2026-07-28 08:23:52 EDT
 **Plan:** [202607/land\_beads\_sidecar\_epic.md](https://github.com/sase-org/sase--plans/blob/main/202607/land_beads_sidecar_epic.md)
 
 ## Description
@@ -17,8 +17,8 @@ plansroot: resolve each project's plans root through the SDD store instead of wa
 
 ## Dependencies
 
-- **Depends on:** [sase-ab.2](sase-ab.2.md) ✓
-- **Blocks:** [sase-ab.5](sase-ab.5.md) ✓
+- **Depends on:** [sase-ab.2](sase-ab.2.md) ✓ · ⧖ 2026-07-28
+- **Blocks:** [sase-ab.5](sase-ab.5.md) ✓ · ⧖ 2026-07-28
 
 ## Agents
 
@@ -28,6 +28,6 @@ plansroot: resolve each project's plans root through the SDD store instead of wa
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`ac12273`](https://github.com/sase-org/sase/commit/ac12273f547df64aee8b59ab951ada5e440750da) | fix(ace): resolve plans roots through SDD store (sase-ab.3) | [sase-ab.3](sase-ab.3.md) | 2026-07-28 12:25:44 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`ac12273`](https://github.com/sase-org/sase/commit/ac12273f547df64aee8b59ab951ada5e440750da) | fix(ace): resolve plans roots through SDD store (sase-ab.3) | [sase-ab.3](sase-ab.3.md) | 2026-07-28 08:25:44 EDT |

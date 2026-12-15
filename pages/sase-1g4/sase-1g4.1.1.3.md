@@ -25,9 +25,3 @@ loaders: move every Python type parser onto the resolver, validate choices and d
 
 - **Depends on:** [sase-1g4.1.1.1](sase-1g4.1.1.1.md) ✓ · ⧖ 2026-10-04
 - **Blocks:** [sase-1g4.1.1.4](sase-1g4.1.1.4.md) ✓ · ⧖ 2026-10-04
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1g4.1.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1g4.1.1.3/README.md) | [sase-1g4.1.1.3](sase-1g4.1.1.3.md) | 0 |

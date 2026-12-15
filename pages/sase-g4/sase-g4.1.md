@@ -22,7 +22,7 @@ core-diagnostic: teach `plan_validate` in sase-core to emit an error diagnostic 
 ## Dependencies
 
 - **Blocks:** [sase-g4.3](sase-g4.3.md) ✓ · ⧖ 2026-08-06
-- **Blocks:** [sase-g4.5](sase-g4.5.md) ◐ · ⧖ 2026-08-06
+- **Blocks:** [sase-g4.5](sase-g4.5.md) ✓ · ⧖ 2026-08-06
 
 ## Agents
 

@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-bb](README.md) / sase-bb.4
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-bb.4` · **Size:** medium
-**Created:** 2026-07-30 14:53:54 UTC · **Closed:** 2026-07-30 17:40:47 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-bb.4` · **Size:** medium
+**Created:** 2026-07-30 10:53:54 EDT · **Closed:** 2026-07-30 13:40:47 EDT
 **Plan:** [202607/spec\_artifact\_references.md](https://github.com/sase-org/sase--plans/blob/main/202607/spec_artifact_references.md)
 
 ## Description
@@ -19,18 +19,17 @@ changespecs: parse, format, and atomically persist the REFS section in Python, c
 
 ## Dependencies
 
-- **Depends on:** [sase-bb.3](sase-bb.3.md) ✓
-- **Blocks:** [sase-bb.6](sase-bb.6.md) ✓
+- **Depends on:** [sase-bb.3](sase-bb.3.md) ✓ · ⧖ 2026-07-30
+- **Blocks:** [sase-bb.6](sase-bb.6.md) ✓ · ⧖ 2026-07-30
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-bb.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-bb.4/README.md) | [sase-bb.4](sase-bb.4.md) | 2 |
+| [bbugyi200.athena.sase-bb.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-bb.4/README.md) | [sase-bb.4](sase-bb.4.md) | 1 |
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`f921f42`](https://github.com/sase-org/sase/commit/f921f428dba97720bec8b0853fc5e6bcb34f535c) | feat(changespec): add artifact reference support | [sase-bb.4](sase-bb.4.md) | 2026-07-30 17:42:33 |
-| sase-nvim | [`sase-nvim@0e720ef`](https://github.com/sase-org/sase-nvim/commit/0e720efc478085f87664f6a28d13f4e87544e654) | feat: highlight artifact references in ChangeSpecs | [sase-bb.4](sase-bb.4.md) | 2026-07-30 17:53:25 |
+| sase | [`f921f42`](https://github.com/sase-org/sase/commit/f921f428dba97720bec8b0853fc5e6bcb34f535c) | feat(changespec): add artifact reference support | [sase-bb.4](sase-bb.4.md) | 2026-07-30 13:42:33 EDT |

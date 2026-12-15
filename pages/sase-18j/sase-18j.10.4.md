@@ -16,6 +16,8 @@
 | related | file:explicit:21ce44158741e9d3b7b957fa | attached via sase artifact create --bead |
 | related | file:explicit:deaccfa108a42e20adbcdc21 | attached via sase artifact create --bead |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 <!-- sase:links:end -->
 
 ## Description
@@ -34,8 +36,14 @@ live-acceptance: run the live athena acceptance, re-run and hand-audit the preci
 
 - **Depends on:** [sase-18j.10.3](sase-18j.10.3.md) ✓ · ⧖ 2026-09-25
 
-## Agents
+<!-- sase:referenced-by:start -->
 
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-18j.10.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-18j.10.4.md) | [sase-18j.10.4](sase-18j.10.4.md) | 0 |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-18j.10.land][1] | Need the child scope and notes | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-18j.10.land/README.md
+
+<!-- sase:referenced-by:end -->

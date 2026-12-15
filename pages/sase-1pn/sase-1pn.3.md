@@ -39,8 +39,10 @@ close-guard: have sase bead close and sase bead epic-symbols read the fetched de
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1pn.3--1][1] | Verify phase closed | 2 |
+| read-by | [agent:research.30.cld][1] | research: phase close timing in backlog epic chain | 1 |
+| read-by | [agent:sase-1pn.3--1][2] | Verify phase closed | 2 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1pn.3.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.30.cld/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1pn.3.md
 
 <!-- sase:referenced-by:end -->

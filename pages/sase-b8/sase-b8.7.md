@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-b8](README.md) / sase-b8.7
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b8.7` · **Size:** small
-**Created:** 2026-07-30 14:32:55 UTC · **Closed:** 2026-07-30 15:47:58 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b8.7` · **Size:** small
+**Created:** 2026-07-30 10:32:55 EDT · **Closed:** 2026-07-30 11:47:58 EDT
 **Plan:** [202607/family\_scoped\_agent\_provenance.md](https://github.com/sase-org/sase--plans/blob/main/202607/family_scoped_agent_provenance.md)
 
 ## Description
@@ -17,8 +17,8 @@ consumers: make image-attachment scanning, revert discovery, and the PR body foo
 
 ## Dependencies
 
-- **Depends on:** [sase-b8.2](sase-b8.2.md) ✓
-- **Blocks:** [sase-b8.8](sase-b8.8.md) ◐
+- **Depends on:** [sase-b8.2](sase-b8.2.md) ✓ · ⧖ 2026-07-30
+- **Blocks:** [sase-b8.8](sase-b8.8.md) ✓ · ⧖ 2026-07-30
 
 ## Agents
 
@@ -28,6 +28,6 @@ consumers: make image-attachment scanning, revert discovery, and the PR body foo
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`c407b3f`](https://github.com/sase-org/sase/commit/c407b3f39e21af5c906eac128752474087d601e8) | fix(agents): match SASE\_AGENT commit tags by lane | [sase-b8.7](sase-b8.7.md) | 2026-07-30 15:49:56 |
+| sase | [`c407b3f`](https://github.com/sase-org/sase/commit/c407b3f39e21af5c906eac128752474087d601e8) | fix(agents): match SASE\_AGENT commit tags by lane | [sase-b8.7](sase-b8.7.md) | 2026-07-30 11:49:56 EDT |

@@ -43,7 +43,9 @@ rail-glance: add a right-aligned newest-change glyph and age on every Notes rail
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1ev.8][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-1ev.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ev.8/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ev.land/README.md
 
 <!-- sase:referenced-by:end -->

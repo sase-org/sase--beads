@@ -7,6 +7,18 @@
 **Created:** 2026-08-09 10:32:23 EDT · **Closed:** 2026-08-09 13:46:08 EDT
 **Plan:** [202608/fast\_test\_suite\_1.md](https://github.com/sase-org/sase--plans/blob/main/202608/fast_test_suite_1.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:sase-q2][1] | the closed phase that built the host-global worker-token pool's fair split between concurrent runs. It is the code this task extends: fair allocation among live claimants already works, what is missing is any bound on a claimant that sto... |
+
+[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-q2/README.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 gate: make the host-global worker-token pool split fairly between concurrent runs instead of granting the first arrival 28 tokens and every later arrival the floor of 4.

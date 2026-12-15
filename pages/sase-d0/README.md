@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-d0
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.qv](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.qv.md) · **Assignee:** `sase-d0`
-**Created:** 2026-08-01 11:16:23 UTC · **Closed:** 2026-08-01 12:47:33 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** · untyped
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.qv](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.qv.md) · **Assignee:** `sase-d0`
+**Created:** 2026-08-01 07:16:23 EDT · **Closed:** 2026-08-01 08:47:33 EDT
 
 ## Description
 
@@ -31,6 +31,6 @@ flowchart TD
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`58948eb`](https://github.com/sase-org/sase/commit/58948eb9c45c0eba8dfed3c59a28d108a95402b1) | test: stabilize committed plan metadata fixtures | [sase-d0](README.md) | 2026-08-01 12:49:48 |
+| sase | [`58948eb`](https://github.com/sase-org/sase/commit/58948eb9c45c0eba8dfed3c59a28d108a95402b1) | test: stabilize committed plan metadata fixtures | [sase-d0](README.md) | 2026-08-01 08:49:48 EDT |

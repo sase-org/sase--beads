@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-zw.8.7](sase-zw.8.7.md) / sase-zw.8.7.6
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-zw.8.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-zw.8.land.md) · **Assignee:** `sase-zw.8.7.6` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-zw.8.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-zw.8.land.md) · **Assignee:** `sase-zw.8.7.6` · **Size:** medium
 **Created:** 2026-09-14 16:48:16 EDT · **Closed:** 2026-09-15 14:55:33 EDT
 **Plan:** [202609/disk\_retention\_final\_safety.md](https://github.com/sase-org/sase--plans/blob/main/202609/disk_retention_final_safety.md)
 

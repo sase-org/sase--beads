@@ -3,9 +3,21 @@
 [Bead Pages](../README.md) / sase-ru
 
 **Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.09i](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.09i.md) · **Assignee:** `sase-ru.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.09i](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.09i.md) · **Assignee:** `sase-ru.land`
 **Created:** 2026-08-21 10:44:25 EDT
 **Plan:** [202608/open\_feature\_flag\_closeout.md](https://github.com/sase-org/sase--plans/blob/main/202608/open_feature_flag_closeout.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/open_feature_flag_closeout.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/open_feature_flag_closeout.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -23,10 +35,10 @@ The seven in-scope SASE feature flags are retired only after their authored acce
 | [sase-ru.3](sase-ru.3.md) | Prove EpicResume behavior under real stall and handoff races | ✓ closed | medium | 2026-08-21 | 1 | 1 |
 | [sase-ru.4](sase-ru.4.md) | Measure inherited planner chat value and cost | ✓ closed | medium | 2026-08-21 | 1 | 1 |
 | [sase-ru.5](sase-ru.5.md) | Audit commit-finalizer shared-clone exemptions | ✓ closed | medium | 2026-08-21 | 1 | 2 |
-| [sase-ru.6](sase-ru.6.md) | Complete the two-release ref-sync gesture observation gate | ◐ in_progress | small | 2026-08-21 | 1 | 0 |
+| [sase-ru.6](sase-ru.6.md) | Complete the two-release ref-sync gesture observation gate | ◐ in_progress | small | 2026-08-21 | 0 | 0 |
 | [sase-ru.7](sase-ru.7.md) | Make completion refresh unconditional | ✓ closed | small | 2026-08-21 | 1 | 1 |
 | [sase-ru.8](sase-ru.8.md) | Make EpicResume gating unconditional | ✓ closed | small | 2026-08-21 | 0 | 1 |
-| [sase-ru.9](sase-ru.9.md) | Resolve the planner-chat experiment into a durable behavior | ✓ closed | medium | 2026-08-21 | 1 | 0 |
+| [sase-ru.9](sase-ru.9.md) | Resolve the planner-chat experiment into a durable behavior | ✓ closed | medium | 2026-08-21 | 1 | 1 |
 
 ## Lineage
 
@@ -82,9 +94,8 @@ flowchart TD
 | [bbugyi200.athena.sase-ru.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-ru.3/README.md) | [sase-ru.3](sase-ru.3.md) | 1 |
 | [bbugyi200.athena.sase-ru.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-ru.4/README.md) | [sase-ru.4](sase-ru.4.md) | 1 |
 | [bbugyi200.athena.sase-ru.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-ru.5/README.md) | [sase-ru.5](sase-ru.5.md) | 2 |
-| [bbugyi200.athena.sase-ru.6](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-ru.6.md) | [sase-ru.6](sase-ru.6.md) | 0 |
 | [bbugyi200.athena.sase-ru.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-ru.7/README.md) | [sase-ru.7](sase-ru.7.md) | 1 |
-| [bbugyi200.athena.sase-ru.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-ru.9/README.md) | [sase-ru.9](sase-ru.9.md) | 0 |
+| [bbugyi200.athena.sase-ru.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-ru.9/README.md) | [sase-ru.9](sase-ru.9.md) | 1 |
 | [bbugyi200.athena.sase-ru.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-ru.land/README.md) | [sase-ru](README.md) | 0 |
 
 ## Commits
@@ -101,3 +112,4 @@ flowchart TD
 | sase | [`cf53a17`](https://github.com/sase-org/sase/commit/cf53a17ad727fa9b27d8b8ba8c1ad6ccbee75317) | feat: Make EpicResume gating unconditional (sase-ru.8) | [sase-ru.8](sase-ru.8.md) | 2026-08-21 12:17:34 EDT |
 | sase | [`c60fc79`](https://github.com/sase-org/sase/commit/c60fc79083bd6216b86728a44595caa0f24563dc) | feat(flags): retire prettier\_enabled and plugin\_catalog\_scoped\_latest | [sase-ru.1](sase-ru.1.md) | 2026-08-21 12:34:47 EDT |
 | sase | [`8143f4c`](https://github.com/sase-org/sase/commit/8143f4c61071d819883e9309d7e8ead70767a4e3) | feat(completion): refresh installed completions after every successful update | [sase-ru.7](sase-ru.7.md) | 2026-08-21 12:47:41 EDT |
+| sase | [`fc7808e`](https://github.com/sase-org/sase/commit/fc7808ed71a1a8fde0ac87ca95afd8c58bc85231) | feat: retire coder\_inherits\_planner\_chat (sase-ru.9) | [sase-ru.9](sase-ru.9.md) | 2026-08-21 12:51:31 EDT |

@@ -39,8 +39,10 @@ sdd-identity-check-flake: reproduce the repeated full-lane timeout and passing i
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1pu.4--1][1] | Need phase bead state, notes, and TASK RESOLVED format before closing or recording follow-up | 3 |
+| read-by | [agent:research.30.cld][1] | research: phase timing in backlog epic chain | 1 |
+| read-by | [agent:sase-1pu.4--1][2] | Need phase bead state, notes, and TASK RESOLVED format before closing or recording follow-up | 3 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1pu.4.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.30.cld/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1pu.4.md
 
 <!-- sase:referenced-by:end -->

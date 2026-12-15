@@ -7,6 +7,20 @@
 **Created:** 2026-10-05 02:19:23 EDT · **Closed:** 2026-10-05 08:58:09 EDT
 **Plan:** [202610/macro\_choice\_wires\_lsp.md](https://github.com/sase-org/sase--plans/blob/main/202610/macro_choice_wires_lsp.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202610/macro_choice_wires_lsp.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202610/macro_choice_wires_lsp.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Complete the wire-lsp scope of sase-1g4.2: preserve resolved choices, named types, and value roles across catalogs and projections; share Rust choice candidates and type labels; and make enum completion, diagnostics, quick fixes, and hover agree with the runtime binder.

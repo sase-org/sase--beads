@@ -50,12 +50,6 @@ Remaining ordinary j/k p95 and selected-tribe fold misses were compared against 
 - **Depends on:** [sase-1t3.11](sase-1t3.11.md) ✓ · ⧖ 2026-11-16
 - **Blocks:** [sase-1t3.14](sase-1t3.14.md) ✓ · ⧖ 2026-11-16
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1t3.13](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1t3.13.md) | [sase-1t3.13](sase-1t3.13.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -63,7 +57,9 @@ Remaining ordinary j/k p95 and selected-tribe fold misses were compared against 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1t3.13.1.2][1] | Need parent epic decisions and parent phase context for the assigned child phase | 1 |
+| read-by | [agent:sase-1t3.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1t3.13.1.2/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1t3.land/README.md
 
 <!-- sase:referenced-by:end -->

@@ -24,13 +24,13 @@ core-release: drive sase-core release PR #315 to all-green CI including macOS, d
 ## Dependencies
 
 - **Depends on:** [sase-1c1.1](sase-1c1.1.md) ✓ · ⧖ 2026-09-28
-- **Blocks:** [sase-1c1.14](sase-1c1.14.md) ◐ · ⧖ 2026-09-28
+- **Blocks:** [sase-1c1.14](sase-1c1.14.md) ✓ · ⧖ 2026-09-28
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1c1.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1c1.2.md) | [sase-1c1.2](sase-1c1.2.md) | 1 |
+| [bbugyi200.athena.sase-1c1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1c1.2/README.md) | [sase-1c1.2](sase-1c1.2.md) | 1 |
 
 ## Commits
 
@@ -44,8 +44,10 @@ core-release: drive sase-core release PR #315 to all-green CI including macOS, d
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1c1.2][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:13s][1] | Classify bead type of an agent lane that started a wait monitor (zero-weight monitor research) | 1 |
+| read-by | [agent:sase-1c1.2][2] | Need the phase scope and design file | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1c1.2.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.13s/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1c1.2.md
 
 <!-- sase:referenced-by:end -->

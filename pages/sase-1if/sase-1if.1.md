@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1if](README.md) / sase-1if.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.0n.linker.w0](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.research.0n.linker.w0.md) · **Assignee:** `sase-1if.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.0n.linker.w0` · **Assignee:** `sase-1if.1` · **Size:** medium
 **Created:** 2026-10-08 15:26:22 EDT · **Closed:** 2026-10-08 16:42:08 EDT
 **Plan:** [202610/plugin\_commands.md](https://github.com/sase-org/sase--plans/blob/main/202610/plugin_commands.md)
 
@@ -43,8 +43,10 @@ mount: add the generic sase_commands contract, metadata-only discovery and valid
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1if.1][1] | Need the phase scope and design file | 1 |
 | read-by | [agent:sase-1if.3][2] | check sibling follow-up note on symvision | 1 |
+| read-by | [agent:sase-1if.land][3] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1if.1/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1if.3/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1if.1/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1if.3/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1if.land/README.md
 
 <!-- sase:referenced-by:end -->

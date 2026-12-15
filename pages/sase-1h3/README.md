@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202610/e2_instruction_bundles_shadow_mode.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 10 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202610/e2_instruction_bundles_shadow_mode.md
 
@@ -57,7 +57,7 @@ Every root provider invocation renders the memory-built instruction bundle it wo
 | [sase-1h3.4](sase-1h3.4.md) | \`sase instructions render\` preview and legacy parity checks | ✓ closed | medium | 2026-10-06 | 1 | 1 |
 | [sase-1h3.5](sase-1h3.5.md) | Shadow render at every root provider invocation, behind one boundary | ✓ closed | medium | 2026-10-06 | 1 | 1 |
 | [sase-1h3.6](sase-1h3.6.md) | Scoreboard manifest coverage and intended-vs-observed section diff | ✓ closed | medium | 2026-10-06 | 1 | 1 |
-| [sase-1h3.7](sase-1h3.7.md) | Live coverage, parity, latency, budget baseline, and acceptance record | ✓ closed | small | 2026-10-06 | 1 | 0 |
+| [sase-1h3.7](sase-1h3.7.md) | Live coverage, parity, latency, budget baseline, and acceptance record | ✓ closed | small | 2026-10-06 | 0 | 0 |
 
 ## Lineage
 
@@ -97,7 +97,6 @@ flowchart TD
 | [bbugyi200.athena.sase-1h3.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1h3.4/README.md) | [sase-1h3.4](sase-1h3.4.md) | 1 |
 | [bbugyi200.athena.sase-1h3.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1h3.5.md) | [sase-1h3.5](sase-1h3.5.md) | 1 |
 | [bbugyi200.athena.sase-1h3.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1h3.6/README.md) | [sase-1h3.6](sase-1h3.6.md) | 1 |
-| [bbugyi200.athena.sase-1h3.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1h3.7/README.md) | [sase-1h3.7](sase-1h3.7.md) | 0 |
 | [bbugyi200.athena.sase-1h3.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1h3.land/README.md) | [sase-1h3](README.md) | 1 |
 
 ## Commits
@@ -119,8 +118,26 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1h3.6][1] | Need epic children status | 1 |
+| read-by | [agent:research.13.cdx][1] | Check E1 and E2 acceptance evidence, deployment timing, and follow-ups for E3 readiness | 1 |
+| read-by | [agent:research.13.cld][2] | Assess E2 (shadow bundles) completion as E3 entry criterion | 1 |
+| read-by | [agent:research.13.gem][3] | Read E2 epic bead sase-1h3 | 1 |
+| read-by | [agent:research.13.grk][4] | Need E2 shadow-mode epic status and acceptance to judge E3 readiness | 1 |
+| read-by | [agent:research.13.mus][5] | E3 readiness research | 1 |
+| read-by | [agent:research.1a.grk][6] | Need E2 shadow-mode instruction-bundle epic scope and rationale | 1 |
+| read-by | [agent:research.3y.grk][7] | Need related epic/task context to judge impact of recently active task beads | 3 |
+| read-by | [agent:sase-1h3.6][8] | Need epic children status | 1 |
+| read-by | [agent:sase-1h3.land][9] | Need the epic scope, children, and linked plan file | 2 |
+| read-by | [agent:sase-1hf.land][10] | Decide whether this bead can own its unmasked symvision unused-public symbols | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1h3.6/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.13.cdx/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.13.cld/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.13.gem/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.13.grk/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.13.mus/README.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.1a.grk/README.md
+[7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.3y.grk/README.md
+[8]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1h3.6/README.md
+[9]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1h3.land/README.md
+[10]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1hf.land/README.md
 
 <!-- sase:referenced-by:end -->

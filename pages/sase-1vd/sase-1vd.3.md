@@ -43,8 +43,10 @@ copy-panel: rebind `y` in UserQuestionModal to open a QuestionCopyModal with SNI
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1vd.1][1] | Confirm the later phase consuming the question-copy display API is still open before adding Symvision epic-symbol entries | 1 |
 | read-by | [agent:sase-1vd.3--1][2] | Check phase notes for remaining work before close | 2 |
+| read-by | [agent:sase-1vd.land][3] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1vd.1/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1vd.3.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1vd.land/README.md
 
 <!-- sase:referenced-by:end -->

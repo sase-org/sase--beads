@@ -14,9 +14,3 @@ sase-gates: inventory live Master Gate and Full CI failures, fix every determini
 ## Dependencies
 
 - **Blocks:** [sase-1i5.9.1.3](sase-1i5.9.1.3.md) ◐ · ⧖ 2026-10-08
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1i5.9.1.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1i5.9.1.2.md) | [sase-1i5.9.1.2](sase-1i5.9.1.2.md) | 0 |

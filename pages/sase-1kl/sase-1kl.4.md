@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-1kl](README.md) / sase-1kl.4
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** canceled · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.106](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.106.md) · **Assignee:** `sase-1kl.4` · **Size:** medium
-**Created:** 2026-10-13 14:15:37 EDT
+**Created:** 2026-10-13 14:15:37 EDT · **Closed:** 2026-10-14 06:15:11 EDT
 **Plan:** [202610/v0\_18\_0\_release\_unblock.md](https://github.com/sase-org/sase--plans/blob/main/202610/v0_18_0_release_unblock.md)
 
 ## Description
@@ -44,3 +44,19 @@ release: deploy the clock, drive Full CI to green on a tip with the fixes, triag
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`1a835ca`](https://github.com/sase-org/sase/commit/1a835cad61e7c72bdb704123ee64075143147564) | fix(ci): make flaky New Project, launch-bar tests hermetic and clear Gate reds | [sase-1kl.4](sase-1kl.4.md) | 2026-10-14 00:21:51 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:13s][1] | Classify bead type of an agent lane that started a wait monitor (zero-weight monitor research) | 1 |
+| read-by | [agent:sase-1kl.4--1][2] | Need the phase scope and design file | 2 |
+| read-by | [agent:sase-1ko.9--1][3] | Check whether an existing task bead already tracks the _RunManifest Symvision failure | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.13s/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1kl.4.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ko.9.md
+
+<!-- sase:referenced-by:end -->

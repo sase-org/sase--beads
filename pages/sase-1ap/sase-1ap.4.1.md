@@ -23,12 +23,6 @@ visual_runtime: Rebuild the workspace Rust binding from the linked sase-core rev
 
 - **Blocks:** [sase-1ap.4.2](sase-1ap.4.2.md) ✓ · ⧖ 2026-09-26
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1ap.4.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ap.4.1/README.md) | [sase-1ap.4.1](sase-1ap.4.1.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -36,7 +30,9 @@ visual_runtime: Rebuild the workspace Rust binding from the linked sase-core rev
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1ap.4.2][1] | prior phase runtime outcome | 1 |
+| read-by | [agent:sase-1ap.4.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ap.4.2/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ap.4.land/README.md
 
 <!-- sase:referenced-by:end -->

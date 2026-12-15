@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-so](README.md) / sase-so.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0c6](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0c6.md) · **Assignee:** `sase-so.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0c6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0c6.md) · **Assignee:** `sase-so.1` · **Size:** medium
 **Created:** 2026-08-24 07:02:26 EDT · **Closed:** 2026-08-24 07:49:25 EDT
 **Plan:** [202608/toobig\_split\_identity\_tribe.md](https://github.com/sase-org/sase--plans/blob/main/202608/toobig_split_identity_tribe.md)
 
@@ -17,7 +17,7 @@ typed_identity: extend the Rust/Python typed wire, restore grouped directives, a
 
 ## Dependencies
 
-- **Blocks:** [sase-so.2](sase-so.2.md) ◐ · ⧖ 2026-08-24
+- **Blocks:** [sase-so.2](sase-so.2.md) ✓ · ⧖ 2026-08-24
 
 ## Agents
 

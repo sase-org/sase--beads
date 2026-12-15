@@ -16,6 +16,8 @@
 | implemented-by | [plan:202611/github_publickey_retry.md][1] | derived from the plan's `bead_id:` frontmatter field |
 | related | [bead:sase-1r7][2] | Epic that added the shared CredentialRetry policy this task extends |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/sase-org/sase--plans/blob/main/202611/github_publickey_retry.md
 [2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1r7/README.md
 
@@ -83,3 +85,15 @@ No proposals declined.
 |---|---|---|---|---|
 | sase | [`75226f2`](https://github.com/sase-org/sase/commit/75226f2435623f480915cc5a0c9bf5dcba97cf8e) | refactor(retryability): match credential\_unconfirmed via the wire constant | [sase-1r5.1](sase-1r5.1.md) | 2026-11-04 10:31:14 EST |
 | sase--plans | [`sase--plans@3c9c245`](https://github.com/sase-org/sase--plans/commit/3c9c2453687cbc33c7f8b30540620629756f59c1) | chore(plans): mark github\_publickey\_retry plan done after epic sase-1r5.1 landed | [sase-1r5.1](sase-1r5.1.md) | 2026-11-04 10:32:05 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1r5.1.land][1] | Need the epic scope, children, and linked plan file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1r5.1.land/README.md
+
+<!-- sase:referenced-by:end -->

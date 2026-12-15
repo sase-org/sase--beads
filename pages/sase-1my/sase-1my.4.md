@@ -41,10 +41,14 @@ headroom: record the measured runway and the open size request in docs/pypi-rete
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1my.4][1] | Need the phase scope and design file | 1 |
-| read-by | [agent:sase-1my.5][2] | need headroom details for safety-net doc | 1 |
+| read-by | [agent:research.2a.cld][1] | Understand E1 epic outcome for E3 readiness research | 1 |
+| read-by | [agent:sase-1my.4][2] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-1my.5][3] | need headroom details for safety-net doc | 1 |
+| read-by | [agent:sase-1n6.1][4] | Need E1's accepted live retention plan output for core-release verification | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1my.4/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1my.5/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.2a.cld/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1my.4/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1my.5/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1n6.1/README.md
 
 <!-- sase:referenced-by:end -->

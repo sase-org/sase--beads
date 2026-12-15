@@ -46,7 +46,9 @@ live-capture: record sanitized 1.4.13 stdout and session-log fixtures from a rea
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1oi.3--1][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-1oi.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1oi.3.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1oi.land/README.md
 
 <!-- sase:referenced-by:end -->

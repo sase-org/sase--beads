@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202609/tool_runs_tui_surfaces.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+_Plus 9 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202609/tool_runs_tui_surfaces.md
 
@@ -149,13 +149,23 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:2v--1][1] | confirm sase-1bt is closed before removing its stale symvision epic-symbol entries | 1 |
-| read-by | [agent:sase-1bt.4][2] | check epic children status | 1 |
-| read-by | [agent:sase-1bt.8][3] | Need epic status for phase ordering | 1 |
-| read-by | [agent:sase-1bt.land--2][4] | closeout check | 1 |
+| read-by | [agent:research.9b.cld][2] | Find the plan section governing the Tool runs expanded header field | 1 |
+| read-by | [agent:research.9b.gem][3] | Check original design specification for ToolRun header chip and expanded Tool runs field (plan §3.7) | 1 |
+| read-by | [agent:research.q.cdx][4] | Verify current E1-E5 completion, shipped functionality, acceptance evidence, and remaining gaps before valuing E6-E8 | 1 |
+| read-by | [agent:research.q.cld][5] | Check prerequisite/status for E6-E8 re-evaluation | 1 |
+| read-by | [agent:research.q.grk][6] | Confirm E1-E5 epic status and remaining work before evaluating E6-E8 | 1 |
+| read-by | [agent:sase-1bt.4][7] | check epic children status | 1 |
+| read-by | [agent:sase-1bt.8][8] | Need epic status for phase ordering | 1 |
+| read-by | [agent:sase-1bt.land--2][9] | closeout check | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.2v.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1bt.4/README.md
-[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1bt.8/README.md
-[4]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1bt.land.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.9b.cld/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.9b.gem/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.q.cdx/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.q.cld/README.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.q.grk/README.md
+[7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1bt.4/README.md
+[8]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1bt.8/README.md
+[9]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1bt.land.md
 
 <!-- sase:referenced-by:end -->

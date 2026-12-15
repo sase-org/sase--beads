@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1df](README.md) / sase-1df.7
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.3g](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.3g.md) · **Assignee:** `sase-1df.7` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.3g` · **Assignee:** `sase-1df.7` · **Size:** medium
 **Created:** 2026-09-30 08:47:28 EDT · **Closed:** 2026-09-30 14:09:02 EDT
 **Plan:** [202609/jinja\_variable\_completion.md](https://github.com/sase-org/sase--plans/blob/main/202609/jinja_variable_completion.md)
 
@@ -42,6 +42,6 @@ tui-menu: drive the prompt input's Jinja menu from the engine, using each pane's
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1df.7][1] | Need full description and design context | 2 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1df.7/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1df.7/README.md
 
 <!-- sase:referenced-by:end -->

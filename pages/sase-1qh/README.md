@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202610/agent_publication_notifications.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+_Plus 9 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202610/agent_publication_notifications.md
 
@@ -24,6 +24,10 @@ _Plus 3 automatic references — see [Referenced By](#referenced-by)._
 ## Description
 
 Approving a plan and running research agents no longer produce `agent_publication` error notifications. Any refusal that remains states its real reason and retires instead of repeating. Rows already stuck by these bugs clear through verified acknowledgment, not by being dropped.
+
+## Notes
+
+[2026-11-02T21:33:31Z · sase-1pt.9.land] DISCOVERED ISSUE (sase-1pt.9 installed re-prove audit, 2026-11-02): 2 of 73 sampled no-conflict runs have hood rows still quarantined with 'agent-hood publication did not complete within 120s' (runs 20261031100840 research.5l.image and 20261031100841 research.5l.linker, scope linked/research sidecar; both committed fine: dfc7414f / 938833f9). Live agents-publication-outbox holds 3548 rows (3545 quarantined non-terminal, 1 active, 2 terminal); only these 2 match sampled run_ids. Drains in the Oct30-Nov01 window: 109 published, 30 no_requests, 18 lock_busy, 6 failed, 19 timeout (17 are the same 120s hood alarm, plus git-permission and page-materialization errors). This corroborates sase-1qh.7 stuck-row-cleanup scope; proposed by bead sase-1pt.9, no new task filed for these two rows.
 
 ## Phases
 
@@ -35,7 +39,7 @@ Approving a plan and running research agents no longer produce `agent_publicatio
 | [sase-1qh.4](sase-1qh.4.md) | Deferred restore rebuilds the plan-named planner archive (sase-1c0) | ✓ closed | medium | 2026-10-31 | 1 | 1 |
 | [sase-1qh.5](sase-1qh.5.md) | Parse bracketed footer values that lack a link definition | ✓ closed | small | 2026-10-31 | 1 | 2 |
 | [sase-1qh.6](sase-1qh.6.md) | Report-first re-scope repair for proven planner rows | ✓ closed | medium | 2026-10-31 | 1 | 1 |
-| [sase-1qh.7](sase-1qh.7.md) | Clear the already-stuck planner and research rows | ◐ in_progress | small | 2026-10-31 | 1 | 0 |
+| [sase-1qh.7](sase-1qh.7.md) | Clear the already-stuck planner and research rows | ◐ in_progress | small | 2026-10-31 | 0 | 0 |
 
 ## Lineage
 
@@ -73,8 +77,6 @@ flowchart TD
 | [bbugyi200.athena.sase-1qh.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1qh.4/README.md) | [sase-1qh.4](sase-1qh.4.md) | 1 |
 | [bbugyi200.athena.sase-1qh.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1qh.5/README.md) | [sase-1qh.5](sase-1qh.5.md) | 2 |
 | [bbugyi200.athena.sase-1qh.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1qh.6/README.md) | [sase-1qh.6](sase-1qh.6.md) | 1 |
-| [bbugyi200.athena.sase-1qh.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1qh.7/README.md) | [sase-1qh.7](sase-1qh.7.md) | 0 |
-| [bbugyi200.athena.sase-1qh.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1qh.land/README.md) | [sase-1qh](README.md) | 0 |
 
 ## Commits
 
@@ -94,12 +96,24 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1qh.1][1] | Need the parent epic scope, decisions, and phase list | 1 |
-| read-by | [agent:sase-1qh.4][2] | epic context | 2 |
-| read-by | [agent:sase-1qh.5][3] | epic context decisions | 2 |
+| read-by | [agent:18b--code][1] | Check whether the active publication errors epic owns the two publication-protection failures | 1 |
+| read-by | [agent:research.39.cld][2] | research: catalog the agent_publication errors that followed async publication | 1 |
+| read-by | [agent:research.39.grk][3] | Cite epic and phase evidence for async publication and live errors | 2 |
+| read-by | [agent:research.3a.grk][4] | Need live epic scopes and high-impact candidate task details to rank work without colliding with in-flight epics | 1 |
+| read-by | [agent:research.4a.grk][5] | Need hijack/publication/TUI epic status and remaining small-CI candidate details | 1 |
+| read-by | [agent:research.4a.mus][6] | research next-7 ranking: publication error epic scope | 1 |
+| read-by | [agent:sase-1qh.1][7] | Need the parent epic scope, decisions, and phase list | 1 |
+| read-by | [agent:sase-1qh.4][8] | epic context | 2 |
+| read-by | [agent:sase-1qh.5][9] | epic context decisions | 2 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1qh.1/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1qh.4/README.md
-[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1qh.5/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.18b.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.39.cld/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.39.grk/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.3a.grk/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.4a.grk/README.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.4a.mus/README.md
+[7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1qh.1/README.md
+[8]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1qh.4/README.md
+[9]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1qh.5/README.md
 
 <!-- sase:referenced-by:end -->

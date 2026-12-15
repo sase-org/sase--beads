@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1m3](README.md) / sase-1m3.6
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.1s.linker.w0](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.research.1s.linker.w0.md) · **Assignee:** `sase-1m3.6` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.1s.linker.w0` · **Assignee:** `sase-1m3.6` · **Size:** medium
 **Created:** 2026-10-16 22:05:23 EDT · **Closed:** 2026-10-17 08:23:46 EDT
 **Plan:** [202610/sase\_stats\_project.md](https://github.com/sase-org/sase--plans/blob/main/202610/sase_stats_project.md)
 
@@ -45,6 +45,6 @@ core-attribution: build the read-only agent directory from agents-sidecar pages 
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1m3.6][1] | Confirm the phase bead stayed closed after final submit | 4 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1m3.6/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1m3.6/README.md
 
 <!-- sase:referenced-by:end -->

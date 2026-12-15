@@ -16,7 +16,7 @@
 | implemented-by | [plan:202611/gemini_neon_research_swarm.md][1] | derived from the plan's `bead_id:` frontmatter field |
 | related | file:explicit:da2691fcb96155711373b1f0 | attached via sase artifact create --bead |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202611/gemini_neon_research_swarm.md
 
@@ -41,7 +41,7 @@ SASE catalogs Gemini 4 Neon on Antigravity with accurate plan-gating advisories,
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [sase-1uj.1](sase-1uj.1.md) | Catalog Gemini 4 Neon in sase's agy manifest | ✓ closed | medium | 2026-11-20 | 1 | 1 |
-| [sase-1uj.2](sase-1uj.2.md) | Switch the research swarm's Gemini roles to Neon | ✓ closed | small | 2026-11-20 | 1 | 1 |
+| [sase-1uj.2](sase-1uj.2.md) | Switch the research swarm's Gemini roles to Neon | ✓ closed | small | 2026-11-20 | 0 | 0 |
 
 ## Lineage
 
@@ -59,14 +59,12 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-1uj.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1uj.1/README.md) | [sase-1uj.1](sase-1uj.1.md) | 1 |
-| [bbugyi200.athena.sase-1uj.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1uj.2/README.md) | [sase-1uj.2](sase-1uj.2.md) | 1 |
 | [bbugyi200.athena.sase-1uj.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1uj.land/README.md) | [sase-1uj](README.md) | 1 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase-research-artifacts | [`sase-research-artifacts@50b479b`](https://github.com/sase-org/sase-research-artifacts/commit/50b479b23def0e633bd8be6fff4528ff008f3795) | feat(research-swarm): default Gemini roles to Neon | [sase-1uj.2](sase-1uj.2.md) | 2026-11-20 17:20:43 EST |
 | sase | [`7e59092`](https://github.com/sase-org/sase/commit/7e590921e33a9d6b6b8e1c174fc2e053bbb38da5) | feat(models): add gemini-4-neon agy family with Pro/paid-Pro advisories | [sase-1uj.1](sase-1uj.1.md) | 2026-11-20 17:46:21 EST |
 | sase--plans | [`sase--plans@2daec31`](https://github.com/sase-org/sase--plans/commit/2daec314de108f763c55072cd2d6e0b17940532e) | docs(plans): mark sase-1uj Neon research swarm epic done | [sase-1uj](README.md) | 2026-11-20 18:26:00 EST |
 
@@ -77,7 +75,9 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1uj.1][1] | parent epic scope | 1 |
+| read-by | [agent:sase-1uj.land][2] | Need the parent link | 3 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1uj.1/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1uj.land/README.md
 
 <!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1aq.10](sase-1aq.10.md) / sase-1aq.10.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.23](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.23.md) · **Assignee:** `sase-1aq.10.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.23` · **Assignee:** `sase-1aq.10.2` · **Size:** medium
 **Created:** 2026-09-26 17:34:41 EDT · **Closed:** 2026-09-26 18:17:20 EDT
 **Plan:** [202609/finish\_1aq\_live\_closeout.md](https://github.com/sase-org/sase--plans/blob/main/202609/finish_1aq_live_closeout.md)
 
@@ -49,7 +49,7 @@ unified_proof: finish the original unified live proof and the remaining fault ca
 | read-by | [agent:sase-1aq.10.2--1][1] | Need the phase scope and design file | 1 |
 | read-by | [agent:sase-1aq.10.7.1][2] | Need resolved note 2 context and follow-ups for exact_ops | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1aq.10.2.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1aq.10.7.1/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1aq.10.2.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1aq.10.7.1/README.md
 
 <!-- sase:referenced-by:end -->

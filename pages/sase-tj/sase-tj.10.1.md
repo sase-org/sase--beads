@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-tj.10](sase-tj.10.md) / sase-tj.10.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-tj.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-tj.land.md) · **Assignee:** `sase-tj.10.1` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-tj.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-tj.land.md) · **Assignee:** `sase-tj.10.1` · **Size:** small
 **Created:** 2026-08-25 15:02:46 EDT · **Closed:** 2026-08-25 15:22:31 EDT
 **Plan:** [202608/agent\_pane\_landing\_gaps.md](https://github.com/sase-org/sase--plans/blob/main/202608/agent_pane_landing_gaps.md)
 

@@ -3,9 +3,23 @@
 [Bead Pages](../README.md) / sase-zw
 
 **Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0ka](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0ka.md) · **Assignee:** `sase-zw.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0ka](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0ka.md) · **Assignee:** `sase-zw.land`
 **Created:** 2026-09-12 13:26:39 EDT
 **Plan:** [202609/bound\_sase\_disk\_footprint.md](https://github.com/sase-org/sase--plans/blob/main/202609/bound_sase_disk_footprint.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/bound_sase_disk_footprint.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:sase-1p0][2] | Disk-footprint epic owns SASE_TMPDIR scratch retention; relocating that scratch off the root disk must not conflict with its reapers |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/bound_sase_disk_footprint.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1p0/README.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -74,6 +88,14 @@ flowchart TD
     n20["sase-zw.8.7.5: Make inventory bounded and accurate about ownership and coverage [closed]"]
     n21["sase-zw.8.7.6: Use owner filesystem observations and structured cleanup results [closed]"]
     n22["sase-zw.8.7.7: Prove the repaired combined tree and refresh host acceptance [closed]"]
+    n23["sase-zw.8.7.8: Complete the remaining retention landing contracts [in_progress]"]
+    n24["sase-zw.8.7.8.1: Bound scratch observation before choosing removals [in_progress]"]
+    n25["sase-zw.8.7.8.2: Revalidate authoritative run protections at mutation [in_progress]"]
+    n26["sase-zw.8.7.8.3: Guard every existing borrower dependency mutation [in_progress]"]
+    n27["sase-zw.8.7.8.4: Bound configured owner discovery as part of inventory [in_progress]"]
+    n28["sase-zw.8.7.8.5: Preserve every owner error and partial cleanup effect [in_progress]"]
+    n29["sase-zw.8.7.8.6: Verify the supported core revision and wheel contracts [in_progress]"]
+    n30["sase-zw.8.7.8.7: Complete host measurements and combined acceptance [in_progress]"]
     n0 --> n1
     n0 --> n2
     n0 --> n3
@@ -96,6 +118,14 @@ flowchart TD
     n15 --> n20
     n15 --> n21
     n15 --> n22
+    n15 --> n23
+    n23 --> n24
+    n23 --> n25
+    n23 --> n26
+    n23 --> n27
+    n23 --> n28
+    n23 --> n29
+    n23 --> n30
     n1 -.-> n7
     n2 -.-> n7
     n3 -.-> n7
@@ -116,6 +146,12 @@ flowchart TD
     n19 -.-> n20
     n20 -.-> n21
     n21 -.-> n22
+    n24 -.-> n25
+    n25 -.-> n26
+    n26 -.-> n27
+    n27 -.-> n28
+    n28 -.-> n29
+    n29 -.-> n30
 ```
 
 ## Agents
@@ -126,7 +162,7 @@ flowchart TD
 | [bbugyi200.athena.sase-zw.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-zw.3/README.md) | [sase-zw.3](sase-zw.3.md) | 1 |
 | [bbugyi200.athena.sase-zw.4](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-zw.4.md) | [sase-zw.4](sase-zw.4.md) | 1 |
 | [bbugyi200.athena.sase-zw.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-zw.5/README.md) | [sase-zw.5](sase-zw.5.md) | 1 |
-| [bbugyi200.athena.sase-zw.6](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-zw.6.md) | [sase-zw.6](sase-zw.6.md) | 1 |
+| [bbugyi200.athena.sase-zw.6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-zw.6.md) | [sase-zw.6](sase-zw.6.md) | 1 |
 | [bbugyi200.athena.sase-zw.7](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-zw.7.md) | [sase-zw.7](sase-zw.7.md) | 1 |
 | [bbugyi200.athena.sase-zw.8.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-zw.8.1/README.md) | [sase-zw.8.1](sase-zw.8.1.md) | 2 |
 | [bbugyi200.athena.sase-zw.8.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-zw.8.2/README.md) | [sase-zw.8.2](sase-zw.8.2.md) | 2 |
@@ -141,9 +177,10 @@ flowchart TD
 | [bbugyi200.athena.sase-zw.8.7.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-zw.8.7.5/README.md) | [sase-zw.8.7.5](sase-zw.8.7.5.md) | 2 |
 | [bbugyi200.athena.sase-zw.8.7.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-zw.8.7.6/README.md) | [sase-zw.8.7.6](sase-zw.8.7.6.md) | 1 |
 | [bbugyi200.athena.sase-zw.8.7.7](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-zw.8.7.7.md) | [sase-zw.8.7.7](sase-zw.8.7.7.md) | 1 |
-| [bbugyi200.athena.sase-zw.8.7.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-zw.8.7.land/README.md) | [sase-zw.8.7](sase-zw.8.7.md) | 0 |
-| [bbugyi200.athena.sase-zw.8.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-zw.8.land.md) | [sase-zw.8](sase-zw.8.md) | 0 |
-| [bbugyi200.athena.sase-zw.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-zw.land.md) | [sase-zw](README.md) | 0 |
+| [bbugyi200.athena.sase-zw.8.7.8.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-zw.8.7.8.3/README.md) | [sase-zw.8.7.8.3](sase-zw.8.7.8.3.md) | 0 |
+| [bbugyi200.athena.sase-zw.8.7.8.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-zw.8.7.8.6/README.md) | [sase-zw.8.7.8.6](sase-zw.8.7.8.6.md) | 0 |
+| [bbugyi200.athena.sase-zw.8.7.8.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-zw.8.7.8.7/README.md) | [sase-zw.8.7.8.7](sase-zw.8.7.8.7.md) | 0 |
+| [bbugyi200.athena.sase-zw.8.7.8.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-zw.8.7.8.land/README.md) | [sase-zw.8.7.8](sase-zw.8.7.8.md) | 0 |
 
 ## Commits
 

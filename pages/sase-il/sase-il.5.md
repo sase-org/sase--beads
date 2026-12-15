@@ -25,7 +25,7 @@ coder-alias: delete the `coder` and `<provider>_coder` implicit aliases and rout
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-il.5](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-il.5.md) | [sase-il.5](sase-il.5.md) | 1 |
+| [bbugyi200.athena.sase-il.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-il.5.md) | [sase-il.5](sase-il.5.md) | 1 |
 
 ## Commits
 

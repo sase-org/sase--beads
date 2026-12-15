@@ -20,18 +20,6 @@ telegram-copy: render declared snippets on live Telegram question messages as Co
 - **Depends on:** [sase-1vd.1](sase-1vd.1.md) ✓ · ⧖ 2026-11-26
 - **Blocks:** [sase-1vd.7](sase-1vd.7.md) ✓ · ⧖ 2026-11-26
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1vd.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1vd.6/README.md) | [sase-1vd.6](sase-1vd.6.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| sase-telegram | [`sase-telegram@c99da27`](https://github.com/sase-org/sase-telegram/commit/c99da27247cf4d1625827f5e31f7978163d31bf3) | feat(questions): add Telegram copy buttons | [sase-1vd.6](sase-1vd.6.md) | 2026-11-26 13:12:10 EST |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -39,7 +27,9 @@ telegram-copy: render declared snippets on live Telegram question messages as Co
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1vd.6][1] | Need the phase scope, design file, decisions, and prior notes | 1 |
+| read-by | [agent:sase-1vd.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1vd.6/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1vd.land/README.md
 
 <!-- sase:referenced-by:end -->

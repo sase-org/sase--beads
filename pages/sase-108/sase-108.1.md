@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-108](README.md) / sase-108.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.1o](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.1o.md) · **Assignee:** `sase-108.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.1o](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.1o.md) · **Assignee:** `sase-108.1` · **Size:** medium
 **Created:** 2026-09-13 10:09:11 EDT · **Closed:** 2026-09-13 11:09:01 EDT
 **Plan:** [202609/pager\_line\_addressed\_links.md](https://github.com/sase-org/sase--plans/blob/main/202609/pager_line_addressed_links.md)
 

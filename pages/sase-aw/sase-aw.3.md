@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-aw](README.md) / sase-aw.3
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-aw.3` · **Size:** medium
-**Created:** 2026-07-29 20:59:09 UTC · **Closed:** 2026-07-29 23:08:23 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-aw.3` · **Size:** medium
+**Created:** 2026-07-29 16:59:09 EDT · **Closed:** 2026-07-29 19:08:23 EDT
 **Plan:** [202607/preview\_panel\_reader.md](https://github.com/sase-org/sase--plans/blob/main/202607/preview_panel_reader.md)
 
 ## Description
@@ -19,8 +19,8 @@ reader-search: add a hidden commit-on-enter search input with smartcase substrin
 
 ## Dependencies
 
-- **Depends on:** [sase-aw.1](sase-aw.1.md) ✓
-- **Depends on:** [sase-aw.2](sase-aw.2.md) ✓
+- **Depends on:** [sase-aw.1](sase-aw.1.md) ✓ · ⧖ 2026-07-29
+- **Depends on:** [sase-aw.2](sase-aw.2.md) ✓ · ⧖ 2026-07-29
 
 ## Agents
 
@@ -30,6 +30,6 @@ reader-search: add a hidden commit-on-enter search input with smartcase substrin
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`cc7a347`](https://github.com/sase-org/sase/commit/cc7a347c3a9a15af4154117acb33ce27384e48cd) | feat(ace): add source search to preview reader | [sase-aw.3](sase-aw.3.md) | 2026-07-29 23:10:50 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`cc7a347`](https://github.com/sase-org/sase/commit/cc7a347c3a9a15af4154117acb33ce27384e48cd) | feat(ace): add source search to preview reader | [sase-aw.3](sase-aw.3.md) | 2026-07-29 19:10:50 EDT |

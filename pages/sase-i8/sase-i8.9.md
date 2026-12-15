@@ -14,9 +14,3 @@ verify: exercise every mode of every surface against a real repository that cont
 ## Dependencies
 
 - **Depends on:** [sase-i8.8](sase-i8.8.md) ✓ · ⧖ 2026-08-09
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-i8.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-i8.9/README.md) | [sase-i8.9](sase-i8.9.md) | 0 |

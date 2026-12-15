@@ -4,7 +4,7 @@
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.r3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.r3/README.md) · **Assignee:** `sase-d9.4` · **Size:** small
-**Created:** 2026-08-01 12:38:41 UTC · **Closed:** 2026-08-01 13:47:35 UTC
+**Created:** 2026-08-01 08:38:41 EDT · **Closed:** 2026-08-01 09:47:35 EDT
 **Plan:** [202608/clan\_summary\_view\_hints.md](https://github.com/sase-org/sase--plans/blob/main/202608/clan_summary_view_hints.md)
 
 ## Description
@@ -19,8 +19,8 @@ tools: register tool-call report hints for the clan SLOW TOOL CALLS section the 
 
 ## Dependencies
 
-- **Depends on:** [sase-d9.1](sase-d9.1.md) ✓
-- **Blocks:** [sase-d9.7](sase-d9.7.md) ✓
+- **Depends on:** [sase-d9.1](sase-d9.1.md) ✓ · ⧖ 2026-08-01
+- **Blocks:** [sase-d9.7](sase-d9.7.md) ✓ · ⧖ 2026-08-01
 
 ## Agents
 
@@ -30,6 +30,6 @@ tools: register tool-call report hints for the clan SLOW TOOL CALLS section the 
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`6a1afad`](https://github.com/sase-org/sase/commit/6a1afad8a7f2cc35b76821ca18f382385fe80f4d) | feat(tui): add clan slow tool report hints | [sase-d9.4](sase-d9.4.md) | 2026-08-01 13:50:34 |
+| sase | [`6a1afad`](https://github.com/sase-org/sase/commit/6a1afad8a7f2cc35b76821ca18f382385fe80f4d) | feat(tui): add clan slow tool report hints | [sase-d9.4](sase-d9.4.md) | 2026-08-01 09:50:34 EDT |

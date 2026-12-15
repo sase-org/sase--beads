@@ -2,9 +2,23 @@
 
 [Bead Pages](../README.md) / sase-ld
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **+1 reports:** +1
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.zy](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.zy.md) · **Assignee:** `sase-ld` · **Size:** small
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** · untyped · **+1 reports:** +1
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.zy](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.zy.md) · **Assignee:** `sase-ld` · **Size:** small
 **Created:** 2026-08-13 16:25:47 EDT · **Closed:** 2026-08-13 16:50:08 EDT
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:sase-lg][1] | closed task whose fix (c1970b5a0) made the symbol private; this regression is that rename colliding with concurrently-landed 4d36d6d3d, not a defect in sase-ld's fix. Do not simply revert sase-ld: its symvision lint finding will return. |
+| related | [bead:sase-pm][2] | same defect class (an unused public symbol failing the symvision gate on master, fixed by privatizing it); useful precedent for the fix shape, different symbols and different module. |
+
+[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-lg/README.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-pm/README.md
+
+<!-- sase:links:end -->
 
 ## Description
 

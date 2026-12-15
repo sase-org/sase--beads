@@ -6,6 +6,24 @@
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.toobig-33.split\_file.src.sase.agent.restart.0](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.toobig-33.split_file.src.sase.agent.restart.0/README.md) · **Assignee:** `074` · **Size:** small
 **Created:** 2026-08-18 16:57:06 EDT · **Closed:** 2026-08-18 20:00:57 EDT
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:sase-q2][1] | the closed task whose fix (f7e6acbf6, reclaim wedged suite-gate worker-token grants) grew tests/_suite_gate.py past the 1000-line toobig limit. Read it before splitting the module so the holder-reclamation logic stays intact. |
+| related | [bead:sase-q5][2] | the other lint gate currently red on the same master commit (symvision unused publics). Independent root cause; both must land for just check to go green. |
+| related | [bead:sase-qp][3] | the toobig task that forced tests/_suite_gate.py's split into eight modules (bbd3bf212) after f7e6acbf6 grew it past 1000 lines; a fix here touches the same freshly split files. |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-q2/README.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-q5/README.md
+[3]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-qp/README.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 `just check` / `just check-full` fail at the `lint (toobig)` gate on master: `tests/_suite_gate.py` is 1197 lines against the 1000-line hard limit configured in the Justfile (`_lint-toobig` runs `toobig tests 1000 850 700`).
@@ -39,6 +57,10 @@ A file's line count is deterministic: toobig re-reports the identical 1197-line 
 [2026-08-18T20:57:41Z · toobig-33.split_file.src.sase.agent.restart.0] RELATED: sase-q5 — the other lint gate currently red on the same master commit (symvision unused publics). Independent root cause; both must land for just check to go green.
 
 [2026-08-19T00:00:57Z · 074] Split tests/_suite_gate.py (1197 lines) into eight modules, all <=438 lines: _suite_gate.py (202, pytest entry points), _suite_gate_lease.py (438), _suite_gate_holders.py (222), _suite_gate_budget.py (158), _suite_gate_pool.py (158), _suite_gate_messages.py (116), _suite_gate_env.py (102), _suite_gate_progress.py (93). Acyclic dep graph. Verified: 'just lint' fully green (toobig no longer flags _suite_gate.py); 'just test-scoped' escalated to the full suite and ran 33802 passed / 13 skipped with one failure, test_ace_testing.py::test_ace_page_fast_startup_is_structurally_quiet, which passed on serial rerun on the same tree and is the known flake tracked on sase-oz (+1'd).
+
+[2026-08-25T22:04:11Z · bryanbugyi34@gmail.com] MIGRATED: linked as related/sase-q2
+
+[2026-08-25T22:04:13Z · bryanbugyi34@gmail.com] MIGRATED: linked as related/sase-q5
 
 ## +1 Evidence
 
@@ -110,3 +132,15 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`bbd3bf2`](https://github.com/sase-org/sase/commit/bbd3bf212b4937affea9eb10130b66370a4fe81a) | refactor(tests): split \_suite\_gate.py into eight focused modules | [sase-q7](README.md) | 2026-08-18 20:02:31 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:toobig-8q.statistics_pane_helpers.0][1] | Compare this prior toobig task with the newly found oversized test file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.toobig-8q.statistics_pane_helpers.0/README.md
+
+<!-- sase:referenced-by:end -->

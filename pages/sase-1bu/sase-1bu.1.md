@@ -38,7 +38,9 @@ core-model: add the pure sase-core goal module. It covers ids, the frozen event 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1bu.1--3][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-1bu.8.land][2] | Need descendant scope and notes for parent landing readiness | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1bu.1.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1bu.8.land/README.md
 
 <!-- sase:referenced-by:end -->

@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-ax](README.md) / sase-ax.2
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ax.2` · **Size:** medium
-**Created:** 2026-07-29 21:06:38 UTC · **Closed:** 2026-07-29 21:34:25 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ax.2` · **Size:** medium
+**Created:** 2026-07-29 17:06:38 EDT · **Closed:** 2026-07-29 17:34:25 EDT
 **Plan:** [202607/artifact\_read\_cli.md](https://github.com/sase-org/sase--plans/blob/main/202607/artifact_read_cli.md)
 
 ## Description
@@ -19,7 +19,7 @@ record-enrichment: add optional sha256, size_bytes, and mime_type to the Python 
 
 ## Dependencies
 
-- **Blocks:** [sase-ax.3](sase-ax.3.md) ✓
+- **Blocks:** [sase-ax.3](sase-ax.3.md) ✓ · ⧖ 2026-07-29
 
 ## Agents
 
@@ -29,6 +29,6 @@ record-enrichment: add optional sha256, size_bytes, and mime_type to the Python 
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`f39b0c4`](https://github.com/sase-org/sase/commit/f39b0c405616accf8e4431c34461bddad8006a22) | feat: enrich artifact file records | [sase-ax.2](sase-ax.2.md) | 2026-07-29 21:35:50 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`f39b0c4`](https://github.com/sase-org/sase/commit/f39b0c405616accf8e4431c34461bddad8006a22) | feat: enrich artifact file records | [sase-ax.2](sase-ax.2.md) | 2026-07-29 17:35:50 EDT |

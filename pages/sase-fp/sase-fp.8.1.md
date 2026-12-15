@@ -19,7 +19,7 @@ budget: replace the wall-clock ceiling in test_contract_set_serial_runtime_stays
 
 ## Dependencies
 
-- **Blocks:** [sase-fp.8.3](sase-fp.8.3.md) ◐ · ⧖ 2026-08-06
+- **Blocks:** [sase-fp.8.3](sase-fp.8.3.md) ✓ · ⧖ 2026-08-06
 
 ## Agents
 

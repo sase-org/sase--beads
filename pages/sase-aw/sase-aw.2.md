@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-aw](README.md) / sase-aw.2
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-aw.2` · **Size:** small
-**Created:** 2026-07-29 20:59:06 UTC · **Closed:** 2026-07-29 22:08:38 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-aw.2` · **Size:** small
+**Created:** 2026-07-29 16:59:06 EDT · **Closed:** 2026-07-29 18:08:38 EDT
 **Plan:** [202607/preview\_panel\_reader.md](https://github.com/sase-org/sase--plans/blob/main/202607/preview_panel_reader.md)
 
 ## Description
@@ -17,8 +17,8 @@ rendered-markdown: add default_view to PreviewPayload (plans rows open rendered)
 
 ## Dependencies
 
-- **Depends on:** [sase-aw.1](sase-aw.1.md) ✓
-- **Blocks:** [sase-aw.3](sase-aw.3.md) ✓
+- **Depends on:** [sase-aw.1](sase-aw.1.md) ✓ · ⧖ 2026-07-29
+- **Blocks:** [sase-aw.3](sase-aw.3.md) ✓ · ⧖ 2026-07-29
 
 ## Agents
 
@@ -28,8 +28,8 @@ rendered-markdown: add default_view to PreviewPayload (plans rows open rendered)
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`afad2e6`](https://github.com/sase-org/sase/commit/afad2e6ca1b5bce83e1facb22f584c137346bf40) | feat(ace): render plan previews as markdown | [sase-aw.2](sase-aw.2.md) | 2026-07-29 22:11:46 |
-| [`sase--plans@d2e7161`](https://github.com/sase-org/sase--plans/commit/d2e716190d5a47501cf035aeca53bf1131046b6c) | docs(sdd): restore prompt links in plan headers | [sase-aw.2](sase-aw.2.md) | 2026-07-29 22:12:56 |
-| [`0a7282f`](https://github.com/sase-org/sase/commit/0a7282f20787c94e85c57319d33a6dfbd9f2f909) | fix(ace): stabilize prompt input and visual waits | [sase-aw.2](sase-aw.2.md) | 2026-07-29 22:40:01 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`afad2e6`](https://github.com/sase-org/sase/commit/afad2e6ca1b5bce83e1facb22f584c137346bf40) | feat(ace): render plan previews as markdown | [sase-aw.2](sase-aw.2.md) | 2026-07-29 18:11:46 EDT |
+| sase--plans | [`sase--plans@d2e7161`](https://github.com/sase-org/sase--plans/commit/d2e716190d5a47501cf035aeca53bf1131046b6c) | docs(sdd): restore prompt links in plan headers | [sase-aw.2](sase-aw.2.md) | 2026-07-29 18:12:56 EDT |
+| sase | [`0a7282f`](https://github.com/sase-org/sase/commit/0a7282f20787c94e85c57319d33a6dfbd9f2f909) | fix(ace): stabilize prompt input and visual waits | [sase-aw.2](sase-aw.2.md) | 2026-07-29 18:40:01 EDT |

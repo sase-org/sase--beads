@@ -3,13 +3,33 @@
 [Bead Pages](../README.md) / sase-116
 
 **Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0l4](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0l4.md) · **Assignee:** `sase-116.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0l4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0l4.md) · **Assignee:** `sase-116.land`
 **Created:** 2026-09-15 09:03:30 EDT
 **Plan:** [202609/global\_bead\_id\_resolution.md](https://github.com/sase-org/sase--plans/blob/main/202609/global_bead_id_resolution.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/global_bead_id_resolution.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:sase-19y][2] | sase-116 resolves bead IDs across enabled projects for bead commands; the completion provider should resolve the store through the same project-aware path |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/global_bead_id_resolution.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-19y/README.md
+
+<!-- sase:links:end -->
 
 ## Description
 
 Every existing-bead argument to sase bead resolves a full ID independently of the caller's directory and executes against the owning project's correct store and context.
+
+## Notes
+
+[2026-10-08T01:55:25Z · sase-1hf.land] DISCOVERED ISSUE (sase-1hf landing, master 3a4178b15a, 2026-10-07): Symvision's private-symbol rule returns before the unused-public rule. With the masking private error removed, `just symvision` reports route_bead_targets (src/sase/core/bead_target_routing_facade.py, df87d68dcb, sase-116.1) as an unused public symbol with no non-test consumer. Wire it up, privatize, or delete it per the symvision memory, or add an --epic-symbol row keyed to the open sase-116 phase that will consume it.
 
 ## Phases
 
@@ -55,8 +75,6 @@ flowchart TD
 | [bbugyi200.athena.sase-116.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-116.4/README.md) | [sase-116.4](sase-116.4.md) | 1 |
 | [bbugyi200.athena.sase-116.5.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-116.5.1/README.md) | [sase-116.5.1](sase-116.5.1.md) | 1 |
 | [bbugyi200.athena.sase-116.5.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-116.5.2/README.md) | [sase-116.5.2](sase-116.5.2.md) | 1 |
-| [bbugyi200.athena.sase-116.5.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-116.5.land/README.md) | [sase-116.5](sase-116.5.md) | 0 |
-| [bbugyi200.athena.sase-116.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-116.land.md) | [sase-116](README.md) | 0 |
 
 ## Commits
 
@@ -69,3 +87,15 @@ flowchart TD
 | sase | [`1954d0f`](https://github.com/sase-org/sase/commit/1954d0f1eb95f7c502f77ed8e419c40d1c76e464) | feat(beads): route full-id work contexts | [sase-116.4](sase-116.4.md) | 2026-09-15 13:20:56 EDT |
 | sase | [`3f40e79`](https://github.com/sase-org/sase/commit/3f40e79dd0fa409c4cc946282fde39a04a46f338) | fix(beads): repair routed owner operations | [sase-116.5.1](sase-116.5.1.md) | 2026-09-15 14:36:28 EDT |
 | sase | [`39a084f`](https://github.com/sase-org/sase/commit/39a084fc461a24cec532ad793486a82a517ea10e) | test(bead): expand command routing acceptance | [sase-116.5.2](sase-116.5.2.md) | 2026-09-15 15:19:33 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1hf.land][1] | Decide whether this bead can own its unmasked symvision unused-public symbols | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1hf.land/README.md
+
+<!-- sase:referenced-by:end -->

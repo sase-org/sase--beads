@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-to](README.md) / sase-to.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0dm](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0dm.md) · **Assignee:** `sase-to.2` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0dm](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0dm.md) · **Assignee:** `sase-to.2` · **Size:** small
 **Created:** 2026-08-25 13:05:36 EDT · **Closed:** 2026-08-25 13:23:20 EDT
 **Plan:** [202608/git\_fallback\_and\_bugyi\_chops\_release.md](https://github.com/sase-org/sase--plans/blob/main/202608/git_fallback_and_bugyi_chops_release.md)
 
@@ -18,9 +18,3 @@ chops_release_readiness: repair the red typed-launch integration tests, harden t
 ## Dependencies
 
 - **Blocks:** [sase-to.3](sase-to.3.md) ✓ · ⧖ 2026-08-25
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-to.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-to.2/README.md) | [sase-to.2](sase-to.2.md) | 0 |

@@ -29,24 +29,20 @@ propose: build the custom gate turn from a frozen changeset. Add the propose, re
 - **Depends on:** [sase-1rs.5](sase-1rs.5.md) ✓ · ⧖ 2026-11-07
 - **Depends on:** [sase-1rs.8](sase-1rs.8.md) ✓ · ⧖ 2026-11-07
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1rs.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rs.9/README.md) | [sase-1rs.9](sase-1rs.9.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1rs.6][1] | Check parallel phases' assumptions about the changesets API (frozen doc, store, render) | 1 |
-| read-by | [agent:sase-1rs.8][2] | Coordinate journal API with parallel propose phase | 1 |
-| read-by | [agent:sase-1rs.9][3] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-1rs.10][1] | Check sibling phase notes for skill-docs inputs (probe results, follow-ups) | 1 |
+| read-by | [agent:sase-1rs.6][2] | Check parallel phases' assumptions about the changesets API (frozen doc, store, render) | 1 |
+| read-by | [agent:sase-1rs.8][3] | Coordinate journal API with parallel propose phase | 1 |
+| read-by | [agent:sase-1rs.9][4] | Need the phase scope and design file | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rs.6/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rs.8/README.md
-[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rs.9/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rs.10/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rs.6/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rs.8/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rs.9/README.md
 
 <!-- sase:referenced-by:end -->

@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-ae](README.md) / sase-ae.3
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ae.3` · **Size:** small
-**Created:** 2026-07-28 11:54:45 UTC · **Closed:** 2026-07-28 13:17:04 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ae.3` · **Size:** small
+**Created:** 2026-07-28 07:54:45 EDT · **Closed:** 2026-07-28 09:17:04 EDT
 **Plan:** [202607/skill\_deploy\_thrash.md](https://github.com/sase-org/sase--plans/blob/main/202607/skill_deploy_thrash.md)
 
 ## Description
@@ -17,8 +17,8 @@ serialize: wrap the chezmoi read-compare-write-commit-push sequence in an exclus
 
 ## Dependencies
 
-- **Depends on:** [sase-ae.2](sase-ae.2.md) ✓
-- **Blocks:** [sase-ae.5](sase-ae.5.md) ✓
+- **Depends on:** [sase-ae.2](sase-ae.2.md) ✓ · ⧖ 2026-07-28
+- **Blocks:** [sase-ae.5](sase-ae.5.md) ✓ · ⧖ 2026-07-28
 
 ## Agents
 
@@ -28,6 +28,6 @@ serialize: wrap the chezmoi read-compare-write-commit-push sequence in an exclus
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`105d9d3`](https://github.com/sase-org/sase/commit/105d9d36930f5f6824e49face0fff277e39d4fa9) | fix: serialize skill chezmoi deploys (sase-ae.3) | [sase-ae.3](sase-ae.3.md) | 2026-07-28 13:19:42 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`105d9d3`](https://github.com/sase-org/sase/commit/105d9d36930f5f6824e49face0fff277e39d4fa9) | fix: serialize skill chezmoi deploys (sase-ae.3) | [sase-ae.3](sase-ae.3.md) | 2026-07-28 09:19:42 EDT |

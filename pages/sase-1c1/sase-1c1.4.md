@@ -19,7 +19,7 @@ contract-drift: fix the 15 mechanical failures. Add completion kinds and sync th
 
 ## Dependencies
 
-- **Blocks:** [sase-1c1.13](sase-1c1.13.md) ◐ · ⧖ 2026-09-28
+- **Blocks:** [sase-1c1.13](sase-1c1.13.md) ✓ · ⧖ 2026-09-28
 
 ## Agents
 

@@ -93,12 +93,6 @@ Clean-tree `test_bench_clan_jk_at_each_panel_fold_level` fails at the final stal
 - **Blocks:** [sase-1t3.13.1.3](sase-1t3.13.1.3.md) ✓ · ⧖ 2026-11-18
 - **Blocks:** [sase-1t3.13.1.4](sase-1t3.13.1.4.md) ✓ · ⧖ 2026-11-18
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1t3.13.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1t3.13.1.1/README.md) | [sase-1t3.13.1.1](sase-1t3.13.1.1.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-ak](README.md) / sase-ak.3
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ak.3` · **Size:** medium
-**Created:** 2026-07-28 21:05:33 UTC · **Closed:** 2026-07-28 21:47:44 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ak.3` · **Size:** medium
+**Created:** 2026-07-28 17:05:33 EDT · **Closed:** 2026-07-28 17:47:44 EDT
 **Plan:** [202607/tribe\_wait\_reference\_validation\_and\_display.md](https://github.com/sase-org/sase--plans/blob/main/202607/tribe_wait_reference_validation_and_display.md)
 
 ## Description
@@ -17,8 +17,8 @@ ace-tribe-wait-display: stop classifying tribe wait targets as missing agent nam
 
 ## Dependencies
 
-- **Depends on:** [sase-ak.2](sase-ak.2.md) ✓
-- **Blocks:** [sase-ak.4](sase-ak.4.md) ✓
+- **Depends on:** [sase-ak.2](sase-ak.2.md) ✓ · ⧖ 2026-07-28
+- **Blocks:** [sase-ak.4](sase-ak.4.md) ✓ · ⧖ 2026-07-28
 
 ## Agents
 
@@ -28,6 +28,6 @@ ace-tribe-wait-display: stop classifying tribe wait targets as missing agent nam
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`ed04c42`](https://github.com/sase-org/sase/commit/ed04c42f239002a2f682ca9dc0761442a140cf4c) | feat(ace): display tribe wait bindings | [sase-ak.3](sase-ak.3.md) | 2026-07-28 21:48:54 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`ed04c42`](https://github.com/sase-org/sase/commit/ed04c42f239002a2f682ca9dc0761442a140cf4c) | feat(ace): display tribe wait bindings | [sase-ak.3](sase-ak.3.md) | 2026-07-28 17:48:54 EDT |

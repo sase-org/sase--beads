@@ -2,9 +2,23 @@
 
 [Bead Pages](../README.md) / sase-iw
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** · untyped
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-i8.10.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-i8.10.land/README.md) · **Assignee:** `sase-iw` · **Size:** large
 **Created:** 2026-08-10 10:40:25 EDT · **Closed:** 2026-08-10 11:12:56 EDT
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:sase-18q][1] | sase-iw added the extensionless-tools mypy gate (typecheck_extensionless_tools) that reports this error |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-18q/README.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -27,10 +41,22 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-iw](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-iw.md) | [sase-iw](README.md) | 1 |
+| [bbugyi200.athena.sase-iw](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-iw.md) | [sase-iw](README.md) | 1 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`6e17536`](https://github.com/sase-org/sase/commit/6e1753647c7ad0bfdd6d29c92ad2d8da1e381021) | fix(lint): type-check extensionless tool scripts | [sase-iw](README.md) | 2026-08-10 11:15:49 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1le.20.1.11][1] | Need to see whether the extensionless-tool typing task tracks these existing errors | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1le.20.1.11/README.md
+
+<!-- sase:referenced-by:end -->

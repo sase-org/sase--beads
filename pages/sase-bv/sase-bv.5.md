@@ -4,7 +4,7 @@
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-bv.5` · **Size:** small
-**Created:** 2026-07-31 13:12:47 UTC · **Closed:** 2026-07-31 13:23:52 UTC
+**Created:** 2026-07-31 09:12:47 EDT · **Closed:** 2026-07-31 09:23:52 EDT
 **Plan:** [202607/bead\_created\_by\_attribution.md](https://github.com/sase-org/sase--plans/blob/main/202607/bead_created_by_attribution.md)
 
 ## Description
@@ -29,6 +29,6 @@ page: add a linked `Created by` fact to the hosted bead page identity block usin
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`3b08766`](https://github.com/sase-org/sase/commit/3b087669e066c5552adf0154d2d202be45565045) | feat(bead-pages): render bead creators | [sase-bv.5](sase-bv.5.md) | 2026-07-31 13:26:22 |
+| sase | [`3b08766`](https://github.com/sase-org/sase/commit/3b087669e066c5552adf0154d2d202be45565045) | feat(bead-pages): render bead creators | [sase-bv.5](sase-bv.5.md) | 2026-07-31 09:26:22 EDT |

@@ -7,6 +7,18 @@
 **Created:** 2026-09-29 17:21:18 EDT · **Closed:** 2026-09-29 18:28:10 EDT
 **Plan:** [202609/cross\_repo\_landing.md](https://github.com/sase-org/sase--plans/blob/main/202609/cross_repo_landing.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/cross_repo_landing.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/cross_repo_landing.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 A single agent turn that changes both sase and sase-core lands one green commit per repo with sase-core-revision.txt already pointing at the new core commit, agents know host commits happen after their turn so they close finished work instead of deferring it, and the stranded sase-1ck.4.1 landing is finished.

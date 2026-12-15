@@ -41,7 +41,9 @@ facts_resolver: build one Python facts builder used by every hijack caller (no h
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1t2.4--2][1] | Verify the phase close result after its pre-close lint and symbol checks completed. | 4 |
+| read-by | [agent:sase-1t2.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1t2.4.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1t2.land/README.md
 
 <!-- sase:referenced-by:end -->

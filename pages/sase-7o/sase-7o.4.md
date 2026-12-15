@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-7o](README.md) / sase-7o.4
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-7o.4`
-**Created:** 2026-07-19 19:42:00 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-7o.4`
+**Created:** 2026-07-19 15:42:00 EDT
 **Plan:** [202607/id\_kwargs\_tribe\_family.md](https://github.com/sase-org/sase--plans/blob/main/202607/id_kwargs_tribe_family.md)
 
 ## Description
@@ -13,10 +13,10 @@
 
 ## Notes
 
-COMMIT: 6622addd (chezmoi)
+[2026-07-19T22:11:08Z · bryanbugyi34@gmail.com] COMMIT: 6622addd (chezmoi)
 
 ## Dependencies
 
-- **Depends on:** [sase-7o.1](sase-7o.1.md) ✓
-- **Depends on:** [sase-7o.2](sase-7o.2.md) ✓
-- **Blocks:** [sase-7o.5](sase-7o.5.md) ✓
+- **Depends on:** [sase-7o.1](sase-7o.1.md) ✓ · ⧖ 2026-07-19
+- **Depends on:** [sase-7o.2](sase-7o.2.md) ✓ · ⧖ 2026-07-19
+- **Blocks:** [sase-7o.5](sase-7o.5.md) ✓ · ⧖ 2026-07-19

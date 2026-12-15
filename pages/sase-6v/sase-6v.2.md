@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-6v](README.md) / sase-6v.2
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-6v.2`
-**Created:** 2026-07-18 19:41:44 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-6v.2`
+**Created:** 2026-07-18 15:41:44 EDT
 **Plan:** [202607/chops\_redesign.md](https://github.com/sase-org/sase--plans/blob/main/202607/chops_redesign.md)
 
 ## Description
@@ -13,12 +13,12 @@
 
 ## Notes
 
-COMMIT: a7eb30b6c
+[2026-07-18T21:08:53Z · bryanbugyi34@gmail.com] COMMIT: a7eb30b6c
 
 ## Dependencies
 
-- **Depends on:** [sase-6v.1](sase-6v.1.md) ✓
-- **Blocks:** [sase-6v.3](sase-6v.3.md) ✓
+- **Depends on:** [sase-6v.1](sase-6v.1.md) ✓ · ⧖ 2026-07-18
+- **Blocks:** [sase-6v.3](sase-6v.3.md) ✓ · ⧖ 2026-07-18
 
 ## Agents
 
@@ -28,6 +28,6 @@ COMMIT: a7eb30b6c
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`8e4002b`](https://github.com/sase-org/sase/commit/8e4002bb4dd62d15bf8bf604c510fc517eeb0b90) | feat(axe)!: make chops script-only (sase-6v.2) | [sase-6v.2](sase-6v.2.md) | 2026-07-18 21:08:56 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`8e4002b`](https://github.com/sase-org/sase/commit/8e4002bb4dd62d15bf8bf604c510fc517eeb0b90) | feat(axe)!: make chops script-only (sase-6v.2) | [sase-6v.2](sase-6v.2.md) | 2026-07-18 17:08:56 EDT |

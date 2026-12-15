@@ -2,10 +2,22 @@
 
 [Bead Pages](../README.md) / sase-ar
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ar.land`
-**Created:** 2026-07-29 13:49:51 UTC · **Closed:** 2026-07-29 15:40:51 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ar.land`
+**Created:** 2026-07-29 09:49:51 EDT · **Closed:** 2026-07-29 11:40:51 EDT
 **Plan:** [202607/axe\_chop\_reports.md](https://github.com/sase-org/sase--plans/blob/main/202607/axe_chop_reports.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202607/axe_chop_reports.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202607/axe_chop_reports.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -21,14 +33,14 @@ Outstanding follow-up, not fixable here: bugyi-chops pins sase>=0.13.2,<0.14.0 b
 
 ## Phases
 
-| Bead | Title | Status | Size | Agents | Commits |
-|---|---|---|---|---:|---:|
-| [sase-ar.1](sase-ar.1.md) | Chop report document in the Rust core | ✓ closed | medium | 1 | 1 |
-| [sase-ar.2](sase-ar.2.md) | ChopReport builder in the sase.chops SDK | ✓ closed | medium | 1 | 1 |
-| [sase-ar.3](sase-ar.3.md) | AXE chop-run result card and report rendering | ✓ closed | medium | 1 | 1 |
-| [sase-ar.4](sase-ar.4.md) | PNG snapshot coverage for chop reports | ✓ closed | small | 1 | 1 |
-| [sase-ar.5](sase-ar.5.md) | Reports for every bugyi-chops chop | ✓ closed | medium | 1 | 0 |
-| [sase-ar.6](sase-ar.6.md) | End-to-end verification on the real AXE tab | ✓ closed | small | 1 | 0 |
+| Bead | Title | Status | Size | Created | Agents | Commits |
+|---|---|---|---|---|---:|---:|
+| [sase-ar.1](sase-ar.1.md) | Chop report document in the Rust core | ✓ closed | medium | 2026-07-29 | 1 | 1 |
+| [sase-ar.2](sase-ar.2.md) | ChopReport builder in the sase.chops SDK | ✓ closed | medium | 2026-07-29 | 1 | 1 |
+| [sase-ar.3](sase-ar.3.md) | AXE chop-run result card and report rendering | ✓ closed | medium | 2026-07-29 | 1 | 1 |
+| [sase-ar.4](sase-ar.4.md) | PNG snapshot coverage for chop reports | ✓ closed | small | 2026-07-29 | 1 | 1 |
+| [sase-ar.5](sase-ar.5.md) | Reports for every bugyi-chops chop | ✓ closed | medium | 2026-07-29 | 0 | 0 |
+| [sase-ar.6](sase-ar.6.md) | End-to-end verification on the real AXE tab | ✓ closed | small | 2026-07-29 | 0 | 0 |
 
 ## Lineage
 
@@ -63,17 +75,15 @@ flowchart TD
 | [bbugyi200.athena.sase-ar.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-ar.2/README.md) | [sase-ar.2](sase-ar.2.md) | 1 |
 | [bbugyi200.athena.sase-ar.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-ar.3/README.md) | [sase-ar.3](sase-ar.3.md) | 1 |
 | [bbugyi200.athena.sase-ar.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-ar.4/README.md) | [sase-ar.4](sase-ar.4.md) | 1 |
-| [bbugyi200.athena.sase-ar.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-ar.5/README.md) | [sase-ar.5](sase-ar.5.md) | 0 |
-| [bbugyi200.athena.sase-ar.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-ar.6/README.md) | [sase-ar.6](sase-ar.6.md) | 0 |
 | [bbugyi200.athena.sase-ar.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-ar.land/README.md) | [sase-ar](README.md) | 2 |
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`sase-core@4419772`](https://github.com/sase-org/sase-core/commit/441977217d00fb5d4589a09e04ae3db72d536159) | feat(axe): add structured chop report contract | [sase-ar.1](sase-ar.1.md) | 2026-07-29 13:59:59 |
-| [`bc501e5`](https://github.com/sase-org/sase/commit/bc501e595b0ee0e09d915daf68b7528b1bc50a84) | feat(axe): render structured chop result reports | [sase-ar.3](sase-ar.3.md) | 2026-07-29 14:27:59 |
-| [`5885890`](https://github.com/sase-org/sase/commit/58858901b857cfb9b3831cb61bb8c00e1bfbfd78) | feat(chops): add typed report builder | [sase-ar.2](sase-ar.2.md) | 2026-07-29 14:30:54 |
-| [`8700173`](https://github.com/sase-org/sase/commit/8700173d89e028cc8a6dac71d63a3de6feefc969) | test: add AXE chop report visual snapshots | [sase-ar.4](sase-ar.4.md) | 2026-07-29 14:59:31 |
-| [`17fc09c`](https://github.com/sase-org/sase/commit/17fc09cdc0124036ed3b301bcb2031a2df11392b) | build(deps): require sase-core-rs\>=0.12.9 for the chop report wire | [sase-ar](README.md) | 2026-07-29 15:42:39 |
-| [`sase--plans@a40a70d`](https://github.com/sase-org/sase--plans/commit/a40a70dc007d7955d234b86252e7975f514afe03) | Complete SDD plan for axe\_chop\_reports | [sase-ar](README.md) | 2026-07-29 15:43:26 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@4419772`](https://github.com/sase-org/sase-core/commit/441977217d00fb5d4589a09e04ae3db72d536159) | feat(axe): add structured chop report contract | [sase-ar.1](sase-ar.1.md) | 2026-07-29 09:59:59 EDT |
+| sase | [`bc501e5`](https://github.com/sase-org/sase/commit/bc501e595b0ee0e09d915daf68b7528b1bc50a84) | feat(axe): render structured chop result reports | [sase-ar.3](sase-ar.3.md) | 2026-07-29 10:27:59 EDT |
+| sase | [`5885890`](https://github.com/sase-org/sase/commit/58858901b857cfb9b3831cb61bb8c00e1bfbfd78) | feat(chops): add typed report builder | [sase-ar.2](sase-ar.2.md) | 2026-07-29 10:30:54 EDT |
+| sase | [`8700173`](https://github.com/sase-org/sase/commit/8700173d89e028cc8a6dac71d63a3de6feefc969) | test: add AXE chop report visual snapshots | [sase-ar.4](sase-ar.4.md) | 2026-07-29 10:59:31 EDT |
+| sase | [`17fc09c`](https://github.com/sase-org/sase/commit/17fc09cdc0124036ed3b301bcb2031a2df11392b) | build(deps): require sase-core-rs\>=0.12.9 for the chop report wire | [sase-ar](README.md) | 2026-07-29 11:42:39 EDT |
+| sase--plans | [`sase--plans@a40a70d`](https://github.com/sase-org/sase--plans/commit/a40a70dc007d7955d234b86252e7975f514afe03) | Complete SDD plan for axe\_chop\_reports | [sase-ar](README.md) | 2026-07-29 11:43:26 EDT |

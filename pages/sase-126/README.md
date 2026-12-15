@@ -3,9 +3,23 @@
 [Bead Pages](../README.md) / sase-126
 
 **Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0mh](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0mh.md) · **Assignee:** `sase-126.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0mh](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0mh.md) · **Assignee:** `sase-126.land`
 **Created:** 2026-09-17 15:12:09 EDT
 **Plan:** [202609/restore\_actions\_ci.md](https://github.com/sase-org/sase--plans/blob/main/202609/restore_actions_ci.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/restore_actions_ci.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/restore_actions_ci.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -52,7 +66,7 @@ flowchart TD
 | [bbugyi200.athena.sase-126.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-126.2/README.md) | [sase-126.2](sase-126.2.md) | 1 |
 | [bbugyi200.athena.sase-126.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-126.3/README.md) | [sase-126.3](sase-126.3.md) | 1 |
 | [bbugyi200.athena.sase-126.4](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-126.4.md) | [sase-126.4](sase-126.4.md) | 1 |
-| [bbugyi200.athena.sase-126.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-126.land.md) | [sase-126](README.md) | 1 |
+| [bbugyi200.athena.sase-126.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-126.land.md) | [sase-126](README.md) | 1 |
 
 ## Commits
 
@@ -63,3 +77,19 @@ flowchart TD
 | sase | [`fd626ec`](https://github.com/sase-org/sase/commit/fd626ec222fd24dc4869d7012d96363426762c21) | test(visual): repair snapshot contracts | [sase-126.2](sase-126.2.md) | 2026-09-17 19:16:08 EDT |
 | sase | [`eaa1cbf`](https://github.com/sase-org/sase/commit/eaa1cbf4de92fc7a315040b5332c5f1a86886da6) | fix(ci): restore pinned-core verification | [sase-126.4](sase-126.4.md) | 2026-09-18 06:15:38 EDT |
 | sase | [`2c46c84`](https://github.com/sase-org/sase/commit/2c46c84b7bc45d76d433aabf709667a7ee613498) | test: reconcile sase-126 verification baselines | [sase-126](README.md) | 2026-09-18 07:55:38 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:0zw--code][1] | Check whether this active epic causally owns the two reported CI flakes | 1 |
+| read-by | [agent:research.3a.mus][2] | top-10 prioritization research | 1 |
+| read-by | [agent:research.3z.final][3] | Verify bead title/status before citing it in consolidated reading-list report | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0zw.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.3a.mus/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.3z.final/README.md
+
+<!-- sase:referenced-by:end -->

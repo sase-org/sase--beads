@@ -2,14 +2,14 @@
 
 [Bead Pages](../README.md) / [sase-5d](README.md) / sase-5d.2
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-5d.2`
-**Created:** 2026-06-30 13:25:33 UTC · **Closed:** 2026-06-30 14:38:56 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-5d.2`
+**Created:** 2026-06-30 09:25:33 EDT · **Closed:** 2026-06-30 10:38:56 EDT
 **Plan:** [202606/model\_alias\_configuration\_migration.md](https://github.com/sase-org/sase--plans/blob/main/202606/model_alias_configuration_migration.md)
 
 ## Notes
 
-COMMIT: 9dcb2b585
+[2026-07-27T21:38:01Z · sase-a1.land] COMMIT: 9dcb2b585
 
 [2026-07-27T21:38:01Z · sase-a1.land] [2026-06-30T14:35:51Z · bryanbugyi34@gmail.com] (restored 2026-07-27) Phase 2 implemented (parser, completion, doctor, schema migration).
 
@@ -31,8 +31,8 @@ NOTE: pre-existing unrelated 'sase init --check skills' drift (sase_beads SKILL.
 
 ## Dependencies
 
-- **Depends on:** [sase-5d.1](sase-5d.1.md) ✓
-- **Blocks:** [sase-5d.3](sase-5d.3.md) ✓
+- **Depends on:** [sase-5d.1](sase-5d.1.md) ✓ · ⧖ 2026-06-30
+- **Blocks:** [sase-5d.3](sase-5d.3.md) ✓ · ⧖ 2026-06-30
 
 ## Agents
 
@@ -42,6 +42,6 @@ NOTE: pre-existing unrelated 'sase init --check skills' drift (sase_beads SKILL.
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`829b43d`](https://github.com/sase-org/sase/commit/829b43d25ddf4a164cd0a44e88c9bf034a2c7805) | feat(llm\_provider)!: migrate alias parser, completion, doctor, and schema (sase-5d.2) | [sase-5d.2](sase-5d.2.md) | 2026-06-30 14:40:05 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`829b43d`](https://github.com/sase-org/sase/commit/829b43d25ddf4a164cd0a44e88c9bf034a2c7805) | feat(llm\_provider)!: migrate alias parser, completion, doctor, and schema (sase-5d.2) | [sase-5d.2](sase-5d.2.md) | 2026-06-30 10:40:05 EDT |

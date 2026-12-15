@@ -4,7 +4,7 @@
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.rt](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.rt/README.md) · **Assignee:** `sase-e7.2` · **Size:** medium
-**Created:** 2026-08-02 13:28:35 UTC · **Closed:** 2026-08-02 14:11:02 UTC
+**Created:** 2026-08-02 09:28:35 EDT · **Closed:** 2026-08-02 10:11:02 EDT
 **Plan:** [202608/finish\_dh\_canonical\_archive.md](https://github.com/sase-org/sase--plans/blob/main/202608/finish_dh_canonical_archive.md)
 
 ## Description
@@ -21,8 +21,8 @@ canonical-interfaces: retire the export path that writes prompt Markdown into th
 
 ## Dependencies
 
-- **Blocks:** [sase-e7.4](sase-e7.4.md) ✓
-- **Blocks:** [sase-e7.5](sase-e7.5.md) ✓
+- **Blocks:** [sase-e7.4](sase-e7.4.md) ✓ · ⧖ 2026-08-02
+- **Blocks:** [sase-e7.5](sase-e7.5.md) ✓ · ⧖ 2026-08-02
 
 ## Agents
 
@@ -32,6 +32,6 @@ canonical-interfaces: retire the export path that writes prompt Markdown into th
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`53b1fc0`](https://github.com/sase-org/sase/commit/53b1fc0378c8e8b7441ce638abbc17e9af70b3fc) | feat(prompt)!: use the canonical prompt archive | [sase-e7.2](sase-e7.2.md) | 2026-08-02 14:13:30 |
+| sase | [`53b1fc0`](https://github.com/sase-org/sase/commit/53b1fc0378c8e8b7441ce638abbc17e9af70b3fc) | feat(prompt)!: use the canonical prompt archive | [sase-e7.2](sase-e7.2.md) | 2026-08-02 10:13:30 EDT |

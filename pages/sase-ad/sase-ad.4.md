@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-ad](README.md) / sase-ad.4
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ad.4` · **Size:** small
-**Created:** 2026-07-28 11:43:50 UTC · **Closed:** 2026-07-28 12:45:36 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ad.4` · **Size:** small
+**Created:** 2026-07-28 07:43:50 EDT · **Closed:** 2026-07-28 08:45:36 EDT
 **Plan:** [202607/fix\_family\_agent\_publication.md](https://github.com/sase-org/sase--plans/blob/main/202607/fix_family_agent_publication.md)
 
 ## Description
@@ -17,8 +17,8 @@ visibility: add a doctor check and stronger reporting for the publication outbox
 
 ## Dependencies
 
-- **Depends on:** [sase-ad.2](sase-ad.2.md) ✓
-- **Depends on:** [sase-ad.3](sase-ad.3.md) ✓
+- **Depends on:** [sase-ad.2](sase-ad.2.md) ✓ · ⧖ 2026-07-28
+- **Depends on:** [sase-ad.3](sase-ad.3.md) ✓ · ⧖ 2026-07-28
 
 ## Agents
 
@@ -28,6 +28,6 @@ visibility: add a doctor check and stronger reporting for the publication outbox
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`5842f04`](https://github.com/sase-org/sase/commit/5842f04af4d3eabebed72d81b64a6bec477125a3) | feat: surface agent publication outbox health (sase-ad.4) | [sase-ad.4](sase-ad.4.md) | 2026-07-28 12:48:50 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`5842f04`](https://github.com/sase-org/sase/commit/5842f04af4d3eabebed72d81b64a6bec477125a3) | feat: surface agent publication outbox health (sase-ad.4) | [sase-ad.4](sase-ad.4.md) | 2026-07-28 08:48:50 EDT |

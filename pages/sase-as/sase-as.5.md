@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-as](README.md) / sase-as.5
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-as.5` · **Size:** medium
-**Created:** 2026-07-29 14:31:15 UTC · **Closed:** 2026-07-29 15:05:33 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-as.5` · **Size:** medium
+**Created:** 2026-07-29 10:31:15 EDT · **Closed:** 2026-07-29 11:05:33 EDT
 **Plan:** [202607/artifact\_tranche\_zero\_and\_generic\_sidecar\_roles.md](https://github.com/sase-org/sase--plans/blob/main/202607/artifact_tranche_zero_and_generic_sidecar_roles.md)
 
 ## Description
@@ -19,8 +19,8 @@ store-roles: replace the store record's fixed plans/research/beads fields with a
 
 ## Dependencies
 
-- **Blocks:** [sase-as.6](sase-as.6.md) ✓
-- **Blocks:** [sase-as.8](sase-as.8.md) ✓
+- **Blocks:** [sase-as.6](sase-as.6.md) ✓ · ⧖ 2026-07-29
+- **Blocks:** [sase-as.8](sase-as.8.md) ✓ · ⧖ 2026-07-29
 
 ## Agents
 
@@ -30,6 +30,6 @@ store-roles: replace the store record's fixed plans/research/beads fields with a
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`70a22c3`](https://github.com/sase-org/sase/commit/70a22c347e617988e3a25b62975ab12837ea4444) | feat(sdd): support generic sidecar roles | [sase-as.5](sase-as.5.md) | 2026-07-29 15:07:29 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`70a22c3`](https://github.com/sase-org/sase/commit/70a22c347e617988e3a25b62975ab12837ea4444) | feat(sdd): support generic sidecar roles | [sase-as.5](sase-as.5.md) | 2026-07-29 11:07:29 EDT |

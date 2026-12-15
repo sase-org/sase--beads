@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202609/card_block_landing_repairs.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/sase-org/sase--plans/blob/main/202609/card_block_landing_repairs.md
 
 <!-- sase:links:end -->
@@ -40,3 +42,15 @@ PROPOSED FOLLOW-UP sase-19x.11.5.1 #1: three clean-base failures were reproduced
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase--plans | [`sase--plans@ec14f1b`](https://github.com/sase-org/sase--plans/commit/ec14f1bcf911ded98aa241cca5a00be35556253c) | docs(plans): mark card-block landing repair and gaps complete | [sase-19x.11.5](sase-19x.11.5.md) | 2026-09-26 17:49:00 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-19x.11.5.land][1] | Need the parent link | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-19x.11.5.land/README.md
+
+<!-- sase:referenced-by:end -->

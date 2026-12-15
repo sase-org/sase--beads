@@ -42,7 +42,9 @@ owner-pin: move sase-core-revision.txt to a pushed sase-core commit that contain
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-18j.10.3][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-18j.10.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-18j.10.3/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-18j.10.land/README.md
 
 <!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1df](README.md) / sase-1df.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.3g](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.3g.md) · **Assignee:** `sase-1df.5` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.3g` · **Assignee:** `sase-1df.5` · **Size:** medium
 **Created:** 2026-09-30 08:47:23 EDT · **Closed:** 2026-09-30 11:41:45 EDT
 **Plan:** [202609/jinja\_variable\_completion.md](https://github.com/sase-org/sase--plans/blob/main/202609/jinja_variable_completion.md)
 
@@ -43,6 +43,6 @@ lsp: route in-tag positions to the engine ahead of every other completion surfac
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1df.5][1] | Need the phase scope and design file | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1df.5/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1df.5/README.md
 
 <!-- sase:referenced-by:end -->

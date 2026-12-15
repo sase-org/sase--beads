@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / sase-z2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0i2](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0i2.md) · **Assignee:** `sase-z2.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0i2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0i2.md) · **Assignee:** `sase-z2.land`
 **Created:** 2026-09-09 18:24:58 EDT · **Closed:** 2026-09-10 13:11:33 EDT
 **Plan:** [202609/durable\_plan\_archive\_publication.md](https://github.com/sase-org/sase--plans/blob/main/202609/durable_plan_archive_publication.md)
 
@@ -65,9 +65,8 @@ flowchart TD
 | [bbugyi200.athena.sase-z2.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-z2.2/README.md) | [sase-z2.2](sase-z2.2.md) | 1 |
 | [bbugyi200.athena.sase-z2.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-z2.3/README.md) | [sase-z2.3](sase-z2.3.md) | 1 |
 | [bbugyi200.athena.sase-z2.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-z2.4/README.md) | [sase-z2.4](sase-z2.4.md) | 1 |
-| [bbugyi200.athena.sase-z2.5.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-z2.5.1/README.md) | [sase-z2.5.1](sase-z2.5.1.md) | 0 |
 | [bbugyi200.athena.sase-z2.5.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-z2.5.land/README.md) | [sase-z2.5](sase-z2.5.md) | 1 |
-| [bbugyi200.athena.sase-z2.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-z2.land.md) | [sase-z2](README.md) | 0 |
+| [bbugyi200.athena.sase-z2.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-z2.land.md) | [sase-z2](README.md) | 0 |
 
 ## Commits
 

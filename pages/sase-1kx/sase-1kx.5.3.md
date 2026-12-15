@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-1kx.5](sase-1kx.5.md) / sase-1kx.5.3
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** superseded · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-1kx.5.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1kx.5.land.md) · **Assignee:** `sase-1kx.5.3.land`
-**Created:** 2026-10-14 15:28:11 EDT
+**Created:** 2026-10-14 15:28:11 EDT · **Closed:** 2026-10-19 08:51:49 EDT
 **Plan:** [202610/v0\_18\_0\_visual\_release\_completion.md](https://github.com/sase-org/sase--plans/blob/main/202610/v0_18_0_visual_release_completion.md)
 
 <!-- sase:links:start -->
@@ -51,11 +51,7 @@ sase bead epic-symbols sase-1kx.5.3 reports no entries. Epic and existing plan r
 
 [2026-10-15T09:51:40Z · sase-1kx.5.3.3.land] Child landing sase-1kx.5.3.3 is incomplete. The phase .1 local just check and full UTC visual proof are verified, but phase .2 closed canceled FULL_CI_RED and sase 0.18.0 remains unpublished. Audit found a deterministic Tool Runs loaded-detail repaint suppression plus observed Main Reply/automatic-layout failures; evidence file:explicit:9dbb8a7a761400203c1c56f0 and the complete audit/triage note are on sase-1kx.5.3.3. No intervening base commits since its sole repair commit be73b6021a. Remaining work is being proposed as a child epic of sase-1kx.5.3.3 with coding then no-edit post-commit publication proof; ancestor closeout remains pending. Preserve prior follow-up outcomes and core_release=dispatch / stale_epic_1jz=notes. Do not force-close or mark this linked plan done before descendant and release readiness are rechecked.
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1kx.5.3.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1kx.5.3.land.md) | [sase-1kx.5.3](sase-1kx.5.3.md) | 0 |
+[2026-10-19T12:51:49Z · sase-1mk.9.7.land] SUPERSEDED AFTER RELEASE PROOF: sase v0.18.0 is published and the compatible core, visual/full CI gates, install, corrected watcher, and required checks are verified. Stale release scope is superseded; preserve completed/canceled history and the separate sase-1jz golden work. Evidence: file:explicit:9081ec33b5a3236258f4df39.
 
 <!-- sase:referenced-by:start -->
 

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-w0](README.md) / sase-w0.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.5](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.apollo.5.md) · **Assignee:** `sase-w0.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.5` · **Assignee:** `sase-w0.3` · **Size:** medium
 **Created:** 2026-09-03 06:53:43 EDT · **Closed:** 2026-09-03 20:50:37 EDT
 **Plan:** [202609/unified\_updates\_tab\_1.md](https://github.com/sase-org/sase--plans/blob/main/202609/unified_updates_tab_1.md)
 

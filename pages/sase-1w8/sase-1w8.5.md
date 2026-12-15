@@ -34,3 +34,15 @@ composer-fill: add the g< / Ctrl+G < opener (per opener_key). It is availability
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`458090d`](https://github.com/sase-org/sase/commit/458090dfcd3c0bd720a1a06e323332a8f100413a) | feat(tui): add g\< opener to fill composer placeholders | [sase-1w8.5](sase-1w8.5.md) | 2026-12-01 21:24:55 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1w8.land][1] | Need the child scope and notes | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w8.land/README.md
+
+<!-- sase:referenced-by:end -->

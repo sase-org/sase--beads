@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-ao](README.md) / sase-ao.2
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ao.2` · **Size:** medium
-**Created:** 2026-07-29 11:46:25 UTC · **Closed:** 2026-07-29 12:05:14 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ao.2` · **Size:** medium
+**Created:** 2026-07-29 07:46:25 EDT · **Closed:** 2026-07-29 08:05:14 EDT
 **Plan:** [202607/model\_alias\_completion.md](https://github.com/sase-org/sase--plans/blob/main/202607/model_alias_completion.md)
 
 ## Description
@@ -19,8 +19,8 @@ catalog: derive alias rows from the same AliasView data the Models panel uses, a
 
 ## Dependencies
 
-- **Blocks:** [sase-ao.3](sase-ao.3.md) ✓
-- **Blocks:** [sase-ao.4](sase-ao.4.md) ✓
+- **Blocks:** [sase-ao.3](sase-ao.3.md) ✓ · ⧖ 2026-07-29
+- **Blocks:** [sase-ao.4](sase-ao.4.md) ✓ · ⧖ 2026-07-29
 
 ## Agents
 
@@ -30,6 +30,6 @@ catalog: derive alias rows from the same AliasView data the Models panel uses, a
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`e55e18b`](https://github.com/sase-org/sase/commit/e55e18b94f132b52eb0badf6440d49a849ad717d) | feat: enrich model completion alias metadata | [sase-ao.2](sase-ao.2.md) | 2026-07-29 12:06:41 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`e55e18b`](https://github.com/sase-org/sase/commit/e55e18b94f132b52eb0badf6440d49a849ad717d) | feat: enrich model completion alias metadata | [sase-ao.2](sase-ao.2.md) | 2026-07-29 08:06:41 EDT |

@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-8j](README.md) / sase-8j.2
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-8j.2` · **Size:** small
-**Created:** 2026-07-21 20:28:19 UTC · **Closed:** 2026-07-21 21:32:58 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-8j.2` · **Size:** small
+**Created:** 2026-07-21 16:28:19 EDT · **Closed:** 2026-07-21 17:32:58 EDT
 **Plan:** [202607/runners\_statistics.md](https://github.com/sase-org/sase--plans/blob/main/202607/runners_statistics.md)
 
 ## Description
@@ -13,12 +13,12 @@
 
 ## Notes
 
-COMMIT: 82230fc02
+[2026-07-21T21:34:02Z · bryanbugyi34@gmail.com] COMMIT: 82230fc02
 
 ## Dependencies
 
-- **Depends on:** [sase-8j.1](sase-8j.1.md) ✓
-- **Blocks:** [sase-8j.3](sase-8j.3.md) ✓
+- **Depends on:** [sase-8j.1](sase-8j.1.md) ✓ · ⧖ 2026-07-21
+- **Blocks:** [sase-8j.3](sase-8j.3.md) ✓ · ⧖ 2026-07-21
 
 ## Agents
 
@@ -28,6 +28,6 @@ COMMIT: 82230fc02
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`624adb3`](https://github.com/sase-org/sase/commit/624adb3d843b107513ee4d150d3102abe8a9a9a5) | feat(stats): add Python runner-occupancy view model contract (sase-8j.2) | [sase-8j.2](sase-8j.2.md) | 2026-07-21 21:34:06 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`624adb3`](https://github.com/sase-org/sase/commit/624adb3d843b107513ee4d150d3102abe8a9a9a5) | feat(stats): add Python runner-occupancy view model contract (sase-8j.2) | [sase-8j.2](sase-8j.2.md) | 2026-07-21 17:34:06 EDT |

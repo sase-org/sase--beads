@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / sase-s9
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0bh](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0bh.md) · **Assignee:** `sase-s9.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0bh](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0bh.md) · **Assignee:** `sase-s9.land`
 **Created:** 2026-08-23 08:01:34 EDT · **Closed:** 2026-08-23 12:37:04 EDT
 **Plan:** [202608/procs\_filter.md](https://github.com/sase-org/sase--plans/blob/main/202608/procs_filter.md)
 
@@ -13,11 +13,13 @@
 
 | Relation | Artifact | Why |
 | --- | --- | --- |
-| related | [bead:sase-sb][1] | Discovered when sase-s9.2 skipped /sase_final and entered a poll/wait loop |
-| related | [bead:sase-sh][2] | Proposed as a PROPOSED FOLLOW-UP by phase sase-s9.6 while porting the flat grammar to Rust; the epic's parity tests are what exposed the divergence, and extending those tests is part of the fix |
+| implemented-by | [plan:202608/procs_filter.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:sase-sb][2] | Discovered when sase-s9.2 skipped /sase_final and entered a poll/wait loop |
+| related | [bead:sase-sh][3] | Proposed as a PROPOSED FOLLOW-UP by phase sase-s9.6 while porting the flat grammar to Rust; the epic's parity tests are what exposed the divergence, and extending those tests is part of the fix |
 
-[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-sb/README.md
-[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-sh/README.md
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/procs_filter.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-sb/README.md
+[3]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-sh/README.md
 
 <!-- sase:links:end -->
 

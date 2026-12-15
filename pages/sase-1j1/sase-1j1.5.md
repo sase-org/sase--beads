@@ -32,3 +32,17 @@ fleet-client-hardening: in sase Python, give the IPC socket a grace period beyon
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`d7c4958`](https://github.com/sase-org/sase/commit/d7c495855154f1e3ff62beec3a16e56cd8b9de86) | fix(fleet): stop sase fleet client amplifying slow hosts | [sase-1j1.5](sase-1j1.5.md) | 2026-10-09 11:27:17 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1j1.5--1][1] | Need the phase scope and design file | 3 |
+| read-by | [agent:sase-1mk.6--1][2] | Verify whether the Zsh completion smoke timeout already has a tracking task before noting this check failure | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1j1.5.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1mk.6.md
+
+<!-- sase:referenced-by:end -->

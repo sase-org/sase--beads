@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1m3](README.md) / sase-1m3.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.1s.linker.w0](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.research.1s.linker.w0.md) · **Assignee:** `sase-1m3.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.1s.linker.w0` · **Assignee:** `sase-1m3.1` · **Size:** medium
 **Created:** 2026-10-16 22:05:20 EDT · **Closed:** 2026-10-16 23:07:20 EDT
 **Plan:** [202610/sase\_stats\_project.md](https://github.com/sase-org/sase--plans/blob/main/202610/sase_stats_project.md)
 
@@ -47,7 +47,7 @@ provenance: stamp `SASE_MODEL=<provider>/<model>` on agent commits and `proposed
 | read-by | [agent:sase-1lh.7.5.4.3.1][1] | Need whether provenance phase already fixed stale fixtures | 1 |
 | read-by | [agent:sase-1m3.1][2] | Need the phase scope and design file | 3 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1lh.7.5.4.3.1/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1m3.1/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1lh.7.5.4.3.1/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1m3.1/README.md
 
 <!-- sase:referenced-by:end -->

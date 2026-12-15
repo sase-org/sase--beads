@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-10w](README.md) / sase-10w.6
 
 **Status:** ◐ in_progress · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0kh](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0kh.md) · **Assignee:** `sase-10w.6` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0kh](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0kh.md) · **Assignee:** `sase-10w.6` · **Size:** small
 **Created:** 2026-09-14 09:06:50 EDT
 **Plan:** [202609/green\_ci\_fast\_lane\_v0\_17\_2.md](https://github.com/sase-org/sase--plans/blob/main/202609/green_ci_fast_lane_v0_17_2.md)
 

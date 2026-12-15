@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-zq](README.md) / sase-zq.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0jp](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0jp.md) · **Assignee:** `sase-zq.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0jp](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0jp.md) · **Assignee:** `sase-zq.3` · **Size:** medium
 **Created:** 2026-09-11 15:33:38 EDT · **Closed:** 2026-09-12 12:13:58 EDT
 **Plan:** [202609/explicit\_bead\_action.md](https://github.com/sase-org/sase--plans/blob/main/202609/explicit_bead_action.md)
 

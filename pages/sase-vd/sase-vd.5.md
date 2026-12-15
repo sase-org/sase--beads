@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-vd](README.md) / sase-vd.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0ft](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0ft.md) · **Assignee:** `sase-vd.5` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0ft](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0ft.md) · **Assignee:** `sase-vd.5` · **Size:** small
 **Created:** 2026-08-28 18:06:21 EDT · **Closed:** 2026-08-28 21:27:24 EDT
 **Plan:** [202608/one\_workspace\_per\_agent\_family.md](https://github.com/sase-org/sase--plans/blob/main/202608/one_workspace_per_agent_family.md)
 

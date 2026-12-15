@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-qx
 
-**Status:** ○ open · **Type:** ▸ plan · **Tier:** epic · **↺ Reopened:** ↺1
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.07o](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.07o.md) · **Assignee:** `sase-qx.land`
-**Created:** 2026-08-19 09:58:30 EDT
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic · **↺ Reopened:** ↺1
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.07o](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.07o.md) · **Assignee:** `sase-qx.land`
+**Created:** 2026-08-19 09:58:30 EDT · **Closed:** 2026-08-19 18:52:34 EDT
 **Plan:** [202608/soft\_provider\_disables.md](https://github.com/sase-org/sase--plans/blob/main/202608/soft_provider_disables.md)
 
 ## Previously Closed
@@ -14,6 +14,18 @@
 > (none)
 >
 > Reopened 2026-08-19T22:30:57Z by `sase bead open`
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/soft_provider_disables.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/soft_provider_disables.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -72,11 +84,29 @@ Combined-tree just check-full (prior land monitor mxxemhczqtjg, workspace sase_1
 
 No parent_bead.
 
+[2026-08-19T22:52:34Z · sase-qx.land_2] Verified all five closed phases against source, commits, child notes, and focused tests (209 passed). Reopened after landing to finish one remaining spawn path, then closed again.
+
+sase-qx.1 (sase-core 6169e0e): wire schema 2, ProviderDisableMode, v1-to-hard in-place migration, four set/try-set bindings defaulting to hard. Python facade (4d945b1cd) requires mode, is_hard/is_soft, and relative binding order (sase_home, provider, source, mode, duration_seconds, now). Peek maps leftover v1 files to hard without rewriting.
+
+sase-qx.2 (11d610757): MemberAvailability plus pool/fallback masks; hard-only raise/pause/retry/autodetect/override; doctor sparing note; docs/llms.md hard/soft tables.
+
+sase-qx.3 (c8a0e7184): Launch Control s key, keep-current-window, pill/picker/completion/docs, three new PNG goldens.
+
+sase-qx.4 (44415dddd): plan_launch_units/blocked_launch_units fail-closed on hard, fail-open on surprises, launch_units payload (force-reuse wins).
+
+sase-qx.5 (351a33084): ACE preflight panel e/s/1-9/m/a/A before unmounting the prompt bar; LaunchUnit consumers in ACE so no leftover --epic-symbol entries.
+
+Integration after later landings: tmux Agent (sase-r0; 4eb0c20b3) labels hard as routing-disabled and soft as soft (explicit tmux CLI launch still allowed; JSON counts.routing_disabled is hard-only). Weekly-limit auto-disable (ae87b1849) writes through try_disable_provider with default mode=hard, matching this epic's "auto-disables stay hard" decision; retry fallback still accepts a soft-disabled fallback. Privatized in-file-only _provider_routing_state.
+
+Remaining e
+
+… and 1751 more characters
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [sase-qx.1](sase-qx.1.md) | Provider-disable mode on the Rust wire | ✓ closed | medium | 2026-08-19 | 1 | 0 |
+| [sase-qx.1](sase-qx.1.md) | Provider-disable mode on the Rust wire | ✓ closed | medium | 2026-08-19 | 0 | 0 |
 | [sase-qx.2](sase-qx.2.md) | Mode-aware routing policy | ✓ closed | medium | 2026-08-19 | 1 | 1 |
 | [sase-qx.3](sase-qx.3.md) | Launch Control soft-disable workflow | ✓ closed | medium | 2026-08-19 | 1 | 1 |
 | [sase-qx.4](sase-qx.4.md) | Fail-closed launch guard | ✓ closed | medium | 2026-08-19 | 1 | 1 |
@@ -86,7 +116,7 @@ No parent_bead.
 
 ```mermaid
 flowchart TD
-    n0["sase-qx: Soft-disabled LLM providers and a launch guard for hard-disabled ones [open]"]
+    n0["sase-qx: Soft-disabled LLM providers and a launch guard for hard-disabled ones [closed]"]
     n1["sase-qx.1: Provider-disable mode on the Rust wire [closed]"]
     n2["sase-qx.2: Mode-aware routing policy [closed]"]
     n3["sase-qx.3: Launch Control soft-disable workflow [closed]"]
@@ -108,12 +138,11 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-qx.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-qx.1/README.md) | [sase-qx.1](sase-qx.1.md) | 0 |
 | [bbugyi200.athena.sase-qx.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-qx.2/README.md) | [sase-qx.2](sase-qx.2.md) | 1 |
 | [bbugyi200.athena.sase-qx.3](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-qx.3.md) | [sase-qx.3](sase-qx.3.md) | 1 |
 | [bbugyi200.athena.sase-qx.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-qx.4/README.md) | [sase-qx.4](sase-qx.4.md) | 1 |
 | [bbugyi200.athena.sase-qx.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-qx.5/README.md) | [sase-qx.5](sase-qx.5.md) | 1 |
-| [bbugyi200.athena.sase-qx.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-qx.land.md) | [sase-qx](README.md) | 1 |
+| [bbugyi200.athena.sase-qx.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-qx.land.md) | [sase-qx](README.md) | 1 |
 | [bbugyi200.athena.sase-qx.land\_2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-qx.land_2/README.md) | [sase-qx](README.md) | 1 |
 
 ## Commits

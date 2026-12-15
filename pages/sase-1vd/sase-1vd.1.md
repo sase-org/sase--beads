@@ -40,7 +40,9 @@ copy-contract: add the strict and tolerant `copy` normalizers, wire types, and P
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1vd.1][1] | Need the phase scope, notes, decisions, and design file before completing the assigned work | 2 |
+| read-by | [agent:sase-1vd.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1vd.1/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1vd.land/README.md
 
 <!-- sase:referenced-by:end -->

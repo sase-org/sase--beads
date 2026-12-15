@@ -27,3 +27,15 @@ relaunch: make sure the host install runs the fixed finalizer, reopen the five b
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-1d6.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1d6.3/README.md) | [sase-1d6.3](sase-1d6.3.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1d6.land][1] | Need the epic scope, children, and linked plan file including all notes | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1d6.land/README.md
+
+<!-- sase:referenced-by:end -->

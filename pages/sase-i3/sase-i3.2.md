@@ -19,9 +19,3 @@ core-release: land the release-plz version bump for sase-core and confirm the ne
 
 - **Depends on:** [sase-i3.1](sase-i3.1.md) ✓ · ⧖ 2026-08-09
 - **Blocks:** [sase-i3.3](sase-i3.3.md) ✓ · ⧖ 2026-08-09
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-i3.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-i3.2/README.md) | [sase-i3.2](sase-i3.2.md) | 0 |

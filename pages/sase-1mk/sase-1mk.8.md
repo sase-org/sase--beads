@@ -77,20 +77,16 @@ Evidence:
 - **Depends on:** [sase-1mk.6](sase-1mk.6.md) ✓ · ⧖ 2026-10-18
 - **Depends on:** [sase-1mk.7](sase-1mk.7.md) ✓ · ⧖ 2026-10-18
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1mk.8](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1mk.8.md) | [sase-1mk.8](sase-1mk.8.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:research.22.linker.w0--1][1] | Check release watcher status for report refresh | 1 |
+| read-by | [agent:13s][1] | Classify bead type of an agent lane that started a wait monitor (zero-weight monitor research) | 1 |
+| read-by | [agent:research.22.linker.w0--1][2] | Check release watcher status for report refresh | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.research.22.linker.w0.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.13s/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.research.22.linker.w0.md
 
 <!-- sase:referenced-by:end -->

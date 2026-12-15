@@ -7,6 +7,18 @@
 **Created:** 2026-08-12 10:58:32 EDT · **Closed:** 2026-08-12 14:53:47 EDT
 **Plan:** [202608/task\_gate\_convergence.md](https://github.com/sase-org/sase--plans/blob/main/202608/task_gate_convergence.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/task_gate_convergence.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/task_gate_convergence.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Live TaskTriage/BeadSnooze notifications match the set of live task beads even after a project leaves the inventory or the chop's state file is lost, and closing a task bead from the CLI clears its gate notification immediately instead of up to five minutes later.
@@ -55,7 +67,6 @@ flowchart TD
 | [bbugyi200.athena.sase-k0.4.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-k0.4.1/README.md) | [sase-k0.4.1](sase-k0.4.1.md) | 1 |
 | [bbugyi200.athena.sase-k0.4.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-k0.4.2/README.md) | [sase-k0.4.2](sase-k0.4.2.md) | 1 |
 | [bbugyi200.athena.sase-k0.4.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-k0.4.land/README.md) | [sase-k0.4](sase-k0.4.md) | 1 |
-| [bbugyi200.athena.sase-k0.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-k0.land/README.md) | [sase-k0](README.md) | 0 |
 
 ## Commits
 

@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-bb](README.md) / sase-bb.3
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-bb.3` · **Size:** medium
-**Created:** 2026-07-30 14:53:50 UTC · **Closed:** 2026-07-30 16:37:03 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-bb.3` · **Size:** medium
+**Created:** 2026-07-30 10:53:50 EDT · **Closed:** 2026-07-30 12:37:03 EDT
 **Plan:** [202607/spec\_artifact\_references.md](https://github.com/sase-org/sase--plans/blob/main/202607/spec_artifact_references.md)
 
 ## Description
@@ -17,9 +17,9 @@ beads: raise the core floor, add the Python reference-list facade, mirror the ne
 
 ## Dependencies
 
-- **Depends on:** [sase-bb.2](sase-bb.2.md) ✓
-- **Blocks:** [sase-bb.4](sase-bb.4.md) ✓
-- **Blocks:** [sase-bb.5](sase-bb.5.md) ✓
+- **Depends on:** [sase-bb.2](sase-bb.2.md) ✓ · ⧖ 2026-07-30
+- **Blocks:** [sase-bb.4](sase-bb.4.md) ✓ · ⧖ 2026-07-30
+- **Blocks:** [sase-bb.5](sase-bb.5.md) ✓ · ⧖ 2026-07-30
 
 ## Agents
 
@@ -29,7 +29,7 @@ beads: raise the core floor, add the Python reference-list facade, mirror the ne
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase-core | [`sase-core@d9e4fca`](https://github.com/sase-org/sase-core/commit/d9e4fca4adfe3edaa6ec16c9e171d98ae743906d) | fix(bead): preserve refs and expose doctor context | [sase-bb.3](sase-bb.3.md) | 2026-07-30 16:38:20 |
-| sase | [`4aee2f4`](https://github.com/sase-org/sase/commit/4aee2f49fecb256d4ed5a06b23c0f401f94b3da8) | feat(bead): integrate persistent artifact references | [sase-bb.3](sase-bb.3.md) | 2026-07-30 16:48:49 |
+| sase-core | [`sase-core@d9e4fca`](https://github.com/sase-org/sase-core/commit/d9e4fca4adfe3edaa6ec16c9e171d98ae743906d) | fix(bead): preserve refs and expose doctor context | [sase-bb.3](sase-bb.3.md) | 2026-07-30 12:38:20 EDT |
+| sase | [`4aee2f4`](https://github.com/sase-org/sase/commit/4aee2f49fecb256d4ed5a06b23c0f401f94b3da8) | feat(bead): integrate persistent artifact references | [sase-bb.3](sase-bb.3.md) | 2026-07-30 12:48:49 EDT |

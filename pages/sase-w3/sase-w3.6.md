@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-w3](README.md) / sase-w3.6
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.b](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.apollo.b.md) · **Assignee:** `sase-w3.6` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.b` · **Assignee:** `sase-w3.6` · **Size:** small
 **Created:** 2026-09-03 12:48:35 EDT · **Closed:** 2026-09-04 11:42:39 EDT
 **Plan:** [202609/link\_follow\_reliability.md](https://github.com/sase-org/sase--plans/blob/main/202609/link_follow_reliability.md)
 

@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-bf](README.md) / sase-bf.4
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-bf.4` · **Size:** medium
-**Created:** 2026-07-30 21:00:36 UTC · **Closed:** 2026-07-30 22:31:00 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-bf.4` · **Size:** medium
+**Created:** 2026-07-30 17:00:36 EDT · **Closed:** 2026-07-30 18:31:00 EDT
 **Plan:** [202607/structured\_sase\_variables.md](https://github.com/sase-org/sase--plans/blob/main/202607/structured_sase_variables.md)
 
 ## Description
@@ -19,8 +19,8 @@ ace-var-display: widen the ACE agent/clan/tribe variable models and loaders to s
 
 ## Dependencies
 
-- **Depends on:** [sase-bf.1](sase-bf.1.md) ✓
-- **Depends on:** [sase-bf.2](sase-bf.2.md) ✓
+- **Depends on:** [sase-bf.1](sase-bf.1.md) ✓ · ⧖ 2026-07-30
+- **Depends on:** [sase-bf.2](sase-bf.2.md) ✓ · ⧖ 2026-07-30
 
 ## Agents
 
@@ -30,6 +30,6 @@ ace-var-display: widen the ACE agent/clan/tribe variable models and loaders to s
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`668bf20`](https://github.com/sase-org/sase/commit/668bf209d35dd7cabc6c0b5bfb64b60f6f9e31f5) | feat(ace): render structured output variables | [sase-bf.4](sase-bf.4.md) | 2026-07-30 22:32:57 |
+| sase | [`668bf20`](https://github.com/sase-org/sase/commit/668bf209d35dd7cabc6c0b5bfb64b60f6f9e31f5) | feat(ace): render structured output variables | [sase-bf.4](sase-bf.4.md) | 2026-07-30 18:32:57 EDT |

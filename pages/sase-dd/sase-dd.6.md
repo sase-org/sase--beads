@@ -4,7 +4,7 @@
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.r7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.r7/README.md) · **Assignee:** `sase-dd.6` · **Size:** small
-**Created:** 2026-08-01 13:54:01 UTC · **Closed:** 2026-08-01 17:12:37 UTC
+**Created:** 2026-08-01 09:54:01 EDT · **Closed:** 2026-08-01 13:12:37 EDT
 **Plan:** [202608/artifacts\_beads\_and\_files\_subtabs.md](https://github.com/sase-org/sase--plans/blob/main/202608/artifacts_beads_and_files_subtabs.md)
 
 ## Description
@@ -23,10 +23,10 @@ crosslinks: resolve each row's counterpart across the two panes, switch sub-tabs
 
 ## Dependencies
 
-- **Depends on:** [sase-dd.3](sase-dd.3.md) ✓
-- **Depends on:** [sase-dd.4](sase-dd.4.md) ✓
-- **Depends on:** [sase-dd.5](sase-dd.5.md) ✓
-- **Blocks:** [sase-dd.7](sase-dd.7.md) ✓
+- **Depends on:** [sase-dd.3](sase-dd.3.md) ✓ · ⧖ 2026-08-01
+- **Depends on:** [sase-dd.4](sase-dd.4.md) ✓ · ⧖ 2026-08-01
+- **Depends on:** [sase-dd.5](sase-dd.5.md) ✓ · ⧖ 2026-08-01
+- **Blocks:** [sase-dd.7](sase-dd.7.md) ✓ · ⧖ 2026-08-01
 
 ## Agents
 
@@ -36,6 +36,6 @@ crosslinks: resolve each row's counterpart across the two panes, switch sub-tabs
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`db504de`](https://github.com/sase-org/sase/commit/db504de6e348401c3fa960cef38980afd4a8b1e6) | feat(artifacts): link Beads and Plans panes | [sase-dd.6](sase-dd.6.md) | 2026-08-01 17:14:52 |
+| sase | [`db504de`](https://github.com/sase-org/sase/commit/db504de6e348401c3fa960cef38980afd4a8b1e6) | feat(artifacts): link Beads and Plans panes | [sase-dd.6](sase-dd.6.md) | 2026-08-01 13:14:52 EDT |

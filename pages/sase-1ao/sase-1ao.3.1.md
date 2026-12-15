@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1ao.3](sase-1ao.3.md) / sase-1ao.3.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.sase-1ao.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1ao.land.md) · **Assignee:** `sase-1ao.3.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.sase-1ao.land` · **Assignee:** `sase-1ao.3.1` · **Size:** medium
 **Created:** 2026-09-26 13:15:21 EDT · **Closed:** 2026-09-26 14:30:00 EDT
 **Plan:** [202609/model\_shortcut\_adjacent\_directives.md](https://github.com/sase-org/sase--plans/blob/main/202609/model_shortcut_adjacent_directives.md)
 
@@ -39,7 +39,9 @@ adjacent_cleanup: repair the shared Rust edit planner, pin its commit in sase, a
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1ao.3.1--1][1] | Need phase scope, existing notes, and design file before follow-up note and close | 1 |
+| read-by | [agent:sase-1ao.3.land][2] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1ao.3.1.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ao.3.1.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ao.3.land/README.md
 
 <!-- sase:referenced-by:end -->

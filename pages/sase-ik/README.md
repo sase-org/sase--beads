@@ -7,6 +7,18 @@
 **Created:** 2026-08-09 15:53:20 EDT · **Closed:** 2026-08-10 08:55:30 EDT
 **Plan:** [202608/glossary\_line\_break\_matching.md](https://github.com/sase-org/sase--plans/blob/main/202608/glossary_line_break_matching.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/glossary_line_break_matching.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/glossary_line_break_matching.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 A multiword glossary term stays recognized when a line break falls between its words, so it is highlighted, previewable, and jumpable in ACE and in LSP-backed editors exactly as it is when it fits on one line.
@@ -22,7 +34,7 @@ A multiword glossary term stays recognized when a line break falls between its w
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [sase-ik.1](sase-ik.1.md) | Match phrases across one line break and expose per-line span segments | ✓ closed | medium | 2026-08-09 | 1 | 1 |
-| [sase-ik.2](sase-ik.2.md) | Publish a sase-core-rs release containing the matcher change | ✓ closed | small | 2026-08-09 | 1 | 0 |
+| [sase-ik.2](sase-ik.2.md) | Publish a sase-core-rs release containing the matcher change | ✓ closed | small | 2026-08-09 | 0 | 0 |
 | [sase-ik.3](sase-ik.3.md) | Consume segments in ACE, guard the floor, and correct the docs | ✓ closed | medium | 2026-08-09 | 1 | 1 |
 
 ## Lineage
@@ -45,7 +57,6 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-ik.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-ik.1/README.md) | [sase-ik.1](sase-ik.1.md) | 1 |
-| [bbugyi200.athena.sase-ik.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-ik.2/README.md) | [sase-ik.2](sase-ik.2.md) | 0 |
 | [bbugyi200.athena.sase-ik.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-ik.3/README.md) | [sase-ik.3](sase-ik.3.md) | 1 |
 | [bbugyi200.athena.sase-ik.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-ik.land/README.md) | [sase-ik](README.md) | 1 |
 

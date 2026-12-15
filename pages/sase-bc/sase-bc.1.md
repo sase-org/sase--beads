@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-bc](README.md) / sase-bc.1
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-bc.1` · **Size:** medium
-**Created:** 2026-07-30 17:32:49 UTC · **Closed:** 2026-07-30 17:48:28 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-bc.1` · **Size:** medium
+**Created:** 2026-07-30 13:32:49 EDT · **Closed:** 2026-07-30 13:48:28 EDT
 **Plan:** [202607/commit\_file\_hooks.md](https://github.com/sase-org/sase--plans/blob/main/202607/commit_file_hooks.md)
 
 ## Description
@@ -17,10 +17,4 @@ highlights-create: add a Rust clap subcommand to the bob-cli highlights group th
 
 ## Dependencies
 
-- **Blocks:** [sase-bc.4](sase-bc.4.md) ✓
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-bc.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-bc.1/README.md) | [sase-bc.1](sase-bc.1.md) | 0 |
+- **Blocks:** [sase-bc.4](sase-bc.4.md) ✓ · ⧖ 2026-07-30

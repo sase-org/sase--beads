@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | related | [bead:sase-1fp][1] | Hot spare already landed; overlay docking is the next lever for the missed space target |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1fp/README.md
 
@@ -67,8 +67,10 @@ space-hot-spare: after re-measuring, keep one fresh, inert, hidden, id-less prom
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1ex.11--2][1] | implement approved space_hot_spare plan and repair check failures | 2 |
 | read-by | [agent:sase-1ex.12][2] | Need hot-spare bench numbers and gate decision | 1 |
+| read-by | [agent:sase-1q2.6--1][3] | Need prior prompt hot-spare implementation and any ownership notes relevant to the Full CI fresh-home mismatch | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ex.11.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ex.12/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1q2.6.md
 
 <!-- sase:referenced-by:end -->

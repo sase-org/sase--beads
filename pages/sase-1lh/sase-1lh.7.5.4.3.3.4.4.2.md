@@ -18,7 +18,7 @@ pin: ratchet the sase core pin past the completed portability fix and verify com
 ## Dependencies
 
 - **Depends on:** [sase-1lh.7.5.4.3.3.4.4.1](sase-1lh.7.5.4.3.3.4.4.1.md) ✓ · ⧖ 2026-10-17
-- **Blocks:** [sase-1lh.7.5.4.3.3.4.4.3](sase-1lh.7.5.4.3.3.4.4.3.md) ◐ · ⧖ 2026-10-17
+- **Blocks:** [sase-1lh.7.5.4.3.3.4.4.3](sase-1lh.7.5.4.3.3.4.4.3.md) ✓ · ⧖ 2026-10-17
 
 ## Agents
 
@@ -31,3 +31,15 @@ pin: ratchet the sase core pin past the completed portability fix and verify com
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`ae9f044`](https://github.com/sase-org/sase/commit/ae9f044bb39c22ab5702031b1507249e29a2d4da) | chore(core): pin sase-core past the portable openat fix | [sase-1lh.7.5.4.3.3.4.4.2](sase-1lh.7.5.4.3.3.4.4.2.md) | 2026-10-17 22:51:59 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1lh.7.5.4.3.3.4.4.2][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1lh.7.5.4.3.3.4.4.2/README.md
+
+<!-- sase:referenced-by:end -->

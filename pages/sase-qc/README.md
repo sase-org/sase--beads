@@ -3,8 +3,22 @@
 [Bead Pages](../README.md) / sase-qc
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ⨯ bug
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-q0.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-q0.land.md) · **Assignee:** `sase-qc` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-q0.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-q0.land.md) · **Assignee:** `sase-qc` · **Size:** small
 **Created:** 2026-08-18 17:34:07 EDT · **Closed:** 2026-08-18 18:04:08 EDT
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:sase-q0.3][1] | the guard phase that added ensure_workspace_not_occupied and wired it into the four prep sites the epic plan named. This site was outside that list, so the machinery exists and only needs one call. |
+| related | [bead:sase-vf][2] | Both close sase-q0 occupancy-guard gaps in destructive workspace preparation paths; sase-qc covered sase workspace open-clean, sase-vf covers the #git: setup step. |
+
+[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-q0/sase-q0.3.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-vf/README.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -46,6 +60,8 @@ A mistyped or stale workspace number silently git-cleans and hard-resets a check
 
 [2026-08-18T22:04:08Z · sase-qc--2] Added ensure_workspace_not_occupied guard to prepare_opened_checkout (preparation=runner) in src/sase/main/workspace_handler_list.py, matching the pattern in run_agent_runner_setup.py/run_agent_exec_retry.py; added regression test tests/main/test_workspace_open_clean_occupancy.py verifying handle_open_clean/prepare_opened_checkout refuses when the checkout is occupied by a live agent. Verified via just test-scoped (scoped test lane passed: 33755 passed, 12 skipped). Note: just check separately fails at lint (toobig) on tests/_suite_gate.py (1197 lines, limit 1000) — this is a pre-existing, unrelated failure already tracked as sase-q7 (I added a +1 corroboration); it does not touch this bead's diff.
 
+[2026-08-25T22:04:20Z · bryanbugyi34@gmail.com] MIGRATED: linked as related/sase-q0.3
+
 ## Lineage
 
 ```mermaid
@@ -57,7 +73,7 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-qc](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-qc.md) | [sase-qc](README.md) | 1 |
+| [bbugyi200.athena.sase-qc](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-qc.md) | [sase-qc](README.md) | 1 |
 
 ## Commits
 

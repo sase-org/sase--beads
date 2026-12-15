@@ -44,7 +44,9 @@ pane-cues: show copy progress on the question pane border, underline declared sn
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1vd.4--1][1] | Need the phase scope and design file for close triage after check failure | 1 |
+| read-by | [agent:sase-1vd.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1vd.4.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1vd.land/README.md
 
 <!-- sase:referenced-by:end -->

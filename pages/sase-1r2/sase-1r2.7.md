@@ -26,12 +26,6 @@ rehearse: dispatch and accept a rehearse-mode release.yml run at master, then ma
 - **Depends on:** [sase-1r2.5](sase-1r2.5.md) ✓ · ⧖ 2026-11-03
 - **Blocks:** [sase-1r2.8](sase-1r2.8.md) ✓ · ⧖ 2026-11-03
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1r2.7](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1r2.7.md) | [sase-1r2.7](sase-1r2.7.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

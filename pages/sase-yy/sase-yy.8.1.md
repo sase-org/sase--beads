@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-yy.8](sase-yy.8.md) / sase-yy.8.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-yy.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-yy.land.md) · **Assignee:** `sase-yy.8.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-yy.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-yy.land.md) · **Assignee:** `sase-yy.8.1` · **Size:** medium
 **Created:** 2026-09-10 14:27:23 EDT · **Closed:** 2026-09-10 15:06:39 EDT
 **Plan:** [202609/artifact\_link\_landing\_repairs.md](https://github.com/sase-org/sase--plans/blob/main/202609/artifact_link_landing_repairs.md)
 

@@ -22,20 +22,16 @@ lifecycle: add the scheduler job that watches login expiry and the needs-reauth 
 - **Blocks:** [sase-1rs.10](sase-1rs.10.md) ✓ · ⧖ 2026-11-07
 - **Depends on:** [sase-1rs.3](sase-1rs.3.md) ✓ · ⧖ 2026-11-07
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1rs.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rs.7/README.md) | [sase-1rs.7](sase-1rs.7.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1rs.7][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-1rs.10][1] | Check sibling phase notes for skill-docs inputs (probe results, follow-ups) | 1 |
+| read-by | [agent:sase-1rs.7][2] | Need the phase scope and design file | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rs.7/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rs.10/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rs.7/README.md
 
 <!-- sase:referenced-by:end -->

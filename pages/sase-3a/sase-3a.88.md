@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-3a](README.md) / sase-3a.88
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com`
-**Created:** 2026-05-13 02:19:10 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com`
+**Created:** 2026-05-12 22:19:10 EDT
 **Plan:** [sdd/plans/202605/pyvision\_test\_only\_public\_symbols\_cleanup.md](https://github.com/sase-org/sase--plans/blob/main/sdd/plans/202605/pyvision_test_only_public_symbols_cleanup.md)
 
 ## Description
@@ -15,8 +15,8 @@ IMPORTANT: Make sure to run the `just pyvision` command after you have removed t
 
 ## Notes
 
-Converted token_to_wire to private _token_to_wire and updated tests and fixtures; removed --epic-symbol 'sase-3a(token_to_wire)' from Justfile. Ran just pyvision; remaining failures are unrelated private-symbol violations in other modules.
+[2026-05-13T02:19:10Z · bryanbugyi34@gmail.com] Converted token_to_wire to private _token_to_wire and updated tests and fixtures; removed --epic-symbol 'sase-3a(token_to_wire)' from Justfile. Ran just pyvision; remaining failures are unrelated private-symbol violations in other modules.
 
 ## Dependencies
 
-- **Depends on:** [sase-3a.85](sase-3a.85.md) ✓
+- **Depends on:** [sase-3a.85](sase-3a.85.md) ✓ · ⧖ 2026-05-12

@@ -2,9 +2,21 @@
 
 [Bead Pages](../README.md) / sase-px
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ⨯ bug · **+1 reports:** +2
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.06d](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.06d.md) · **Assignee:** `sase-px` · **Size:** small
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ⨯ bug · **+1 reports:** +3 · **Post-close +1:** +1 after close
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.06d](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.06d.md) · **Assignee:** `sase-px` · **Size:** small
 **Created:** 2026-08-18 13:36:46 EDT · **Closed:** 2026-08-18 14:00:38 EDT
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:sase-pn][1] | adjacent glossary-output defect (Tier 2 wrap-insensitive substring assertion), different root cause and file than this mypy color_system error. |
+
+[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-pn/README.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -55,6 +67,10 @@ Two consecutive runs failed identically. Not a flake.
 
 [2026-08-18T18:02:28Z · sase-px] Cast Console.color_system to Literal['auto','standard','256','truecolor','windows'] | None in src/sase/glossary/render.py so the capture Console constructor matches Rich's typed parameter. Verified .venv/bin/mypy src/sase/glossary/render.py is clean (no issues found in 1 source file). just check's lint (mypy) gate passed on the prior run; remaining just check failure was lint (symvision) unused project_accent/project_accent_map in src/sase/ace/tui/project_styles.py, owned by epic sase-pw and recorded there.
 
+[2026-08-18T18:17:26Z · 06j] 06j's +1 postdates the 2026-08-18T18:00:38Z close, but its observation window does not, so the reopen was withheld and the bead was left closed. Re-file with --verified-after-close if this reproduces on a tree that already contains the close.
+
+[2026-08-25T22:04:04Z · bryanbugyi34@gmail.com] MIGRATED: linked as related/sase-pn
+
 ## +1 Evidence
 
 > **+1** by `sase-pq.land` · 2026-08-18 13:46:06 EDT
@@ -66,6 +82,11 @@ Two consecutive runs failed identically. Not a flake.
 > **Observed since:** 2026-08-18 12:45:17 EDT
 >
 > Independently reproduced by the sase-ps land agent on a clean tree at 88d2a1582 (working tree clean, 'just install' run first): 'just lint' fails at the mypy gate with exactly src/sase/glossary/render.py:74: error: Argument "color_system" to "Console" has incompatible type "str | None"; expected "Literal['auto', 'standard', '256', 'truecolor', 'windows'] | None"  [arg-type]; Found 1 error in 1 file (checked 3451 source files). Impact confirmed at landing scope: this single error aborts 'just lint' before the remaining gates run, so every agent's 'just check'/'just check-full' is red on master regardless of their own diff. Originally raised as a PROPOSED FOLLOW-UP by epic phase sase-ps.4 (epic sase-ps), which is unrelated to src/sase/glossary/.
+
+> **+1** by `06j` · 2026-08-18 14:17:26 EDT · **post-close evidence**
+> **Observed since:** 2026-08-18 13:59:55 EDT
+>
+> Independently reproduced while implementing tribe_panel_settled_monitor_gear.md (unrelated tree): whole-repo just check and direct .venv/bin/mypy both hit the same error at src/sase/glossary/render.py:74, and confirmed via git stash that it exists with my working tree changes removed. My workspace HEAD (4cf7672bd, committed 2026-08-18T13:55:49-04:00) predates this bead's close (2026-08-18T18:00:38Z / 14:00:38 EDT) and does not contain the recorded color_system cast fix, so this is stale-window evidence, not a claim that the fix is wrong.
 
 ## Lineage
 

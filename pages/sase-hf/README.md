@@ -2,10 +2,22 @@
 
 [Bead Pages](../README.md) / sase-hf
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.vh.f3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.vh.f3/README.md) · **Assignee:** `sase-hf.land`
-**Created:** 2026-08-08 08:49:43 EDT
+**Created:** 2026-08-08 08:49:43 EDT · **Closed:** 2026-08-11 06:17:28 EDT
 **Plan:** [202608/xprompt\_memories.md](https://github.com/sase-org/sase--plans/blob/main/202608/xprompt_memories.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/xprompt_memories.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/xprompt_memories.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -14,6 +26,8 @@ Valid SASE memory notes are exposed as an explicit xprompt-memory type under the
 ## Notes
 
 [2026-08-08T13:58:06Z · sase-ha.land] DISCOVERED ISSUE: sase-hf.1's CONTENT_LAYOUT_SCHEMA_VERSION 2->3 bump is committed on sase-core master (cd52cb8, one commit past the v0.20.0 release 410498d) but this repo's Python test still pins the old value, so 'just check-full' now fails in every sase workspace. Reproduction (workspace sase_11, sase master 204537c97, clean tree, 2026-08-08): 'just check-full' -> all lint gates green, then '1 failed, 27601 passed, 10 skipped' with tests/test_content_layout.py::test_project_home_and_chezmoi_named_paths_are_canonical asserting 'layout.schema_version == 2' and getting 3. Cause is not local drift: Justfile's _core-overrides-arg deliberately writes .venv/sase-core-rs-overrides.txt and builds sase-core-rs from the linked sase-core checkout whenever Cargo.toml + cargo exist, so every workspace that ran 'just install' after cd52cb8 gets schema 3 while pyproject still pins sase-core-rs>=0.20.0,<0.21.0 (uv.lock resolves 0.20.0). The Python layout dataclass already carries the new memory/memory_readme LayoutPaths and all 27601 other tests pass, so only the exact-version assertion is stale. Fix belongs with sase-hf.2's Python adoption: release sase-core 0.21.0, raise the floor, and update tests/test_content_layout.py:25. Found by epic land agent sase-ha.land while running check-full over epic sase-ha's landing tree; unrelated to the Muse provider work.
+
+[2026-08-11T10:17:28Z · xr] OWNER-DIRECTED CLOSE (audit of open epics with no open child phases, 2026-08-11). sase-hf.5 completed cross-runtime verification (cargo test --workspace, cargo clippy -D warnings, just install, just check-full, sase validate, sase memory init --check, and live CLI smoke confirming #memory/glossary expands while #glossary does not). Its land agent sase-hf.land demonstrably ran -- it recorded a DISCOVERED ISSUE on sase-hb the same day -- but never closed this bead. Disposition of open items: the CONTENT_LAYOUT_SCHEMA_VERSION drift reported here is resolved (tests/test_content_layout.py now asserts schema_version 5 against the released core floor); sase-hf.5's PROPOSED FOLLOW-UP about 5 misattributed published bead-page commit links no longer reproduces -- today's 'sase doctor' reports no such finding, and 'sase bead doctor' warns only about legacy design references and one unresolvable artifact ref, none of them commit-link attribution. Nothing in this epic's scope remains.
 
 ## Phases
 
@@ -29,7 +43,7 @@ Valid SASE memory notes are exposed as an explicit xprompt-memory type under the
 
 ```mermaid
 flowchart TD
-    n0["sase-hf: Xprompt memories and memory namespace invocation [in_progress]"]
+    n0["sase-hf: Xprompt memories and memory namespace invocation [closed]"]
     n1["sase-hf.1: Shared xprompt-memory layout and catalog contract [closed]"]
     n2["sase-hf.2: Python discovery and expansion integration [closed]"]
     n3["sase-hf.3: CLI, ACE, helper, and editor presentation [closed]"]
@@ -56,7 +70,6 @@ flowchart TD
 | [bbugyi200.athena.sase-hf.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-hf.3/README.md) | [sase-hf.3](sase-hf.3.md) | 1 |
 | [bbugyi200.athena.sase-hf.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-hf.4/README.md) | [sase-hf.4](sase-hf.4.md) | 1 |
 | [bbugyi200.athena.sase-hf.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-hf.5/README.md) | [sase-hf.5](sase-hf.5.md) | 1 |
-| [bbugyi200.athena.sase-hf.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-hf.land/README.md) | [sase-hf](README.md) | 0 |
 
 ## Commits
 

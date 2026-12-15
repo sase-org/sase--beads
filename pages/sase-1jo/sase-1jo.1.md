@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1jo](README.md) / sase-1jo.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.6k](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.6k.md) · **Assignee:** `sase-1jo.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.6k` · **Assignee:** `sase-1jo.1` · **Size:** medium
 **Created:** 2026-10-10 15:45:43 EDT · **Closed:** 2026-10-10 15:52:20 EDT
 **Plan:** [202610/databricks\_followups.md](https://github.com/sase-org/sase--plans/blob/main/202610/databricks_followups.md)
 
@@ -21,12 +21,6 @@ cv: make the base and Batman CVs build without gutils.tex, remove stale SASE cla
 
 - **Blocks:** [sase-1jo.4](sase-1jo.4.md) ✓ · ⧖ 2026-10-10
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.sase-1jo.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1jo.1/README.md) | [sase-1jo.1](sase-1jo.1.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -36,7 +30,7 @@ cv: make the base and Batman CVs build without gutils.tex, remove stale SASE cla
 | read-by | [agent:sase-1jo.1][1] | Need the phase scope and design file | 1 |
 | read-by | [agent:sase-1jo.4][2] | Summarize completed CV changes and remaining Bryan-owned work for v2 report | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1jo.1/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1jo.4/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1jo.1/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1jo.4/README.md
 
 <!-- sase:referenced-by:end -->

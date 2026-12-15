@@ -41,8 +41,10 @@ runs-public: rename src/sase/instructions/_runs.py to a public module, update ev
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1i5.1--1][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:research.3a.grk][1] | Need phase children of prior top-ten epic, live CI-green epic, and flake-class epic to exclude overlapping task beads | 1 |
+| read-by | [agent:sase-1i5.1--1][2] | Need the phase scope and design file | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1i5.1.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.3a.grk/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1i5.1.md
 
 <!-- sase:referenced-by:end -->

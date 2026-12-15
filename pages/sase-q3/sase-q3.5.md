@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-q3](README.md) / sase-q3.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.06q](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.06q.md) · **Assignee:** `sase-q3.5` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.06q](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.06q.md) · **Assignee:** `sase-q3.5` · **Size:** medium
 **Created:** 2026-08-18 15:29:40 EDT · **Closed:** 2026-08-18 19:11:23 EDT
 **Plan:** [202608/gate\_input\_panel.md](https://github.com/sase-org/sase--plans/blob/main/202608/gate_input_panel.md)
 

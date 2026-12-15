@@ -3,9 +3,25 @@
 [Bead Pages](../README.md) / sase-16t
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0pq](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0pq.md) · **Assignee:** `sase-16t.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0pq](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0pq.md) · **Assignee:** `sase-16t.land`
 **Created:** 2026-09-23 08:23:29 EDT · **Closed:** 2026-09-23 14:25:21 EDT
 **Plan:** [202609/artifact\_link\_jumps.md](https://github.com/sase-org/sase--plans/blob/main/202609/artifact_link_jumps.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/artifact_link_jumps.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:sase-174][2] | Closed epic whose phase sase-16t.8 (e3c2a7788) introduced the offending ref: dispatch; its note #3 relays this failure |
+
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/artifact_link_jumps.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-174/README.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -28,6 +44,8 @@ INTEGRATION (step 2): Reviewed the 24 non-epic commits since 08:23. None touches
 FOLLOW-UPS: sase-16t.1#1 (sase-core provider_priority LockTimeout flake): +1 on existing sase-yn. sase-16t.2/.3/.5/.6/.7 (ExpandedLaunchSegments symvision): duplicates of sase-16u, and no longer reproduce (privatized by caca6b60f). Declined, with a note added on sase-16u. sase-16t.3#2 (prompt_history_modal_label failures): declined because all 13 tests pass at HEAD. sase-16t.8#1 (ClanSummaryDigest): already a DISCOVERED ISSUE on active epic sase-170. Corroborating note added there that it still reproduces after all sase-170 phases closed.
 
 EPIC SYMBOLS: none for sase-16t.
+
+[2026-09-23T18:28:24Z · sase-16y.land] DISCOVERED ISSUE (sase-16y.land, relaying sase-16y.1 PROPOSED FOLLOW-UP on pre-existing just check reds): at master ed8172fda these fail deterministically on a pristine tree: tests/test_query_profile_reference.py::test_reference_flat_glob_negation_and_lists_compose (ProfileQueryError 'id: may not be negated'; test last changed by f37f1dd48 sase-16t.2), tests/ace/tui/artifacts_contract/test_no_ref_prefix_dispatch.py::test_behavioral_modules_do_not_dispatch_on_ref_prefix (new offenders actions/artifacts_navigation.py + _link_follow_targets.py, from e3c2a7788 sase-16t.8), tests/ace/tui/test_link_trail.py::test_back_restores_narrowed_query_rewritten_by_the_forward_hop (TypeError: _App.notify() got an unexpected keyword argument 'title').
 
 ## Phases
 
@@ -111,8 +129,14 @@ flowchart TD
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-16t.1][1] | epic context for phase | 1 |
 | read-by | [agent:sase-16t.2][2] | parent epic scope | 1 |
+| read-by | [agent:sase-16t.land][3] | Need the epic scope, children, and linked plan file | 3 |
+| read-by | [agent:sase-16y.land][4] | Check whether link_trail/ref_prefix failures are recorded | 1 |
+| read-by | [agent:sase-170.land][5] | Need sase-16t notes around the no_ref_prefix_dispatch discovered issue | 3 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-16t.1/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-16t.2/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-16t.land/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-16y.land/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-170.land/README.md
 
 <!-- sase:referenced-by:end -->

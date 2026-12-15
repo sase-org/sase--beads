@@ -3,8 +3,8 @@
 [Bead Pages](../README.md) / [sase-s2](README.md) / sase-s2.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0an](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0an.md) · **Assignee:** `sase-s2.3` · **Size:** small
-**Created:** 2026-08-22 12:48:40 UTC · **Closed:** 2026-08-22 15:08:43 UTC
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0an](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0an.md) · **Assignee:** `sase-s2.3` · **Size:** small
+**Created:** 2026-08-22 08:48:40 EDT · **Closed:** 2026-08-22 11:08:43 EDT
 **Plan:** [202608/plan\_approval\_launch\_reliability.md](https://github.com/sase-org/sase--plans/blob/main/202608/plan_approval_launch_reliability.md)
 
 ## Description
@@ -34,4 +34,4 @@ reliability-integration: exercise tale approval, sidecar link finalization, epic
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`62538c4`](https://github.com/sase-org/sase/commit/62538c4b0c5fbe8bafb786e0e51e52b3f086975e) | test(plan): prove combined approval-to-launch lifecycle (sase-s2.3) | [sase-s2.3](sase-s2.3.md) | 2026-08-22 15:10:43 UTC |
+| sase | [`62538c4`](https://github.com/sase-org/sase/commit/62538c4b0c5fbe8bafb786e0e51e52b3f086975e) | test(plan): prove combined approval-to-launch lifecycle (sase-s2.3) | [sase-s2.3](sase-s2.3.md) | 2026-08-22 11:10:43 EDT |

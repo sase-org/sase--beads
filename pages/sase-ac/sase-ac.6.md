@@ -2,10 +2,22 @@
 
 [Bead Pages](../README.md) / [sase-ac](README.md) / sase-ac.6
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ac.6.land`
-**Created:** 2026-07-28 13:13:40 UTC · **Closed:** 2026-07-28 15:20:20 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ac.6.land`
+**Created:** 2026-07-28 09:13:40 EDT · **Closed:** 2026-07-28 11:20:20 EDT
 **Plan:** [202607/xprompt\_identity\_landing.md](https://github.com/sase-org/sase--plans/blob/main/202607/xprompt_identity_landing.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202607/xprompt_identity_landing.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202607/xprompt_identity_landing.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -29,6 +41,6 @@ VERIFICATION: just install; just symvision clean (no sase-ac whitelist entries r
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`01549ff`](https://github.com/sase-org/sase/commit/01549ff628d0fc96995e7cc11b04a44d2e7a6b52) | test(xprompt): cover browser row merge and drop cache reach-ins (sase-ac.6) | [sase-ac.6](sase-ac.6.md) | 2026-07-28 15:22:06 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`01549ff`](https://github.com/sase-org/sase/commit/01549ff628d0fc96995e7cc11b04a44d2e7a6b52) | test(xprompt): cover browser row merge and drop cache reach-ins (sase-ac.6) | [sase-ac.6](sase-ac.6.md) | 2026-07-28 11:22:06 EDT |

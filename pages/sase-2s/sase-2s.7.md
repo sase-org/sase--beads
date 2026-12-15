@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-2s](README.md) / sase-2s.7
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com`
-**Created:** 2026-05-10 17:29:50 UTC · **Closed:** 2026-05-10 18:16:36 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com`
+**Created:** 2026-05-10 13:29:50 EDT · **Closed:** 2026-05-10 14:16:36 EDT
 **Plan:** [202605/diagram\_review.md](https://github.com/sase-org/sase--plans/blob/main/202605/diagram_review.md)
 
 ## Description
@@ -13,14 +13,14 @@ Inspect docs/images/sase_tui_tabs*.png (and prompt sidecar if present) for clari
 
 ## Notes
 
-COMMIT: 73dd743e
+[2026-05-10T17:29:50Z · bryanbugyi34@gmail.com] COMMIT: 73dd743e
 
 ## Dependencies
 
-- **Depends on:** [sase-2s.1](sase-2s.1.md) ✓
+- **Depends on:** [sase-2s.1](sase-2s.1.md) ✓ · ⧖ 2026-05-10
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`835635f`](https://github.com/sase-org/sase/commit/835635ffd60b78bcdf2af130a86d15894ed542eb) | chore: Critique sase\_tui\_tabs infographic (sase-2s.7) | [sase-2s.7](sase-2s.7.md) | 2026-05-10 18:16:55 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`835635f`](https://github.com/sase-org/sase/commit/835635ffd60b78bcdf2af130a86d15894ed542eb) | chore: Critique sase\_tui\_tabs infographic (sase-2s.7) | [sase-2s.7](sase-2s.7.md) | 2026-05-10 14:16:55 EDT |

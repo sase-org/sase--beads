@@ -7,6 +7,20 @@
 **Created:** 2026-09-30 06:21:08 EDT · **Closed:** 2026-09-30 07:49:59 EDT
 **Plan:** [202609/relaunch\_failed\_epics.md](https://github.com/sase-org/sase--plans/blob/main/202609/relaunch_failed_epics.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/relaunch_failed_epics.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/relaunch_failed_epics.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Epics sase-1d5, sase-1cx, sase-1cj.12, sase-1co, and sase-1ck are running again from a correct bead state. The host finalizer can commit sase-core changes for bead-assigned agents again. No verified-but-unlanded work from last night's failed runs is lost.
@@ -32,7 +46,7 @@ epic-symbols sase-1d6: no entries. No parent bead.
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [sase-1d6.1](sase-1d6.1.md) | Pass -B keep for revision-pinned sibling stitches | ✓ closed | small | 2026-09-30 | 1 | 1 |
-| [sase-1d6.2](sase-1d6.2.md) | Preserve each failed run's unlanded diff on its bead | ✓ closed | medium | 2026-09-30 | 1 | 0 |
+| [sase-1d6.2](sase-1d6.2.md) | Preserve each failed run's unlanded diff on its bead | ✓ closed | medium | 2026-09-30 | 0 | 0 |
 | [sase-1d6.3](sase-1d6.3.md) | Make the fix live, reopen the early-closed beads, and relaunch | ✓ closed | small | 2026-09-30 | 1 | 0 |
 
 ## Lineage
@@ -55,7 +69,6 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-1d6.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1d6.1.md) | [sase-1d6.1](sase-1d6.1.md) | 1 |
-| [bbugyi200.athena.sase-1d6.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1d6.2/README.md) | [sase-1d6.2](sase-1d6.2.md) | 0 |
 | [bbugyi200.athena.sase-1d6.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1d6.3/README.md) | [sase-1d6.3](sase-1d6.3.md) | 0 |
 | [bbugyi200.athena.sase-1d6.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1d6.land/README.md) | [sase-1d6](README.md) | 1 |
 
@@ -65,3 +78,17 @@ flowchart TD
 |---|---|---|---|---|
 | sase | [`63bde57`](https://github.com/sase-org/sase/commit/63bde575f07969a2a3e138516e52a91f0100a22c) | fix(finalizer): pass -B keep for revision-pinned sibling stitches | [sase-1d6.1](sase-1d6.1.md) | 2026-09-30 06:45:47 EDT |
 | sase--plans | [`sase--plans@1560f9a`](https://github.com/sase-org/sase--plans/commit/1560f9a7b73d30e7e29f24ecb50647d5566d80cd) | docs(plans): mark relaunch\_failed\_epics done for sase-1d6 | [sase-1d6](README.md) | 2026-09-30 07:57:05 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1co.land][1] | Check whether salvage epic covers sase-1ck unlanded landing (terminology/symvision fixes) | 1 |
+| read-by | [agent:sase-1d6.land][2] | Need the parent link | 5 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1co.land/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1d6.land/README.md
+
+<!-- sase:referenced-by:end -->

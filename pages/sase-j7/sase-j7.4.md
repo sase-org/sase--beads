@@ -25,10 +25,22 @@ fix-leaks - fix every poisoning leak in the inventory by mechanism, deterministi
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-j7.4](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-j7.4.md) | [sase-j7.4](sase-j7.4.md) | 1 |
+| [bbugyi200.athena.sase-j7.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-j7.4.md) | [sase-j7.4](sase-j7.4.md) | 1 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`6385a8e`](https://github.com/sase-org/sase/commit/6385a8ebb16d6315b2fd74fd4ef47b630f516ace) | test: gate cost lane on global-state leak detector | [sase-j7.4](sase-j7.4.md) | 2026-08-10 20:14:05 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.3a.grk][1] | Need phase children of prior top-ten epic, live CI-green epic, and flake-class epic to exclude overlapping task beads | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.3a.grk/README.md
+
+<!-- sase:referenced-by:end -->

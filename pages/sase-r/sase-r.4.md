@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-r](README.md) / sase-r.4
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com`
-**Created:** 2026-04-25 21:21:11 UTC · **Closed:** 2026-04-25 22:07:30 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com`
+**Created:** 2026-04-25 17:21:11 EDT · **Closed:** 2026-04-25 18:07:30 EDT
 **Plan:** [202604/epic\_work\_automation.md](https://github.com/sase-org/sase--plans/blob/main/202604/epic_work_automation.md)
 
 ## Description
@@ -13,12 +13,12 @@ Extend the sase bead work handler from Phase 1: after flipping the flag, build t
 
 ## Dependencies
 
-- **Depends on:** [sase-r.1](sase-r.1.md) ✓
-- **Depends on:** [sase-r.2](sase-r.2.md) ✓
-- **Depends on:** [sase-r.3](sase-r.3.md) ✓
+- **Depends on:** [sase-r.1](sase-r.1.md) ✓ · ⧖ 2026-04-25
+- **Depends on:** [sase-r.2](sase-r.2.md) ✓ · ⧖ 2026-04-25
+- **Depends on:** [sase-r.3](sase-r.3.md) ✓ · ⧖ 2026-04-25
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`7258025`](https://github.com/sase-org/sase/commit/7258025c43cef2607e8e817bc6b80513eb093816) | feat: wire \`sase bead work\` to pre-claim phases + launch agents (sase-r.4) | [sase-r.4](sase-r.4.md) | 2026-04-25 22:08:18 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`7258025`](https://github.com/sase-org/sase/commit/7258025c43cef2607e8e817bc6b80513eb093816) | feat: wire \`sase bead work\` to pre-claim phases + launch agents (sase-r.4) | [sase-r.4](sase-r.4.md) | 2026-04-25 18:08:18 EDT |

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-133.5](sase-133.5.md) / sase-133.5.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-133.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-133.land.md) · **Assignee:** `sase-133.5.2` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-133.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-133.land.md) · **Assignee:** `sase-133.5.2` · **Size:** large
 **Created:** 2026-09-19 08:06:11 EDT · **Closed:** 2026-09-20 09:39:10 EDT
 **Plan:** [202609/remote\_parity\_landing\_repairs.md](https://github.com/sase-org/sase--plans/blob/main/202609/remote_parity_landing_repairs.md)
 
@@ -24,13 +24,13 @@ owner-facts: derive topology, rich statuses, tribe inheritance, shell facts, and
 ## Dependencies
 
 - **Depends on:** [sase-133.5.1](sase-133.5.1.md) ✓ · ⧖ 2026-09-19
-- **Blocks:** [sase-133.5.4](sase-133.5.4.md) ◐ · ⧖ 2026-09-19
+- **Blocks:** [sase-133.5.4](sase-133.5.4.md) ✓ · ⧖ 2026-09-19
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-133.5.2](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-133.5.2.md) | [sase-133.5.2](sase-133.5.2.md) | 2 |
+| [bbugyi200.athena.sase-133.5.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-133.5.2.md) | [sase-133.5.2](sase-133.5.2.md) | 2 |
 
 ## Commits
 

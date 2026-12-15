@@ -2,9 +2,17 @@
 
 [Bead Pages](../README.md) / sase-c7
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** · untyped · **↺ Reopened:** ↺1
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-c7` · **Size:** medium
-**Created:** 2026-07-31 14:03:08 UTC · **Closed:** 2026-07-31 14:38:24 UTC
+**Created:** 2026-07-31 10:03:08 EDT · **Closed:** 2026-07-31 10:38:24 EDT
+
+## Previously Closed
+
+> ↺ Closed 2026-07-31T14:20:04Z · canceled
+>
+> Duplicate
+>
+> Reopened 2026-07-31T14:36:24Z by a status update
 
 ## Description
 
@@ -31,6 +39,6 @@ flowchart TD
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`c82eff9`](https://github.com/sase-org/sase/commit/c82eff9a0234d037c8057c96e41fa9af1b530f28) | perf: snapshot agent registry during association builds | [sase-c7](README.md) | 2026-07-31 14:40:11 |
+| sase | [`c82eff9`](https://github.com/sase-org/sase/commit/c82eff9a0234d037c8057c96e41fa9af1b530f28) | perf: snapshot agent registry during association builds | [sase-c7](README.md) | 2026-07-31 10:40:11 EDT |

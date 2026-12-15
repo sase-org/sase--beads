@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-m4](README.md) / sase-m4.6
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.01o](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.01o.md) · **Assignee:** `sase-m4.6` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.01o](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.01o.md) · **Assignee:** `sase-m4.6` · **Size:** medium
 **Created:** 2026-08-14 14:20:43 EDT · **Closed:** 2026-08-14 16:34:15 EDT
 **Plan:** [202608/stabilize\_github\_actions.md](https://github.com/sase-org/sase--plans/blob/main/202608/stabilize_github_actions.md)
 
@@ -31,7 +31,6 @@ integration-and-ci: run monitored exhaustive checks and recursively observe and 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-m4.6](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-m4.6.md) | [sase-m4.6](sase-m4.6.md) | 0 |
 | [bbugyi200.athena.sase-m4.6--2--code](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-m4.6--2--code/README.md) | [sase-m4.6](sase-m4.6.md) | 1 |
 
 ## Commits
@@ -39,3 +38,15 @@ integration-and-ci: run monitored exhaustive checks and recursively observe and 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`357c45c`](https://github.com/sase-org/sase/commit/357c45c7235f4d8f23539787dc16f4df41955470) | test(docs): skip pypdf-dependent docs-PDF test when pypdf is absent | [sase-m4.6](sase-m4.6.md) | 2026-08-14 16:34:52 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:13s][1] | Classify bead type of an agent lane that started a wait monitor (zero-weight monitor research) | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.13s/README.md
+
+<!-- sase:referenced-by:end -->

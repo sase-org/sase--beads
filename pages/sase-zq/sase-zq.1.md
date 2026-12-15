@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-zq](README.md) / sase-zq.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0jp](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0jp.md) · **Assignee:** `sase-zq.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0jp](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0jp.md) · **Assignee:** `sase-zq.1` · **Size:** medium
 **Created:** 2026-09-11 15:33:36 EDT · **Closed:** 2026-09-11 16:45:23 EDT
 **Plan:** [202609/explicit\_bead\_action.md](https://github.com/sase-org/sase--plans/blob/main/202609/explicit_bead_action.md)
 
@@ -37,12 +37,6 @@ Verified: sase-core fmt-check + clippy; cargo test --workspace (with LD_LIBRARY_
 ## Dependencies
 
 - **Blocks:** [sase-zq.2](sase-zq.2.md) ✓ · ⧖ 2026-09-11
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-zq.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-zq.1/README.md) | [sase-zq.1](sase-zq.1.md) | 0 |
 
 ## Commits
 

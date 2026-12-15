@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-xe.16.11.7](sase-xe.16.11.7.md) / sase-xe.16.11.7.8
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.athena.0hv` · **Assignee:** `sase-xe.16.11.7.8` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0hv](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0hv.md) · **Assignee:** `sase-xe.16.11.7.8` · **Size:** medium
 **Created:** 2026-09-09 15:49:33 EDT · **Closed:** 2026-09-10 07:09:04 EDT
 **Plan:** [202609/unified\_agents\_across\_machines.md](https://github.com/sase-org/sase--plans/blob/main/202609/unified_agents_across_machines.md)
 
@@ -33,3 +33,15 @@ unified-actions: give local and remote rows the same verbs with bound keys, owne
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`66773a2`](https://github.com/sase-org/sase/commit/66773a2b3cb0890735841a3416dd393f3124e6e4) | feat(ace): unify remote agent row actions | [sase-xe.16.11.7.8](sase-xe.16.11.7.8.md) | 2026-09-10 07:10:45 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1aq.10.7.2][1] | Need viewer chain descendants for landing audit | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1aq.10.7.2/README.md
+
+<!-- sase:referenced-by:end -->

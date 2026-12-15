@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / sase-zf
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0iy](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0iy.md) · **Assignee:** `sase-zf.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0iy](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0iy.md) · **Assignee:** `sase-zf.land`
 **Created:** 2026-09-10 18:01:45 EDT · **Closed:** 2026-09-10 22:54:11 EDT
 **Plan:** [202609/agents\_query\_unification.md](https://github.com/sase-org/sase--plans/blob/main/202609/agents_query_unification.md)
 
@@ -14,6 +14,8 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202609/agents_query_unification.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202609/agents_query_unification.md
 
@@ -81,3 +83,15 @@ flowchart TD
 | sase | [`6278e02`](https://github.com/sase-org/sase/commit/6278e02c446a430671c96273b034fd0ada67c157) | feat(agents-tab): add auto-hiding FilterBar chrome (sase-zf.4) | [sase-zf.4](sase-zf.4.md) | 2026-09-10 22:04:56 EDT |
 | sase | [`a53f4d0`](https://github.com/sase-org/sase/commit/a53f4d04e5fa8e45452a3e293d1edeee6188fc23) | docs(ace): document unified agents query syntax | [sase-zf.5](sase-zf.5.md) | 2026-09-10 22:28:25 EDT |
 | sase--plans | [`sase--plans@89c8f4e`](https://github.com/sase-org/sase--plans/commit/89c8f4ede58e4053a31e0a15cacb8f24c774ab17) | docs(plans): mark agents\_query\_unification done after landing epic sase-zf | [sase-zf](README.md) | 2026-09-10 22:58:53 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.m.cld][1] | Understand original rationale for Artifacts Agent pane and the query-language unification epic, to critique folding the pane into the Agents tab | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.m.cld/README.md
+
+<!-- sase:referenced-by:end -->

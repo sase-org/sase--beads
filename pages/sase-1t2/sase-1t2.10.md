@@ -42,8 +42,10 @@ gate_routing: a gate executing its selected option yields latched; settle_gate_t
 | --- | --- | --- | ---: |
 | read-by | [agent:ef][1] | Check cross-epic coordination notes between hijack epic sase-1t2 and TUI perf epic sase-1t3 | 1 |
 | read-by | [agent:sase-1t2.10][2] | Confirm the assigned phase closed after the verified implementation | 3 |
+| read-by | [agent:sase-1t2.land][3] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.ef/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1t2.10/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1t2.land/README.md
 
 <!-- sase:referenced-by:end -->

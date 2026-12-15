@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-96.8](sase-96.8.md) / sase-96.8.2
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-96.8.2` · **Size:** medium
-**Created:** 2026-07-25 18:15:29 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-96.8.2` · **Size:** medium
+**Created:** 2026-07-25 14:15:29 EDT
 **Plan:** [202607/managed\_tmp\_reaping.md](https://github.com/sase-org/sase--plans/blob/main/202607/managed_tmp_reaping.md)
 
 ## Description
@@ -13,7 +13,7 @@
 
 ## Notes
 
-Routed the agent-launch prompt file and the ACE profile output through managed subdirectories:
+[2026-07-25T19:15:16Z · bryanbugyi34@gmail.com] Routed the agent-launch prompt file and the ACE profile output through managed subdirectories:
 
 - src/sase/agent/launch_spawn.py now passes sase_tmpdir=get_sase_managed_tmpdir("launch-prompts"); the sase-core Rust side needed no edit (write_prompt_temp_file already honors an explicit dir and only falls back to the system temp dir when the argument is empty/None).
 - src/sase/main/ace_handler.py writes ace_profile_<ts>.txt under get_sase_managed_tmpdir("ace-profiles"); the explicit --profile <path> override is unchanged.
@@ -24,7 +24,7 @@ Verification: exercised prepare_agent_launch against a scratch SASE_TMPDIR - pro
 
 ## Dependencies
 
-- **Blocks:** [sase-96.8.7](sase-96.8.7.md) ✓
+- **Blocks:** [sase-96.8.7](sase-96.8.7.md) ✓ · ⧖ 2026-07-25
 
 ## Agents
 
@@ -34,6 +34,6 @@ Verification: exercised prepare_agent_launch against a scratch SASE_TMPDIR - pro
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`63b9d88`](https://github.com/sase-org/sase/commit/63b9d8814590ea857e4675b5b55099a0d475f3c4) | fix: give the agent-launch prompt file a reapable home (sase-96.8.2) | [sase-96.8.2](sase-96.8.2.md) | 2026-07-25 19:16:39 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`63b9d88`](https://github.com/sase-org/sase/commit/63b9d8814590ea857e4675b5b55099a0d475f3c4) | fix: give the agent-launch prompt file a reapable home (sase-96.8.2) | [sase-96.8.2](sase-96.8.2.md) | 2026-07-25 15:16:39 EDT |

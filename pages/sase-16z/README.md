@@ -3,9 +3,23 @@
 [Bead Pages](../README.md) / sase-16z
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0q3](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0q3.md) · **Assignee:** `sase-16z.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0q3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0q3.md) · **Assignee:** `sase-16z.land`
 **Created:** 2026-09-23 11:06:09 EDT · **Closed:** 2026-09-23 18:00:35 EDT
 **Plan:** [202609/usage\_window\_collection\_service\_tree.md](https://github.com/sase-org/sase--plans/blob/main/202609/usage_window_collection_service_tree.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/usage_window_collection_service_tree.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/usage_window_collection_service_tree.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -93,7 +107,6 @@ flowchart TD
 | [bbugyi200.athena.sase-16z.9.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-16z.9.2/README.md) | [sase-16z.9.2](sase-16z.9.2.md) | 1 |
 | [bbugyi200.athena.sase-16z.9.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-16z.9.3/README.md) | [sase-16z.9.3](sase-16z.9.3.md) | 1 |
 | [bbugyi200.athena.sase-16z.9.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-16z.9.land/README.md) | [sase-16z.9](sase-16z.9.md) | 1 |
-| [bbugyi200.athena.sase-16z.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-16z.land.md) | [sase-16z](README.md) | 0 |
 
 ## Commits
 
@@ -119,11 +132,13 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-16z.2][1] | Need parent epic scope for phase 16z.2 | 1 |
-| read-by | [agent:sase-170.land][2] | Check whether the active llm-provider epic owns the _probe_meta symvision failure blocking just check | 1 |
-| read-by | [agent:sase-171.land][3] | Need the epic scope | 1 |
+| read-by | [agent:sase-16z.9.land][2] | Need the parent plan, its previous landing note, descendants and linked plan to decide whether it can close | 1 |
+| read-by | [agent:sase-170.land][3] | Check whether the active llm-provider epic owns the _probe_meta symvision failure blocking just check | 1 |
+| read-by | [agent:sase-171.land][4] | Need the epic scope | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-16z.2/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-170.land/README.md
-[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-171.land/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-16z.9.land/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-170.land/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-171.land/README.md
 
 <!-- sase:referenced-by:end -->

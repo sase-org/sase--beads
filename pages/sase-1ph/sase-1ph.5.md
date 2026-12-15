@@ -15,12 +15,6 @@ rename-verifier: reproduce, then port onto current master, the lost bob-cli-dd.l
 
 [2026-10-29T00:34:20Z · sase-1ph.5] Ported the lost bob-cli-dd.land--code rename-verifier fix onto current bob-cli master (387a4fc2). verify_renamed re-derives the after-image with plan_file (tails, defaults, and task fields) and compare tails/bytes; verify_split re-derives with apply_changes. Both feed the independent after-image to shared verify_raw_tail_splice instead of without_name_tail, so suffix spaces/tabs on open and completed JOB rows are accepted while separator, component, suffix, terminator, and selected-line mapping rewrites still fail. Split had the same defect. Verified: cargo test --lib pomodoro_themes (45 passed), cargo test --test cli -- themes_ (49 passed including themes_rename_preserves_trailing_whitespace_and_mixed_endings_offline and the matching split CLI test), sase tool run check e715c6c9087292afa2adf720ef1953ac succeeded in bob-cli. epic-symbols: none.
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1ph.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ph.5/README.md) | [sase-1ph.5](sase-1ph.5.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

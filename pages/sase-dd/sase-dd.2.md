@@ -4,7 +4,7 @@
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.r7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.r7/README.md) · **Assignee:** `sase-dd.2` · **Size:** medium
-**Created:** 2026-08-01 13:53:22 UTC · **Closed:** 2026-08-01 15:35:40 UTC
+**Created:** 2026-08-01 09:53:22 EDT · **Closed:** 2026-08-01 11:35:40 EDT
 **Plan:** [202608/artifacts\_beads\_and\_files\_subtabs.md](https://github.com/sase-org/sase--plans/blob/main/202608/artifacts_beads_and_files_subtabs.md)
 
 ## Description
@@ -25,9 +25,9 @@ beads_view: load beads off-thread behind an mtime-keyed snapshot, render a Tasks
 
 ## Dependencies
 
-- **Depends on:** [sase-dd.1](sase-dd.1.md) ✓
-- **Blocks:** [sase-dd.3](sase-dd.3.md) ✓
-- **Blocks:** [sase-dd.4](sase-dd.4.md) ✓
+- **Depends on:** [sase-dd.1](sase-dd.1.md) ✓ · ⧖ 2026-08-01
+- **Blocks:** [sase-dd.3](sase-dd.3.md) ✓ · ⧖ 2026-08-01
+- **Blocks:** [sase-dd.4](sase-dd.4.md) ✓ · ⧖ 2026-08-01
 
 ## Agents
 
@@ -37,6 +37,6 @@ beads_view: load beads off-thread behind an mtime-keyed snapshot, render a Tasks
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`2e1264e`](https://github.com/sase-org/sase/commit/2e1264eed3c42450b5dab0b3e303353291a839a3) | feat: add read-only Artifacts Beads pane | [sase-dd.2](sase-dd.2.md) | 2026-08-01 15:37:29 |
+| sase | [`2e1264e`](https://github.com/sase-org/sase/commit/2e1264eed3c42450b5dab0b3e303353291a839a3) | feat: add read-only Artifacts Beads pane | [sase-dd.2](sase-dd.2.md) | 2026-08-01 11:37:29 EDT |

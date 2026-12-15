@@ -3,9 +3,21 @@
 [Bead Pages](../README.md) / sase-l2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.zt](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.zt.md) · **Assignee:** `sase-l2.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.zt](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.zt.md) · **Assignee:** `sase-l2.land`
 **Created:** 2026-08-13 14:11:56 EDT · **Closed:** 2026-08-13 15:35:46 EDT
 **Plan:** [202608/research\_artifacts\_rename.md](https://github.com/sase-org/sase--plans/blob/main/202608/research_artifacts_rename.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/research_artifacts_rename.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/research_artifacts_rename.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -29,13 +41,15 @@ Also repaired the plans sidecar, which was in detached HEAD and blocking all bea
 
 [2026-08-13T19:36:48Z · sase-l2.land--1] POST-CLOSE SYMVISION: ran `just symvision` after the close. Output is identical to the pre-close run - the only failures are the seven stale --epic-symbol 'sase-kz.5(...)' entries owned by still-active epic sase-kz (already recorded there as a DISCOVERED ISSUE). `rg -n 'sase-l2' Justfile` returns nothing, confirming this epic contributed no epic-symbol whitelist entries, so none expired at close and there is no unused sase-l2 code for symvision to report.
 
+[2026-08-13T19:45:13Z · sase-l2.land--1] LANDING ADDENDUM (post-close): The commit finalizer flagged src/sase/ace/tui/widgets/prompt_panel/_agent_display_header_summary.py as uncommitted. NOT committed, deliberately: it is agent sase-l6.1's in-flight work (RUNNING, PID 2140006, cwd = this same sase_14 workspace), present in the tree before this session's first command. sase-l2's landing produced zero sase-repo changes. Filed the workspace-collision defect as task sase-lb (ready, large). Re-verified published state: beads sidecar origin/main has sase-l2 closed/done at 2026-08-13T19:35:46Z; plans sidecar origin/main HEAD 1fa9ad77 has 202608/research_artifacts_rename.md at 'status: done' (line 38).
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [sase-l2.1](sase-l2.1.md) | Rename the plugin's package and repository-facing identity | ✓ closed | medium | 2026-08-13 | 1 | 0 |
+| [sase-l2.1](sase-l2.1.md) | Rename the plugin's package and repository-facing identity | ✓ closed | medium | 2026-08-13 | 0 | 0 |
 | [sase-l2.2](sase-l2.2.md) | Rewire SASE to the renamed linked repository and plugin | ✓ closed | small | 2026-08-13 | 1 | 1 |
-| [sase-l2.3](sase-l2.3.md) | Verify the catalog cutover and restore the plugin | ✓ closed | small | 2026-08-13 | 1 | 0 |
+| [sase-l2.3](sase-l2.3.md) | Verify the catalog cutover and restore the plugin | ✓ closed | small | 2026-08-13 | 0 | 0 |
 
 ## Lineage
 
@@ -57,9 +71,7 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-l2.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-l2.1/README.md) | [sase-l2.1](sase-l2.1.md) | 0 |
 | [bbugyi200.athena.sase-l2.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-l2.2/README.md) | [sase-l2.2](sase-l2.2.md) | 1 |
-| [bbugyi200.athena.sase-l2.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-l2.3/README.md) | [sase-l2.3](sase-l2.3.md) | 0 |
 | [bbugyi200.athena.sase-l2.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-l2.land.md) | [sase-l2](README.md) | 1 |
 
 ## Commits

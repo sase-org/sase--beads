@@ -25,6 +25,8 @@
 | related | file:explicit:10d848c95ce1680403f13082 | attached via sase artifact create --bead |
 | related | file:explicit:7dd401778fab313e5a9fc3a1 | attached via sase artifact create --bead |
 
+_Plus 9 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/sase-org/sase--plans/blob/main/202611/task_backlog_epic_5.md
 
 <!-- sase:links:end -->
@@ -106,3 +108,31 @@ flowchart TD
 | sase-core | [`sase-core@89a5bd8`](https://github.com/sase-org/sase-core/commit/89a5bd8b810ab20fee5c223bb4b1e40cb2c3ab68) | fix(sudo-runner): restrict fixture lock to process spawn | [sase-1qt](README.md) | 2026-11-02 09:36:57 EST |
 | sase | [`84e22d9`](https://github.com/sase-org/sase/commit/84e22d98be6b6ab289730573cb2525b11b7d7ea0) | fix(agents-sync): require Rust cleanup policy and defer startup imports | [sase-1qt](README.md) | 2026-11-02 09:38:04 EST |
 | sase--plans | [`sase--plans@13b0038`](https://github.com/sase-org/sase--plans/commit/13b0038185c283ec71d64115bf8e80015db70c7e) | docs(plans): close epic 5 landing plans | [sase-1qt](README.md) | 2026-11-02 09:38:47 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.30.cdx][1] | Find the cleanup epic chain and initial process breadcrumb | 1 |
+| read-by | [agent:research.30.cld][2] | research: analyze task-bead cleanup epic chain | 2 |
+| read-by | [agent:research.30.final][3] | Verify epic chain timeline, notes, and decisions for lead consolidation of retrospective | 1 |
+| read-by | [agent:research.30.gem][4] | Investigate task bead cleanup epics | 1 |
+| read-by | [agent:research.30.grk][5] | Starting breadcrumb for the 5-batch task-bead cleanup epic chain | 1 |
+| read-by | [agent:research.30.mus][6] | researching 5-batch task bead cleanup epic chain | 3 |
+| read-by | [agent:sase-1pj.7.1.5.2][7] | Need the first-hand failed-gate identity trace to reproduce the gate-origin defect | 1 |
+| read-by | [agent:sase-1qt.land--4][8] | Confirm epic parent relationship | 4 |
+| read-by | [agent:sase-1r8.land][9] | Locate the drain-accounting test-order disposition for sase-1r8.5 follow-up triage | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.30.cdx/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.30.cld/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.30.final/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.30.gem/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.30.grk/README.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.30.mus/README.md
+[7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1pj.7.1.5.2/README.md
+[8]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1qt.land.md
+[9]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1r8.land/README.md
+
+<!-- sase:referenced-by:end -->

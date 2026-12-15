@@ -39,12 +39,6 @@ Scheduler and service-host stops preserve every accepted chop launch, resume its
 
 [2026-11-19T10:22:57Z · 1e8--1] CLOSEOUT: All 5 phases (sase-1tc.3.1.1-.5) and child epic sase-1tc.3.1.6 are closed. Closeout blockers from notes #3-#5 resolved: (1) Epic-symbol whitelist: 789e5d0fc5 retired 13 of the 15 rows; 150fce3735 (on origin/master) retired the last two. ChopBatchReplayResult now has a direct named consumer in _chop_batch_recovery_resume_ordinary.py, and ChopBatchReplayError became module-private _ChopBatchReplayError (raised only in chop_batch_replay.py; callers catch the public ChopBatchError family). sase bead epic-symbols sase-1tc.3.1 now reports no entries. (2) Note #4 mypy mismatch in _chop_batch_recovery_observations.py was fixed in 5467217dd0, and the oversized tests/axe/test_axe_chop_batch_recovery.py was split in 6200573ecc. (3) Note #5 generation-cancellation failure: 5467217dd0 moved the sase-core pin, and at that pin Rust chop_batch_generation_matches returns False for the older-generation/no-recorded-generation case. test_older_generation_does_not_cancel_a_batch_without_recorded_generation passes. Verification: 50 targeted chop-batch tests passed, including the subprocess recovery acceptance scenarios, and full sase tool run check f901dd4e9b90438ba51eab179fd85144 passed (all lint stages incl. mypy and symvision, plus scoped tests). Open task sase-1tm's latest note (core pin lacks the generation check) is obsolete for the same reason as (3). Phase sase-1tc.3 and epic sase-1tc are left to their own agents.
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1tc.3.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1tc.3.1.land.md) | [sase-1tc.3.1](sase-1tc.3.1.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

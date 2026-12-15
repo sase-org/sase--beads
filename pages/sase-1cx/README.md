@@ -14,10 +14,12 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202609/tool_run_escalation.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:sase-1dn][2] | Closed epic whose phase sase-1cx.3 (018061f6f2) introduced the three symbols; its landing note #4 misread them as clean because symvision was masked |
 
-_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+_Plus 6 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202609/tool_run_escalation.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1dn/README.md
 
 <!-- sase:links:end -->
 
@@ -151,12 +153,18 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1cx.1--1][1] | parent epic for phase implementation | 1 |
-| read-by | [agent:sase-1cx.7][2] | epic context for phase 7 | 1 |
-| read-by | [agent:sase-1cx.land][3] | Need the parent link | 2 |
+| read-by | [agent:3m][1] | Confirm reactive routing epic status for the stats report | 1 |
+| read-by | [agent:sase-1cj.12.land][2] | Check existing notes for the kind-coverage failure | 2 |
+| read-by | [agent:sase-1cx.1--1][3] | parent epic for phase implementation | 1 |
+| read-by | [agent:sase-1cx.7][4] | epic context for phase 7 | 1 |
+| read-by | [agent:sase-1cx.land][5] | Need the parent link | 2 |
+| read-by | [agent:sase-1d5.land][6] | Check whether this epic owns unmasked symvision unused-public symbols found while landing sase-1d5 | 2 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1cx.1.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1cx.7/README.md
-[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1cx.land/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.3m/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1cj.12.land/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1cx.1.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1cx.7/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1cx.land/README.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1d5.land/README.md
 
 <!-- sase:referenced-by:end -->

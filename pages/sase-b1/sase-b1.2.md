@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-b1](README.md) / sase-b1.2
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b1.2` · **Size:** medium
-**Created:** 2026-07-30 01:09:48 UTC · **Closed:** 2026-07-30 01:56:13 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b1.2` · **Size:** medium
+**Created:** 2026-07-29 21:09:48 EDT · **Closed:** 2026-07-29 21:56:13 EDT
 **Plan:** [202607/xprompt\_swarm\_stats.md](https://github.com/sase-org/sase--plans/blob/main/202607/xprompt_swarm_stats.md)
 
 ## Description
@@ -17,8 +17,8 @@ launch-env-plumbing: thread the per-segment swarm chain through the CLI and ACE 
 
 ## Dependencies
 
-- **Depends on:** [sase-b1.1](sase-b1.1.md) ✓
-- **Blocks:** [sase-b1.4](sase-b1.4.md) ✓
+- **Depends on:** [sase-b1.1](sase-b1.1.md) ✓ · ⧖ 2026-07-29
+- **Blocks:** [sase-b1.4](sase-b1.4.md) ✓ · ⧖ 2026-07-29
 
 ## Agents
 
@@ -28,6 +28,6 @@ launch-env-plumbing: thread the per-segment swarm chain through the CLI and ACE 
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`0683114`](https://github.com/sase-org/sase/commit/068311411b65de0931d755cdfc88e66114a918b3) | feat(agent): carry swarm provenance through launches | [sase-b1.2](sase-b1.2.md) | 2026-07-30 01:57:40 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`0683114`](https://github.com/sase-org/sase/commit/068311411b65de0931d755cdfc88e66114a918b3) | feat(agent): carry swarm provenance through launches | [sase-b1.2](sase-b1.2.md) | 2026-07-29 21:57:40 EDT |

@@ -3,9 +3,21 @@
 [Bead Pages](../README.md) / [sase-p3.15](sase-p3.15.md) / sase-p3.15.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-p3.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-p3.land.md) · **Assignee:** `sase-p3.15.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-p3.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-p3.land.md) · **Assignee:** `sase-p3.15.2` · **Size:** medium
 **Created:** 2026-08-18 04:37:38 EDT · **Closed:** 2026-08-18 06:00:13 EDT
 **Plan:** [202608/required\_plugin\_install\_repair.md](https://github.com/sase-org/sase--plans/blob/main/202608/required_plugin_install_repair.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:sase-ql][1] | the closed phase that added the autouse SASE_DISABLE_PLUGIN_CONFIG isolation in tests/_conftest_runtime.py and the opt-in real_plugin_config fixture. That is the precedent to follow for shape, but it deliberately covers plugin default_co... |
+
+[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-ql/README.md
+
+<!-- sase:links:end -->
 
 ## Description
 

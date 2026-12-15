@@ -3,8 +3,26 @@
 [Bead Pages](../README.md) / sase-pm
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ⚙ ci · **+1 reports:** +7
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.toobig-31.split\_file.tests.ace.tui.visual.\_ace\_prompt\_png\_snapshot\_helpers.0--1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.toobig-31.split_file.tests.ace.tui.visual._ace_prompt_png_snapshot_helpers.0.md) · **Assignee:** `sase-pm` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.toobig-31.split\_file.tests.ace.tui.visual.\_ace\_prompt\_png\_snapshot\_helpers.0--1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.toobig-31.split_file.tests.ace.tui.visual._ace_prompt_png_snapshot_helpers.0.md) · **Assignee:** `sase-pm` · **Size:** small
 **Created:** 2026-08-18 07:32:35 EDT · **Closed:** 2026-08-18 08:26:57 EDT
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:sase-kt][1] | same defect class (unused public tribe_config_key failed just lint (symvision)); precedent only, not a duplicate. |
+| related | [bead:sase-ld][2] | same defect class (an unused public symbol failing the symvision gate on master, fixed by privatizing it); useful precedent for the fix shape, different symbols and different module. |
+| related | [bead:sase-mk][3] | also a pre-existing symvision failure on master, but the opposite rule (private symbols imported by non-test files in the ACE provider-routing modules). Fixes could touch the same gate but not the same symbols; sase-mk is still in progress. |
+| related | [bead:sase-pn][4] | the other live failure from the same unrelated Tier 2 memory-rendering work (commits 538dec9fc / 445afde7c). sase-pm is the symvision gate on src/sase/amd/_agents_doc.py; this bead is the pytest gate on the rendered output. A fix that re... |
+
+[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-kt/README.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-ld/README.md
+[3]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-mk/README.md
+[4]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-pn/README.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -42,6 +60,12 @@ Symvision is a static analyzer over src/sase with no timing, ordering, or concur
 [2026-08-18T11:33:30Z · toobig-31.split_file.tests.ace.tui.visual._ace_prompt_png_snapshot_helpers.0--1] RELATED: sase-mk — also a pre-existing symvision failure on master, but the opposite rule (private symbols imported by non-test files in the ACE provider-routing modules). Fixes could touch the same gate but not the same symbols; sase-mk is still in progress.
 
 [2026-08-18T12:26:57Z · sase-pm] Privatized both flagged symbols in src/sase/amd/_agents_doc.py: long_memory_entry_path -> _long_memory_entry_path, normalize_long_memory_description_lines -> _normalize_long_memory_description_lines. Updated in-file call sites, removed both from __all__, and repointed the test-only import in tests/main/test_init_memory_agents_templates.py. Verified with a full 'just check' run: fmt, keep-sorted, ruff, mypy, feature flags, pyscripts, test waits, changelog, patch/stitch terminology, symvision, toobig, SASE validation, committed plans, and scoped tests (79/2947 selected) all passed.
+
+[2026-08-25T22:03:46Z · bryanbugyi34@gmail.com] MIGRATED: linked as related/sase-ld
+
+[2026-08-25T22:03:47Z · bryanbugyi34@gmail.com] MIGRATED: linked as related/sase-kt
+
+[2026-08-25T22:03:49Z · bryanbugyi34@gmail.com] MIGRATED: linked as related/sase-mk
 
 ## +1 Evidence
 

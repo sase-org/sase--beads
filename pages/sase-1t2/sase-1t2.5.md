@@ -40,7 +40,9 @@ tui_ingress: replace agent_can_offer_hijack with an asynchronously cached backen
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1t2.5][1] | Need remaining description, notes, and design details | 3 |
+| read-by | [agent:sase-1t2.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1t2.5/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1t2.land/README.md
 
 <!-- sase:referenced-by:end -->

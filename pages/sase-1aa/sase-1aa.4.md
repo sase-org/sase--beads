@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1aa](README.md) / sase-1aa.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.1t](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.1t.md) · **Assignee:** `sase-1aa.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.1t` · **Assignee:** `sase-1aa.4` · **Size:** medium
 **Created:** 2026-09-25 22:26:21 EDT · **Closed:** 2026-09-26 07:32:53 EDT
 **Plan:** [202609/model\_catalog\_maintenance.md](https://github.com/sase-org/sase--plans/blob/main/202609/model_catalog_maintenance.md)
 
@@ -37,8 +37,14 @@ generated_model_docs: render mirrored model tables from YAML, replace freshness 
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-19p.4.land][1] | Need follow-up bead status | 1 |
+| read-by | [agent:sase-19f.6.3--1][1] | triage symvision owner status | 2 |
+| read-by | [agent:sase-19p.4.land][2] | Need follow-up bead status | 1 |
+| read-by | [agent:sase-1aa.4][3] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-1aa.5.land][4] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-19p.4.land/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-19f.6.3.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-19p.4.land/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1aa.4/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1aa.5.land/README.md
 
 <!-- sase:referenced-by:end -->

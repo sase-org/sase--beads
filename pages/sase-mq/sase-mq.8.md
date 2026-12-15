@@ -3,9 +3,21 @@
 [Bead Pages](../README.md) / [sase-mq](README.md) / sase-mq.8
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-mq.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-mq.land.md) · **Assignee:** `sase-mq.8.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-mq.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-mq.land.md) · **Assignee:** `sase-mq.8.land`
 **Created:** 2026-08-16 04:51:30 EDT · **Closed:** 2026-08-16 06:20:10 EDT
 **Plan:** [202608/primary\_bead\_sync\_convergence.md](https://github.com/sase-org/sase--plans/blob/main/202608/primary_bead_sync_convergence.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/primary_bead_sync_convergence.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/primary_bead_sync_convergence.md
+
+<!-- sase:links:end -->
 
 ## Description
 

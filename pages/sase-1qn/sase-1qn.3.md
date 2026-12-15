@@ -35,8 +35,10 @@ core-federation-socket-flake: in sase-core, reproduce federation_worker::imp::te
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1qn.3--1][1] | Confirm close of phase bead | 3 |
+| read-by | [agent:research.30.cld][1] | research: phase close timing in backlog epic chain | 1 |
+| read-by | [agent:sase-1qn.3--1][2] | Confirm close of phase bead | 3 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1qn.3.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.30.cld/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1qn.3.md
 
 <!-- sase:referenced-by:end -->

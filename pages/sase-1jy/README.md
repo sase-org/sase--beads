@@ -14,10 +14,12 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202610/wait_checks_scoped_view.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:sase-1nw][2] | Parked runners' 60 s wait fallback is where the per-minute read-model rebuild churn shows up; sase-1jy scoped that fallback |
 
-_Plus 5 automatic references — see [Referenced By](#referenced-by)._
+_Plus 7 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202610/wait_checks_scoped_view.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1nw/README.md
 
 <!-- sase:links:end -->
 
@@ -134,16 +136,20 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1jy.1][1] | Need the epic decisions governing this phase | 1 |
-| read-by | [agent:sase-1jy.2][2] | need epic DECISIONS and scope for phase sase-1jy.2 | 1 |
-| read-by | [agent:sase-1jy.4][3] | Need parent epic DECISIONS and sibling phase status | 1 |
-| read-by | [agent:sase-1jy.5][4] | Need epic DECISIONS that are final for this phase | 1 |
-| read-by | [agent:sase-1jy.land][5] | Need the epic scope, children, and linked plan file | 2 |
+| read-by | [agent:a4][1] | Check whether parked-runner fallback rebuild of the bead read model observed on athena is already tracked/fixed | 1 |
+| read-by | [agent:sase-1jm.3.1.8.4][2] | See if project-row display failures belong to sase-1jy | 1 |
+| read-by | [agent:sase-1jy.1][3] | Need the epic decisions governing this phase | 1 |
+| read-by | [agent:sase-1jy.2][4] | need epic DECISIONS and scope for phase sase-1jy.2 | 1 |
+| read-by | [agent:sase-1jy.4][5] | Need parent epic DECISIONS and sibling phase status | 1 |
+| read-by | [agent:sase-1jy.5][6] | Need epic DECISIONS that are final for this phase | 1 |
+| read-by | [agent:sase-1jy.land][7] | Need the epic scope, children, and linked plan file | 2 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1jy.1/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1jy.2/README.md
-[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1jy.4/README.md
-[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1jy.5/README.md
-[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1jy.land/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.a4.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1jm.3.1.8.4/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1jy.1/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1jy.2/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1jy.4/README.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1jy.5/README.md
+[7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1jy.land/README.md
 
 <!-- sase:referenced-by:end -->

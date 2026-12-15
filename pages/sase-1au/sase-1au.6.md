@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202609/prompts_overlay_cutover_remainder.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/sase-org/sase--plans/blob/main/202609/prompts_overlay_cutover_remainder.md
 
 <!-- sase:links:end -->
@@ -44,3 +46,15 @@ Follow-ups: sase-1au.6.1's _node_finder_snapshot.py:617-667 mypy lines are gone 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase--plans | [`sase--plans@37cfff4`](https://github.com/sase-org/sase--plans/commit/37cfff4b55df6e8b3de0fd7bf461b848fd9e3ab4) | docs(plans): mark the prompt-recall plans done | [sase-1au.6](sase-1au.6.md) | 2026-09-26 22:00:30 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1au.6.land][1] | Need the epic scope, children, and linked plan file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1au.6.land/README.md
+
+<!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1dr](README.md) / sase-1dr.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.3o](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.3o.md) · **Assignee:** `sase-1dr.5` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.3o` · **Assignee:** `sase-1dr.5` · **Size:** medium
 **Created:** 2026-09-30 19:09:24 EDT · **Closed:** 2026-10-01 02:17:44 EDT
 **Plan:** [202609/memory\_history.md](https://github.com/sase-org/sase--plans/blob/main/202609/memory_history.md)
 
@@ -54,7 +54,7 @@ history-cli: add the thin facade and wire types, a scope builder for project and
 | read-by | [agent:sase-1dq.land][1] | Check phase notes for memory test failures | 1 |
 | read-by | [agent:sase-1dr.5--1][2] | Need the phase scope and design file | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1dq.land/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1dr.5.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1dq.land/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1dr.5.md
 
 <!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-pw](README.md) / sase-pw.8
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.062.f1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.062.f1.md) · **Assignee:** `sase-pw.8` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.062.f1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.062.f1.md) · **Assignee:** `sase-pw.8` · **Size:** small
 **Created:** 2026-08-18 11:30:35 EDT · **Closed:** 2026-08-18 15:51:14 EDT
 **Plan:** [202608/current\_project.md](https://github.com/sase-org/sase--plans/blob/main/202608/current_project.md)
 

@@ -38,7 +38,9 @@ gate-deterministic: decouple the terminal-native syntax-palette test from Textua
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1gt.2][1] | Need phase scope | 3 |
+| read-by | [agent:sase-1gt.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1gt.2/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1gt.land/README.md
 
 <!-- sase:referenced-by:end -->

@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202609/bead_creation_reasons.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202609/bead_creation_reasons.md
 
@@ -68,10 +68,8 @@ flowchart TD
 | [bbugyi200.athena.sase-1ap.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ap.1/README.md) | [sase-1ap.1](sase-1ap.1.md) | 1 |
 | [bbugyi200.athena.sase-1ap.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ap.2.md) | [sase-1ap.2](sase-1ap.2.md) | 1 |
 | [bbugyi200.athena.sase-1ap.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ap.3/README.md) | [sase-1ap.3](sase-1ap.3.md) | 1 |
-| [bbugyi200.athena.sase-1ap.4.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ap.4.1/README.md) | [sase-1ap.4.1](sase-1ap.4.1.md) | 0 |
 | [bbugyi200.athena.sase-1ap.4.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ap.4.2/README.md) | [sase-1ap.4.2](sase-1ap.4.2.md) | 1 |
 | [bbugyi200.athena.sase-1ap.4.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ap.4.land/README.md) | [sase-1ap.4](sase-1ap.4.md) | 1 |
-| [bbugyi200.athena.sase-1ap.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ap.land.md) | [sase-1ap](README.md) | 0 |
 
 ## Commits
 
@@ -91,8 +89,10 @@ flowchart TD
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1ap.1][1] | epic scope | 1 |
 | read-by | [agent:sase-1ap.3][2] | parent epic status | 1 |
+| read-by | [agent:sase-1ap.4.land][3] | Need the parent link and landing state | 3 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ap.1/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ap.3/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ap.4.land/README.md
 
 <!-- sase:referenced-by:end -->

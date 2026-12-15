@@ -25,15 +25,3 @@ downstream-repos: migrate the bob-cli project config and the chezmoi user overla
 
 - **Depends on:** [sase-ia.2](sase-ia.2.md) ✓ · ⧖ 2026-08-09
 - **Depends on:** [sase-ia.3](sase-ia.3.md) ✓ · ⧖ 2026-08-09
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-ia.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-ia.5/README.md) | [sase-ia.5](sase-ia.5.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| sase-nvim | [`sase-nvim@5c1b032`](https://github.com/sase-org/sase-nvim/commit/5c1b032ee9a3de772f50e8e0c7584368e65f3b6e) | docs: update glossary smoke-check to reference nested memory.glossary key | [sase-ia.5](sase-ia.5.md) | 2026-08-09 11:23:09 EDT |

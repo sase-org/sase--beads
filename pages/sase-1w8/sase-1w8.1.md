@@ -38,7 +38,9 @@ pane-lifecycle: stop g<enter> / chooser-current from removing the selected pane 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1w8.1--2][1] | Need assigned bead status and scope before host completion | 1 |
+| read-by | [agent:sase-1w8.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1w8.1.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w8.land/README.md
 
 <!-- sase:referenced-by:end -->

@@ -3,9 +3,23 @@
 [Bead Pages](../README.md) / [sase-ns.6.6](sase-ns.6.6.md) / sase-ns.6.6.6
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-ns.6.6.land--1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-ns.6.6.land.md) · **Assignee:** `sase-ns.6.6.6.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-ns.6.6.land--1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-ns.6.6.land.md) · **Assignee:** `sase-ns.6.6.6.land`
 **Created:** 2026-08-17 05:54:38 EDT · **Closed:** 2026-08-17 14:16:30 EDT
 **Plan:** [202608/backlog\_top\_five\_gates\_and\_flakes.md](https://github.com/sase-org/sase--plans/blob/main/202608/backlog_top_five_gates_and_flakes.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/backlog_top_five_gates_and_flakes.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:sase-oh][2] | in-progress epic clearing the two red verification gates; this node is now one of the live flake-baseline holdouts. |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/backlog_top_five_gates_and_flakes.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-oh/README.md
+
+<!-- sase:links:end -->
 
 ## Description
 

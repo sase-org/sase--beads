@@ -21,9 +21,3 @@ floor: after sase-core publishes the release that carries the regex binding, rai
 
 - **Depends on:** [sase-i1.1](sase-i1.1.md) ✓ · ⧖ 2026-08-09
 - **Blocks:** [sase-i1.3](sase-i1.3.md) ✓ · ⧖ 2026-08-09
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-i1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-i1.2/README.md) | [sase-i1.2](sase-i1.2.md) | 0 |

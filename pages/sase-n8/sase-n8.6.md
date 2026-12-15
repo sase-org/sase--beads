@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-n8](README.md) / sase-n8.6
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.03t](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.03t.md) · **Assignee:** `sase-n8.6` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.03t](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.03t.md) · **Assignee:** `sase-n8.6` · **Size:** large
 **Created:** 2026-08-16 11:32:41 EDT · **Closed:** 2026-08-16 15:28:03 EDT
 **Plan:** [202608/launch\_control\_alias\_history.md](https://github.com/sase-org/sase--plans/blob/main/202608/launch_control_alias_history.md)
 
@@ -25,7 +25,7 @@ panel: add the `H` binding and its context-aware footer entries to Launch Contro
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-n8.6](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-n8.6.md) | [sase-n8.6](sase-n8.6.md) | 1 |
+| [bbugyi200.athena.sase-n8.6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-n8.6.md) | [sase-n8.6](sase-n8.6.md) | 1 |
 
 ## Commits
 

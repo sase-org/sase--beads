@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-8g](README.md) / sase-8g.2
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-8g.2` · **Size:** medium
-**Created:** 2026-07-20 20:31:19 UTC · **Closed:** 2026-07-20 20:51:54 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-8g.2` · **Size:** medium
+**Created:** 2026-07-20 16:31:19 EDT · **Closed:** 2026-07-20 16:51:54 EDT
 **Plan:** [202607/audit\_24h\_fixes.md](https://github.com/sase-org/sase--plans/blob/main/202607/audit_24h_fixes.md)
 
 ## Description
@@ -13,17 +13,16 @@
 
 ## Notes
 
-COMMIT: 24f8e2577
+[2026-07-20T20:52:34Z · bryanbugyi34@gmail.com] COMMIT: 24f8e2577
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-8g.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-8g.2/README.md) | [sase-8g.2](sase-8g.2.md) | 1 |
-| [bbugyi200.athena.sase-8g.2--code](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-8g.2.md#member-code) | [sase-8g.2](sase-8g.2.md) | 0 |
+| [bbugyi200.athena.sase-8g.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-8g.2.md) | [sase-8g.2](sase-8g.2.md) | 1 |
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`48abe26`](https://github.com/sase-org/sase/commit/48abe26ea0fed666630122073b303f4c8f67d0f2) | fix(agent): retry family phases from base names (sase-8g.2) | [sase-8g.2](sase-8g.2.md) | 2026-07-20 20:52:38 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`48abe26`](https://github.com/sase-org/sase/commit/48abe26ea0fed666630122073b303f4c8f67d0f2) | fix(agent): retry family phases from base names (sase-8g.2) | [sase-8g.2](sase-8g.2.md) | 2026-07-20 16:52:38 EDT |

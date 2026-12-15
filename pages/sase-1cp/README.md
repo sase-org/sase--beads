@@ -7,6 +7,20 @@
 **Created:** 2026-09-29 16:47:57 EDT · **Closed:** 2026-09-29 18:44:10 EDT
 **Plan:** [202609/tool\_inline\_routing.md](https://github.com/sase-org/sase--plans/blob/main/202609/tool_inline_routing.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/tool_inline_routing.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/tool_inline_routing.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Every provider adapter that has a hard synchronous-command ceiling exports it as SASE_PROVIDER_SYNC_CEILING_SECONDS. Every tool catalog entry has a Rust-validated duration class (short, long, or unbounded). Before starting anything, sase tool run refuses an agent's inline run of a tool whose class floor meets that ceiling, and prints the exact monitor command to use instead. `check` keeps running inline, no existing definition digest moves, and sase-17e is closed.
@@ -67,3 +81,15 @@ flowchart TD
 | sase | [`4fce27e`](https://github.com/sase-org/sase/commit/4fce27e5072c91fc9b2e32e6896a0e4e8f852f33) | feat(providers): export synchronous ceiling and scrub at boundaries | [sase-1cp.2](sase-1cp.2.md) | 2026-09-29 18:01:23 EDT |
 | sase | [`b07172c`](https://github.com/sase-org/sase/commit/b07172cc1d8b73105a4f4ae140471e538e2e5a24) | feat(tool-run): refuse inline runs that cannot fit the provider ceiling | [sase-1cp.4](sase-1cp.4.md) | 2026-09-29 18:20:28 EDT |
 | sase--plans | [`sase--plans@26b998e`](https://github.com/sase-org/sase--plans/commit/26b998e3b7385d502fc5eac26784645dec5be66a) | docs(plans): mark tool inline routing done for sase-1cp landing | [sase-1cp](README.md) | 2026-09-29 18:49:16 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1cp.land][1] | Need the epic scope, children, and linked plan file | 4 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1cp.land/README.md
+
+<!-- sase:referenced-by:end -->

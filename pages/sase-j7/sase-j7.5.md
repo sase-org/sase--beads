@@ -39,3 +39,15 @@ retire - remove every fixed node from the flake baseline, run the four exit crit
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`b4d0045`](https://github.com/sase-org/sase/commit/b4d004522cd3ac502fa1e1ecdbff9a22afe94470) | test: shrink reproducible flake baseline | [sase-j7.5](sase-j7.5.md) | 2026-08-10 21:13:50 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.3a.grk][1] | Need phase children of prior top-ten epic, live CI-green epic, and flake-class epic to exclude overlapping task beads | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.3a.grk/README.md
+
+<!-- sase:referenced-by:end -->

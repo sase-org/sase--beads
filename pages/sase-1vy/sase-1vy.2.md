@@ -39,7 +39,9 @@ federation-freshness: fix sase-1aw. Read sase-1aw and all of its notes first. Ca
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1vy.2][1] | Verify the assigned phase bead closed after the successful implementation and check | 2 |
+| read-by | [agent:sase-1vy.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1vy.2/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1vy.land/README.md
 
 <!-- sase:referenced-by:end -->

@@ -19,10 +19,16 @@ apptitle: replace the single pilot.pause() in the two on-mount title tests with 
 
 ## Dependencies
 
-- **Blocks:** [sase-gg.5](sase-gg.5.md) ◐ · ⧖ 2026-08-06
+- **Blocks:** [sase-gg.5](sase-gg.5.md) ✓ · ⧖ 2026-08-06
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-gg.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-gg.2/README.md) | [sase-gg.2](sase-gg.2.md) | 0 |
+| [bbugyi200.athena.sase-gg.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-gg.2/README.md) | [sase-gg.2](sase-gg.2.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`18c681c`](https://github.com/sase-org/sase/commit/18c681ca80884c8b24b53e9311353a467a934fb6) | test(ace-tui): anchor title-refinement tests to the mount-loads barrier | [sase-gg.2](sase-gg.2.md) | 2026-08-06 12:39:08 EDT |

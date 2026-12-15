@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-191](README.md) / sase-191.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0rz](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0rz.md) · **Assignee:** `sase-191.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0rz](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0rz.md) · **Assignee:** `sase-191.1` · **Size:** medium
 **Created:** 2026-09-25 07:43:30 EDT · **Closed:** 2026-09-25 09:17:01 EDT
 **Plan:** [202609/e3\_precision\_gate.md](https://github.com/sase-org/sase--plans/blob/main/202609/e3_precision_gate.md)
 

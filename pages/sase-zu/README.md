@@ -7,6 +7,22 @@
 **Created:** 2026-09-12 10:35:41 EDT
 **Plan:** [202609/agent\_query\_load\_tiering.md](https://github.com/sase-org/sase--plans/blob/main/202609/agent_query_load_tiering.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/agent_query_load_tiering.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:sase-1sg][2] | The failing assertion uses the full-history loader this epic introduced; causality remains unproven. |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/agent_query_load_tiering.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1sg/README.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 A committed Agents-tab filter never decides how much of the artifact archive a load reads. First paint always serves the bounded index window, full history arrives in the background from the SQLite index rather than a filesystem walk, and the common `machine:` filter is pushed down instead of falling off the indexed path — with a parity oracle proving no visible agent row is ever lost to any of it.
@@ -17,11 +33,15 @@ A committed Agents-tab filter never decides how much of the artifact archive a l
 
 [2026-09-13T22:02:13Z · sase-zu.8.land] DISCOVERED ISSUE: the published sase-core-rs floor (>=0.34.23) lacks the schema-30 index / scan-wire-9 core work this epic's children landed at sase-core 23f19f0; no release tag contains it (newest release commit 782dc74 predates it), so a PyPI install would miss the machine-parity and index-completeness fixes. Release-gated remediation filed as task sase-10d (cut a sase-core release containing 23f19f0, then raise the floor via tools/ratchet_core_window) per the sase-wg/sase-d7 floor-bump precedent; the next sase release must wait on sase-10d. Local/dev gates unaffected (core-floor probe reports blocked_unpublished with exit 0). Recorded by sase-zu.8.land from sase-zu.8.5 follow-ups #5/#6.
 
+[2026-09-13T22:31:06Z · sase-zw.land] FOLLOW-UP TRIAGE from sase-zw landing: proposing phase sase-zw.6 note #1 reports full-lane fail/direct-and-xdist-pass for test_load_tiering_oracle_reports_under_selecting_candidate_filter. The current harness and renamed on_index_paths regression were rewritten by ef254fd6dc (sase-zu.8.5). No task search matched this node; recording the historical report with the owning active epic so its combined verification covers it. This landing cannot establish a current flake because its unrefreshed workspace Rust extension returns scan wire 8 instead of 9. Do not treat that stale-extension failure as oracle product evidence.
+
+[2026-09-18T12:34:01Z · research.5.final] DISCOVERED ISSUE: sase monitor start takes 23-68s on athena vs 2.5-5s on apollo (measured across ~40 overnight starts, 2026-09-17/18). athena has ~10.5k artifact directories vs ~440 on apollo, pointing at archive-size-dependent work in the start path rather than raw CPU (athena 64 cores at load 19-28). This latency is what opens the window for the silent lost-monitor-handoff race (sase-12r): codex hands control back mid-start and the turn ends before the supervisor acks. Evidence: research report file:explicit:1eb45f0014c7519cc6731e74 (section 3.2).
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [sase-zu.1](sase-zu.1.md) | Load-path parity oracle and archive-scale benchmark | ✓ closed | medium | 2026-09-12 | 1 | 1 |
+| [sase-zu.1](sase-zu.1.md) | Load-path parity oracle and archive-scale benchmark | ✓ closed | medium | 2026-09-12 | 0 | 1 |
 | [sase-zu.2](sase-zu.2.md) | Pushdown misses degrade to deferred history, not to a blocking full scan | ✓ closed | medium | 2026-09-12 | 1 | 1 |
 | [sase-zu.3](sase-zu.3.md) | Artifact index gains full-history candidate filtering and machine provenance | ✓ closed | medium | 2026-09-12 | 1 | 2 |
 | [sase-zu.4](sase-zu.4.md) | TUI full-history loads read the index instead of walking the filesystem | ✓ closed | small | 2026-09-12 | 1 | 1 |
@@ -80,7 +100,6 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-zu.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-zu.1/README.md) | [sase-zu.1](sase-zu.1.md) | 0 |
 | [bbugyi200.athena.sase-zu.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-zu.2/README.md) | [sase-zu.2](sase-zu.2.md) | 1 |
 | [bbugyi200.athena.sase-zu.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-zu.3/README.md) | [sase-zu.3](sase-zu.3.md) | 2 |
 | [bbugyi200.athena.sase-zu.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-zu.4/README.md) | [sase-zu.4](sase-zu.4.md) | 1 |
@@ -93,7 +112,7 @@ flowchart TD
 | [bbugyi200.athena.sase-zu.8.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-zu.8.4/README.md) | [sase-zu.8.4](sase-zu.8.4.md) | 1 |
 | [bbugyi200.athena.sase-zu.8.5](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-zu.8.5.md) | [sase-zu.8.5](sase-zu.8.5.md) | 1 |
 | [bbugyi200.athena.sase-zu.8.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-zu.8.land/README.md) | [sase-zu.8](sase-zu.8.md) | 1 |
-| [bbugyi200.athena.sase-zu.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-zu.land.md) | [sase-zu](README.md) | 0 |
+| [bbugyi200.athena.sase-zu.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-zu.land.md) | [sase-zu](README.md) | 0 |
 
 ## Commits
 
@@ -115,3 +134,15 @@ flowchart TD
 | sase | [`d698f92`](https://github.com/sase-org/sase/commit/d698f92e0598f5579d249579dd8d0827786e96fa) | fix(tui): preserve query-keyed agents refresh | [sase-zu.8.4](sase-zu.8.4.md) | 2026-09-13 14:18:59 EDT |
 | sase | [`ef254fd`](https://github.com/sase-org/sase/commit/ef254fd6dcb4bfbf3d14243579d2f96ea6a8708c) | test(perf): complete agent load tiering measured acceptance | [sase-zu.8.5](sase-zu.8.5.md) | 2026-09-13 17:21:40 EDT |
 | sase--plans | [`sase--plans@90387a9`](https://github.com/sase-org/sase--plans/commit/90387a9ea45011ebcb32736f66e635152236b868) | docs(plans): add agent query landing repairs plan (sase-zu.8 land) | [sase-zu.8](sase-zu.8.md) | 2026-09-13 18:17:46 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1le.20.1.16--1][1] | Need whether existing task beads already track the just-check failures | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1le.20.1.16.md
+
+<!-- sase:referenced-by:end -->

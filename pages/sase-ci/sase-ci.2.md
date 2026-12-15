@@ -4,7 +4,7 @@
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.qh](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.qh/README.md) · **Assignee:** `sase-ci.2` · **Size:** medium
-**Created:** 2026-07-31 16:13:20 UTC · **Closed:** 2026-07-31 16:37:19 UTC
+**Created:** 2026-07-31 12:13:20 EDT · **Closed:** 2026-07-31 12:37:19 EDT
 **Plan:** [202607/telegram\_generic\_gate\_support.md](https://github.com/sase-org/sase--plans/blob/main/202607/telegram_generic_gate_support.md)
 
 ## Description
@@ -19,17 +19,5 @@ telegram-gates: replace the six hardcoded action/kind allowlists in the sase-tel
 
 ## Dependencies
 
-- **Depends on:** [sase-ci.1](sase-ci.1.md) ✓
-- **Blocks:** [sase-ci.3](sase-ci.3.md) ✓
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-ci.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-ci.2/README.md) | [sase-ci.2](sase-ci.2.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|---|
-| sase-telegram | [`sase-telegram@c3e6d16`](https://github.com/sase-org/sase-telegram/commit/c3e6d16ab342de959478f2e894ad105b56ba688e) | feat: drive Telegram gates from adapter registry | [sase-ci.2](sase-ci.2.md) | 2026-07-31 16:38:49 |
+- **Depends on:** [sase-ci.1](sase-ci.1.md) ✓ · ⧖ 2026-07-31
+- **Blocks:** [sase-ci.3](sase-ci.3.md) ✓ · ⧖ 2026-07-31

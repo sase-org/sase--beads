@@ -3,8 +3,8 @@
 [Bead Pages](../README.md) / [sase-s1](README.md) / sase-s1.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0al](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0al.md) · **Assignee:** `sase-s1.4` · **Size:** small
-**Created:** 2026-08-22 12:30:21 UTC · **Closed:** 2026-08-22 13:00:12 UTC
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0al](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0al.md) · **Assignee:** `sase-s1.4` · **Size:** small
+**Created:** 2026-08-22 08:30:21 EDT · **Closed:** 2026-08-22 09:00:12 EDT
 **Plan:** [202608/restore\_github\_actions.md](https://github.com/sase-org/sase--plans/blob/main/202608/restore_github_actions.md)
 
 ## Description
@@ -19,7 +19,7 @@ query-perf-floor: add an evidence-backed per-anchor ceiling while preserving the
 
 ## Dependencies
 
-- **Blocks:** [sase-s1.6](sase-s1.6.md) ◐ · ⧖ 2026-08-22
+- **Blocks:** [sase-s1.6](sase-s1.6.md) ✓ · ⧖ 2026-08-22
 
 ## Agents
 
@@ -31,4 +31,4 @@ query-perf-floor: add an evidence-backed per-anchor ceiling while preserving the
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`0438e70`](https://github.com/sase-org/sase/commit/0438e70e702480279e4a9b40b309e695cc65f009) | test(perf): recalibrate persistent-query absolute floor | [sase-s1.4](sase-s1.4.md) | 2026-08-22 13:06:45 UTC |
+| sase | [`0438e70`](https://github.com/sase-org/sase/commit/0438e70e702480279e4a9b40b309e695cc65f009) | test(perf): recalibrate persistent-query absolute floor | [sase-s1.4](sase-s1.4.md) | 2026-08-22 09:06:45 EDT |

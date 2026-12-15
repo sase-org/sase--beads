@@ -37,8 +37,12 @@ editor_drafts: on a non-zero editor exit or read failure, keep and recover chang
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1ra.2][1] | Need the phase scope and design file | 3 |
+| read-by | [agent:research.4a.cdx][1] | Verify existing repair ownership and closed prerequisites before recommending further task work | 1 |
+| read-by | [agent:research.4a.grk][2] | Need live next-ten/release epic scopes and whether prior picks are already owned | 1 |
+| read-by | [agent:sase-1ra.2][3] | Need the phase scope and design file | 3 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ra.2/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.4a.cdx/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.4a.grk/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ra.2/README.md
 
 <!-- sase:referenced-by:end -->

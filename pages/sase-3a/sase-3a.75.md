@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-3a](README.md) / sase-3a.75
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `bryanbugyi34@gmail.com`
-**Created:** 2026-05-13 02:17:22 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bryanbugyi34@gmail.com`
+**Created:** 2026-05-12 22:17:22 EDT
 **Plan:** [sdd/plans/202605/pyvision\_test\_only\_public\_symbols\_cleanup.md](https://github.com/sase-org/sase--plans/blob/main/sdd/plans/202605/pyvision_test_only_public_symbols_cleanup.md)
 
 ## Description
@@ -15,9 +15,9 @@ IMPORTANT: Make sure to run the `just pyvision` command after you have removed t
 
 ## Notes
 
-Removed ready_issues symbol from bead module and updated readiness tests to local readiness helper; removed epic-symbol from Justfile.
+[2026-05-13T02:17:22Z · bryanbugyi34@gmail.com] Removed ready_issues symbol from bead module and updated readiness tests to local readiness helper; removed epic-symbol from Justfile.
 
 ## Dependencies
 
-- **Depends on:** [sase-3a.72](sase-3a.72.md) ✓
-- **Blocks:** [sase-3a.78](sase-3a.78.md) ✓
+- **Depends on:** [sase-3a.72](sase-3a.72.md) ✓ · ⧖ 2026-05-12
+- **Blocks:** [sase-3a.78](sase-3a.78.md) ✓ · ⧖ 2026-05-12

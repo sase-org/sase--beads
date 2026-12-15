@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-11y.10](sase-11y.10.md) / sase-11y.10.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-11y.10](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-11y.10.md) · **Assignee:** `sase-11y.10.1.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-11y.10](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-11y.10.md) · **Assignee:** `sase-11y.10.1.land`
 **Created:** 2026-09-20 13:56:11 EDT · **Closed:** 2026-09-21 06:37:37 EDT
 **Plan:** [202609/service\_host\_sunset.md](https://github.com/sase-org/sase--plans/blob/main/202609/service_host_sunset.md)
 
@@ -75,9 +75,3 @@ POST-CHILD DRIFT: the only non-epic commit since the child started is 184241fa6 
 STILL OWNER-GATED from the earlier landing: merging sase-telegram release PR #31 (0.4.20) and deploying it to apollo.
 
 NOTE: athena's installed sase is still 0.17.1 and still accepts `sase axe ensure`. The installed tool picks up this epic's changes only after the next `sase update`.
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-11y.10.1.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-11y.10.1.land.md) | [sase-11y.10.1](sase-11y.10.1.md) | 0 |

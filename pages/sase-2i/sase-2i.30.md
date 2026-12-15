@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-2i](README.md) / sase-2i.30
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-2i.30`
-**Created:** 2026-05-09 19:01:21 UTC · **Closed:** 2026-05-09 20:52:48 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-2i.30`
+**Created:** 2026-05-09 15:01:21 EDT · **Closed:** 2026-05-09 16:52:48 EDT
 **Plan:** [202605/docs\_markdown\_accuracy\_and\_clarity.md](https://github.com/sase-org/sase--plans/blob/main/202605/docs_markdown_accuracy_and_clarity.md)
 
 ## Description
@@ -17,15 +17,15 @@ If this is a docs/images prompt sidecar, verify the prompt, intended alt text, t
 
 ## Notes
 
-COMMIT: 8e688af4
+[2026-05-09T19:01:21Z · bryanbugyi34@gmail.com] COMMIT: 8e688af4
 
 ## Dependencies
 
-- **Depends on:** [sase-2i.27](sase-2i.27.md) ✓
-- **Blocks:** [sase-2i.33](sase-2i.33.md) ✓
+- **Depends on:** [sase-2i.27](sase-2i.27.md) ✓ · ⧖ 2026-05-09
+- **Blocks:** [sase-2i.33](sase-2i.33.md) ✓ · ⧖ 2026-05-09
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`70511ab`](https://github.com/sase-org/sase/commit/70511abdad806c558598f3b2b89248f2742e897b) | chore: audit telemetry docs (sase-2i.30) | [sase-2i.30](sase-2i.30.md) | 2026-05-09 20:53:02 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`70511ab`](https://github.com/sase-org/sase/commit/70511abdad806c558598f3b2b89248f2742e897b) | chore: audit telemetry docs (sase-2i.30) | [sase-2i.30](sase-2i.30.md) | 2026-05-09 16:53:02 EDT |

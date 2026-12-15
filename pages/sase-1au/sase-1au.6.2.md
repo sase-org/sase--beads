@@ -40,7 +40,9 @@ retire_old_modal: resolve cutover unused symbols under Symvision policy and make
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1au.6.2--1][1] | Need the phase scope and design file to finish retire_old_modal work | 2 |
+| read-by | [agent:sase-1au.6.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1au.6.2.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1au.6.land/README.md
 
 <!-- sase:referenced-by:end -->

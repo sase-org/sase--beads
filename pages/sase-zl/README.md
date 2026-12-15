@@ -3,9 +3,23 @@
 [Bead Pages](../README.md) / sase-zl
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0j2](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0j2.md) · **Assignee:** `sase-zl.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0j2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0j2.md) · **Assignee:** `sase-zl.land`
 **Created:** 2026-09-11 06:30:10 EDT · **Closed:** 2026-09-13 18:34:51 EDT
 **Plan:** [202609/monitor\_continuations.md](https://github.com/sase-org/sase--plans/blob/main/202609/monitor_continuations.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/monitor_continuations.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/monitor_continuations.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -55,7 +69,7 @@ REMAINING-WORK HANDOFF: sase_plan_monitor_continuation_landing_repairs.md has pa
 | [sase-zl.10](sase-zl.10.md) | Bound continuation context without losing instructions | ✓ closed | medium | 2026-09-11 | 0 | 2 |
 | [sase-zl.11](sase-zl.11.md) | Present a coherent monitor workflow | ✓ closed | medium | 2026-09-11 | 1 | 2 |
 | [sase-zl.12](sase-zl.12.md) | Validate the combined feature and activate it | ✓ closed | medium | 2026-09-11 | 2 | 3 |
-| [sase-zl.2](sase-zl.2.md) | Define the Rust continuation and result contracts | ✓ closed | medium | 2026-09-11 | 0 | 2 |
+| [sase-zl.2](sase-zl.2.md) | Define the Rust continuation and result contracts | ✓ closed | medium | 2026-09-11 | 1 | 2 |
 | [sase-zl.3](sase-zl.3.md) | Persist local deltas and handoff checkpoints | ✓ closed | medium | 2026-09-11 | 1 | 1 |
 | [sase-zl.4](sase-zl.4.md) | Reconstruct ancestry without recursive transcript replay | ✓ closed | medium | 2026-09-11 | 1 | 2 |
 | [sase-zl.5](sase-zl.5.md) | Preserve structured verification evidence | ✓ closed | medium | 2026-09-11 | 1 | 1 |
@@ -167,7 +181,7 @@ flowchart TD
 
 ## Dependencies
 
-- **Blocks:** [sase-zm.5](../sase-zm/sase-zm.5.md) ◐ · ⧖ 2026-09-11
+- **Blocks:** [sase-zm.5](../sase-zm/sase-zm.5.md) ✓ · ⧖ 2026-09-11
 
 ## Agents
 
@@ -192,16 +206,16 @@ flowchart TD
 | [bbugyi200.athena.sase-zl.13.5](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-zl.13.5.md) | [sase-zl.13.5](sase-zl.13.5.md) | 2 |
 | [bbugyi200.athena.sase-zl.13.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-zl.13.6/README.md) | [sase-zl.13.6](sase-zl.13.6.md) | 1 |
 | [bbugyi200.athena.sase-zl.13.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-zl.13.7/README.md) | [sase-zl.13.7](sase-zl.13.7.md) | 1 |
-| [bbugyi200.athena.sase-zl.13.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-zl.13.8/README.md) | [sase-zl.13.8](sase-zl.13.8.md) | 0 |
 | [bbugyi200.athena.sase-zl.13.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-zl.13.9/README.md) | [sase-zl.13.9](sase-zl.13.9.md) | 1 |
-| [bbugyi200.athena.sase-zl.13.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-zl.13.land.md) | [sase-zl.13](sase-zl.13.md) | 0 |
+| [bbugyi200.athena.sase-zl.13.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-zl.13.land.md) | [sase-zl.13](sase-zl.13.md) | 0 |
+| [bbugyi200.athena.sase-zl.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-zl.2/README.md) | [sase-zl.2](sase-zl.2.md) | 0 |
 | [bbugyi200.athena.sase-zl.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-zl.3/README.md) | [sase-zl.3](sase-zl.3.md) | 1 |
 | [bbugyi200.athena.sase-zl.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-zl.4/README.md) | [sase-zl.4](sase-zl.4.md) | 2 |
 | [bbugyi200.athena.sase-zl.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-zl.5/README.md) | [sase-zl.5](sase-zl.5.md) | 1 |
 | [bbugyi200.athena.sase-zl.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-zl.6/README.md) | [sase-zl.6](sase-zl.6.md) | 1 |
 | [bbugyi200.athena.sase-zl.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-zl.8/README.md) | [sase-zl.8](sase-zl.8.md) | 2 |
 | [bbugyi200.athena.sase-zl.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-zl.9/README.md) | [sase-zl.9](sase-zl.9.md) | 2 |
-| [bbugyi200.athena.sase-zl.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-zl.land.md) | [sase-zl](README.md) | 0 |
+| [bbugyi200.athena.sase-zl.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-zl.land.md) | [sase-zl](README.md) | 0 |
 
 ## Commits
 
@@ -246,3 +260,15 @@ flowchart TD
 | sase | [`faad5c3`](https://github.com/sase-org/sase/commit/faad5c3dc3f00539ab9ef8441aabf7b9de2153a0) | fix(monitor): preserve continuation protocol semantics | [sase-zl.13.11.4](sase-zl.13.11.4.md) | 2026-09-13 14:44:52 EDT |
 | sase | [`3781cd2`](https://github.com/sase-org/sase/commit/3781cd264c43fd9730a5112e2e3f174f0a3e5446) | test(monitor): fix stale continuation-protocol fixtures and add a combined-route regression | [sase-zl.13.11.6](sase-zl.13.11.6.md) | 2026-09-13 15:35:51 EDT |
 | sase | [`eda187a`](https://github.com/sase-org/sase/commit/eda187a0e5e800974d2587fb8f2b6f1f7022b191) | fix(monitor): ratchet core pin and deflake combined-route resume test | [sase-zl.13.11](sase-zl.13.11.md) | 2026-09-13 19:12:31 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.2q.cld][1] | Learn why the Focus/Fleet Agents sub-tabs were retired in favor of a unified list, as a lesson for new dynamic Agents sub-tabs | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.2q.cld/README.md
+
+<!-- sase:referenced-by:end -->

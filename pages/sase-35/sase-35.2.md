@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-35](README.md) / sase-35.2
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-35.2`
-**Created:** 2026-05-12 16:20:12 UTC · **Closed:** 2026-05-12 16:41:34 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-35.2`
+**Created:** 2026-05-12 12:20:12 EDT · **Closed:** 2026-05-12 12:41:34 EDT
 **Plan:** [202605/phase7\_notification\_perf.md](https://github.com/sase-org/sase--plans/blob/main/202605/phase7_notification_perf.md)
 
 ## Description
@@ -88,15 +88,15 @@ lock contract.
 
 ## Notes
 
-COMMIT: 45ef5c2b
+[2026-05-12T16:20:12Z · bryanbugyi34@gmail.com] COMMIT: 45ef5c2b
 
 ## Dependencies
 
-- **Depends on:** [sase-35.1](sase-35.1.md) ✓
-- **Blocks:** [sase-35.3](sase-35.3.md) ✓
+- **Depends on:** [sase-35.1](sase-35.1.md) ✓ · ⧖ 2026-05-12
+- **Blocks:** [sase-35.3](sase-35.3.md) ✓ · ⧖ 2026-05-12
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`sase-core@74ca5dc`](https://github.com/sase-org/sase-core/commit/74ca5dcca93255b41af51678c1497944e8502b31) | feat: add counts-only notification append and rewrite APIs (sase-35.2) | [sase-35.2](sase-35.2.md) | 2026-05-12 16:42:09 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@74ca5dc`](https://github.com/sase-org/sase-core/commit/74ca5dcca93255b41af51678c1497944e8502b31) | feat: add counts-only notification append and rewrite APIs (sase-35.2) | [sase-35.2](sase-35.2.md) | 2026-05-12 12:42:09 EDT |

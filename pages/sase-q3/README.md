@@ -3,9 +3,25 @@
 [Bead Pages](../README.md) / sase-q3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.06q](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.06q.md) · **Assignee:** `sase-q3.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.06q](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.06q.md) · **Assignee:** `sase-q3.land`
 **Created:** 2026-08-18 15:29:37 EDT · **Closed:** 2026-08-18 19:50:08 EDT
 **Plan:** [202608/gate\_input\_panel.md](https://github.com/sase-org/sase--plans/blob/main/202608/gate_input_panel.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/gate_input_panel.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:sase-ks][2] | six deterministic test failures (test_workflow_executor.py TestShouldHitl, test_pooled_alias_single_consumption.py) in the same pooled/size-alias resolution subsystem this task covered, discovered 2026-08-18 during sase-pq's landing. Sym... |
+| related | [bead:sase-q8][3] | its phase sase-q3.1 (c6bee0051, 'use vim editors for every typed freeform field') is the nearest recent change to the vim-editor family. It touched input_collection_modal.py, secret_vim_text_area.py, and typed_input_form.py only, not vim... |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/gate_input_panel.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-ks/README.md
+[3]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-q8/README.md
+
+<!-- sase:links:end -->
 
 ## Description
 

@@ -39,7 +39,9 @@ time-strip: restructure the Memory card into a pinned head (title, path line wit
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1ev.3--2][1] | determine completeness for close vs keep | 4 |
+| read-by | [agent:sase-1ev.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ev.3.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ev.land/README.md
 
 <!-- sase:referenced-by:end -->

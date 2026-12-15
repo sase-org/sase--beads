@@ -3,9 +3,21 @@
 [Bead Pages](../README.md) / [sase-zt.6.5](sase-zt.6.5.md) / sase-zt.6.5.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-zt.6.5.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-zt.6.5.land.md) · **Assignee:** `sase-zt.6.5.4.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-zt.6.5.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-zt.6.5.land.md) · **Assignee:** `sase-zt.6.5.4.land`
 **Created:** 2026-09-13 22:09:25 EDT · **Closed:** 2026-09-14 01:50:51 EDT
 **Plan:** [202609/queue\_capacity\_remote\_fleet\_parity.md](https://github.com/sase-org/sase--plans/blob/main/202609/queue_capacity_remote_fleet_parity.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/queue_capacity_remote_fleet_parity.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/queue_capacity_remote_fleet_parity.md
+
+<!-- sase:links:end -->
 
 ## Description
 

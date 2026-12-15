@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1i4](README.md) / sase-1i4.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.5s](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.5s.md) · **Assignee:** `sase-1i4.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.5s` · **Assignee:** `sase-1i4.2` · **Size:** medium
 **Created:** 2026-10-08 06:37:34 EDT · **Closed:** 2026-10-08 07:59:20 EDT
 **Plan:** [202610/agent\_scope\_leak\_reaping.md](https://github.com/sase-org/sase--plans/blob/main/202610/agent_scope_leak_reaping.md)
 
@@ -46,8 +46,8 @@ runner-teardown: add the shared scope-sweep module, the agent_scope_teardown con
 | read-by | [agent:sase-1i4.3--4][2] | how prior phase handled symvision | 1 |
 | read-by | [agent:sase-1i4.land][3] | Need proposed follow-up notes before close | 2 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1i4.2.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1i4.3.md
-[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1i4.land/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1i4.2.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1i4.3.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1i4.land/README.md
 
 <!-- sase:referenced-by:end -->

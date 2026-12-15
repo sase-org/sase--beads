@@ -36,12 +36,6 @@ zombie-epics: detect in_progress plan beads whose children are all closed and wh
 
 - **Depends on:** [sase-1vn.3](sase-1vn.3.md) ✓ · ⧖ 2026-11-27
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1vn.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1vn.4.md) | [sase-1vn.4](sase-1vn.4.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

@@ -4,8 +4,20 @@
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.qw](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.qw/README.md) · **Assignee:** `sase-cz.land`
-**Created:** 2026-08-01 11:03:38 UTC · **Closed:** 2026-08-01 13:35:21 UTC
+**Created:** 2026-08-01 07:03:38 EDT · **Closed:** 2026-08-01 09:35:21 EDT
 **Plan:** [202608/bead\_notification\_panel.md](https://github.com/sase-org/sase--plans/blob/main/202608/bead_notification_panel.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/bead_notification_panel.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/bead_notification_panel.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -17,13 +29,13 @@ Ready task beads arrive as compact `[bead]` rows in their own `Beads` notificati
 
 ## Phases
 
-| Bead | Title | Status | Size | Agents | Commits |
-|---|---|---|---|---:|---:|
-| [sase-cz.1](sase-cz.1.md) | Generic gate presentation panel and origin fields | ✓ closed | medium | 1 | 1 |
-| [sase-cz.2](sase-cz.2.md) | Task triage gate identity, filer, and self-heal | ✓ closed | medium | 1 | 1 |
-| [sase-cz.3](sase-cz.3.md) | Panel tabs and filer line in the notification modal | ✓ closed | medium | 1 | 1 |
-| [sase-cz.4](sase-cz.4.md) | Gate action panel title and filer line | ✓ closed | small | 1 | 1 |
-| [sase-cz.5](sase-cz.5.md) | PNG snapshot coverage and documentation sweep | ✓ closed | small | 1 | 1 |
+| Bead | Title | Status | Size | Created | Agents | Commits |
+|---|---|---|---|---|---:|---:|
+| [sase-cz.1](sase-cz.1.md) | Generic gate presentation panel and origin fields | ✓ closed | medium | 2026-08-01 | 1 | 1 |
+| [sase-cz.2](sase-cz.2.md) | Task triage gate identity, filer, and self-heal | ✓ closed | medium | 2026-08-01 | 1 | 1 |
+| [sase-cz.3](sase-cz.3.md) | Panel tabs and filer line in the notification modal | ✓ closed | medium | 2026-08-01 | 1 | 1 |
+| [sase-cz.4](sase-cz.4.md) | Gate action panel title and filer line | ✓ closed | small | 2026-08-01 | 1 | 1 |
+| [sase-cz.5](sase-cz.5.md) | PNG snapshot coverage and documentation sweep | ✓ closed | small | 2026-08-01 | 1 | 1 |
 
 ## Lineage
 
@@ -61,11 +73,11 @@ flowchart TD
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`d02ab49`](https://github.com/sase-org/sase/commit/d02ab49e58e81a1860c2f11f83c5a61c76c94e2a) | feat(gates): add generic presentation metadata | [sase-cz.1](sase-cz.1.md) | 2026-08-01 11:25:51 |
-| sase | [`63a24a0`](https://github.com/sase-org/sase/commit/63a24a025223680adeceac91397ab58313e0fb10) | feat: improve task triage gate presentation | [sase-cz.2](sase-cz.2.md) | 2026-08-01 12:05:51 |
-| sase | [`86a51e1`](https://github.com/sase-org/sase/commit/86a51e1d5b2825c402b3d699d3acc51d7e5e41a2) | feat(gates): title gate review modal from adapter and show filer | [sase-cz.4](sase-cz.4.md) | 2026-08-01 12:06:09 |
-| sase | [`661699f`](https://github.com/sase-org/sase/commit/661699f387a830d107f02a45558e121bdfff494c) | feat(tui): route notifications through declared panels | [sase-cz.3](sase-cz.3.md) | 2026-08-01 12:07:23 |
-| sase | [`6a4bb9d`](https://github.com/sase-org/sase/commit/6a4bb9d5bbe242603e6c5cdf6b53cdd3aab0e1d5) | test: add bead notification PNG snapshots | [sase-cz.5](sase-cz.5.md) | 2026-08-01 12:49:04 |
-| sase--plans | [`sase--plans@f845cd2`](https://github.com/sase-org/sase--plans/commit/f845cd2bbb0562ddbeedbac83a901ce6a8065092) | chore(plans): mark bead notification panel epic done | [sase-cz](README.md) | 2026-08-01 13:38:21 |
+| sase | [`d02ab49`](https://github.com/sase-org/sase/commit/d02ab49e58e81a1860c2f11f83c5a61c76c94e2a) | feat(gates): add generic presentation metadata | [sase-cz.1](sase-cz.1.md) | 2026-08-01 07:25:51 EDT |
+| sase | [`63a24a0`](https://github.com/sase-org/sase/commit/63a24a025223680adeceac91397ab58313e0fb10) | feat: improve task triage gate presentation | [sase-cz.2](sase-cz.2.md) | 2026-08-01 08:05:51 EDT |
+| sase | [`86a51e1`](https://github.com/sase-org/sase/commit/86a51e1d5b2825c402b3d699d3acc51d7e5e41a2) | feat(gates): title gate review modal from adapter and show filer | [sase-cz.4](sase-cz.4.md) | 2026-08-01 08:06:09 EDT |
+| sase | [`661699f`](https://github.com/sase-org/sase/commit/661699f387a830d107f02a45558e121bdfff494c) | feat(tui): route notifications through declared panels | [sase-cz.3](sase-cz.3.md) | 2026-08-01 08:07:23 EDT |
+| sase | [`6a4bb9d`](https://github.com/sase-org/sase/commit/6a4bb9d5bbe242603e6c5cdf6b53cdd3aab0e1d5) | test: add bead notification PNG snapshots | [sase-cz.5](sase-cz.5.md) | 2026-08-01 08:49:04 EDT |
+| sase--plans | [`sase--plans@f845cd2`](https://github.com/sase-org/sase--plans/commit/f845cd2bbb0562ddbeedbac83a901ce6a8065092) | chore(plans): mark bead notification panel epic done | [sase-cz](README.md) | 2026-08-01 09:38:21 EDT |

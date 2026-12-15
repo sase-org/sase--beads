@@ -2,17 +2,35 @@
 
 [Bead Pages](../README.md) / sase-ll
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **+1 reports:** +6 · **↺ Reopened:** ↺1
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-ku.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-ku.land/README.md) · **Assignee:** `sase-ll` · **Size:** large
-**Created:** 2026-08-13 19:15:54 EDT · **Closed:** 2026-08-15 16:05:04 EDT
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** · untyped · **+1 reports:** +9 · **↺ Reopened:** ↺2
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-ku.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-ku.land/README.md) · **Size:** large
+**Created:** 2026-08-13 19:15:54 EDT · **Closed:** 2026-08-16 18:00:33 EDT
 
 ## Previously Closed
+
+> ↺ Closed 2026-08-15T20:05:04Z · done
+>
+> Implicit sase monitor start now pins to the exact caller artifact and durable family metadata. Added default_caller/resolve_exact_agent; start inherits workspace/model/parent from that artifact; lock/replay/fingerprint use the durable family. Focused store/start/CLI regressions passed (50/50), including sase-m6.6.1.5 vs sibling/land and 02i--code vs newer settled monitor. just check lint gates passed. Scoped tests escalated to the full suite (core-identity-changed after just install rebuilt sase_core_rs): 30316 passed, 116 failed — all FORCE_COLOR Rich substring assertions already tracked by sase-m7; no monitor test failed.
+>
+> Reopened 2026-08-16T06:39:33Z by a +1 from @sase-m6.6.1.land
 
 > ↺ Closed 2026-08-14T14:47:20Z · canceled
 >
 > Deprioritized in the 2026-08-14 task-backlog triage: monitor lane/claim ergonomics with documented workarounds, closed in favor of the cross-agent corruption and gate-blocking defects.
 >
 > Reopened 2026-08-14T16:54:16Z by a +1 from @sase-lz.land
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:sase-lj][1] | the same exercise sequence hit both defects back to back on lane sase-ku.10; sase-lj is the claim-transfer failure that appears after this one is worked around with an explicit --lane. Both live in src/sase/monitor/start.py's lane/starte... |
+
+[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-lj/README.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -33,6 +51,18 @@ SCOPE: work out how the implicit lane is derived for an in-agent start and why, 
 [2026-08-14T14:47:20Z · 013] Triage sweep 2026-08-14 (requested by the project owner: keep the seven highest-impact open tasks, close the rest). Each has a workaround or limited blast radius: sase-lj and sase-ll both fail loudly at start and both clear with an explicit --lane, and master has since landed a run of monitor claim/startup hardening (a54aec6ab transactional startup, 90b26289f claim-transfer follow-up preservation, b4542139a supervisor-ack gating, 3bb9bd1d1 stale-running claim release, 29cb7924a dead-supervisor reconcile); sase-kr is a missing smoke harness for a path that already has unit coverage. sase-lf IS still live -- test_start_monitor_promotes_a_bare_lane_and_runs_to_completion is one of the 12 reproducible flakes exceeding the baseline today -- but it is a single node against sase-jq's five and sase-lc's whole-mechanism fix, both of which stay open. Re-file sase-lj/sase-ll with a +1 if either recurs after the hardening, and sase-lf if it blocks a landing on its own.
 
 [2026-08-15T20:06:17Z · sase-ll] Implicit sase monitor start now pins to the exact caller artifact and durable family metadata. default_caller/resolve_exact_agent select SASE_AGENT_NAME without agent_family_base collapse; start inherits workspace/model/parent from that artifact; lock/replay/fingerprint use the durable family. Focused store/start/CLI regressions cover sase-m6.6.1.5 vs sibling/land and 02i--code vs newer settled monitor. just check lint gates passed; scoped tests escalated to the full suite (core-identity-changed): 30316 passed, 116 failed — FORCE_COLOR Rich assertions already tracked by sase-m7; no monitor test failed.
+
+[2026-08-16T22:00:15Z · sase-ns.1--1] Implemented metadata-first implicit-caller resolution per plan 202608/implicit_monitor_lane.md: sase.monitor.store gained resolve_caller_agent()/caller_artifacts_dir(), replacing default_lane() with a three-step resolution (own SASE_ARTIFACTS_DIR -> exact SASE_AGENT_NAME match -> newest non-monitor member of the caller's own agent_family), wired into sase.monitor.start._resolve_start_identity()/_resolve_lane_start() and sase.main.monitor_handler._resolve_ref_or_active()/_agent_workspace_dir(). default_lane() deleted along with its agent_family_base() collapse. Regression coverage added/updated in tests/monitor/test_monitor_store.py, tests/monitor/test_monitor_start.py, tests/main/test_monitor_handler_start.py, tests/main/test_monitor_handler_stop.py; docs/monitors.md and src/sase/xprompts/skills/sase_monitor.md updated to document the resolution order.
+
+Commands run: just install; focused pytest across tests/monitor + tests/main/test_monitor_handler_{start,stop,show}.py (204 passed); just check (all gates passed except the two pre-existing failures noted below).
+
+LIVE ACCEPTANCE TEST (required by the plan): `sase monitor start -r 'Exhaustive verification for the implicit monitor lane fix' -t 60m -- just check-full`, invoked with NO --agent/--lane and NO -C/--cwd from inside this agent, itself a promoted family member -- the exact reported failure shape (FamilyAttachError / "no agent artifacts found") reproduced end to end. It PASSED: implicit resolution correctly pinned to this agent's own artifacts and workspace and launched the monitor here instead of erroring.
+
+The monitored `just check-full` process itself exited 1, but only on a pre-existing, unrelated mypy failure (HistoryWordCompletionMetadata attr-defined in src/sase/ace/tui/widgets/_history_word_rows.py:17 and _prompt_input_bar_completion_panel_labels.py:30), independently confirmed present on clean master 8edc02d0d via git stash before implementing, and outside this change's diff entirely. Recorded as PROPOSED FOLLOW-UP on sase-ns.1 alongside a matching pre-existing symvision failure. Conclusion: the live acceptance test for the implicit-monitor-lane fix passed; the check-full exit failure is unrelated pre-existing breakage, not a regression from this change.
+
+[2026-08-16T22:00:33Z · sase-ns.1--1] Fixed via plan 202608/implicit_monitor_lane.md: metadata-first implicit-caller resolution (own SASE_ARTIFACTS_DIR -> exact SASE_AGENT_NAME -> newest non-monitor member of caller's own agent_family) replaces default_lane()'s agent_family_base() collapse, addressing both the FamilyAttachError shape and the "no agent artifacts found" shape without regressing either. Focused regressions (204 tests) and just check lint gates pass. LIVE ACCEPTANCE TEST PASSED: `sase monitor start` with no --agent/--lane/-C, run from inside this promoted-family agent, correctly resolved to this agent's own artifacts/workspace and launched `just check-full` here -- the exact previously-failing scenario. That monitored check-full run exited 1 only on a pre-existing, unrelated mypy failure (HistoryWordCompletionMetadata attr-defined in src/sase/ace/tui/widgets/_history_word_rows.py and _prompt_input_bar_completion_panel_labels.py), confirmed present on clean master 8edc02d0d via git stash and outside this change's diff; tracked as PROPOSED FOLLOW-UP on sase-ns.1.
+
+[2026-08-25T22:00:10Z · bryanbugyi34@gmail.com] MIGRATED: linked as related/sase-lj
 
 ## +1 Evidence
 
@@ -66,6 +96,21 @@ SCOPE: work out how the implicit lane is derived for an in-agent start and why, 
 >
 > Proposing bead sase-mc.4 independently reproduced the exact implicit-lane monitor startup defect during provider-disable integration on 2026-08-15: from phase agent sase-mc.4, 'sase monitor start' failed before launch with 'Cannot create agent family sase-mc: resolved parent is named sase-mc.4', preventing the required check-full handoff. This matches sase-ll's root cause and is unrelated to provider disabling; explicit-lane/inline verification was the only workaround.
 
+> **+1** by `sase-m6.6.1.land` · 2026-08-16 02:39:33 EDT
+> **Observed since:** 2026-08-16 02:39:33 EDT
+>
+> Independent recurrence after sase-ll was closed: while implementing the Patch inline-filter fallout repair on 2026-08-16 from workspace 18, the required monitor-backed full gate could not start. Command: sase monitor start --command 'env -u SASE_PROC_REQUEST_PATH -u SASE_PROC_RESULT_PATH -u SASE_PROC_ID -u SASE_PROC_OPERATION -u SASE_PROC_LOG_PATH -u SASE_PROC_SESSION_ID just check-full' --reason 'Verify the Patch inline-filter fallout repair before reporting completion' --timeout 45m --next ... --next-output file. It failed before launch with: no agent artifacts found for agent 'sase-m6.6.1.land' in project 'gh_sase-org__sase'. The live agent list shows the actual artifact-bearing member as 'sase-m6.6.1.land--plan', so implicit monitor start still collapsed/resolved to the family/base name rather than the exact caller member in this SASE proc context. Impact: the documented /sase_monitor path could not run the required just check-full handoff; I did not attach the monitor to another listed agent because that would risk killing or forking the wrong lane.
+
+> **+1** by `sase-m6.8` · 2026-08-16 14:40:55 EDT
+> **Observed since:** 2026-08-16 13:45:31 EDT
+>
+> Independent reproduction from agent sase-m6.8 on 2026-08-16 while trying to run the required monitor-backed check-full for an unrelated declarative Artifacts pane change. Both the legacy form and the current syntax failed before launch: (1) sase monitor start --command 'just check-full' ... and (2) sase monitor start -C /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_15 -r 'Run exhaustive verification for the declarative Artifacts provider pane implementation before replying to the user' -t 60m --next-output file -n ... -- just check-full. Both returned: no agent artifacts found for agent 'sase-m6.8' in project 'gh_sase-org__sase'. Impact: the documented /sase_monitor handoff could not run the plan-mandated just check-full; I did not attach to another agent because that could fork/kill the wrong lane.
+
+> **+1** by `046` · 2026-08-16 16:46:01 EDT
+> **Observed since:** 2026-08-16 15:17:33 EDT
+>
+> Independent recurrence from agent 046 while implementing approved plan 202608/agent_node_status_counts.md on 2026-08-16. After just check passed but escalated to the full suite, the required monitor-backed just check-full handoff failed before launch. Current CLI form: sase monitor start -r 'Verify the agent-node status count implementation after just check escalated to the full suite' -t 60m -n ... --next-output tail -C /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_15 -- just check-full. Result: 'sase monitor start: no agent artifacts found for agent '\''046'\'' in project '\''gh_sase-org__sase'\'''. A prior legacy --command-style attempt in the same session failed with the same artifact-resolution error. Impact: no monitor was created, so just check-full could not be started through /sase_monitor; inline just check had already passed, including the escalated full-suite test lane.
+
 ## Lineage
 
 ```mermaid
@@ -77,7 +122,7 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-ll](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-ll.md) | [sase-ll](README.md) | 1 |
+| [bbugyi200.athena.sase-ll](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-ll.md) | [sase-ll](README.md) | 1 |
 
 ## Commits
 

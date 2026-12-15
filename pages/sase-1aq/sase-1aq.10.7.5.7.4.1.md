@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1aq.10.7.5.7.4](sase-1aq.10.7.5.7.4.md) / sase-1aq.10.7.5.7.4.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.sase-1aq.10.7.5.7.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1aq.10.7.5.7.land.md) · **Assignee:** `sase-1aq.10.7.5.7.4.1` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.sase-1aq.10.7.5.7.land` · **Assignee:** `sase-1aq.10.7.5.7.4.1` · **Size:** small
 **Created:** 2026-09-27 05:04:20 EDT · **Closed:** 2026-09-27 05:18:31 EDT
 **Plan:** [202609/1aq\_land\_claims\_cache\_fix\_and\_reconverge.md](https://github.com/sase-org/sase--plans/blob/main/202609/1aq_land_claims_cache_fix_and_reconverge.md)
 
@@ -21,7 +21,7 @@ land_claims_fix: apply the audited host_liveness.rs claims-cache recheck diff in
 
 ## Dependencies
 
-- **Blocks:** [sase-1aq.10.7.5.7.4.2](sase-1aq.10.7.5.7.4.2.md) ◐ · ⧖ 2026-09-27
+- **Blocks:** [sase-1aq.10.7.5.7.4.2](sase-1aq.10.7.5.7.4.2.md) ✓ · ⧖ 2026-09-27
 
 ## Agents
 
@@ -34,3 +34,15 @@ land_claims_fix: apply the audited host_liveness.rs claims-cache recheck diff in
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@da93d01`](https://github.com/sase-org/sase-core/commit/da93d014c1d16cacdaa7e5acac53cbb38c259dcf) | fix(fleet): recheck stale workspace claims before excluding live rows | [sase-1aq.10.7.5.7.4.1](sase-1aq.10.7.5.7.4.1.md) | 2026-09-27 05:19:39 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1aq.10.7.5.7.4.1][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1aq.10.7.5.7.4.1/README.md
+
+<!-- sase:referenced-by:end -->

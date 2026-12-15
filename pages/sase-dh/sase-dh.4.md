@@ -4,7 +4,7 @@
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.rh](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.rh/README.md) · **Assignee:** `sase-dh.4` · **Size:** medium
-**Created:** 2026-08-01 15:07:23 UTC · **Closed:** 2026-08-01 18:09:15 UTC
+**Created:** 2026-08-01 11:07:23 EDT · **Closed:** 2026-08-01 14:09:15 EDT
 **Plan:** [202608/artifact\_persistence\_sidecars.md](https://github.com/sase-org/sase--plans/blob/main/202608/artifact_persistence_sidecars.md)
 
 ## Description
@@ -21,9 +21,9 @@ crosslink: point plan PROMPT bullets at the agents sidecar, point archived promp
 
 ## Dependencies
 
-- **Depends on:** [sase-dh.1](sase-dh.1.md) ✓
-- **Depends on:** [sase-dh.3](sase-dh.3.md) ✓
-- **Blocks:** [sase-dh.5](sase-dh.5.md) ✓
+- **Depends on:** [sase-dh.1](sase-dh.1.md) ✓ · ⧖ 2026-08-01
+- **Depends on:** [sase-dh.3](sase-dh.3.md) ✓ · ⧖ 2026-08-01
+- **Blocks:** [sase-dh.5](sase-dh.5.md) ✓ · ⧖ 2026-08-01
 
 ## Agents
 
@@ -33,6 +33,6 @@ crosslink: point plan PROMPT bullets at the agents sidecar, point archived promp
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`6107515`](https://github.com/sase-org/sase/commit/61075153cbf05a43c58725ffd2cae538de85f8aa) | feat(sdd): cross-link plans and archived prompts | [sase-dh.4](sase-dh.4.md) | 2026-08-01 18:10:58 |
+| sase | [`6107515`](https://github.com/sase-org/sase/commit/61075153cbf05a43c58725ffd2cae538de85f8aa) | feat(sdd): cross-link plans and archived prompts | [sase-dh.4](sase-dh.4.md) | 2026-08-01 14:10:58 EDT |

@@ -79,12 +79,6 @@ PY
 
 [2026-11-30T13:23:00Z · sase-1w1.6.1.land] Completion evidence from the sase-1w1.6.1 land agent (child epic closed; this phase closed with it). Phase scope verified on master 30de41072d: (1) remote bead-gate rows stop duplicating local gates — Rust coverage policy suppresses covered echoes, never creates them, and quietly auto-dismisses existing ones; (2) unique remote bead rows classify into the beads panel so tab rules apply (Telegram regression sase-telegram a528aae proves tab: beads telegram: false skips them); (3) corroboration-only changes stay put via the semantic digest under the Rust store lock; (4) direct remote toasts resolve delivery rules. 264 focused Python tests and the sase-core context/gateway/inbox tests pass. Remaining pre-existing toast overlap between the durable arrival and followed-row paths is task sase-1w2, not part of this phase. Epic-symbols clean. sase-1w1 itself is left to its own land agent.
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1w1.6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1w1.6.md) | [sase-1w1.6](sase-1w1.6.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -92,9 +86,11 @@ PY
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1w1.6.1.land][1] | Need the parent phase scope, notes (measurement baseline), and parent link | 2 |
-| read-by | [agent:toobig-ax.remote_attention.0][2] | Inspect the discovered-issue note after shell quoting altered the submitted text | 3 |
+| read-by | [agent:sase-1w1.land][2] | Need the child scope and notes | 1 |
+| read-by | [agent:toobig-ax.remote_attention.0][3] | Inspect the discovered-issue note after shell quoting altered the submitted text | 3 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.6.1.land/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.toobig-ax.remote_attention.0/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.land/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.toobig-ax.remote_attention.0/README.md
 
 <!-- sase:referenced-by:end -->

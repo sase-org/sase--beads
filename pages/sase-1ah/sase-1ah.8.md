@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202609/e4_landing_remainder.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202609/e4_landing_remainder.md
 
@@ -37,12 +37,6 @@ Follow-ups from the phase notes, and why each was not a new task: the wheel floo
 
 [2026-09-27T11:55:42Z · sase-1ah.8.4.land] Rechecked after child epic sase-1ah.8.4 closed. The prior landing note (#2) named one remaining gap: the published receipt-capable wheel. That is now done: sase-core-rs 0.35.0 (tag v0.35.0, fe1e065, which contains 0cf5147/9f86897/e654e7c) is complete on PyPI, and sase bc7144574 raised the floor to >=0.35.0,<0.36.0 with a fresh-venv PyPI-wheel proof (the receipt: catalog loads, receipt check/test give typed refusals, receipts exits 0). All descendants are closed: 8.1, 8.2, 8.3, and child epic 8.4. Drift: no commits after f7886b1a6 touch src/sase/tool, sase/sase.yml, or the receipt adapter, so no integration edit was needed. Epic-symbols: none. Remaining limitation, carried over from phase 8.3 and accepted by plan phase 3's 'record remaining limitation' clause: no live accept:pass receipt was minted, because just check is still red on active epic sase-1ab's rename drift (recorded there as DISCOVERED ISSUEs, including the proc_wire_schema_version binding gap). The owner check is dated 2026-09-26, next due 2026-10-10. Phase follow-ups were already routed by the prior landing (sase-10d +1, sase-1ab corroboration, existing symvision beads).
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1ah.8.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ah.8.land.md) | [sase-1ah.8](sase-1ah.8.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -50,7 +44,9 @@ Follow-ups from the phase notes, and why each was not a new task: the wheel floo
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:0sz][1] | Find each epic status, child phase, notes, and blockers for the requested stall report | 1 |
+| read-by | [agent:sase-1ah.8.4.land][2] | Need the parent link, descendants, and prior landing note | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.0sz/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ah.8.4.land/README.md
 
 <!-- sase:referenced-by:end -->

@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-ac.6](sase-ac.6.md) / sase-ac.6.4
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ac.6.4` · **Size:** small
-**Created:** 2026-07-28 13:14:50 UTC · **Closed:** 2026-07-28 13:44:00 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ac.6.4` · **Size:** small
+**Created:** 2026-07-28 09:14:50 EDT · **Closed:** 2026-07-28 09:44:00 EDT
 **Plan:** [202607/xprompt\_identity\_landing.md](https://github.com/sase-org/sase--plans/blob/main/202607/xprompt_identity_landing.md)
 
 ## Description
@@ -17,7 +17,7 @@ identity_cache: wire `project_identity`'s process-lifetime caches into the exist
 
 ## Dependencies
 
-- **Blocks:** [sase-ac.6.5](sase-ac.6.5.md) ✓
+- **Blocks:** [sase-ac.6.5](sase-ac.6.5.md) ✓ · ⧖ 2026-07-28
 
 ## Agents
 
@@ -27,7 +27,7 @@ identity_cache: wire `project_identity`'s process-lifetime caches into the exist
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`02eee83`](https://github.com/sase-org/sase/commit/02eee837542948dba30c2327120de3a9c8e6fb3d) | fix: invalidate xprompt identity on project mutations (sase-ac.6.4) | [sase-ac.6.4](sase-ac.6.4.md) | 2026-07-28 13:47:00 |
-| [`sase--plans@bf8c8ed`](https://github.com/sase-org/sase--plans/commit/bf8c8ed1e585ad08d610290939cb14eb9b045b59) | docs: link xprompt identity landing prompt (sase-ac.6.4) | [sase-ac.6.4](sase-ac.6.4.md) | 2026-07-28 13:47:57 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`02eee83`](https://github.com/sase-org/sase/commit/02eee837542948dba30c2327120de3a9c8e6fb3d) | fix: invalidate xprompt identity on project mutations (sase-ac.6.4) | [sase-ac.6.4](sase-ac.6.4.md) | 2026-07-28 09:47:00 EDT |
+| sase--plans | [`sase--plans@bf8c8ed`](https://github.com/sase-org/sase--plans/commit/bf8c8ed1e585ad08d610290939cb14eb9b045b59) | docs: link xprompt identity landing prompt (sase-ac.6.4) | [sase-ac.6.4](sase-ac.6.4.md) | 2026-07-28 09:47:57 EDT |

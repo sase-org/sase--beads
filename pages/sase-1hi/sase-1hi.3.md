@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1hi](README.md) / sase-1hi.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.5n](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.5n.md) · **Assignee:** `sase-1hi.3` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.5n` · **Assignee:** `sase-1hi.3` · **Size:** large
 **Created:** 2026-10-07 18:48:25 EDT · **Closed:** 2026-10-08 00:15:35 EDT
 **Plan:** [202610/plan\_decisions.md](https://github.com/sase-org/sase--plans/blob/main/202610/plan_decisions.md)
 
@@ -45,6 +45,6 @@ gate: move the sase-core pin, adapt the Python wire and Archived mode, scaffold 
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1hi.3--2][1] | record verification results and close gate-phase bead | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1hi.3.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1hi.3.md
 
 <!-- sase:referenced-by:end -->

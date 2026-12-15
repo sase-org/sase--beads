@@ -27,12 +27,6 @@ handoff-wire: add a handoff descriptor to the sase-core finalizer context, a car
 - **Blocks:** [sase-1pj.5](sase-1pj.5.md) ✓ · ⧖ 2026-10-28
 - **Blocks:** [sase-1pj.7](sase-1pj.7.md) ✓ · ⧖ 2026-10-28
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1pj.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1pj.2.md) | [sase-1pj.2](sase-1pj.2.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

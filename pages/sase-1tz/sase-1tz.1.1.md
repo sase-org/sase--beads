@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202611/outage_disk_attribution_and_held_workspaces.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 6 automatic references — see [Referenced By](#referenced-by)._
+_Plus 7 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202611/outage_disk_attribution_and_held_workspaces.md
 
@@ -55,6 +55,7 @@ Disk inventory reports unmeasured owners as unknown rather than 0 B, and measure
 | read-by | [agent:sase-1tz.1.1.6][4] | Need parent epic DECISIONS that this phase must honor | 2 |
 | read-by | [agent:sase-1tz.1.1.7][5] | Need epic decisions and design constraints for phase implementation | 1 |
 | read-by | [agent:sase-1tz.1.1.land][6] | Need the epic scope, children, and linked plan file | 1 |
+| read-by | [agent:sase-1tz.land][7] | Epic landing: review child epic close note and follow-up triage | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1tz.1.1.1/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1tz.1.1.2/README.md
@@ -62,5 +63,6 @@ Disk inventory reports unmeasured owners as unknown rather than 0 B, and measure
 [4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1tz.1.1.6/README.md
 [5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1tz.1.1.7/README.md
 [6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1tz.1.1.land/README.md
+[7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1tz.land/README.md
 
 <!-- sase:referenced-by:end -->

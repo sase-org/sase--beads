@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-um](README.md) / sase-um.9
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-um.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-um.land.md) · **Assignee:** `sase-um.9.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-um.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-um.land.md) · **Assignee:** `sase-um.9.land`
 **Created:** 2026-08-28 15:48:57 EDT · **Closed:** 2026-08-29 14:32:20 EDT
 **Plan:** [202608/release\_gate\_completion.md](https://github.com/sase-org/sase--plans/blob/main/202608/release_gate_completion.md)
 
@@ -111,3 +111,9 @@ epic.
 `sase bead epic-symbols sase-um.9` reports no --epic-symbol entries; `just symvision`
 is clean (the one remaining --epic-symbol line is keyed to sase-n4, a different
 in-progress epic).
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-um.9.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-um.9.land.md) | [sase-um.9](sase-um.9.md) | 0 |

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1df](README.md) / sase-1df.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.3g](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.3g.md) · **Assignee:** `sase-1df.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.3g` · **Assignee:** `sase-1df.3` · **Size:** medium
 **Created:** 2026-09-30 08:47:20 EDT · **Closed:** 2026-09-30 10:53:21 EDT
 **Plan:** [202609/jinja\_variable\_completion.md](https://github.com/sase-org/sase--plans/blob/main/202609/jinja_variable_completion.md)
 
@@ -44,6 +44,6 @@ assist: combine catalog and scope into ranked, fuzzy-matched candidates with ava
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1df.3][1] | Need the phase scope and design file | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1df.3/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1df.3/README.md
 
 <!-- sase:referenced-by:end -->

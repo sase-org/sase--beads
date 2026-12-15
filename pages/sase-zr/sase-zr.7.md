@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-zr](README.md) / sase-zr.7
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.07](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.apollo.07.md) · **Assignee:** `sase-zr.7.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.07` · **Assignee:** `sase-zr.7.land`
 **Created:** 2026-09-16 14:25:08 EDT · **Closed:** 2026-09-20 13:01:08 EDT
 **Plan:** [202609/sase\_zr\_close\_out.md](https://github.com/sase-org/sase--plans/blob/main/202609/sase_zr_close_out.md)
 

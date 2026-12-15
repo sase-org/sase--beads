@@ -48,7 +48,9 @@ agy-hydrogen-catalog: in the sase repo, add the four Hydrogen slugs and their hy
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1ss.1--1][1] | Verify phase scope before closing after green check | 1 |
+| read-by | [agent:sase-1ss.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ss.1.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ss.land/README.md
 
 <!-- sase:referenced-by:end -->

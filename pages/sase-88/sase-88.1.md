@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-88](README.md) / sase-88.1
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-88.1` · **Size:** small
-**Created:** 2026-07-20 15:40:54 UTC · **Closed:** 2026-07-20 15:51:07 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-88.1` · **Size:** small
+**Created:** 2026-07-20 11:40:54 EDT · **Closed:** 2026-07-20 11:51:07 EDT
 **Plan:** [202607/phase\_plan\_parent\_links.md](https://github.com/sase-org/sase--plans/blob/main/202607/phase_plan_parent_links.md)
 
 ## Description
@@ -13,11 +13,11 @@
 
 ## Notes
 
-COMMIT: 298eb75
+[2026-07-20T15:52:37Z · bryanbugyi34@gmail.com] COMMIT: 298eb75
 
 ## Dependencies
 
-- **Blocks:** [sase-88.2](sase-88.2.md) ✓
+- **Blocks:** [sase-88.2](sase-88.2.md) ✓ · ⧖ 2026-07-20
 
 ## Agents
 
@@ -27,6 +27,6 @@ COMMIT: 298eb75
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`sase-core@298eb75`](https://github.com/sase-org/sase-core/commit/298eb750d5995341088b528e729808380f162ce2) | feat(plan): expose managed bead links (sase-88.1) | [sase-88.1](sase-88.1.md) | 2026-07-20 15:52:37 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@298eb75`](https://github.com/sase-org/sase-core/commit/298eb750d5995341088b528e729808380f162ce2) | feat(plan): expose managed bead links (sase-88.1) | [sase-88.1](sase-88.1.md) | 2026-07-20 11:52:37 EDT |

@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-1ef
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0v2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0v2.md) · **Assignee:** `sase-1ef.land`
-**Created:** 2026-10-01 15:31:45 EDT
+**Created:** 2026-10-01 15:31:45 EDT · **Closed:** 2026-10-02 07:36:24 EDT
 **Plan:** [202610/pager\_version\_clarity.md](https://github.com/sase-org/sase--plans/blob/main/202610/pager_version_clarity.md)
 
 <!-- sase:links:start -->
@@ -13,11 +13,13 @@
 
 | Relation | Artifact | Why |
 | --- | --- | --- |
-| related | [bead:sase-1ep][1] | Active pager version-clarity epic whose remaining-work tale edits the time band (_time_band_*.py) and pager history chrome; coordinate edits to band label handling |
+| implemented-by | [plan:202610/pager_version_clarity.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:sase-1ep][2] | Active pager version-clarity epic whose remaining-work tale edits the time band (_time_band_*.py) and pager history chrome; coordinate edits to band label handling |
 
-_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
-[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1ep/README.md
+[1]: https://github.com/sase-org/sase--plans/blob/main/202610/pager_version_clarity.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1ep/README.md
 
 <!-- sase:links:end -->
 
@@ -45,7 +47,7 @@ Whenever the SASE pager shows a memory or instruction file, one glance tells you
 
 ```mermaid
 flowchart TD
-    n0["sase-1ef: Pager version clarity: always know which memory version you are reading [in_progress]"]
+    n0["sase-1ef: Pager version clarity: always know which memory version you are reading [closed]"]
     n1["sase-1ef.1: One version identity model, honest numbering, and reliable attachment [closed]"]
     n2["sase-1ef.2: State pill, past frame, destination footer, and versioned trail [closed]"]
     n3["sase-1ef.3: Time band with playhead scrubber, explicit diff endpoints, and tombstone chrome [closed]"]
@@ -91,12 +93,16 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1ef.1--2][1] | parent epic scope | 1 |
-| read-by | [agent:sase-1ef.3][2] | Need epic scope for band phase | 1 |
-| read-by | [agent:sase-1eg.land][3] | Check whether pager history/timeband golden drift is already recorded as sase-1ef remaining work | 2 |
+| read-by | [agent:research.3c.cld][1] | Research for TUI memory history design: follow-up context | 1 |
+| read-by | [agent:research.3c.grk][2] | Need pager version-clarity, three-pane, and pager-speed epics that constrain TUI memory-history design | 1 |
+| read-by | [agent:sase-1ef.1--2][3] | parent epic scope | 1 |
+| read-by | [agent:sase-1ef.3][4] | Need epic scope for band phase | 1 |
+| read-by | [agent:sase-1eg.land][5] | Check whether pager history/timeband golden drift is already recorded as sase-1ef remaining work | 2 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ef.1.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ef.3/README.md
-[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1eg.land/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.3c.cld/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.3c.grk/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ef.1.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ef.3/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1eg.land/README.md
 
 <!-- sase:referenced-by:end -->

@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-b5](README.md) / sase-b5.2
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b5.2` · **Size:** small
-**Created:** 2026-07-30 11:20:12 UTC · **Closed:** 2026-07-30 12:38:20 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b5.2` · **Size:** small
+**Created:** 2026-07-30 07:20:12 EDT · **Closed:** 2026-07-30 08:38:20 EDT
 **Plan:** [202607/bead\_page\_association\_anchors.md](https://github.com/sase-org/sase--plans/blob/main/202607/bead_page_association_anchors.md)
 
 ## Description
@@ -17,9 +17,9 @@ publish: stop letting the committing repository masquerade as the primary reposi
 
 ## Dependencies
 
-- **Depends on:** [sase-b5.1](sase-b5.1.md) ✓
-- **Blocks:** [sase-b5.4](sase-b5.4.md) ✓
-- **Blocks:** [sase-b5.5](sase-b5.5.md) ✓
+- **Depends on:** [sase-b5.1](sase-b5.1.md) ✓ · ⧖ 2026-07-30
+- **Blocks:** [sase-b5.4](sase-b5.4.md) ✓ · ⧖ 2026-07-30
+- **Blocks:** [sase-b5.5](sase-b5.5.md) ✓ · ⧖ 2026-07-30
 
 ## Agents
 
@@ -29,6 +29,6 @@ publish: stop letting the committing repository masquerade as the primary reposi
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`5ba1f08`](https://github.com/sase-org/sase/commit/5ba1f08d0262d14300f295b60b8fee2df3866d50) | fix: anchor bead page publication on primary checkout | [sase-b5.2](sase-b5.2.md) | 2026-07-30 12:39:39 |
+| sase | [`5ba1f08`](https://github.com/sase-org/sase/commit/5ba1f08d0262d14300f295b60b8fee2df3866d50) | fix: anchor bead page publication on primary checkout | [sase-b5.2](sase-b5.2.md) | 2026-07-30 08:39:39 EDT |

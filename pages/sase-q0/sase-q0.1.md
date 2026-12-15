@@ -3,9 +3,21 @@
 [Bead Pages](../README.md) / [sase-q0](README.md) / sase-q0.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.06g](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.06g.md) · **Assignee:** `sase-q0.1` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.06g](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.06g.md) · **Assignee:** `sase-q0.1` · **Size:** small
 **Created:** 2026-08-18 13:44:18 EDT · **Closed:** 2026-08-18 14:23:27 EDT
 **Plan:** [202608/workspace\_exclusivity.md](https://github.com/sase-org/sase--plans/blob/main/202608/workspace_exclusivity.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:sase-qb][1] | that phase modified both src/sase/ace/tui/actions/agents/_dismiss_persistence.py and tests/test_agent_dismiss_persistence.py, which is how the collection error was first noticed. RELATED: sase-m9.3.1.4 — the commit (8c4840458) that delet... |
+
+[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-qb/README.md
+
+<!-- sase:links:end -->
 
 ## Description
 

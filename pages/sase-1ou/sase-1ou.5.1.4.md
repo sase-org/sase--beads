@@ -62,7 +62,9 @@ review-execute: obtain rotation confirmation and explicit approval of the concre
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1ou.5.1.land][1] | Need the child scope and notes | 1 |
+| read-by | [agent:sase-1ou.6.land--3][2] | Recheck every nested descendant and note for parent readiness | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ou.5.1.land/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ou.6.land.md
 
 <!-- sase:referenced-by:end -->

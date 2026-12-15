@@ -6,6 +6,28 @@
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-ps.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-ps.land/README.md) · **Assignee:** `sase-q2` · **Size:** medium
 **Created:** 2026-08-18 14:42:33 EDT · **Closed:** 2026-08-18 16:16:56 EDT
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:sase-1pw][1] | Earlier suite-gate fix bounded wedged holders; this task is waiter fairness in the same lease code |
+| related | [bead:sase-ib.6][2] | the closed phase that built the host-global worker-token pool's fair split between concurrent runs. It is the code this task extends: fair allocation among live claimants already works, what is missing is any bound on a claimant that sto... |
+| related | [bead:sase-lc][3] | 'Flake gate counts audit failures from dirty workspaces, so one agent's in-progress edit blocks everyone's check-full'. Same failure shape (one agent's local state degrades every other agent's verification gate) and same misattribution r... |
+| related | [bead:sase-q7][4] | the closed task whose fix (f7e6acbf6, reclaim wedged suite-gate worker-token grants) grew tests/_suite_gate.py past the 1000-line toobig limit. Read it before splitting the module so the holder-reclamation logic stays intact. |
+| related | [bead:sase-qp][5] | the closed task whose fix (f7e6acbf6) introduced heartbeat-based reclamation and this test; the reclaim rule itself is what this node guards, so fix the test's timing dependence rather than loosening the rule. |
+
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1pw/README.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-ib/sase-ib.6.md
+[3]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-lc/README.md
+[4]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-q7/README.md
+[5]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-qp/README.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 The pytest suite gate reclaims a token only when the holding process *dies* -- `flock` on `token-NNN.lock` does that for free. There is no bound on how long a *live* process may hold a grant, and no health, age, or progress check on a holder. One wedged run therefore removes its whole grant from the host pool permanently, and the only recovery is a human noticing and killing the process.
@@ -93,6 +115,10 @@ half-consumed for a day, as it has here, before anyone looks.
 
 [2026-08-18T20:19:00Z · sase-q2] Verified the uncommitted holder-bound suite-gate fix: progress heartbeats on collection and completed calls, SASE_TEST_GATE_STALE (30m) and SASE_TEST_GATE_MAX_HOLD (4h) reclaim via holder watchdog self-release and waiter SIGTERM/SIGKILL after /proc starttime check, waiting/timeout messages include age/heartbeat/reclaim reason, execv adopts inherited lock FDs only when LEASE_PID matches. Closing again so the published close is confirmed before commit.
 
+[2026-08-25T22:04:09Z · bryanbugyi34@gmail.com] MIGRATED: linked as related/sase-lc
+
+[2026-08-25T22:04:10Z · bryanbugyi34@gmail.com] MIGRATED: linked as related/sase-ib.6
+
 ## +1 Evidence
 
 > **+1** by `06n` · 2026-08-18 15:39:32 EDT
@@ -118,3 +144,17 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`f7e6acb`](https://github.com/sase-org/sase/commit/f7e6acbf604a3515ab66d1587462ba89852d195e) | fix(tests): reclaim wedged suite-gate worker-token grants | [sase-q2](README.md) | 2026-08-18 16:19:54 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1tc.3.1.6.3][1] | Determine whether the existing pytest suite-gate task tracks the intermittent scoped failures | 1 |
+| read-by | [agent:toobig-8o.panel_spread.0][2] | Check whether this prior Symvision failure tracks the same stale epic-symbol cleanup work | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1tc.3.1.6.3/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.toobig-8o.panel_spread.0/README.md
+
+<!-- sase:referenced-by:end -->

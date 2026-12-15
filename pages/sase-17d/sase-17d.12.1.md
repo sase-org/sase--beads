@@ -39,7 +39,9 @@ files-spread-probe: fix DeckPanelFilesMixin.on_worker_state_changed so the Files
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-17d.12.1][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-17d.12.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-17d.12.1/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-17d.12.land/README.md
 
 <!-- sase:referenced-by:end -->

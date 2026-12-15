@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-b7](README.md) / sase-b7.1
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b7.1` · **Size:** medium
-**Created:** 2026-07-30 12:52:52 UTC · **Closed:** 2026-07-30 13:21:23 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b7.1` · **Size:** medium
+**Created:** 2026-07-30 08:52:52 EDT · **Closed:** 2026-07-30 09:21:23 EDT
 **Plan:** [202607/vcs\_backed\_artifact\_capture.md](https://github.com/sase-org/sase--plans/blob/main/202607/vcs_backed_artifact_capture.md)
 
 ## Description
@@ -17,7 +17,7 @@ core-record: add the three VCS-provenance fields and an optional stored path to 
 
 ## Dependencies
 
-- **Blocks:** [sase-b7.3](sase-b7.3.md) ✓
+- **Blocks:** [sase-b7.3](sase-b7.3.md) ✓ · ⧖ 2026-07-30
 
 ## Agents
 
@@ -27,6 +27,6 @@ core-record: add the three VCS-provenance fields and an optional stored path to 
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase-core | [`sase-core@ee287b0`](https://github.com/sase-org/sase-core/commit/ee287b0523c8d611e9ce7935fc2a534287b7b104) | feat!: materialize VCS-backed artifact files | [sase-b7.1](sase-b7.1.md) | 2026-07-30 13:22:25 |
+| sase-core | [`sase-core@ee287b0`](https://github.com/sase-org/sase-core/commit/ee287b0523c8d611e9ce7935fc2a534287b7b104) | feat!: materialize VCS-backed artifact files | [sase-b7.1](sase-b7.1.md) | 2026-07-30 09:22:25 EDT |

@@ -3,8 +3,8 @@
 [Bead Pages](../README.md) / [sase-s2](README.md) / sase-s2.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0an](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0an.md) · **Assignee:** `sase-s2.1` · **Size:** medium
-**Created:** 2026-08-22 12:48:39 UTC · **Closed:** 2026-08-22 13:21:18 UTC
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0an](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0an.md) · **Assignee:** `sase-s2.1` · **Size:** medium
+**Created:** 2026-08-22 08:48:39 EDT · **Closed:** 2026-08-22 09:21:18 EDT
 **Plan:** [202608/plan\_approval\_launch\_reliability.md](https://github.com/sase-org/sase--plans/blob/main/202608/plan_approval_launch_reliability.md)
 
 ## Description
@@ -31,4 +31,4 @@ archive-ownership: establish one host-owned canonical plan archive operation, pu
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`209375b`](https://github.com/sase-org/sase/commit/209375b22e8a90f5fa46e2d5e5e4ea5deec7f170) | fix(plan): publish archives before approval responses | [sase-s2.1](sase-s2.1.md) | 2026-08-22 13:22:44 UTC |
+| sase | [`209375b`](https://github.com/sase-org/sase/commit/209375b22e8a90f5fa46e2d5e5e4ea5deec7f170) | fix(plan): publish archives before approval responses | [sase-s2.1](sase-s2.1.md) | 2026-08-22 09:22:44 EDT |

@@ -20,18 +20,6 @@ feed-host: add feed.host/feed.host_ssh config, an SSH transport that streams a r
 - **Blocks:** [sase-1g7.3](sase-1g7.3.md) ✓ · ⧖ 2026-10-04
 - **Blocks:** [sase-1g7.4](sase-1g7.4.md) ✓ · ⧖ 2026-10-04
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1g7.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1g7.1/README.md) | [sase-1g7.1](sase-1g7.1.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| sase-listen | [`sase-listen@0e03944`](https://github.com/sase-org/sase-listen/commit/0e0394432210d4d7c7729328c79a4120189b0253) | feat(feed): publish episodes to one SSH feed host from any machine | [sase-1g7.1](sase-1g7.1.md) | 2026-10-04 19:39:21 EDT |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -39,7 +27,9 @@ feed-host: add feed.host/feed.host_ssh config, an SSH transport that streams a r
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1g7.1][1] | Confirm the phase bead closed after sase bead close | 3 |
+| read-by | [agent:sase-1g7.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1g7.1/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1g7.land/README.md
 
 <!-- sase:referenced-by:end -->

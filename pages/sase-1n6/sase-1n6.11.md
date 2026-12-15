@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202611/e2_steward_train_completion.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202611/e2_steward_train_completion.md
 
@@ -37,8 +37,16 @@ The release steward can actually merge a release PR and start release.yml at the
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1n6.11.2][1] | Need parent epic DECISIONS, phases, and remaining work | 1 |
+| read-by | [agent:1cc][1] | See E2 completion epic children and any new phase owning the fresh-tag identity fix | 1 |
+| read-by | [agent:research.3a.cld][2] | Check scope of active athena epic to avoid conflicts when ranking task beads | 1 |
+| read-by | [agent:research.3a.gem][3] | Audit check for ongoing epics to avoid conflict | 1 |
+| read-by | [agent:research.3a.grk][4] | Need live epic scopes and high-impact candidate task details to rank work without colliding with in-flight epics | 1 |
+| read-by | [agent:sase-1n6.11.2][5] | Need parent epic DECISIONS, phases, and remaining work | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1n6.11.2/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1cc/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.3a.cld/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.3a.gem/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.3a.grk/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1n6.11.2/README.md
 
 <!-- sase:referenced-by:end -->

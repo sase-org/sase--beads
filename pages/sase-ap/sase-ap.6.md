@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-ap](README.md) / sase-ap.6
 
-**Status:** ✓ closed · **Resolution:** canceled · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ap.6` · **Size:** small
-**Created:** 2026-07-29 12:28:08 UTC · **Closed:** 2026-07-29 12:35:28 UTC
+**Status:** ✓ closed · **Resolution:** canceled · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ap.6` · **Size:** small
+**Created:** 2026-07-29 08:28:08 EDT · **Closed:** 2026-07-29 08:35:28 EDT
 **Plan:** [202607/agent\_id\_reference\_syntax.md](https://github.com/sase-org/sase--plans/blob/main/202607/agent_id_reference_syntax.md)
 
 ## Description

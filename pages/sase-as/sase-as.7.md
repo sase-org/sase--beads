@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-as](README.md) / sase-as.7
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-as.7` · **Size:** medium
-**Created:** 2026-07-29 14:31:23 UTC · **Closed:** 2026-07-29 14:52:07 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-as.7` · **Size:** medium
+**Created:** 2026-07-29 10:31:23 EDT · **Closed:** 2026-07-29 10:52:07 EDT
 **Plan:** [202607/artifact\_tranche\_zero\_and\_generic\_sidecar\_roles.md](https://github.com/sase-org/sase--plans/blob/main/202607/artifact_tranche_zero_and_generic_sidecar_roles.md)
 
 ## Description
@@ -17,7 +17,7 @@ core-corpora: teach the Rust plan reader to scan caller-supplied `(root, kind)` 
 
 ## Dependencies
 
-- **Blocks:** [sase-as.8](sase-as.8.md) ✓
+- **Blocks:** [sase-as.8](sase-as.8.md) ✓ · ⧖ 2026-07-29
 
 ## Agents
 
@@ -27,6 +27,6 @@ core-corpora: teach the Rust plan reader to scan caller-supplied `(root, kind)` 
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`sase-core@13cb8b7`](https://github.com/sase-org/sase-core/commit/13cb8b72e5bdae6ad3ebb7af0cee597cc79f4cd2) | feat(plan): support explicit document corpora | [sase-as.7](sase-as.7.md) | 2026-07-29 14:53:39 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@13cb8b7`](https://github.com/sase-org/sase-core/commit/13cb8b72e5bdae6ad3ebb7af0cee597cc79f4cd2) | feat(plan): support explicit document corpora | [sase-as.7](sase-as.7.md) | 2026-07-29 10:53:39 EDT |

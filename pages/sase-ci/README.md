@@ -4,8 +4,20 @@
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.qh](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.qh/README.md) · **Assignee:** `sase-ci.land`
-**Created:** 2026-07-31 16:13:10 UTC · **Closed:** 2026-07-31 17:01:03 UTC
+**Created:** 2026-07-31 12:13:10 EDT · **Closed:** 2026-07-31 13:01:03 EDT
 **Plan:** [202607/telegram\_generic\_gate\_support.md](https://github.com/sase-org/sase--plans/blob/main/202607/telegram_generic_gate_support.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202607/telegram_generic_gate_support.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202607/telegram_generic_gate_support.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -21,11 +33,11 @@ Telegram renders and resolves every registered notification-gate kind — includ
 
 ## Phases
 
-| Bead | Title | Status | Size | Agents | Commits |
-|---|---|---|---|---:|---:|
-| [sase-ci.1](sase-ci.1.md) | Adapter-owned gate capabilities and in-repo adoption | ✓ closed | medium | 1 | 1 |
-| [sase-ci.2](sase-ci.2.md) | Registry-driven gate rendering and resolution in sase-telegram | ✓ closed | medium | 1 | 1 |
-| [sase-ci.3](sase-ci.3.md) | Optional-feedback affordance for Telegram gate branches | ✓ closed | small | 1 | 1 |
+| Bead | Title | Status | Size | Created | Agents | Commits |
+|---|---|---|---|---|---:|---:|
+| [sase-ci.1](sase-ci.1.md) | Adapter-owned gate capabilities and in-repo adoption | ✓ closed | medium | 2026-07-31 | 1 | 1 |
+| [sase-ci.2](sase-ci.2.md) | Registry-driven gate rendering and resolution in sase-telegram | ✓ closed | medium | 2026-07-31 | 0 | 0 |
+| [sase-ci.3](sase-ci.3.md) | Optional-feedback affordance for Telegram gate branches | ✓ closed | small | 2026-07-31 | 0 | 0 |
 
 ## Lineage
 
@@ -47,15 +59,11 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-ci.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-ci.1/README.md) | [sase-ci.1](sase-ci.1.md) | 1 |
-| [bbugyi200.athena.sase-ci.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-ci.2/README.md) | [sase-ci.2](sase-ci.2.md) | 1 |
-| [bbugyi200.athena.sase-ci.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-ci.3/README.md) | [sase-ci.3](sase-ci.3.md) | 1 |
 | [bbugyi200.athena.sase-ci.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-ci.land/README.md) | [sase-ci](README.md) | 1 |
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`6e5b360`](https://github.com/sase-org/sase/commit/6e5b36028a879f2f86d2678d7d07dde30970ebef) | feat: derive gate behavior from adapter capabilities | [sase-ci.1](sase-ci.1.md) | 2026-07-31 16:28:17 |
-| sase-telegram | [`sase-telegram@c3e6d16`](https://github.com/sase-org/sase-telegram/commit/c3e6d16ab342de959478f2e894ad105b56ba688e) | feat: drive Telegram gates from adapter registry | [sase-ci.2](sase-ci.2.md) | 2026-07-31 16:38:49 |
-| sase-telegram | [`sase-telegram@0e73e3a`](https://github.com/sase-org/sase-telegram/commit/0e73e3a926605a94a60a74b0ed4d1b85dfcee5f1) | feat: add optional-feedback button to Telegram gate keyboards | [sase-ci.3](sase-ci.3.md) | 2026-07-31 16:47:00 |
-| sase--plans | [`sase--plans@7557d6f`](https://github.com/sase-org/sase--plans/commit/7557d6fcbcb381b6407023cae85f735c5254dc3a) | docs: finalize Telegram generic gate support plan | [sase-ci](README.md) | 2026-07-31 17:04:16 |
+| sase | [`6e5b360`](https://github.com/sase-org/sase/commit/6e5b36028a879f2f86d2678d7d07dde30970ebef) | feat: derive gate behavior from adapter capabilities | [sase-ci.1](sase-ci.1.md) | 2026-07-31 12:28:17 EDT |
+| sase--plans | [`sase--plans@7557d6f`](https://github.com/sase-org/sase--plans/commit/7557d6fcbcb381b6407023cae85f735c5254dc3a) | docs: finalize Telegram generic gate support plan | [sase-ci](README.md) | 2026-07-31 13:04:16 EDT |

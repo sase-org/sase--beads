@@ -2,10 +2,22 @@
 
 [Bead Pages](../README.md) / sase-a2
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-a2.land`
-**Created:** 2026-07-27 16:51:08 UTC · **Closed:** 2026-07-27 17:41:00 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-a2.land`
+**Created:** 2026-07-27 12:51:08 EDT · **Closed:** 2026-07-27 13:41:00 EDT
 **Plan:** [202607/ci\_watch\_chop.md](https://github.com/sase-org/sase--plans/blob/main/202607/ci_watch_chop.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202607/ci_watch_chop.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202607/ci_watch_chop.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -13,11 +25,11 @@ A bugyi_chop_ci_watch script chop sweeps GitHub Actions health for all SASE repo
 
 ## Phases
 
-| Bead | Title | Status | Size | Agents | Commits |
-|---|---|---|---|---:|---:|
-| [sase-a2.1](sase-a2.1.md) | Thread source and dry\_run into the chop script contract | ✓ closed | small | 1 | 1 |
-| [sase-a2.2](sase-a2.2.md) | Implement bugyi\_chop\_ci\_watch in bugyi-chops | ✓ closed | medium | 0 | 0 |
-| [sase-a2.3](sase-a2.3.md) | Configure the athena ci\_watch lane and deploy | ✓ closed | small | 0 | 0 |
+| Bead | Title | Status | Size | Created | Agents | Commits |
+|---|---|---|---|---|---:|---:|
+| [sase-a2.1](sase-a2.1.md) | Thread source and dry\_run into the chop script contract | ✓ closed | small | 2026-07-27 | 1 | 1 |
+| [sase-a2.2](sase-a2.2.md) | Implement bugyi\_chop\_ci\_watch in bugyi-chops | ✓ closed | medium | 2026-07-27 | 0 | 0 |
+| [sase-a2.3](sase-a2.3.md) | Configure the athena ci\_watch lane and deploy | ✓ closed | small | 2026-07-27 | 0 | 0 |
 
 ## Lineage
 
@@ -42,7 +54,7 @@ flowchart TD
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`f15c05d`](https://github.com/sase-org/sase/commit/f15c05dc6cb8b9c7a6b5564655a676a3d3257e6f) | feat(axe): expose chop run source and dry-run state (sase-a2.1) | [sase-a2.1](sase-a2.1.md) | 2026-07-27 17:31:36 |
-| [`sase--plans@4f9e67c`](https://github.com/sase-org/sase--plans/commit/4f9e67c122defd1e3bcbeb37a6a78ac2d3f94d3e) | chore(plans): mark ci watch epic done (sase-a2) | [sase-a2](README.md) | 2026-07-27 17:43:24 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`f15c05d`](https://github.com/sase-org/sase/commit/f15c05dc6cb8b9c7a6b5564655a676a3d3257e6f) | feat(axe): expose chop run source and dry-run state (sase-a2.1) | [sase-a2.1](sase-a2.1.md) | 2026-07-27 13:31:36 EDT |
+| sase--plans | [`sase--plans@4f9e67c`](https://github.com/sase-org/sase--plans/commit/4f9e67c122defd1e3bcbeb37a6a78ac2d3f94d3e) | chore(plans): mark ci watch epic done (sase-a2) | [sase-a2](README.md) | 2026-07-27 13:43:24 EDT |

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-19f](README.md) / sase-19f.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.1o](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.1o.md) · **Assignee:** `sase-19f.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.1o` · **Assignee:** `sase-19f.4` · **Size:** medium
 **Created:** 2026-09-25 12:24:40 EDT · **Closed:** 2026-09-25 19:43:08 EDT
 **Plan:** [202609/queue\_capacity\_multiplier.md](https://github.com/sase-org/sase--plans/blob/main/202609/queue_capacity_multiplier.md)
 
@@ -23,8 +23,14 @@ sase-surfaces: render multiplier capacities as `c1.5x` badges with resolved unit
 
 - **Depends on:** [sase-19f.3](sase-19f.3.md) ✓ · ⧖ 2026-09-25
 
-## Agents
+<!-- sase:referenced-by:start -->
 
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.sase-19f.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-19f.4.md) | [sase-19f.4](sase-19f.4.md) | 0 |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-19f.6.4.land][1] | Need ancestor descendant notes and scope for final landing check | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-19f.6.4.land/README.md
+
+<!-- sase:referenced-by:end -->

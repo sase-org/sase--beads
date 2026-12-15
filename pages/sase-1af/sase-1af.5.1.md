@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1af.5](sase-1af.5.md) / sase-1af.5.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.sase-1af.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1af.land.md) · **Assignee:** `sase-1af.5.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.sase-1af.land` · **Assignee:** `sase-1af.5.1` · **Size:** medium
 **Created:** 2026-09-26 11:43:26 EDT · **Closed:** 2026-09-26 12:30:59 EDT
 **Plan:** [202609/services\_source\_visual\_completion.md](https://github.com/sase-org/sase--plans/blob/main/202609/services_source_visual_completion.md)
 
@@ -36,7 +36,9 @@ source_visual_verification: add reviewed Services source-combination PNGs and re
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1af.5.1][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-1af.5.land][2] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1af.5.1/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1af.5.1/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1af.5.land/README.md
 
 <!-- sase:referenced-by:end -->

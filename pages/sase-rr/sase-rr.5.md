@@ -3,9 +3,23 @@
 [Bead Pages](../README.md) / [sase-rr](README.md) / sase-rr.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-rr.land--2](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-rr.land.md) · **Assignee:** `sase-rr.5.land`
-**Created:** 2026-08-21 20:27:11 UTC · **Closed:** 2026-08-21 23:21:56 UTC
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-rr.land--2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-rr.land.md) · **Assignee:** `sase-rr.5.land`
+**Created:** 2026-08-21 16:27:11 EDT · **Closed:** 2026-08-21 19:21:56 EDT
 **Plan:** [202608/finalizer\_integrity\_closeout.md](https://github.com/sase-org/sase--plans/blob/main/202608/finalizer_integrity_closeout.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/finalizer_integrity_closeout.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/finalizer_integrity_closeout.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -19,4 +33,16 @@ Make unconditional host-owned finalizers enforce their sealed plan and execution
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-rr.5.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-rr.5.land.md) | [sase-rr.5](sase-rr.5.md) | 0 |
+| [bbugyi200.athena.sase-rr.5.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-rr.5.land.md) | [sase-rr.5](sase-rr.5.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:au--code][1] | Check the finalizer integrity child epic for ownership of the reported recovery-assessment lint finding | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.au.md
+
+<!-- sase:referenced-by:end -->

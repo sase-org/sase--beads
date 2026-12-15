@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-aj](README.md) / sase-aj.4
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-aj.4` · **Size:** medium
-**Created:** 2026-07-28 20:21:43 UTC · **Closed:** 2026-07-28 20:47:01 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-aj.4` · **Size:** medium
+**Created:** 2026-07-28 16:21:43 EDT · **Closed:** 2026-07-28 16:47:01 EDT
 **Plan:** [202607/beads\_commit\_consolidation.md](https://github.com/sase-org/sase--plans/blob/main/202607/beads_commit_consolidation.md)
 
 ## Description
@@ -17,7 +17,7 @@ detproj: make `issues.jsonl` and every other regenerated projection byte-stable 
 
 ## Dependencies
 
-- **Depends on:** [sase-aj.1](sase-aj.1.md) ✓
+- **Depends on:** [sase-aj.1](sase-aj.1.md) ✓ · ⧖ 2026-07-28
 
 ## Agents
 
@@ -27,6 +27,6 @@ detproj: make `issues.jsonl` and every other regenerated projection byte-stable 
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`sase-core@112a645`](https://github.com/sase-org/sase-core/commit/112a6450f45ee39893b2708dad49c1e137993196) | fix(beads): stabilize regenerated projection ordering | [sase-aj.4](sase-aj.4.md) | 2026-07-28 20:48:36 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@112a645`](https://github.com/sase-org/sase-core/commit/112a6450f45ee39893b2708dad49c1e137993196) | fix(beads): stabilize regenerated projection ordering | [sase-aj.4](sase-aj.4.md) | 2026-07-28 16:48:36 EDT |

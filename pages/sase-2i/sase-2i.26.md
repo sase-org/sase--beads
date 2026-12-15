@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-2i](README.md) / sase-2i.26
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com`
-**Created:** 2026-05-09 19:01:05 UTC · **Closed:** 2026-05-09 20:54:41 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com`
+**Created:** 2026-05-09 15:01:05 EDT · **Closed:** 2026-05-09 16:54:41 EDT
 **Plan:** [202605/docs\_markdown\_accuracy\_and\_clarity.md](https://github.com/sase-org/sase--plans/blob/main/202605/docs_markdown_accuracy_and_clarity.md)
 
 ## Description
@@ -17,15 +17,15 @@ If this is a docs/images prompt sidecar, verify the prompt, intended alt text, t
 
 ## Notes
 
-COMMIT: e56a64e4
+[2026-05-09T19:01:05Z · bryanbugyi34@gmail.com] COMMIT: e56a64e4
 
 ## Dependencies
 
-- **Depends on:** [sase-2i.23](sase-2i.23.md) ✓
-- **Blocks:** [sase-2i.29](sase-2i.29.md) ✓
+- **Depends on:** [sase-2i.23](sase-2i.23.md) ✓ · ⧖ 2026-05-09
+- **Blocks:** [sase-2i.29](sase-2i.29.md) ✓ · ⧖ 2026-05-09
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`72c8019`](https://github.com/sase-org/sase/commit/72c80190444049415049ae11226e366a73a26cf4) | chore: clarify ChangeSpec query language docs (sase-2i.26) | [sase-2i.26](sase-2i.26.md) | 2026-05-09 20:54:53 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`72c8019`](https://github.com/sase-org/sase/commit/72c80190444049415049ae11226e366a73a26cf4) | chore: clarify ChangeSpec query language docs (sase-2i.26) | [sase-2i.26](sase-2i.26.md) | 2026-05-09 16:54:53 EDT |

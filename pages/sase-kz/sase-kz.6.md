@@ -3,9 +3,9 @@
 [Bead Pages](../README.md) / [sase-kz](README.md) / sase-kz.6
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.zm](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.zm.md) · **Assignee:** `sase-kz.6` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.zm](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.zm.md) · **Assignee:** `sase-kz.6` · **Size:** small
 **Created:** 2026-08-13 12:28:57 EDT · **Closed:** 2026-08-13 15:33:06 EDT
-**Plan:** [plans:202608/nested\_snippet\_sessions.md](https://github.com/sase-org/sase--plans/blob/main/202608/nested_snippet_sessions.md)
+**Plan:** [202608/nested\_snippet\_sessions.md](https://github.com/sase-org/sase--plans/blob/main/202608/nested_snippet_sessions.md)
 
 ## Description
 

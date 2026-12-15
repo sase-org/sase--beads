@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-9m](README.md) / sase-9m.1
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-9m.1` · **Size:** medium
-**Created:** 2026-07-25 16:44:21 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-9m.1` · **Size:** medium
+**Created:** 2026-07-25 12:44:21 EDT
 **Plan:** [202607/common\_placeholder\_tags.md](https://github.com/sase-org/sase--plans/blob/main/202607/common_placeholder_tags.md)
 
 ## Description
@@ -13,7 +13,7 @@
 
 ## Notes
 
-Implemented in the linked sase-core checkout + this repo.
+[2026-07-25T17:09:17Z · bryanbugyi34@gmail.com] Implemented in the linked sase-core checkout + this repo.
 
 sase-core:
 - crates/sase_core/src/editor/placeholder.rs: added PlaceholderCandidateSource {Prompt,Common} and PlaceholderCandidate {text, source}; PlaceholderCompletion.candidates is now Vec<PlaceholderCandidate>; build_placeholder_completion_candidates gained a trailing common: &[String] param that appends caller-order common entries after the document-order pass, sharing the same case-insensitive prefix filter and 'seen' dedup set; into_completion_list emits detail 'placeholder' vs 'saved placeholder' while kind stays 'placeholder'. New unit tests cover caller-order append, cross-group and intra-group dedup, prefix filtering of common entries, empty-slice parity, per-source detail, and the {text, source} serde shape.
@@ -37,7 +37,7 @@ Also formatted tests/ace/tui/widgets/test_agent_list_status_indicators.py, which
 
 ## Dependencies
 
-- **Blocks:** [sase-9m.3](sase-9m.3.md) ✓
+- **Blocks:** [sase-9m.3](sase-9m.3.md) ✓ · ⧖ 2026-07-25
 
 ## Agents
 
@@ -47,7 +47,7 @@ Also formatted tests/ace/tui/widgets/test_agent_list_status_indicators.py, which
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`sase-core@69504fe`](https://github.com/sase-org/sase-core/commit/69504fefb6be894a98a189fa0fe439c0eeb7e2d8) | feat(editor)!: tag placeholder candidates with a source and accept common tags (sase-9m.1) | [sase-9m.1](sase-9m.1.md) | 2026-07-25 17:11:02 |
-| [`26b4a4c`](https://github.com/sase-org/sase/commit/26b4a4cc936d3270f654c6ab20fe7b5e1ec75f36) | fix(xprompt): read the new placeholder candidate shape from sase-core (sase-9m.1) | [sase-9m.1](sase-9m.1.md) | 2026-07-25 17:11:51 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@69504fe`](https://github.com/sase-org/sase-core/commit/69504fefb6be894a98a189fa0fe439c0eeb7e2d8) | feat(editor)!: tag placeholder candidates with a source and accept common tags (sase-9m.1) | [sase-9m.1](sase-9m.1.md) | 2026-07-25 13:11:02 EDT |
+| sase | [`26b4a4c`](https://github.com/sase-org/sase/commit/26b4a4cc936d3270f654c6ab20fe7b5e1ec75f36) | fix(xprompt): read the new placeholder candidate shape from sase-core (sase-9m.1) | [sase-9m.1](sase-9m.1.md) | 2026-07-25 13:11:51 EDT |

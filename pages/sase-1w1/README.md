@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202611/athena_notification_storm_fixes.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202611/athena_notification_storm_fixes.md
 
@@ -61,9 +61,9 @@ Follow-up triage: .3 #3 -> +1 on existing flake sase-1vv. .4 #3 (122 publication
 | [sase-1w1.3](sase-1w1.3.md) | Settle publication standing alerts on clear and stop double-announcing them | ✓ closed | medium | 2026-11-29 | 1 | 5 |
 | [sase-1w1.4](sase-1w1.4.md) | Turn silent sidecar connect and sync failures into one actionable row each | ✓ closed | medium | 2026-11-29 | 1 | 1 |
 | [sase-1w1.5](sase-1w1.5.md) | Make a gated project create record and report a pending init | ✓ closed | medium | 2026-11-29 | 1 | 1 |
-| [sase-1w1.6](sase-1w1.6.md) | Stop remote-attention echoes of bead gates and honor delivery rules for remote rows | ✓ closed | large | 2026-11-29 | 1 | 0 |
+| [sase-1w1.6](sase-1w1.6.md) | Stop remote-attention echoes of bead gates and honor delivery rules for remote rows | ✓ closed | large | 2026-11-29 | 0 | 0 |
 | [sase-1w1.7](sase-1w1.7.md) | Compare notification tab timestamps as instants | ✓ closed | small | 2026-11-29 | 1 | 1 |
-| [sase-1w1.8](sase-1w1.8.md) | Give the Telegram network\_degraded notice a grace window | ✓ closed | small | 2026-11-29 | 1 | 1 |
+| [sase-1w1.8](sase-1w1.8.md) | Give the Telegram network\_degraded notice a grace window | ✓ closed | small | 2026-11-29 | 0 | 0 |
 
 ## Lineage
 
@@ -113,15 +113,13 @@ flowchart TD
 | [bbugyi200.athena.sase-1w1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1w1.3.md) | [sase-1w1.3](sase-1w1.3.md) | 5 |
 | [bbugyi200.athena.sase-1w1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.4/README.md) | [sase-1w1.4](sase-1w1.4.md) | 1 |
 | [bbugyi200.athena.sase-1w1.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1w1.5.md) | [sase-1w1.5](sase-1w1.5.md) | 1 |
-| [bbugyi200.athena.sase-1w1.6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1w1.6.md) | [sase-1w1.6](sase-1w1.6.md) | 0 |
 | [bbugyi200.athena.sase-1w1.6.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.6.1.1/README.md) | [sase-1w1.6.1.1](sase-1w1.6.1.1.md) | 1 |
 | [bbugyi200.athena.sase-1w1.6.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.6.1.2/README.md) | [sase-1w1.6.1.2](sase-1w1.6.1.2.md) | 2 |
 | [bbugyi200.athena.sase-1w1.6.1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1w1.6.1.3.md) | [sase-1w1.6.1.3](sase-1w1.6.1.3.md) | 2 |
 | [bbugyi200.athena.sase-1w1.6.1.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1w1.6.1.4.md) | [sase-1w1.6.1.4](sase-1w1.6.1.4.md) | 1 |
-| [bbugyi200.athena.sase-1w1.6.1.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1w1.6.1.5.md) | [sase-1w1.6.1.5](sase-1w1.6.1.5.md) | 2 |
+| [bbugyi200.athena.sase-1w1.6.1.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1w1.6.1.5.md) | [sase-1w1.6.1.5](sase-1w1.6.1.5.md) | 1 |
 | [bbugyi200.athena.sase-1w1.6.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.6.1.land/README.md) | [sase-1w1.6.1](sase-1w1.6.1.md) | 1 |
 | [bbugyi200.athena.sase-1w1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.7/README.md) | [sase-1w1.7](sase-1w1.7.md) | 1 |
-| [bbugyi200.athena.sase-1w1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.8/README.md) | [sase-1w1.8](sase-1w1.8.md) | 1 |
 | [bbugyi200.athena.sase-1w1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.land/README.md) | [sase-1w1](README.md) | 2 |
 
 ## Commits
@@ -132,7 +130,6 @@ flowchart TD
 | sase-core | [`sase-core@b0aadc0`](https://github.com/sase-org/sase-core/commit/b0aadc06393e88a7ece134949921e92ce51ffde2) | feat(publication)!: add standing alert opening grace | [sase-1w1.3](sase-1w1.3.md) | 2026-11-29 15:04:09 EST |
 | sase | [`e53e844`](https://github.com/sase-org/sase/commit/e53e8443c597118603e98fcc76996b67fbec85b3) | fix(publication): settle cleared standing alerts | [sase-1w1.3](sase-1w1.3.md) | 2026-11-29 15:06:52 EST |
 | sase-core | [`sase-core@b30da07`](https://github.com/sase-org/sase-core/commit/b30da07cdf6b1bf3c0d5740f4731a5d49e4dba05) | fix(notifications): compare tab timestamps as instants | [sase-1w1.7](sase-1w1.7.md) | 2026-11-29 15:35:07 EST |
-| sase-telegram | [`sase-telegram@171ce24`](https://github.com/sase-org/sase-telegram/commit/171ce24cb8566f436d940ffac35fa94fc0726e4e) | fix(telegram): grace network\_degraded notices for 120s | [sase-1w1.8](sase-1w1.8.md) | 2026-11-29 15:53:48 EST |
 | sase | [`01487da`](https://github.com/sase-org/sase/commit/01487dadaf45b54e6c1b0333b278acf4d54969ab) | feat(project): record and report pending init on gated create | [sase-1w1.5](sase-1w1.5.md) | 2026-11-29 16:21:42 EST |
 | sase-core | [`sase-core@bee95f8`](https://github.com/sase-org/sase-core/commit/bee95f815b316faa215c4ea265d1a63b3e4bc1c7) | feat(axe-error): add pure decide\_axe\_error\_digest\_standing decider | [sase-1w1.2](sase-1w1.2.md) | 2026-11-29 16:24:57 EST |
 | sase-core | [`sase-core@9da4431`](https://github.com/sase-org/sase-core/commit/9da4431884045eae4301dd61785b175902416cd7) | feat(fleet-attention): add bead identity and semantic context contract | [sase-1w1.6.1.1](sase-1w1.6.1.1.md) | 2026-11-29 16:44:51 EST |
@@ -147,7 +144,6 @@ flowchart TD
 | sase | [`b2d84f8`](https://github.com/sase-org/sase/commit/b2d84f855d8de7c46d153391c502b77bff9ea607) | feat(sidecar): raise standing alerts for missing and skipped sidecars | [sase-1w1.4](sase-1w1.4.md) | 2026-11-29 21:13:17 EST |
 | sase | [`f82fbf5`](https://github.com/sase-org/sase/commit/f82fbf5cb0ad4d95b618570dce07cca52570c803) | feat(dispatch): resolve direct remote toasts through inbox projection and rules | [sase-1w1.6.1.4](sase-1w1.6.1.4.md) | 2026-11-29 22:13:41 EST |
 | sase | [`30de410`](https://github.com/sase-org/sase/commit/30de41072d99039019e23d2d6af470fe88dc8c48) | feat(dispatch): verify remote attention acceptance | [sase-1w1.6.1.5](sase-1w1.6.1.5.md) | 2026-11-30 08:06:11 EST |
-| sase-telegram | [`sase-telegram@a528aae`](https://github.com/sase-org/sase-telegram/commit/a528aaebe09407e6d3006b3d181d460114c1b91b) | test(telegram): cover remote attention eligibility | [sase-1w1.6.1.5](sase-1w1.6.1.5.md) | 2026-11-30 08:07:12 EST |
 | sase--plans | [`sase--plans@1c47b34`](https://github.com/sase-org/sase--plans/commit/1c47b34b8adbc0b091f4499bcba59305ad851791) | chore(plans): mark remote\_attention\_delivery epic plan done | [sase-1w1.6.1](sase-1w1.6.1.md) | 2026-11-30 08:24:46 EST |
 | sase | [`0977469`](https://github.com/sase-org/sase/commit/09774696f2622021255a7d79b8bfe021be43e538) | test: align sase-1w1 landing tests with prune no\_op and split remote attention notices | [sase-1w1](README.md) | 2026-11-30 09:01:15 EST |
 | sase--plans | [`sase--plans@b05c4e0`](https://github.com/sase-org/sase--plans/commit/b05c4e08f64218a60e60013e69972466d9fb54e8) | chore(plans): mark athena\_notification\_storm\_fixes done after sase-1w1 landed | [sase-1w1](README.md) | 2026-11-30 09:02:08 EST |
@@ -161,9 +157,11 @@ flowchart TD
 | read-by | [agent:sase-1w1.1][1] | need epic plan context | 1 |
 | read-by | [agent:sase-1w1.2][2] | parent epic context | 1 |
 | read-by | [agent:sase-1w1.6.1.land][3] | Check whether the artifact_run_prune test regression from sase-1w1.1 is already recorded on the active epic | 1 |
+| read-by | [agent:sase-1w1.land][4] | Need the epic scope, children, and linked plan file | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.1/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.2/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.6.1.land/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.land/README.md
 
 <!-- sase:referenced-by:end -->

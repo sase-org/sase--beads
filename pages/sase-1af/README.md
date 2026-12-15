@@ -3,9 +3,23 @@
 [Bead Pages](../README.md) / sase-1af
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.1v](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.1v.md) · **Assignee:** `sase-1af.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.1v` · **Assignee:** `sase-1af.land`
 **Created:** 2026-09-26 07:23:38 EDT · **Closed:** 2026-09-26 12:59:29 EDT
 **Plan:** [202609/routine\_source\_nav\_sections.md](https://github.com/sase-org/sase--plans/blob/main/202609/routine_source_nav_sections.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/routine_source_nav_sections.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/routine_source_nav_sections.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -62,7 +76,6 @@ flowchart TD
 | [bbugyi200.apollo.sase-1af.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1af.4/README.md) | [sase-1af.4](sase-1af.4.md) | 1 |
 | [bbugyi200.apollo.sase-1af.5.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1af.5.1/README.md) | [sase-1af.5.1](sase-1af.5.1.md) | 1 |
 | [bbugyi200.apollo.sase-1af.5.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1af.5.land/README.md) | [sase-1af.5](sase-1af.5.md) | 1 |
-| [bbugyi200.apollo.sase-1af.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1af.land.md) | [sase-1af](README.md) | 0 |
 
 ## Commits
 
@@ -74,3 +87,17 @@ flowchart TD
 | sase | [`bd83d3e`](https://github.com/sase-org/sase/commit/bd83d3e6075770b58fd46d0c1e088fbde74bbced) | feat(axe): calm dense builtin navigation with health badges and first-sight folding | [sase-1af.4](sase-1af.4.md) | 2026-09-26 11:16:41 EDT |
 | sase | [`8c9653d`](https://github.com/sase-org/sase/commit/8c9653df004cd3592cc81ef39d30e1410a1b7ff2) | test(ace): add services panels PNG snapshot coverage with explicit routine origins | [sase-1af.5.1](sase-1af.5.1.md) | 2026-09-26 12:33:05 EDT |
 | sase--plans | [`sase--plans@d3e7e96`](https://github.com/sase-org/sase--plans/commit/d3e7e96f90eefb0525a233a776033e139b6ce0bc) | docs(plans): mark landed Services source epics done | [sase-1af.5](sase-1af.5.md) | 2026-09-26 13:07:04 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1af.4][1] | epic status | 1 |
+| read-by | [agent:sase-1af.5.land][2] | Recheck parent descendants and notes after child epic close | 3 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1af.4/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1af.5.land/README.md
+
+<!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-18z.3](sase-18z.3.md) / sase-18z.3.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-18z.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-18z.land.md) · **Assignee:** `sase-18z.3.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-18z.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-18z.land.md) · **Assignee:** `sase-18z.3.1` · **Size:** medium
 **Created:** 2026-09-25 10:45:29 EDT · **Closed:** 2026-09-25 11:43:34 EDT
 **Plan:** [202609/bead\_note\_split\_layout.md](https://github.com/sase-org/sase--plans/blob/main/202609/bead_note_split_layout.md)
 
@@ -42,7 +42,7 @@ responsive_preview: Pass the available card width to note rendering, keep the pr
 | read-by | [agent:sase-18z.3.1--1][1] | Need the phase scope and design file | 1 |
 | read-by | [agent:sase-18z.3.land][2] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-18z.3.1.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-18z.3.1.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-18z.3.land/README.md
 
 <!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-q0](README.md) / sase-q0.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.06g](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.06g.md) · **Assignee:** `sase-q0.4` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.06g](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.06g.md) · **Assignee:** `sase-q0.4` · **Size:** small
 **Created:** 2026-08-18 13:44:19 EDT · **Closed:** 2026-08-18 17:13:10 EDT
 **Plan:** [202608/workspace\_exclusivity.md](https://github.com/sase-org/sase--plans/blob/main/202608/workspace_exclusivity.md)
 

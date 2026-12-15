@@ -4,8 +4,20 @@
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.rl](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.rl/README.md) · **Assignee:** `sase-dr.land`
-**Created:** 2026-08-01 17:10:28 UTC · **Closed:** 2026-08-01 20:26:40 UTC
+**Created:** 2026-08-01 13:10:28 EDT · **Closed:** 2026-08-01 16:26:40 EDT
 **Plan:** [202608/task\_bead\_plus\_one.md](https://github.com/sase-org/sase--plans/blob/main/202608/task_bead_plus_one.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/task_bead_plus_one.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/task_bead_plus_one.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -19,13 +31,13 @@ Agents can record independently evidenced +1s on existing task beads, every new 
 
 ## Phases
 
-| Bead | Title | Status | Size | Agents | Commits |
-|---|---|---|---|---:|---:|
-| [sase-dr.1](sase-dr.1.md) | Atomic task +1 domain and persistence contract | ✓ closed | medium | 1 | 2 |
-| [sase-dr.2](sase-dr.2.md) | Public CLI, task sizing, and model routing | ✓ closed | medium | 1 | 1 |
-| [sase-dr.3](sase-dr.3.md) | Task +1 presentation across every user surface | ✓ closed | medium | 1 | 2 |
-| [sase-dr.4](sase-dr.4.md) | Concise sase\_new\_task skill and agent policy | ✓ closed | medium | 1 | 1 |
-| [sase-dr.5](sase-dr.5.md) | Cross-repository verification and contract cleanup | ✓ closed | small | 1 | 2 |
+| Bead | Title | Status | Size | Created | Agents | Commits |
+|---|---|---|---|---|---:|---:|
+| [sase-dr.1](sase-dr.1.md) | Atomic task +1 domain and persistence contract | ✓ closed | medium | 2026-08-01 | 1 | 2 |
+| [sase-dr.2](sase-dr.2.md) | Public CLI, task sizing, and model routing | ✓ closed | medium | 2026-08-01 | 1 | 1 |
+| [sase-dr.3](sase-dr.3.md) | Task +1 presentation across every user surface | ✓ closed | medium | 2026-08-01 | 1 | 2 |
+| [sase-dr.4](sase-dr.4.md) | Concise sase\_new\_task skill and agent policy | ✓ closed | medium | 2026-08-01 | 1 | 1 |
+| [sase-dr.5](sase-dr.5.md) | Cross-repository verification and contract cleanup | ✓ closed | small | 2026-08-01 | 1 | 2 |
 
 ## Lineage
 
@@ -59,18 +71,18 @@ flowchart TD
 | [bbugyi200.athena.sase-dr.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-dr.3/README.md) | [sase-dr.3](sase-dr.3.md) | 2 |
 | [bbugyi200.athena.sase-dr.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-dr.4/README.md) | [sase-dr.4](sase-dr.4.md) | 1 |
 | [bbugyi200.athena.sase-dr.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-dr.5/README.md) | [sase-dr.5](sase-dr.5.md) | 2 |
-| [bbugyi200.athena.sase-dr.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-dr.land.md) | [sase-dr](README.md) | 1 |
+| [bbugyi200.athena.sase-dr.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-dr.land.md) | [sase-dr](README.md) | 1 |
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase-core | [`sase-core@e101432`](https://github.com/sase-org/sase-core/commit/e101432e3df537a58a8581cbba5dfdff57c93239) | feat(beads): add atomic task evidence contract | [sase-dr.1](sase-dr.1.md) | 2026-08-01 17:57:39 |
-| sase | [`c9aed8a`](https://github.com/sase-org/sase/commit/c9aed8a6fca8eeaca467f60234d5a74d05a84800) | feat(beads): integrate atomic task evidence contract | [sase-dr.1](sase-dr.1.md) | 2026-08-01 17:58:19 |
-| sase | [`767852a`](https://github.com/sase-org/sase/commit/767852ac977c63beae5e2e994fac7db5f15142c1) | feat(beads)!: add task promotion and size-based routing | [sase-dr.2](sase-dr.2.md) | 2026-08-01 18:30:57 |
-| sase | [`d63a86b`](https://github.com/sase-org/sase/commit/d63a86bfddc4558ddd91c69850f3d35b8ab86d6d) | feat(beads): present task corroboration across user surfaces | [sase-dr.3](sase-dr.3.md) | 2026-08-01 18:34:11 |
-| sase | [`0f1f286`](https://github.com/sase-org/sase/commit/0f1f28699598bb86bed8de5ec2c42f2463c6ee21) | test(ace): refresh task triage presentation golden | [sase-dr.3](sase-dr.3.md) | 2026-08-01 18:37:09 |
-| sase | [`2ec8613`](https://github.com/sase-org/sase/commit/2ec86131dcb38e9b6213723d08a7898b2165f1b5) | feat(beads): add disciplined task creation skill | [sase-dr.4](sase-dr.4.md) | 2026-08-01 18:58:41 |
-| sase | [`c1efe9f`](https://github.com/sase-org/sase/commit/c1efe9f939d682405d29c226884100b9154aedfe) | fix: complete task bead contract cleanup | [sase-dr.5](sase-dr.5.md) | 2026-08-01 19:55:55 |
-| sase--plans | [`sase--plans@8014060`](https://github.com/sase-org/sase--plans/commit/8014060f87da3544dfcb549d5d7b89e581758583) | docs: avoid reserved artifacts header in plan body | [sase-dr.5](sase-dr.5.md) | 2026-08-01 19:57:12 |
-| sase--plans | [`sase--plans@6ff36de`](https://github.com/sase-org/sase--plans/commit/6ff36defe9cef4c1a5617c88b15a87dd8d055507) | docs: mark task bead plus one plan done | [sase-dr](README.md) | 2026-08-01 20:30:11 |
+| sase-core | [`sase-core@e101432`](https://github.com/sase-org/sase-core/commit/e101432e3df537a58a8581cbba5dfdff57c93239) | feat(beads): add atomic task evidence contract | [sase-dr.1](sase-dr.1.md) | 2026-08-01 13:57:39 EDT |
+| sase | [`c9aed8a`](https://github.com/sase-org/sase/commit/c9aed8a6fca8eeaca467f60234d5a74d05a84800) | feat(beads): integrate atomic task evidence contract | [sase-dr.1](sase-dr.1.md) | 2026-08-01 13:58:19 EDT |
+| sase | [`767852a`](https://github.com/sase-org/sase/commit/767852ac977c63beae5e2e994fac7db5f15142c1) | feat(beads)!: add task promotion and size-based routing | [sase-dr.2](sase-dr.2.md) | 2026-08-01 14:30:57 EDT |
+| sase | [`d63a86b`](https://github.com/sase-org/sase/commit/d63a86bfddc4558ddd91c69850f3d35b8ab86d6d) | feat(beads): present task corroboration across user surfaces | [sase-dr.3](sase-dr.3.md) | 2026-08-01 14:34:11 EDT |
+| sase | [`0f1f286`](https://github.com/sase-org/sase/commit/0f1f28699598bb86bed8de5ec2c42f2463c6ee21) | test(ace): refresh task triage presentation golden | [sase-dr.3](sase-dr.3.md) | 2026-08-01 14:37:09 EDT |
+| sase | [`2ec8613`](https://github.com/sase-org/sase/commit/2ec86131dcb38e9b6213723d08a7898b2165f1b5) | feat(beads): add disciplined task creation skill | [sase-dr.4](sase-dr.4.md) | 2026-08-01 14:58:41 EDT |
+| sase | [`c1efe9f`](https://github.com/sase-org/sase/commit/c1efe9f939d682405d29c226884100b9154aedfe) | fix: complete task bead contract cleanup | [sase-dr.5](sase-dr.5.md) | 2026-08-01 15:55:55 EDT |
+| sase--plans | [`sase--plans@8014060`](https://github.com/sase-org/sase--plans/commit/8014060f87da3544dfcb549d5d7b89e581758583) | docs: avoid reserved artifacts header in plan body | [sase-dr.5](sase-dr.5.md) | 2026-08-01 15:57:12 EDT |
+| sase--plans | [`sase--plans@6ff36de`](https://github.com/sase-org/sase--plans/commit/6ff36defe9cef4c1a5617c88b15a87dd8d055507) | docs: mark task bead plus one plan done | [sase-dr](README.md) | 2026-08-01 16:30:11 EDT |

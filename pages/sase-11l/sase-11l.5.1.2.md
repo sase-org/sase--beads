@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-11l.5.1](sase-11l.5.1.md) / sase-11l.5.1.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-11l.5](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-11l.5.md) · **Assignee:** `sase-11l.5.1.2` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-11l.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-11l.5.md) · **Assignee:** `sase-11l.5.1.2` · **Size:** large
 **Created:** 2026-09-16 13:44:51 EDT · **Closed:** 2026-09-18 03:01:05 EDT
 **Plan:** [202609/hold\_directive\_surface.md](https://github.com/sase-org/sase--plans/blob/main/202609/hold_directive_surface.md)
 
@@ -18,9 +18,3 @@ arm-runtime: extend the Rust hold store with a pending-launch armer kind, arm-ti
 ## Dependencies
 
 - **Depends on:** [sase-11l.5.1.1](sase-11l.5.1.1.md) ✓ · ⧖ 2026-09-16
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-11l.5.1.2](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-11l.5.1.2.md) | [sase-11l.5.1.2](sase-11l.5.1.2.md) | 0 |

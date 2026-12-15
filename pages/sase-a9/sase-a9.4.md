@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-a9](README.md) / sase-a9.4
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-a9.4` · **Size:** medium
-**Created:** 2026-07-27 20:35:49 UTC · **Closed:** 2026-07-27 21:21:03 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-a9.4` · **Size:** medium
+**Created:** 2026-07-27 16:35:49 EDT · **Closed:** 2026-07-27 17:21:03 EDT
 **Plan:** [202607/agent\_page\_artifacts.md](https://github.com/sase-org/sase--plans/blob/main/202607/agent_page_artifacts.md)
 
 ## Description
@@ -17,8 +17,8 @@ neighbors: build the name-derived lane kinship projection for a hood snapshot an
 
 ## Dependencies
 
-- **Depends on:** [sase-a9.1](sase-a9.1.md) ✓
-- **Blocks:** [sase-a9.5](sase-a9.5.md) ✓
+- **Depends on:** [sase-a9.1](sase-a9.1.md) ✓ · ⧖ 2026-07-27
+- **Blocks:** [sase-a9.5](sase-a9.5.md) ✓ · ⧖ 2026-07-27
 
 ## Agents
 
@@ -28,6 +28,6 @@ neighbors: build the name-derived lane kinship projection for a hood snapshot an
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`f9064d7`](https://github.com/sase-org/sase/commit/f9064d7630ca8b542f2d01323cc81ba3e3a380d6) | feat(agents-sync): add lane neighbor sections (sase-a9.4) | [sase-a9.4](sase-a9.4.md) | 2026-07-27 21:23:00 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`f9064d7`](https://github.com/sase-org/sase/commit/f9064d7630ca8b542f2d01323cc81ba3e3a380d6) | feat(agents-sync): add lane neighbor sections (sase-a9.4) | [sase-a9.4](sase-a9.4.md) | 2026-07-27 17:23:00 EDT |

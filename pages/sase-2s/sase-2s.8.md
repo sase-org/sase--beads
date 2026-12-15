@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-2s](README.md) / sase-2s.8
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com`
-**Created:** 2026-05-10 17:29:57 UTC · **Closed:** 2026-05-10 18:14:33 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com`
+**Created:** 2026-05-10 13:29:57 EDT · **Closed:** 2026-05-10 14:14:33 EDT
 **Plan:** [202605/diagram\_review.md](https://github.com/sase-org/sase--plans/blob/main/202605/diagram_review.md)
 
 ## Description
@@ -13,14 +13,14 @@ Inspect docs/images/xprompt-resolution*.png (and prompt sidecar if present) for 
 
 ## Notes
 
-COMMIT: ef7fff1e
+[2026-05-10T17:29:57Z · bryanbugyi34@gmail.com] COMMIT: ef7fff1e
 
 ## Dependencies
 
-- **Depends on:** [sase-2s.2](sase-2s.2.md) ✓
+- **Depends on:** [sase-2s.2](sase-2s.2.md) ✓ · ⧖ 2026-05-10
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`8cbe0d5`](https://github.com/sase-org/sase/commit/8cbe0d53e83021f107020557a20461c371bbf999) | chore: Critique diagram: xprompt-resolution (sase-2s.8) | [sase-2s.8](sase-2s.8.md) | 2026-05-10 18:14:47 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`8cbe0d5`](https://github.com/sase-org/sase/commit/8cbe0d53e83021f107020557a20461c371bbf999) | chore: Critique diagram: xprompt-resolution (sase-2s.8) | [sase-2s.8](sase-2s.8.md) | 2026-05-10 14:14:47 EDT |

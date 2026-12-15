@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-w](README.md) / sase-w.5
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-w.5`
-**Created:** 2026-04-27 16:17:08 UTC · **Closed:** 2026-04-27 18:00:25 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-w.5`
+**Created:** 2026-04-27 12:17:08 EDT · **Closed:** 2026-04-27 14:00:25 EDT
 **Plan:** [202604/tui\_perf\_overhaul\_1.md](https://github.com/sase-org/sase--plans/blob/main/202604/tui_perf_overhaul_1.md)
 
 ## Description
@@ -13,15 +13,15 @@ Add AgentSnapshotCache in src/sase/ace/tui/actions/agents/_snapshot_cache.py (or
 
 ## Notes
 
-COMMIT: 38194722
+[2026-04-27T16:17:08Z · bryanbugyi34@gmail.com] COMMIT: 38194722
 
 ## Dependencies
 
-- **Depends on:** [sase-w.4](sase-w.4.md) ✓
-- **Blocks:** [sase-w.6](sase-w.6.md) ✓
+- **Depends on:** [sase-w.4](sase-w.4.md) ✓ · ⧖ 2026-04-27
+- **Blocks:** [sase-w.6](sase-w.6.md) ✓ · ⧖ 2026-04-27
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`6ed849a`](https://github.com/sase-org/sase/commit/6ed849a8a850587b4e9d5394f34ab1c344292694) | feat(ace/tui/perf): AgentSnapshotCache + two-phase agent detail (sase-w.5) | [sase-w.5](sase-w.5.md) | 2026-04-27 18:00:28 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`6ed849a`](https://github.com/sase-org/sase/commit/6ed849a8a850587b4e9d5394f34ab1c344292694) | feat(ace/tui/perf): AgentSnapshotCache + two-phase agent detail (sase-w.5) | [sase-w.5](sase-w.5.md) | 2026-04-27 14:00:28 EDT |

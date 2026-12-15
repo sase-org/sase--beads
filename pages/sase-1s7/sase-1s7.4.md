@@ -34,12 +34,6 @@ rehearse: refresh the release-please branch onto the fixed master, dispatch one 
 - **Depends on:** [sase-1s7.1](sase-1s7.1.md) ✓ · ⧖ 2026-11-10
 - **Blocks:** [sase-1s7.6](sase-1s7.6.md) ✓ · ⧖ 2026-11-10
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1s7.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1s7.4.md) | [sase-1s7.4](sase-1s7.4.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

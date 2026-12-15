@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / sase-14n
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0oe](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0oe.md) · **Assignee:** `sase-14n.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0oe](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0oe.md) · **Assignee:** `sase-14n.land`
 **Created:** 2026-09-20 17:14:06 EDT · **Closed:** 2026-09-21 20:39:49 EDT
 **Plan:** [202609/fix\_triaged\_bug\_and\_ci\_beads.md](https://github.com/sase-org/sase--plans/blob/main/202609/fix_triaged_bug_and_ci_beads.md)
 
@@ -166,7 +166,6 @@ flowchart TD
 | [bbugyi200.athena.sase-14n.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-14n.7/README.md) | [sase-14n.7](sase-14n.7.md) | 1 |
 | [bbugyi200.athena.sase-14n.8](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-14n.8.md) | [sase-14n.8](sase-14n.8.md) | 1 |
 | [bbugyi200.athena.sase-14n.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-14n.9/README.md) | [sase-14n.9](sase-14n.9.md) | 1 |
-| [bbugyi200.athena.sase-14n.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-14n.land.md) | [sase-14n](README.md) | 0 |
 
 ## Commits
 

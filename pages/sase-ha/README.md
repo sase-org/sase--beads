@@ -7,6 +7,18 @@
 **Created:** 2026-08-07 20:45:30 EDT · **Closed:** 2026-08-08 10:00:55 EDT
 **Plan:** [202608/muse\_provider.md](https://github.com/sase-org/sase--plans/blob/main/202608/muse_provider.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/muse_provider.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/muse_provider.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 SASE can run agents on Meta's Muse Code CLI as a native provider — selected by config, `%model:muse/...`, or `SASE_MUSE_PATH` — with reply, usage, and tool-call artifacts; correctly-rendered Muse-native skills; a data-sharing advisory that makes the Contributor model's training terms impossible to miss; and `sase agent-cli` install/update support that works for a channel-versioned, self-updating CLI.
@@ -34,7 +46,7 @@ FOLLOW-UPS (step 3). Collected every PROPOSED FOLLOW-UP across the children; 12 
 | [sase-ha.5](sase-ha.5.md) | Model advisories and the Contributor data-sharing guard | ✓ closed | medium | 2026-08-07 | 1 | 1 |
 | [sase-ha.6](sase-ha.6.md) | ACE styling and provider badges | ✓ closed | small | 2026-08-07 | 1 | 1 |
 | [sase-ha.7](sase-ha.7.md) | Documentation sweep | ✓ closed | medium | 2026-08-07 | 1 | 1 |
-| [sase-ha.8](sase-ha.8.md) | Live end-to-end verification | ✓ closed | small | 2026-08-07 | 1 | 0 |
+| [sase-ha.8](sase-ha.8.md) | Live end-to-end verification | ✓ closed | small | 2026-08-07 | 0 | 0 |
 
 ## Lineage
 
@@ -79,7 +91,6 @@ flowchart TD
 | [bbugyi200.athena.sase-ha.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-ha.5/README.md) | [sase-ha.5](sase-ha.5.md) | 1 |
 | [bbugyi200.athena.sase-ha.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-ha.6/README.md) | [sase-ha.6](sase-ha.6.md) | 1 |
 | [bbugyi200.athena.sase-ha.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-ha.7/README.md) | [sase-ha.7](sase-ha.7.md) | 1 |
-| [bbugyi200.athena.sase-ha.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-ha.8/README.md) | [sase-ha.8](sase-ha.8.md) | 0 |
 | [bbugyi200.athena.sase-ha.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-ha.land/README.md) | [sase-ha](README.md) | 1 |
 
 ## Commits

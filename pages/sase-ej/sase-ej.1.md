@@ -21,7 +21,7 @@ scanfix: eliminate the per-lookup rescan of ~17k dismissed bundles and every age
 
 ## Dependencies
 
-- **Blocks:** [sase-ej.6](sase-ej.6.md) ◐
+- **Blocks:** [sase-ej.6](sase-ej.6.md) ✓ · ⧖ 2026-08-03
 
 ## Agents
 

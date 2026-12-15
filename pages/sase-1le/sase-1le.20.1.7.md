@@ -42,7 +42,7 @@ config-move: move-only partial split of configuration.md into hand-written refer
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1le.20.1.7][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-1le.20.1.7][1] | Need the phase scope and design file | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1le.20.1.7/README.md
 

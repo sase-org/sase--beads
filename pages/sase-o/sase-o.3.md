@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-o](README.md) / sase-o.3
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com`
-**Created:** 2026-04-25 01:36:02 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com`
+**Created:** 2026-04-24 21:36:02 EDT
 **Plan:** [202604/nvim\_ctrl\_t\_completion.md](https://github.com/sase-org/sase--plans/blob/main/202604/nvim_ctrl_t_completion.md)
 
 ## Description
@@ -13,4 +13,4 @@ Repo: sase-nvim. Make <ctrl+t> xprompt branch first-class: replace #token under 
 
 ## Dependencies
 
-- **Depends on:** [sase-o.2](sase-o.2.md) ✓
+- **Depends on:** [sase-o.2](sase-o.2.md) ✓ · ⧖ 2026-04-24

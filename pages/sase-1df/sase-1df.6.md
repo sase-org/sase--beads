@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1df](README.md) / sase-1df.6
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.3g](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.3g.md) · **Assignee:** `sase-1df.6` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.3g` · **Assignee:** `sase-1df.6` · **Size:** medium
 **Created:** 2026-09-30 08:47:26 EDT · **Closed:** 2026-09-30 12:52:53 EDT
 **Plan:** [202609/jinja\_variable\_completion.md](https://github.com/sase-org/sase--plans/blob/main/202609/jinja_variable_completion.md)
 
@@ -44,7 +44,7 @@ python: add the sase Jinja adapter and move the core pin. Delete the Python buil
 | read-by | [agent:sase-1df.6--3][1] | Need the phase scope and design file | 1 |
 | read-by | [agent:sase-1df.7][2] | check python phase done state | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1df.6.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1df.7/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1df.6.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1df.7/README.md
 
 <!-- sase:referenced-by:end -->

@@ -7,6 +7,18 @@
 **Created:** 2026-08-09 08:17:20 EDT · **Closed:** 2026-08-09 09:41:03 EDT
 **Plan:** [202608/glossary\_alias\_plurals.md](https://github.com/sase-org/sase--plans/blob/main/202608/glossary_alias_plurals.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/glossary_alias_plurals.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/glossary_alias_plurals.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Glossary matching recognizes the plural form of every term and alias without it being configured, while the generated `ALIASES:` line lists only aliases the system cannot derive on its own and disappears entirely when nothing is left to list.
@@ -22,7 +34,7 @@ Glossary matching recognizes the plural form of every term and alias without it 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [sase-i3.1](sase-i3.1.md) | Derive plurals and display aliases in the Rust glossary domain | ✓ closed | medium | 2026-08-09 | 1 | 1 |
-| [sase-i3.2](sase-i3.2.md) | Publish a sase-core-rs release containing the glossary change | ✓ closed | small | 2026-08-09 | 1 | 0 |
+| [sase-i3.2](sase-i3.2.md) | Publish a sase-core-rs release containing the glossary change | ✓ closed | small | 2026-08-09 | 0 | 0 |
 | [sase-i3.3](sase-i3.3.md) | Render display aliases and raise the core floor in sase | ✓ closed | medium | 2026-08-09 | 1 | 1 |
 
 ## Lineage
@@ -45,9 +57,8 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-i3.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-i3.1/README.md) | [sase-i3.1](sase-i3.1.md) | 1 |
-| [bbugyi200.athena.sase-i3.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-i3.2/README.md) | [sase-i3.2](sase-i3.2.md) | 0 |
 | [bbugyi200.athena.sase-i3.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-i3.3/README.md) | [sase-i3.3](sase-i3.3.md) | 1 |
-| [bbugyi200.athena.sase-i3.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-i3.land.md) | [sase-i3](README.md) | 3 |
+| [bbugyi200.athena.sase-i3.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-i3.land.md) | [sase-i3](README.md) | 3 |
 
 ## Commits
 

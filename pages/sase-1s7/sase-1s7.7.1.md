@@ -17,7 +17,7 @@ train-fixes: stop pin_changed comparing exact core pins, regenerate release_anno
 
 ## Dependencies
 
-- **Blocks:** [sase-1s7.7.2](sase-1s7.7.2.md) ◐ · ⧖ 2026-11-11
+- **Blocks:** [sase-1s7.7.2](sase-1s7.7.2.md) ✓ · ⧖ 2026-11-11
 
 ## Agents
 
@@ -30,3 +30,15 @@ train-fixes: stop pin_changed comparing exact core pins, regenerate release_anno
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`474b11f`](https://github.com/sase-org/sase/commit/474b11f90de686290cecdef95644fbea247c736d) | fix(release-train): steward pin check, release-branch docs, and train uv setup | [sase-1s7.7.1](sase-1s7.7.1.md) | 2026-11-11 03:44:47 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1s7.7.1][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1s7.7.1/README.md
+
+<!-- sase:referenced-by:end -->

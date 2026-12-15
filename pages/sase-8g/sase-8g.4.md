@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-8g](README.md) / sase-8g.4
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-8g.4` · **Size:** small
-**Created:** 2026-07-20 20:31:24 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-8g.4` · **Size:** small
+**Created:** 2026-07-20 16:31:24 EDT
 **Plan:** [202607/audit\_24h\_fixes.md](https://github.com/sase-org/sase--plans/blob/main/202607/audit_24h_fixes.md)
 
 ## Description
@@ -13,7 +13,7 @@
 
 ## Notes
 
-COMMIT: 62684a7db
+[2026-07-20T20:48:28Z · bryanbugyi34@gmail.com] COMMIT: 62684a7db
 
 ## Agents
 
@@ -23,6 +23,6 @@ COMMIT: 62684a7db
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`47f6df2`](https://github.com/sase-org/sase/commit/47f6df24b96976ef4228910abc20182c77755372) | fix(tui): degrade invalid axe status gracefully (sase-8g.4) | [sase-8g.4](sase-8g.4.md) | 2026-07-20 20:48:33 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`47f6df2`](https://github.com/sase-org/sase/commit/47f6df24b96976ef4228910abc20182c77755372) | fix(tui): degrade invalid axe status gracefully (sase-8g.4) | [sase-8g.4](sase-8g.4.md) | 2026-07-20 16:48:33 EDT |

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-ud.13](sase-ud.13.md) / sase-ud.13.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-ud.13](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-ud.13.md) · **Assignee:** `sase-ud.13.1.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-ud.13](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-ud.13.md) · **Assignee:** `sase-ud.13.1.land`
 **Created:** 2026-08-27 08:49:03 EDT · **Closed:** 2026-08-28 13:08:14 EDT
 **Plan:** [202608/gate\_shell\_status\_collapse.md](https://github.com/sase-org/sase--plans/blob/main/202608/gate_shell_status_collapse.md)
 
@@ -41,4 +41,4 @@ Verification: just check passed at exit 0 (fmt python/markdown, keep-sorted, ruf
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-ud.13.1.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-ud.13.1.land.md) | [sase-ud.13.1](sase-ud.13.1.md) | 0 |
+| [bbugyi200.athena.sase-ud.13.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-ud.13.1.land.md) | [sase-ud.13.1](sase-ud.13.1.md) | 0 |

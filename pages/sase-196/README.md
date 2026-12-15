@@ -3,9 +3,23 @@
 [Bead Pages](../README.md) / sase-196
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0ry.f0](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0ry.f0.md) · **Assignee:** `sase-196.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0ry.f0](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0ry.f0.md) · **Assignee:** `sase-196.land`
 **Created:** 2026-09-25 09:05:32 EDT · **Closed:** 2026-09-25 13:52:00 EDT
 **Plan:** [202609/agents\_sidecar\_orphan\_objects.md](https://github.com/sase-org/sase--plans/blob/main/202609/agents_sidecar_orphan_objects.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/agents_sidecar_orphan_objects.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/agents_sidecar_orphan_objects.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -63,10 +77,7 @@ flowchart TD
 | [bbugyi200.athena.sase-196.3](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-196.3.md) | [sase-196.3](sase-196.3.md) | 1 |
 | [bbugyi200.athena.sase-196.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-196.4/README.md) | [sase-196.4](sase-196.4.md) | 1 |
 | [bbugyi200.athena.sase-196.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-196.5/README.md) | [sase-196.5](sase-196.5.md) | 1 |
-| [bbugyi200.athena.sase-196.6.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-196.6.1/README.md) | [sase-196.6.1](sase-196.6.1.md) | 0 |
-| [bbugyi200.athena.sase-196.6.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-196.6.2/README.md) | [sase-196.6.2](sase-196.6.2.md) | 0 |
 | [bbugyi200.athena.sase-196.6.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-196.6.land.md) | [sase-196.6](sase-196.6.md) | 1 |
-| [bbugyi200.athena.sase-196.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-196.land.md) | [sase-196](README.md) | 0 |
 
 ## Commits
 
@@ -85,8 +96,12 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-18z.3.1--1][1] | Need the epic scope for causal prompt-archive just check failure | 1 |
+| read-by | [agent:research.a.final][1] | Check whether prompt-archive deferral warning is in sase-196 scope | 1 |
+| read-by | [agent:sase-18z.3.1--1][2] | Need the epic scope for causal prompt-archive just check failure | 1 |
+| read-by | [agent:sase-196.6.land--1][3] | Need parent scope, descendants, plan, and landing notes | 3 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-18z.3.1.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.a.final/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-18z.3.1.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-196.6.land.md
 
 <!-- sase:referenced-by:end -->

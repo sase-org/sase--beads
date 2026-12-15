@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-2s](README.md) / sase-2s.4
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com`
-**Created:** 2026-05-10 17:29:31 UTC · **Closed:** 2026-05-10 18:12:45 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com`
+**Created:** 2026-05-10 13:29:31 EDT · **Closed:** 2026-05-10 14:12:45 EDT
 **Plan:** [202605/diagram\_review.md](https://github.com/sase-org/sase--plans/blob/main/202605/diagram_review.md)
 
 ## Description
@@ -13,10 +13,10 @@ Inspect docs/images/sase-component-communication*.png (and prompt sidecar if pre
 
 ## Notes
 
-COMMIT: 019c31e1
+[2026-05-10T17:29:31Z · bryanbugyi34@gmail.com] COMMIT: 019c31e1
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`8cb5e51`](https://github.com/sase-org/sase/commit/8cb5e517743f59d44ffe5a0de2ef379cac280abb) | chore: Add critique for sase-component-communication diagram (sase-2s.4) | [sase-2s.4](sase-2s.4.md) | 2026-05-10 18:13:03 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`8cb5e51`](https://github.com/sase-org/sase/commit/8cb5e517743f59d44ffe5a0de2ef379cac280abb) | chore: Add critique for sase-component-communication diagram (sase-2s.4) | [sase-2s.4](sase-2s.4.md) | 2026-05-10 14:13:03 EDT |

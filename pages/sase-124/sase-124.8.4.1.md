@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-124.8.4](sase-124.8.4.md) / sase-124.8.4.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-124.8.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-124.8.land.md) · **Assignee:** `sase-124.8.4.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-124.8.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-124.8.land.md) · **Assignee:** `sase-124.8.4.1` · **Size:** medium
 **Created:** 2026-09-17 22:34:32 EDT · **Closed:** 2026-09-18 00:16:54 EDT
 **Plan:** [202609/complete\_agents\_freshness\_acceptance.md](https://github.com/sase-org/sase--plans/blob/main/202609/complete_agents_freshness_acceptance.md)
 
@@ -28,9 +28,3 @@ controlled-acceptance: gather the required busy, idle, marker, capacity, stall, 
 ## Dependencies
 
 - **Blocks:** [sase-124.8.4.2](sase-124.8.4.2.md) ✓ · ⧖ 2026-09-17
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-124.8.4.1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-124.8.4.1.md) | [sase-124.8.4.1](sase-124.8.4.1.md) | 0 |

@@ -24,7 +24,7 @@
 | implemented-by | [plan:202611/indexed_agent_lookups.md][1] | derived from the plan's `bead_id:` frontmatter field |
 | related | file:explicit:342e54884b78a18ce53099ce | attached via sase artifact create --bead |
 
-_Plus 7 automatic references — see [Referenced By](#referenced-by)._
+_Plus 8 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202611/indexed_agent_lookups.md
 
@@ -86,6 +86,7 @@ Close event: sase-1t3.6.1:000052:issue_closed:sase-1t3.6.1:eb7c69ca24eedd1947f46
 | read-by | [agent:sase-1t3.6.1.2][5] | check epic decisions | 1 |
 | read-by | [agent:sase-1t3.6.1.land][6] | Need the epic scope, children, and linked plan file | 1 |
 | read-by | [agent:sase-1t3.6.1.land--1][6] | Re-read the indexed lookup land bead before completion | 2 |
+| read-by | [agent:sase-1t3.land][7] | Confirm nested child epic landing triaged its proposed follow-ups | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.ef/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1t2.11.1.land/README.md
@@ -93,5 +94,6 @@ Close event: sase-1t3.6.1:000052:issue_closed:sase-1t3.6.1:eb7c69ca24eedd1947f46
 [4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1t3.6.1.1/README.md
 [5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1t3.6.1.2/README.md
 [6]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1t3.6.1.land.md
+[7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1t3.land/README.md
 
 <!-- sase:referenced-by:end -->

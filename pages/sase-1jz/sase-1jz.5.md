@@ -15,8 +15,14 @@ ci-proof: wait for Master Gate on the landed tip, dispatch and monitor Full CI, 
 
 - **Depends on:** [sase-1jz.4](sase-1jz.4.md) ◐ · ⧖ 2026-10-11
 
-## Agents
+<!-- sase:referenced-by:start -->
 
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1jz.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1jz.5/README.md) | [sase-1jz.5](sase-1jz.5.md) | 0 |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:103][1] | Determine v0.18.0 release blockers for PyPI release research | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.103/README.md
+
+<!-- sase:referenced-by:end -->

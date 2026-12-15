@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-2i](README.md) / sase-2i.21
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com`
-**Created:** 2026-05-09 19:00:44 UTC · **Closed:** 2026-05-09 20:29:36 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com`
+**Created:** 2026-05-09 15:00:44 EDT · **Closed:** 2026-05-09 16:29:36 EDT
 **Plan:** [202605/docs\_markdown\_accuracy\_and\_clarity.md](https://github.com/sase-org/sase--plans/blob/main/202605/docs_markdown_accuracy_and_clarity.md)
 
 ## Description
@@ -17,15 +17,15 @@ If this is a docs/images prompt sidecar, verify the prompt, intended alt text, t
 
 ## Notes
 
-COMMIT: b10cb4d4
+[2026-05-09T19:00:44Z · bryanbugyi34@gmail.com] COMMIT: b10cb4d4
 
 ## Dependencies
 
-- **Depends on:** [sase-2i.18](sase-2i.18.md) ✓
-- **Blocks:** [sase-2i.24](sase-2i.24.md) ✓
+- **Depends on:** [sase-2i.18](sase-2i.18.md) ✓ · ⧖ 2026-05-09
+- **Blocks:** [sase-2i.24](sase-2i.24.md) ✓ · ⧖ 2026-05-09
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`6f18a37`](https://github.com/sase-org/sase/commit/6f18a37a3d3a71b8b7a1dfa0fde378a58c0b6516) | chore: audit mobile MVP runbook (sase-2i.21) | [sase-2i.21](sase-2i.21.md) | 2026-05-09 20:29:53 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`6f18a37`](https://github.com/sase-org/sase/commit/6f18a37a3d3a71b8b7a1dfa0fde378a58c0b6516) | chore: audit mobile MVP runbook (sase-2i.21) | [sase-2i.21](sase-2i.21.md) | 2026-05-09 16:29:53 EDT |

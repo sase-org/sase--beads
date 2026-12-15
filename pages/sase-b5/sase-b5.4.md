@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-b5](README.md) / sase-b5.4
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b5.4` · **Size:** medium
-**Created:** 2026-07-30 11:20:29 UTC · **Closed:** 2026-07-30 13:12:19 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b5.4` · **Size:** medium
+**Created:** 2026-07-30 07:20:29 EDT · **Closed:** 2026-07-30 09:12:19 EDT
 **Plan:** [202607/bead\_page\_association\_anchors.md](https://github.com/sase-org/sase--plans/blob/main/202607/bead_page_association_anchors.md)
 
 ## Description
@@ -19,9 +19,9 @@ multirepo: walk the primary repository plus every locally cloned sidecar and lin
 
 ## Dependencies
 
-- **Depends on:** [sase-b5.1](sase-b5.1.md) ✓
-- **Depends on:** [sase-b5.2](sase-b5.2.md) ✓
-- **Blocks:** [sase-b5.5](sase-b5.5.md) ✓
+- **Depends on:** [sase-b5.1](sase-b5.1.md) ✓ · ⧖ 2026-07-30
+- **Depends on:** [sase-b5.2](sase-b5.2.md) ✓ · ⧖ 2026-07-30
+- **Blocks:** [sase-b5.5](sase-b5.5.md) ✓ · ⧖ 2026-07-30
 
 ## Agents
 
@@ -31,6 +31,6 @@ multirepo: walk the primary repository plus every locally cloned sidecar and lin
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`8e7120e`](https://github.com/sase-org/sase/commit/8e7120ebe048dca1737c71592100244c8a52dc93) | feat(bead-pages): associate commits across project repositories | [sase-b5.4](sase-b5.4.md) | 2026-07-30 13:13:45 |
+| sase | [`8e7120e`](https://github.com/sase-org/sase/commit/8e7120ebe048dca1737c71592100244c8a52dc93) | feat(bead-pages): associate commits across project repositories | [sase-b5.4](sase-b5.4.md) | 2026-07-30 09:13:45 EDT |

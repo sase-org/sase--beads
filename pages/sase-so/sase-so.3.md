@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-so](README.md) / sase-so.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0c6](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0c6.md) · **Assignee:** `sase-so.3` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0c6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0c6.md) · **Assignee:** `sase-so.3` · **Size:** small
 **Created:** 2026-08-24 07:02:27 EDT · **Closed:** 2026-08-24 07:23:49 EDT
 **Plan:** [202608/toobig\_split\_identity\_tribe.md](https://github.com/sase-org/sase--plans/blob/main/202608/toobig_split_identity_tribe.md)
 
@@ -17,10 +17,4 @@ keyed_basename_names: replace full path member names with stable collision-safe 
 
 ## Dependencies
 
-- **Blocks:** [sase-so.4](sase-so.4.md) ◐ · ⧖ 2026-08-24
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-so.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-so.3/README.md) | [sase-so.3](sase-so.3.md) | 0 |
+- **Blocks:** [sase-so.4](sase-so.4.md) ✓ · ⧖ 2026-08-24

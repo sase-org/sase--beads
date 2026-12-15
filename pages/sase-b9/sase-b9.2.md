@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-b9](README.md) / sase-b9.2
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b9.2` · **Size:** medium
-**Created:** 2026-07-30 14:36:41 UTC · **Closed:** 2026-07-30 15:27:35 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b9.2` · **Size:** medium
+**Created:** 2026-07-30 10:36:41 EDT · **Closed:** 2026-07-30 11:27:35 EDT
 **Plan:** [202607/artifact\_consumption\_ledger.md](https://github.com/sase-org/sase--plans/blob/main/202607/artifact_consumption_ledger.md)
 
 ## Description
@@ -19,8 +19,8 @@ py-ledger: raise the core pin, add the event record with its role vocabulary and
 
 ## Dependencies
 
-- **Depends on:** [sase-b9.1](sase-b9.1.md) ✓
-- **Blocks:** [sase-b9.3](sase-b9.3.md) ✓
+- **Depends on:** [sase-b9.1](sase-b9.1.md) ✓ · ⧖ 2026-07-30
+- **Blocks:** [sase-b9.3](sase-b9.3.md) ✓ · ⧖ 2026-07-30
 
 ## Agents
 
@@ -30,6 +30,6 @@ py-ledger: raise the core pin, add the event record with its role vocabulary and
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`3a0a92d`](https://github.com/sase-org/sase/commit/3a0a92d84cffe20b3f1a9e7f57f4eb57ecb190f9) | feat: record artifact consumption during prompt expansion | [sase-b9.2](sase-b9.2.md) | 2026-07-30 15:30:03 |
+| sase | [`3a0a92d`](https://github.com/sase-org/sase/commit/3a0a92d84cffe20b3f1a9e7f57f4eb57ecb190f9) | feat: record artifact consumption during prompt expansion | [sase-b9.2](sase-b9.2.md) | 2026-07-30 11:30:03 EDT |

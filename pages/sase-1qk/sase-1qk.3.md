@@ -42,3 +42,15 @@ handoff-slot: reclaim staging reservations whose owner died; run handoff admissi
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`a792079`](https://github.com/sase-org/sase/commit/a79207993c4e619c235c3325e351e8610a2a0168) | fix(staged-handoff): reclaim dead-owner reservations before monitor spawn | [sase-1qk.3](sase-1qk.3.md) | 2026-11-01 18:15:37 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1qk.3--8][1] | Need the phase scope, notes, and design file after passing check | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1qk.3.md
+
+<!-- sase:referenced-by:end -->

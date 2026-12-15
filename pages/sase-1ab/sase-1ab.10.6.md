@@ -15,9 +15,3 @@ acceptance: prove the parent epic's done criteria end to end, sweep commits that
 
 - **Depends on:** [sase-1ab.10.4](sase-1ab.10.4.md) ◐ · ⧖ 2026-09-27
 - **Depends on:** [sase-1ab.10.5](sase-1ab.10.5.md) ✓ · ⧖ 2026-09-27
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1ab.10.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ab.10.6/README.md) | [sase-1ab.10.6](sase-1ab.10.6.md) | 0 |

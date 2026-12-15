@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-52](README.md) / sase-52.1
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-52.1`
-**Created:** 2026-06-20 18:28:13 UTC · **Closed:** 2026-06-20 19:08:16 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-52.1`
+**Created:** 2026-06-20 14:28:13 EDT · **Closed:** 2026-06-20 15:07:44 EDT
 **Plan:** [202606/alt\_brace\_syntax.md](https://github.com/sase-org/sase--plans/blob/main/202606/alt_brace_syntax.md)
 
 ## Description
@@ -13,15 +13,15 @@ Repo: ../sase-core workspace 10. Implement %{...} in the Rust launch fan-out pla
 
 ## Notes
 
-COMMIT: b62f5160d
+[2026-06-20T19:09:01Z · bryanbugyi34@gmail.com] COMMIT: b62f5160d
 
 ## Dependencies
 
-- **Blocks:** [sase-52.2](sase-52.2.md) ✓
-- **Blocks:** [sase-52.3](sase-52.3.md) ✓
-- **Blocks:** [sase-52.4](sase-52.4.md) ✓
-- **Blocks:** [sase-52.5](sase-52.5.md) ✓
-- **Blocks:** [sase-52.7](sase-52.7.md) ✓
+- **Blocks:** [sase-52.2](sase-52.2.md) ✓ · ⧖ 2026-06-20
+- **Blocks:** [sase-52.3](sase-52.3.md) ✓ · ⧖ 2026-06-20
+- **Blocks:** [sase-52.4](sase-52.4.md) ✓ · ⧖ 2026-06-20
+- **Blocks:** [sase-52.5](sase-52.5.md) ✓ · ⧖ 2026-06-20
+- **Blocks:** [sase-52.7](sase-52.7.md) ✓ · ⧖ 2026-06-20
 
 ## Agents
 
@@ -31,6 +31,6 @@ COMMIT: b62f5160d
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`sase-core@f47e7cc`](https://github.com/sase-org/sase-core/commit/f47e7cc2964260df52f5b0934663b5b1f056c6b9) | feat(agent\_launch): support %{...} alt fan-out shorthand (sase-52.1) | [sase-52.1](sase-52.1.md) | 2026-06-20 19:09:50 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@f47e7cc`](https://github.com/sase-org/sase-core/commit/f47e7cc2964260df52f5b0934663b5b1f056c6b9) | feat(agent\_launch): support %{...} alt fan-out shorthand (sase-52.1) | [sase-52.1](sase-52.1.md) | 2026-06-20 15:09:50 EDT |

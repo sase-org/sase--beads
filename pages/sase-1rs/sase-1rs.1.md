@@ -27,20 +27,18 @@ repo: propose creating the private sase-org/sase-spotify GitHub repo and SASE pr
 
 - **Blocks:** [sase-1rs.2](sase-1rs.2.md) ✓ · ⧖ 2026-11-07
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1rs.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1rs.1.md) | [sase-1rs.1](sase-1rs.1.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1rs.2][1] | Check repo phase evidence (repo creation details) before scaffolding | 1 |
+| read-by | [agent:research.3n.cld][1] | Find how the sase-spotify project and its sidecars were created, to root-cause agent_publication clone errors | 2 |
+| read-by | [agent:research.3n.final][2] | Verify sase-spotify onboarding left sase init pending (error digest research) | 1 |
+| read-by | [agent:sase-1rs.2][3] | Check repo phase evidence (repo creation details) before scaffolding | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rs.2/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.3n.cld/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.3n.final/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rs.2/README.md
 
 <!-- sase:referenced-by:end -->

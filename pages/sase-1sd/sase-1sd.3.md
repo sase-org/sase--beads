@@ -48,7 +48,9 @@ monitor-ownership: a monitor member that is done but still reports followup_pend
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1sd.3][1] | Need phase scope, notes, and DECISIONS before closing | 2 |
+| read-by | [agent:sase-1sd.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1sd.3/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1sd.land/README.md
 
 <!-- sase:referenced-by:end -->

@@ -3,9 +3,21 @@
 [Bead Pages](../README.md) / [sase-m6.7](sase-m6.7.md) / sase-m6.7.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-m6.7](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-m6.7.md) · **Assignee:** `sase-m6.7.1.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-m6.7](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-m6.7.md) · **Assignee:** `sase-m6.7.1.land`
 **Created:** 2026-08-16 02:53:05 EDT · **Closed:** 2026-08-16 13:30:32 EDT
 **Plan:** [202608/artifacts\_relations\_and\_grouping.md](https://github.com/sase-org/sase--plans/blob/main/202608/artifacts_relations_and_grouping.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/artifacts_relations_and_grouping.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/artifacts_relations_and_grouping.md
+
+<!-- sase:links:end -->
 
 ## Description
 

@@ -2,9 +2,21 @@
 
 [Bead Pages](../README.md) / sase-h0
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** · untyped
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-gv.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-gv.land/README.md) · **Assignee:** `sase-h0` · **Size:** xsmall
 **Created:** 2026-08-07 12:34:46 EDT · **Closed:** 2026-08-07 12:50:13 EDT
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:sase-jj][1] | four earlier closed instances of the identical stale-core-floor pattern. If tools/ratchet_core_window is meant to prevent recurrence, its failure to fire here is the more valuable half of this fix. |
+
+[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-jj/README.md
+
+<!-- sase:links:end -->
 
 ## Description
 

@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-au](README.md) / sase-au.5
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-au.5` · **Size:** medium
-**Created:** 2026-07-29 16:26:35 UTC · **Closed:** 2026-07-29 17:47:25 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-au.5` · **Size:** medium
+**Created:** 2026-07-29 12:26:35 EDT · **Closed:** 2026-07-29 13:47:25 EDT
 **Plan:** [202607/xprompt\_statistics.md](https://github.com/sase-org/sase--plans/blob/main/202607/xprompt_statistics.md)
 
 ## Description
@@ -19,8 +19,8 @@ tui-focus: add the xprompt focus picker modal, the XPrompt scope chip, the focus
 
 ## Dependencies
 
-- **Depends on:** [sase-au.4](sase-au.4.md) ✓
-- **Blocks:** [sase-au.6](sase-au.6.md) ✓
+- **Depends on:** [sase-au.4](sase-au.4.md) ✓ · ⧖ 2026-07-29
+- **Blocks:** [sase-au.6](sase-au.6.md) ✓ · ⧖ 2026-07-29
 
 ## Agents
 
@@ -30,6 +30,6 @@ tui-focus: add the xprompt focus picker modal, the XPrompt scope chip, the focus
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`c81eb5d`](https://github.com/sase-org/sase/commit/c81eb5d429127ee80cf0098c0e20932b74cc0ffa) | feat(ace): focus statistics on an xprompt | [sase-au.5](sase-au.5.md) | 2026-07-29 17:49:00 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`c81eb5d`](https://github.com/sase-org/sase/commit/c81eb5d429127ee80cf0098c0e20932b74cc0ffa) | feat(ace): focus statistics on an xprompt | [sase-au.5](sase-au.5.md) | 2026-07-29 13:49:00 EDT |

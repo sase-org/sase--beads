@@ -2,10 +2,22 @@
 
 [Bead Pages](../README.md) / sase-8u
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `athena.sase-8u.land`
-**Created:** 2026-07-23 12:10:53 UTC · **Closed:** 2026-07-24 18:38:56 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `athena.sase-8u.land`
+**Created:** 2026-07-23 08:10:53 EDT · **Closed:** 2026-07-24 14:38:56 EDT
 **Plan:** [202607/capitalized\_snippet\_aliases.md](https://github.com/sase-org/sase--plans/blob/main/202607/capitalized_snippet_aliases.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202607/capitalized_snippet_aliases.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202607/capitalized_snippet_aliases.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -13,11 +25,11 @@ Make every effective SASE snippet available through a generated initial-capital 
 
 ## Phases
 
-| Bead | Title | Status | Size | Agents | Commits |
-|---|---|---|---|---:|---:|
-| [sase-8u.1](sase-8u.1.md) | Define capitalized snippet composition in sase-core | ✓ closed | medium | 2 | 1 |
-| [sase-8u.2](sase-8u.2.md) | Integrate capitalized aliases into SASE catalogs and live saves | ✓ closed | medium | 2 | 1 |
-| [sase-8u.3](sase-8u.3.md) | Document and verify cross-surface parity | ✓ closed | small | 1 | 1 |
+| Bead | Title | Status | Size | Created | Agents | Commits |
+|---|---|---|---|---|---:|---:|
+| [sase-8u.1](sase-8u.1.md) | Define capitalized snippet composition in sase-core | ✓ closed | medium | 2026-07-23 | 1 | 1 |
+| [sase-8u.2](sase-8u.2.md) | Integrate capitalized aliases into SASE catalogs and live saves | ✓ closed | medium | 2026-07-23 | 1 | 1 |
+| [sase-8u.3](sase-8u.3.md) | Document and verify cross-surface parity | ✓ closed | small | 2026-07-23 | 1 | 1 |
 
 ## Lineage
 
@@ -48,19 +60,16 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-8u.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-8u.1/README.md) | [sase-8u.1](sase-8u.1.md) | 1 |
-| [bbugyi200.athena.sase-8u.1--code](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-8u.1.md#member-code) | [sase-8u.1](sase-8u.1.md) | 0 |
-| [bbugyi200.athena.sase-8u.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-8u.2/README.md) | [sase-8u.2](sase-8u.2.md) | 1 |
-| [bbugyi200.athena.sase-8u.2--code](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-8u.2.md#member-code) | [sase-8u.2](sase-8u.2.md) | 0 |
+| [bbugyi200.athena.sase-8u.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-8u.1.md) | [sase-8u.1](sase-8u.1.md) | 1 |
+| [bbugyi200.athena.sase-8u.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-8u.2.md) | [sase-8u.2](sase-8u.2.md) | 1 |
 | [bbugyi200.athena.sase-8u.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-8u.3/README.md) | [sase-8u.3](sase-8u.3.md) | 1 |
-| [bbugyi200.athena.sase-8u.4.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-8u.4.1/README.md) | [sase-8u.4.1](sase-8u.4.1.md) | 1 |
-| [bbugyi200.athena.sase-8u.4.1--code](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-8u.4.1.md#member-code) | [sase-8u.4.1](sase-8u.4.1.md) | 0 |
+| [bbugyi200.athena.sase-8u.4.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-8u.4.1.md) | [sase-8u.4.1](sase-8u.4.1.md) | 1 |
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`sase-core@f6f6a83`](https://github.com/sase-org/sase-core/commit/f6f6a83111128cd27e3c85ec4ac84d2a367e12bb) | feat(xprompt): compose capitalized snippet aliases (sase-8u.1) | [sase-8u.1](sase-8u.1.md) | 2026-07-23 12:27:36 |
-| [`6e6b8d8`](https://github.com/sase-org/sase/commit/6e6b8d85c3c4314d84ba5167c22a955bacf623fe) | feat: integrate core capitalized snippet aliases (sase-8u.2) | [sase-8u.2](sase-8u.2.md) | 2026-07-23 13:04:22 |
-| [`ec229ad`](https://github.com/sase-org/sase/commit/ec229ad32c315ccd7b0754dd1140fe9cf46610eb) | docs: document capitalized snippet alias parity across surfaces (sase-8u.3) | [sase-8u.3](sase-8u.3.md) | 2026-07-23 13:34:35 |
-| [`sase-core@7d55028`](https://github.com/sase-org/sase-core/commit/7d5502869608043de3e0441d1b204bc0e3acf5d7) | fix(gateway): box API error wire payload (sase-8u.4.1) | [sase-8u.4.1](sase-8u.4.1.md) | 2026-07-23 14:10:43 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@f6f6a83`](https://github.com/sase-org/sase-core/commit/f6f6a83111128cd27e3c85ec4ac84d2a367e12bb) | feat(xprompt): compose capitalized snippet aliases (sase-8u.1) | [sase-8u.1](sase-8u.1.md) | 2026-07-23 08:27:36 EDT |
+| sase | [`6e6b8d8`](https://github.com/sase-org/sase/commit/6e6b8d85c3c4314d84ba5167c22a955bacf623fe) | feat: integrate core capitalized snippet aliases (sase-8u.2) | [sase-8u.2](sase-8u.2.md) | 2026-07-23 09:04:22 EDT |
+| sase | [`ec229ad`](https://github.com/sase-org/sase/commit/ec229ad32c315ccd7b0754dd1140fe9cf46610eb) | docs: document capitalized snippet alias parity across surfaces (sase-8u.3) | [sase-8u.3](sase-8u.3.md) | 2026-07-23 09:34:35 EDT |
+| sase-core | [`sase-core@7d55028`](https://github.com/sase-org/sase-core/commit/7d5502869608043de3e0441d1b204bc0e3acf5d7) | fix(gateway): box API error wire payload (sase-8u.4.1) | [sase-8u.4.1](sase-8u.4.1.md) | 2026-07-23 10:10:43 EDT |

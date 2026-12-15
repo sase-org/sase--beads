@@ -19,12 +19,6 @@ agents-secret-purge: triage the 27 private-audit findings without printing value
 
 [2026-10-28T18:55:18Z · sase-1ou.5.1.land] Verified the approved owner-decline branch: child epic sase-1ou.5.1 and all descendants are closed; actual gate reject and no-production-change evidence are recorded in phase note 2 and the child close note. sase-1ot stays open with remaining prerequisites and all follow-ups triaged. Parent symbol audit has no entries. This phase was already closed normally by delegated child landing; outer epic sase-1ou remains with its own land agent.
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1ou.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ou.5.md) | [sase-1ou.5](sase-1ou.5.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -32,7 +26,9 @@ agents-secret-purge: triage the 27 private-audit findings without printing value
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1ou.5.1.land][1] | Verify parent phase closure and inherited close evidence after child close | 2 |
+| read-by | [agent:sase-1ou.6.land--3][2] | Recheck each parent phase scope, all notes, child links and follow-up dispositions | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ou.5.1.land/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ou.6.land.md
 
 <!-- sase:referenced-by:end -->

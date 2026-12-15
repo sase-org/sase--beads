@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-ap](README.md) / sase-ap.2
 
-**Status:** ✓ closed · **Resolution:** canceled · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ap.2` · **Size:** medium
-**Created:** 2026-07-29 12:26:23 UTC · **Closed:** 2026-07-29 12:35:28 UTC
+**Status:** ✓ closed · **Resolution:** canceled · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ap.2` · **Size:** medium
+**Created:** 2026-07-29 08:26:23 EDT · **Closed:** 2026-07-29 08:35:28 EDT
 **Plan:** [202607/agent\_id\_reference\_syntax.md](https://github.com/sase-org/sase--plans/blob/main/202607/agent_id_reference_syntax.md)
 
 ## Description
@@ -13,8 +13,8 @@ lexer: widen the directive colon-argument pattern to accept braces, surface the 
 
 ## Dependencies
 
-- **Depends on:** [sase-ap.1](sase-ap.1.md) ✓
-- **Blocks:** [sase-ap.3](sase-ap.3.md) ✓
+- **Depends on:** [sase-ap.1](sase-ap.1.md) ✓ · ⧖ 2026-07-29
+- **Blocks:** [sase-ap.3](sase-ap.3.md) ✓ · ⧖ 2026-07-29
 
 ## Agents
 

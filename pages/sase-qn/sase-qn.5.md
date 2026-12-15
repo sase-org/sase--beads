@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-qn](README.md) / sase-qn.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.075](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.075.md) · **Assignee:** `sase-qn.5` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.075](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.075.md) · **Assignee:** `sase-qn.5` · **Size:** small
 **Created:** 2026-08-18 20:12:40 EDT · **Closed:** 2026-08-18 22:58:55 EDT
 **Plan:** [202608/plugin\_catalog\_scale.md](https://github.com/sase-org/sase--plans/blob/main/202608/plugin_catalog_scale.md)
 

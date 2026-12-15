@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202610/muse_commentary_live_reply.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202610/muse_commentary_live_reply.md
 
@@ -82,8 +82,10 @@ flowchart TD
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1oi.1][1] | Need epic scope and remaining phases | 1 |
 | read-by | [agent:sase-1oi.3--1][2] | Check epic DECISIONS and scope for phase close | 1 |
+| read-by | [agent:sase-1oi.land][3] | Need the parent link | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1oi.1/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1oi.3.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1oi.land/README.md
 
 <!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1m3.4.1](sase-1m3.4.1.md) / sase-1m3.4.1.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.sase-1m3.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1m3.4.md) · **Assignee:** `sase-1m3.4.1.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.sase-1m3.4` · **Assignee:** `sase-1m3.4.1.3` · **Size:** medium
 **Created:** 2026-10-16 22:16:02 EDT · **Closed:** 2026-10-17 00:03:19 EDT
 **Plan:** [202610/project\_stats\_core\_engine.md](https://github.com/sase-org/sase--plans/blob/main/202610/project_stats_core_engine.md)
 
@@ -43,6 +43,6 @@ history-cache: implement repository identity and ref validation, full-DAG footer
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1m3.4.1.3][1] | Check for prior phase notes and remaining work | 2 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1m3.4.1.3/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1m3.4.1.3/README.md
 
 <!-- sase:referenced-by:end -->

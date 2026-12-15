@@ -24,7 +24,7 @@ filters: add external_mirror.issues.filters and external_mirror.pull_requests.fi
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-k2.2](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-k2.2.md) | [sase-k2.2](sase-k2.2.md) | 1 |
+| [bbugyi200.athena.sase-k2.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-k2.2.md) | [sase-k2.2](sase-k2.2.md) | 1 |
 
 ## Commits
 

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-m9.2.1.6](sase-m9.2.1.6.md) / sase-m9.2.1.6.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-m9.2.1.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-m9.2.1.land.md) · **Assignee:** `sase-m9.2.1.6.2` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-m9.2.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-m9.2.1.land.md) · **Assignee:** `sase-m9.2.1.6.2` · **Size:** small
 **Created:** 2026-08-15 10:21:12 EDT · **Closed:** 2026-08-15 11:24:18 EDT
 **Plan:** [202608/finish\_unified\_proc\_shell\_platform.md](https://github.com/sase-org/sase--plans/blob/main/202608/finish_unified_proc_shell_platform.md)
 

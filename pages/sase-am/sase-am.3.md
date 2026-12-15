@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-am](README.md) / sase-am.3
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-am.3` · **Size:** medium
-**Created:** 2026-07-28 22:05:58 UTC · **Closed:** 2026-07-28 23:02:35 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-am.3` · **Size:** medium
+**Created:** 2026-07-28 18:05:58 EDT · **Closed:** 2026-07-28 19:02:35 EDT
 **Plan:** [202607/ci\_flakiness\_redesign.md](https://github.com/sase-org/sase--plans/blob/main/202607/ci_flakiness_redesign.md)
 
 ## Description
@@ -19,8 +19,8 @@ lane-consolidation: merge the three perf-floor jobs into one, delete the redunda
 
 ## Dependencies
 
-- **Depends on:** [sase-am.2](sase-am.2.md) ✓
-- **Blocks:** [sase-am.4](sase-am.4.md) ✓
+- **Depends on:** [sase-am.2](sase-am.2.md) ✓ · ⧖ 2026-07-28
+- **Blocks:** [sase-am.4](sase-am.4.md) ✓ · ⧖ 2026-07-28
 
 ## Agents
 
@@ -30,6 +30,6 @@ lane-consolidation: merge the three perf-floor jobs into one, delete the redunda
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`29ca9ac`](https://github.com/sase-org/sase/commit/29ca9ac511433323f872213603b1ead19db565c3) | ci: consolidate workflow lanes | [sase-am.3](sase-am.3.md) | 2026-07-28 23:04:01 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`29ca9ac`](https://github.com/sase-org/sase/commit/29ca9ac511433323f872213603b1ead19db565c3) | ci: consolidate workflow lanes | [sase-am.3](sase-am.3.md) | 2026-07-28 19:04:01 EDT |

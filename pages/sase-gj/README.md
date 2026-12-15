@@ -7,6 +7,18 @@
 **Created:** 2026-08-06 16:00:33 EDT · **Closed:** 2026-08-06 19:00:28 EDT
 **Plan:** [202608/scoped\_lane\_latency.md](https://github.com/sase-org/sase--plans/blob/main/202608/scoped_lane_latency.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/scoped_lane_latency.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/scoped_lane_latency.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 `just check`'s scoped test stage is never slower than `just check-full` would have been, the full-suite escalations it does take are attributable to the agent's own diff, and `just selection-health` reports the tail and the flake-free false-negative count instead of hiding both.

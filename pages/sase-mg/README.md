@@ -3,9 +3,21 @@
 [Bead Pages](../README.md) / sase-mg
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.02u](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.02u.md) · **Assignee:** `sase-mg.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.02u](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.02u.md) · **Assignee:** `sase-mg.land`
 **Created:** 2026-08-15 15:36:31 EDT · **Closed:** 2026-08-15 18:55:34 EDT
 **Plan:** [202608/powerful\_variables.md](https://github.com/sase-org/sase--plans/blob/main/202608/powerful_variables.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/powerful_variables.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/powerful_variables.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -52,7 +64,7 @@ flowchart TD
 | [bbugyi200.athena.sase-mg.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-mg.2/README.md) | [sase-mg.2](sase-mg.2.md) | 1 |
 | [bbugyi200.athena.sase-mg.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-mg.3/README.md) | [sase-mg.3](sase-mg.3.md) | 2 |
 | [bbugyi200.athena.sase-mg.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-mg.4/README.md) | [sase-mg.4](sase-mg.4.md) | 1 |
-| [bbugyi200.athena.sase-mg.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-mg.land.md) | [sase-mg](README.md) | 1 |
+| [bbugyi200.athena.sase-mg.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-mg.land.md) | [sase-mg](README.md) | 1 |
 
 ## Commits
 

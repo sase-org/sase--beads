@@ -136,13 +136,6 @@ flowchart TD
 | [bbugyi200.athena.sase-19i.7.3.3.3.3.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-19i.7.3.3.3.3.2.md) | [sase-19i.7.3.3.3.3.2](sase-19i.7.3.3.3.3.2.md) | 1 |
 | [bbugyi200.athena.sase-19i.7.3.3.3.3.3.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-19i.7.3.3.3.3.3.1.md) | [sase-19i.7.3.3.3.3.3.1](sase-19i.7.3.3.3.3.3.1.md) | 1 |
 | [bbugyi200.athena.sase-19i.7.3.3.3.3.3.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-19i.7.3.3.3.3.3.2/README.md) | [sase-19i.7.3.3.3.3.3.2](sase-19i.7.3.3.3.3.3.2.md) | 1 |
-| [bbugyi200.athena.sase-19i.7.3.3.3.3.3.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-19i.7.3.3.3.3.3.land/README.md) | [sase-19i.7.3.3.3.3.3](sase-19i.7.3.3.3.3.3.md) | 0 |
-| [bbugyi200.athena.sase-19i.7.3.3.3.3.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-19i.7.3.3.3.3.land/README.md) | [sase-19i.7.3.3.3.3](sase-19i.7.3.3.3.3.md) | 0 |
-| [bbugyi200.athena.sase-19i.7.3.3.3.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-19i.7.3.3.3.land.md) | [sase-19i.7.3.3.3](sase-19i.7.3.3.3.md) | 0 |
-| [bbugyi200.athena.sase-19i.7.3.3.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-19i.7.3.3.land.md) | [sase-19i.7.3.3](sase-19i.7.3.3.md) | 0 |
-| [bbugyi200.athena.sase-19i.7.3.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-19i.7.3.land.md) | [sase-19i.7.3](sase-19i.7.3.md) | 0 |
-| [bbugyi200.athena.sase-19i.7.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-19i.7.land.md) | [sase-19i.7](sase-19i.7.md) | 0 |
-| [bbugyi200.athena.sase-19i.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-19i.land.md) | [sase-19i](README.md) | 0 |
 
 ## Commits
 

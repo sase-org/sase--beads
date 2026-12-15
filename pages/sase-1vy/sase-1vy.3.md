@@ -33,3 +33,15 @@ bench-integrity: fix sase-199. Read sase-199 and all of its notes first. The Axe
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`a4bbd29`](https://github.com/sase-org/sase/commit/a4bbd29cba49713c5cefab84029c771142c9a4ce) | fix(bench): isolate Services j/k sample window | [sase-1vy.3](sase-1vy.3.md) | 2026-11-28 06:33:16 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1vy.land][1] | Need the child scope and notes | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1vy.land/README.md
+
+<!-- sase:referenced-by:end -->

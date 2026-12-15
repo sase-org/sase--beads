@@ -7,6 +7,20 @@
 **Created:** 2026-08-09 10:29:40 EDT · **Closed:** 2026-08-10 08:51:38 EDT
 **Plan:** [202608/fast\_test\_suite\_1.md](https://github.com/sase-org/sase--plans/blob/main/202608/fast_test_suite_1.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/fast_test_suite_1.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:sase-ip][2] | this task is the follow-up phase sase-ib.4 proposed while building that epic's cost harness; the harness, its budgets, and tools/check_test_cost_budgets all landed under sase-ib and are the files this task edits. |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/fast_test_suite_1.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-ip/README.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 `just test` runs the same 27,978 tests in roughly half the CPU-seconds and a fraction of the wall clock it costs today, on an idle host and — especially — when several SASE agents run it concurrently, with no test deleted, skipped, re-marked `slow`, or weakened, and with no increase in host CPU or memory pressure.
@@ -47,6 +61,10 @@ INTEGRATION with post-epic commits: (a) sase-ib.4 added tests/main/parser_cli_he
 VERIFIED: `just lint` green on all 11 gates. This bead's REPRODUCTION A now passes 36/36 (was 12 failed / 24 passed). tests/ace (8659 nodes, xdist -n4) completes in 431s with NO hang. Focused tests for every changed file pass (101). `just check` passes every lint gate and SASE validation and then fails only at validate-committed-plans on 202608/new_task_recent_task_sweep.md missing `size` -- a pre-existing break from sase-il.3, corroborated on epic sase-il, not this epic's. The one ACE failure, test_following_a_live_store_row_bypasses_the_mtime_cache[success-True], is the already-filed sase-ii and passes in a fresh serial process (+1 recorded). The full governed lane could not be run: it escalates (selection-tooling) and three peer agents held all 32 worker tokens.
 
 FOLLOW-UPS: sase-ib.4 subprocess cost-bucket split -> new task sase-ip (medium, ready). sase-ib.6 VCS-log flake -> recorded on active epic sase-i8. sase-ib.7 contract-manifest breakage -> recorded on active epic sase-ij. sase-ib.7 ctrl+k modal failure and full-lane ACE failures/hang -> declined as separate tasks; both epic-caused and fixed here. sase-ib.7 fmt-md-check and memory-README drift proposals -> declined as no longer reproducing (0c2d5dd71 fixed it; `fmt (markdown)` and `SASE validation` both pass), noted on sase-if/sase-ig/sase-ih.
+
+[2026-08-10T12:54:29Z · sase-ik.land] SUPPLEMENTARY visual reproduction from sase-ik.land: the full
+
+… and 374 more characters
 
 ## Phases
 
@@ -98,8 +116,8 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-ib.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-ib.1/README.md) | [sase-ib.1](sase-ib.1.md) | 1 |
-| [bbugyi200.athena.sase-ib.2](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-ib.2.md) | [sase-ib.2](sase-ib.2.md) | 1 |
-| [bbugyi200.athena.sase-ib.3](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-ib.3.md) | [sase-ib.3](sase-ib.3.md) | 1 |
+| [bbugyi200.athena.sase-ib.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-ib.2.md) | [sase-ib.2](sase-ib.2.md) | 1 |
+| [bbugyi200.athena.sase-ib.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-ib.3.md) | [sase-ib.3](sase-ib.3.md) | 1 |
 | [bbugyi200.athena.sase-ib.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-ib.4/README.md) | [sase-ib.4](sase-ib.4.md) | 1 |
 | [bbugyi200.athena.sase-ib.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-ib.5/README.md) | [sase-ib.5](sase-ib.5.md) | 1 |
 | [bbugyi200.athena.sase-ib.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-ib.6/README.md) | [sase-ib.6](sase-ib.6.md) | 1 |

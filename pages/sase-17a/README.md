@@ -3,9 +3,23 @@
 [Bead Pages](../README.md) / sase-17a
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0q5--1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0q5.md) · **Assignee:** `sase-17a.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0q5--1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0q5.md) · **Assignee:** `sase-17a.land`
 **Created:** 2026-09-23 18:26:49 EDT · **Closed:** 2026-09-23 20:34:28 EDT
 **Plan:** [202609/services\_tab\_panels.md](https://github.com/sase-org/sase--plans/blob/main/202609/services_tab_panels.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/services_tab_panels.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/services_tab_panels.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -57,10 +71,12 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-17a.2][1] | check parent epic still open before re-keying epic-symbol | 1 |
-| read-by | [agent:sase-17a.land][2] | Need the epic scope, children, and linked plan file | 2 |
+| read-by | [agent:research.e.cld][1] | Check the Services two-panel epic for scope/follow-ups relevant to routine grouping research | 1 |
+| read-by | [agent:sase-17a.2][2] | check parent epic still open before re-keying epic-symbol | 1 |
+| read-by | [agent:sase-17a.land][3] | Need the epic scope, children, and linked plan file | 2 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-17a.2/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-17a.land/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.e.cld/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-17a.2/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-17a.land/README.md
 
 <!-- sase:referenced-by:end -->

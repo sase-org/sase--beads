@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-5m](README.md) / sase-5m.4
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-5m.4`
-**Created:** 2026-07-08 23:03:15 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-5m.4`
+**Created:** 2026-07-08 19:03:15 EDT
 **Plan:** [202607/memory\_readme\_infographic.md](https://github.com/sase-org/sase--plans/blob/main/202607/memory_readme_infographic.md)
 
 ## Description
@@ -13,8 +13,8 @@ Reconcile code + real infographic. just install; sase memory init; confirm both 
 
 ## Dependencies
 
-- **Depends on:** [sase-5m.2](sase-5m.2.md) ✓
-- **Depends on:** [sase-5m.3](sase-5m.3.md) ✓
+- **Depends on:** [sase-5m.2](sase-5m.2.md) ✓ · ⧖ 2026-07-08
+- **Depends on:** [sase-5m.3](sase-5m.3.md) ✓ · ⧖ 2026-07-08
 
 ## Agents
 
@@ -24,6 +24,6 @@ Reconcile code + real infographic. just install; sase memory init; confirm both 
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`cf901d5`](https://github.com/sase-org/sase/commit/cf901d5312a8783763d2a5611cb50d747b7c70bd) | docs(memory): refresh generated memory README (sase-5m.4) | [sase-5m.4](sase-5m.4.md) | 2026-07-08 23:47:06 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`cf901d5`](https://github.com/sase-org/sase/commit/cf901d5312a8783763d2a5611cb50d747b7c70bd) | docs(memory): refresh generated memory README (sase-5m.4) | [sase-5m.4](sase-5m.4.md) | 2026-07-08 19:47:06 EDT |

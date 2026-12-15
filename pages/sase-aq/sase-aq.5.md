@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-aq](README.md) / sase-aq.5
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-aq.5` · **Size:** small
-**Created:** 2026-07-29 13:07:44 UTC · **Closed:** 2026-07-29 14:38:56 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-aq.5` · **Size:** small
+**Created:** 2026-07-29 09:07:44 EDT · **Closed:** 2026-07-29 10:38:56 EDT
 **Plan:** [202607/agent\_name\_key\_markers.md](https://github.com/sase-org/sase--plans/blob/main/202607/agent_name_key_markers.md)
 
 ## Description
@@ -17,7 +17,7 @@ migrate: convert the bare `@` markers in this repo's `reads` swarm and the chezm
 
 ## Dependencies
 
-- **Depends on:** [sase-aq.4](sase-aq.4.md) ✓
+- **Depends on:** [sase-aq.4](sase-aq.4.md) ✓ · ⧖ 2026-07-29
 
 ## Agents
 
@@ -27,6 +27,6 @@ migrate: convert the bare `@` markers in this repo's `reads` swarm and the chezm
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`5d4716c`](https://github.com/sase-org/sase/commit/5d4716c3572ced4281cbf97b527cc9bdcdd0ed4b) | refactor: use keyed name markers in the reads swarm | [sase-aq.5](sase-aq.5.md) | 2026-07-29 14:40:08 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`5d4716c`](https://github.com/sase-org/sase/commit/5d4716c3572ced4281cbf97b527cc9bdcdd0ed4b) | refactor: use keyed name markers in the reads swarm | [sase-aq.5](sase-aq.5.md) | 2026-07-29 10:40:08 EDT |

@@ -38,14 +38,16 @@ ci-proof: observe the integrated master SHA, repair remaining deterministic CI f
 - **Depends on:** [sase-1i5.9.1.2.1.5](sase-1i5.9.1.2.1.5.md) ✓ · ⧖ 2026-10-08
 - **Depends on:** [sase-1i5.9.1.2.1.6](sase-1i5.9.1.2.1.6.md) ✓ · ⧖ 2026-10-08
 
-## Agents
+<!-- sase:referenced-by:start -->
 
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1i5.9.1.2.1.7](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1i5.9.1.2.1.7.md) | [sase-1i5.9.1.2.1.7](sase-1i5.9.1.2.1.7.md) | 1 |
+## Referenced By
 
-## Commits
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:13s][1] | Classify bead type of an agent lane that started a wait monitor (zero-weight monitor research) | 1 |
+| read-by | [agent:sase-1i5.9.1.2.1.7--3][2] | ci-proof phase finishing, need status and notes | 1 |
 
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| sase | [`ab55fcb`](https://github.com/sase-org/sase/commit/ab55fcb5f3a6baaa98a356a4b61ff8f76dbadcb9) | test(ci-proof): repair completion, terminology, and tab-walk assertions for release tip | [sase-1i5.9.1.2.1.7](sase-1i5.9.1.2.1.7.md) | 2026-10-08 22:46:36 EDT |
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.13s/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1i5.9.1.2.1.7.md
+
+<!-- sase:referenced-by:end -->

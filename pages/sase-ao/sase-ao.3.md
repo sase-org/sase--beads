@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-ao](README.md) / sase-ao.3
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ao.3` · **Size:** medium
-**Created:** 2026-07-29 11:46:29 UTC · **Closed:** 2026-07-29 12:31:27 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ao.3` · **Size:** medium
+**Created:** 2026-07-29 07:46:29 EDT · **Closed:** 2026-07-29 08:31:27 EDT
 **Plan:** [202607/model\_alias\_completion.md](https://github.com/sase-org/sase--plans/blob/main/202607/model_alias_completion.md)
 
 ## Description
@@ -19,9 +19,9 @@ rows: add a shared model-alias presentation module used by both the Models panel
 
 ## Dependencies
 
-- **Depends on:** [sase-ao.1](sase-ao.1.md) ✓
-- **Depends on:** [sase-ao.2](sase-ao.2.md) ✓
-- **Blocks:** [sase-ao.5](sase-ao.5.md) ✓
+- **Depends on:** [sase-ao.1](sase-ao.1.md) ✓ · ⧖ 2026-07-29
+- **Depends on:** [sase-ao.2](sase-ao.2.md) ✓ · ⧖ 2026-07-29
+- **Blocks:** [sase-ao.5](sase-ao.5.md) ✓ · ⧖ 2026-07-29
 
 ## Agents
 
@@ -31,6 +31,6 @@ rows: add a shared model-alias presentation module used by both the Models panel
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`c5d2e1a`](https://github.com/sase-org/sase/commit/c5d2e1a2cbec42eb6903c2ae4069a8cda792692d) | feat(tui): enrich model completion rows | [sase-ao.3](sase-ao.3.md) | 2026-07-29 12:34:07 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`c5d2e1a`](https://github.com/sase-org/sase/commit/c5d2e1a2cbec42eb6903c2ae4069a8cda792692d) | feat(tui): enrich model completion rows | [sase-ao.3](sase-ao.3.md) | 2026-07-29 08:34:07 EDT |

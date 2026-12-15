@@ -3,9 +3,21 @@
 [Bead Pages](../README.md) / [sase-123.7.6](sase-123.7.6.md) / sase-123.7.6.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-123.7.6.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-123.7.6.land.md) · **Assignee:** `sase-123.7.6.5.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-123.7.6.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-123.7.6.land.md) · **Assignee:** `sase-123.7.6.5.land`
 **Created:** 2026-09-18 02:08:32 EDT · **Closed:** 2026-09-18 02:40:11 EDT
 **Plan:** [202609/remote\_send\_keys\_hint\_quoting.md](https://github.com/sase-org/sase--plans/blob/main/202609/remote_send_keys_hint_quoting.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/remote_send_keys_hint_quoting.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/remote_send_keys_hint_quoting.md
+
+<!-- sase:links:end -->
 
 ## Description
 

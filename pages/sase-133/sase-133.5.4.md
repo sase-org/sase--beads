@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-133.5](sase-133.5.md) / sase-133.5.4
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-133.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-133.land.md) · **Assignee:** `sase-133.5.4` · **Size:** medium
-**Created:** 2026-09-19 08:06:13 EDT
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-133.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-133.land.md) · **Assignee:** `sase-133.5.4` · **Size:** medium
+**Created:** 2026-09-19 08:06:13 EDT · **Closed:** 2026-09-26 23:41:14 EDT
 **Plan:** [202609/remote\_parity\_landing\_repairs.md](https://github.com/sase-org/sase--plans/blob/main/202609/remote_parity_landing_repairs.md)
 
 <!-- sase:links:start -->
@@ -14,7 +14,11 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | related | file:explicit:0fabc9428a2dc8170edcfb5a | attached via sase artifact create --bead |
+| related | file:explicit:60fde7b9b759f157e09e2a1d | attached via sase artifact create --bead |
 | related | file:explicit:6881b918e8940383cbaa09e7 | attached via sase artifact create --bead |
+| related | file:explicit:f31adc537dcfc2bc368ded49 | attached via sase artifact create --bead |
+
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -34,6 +38,8 @@ parity-acceptance: exercise the production path, validate ordered screenshot dri
 
 [2026-09-20T15:25:12Z · sase-133.5.4] PROPOSED FOLLOW-UP: apollo real ~/.sase holds ~11 dead lane--gate artifacts (parent 20260812120000, dated 2026-09-14 to 2026-09-20, latest 09:31) that match a gateway/fixture test family — some test or tool appears to write fixture data into a real SASE home; find and isolate it
 
+[2026-09-27T03:41:14Z · sase-1aq.10.7.5.4] parity-acceptance passes on live matched builds. Ordered driving: Athena filter machine:apollo applied via -p / -w INSERT --type machine:apollo -w machine:apollo -p enter; remote catalog needs ~30s settle (10s captured 0/30 pre-load). Builds: core 0.34.73+46 matched both hosts, gateway 0.34.73 fleet v6, machine status apollo ok with version_skew []; sase 1549-vs-1540 9-commit skew recorded, no functional skew. Evidence (both 120x40, 41s apart): owner file:explicit:f31adc537dcfc2bc368ded49, viewer file:explicit:60fde7b9b759f157e09e2a1d. Parity: dispatch-39f835d3/bob-cli-27.4/sase-1aq.10.7 match identity+family+status+chips+start+duration (27.4 duration 21m12s exact); bob-cli-27 identity/start match with slice-level xN (shell-only per docs/remote_dispatch.md); sase-1aq.10.7.5 RUNNING(owner, live turns incl. this phase) vs DONE(viewer, closed turns) are different viewport slices of one family with both. Viewer renders apollo chips, TALE DONE, EPIC CREATED, session/clan nesting. Proposals: #4 resolved by shell-only-xN contract in docs/remote_dispatch.md; #5 not reproducible (no lane--gate/2026* dirs in Apollo home); #3 plus stale-binding repo-test reds recorded as PROPOSED FOLLOW-UPs on sase-1aq.10.7.5.4. Live remote_tribe fleet visual passes; binding-dependent oracle/visual tests fail only on stale workspace binding, clean tree, out of scope.
+
 ## Dependencies
 
 - **Depends on:** [sase-133.5.2](sase-133.5.2.md) ✓ · ⧖ 2026-09-19
@@ -52,3 +58,17 @@ parity-acceptance: exercise the production path, validate ordered screenshot dri
 | sase | [`52b0283`](https://github.com/sase-org/sase/commit/52b0283947e67c25ac4b155c2ba138e5575f38e1) | test(fleet): add rendered-row parity oracle and fix screenshot slash key examples | [sase-133.5.4](sase-133.5.4.md) | 2026-09-20 09:49:11 EDT |
 | sase | [`e99bd48`](https://github.com/sase-org/sase/commit/e99bd48ac4f8bbff3c7bfea89df34dd16d847df0) | test(fleet): run the parity oracle on the production family shape and add a fixed-clock production-derived visual | [sase-133.5.4](sase-133.5.4.md) | 2026-09-20 11:27:07 EDT |
 | sase-core | [`sase-core@24399f1`](https://github.com/sase-org/sase-core/commit/24399f14a54346584797ff5d21542d4a303d2f79) | fix(fleet): present completed root-less plan-chain families and drop marker-less records | [sase-133.5.4](sase-133.5.4.md) | 2026-09-20 11:30:15 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:0sz][1] | Verify the exact original dispatch and parity acceptance beads still awaiting closure | 1 |
+| read-by | [agent:sase-1aq.10.7.5.5][2] | ancestor_landing audit: confirm parity phase closed | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.0sz/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1aq.10.7.5.5/README.md
+
+<!-- sase:referenced-by:end -->

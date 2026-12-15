@@ -32,3 +32,15 @@ gate-reds: make Footprint bump() meet its 2 µs budget, measure it untraced, fix
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`ddefc62`](https://github.com/sase-org/sase/commit/ddefc625e001ae255596f77a6461abb642f3929e) | perf(tui): keep footprint bump() under its 2us budget and fix hot-spare reveal subtitle race | [sase-1q2.9.1](sase-1q2.9.1.md) | 2026-10-31 09:00:25 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1q2.9.1--5][1] | Need phase scope and design | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1q2.9.1.md
+
+<!-- sase:referenced-by:end -->

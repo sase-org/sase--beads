@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-as](README.md) / sase-as.1
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-as.1` · **Size:** medium
-**Created:** 2026-07-29 14:30:56 UTC · **Closed:** 2026-07-29 15:01:14 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-as.1` · **Size:** medium
+**Created:** 2026-07-29 10:30:56 EDT · **Closed:** 2026-07-29 11:01:14 EDT
 **Plan:** [202607/artifact\_tranche\_zero\_and\_generic\_sidecar\_roles.md](https://github.com/sase-org/sase--plans/blob/main/202607/artifact_tranche_zero_and_generic_sidecar_roles.md)
 
 ## Description
@@ -19,7 +19,7 @@ copy-mode: admit `copy_tab_content` on non-PR Artifacts sub-tabs, dispatch the s
 
 ## Dependencies
 
-- **Blocks:** [sase-as.2](sase-as.2.md) ✓
+- **Blocks:** [sase-as.2](sase-as.2.md) ✓ · ⧖ 2026-07-29
 
 ## Agents
 
@@ -29,6 +29,6 @@ copy-mode: admit `copy_tab_content` on non-PR Artifacts sub-tabs, dispatch the s
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`7d41d17`](https://github.com/sase-org/sase/commit/7d41d17a02a44aea76dbe7f19d800bb24d0889c9) | feat(ace): add copy mode to artifact sub-tabs | [sase-as.1](sase-as.1.md) | 2026-07-29 15:03:16 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`7d41d17`](https://github.com/sase-org/sase/commit/7d41d17a02a44aea76dbe7f19d800bb24d0889c9) | feat(ace): add copy mode to artifact sub-tabs | [sase-as.1](sase-as.1.md) | 2026-07-29 11:03:16 EDT |

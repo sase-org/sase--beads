@@ -2,10 +2,22 @@
 
 [Bead Pages](../README.md) / [sase-hi](README.md) / sase-hi.4
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** canceled · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-hi.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-hi.land/README.md) · **Assignee:** `sase-hi.4.land`
-**Created:** 2026-08-08 14:50:29 EDT
+**Created:** 2026-08-08 14:50:29 EDT · **Closed:** 2026-08-08 16:23:46 EDT
 **Plan:** [202608/finish\_singular\_skill\_landing.md](https://github.com/sase-org/sase--plans/blob/main/202608/finish_singular_skill_landing.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/finish_singular_skill_landing.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/finish_singular_skill_landing.md
+
+<!-- sase:links:end -->
 
 ## Description
 

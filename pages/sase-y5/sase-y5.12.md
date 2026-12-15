@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-y5](README.md) / sase-y5.12
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-y5.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-y5.land.md) · **Assignee:** `sase-y5.12.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-y5.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-y5.land.md) · **Assignee:** `sase-y5.12.land`
 **Created:** 2026-09-09 06:11:31 EDT · **Closed:** 2026-09-09 09:03:45 EDT
 **Plan:** [202609/usage\_context\_recovery.md](https://github.com/sase-org/sase--plans/blob/main/202609/usage_context_recovery.md)
 

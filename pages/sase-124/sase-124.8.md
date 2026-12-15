@@ -3,9 +3,23 @@
 [Bead Pages](../README.md) / [sase-124](README.md) / sase-124.8
 
 **Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-124.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-124.land.md) · **Assignee:** `sase-124.8.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-124.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-124.land.md) · **Assignee:** `sase-124.8.land`
 **Created:** 2026-09-17 17:43:29 EDT
 **Plan:** [202609/finish\_agents\_freshness.md](https://github.com/sase-org/sase--plans/blob/main/202609/finish_agents_freshness.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/finish_agents_freshness.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/finish_agents_freshness.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -25,8 +39,14 @@ PROPOSAL OUTCOME: sase-124.8.2 note 1 is a genuine independent full-parallel/pas
 
 HANDOFF: authored remaining-only two-phase plan sase_plan_complete_agents_freshness_acceptance.md with parent_bead=sase-124.8. It covers controlled busy/idle/scripted acceptance and evidence-driven remediation only, preserves concurrent load/fleet/search behavior, excludes parent close/Symvision/plan-status duties, and passed validate --explain plus revalidation with zero warnings. Preparing to submit through sase_plan. The successor land agent must recheck descendants/notes and post-child drift, run combined just check-full through sase_monitor, triage every new proposal, and close normally only after the original target matrix is complete.
 
-## Agents
+<!-- sase:referenced-by:start -->
 
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-124.8.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-124.8.land.md) | [sase-124.8](sase-124.8.md) | 0 |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:1fj--code][1] | Check whether an active Agents-tab epic owns the reproduced focus-test fixture failure | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.1fj.md
+
+<!-- sase:referenced-by:end -->

@@ -43,8 +43,12 @@ scheduled-convergence: add the periodic agent_state_refresh job using the bounde
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1pu.5.1.4--1][1] | pre-close state check | 22 |
+| read-by | [agent:research.30.cld][1] | research: phase timing in nested epic of backlog epic 3 | 1 |
+| read-by | [agent:research.30.final][2] | Confirm epic 3 phase stall mechanism (upstream epic-symbol rows blocking close) | 1 |
+| read-by | [agent:sase-1pu.5.1.4--1][3] | pre-close state check | 22 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1pu.5.1.4.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.30.cld/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.30.final/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1pu.5.1.4.md
 
 <!-- sase:referenced-by:end -->

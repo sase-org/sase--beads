@@ -3,9 +3,21 @@
 [Bead Pages](../README.md) / [sase-p3](README.md) / sase-p3.14
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.05c](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.05c.md) · **Assignee:** `sase-p3.14` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.05c](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.05c.md) · **Assignee:** `sase-p3.14` · **Size:** medium
 **Created:** 2026-08-17 18:50:08 EDT · **Closed:** 2026-08-18 04:10:15 EDT
 **Plan:** [202608/task\_bead\_types.md](https://github.com/sase-org/sase--plans/blob/main/202608/task_bead_types.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:sase-pr][1] | independently flagged the same two nodes as a PROPOSED FOLLOW-UP on 2026-08-18T08:09:50Z; epic sase-p3 has not yet landed to triage that note into a task bead. |
+
+[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-pr/README.md
+
+<!-- sase:links:end -->
 
 ## Description
 

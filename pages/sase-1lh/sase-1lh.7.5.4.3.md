@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-1lh.7.5.4](sase-1lh.7.5.4.md) / sase-1lh.7.5.4.3
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** superseded · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-1lh.7.5.4.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1lh.7.5.4.land.md) · **Assignee:** `sase-1lh.7.5.4.3.land`
-**Created:** 2026-10-17 00:23:07 EDT
+**Created:** 2026-10-17 00:23:07 EDT · **Closed:** 2026-10-19 08:51:08 EDT
 **Plan:** [202610/restore\_release\_declaration.md](https://github.com/sase-org/sase--plans/blob/main/202610/restore_release_declaration.md)
 
 <!-- sase:links:start -->
@@ -25,11 +25,9 @@ _Plus 1 automatic references — see [Referenced By](#referenced-by)._
 
 The pending release targets 0.18.0, current release gates pass, and ci_watch publishes an installable sase 0.18.0 so the interrupted landing can finish.
 
-## Agents
+## Notes
 
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1lh.7.5.4.3.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1lh.7.5.4.3.land/README.md) | [sase-1lh.7.5.4.3](sase-1lh.7.5.4.3.md) | 0 |
+[2026-10-19T12:51:08Z · sase-1mk.9.7.land] SUPERSEDED AFTER RELEASE PROOF: sase v0.18.0 is published and the compatible core, gates, install, corrected watcher, and required checks are verified. Stale release scope is superseded; preserved completed/canceled history and unrelated tracked work remain. Evidence: file:explicit:9081ec33b5a3236258f4df39.
 
 <!-- sase:referenced-by:start -->
 

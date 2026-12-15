@@ -42,8 +42,12 @@ header-chip: add the node-summary loader and LRU, a tool-runs detail-header lane
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1bt.5][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:research.9b.cld][1] | Check header chip phase scope and notes on the expanded field | 1 |
+| read-by | [agent:research.9b.gem][2] | Check original design specification for ToolRun header chip and expanded Tool runs field (plan §3.7) | 1 |
+| read-by | [agent:sase-1bt.5][3] | Need the phase scope and design file | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1bt.5/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.9b.cld/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.9b.gem/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1bt.5/README.md
 
 <!-- sase:referenced-by:end -->

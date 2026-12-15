@@ -3,9 +3,23 @@
 [Bead Pages](../README.md) / sase-18z
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0rx](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0rx.md) · **Assignee:** `sase-18z.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0rx](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0rx.md) · **Assignee:** `sase-18z.land`
 **Created:** 2026-09-25 07:12:28 EDT · **Closed:** 2026-09-25 13:35:28 EDT
 **Plan:** [202609/agent\_bead\_note\_previews.md](https://github.com/sase-org/sase--plans/blob/main/202609/agent_bead_note_previews.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/agent_bead_note_previews.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/agent_bead_note_previews.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -52,7 +66,6 @@ flowchart TD
 | [bbugyi200.athena.sase-18z.3.1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-18z.3.1.md) | [sase-18z.3.1](sase-18z.3.1.md) | 1 |
 | [bbugyi200.athena.sase-18z.3.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-18z.3.2/README.md) | [sase-18z.3.2](sase-18z.3.2.md) | 1 |
 | [bbugyi200.athena.sase-18z.3.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-18z.3.land/README.md) | [sase-18z.3](sase-18z.3.md) | 2 |
-| [bbugyi200.athena.sase-18z.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-18z.land.md) | [sase-18z](README.md) | 0 |
 
 ## Commits
 

@@ -86,7 +86,9 @@ Host should run `just check` again after this snapshot fix before landing.
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1t3.12--4][1] | Need assigned bead scope to choose keep vs close on host completion | 1 |
+| read-by | [agent:sase-1t3.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1t3.12.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1t3.land/README.md
 
 <!-- sase:referenced-by:end -->

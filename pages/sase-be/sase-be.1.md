@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-be](README.md) / sase-be.1
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-be.1` · **Size:** medium
-**Created:** 2026-07-30 20:05:57 UTC · **Closed:** 2026-07-30 20:15:52 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-be.1` · **Size:** medium
+**Created:** 2026-07-30 16:05:57 EDT · **Closed:** 2026-07-30 16:15:52 EDT
 **Plan:** [202607/commit\_vars\_finalizer.md](https://github.com/sase-org/sase--plans/blob/main/202607/commit_vars_finalizer.md)
 
 ## Description
@@ -17,7 +17,7 @@ list-vars-rust: extend the Rust agent-scan wire and scanner coercion in the sase
 
 ## Dependencies
 
-- **Blocks:** [sase-be.2](sase-be.2.md) ◐
+- **Blocks:** [sase-be.2](sase-be.2.md) ✓ · ⧖ 2026-07-30
 
 ## Agents
 
@@ -27,6 +27,6 @@ list-vars-rust: extend the Rust agent-scan wire and scanner coercion in the sase
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase-core | [`sase-core@3fdffb2`](https://github.com/sase-org/sase-core/commit/3fdffb27c2b0d024caf55454bb4c81adbd903cce) | feat(agent-scan)!: preserve list-valued output variables | [sase-be.1](sase-be.1.md) | 2026-07-30 20:17:33 |
+| sase-core | [`sase-core@3fdffb2`](https://github.com/sase-org/sase-core/commit/3fdffb27c2b0d024caf55454bb4c81adbd903cce) | feat(agent-scan)!: preserve list-valued output variables | [sase-be.1](sase-be.1.md) | 2026-07-30 16:17:33 EDT |

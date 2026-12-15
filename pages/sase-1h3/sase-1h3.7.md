@@ -22,8 +22,14 @@ acceptance: confirm live coverage, unchanged observed columns, render and parity
 - **Depends on:** [sase-1h3.4](sase-1h3.4.md) ✓ · ⧖ 2026-10-06
 - **Depends on:** [sase-1h3.6](sase-1h3.6.md) ✓ · ⧖ 2026-10-06
 
-## Agents
+<!-- sase:referenced-by:start -->
 
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1h3.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1h3.7/README.md) | [sase-1h3.7](sase-1h3.7.md) | 0 |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1h3.land][1] | Need the child scope and notes | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1h3.land/README.md
+
+<!-- sase:referenced-by:end -->

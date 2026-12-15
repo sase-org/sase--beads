@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-52](README.md) / sase-52.7
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-52.7`
-**Created:** 2026-06-20 18:34:53 UTC · **Closed:** 2026-06-20 20:58:32 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-52.7`
+**Created:** 2026-06-20 14:34:53 EDT · **Closed:** 2026-06-20 16:52:48 EDT
 **Plan:** [202606/alt\_brace\_syntax.md](https://github.com/sase-org/sase--plans/blob/main/202606/alt_brace_syntax.md)
 
 ## Description
@@ -13,16 +13,16 @@ Repos: sase, ../sase-core, ../sase-nvim. Finish the migration and verify the ful
 
 ## Notes
 
-COMMIT: 082a1f98a
+[2026-06-20T21:01:10Z · bryanbugyi34@gmail.com] COMMIT: 082a1f98a
 
 ## Dependencies
 
-- **Depends on:** [sase-52.1](sase-52.1.md) ✓
-- **Depends on:** [sase-52.2](sase-52.2.md) ✓
-- **Depends on:** [sase-52.3](sase-52.3.md) ✓
-- **Depends on:** [sase-52.4](sase-52.4.md) ✓
-- **Depends on:** [sase-52.5](sase-52.5.md) ✓
-- **Depends on:** [sase-52.6](sase-52.6.md) ✓
+- **Depends on:** [sase-52.1](sase-52.1.md) ✓ · ⧖ 2026-06-20
+- **Depends on:** [sase-52.2](sase-52.2.md) ✓ · ⧖ 2026-06-20
+- **Depends on:** [sase-52.3](sase-52.3.md) ✓ · ⧖ 2026-06-20
+- **Depends on:** [sase-52.4](sase-52.4.md) ✓ · ⧖ 2026-06-20
+- **Depends on:** [sase-52.5](sase-52.5.md) ✓ · ⧖ 2026-06-20
+- **Depends on:** [sase-52.6](sase-52.6.md) ✓ · ⧖ 2026-06-20
 
 ## Agents
 
@@ -32,6 +32,6 @@ COMMIT: 082a1f98a
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`f338e8a`](https://github.com/sase-org/sase/commit/f338e8a5eb51eb209e87a03334afdcf17214cd43) | docs(xprompt): document %{} alt brace shorthand (sase-52.7) | [sase-52.7](sase-52.7.md) | 2026-06-20 21:01:30 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`f338e8a`](https://github.com/sase-org/sase/commit/f338e8a5eb51eb209e87a03334afdcf17214cd43) | docs(xprompt): document %{} alt brace shorthand (sase-52.7) | [sase-52.7](sase-52.7.md) | 2026-06-20 17:01:30 EDT |

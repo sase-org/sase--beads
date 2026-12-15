@@ -7,6 +7,18 @@
 **Created:** 2026-08-08 17:02:22 EDT · **Closed:** 2026-08-08 21:04:47 EDT
 **Plan:** [202608/project\_glossary.md](https://github.com/sase-org/sase--plans/blob/main/202608/project_glossary.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/project_glossary.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/project_glossary.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Make one project-local glossary configuration the reliable source for generated agent memory, project-aware prompt highlighting, definition previews, and definition editing in ACE and every SASE LSP client.

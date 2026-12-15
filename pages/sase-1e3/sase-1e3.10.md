@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1e3](README.md) / sase-1e3.10
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.3z](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.3z.md) · **Assignee:** `sase-1e3.10` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.3z` · **Assignee:** `sase-1e3.10` · **Size:** medium
 **Created:** 2026-10-01 14:42:58 EDT · **Closed:** 2026-10-01 18:00:01 EDT
 **Plan:** [202610/sase\_listen.md](https://github.com/sase-org/sase--plans/blob/main/202610/sase_listen.md)
 
@@ -24,12 +24,6 @@ docs: finish the README and mkdocs site, covering the hero, quickstart, how it w
 - **Depends on:** [sase-1e3.8](sase-1e3.8.md) ✓ · ⧖ 2026-10-01
 - **Depends on:** [sase-1e3.9](sase-1e3.9.md) ✓ · ⧖ 2026-10-01
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.sase-1e3.10](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1e3.10/README.md) | [sase-1e3.10](sase-1e3.10.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -40,8 +34,8 @@ docs: finish the README and mkdocs site, covering the hero, quickstart, how it w
 | read-by | [agent:research.38.grk][2] | Need child phase scope for sase-listen user-facing research | 1 |
 | read-by | [agent:sase-1e3.10][3] | Need the phase scope and design file | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.research.38.cld/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.research.38.grk/README.md
-[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1e3.10/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.38.cld/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.38.grk/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1e3.10/README.md
 
 <!-- sase:referenced-by:end -->

@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-hl
 
-**Status:** ◇ ready · **Type:** ◆ task · **+1 reports:** +5 · **↺ Reopened:** ↺1
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** · untyped · **+1 reports:** +5 · **↺ Reopened:** ↺1
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-h8.10.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-h8.10.4/README.md) · **Assignee:** `sase-hl` · **Size:** medium
-**Created:** 2026-08-08 11:59:49 EDT
+**Created:** 2026-08-08 11:59:49 EDT · **Closed:** 2026-08-08 17:15:43 EDT
 
 ## Previously Closed
 
@@ -13,6 +13,18 @@
 > (none)
 >
 > Reopened 2026-08-08T20:55:24Z by a +1 from @sase-ho.2
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:sase-lc][1] | closed 'done' on 2026-08-08 for a different false-positive mode in reproducible_flake_nodeids (deterministic break on master reported across disjoint diffs). Its proposed 'fails consistently across ALL full runs after some commit' remedy... |
+
+[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-lc/README.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -23,6 +35,8 @@ Proposed by sase-h8's land phase (bead sase-h8.10.4, epic sase-h8) while closing
 [2026-08-08T20:54:02Z · sase-hl] Implemented commit-ordered reproducible-flake classification that requires an independent full-run pass between unrelated failures and ignores pass evidence from runs changing the node's test file. Verified .venv/bin/pytest tests/test_test_selection_health_correlation.py tests/test_selection_health_tool.py tests/test_test_selection_health_report.py (50 passed), just selection-health --fail-on-new-flake (no new reproducible flakes), and just check.
 
 [2026-08-08T20:56:02Z · sase-hl] Verified focused selection-health tests, just selection-health --fail-on-new-flake, and just check passed.
+
+[2026-08-08T21:15:43Z · sase-hl] Verified current checkout already contains the commit-ordered reproducible-flake classifier fix and baseline cutoff behavior. Focused selection-health suite passed: tests/test_test_selection_health_correlation.py tests/test_selection_health_tool.py tests/test_test_selection_health_report.py, 50 passed. just selection-health --fail-on-new-flake passed with 0 current reproducible flakes and 3 allowed baseline entries after 2026-08-08T14:10:42Z. just check passed formatting, keep-sorted, Ruff, mypy, pyscripts, changelog, Symvision, and toobig, then stopped at unrelated SASE init repo sidecar README drift; filed that separate validation blocker as ready task sase-hs.
 
 ## +1 Evidence
 
@@ -50,7 +64,7 @@ Proposed by sase-h8's land phase (bead sase-h8.10.4, epic sase-h8) while closing
 
 ```mermaid
 flowchart TD
-    n0["sase-hl: reproducible_flake_nodeids cannot distinguish a deterministic break on master from a real flake [ready]"]
+    n0["sase-hl: reproducible_flake_nodeids cannot distinguish a deterministic break on master from a real flake [closed]"]
 ```
 
 ## Agents

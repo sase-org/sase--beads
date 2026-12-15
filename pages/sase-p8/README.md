@@ -3,9 +3,21 @@
 [Bead Pages](../README.md) / sase-p8
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.05f](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.05f.md) · **Assignee:** `sase-p8.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.05f](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.05f.md) · **Assignee:** `sase-p8.land`
 **Created:** 2026-08-17 19:00:58 EDT · **Closed:** 2026-08-17 23:50:57 EDT
 **Plan:** [202608/agent\_pipe.md](https://github.com/sase-org/sase--plans/blob/main/202608/agent_pipe.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/agent_pipe.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/agent_pipe.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -44,6 +56,10 @@ FOLLOW-UPS, EVERY PROPOSAL ACCOUNTED FOR. Filed as tasks: sase-pb (in-process ha
 ALSO UNBLOCKED THE REPO. just symvision was red for every agent on a stale '--epic-symbol "sase-p1.7(GlossaryPanel)"' row: that phase is closed while its parent sase-p1 and sibling sase-p1.8 are still open, and GlossaryPanel still has no non-test consumer. Re-keyed the row to the open parent sase-p1 rather than deleting ~700 lines of another epic's landed work. sase bead epic-symbols sase-p8 reports no entries.
 
 [2026-08-18T03:53:28Z · sase-p8.land] Verified all six phases against source and commits: the three shared primitives (run_agent_successor.py with its three callers, write_pending_handoff_marker as the single marker writer feeding _NON_MONITOR_HANDOFF_MARKERS, detached_child.py as the only detached-spawn path) are genuinely shared, and commit 0b8bac837 touched no existing test file, which is the behavior-preservation evidence the plan asked for. Traced pipe_depth through create_followup_artifacts: the meta whitelist excludes pipe_depth/piped_from/pipe_reason, so the chain bound increments per hop without leaking stale parent values. Integration: reviewed all 16 non-epic commits since the epic started; none conflict, and epic-resume launches through submit_via_lease + 'sase bead work', the user-equivalent path this epic deliberately did not absorb. Fixed one epic-caused gap: sase-p8.4 added max_agent_pipe_chain with no docs/configuration.md entry. Also unblocked repo-wide 'just symvision' by re-keying a stale sase-p1.7(GlossaryPanel) row to its still-open parent sase-p1. Follow-ups filed: sase-pb, sase-pc, sase-pd, sase-pe, sase-pf, sase-pg; corroborated sase-o7 (new variant: phase closes also strand epic-symbol entries) and sase-oz; declined four proposals already resolved, tracked elsewhere (sase-oj), workspace-specific, or superseded.
+
+[2026-08-18T04:06:31Z · sase-p8.land] CORRECTION to the close note: the symvision fix described there did not land. My re-key of the stale '--epic-symbol "sase-p1.7(GlossaryPanel)"' row to its open parent sase-p1 conflicted on rebase with ad01e3c60 (feat(tui): open glossary panel from prompt gG and Ctrl+G G), which landed the panel's real consumer and deleted the exemption row outright. I resolved in favor of upstream, so the Justfile carries no GlossaryPanel entry at all and my re-key is not in history. 'just symvision' is verified green on the merged tree. Only the docs/configuration.md entry for max_agent_pipe_chain landed from that worki
+
+… and 29 more characters
 
 ## Phases
 

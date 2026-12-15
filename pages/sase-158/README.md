@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / sase-158
 
 **Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.1d](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.apollo.1d.md) · **Assignee:** `sase-158.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.1d` · **Assignee:** `sase-158.land`
 **Created:** 2026-09-21 07:49:21 EDT
 **Plan:** [202609/sase\_update\_live\_progress.md](https://github.com/sase-org/sase--plans/blob/main/202609/sase_update_live_progress.md)
 
@@ -65,6 +65,8 @@ Declined review items:
 - Check-summary skipped count and display-name collision cosmetics: harmless.
 - Hooking the Admin Center Updates tab to the progress events: explicitly out of scope in the plan and not proposed by any bead.
 
+[2026-09-22T16:38:54Z · sase-165.land] DISCOVERED ISSUE: tests/ace/tui/test_session_proc_reporter.py::test_session_reporter_uv_runner_streams_through_stderr_adapter fails deterministically at master 8d1779a3e (2026-09-22): TypeError fake_run_uv() got an unexpected keyword argument 'on_output' at src/sase/ace/tui/session_proc_reporter.py:290. Root cause: 5a89392fe (SASE_BEAD sase-158.3) made SessionProcReporter.uv_runner() pass on_output= to run_uv, but the test's fake_run_uv(argv, *, run_fn) was not updated. Fix: accept on_output (and assert it is forwarded). Found by the sase-165 land agent from sase-165.4/.6 PROPOSED FOLLOW-UP notes; it reddens every agent's just check.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -117,8 +119,6 @@ flowchart TD
 | [bbugyi200.apollo.sase-158.6.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-158.6.1/README.md) | [sase-158.6.1](sase-158.6.1.md) | 1 |
 | [bbugyi200.apollo.sase-158.6.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-158.6.2/README.md) | [sase-158.6.2](sase-158.6.2.md) | 1 |
 | [bbugyi200.apollo.sase-158.6.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-158.6.3/README.md) | [sase-158.6.3](sase-158.6.3.md) | 1 |
-| [bbugyi200.apollo.sase-158.6.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-158.6.land/README.md) | [sase-158.6](sase-158.6.md) | 0 |
-| [bbugyi200.apollo.sase-158.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.apollo.sase-158.land.md) | [sase-158](README.md) | 0 |
 
 ## Commits
 

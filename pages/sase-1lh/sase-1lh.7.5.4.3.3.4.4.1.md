@@ -40,7 +40,9 @@ core: repair the macOS E0617 regression in mobile pairing and verify the core.
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1lh.7.5.4.3.3.4.4.1][1] | Need remaining bead notes, DECISIONS, and design details | 2 |
+| read-by | [agent:sase-1lh.7.5.4.3.3.4.4.2][2] | phase notes/decisions | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1lh.7.5.4.3.3.4.4.1/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1lh.7.5.4.3.3.4.4.2/README.md
 
 <!-- sase:referenced-by:end -->

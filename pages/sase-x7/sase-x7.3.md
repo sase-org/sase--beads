@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-x7](README.md) / sase-x7.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0gk](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0gk.md) · **Assignee:** `sase-x7.3` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0gk](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0gk.md) · **Assignee:** `sase-x7.3` · **Size:** large
 **Created:** 2026-09-05 18:55:29 EDT · **Closed:** 2026-09-06 17:04:01 EDT
 **Plan:** [202609/canonical\_only\_fleet\_cutover.md](https://github.com/sase-org/sase--plans/blob/main/202609/canonical_only_fleet_cutover.md)
 
@@ -32,4 +32,4 @@ canonical-producers: Plan and update chezmoi sources, project and home prompts, 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-x7.3](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-x7.3.md) | [sase-x7.3](sase-x7.3.md) | 0 |
+| [bbugyi200.athena.sase-x7.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-x7.3.md) | [sase-x7.3](sase-x7.3.md) | 0 |

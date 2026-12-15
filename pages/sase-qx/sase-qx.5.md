@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-qx](README.md) / sase-qx.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.07o](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.07o.md) · **Assignee:** `sase-qx.5` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.07o](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.07o.md) · **Assignee:** `sase-qx.5` · **Size:** medium
 **Created:** 2026-08-19 09:58:33 EDT · **Closed:** 2026-08-19 16:13:26 EDT
 **Plan:** [202608/soft\_provider\_disables.md](https://github.com/sase-org/sase--plans/blob/main/202608/soft_provider_disables.md)
 

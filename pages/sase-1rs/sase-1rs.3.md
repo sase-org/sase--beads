@@ -28,12 +28,6 @@ auth: implement the setup wizard and a PKCE login that accepts either a loopback
 - **Blocks:** [sase-1rs.7](sase-1rs.7.md) ✓ · ⧖ 2026-11-07
 - **Blocks:** [sase-1rs.8](sase-1rs.8.md) ✓ · ⧖ 2026-11-07
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1rs.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rs.3/README.md) | [sase-1rs.3](sase-1rs.3.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

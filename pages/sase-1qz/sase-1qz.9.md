@@ -44,9 +44,11 @@ tui_panel: extend AgentActionChooserModal with a header, single-line sectioned r
 | read-by | [agent:18n][1] | Check in-progress hijack phase notes for deviations from the plan, for a user-facing report | 1 |
 | read-by | [agent:research.3a.final][2] | Check active epic phase scopes for conflict screening of task bead recommendations | 1 |
 | read-by | [agent:sase-1qz.9--1][3] | Confirm the recorded setup follow-up and phase status before host completion | 2 |
+| read-by | [agent:sase-1qz.land][4] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.18n/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.3a.final/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1qz.9.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1qz.land/README.md
 
 <!-- sase:referenced-by:end -->

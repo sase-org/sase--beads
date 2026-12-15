@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-bf](README.md) / sase-bf.3
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-bf.3` · **Size:** medium
-**Created:** 2026-07-30 21:00:31 UTC · **Closed:** 2026-07-30 21:55:20 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-bf.3` · **Size:** medium
+**Created:** 2026-07-30 17:00:31 EDT · **Closed:** 2026-07-30 17:55:20 EDT
 **Plan:** [202607/structured\_sase\_variables.md](https://github.com/sase-org/sase--plans/blob/main/202607/structured_sase_variables.md)
 
 ## Description
@@ -19,7 +19,7 @@ var-cli-jinja: add the `--json` value modifier and a `sase var list` display sub
 
 ## Dependencies
 
-- **Depends on:** [sase-bf.1](sase-bf.1.md) ✓
+- **Depends on:** [sase-bf.1](sase-bf.1.md) ✓ · ⧖ 2026-07-30
 
 ## Agents
 
@@ -29,6 +29,6 @@ var-cli-jinja: add the `--json` value modifier and a `sase var list` display sub
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`6f7c560`](https://github.com/sase-org/sase/commit/6f7c56043164900af7c80d2fd7899018434828de) | feat(var): support structured output variables | [sase-bf.3](sase-bf.3.md) | 2026-07-30 21:57:02 |
+| sase | [`6f7c560`](https://github.com/sase-org/sase/commit/6f7c56043164900af7c80d2fd7899018434828de) | feat(var): support structured output variables | [sase-bf.3](sase-bf.3.md) | 2026-07-30 17:57:02 EDT |

@@ -35,3 +35,15 @@ commit: turn every enqueue-only writer back into an inline publisher so `sase co
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`de78052`](https://github.com/sase-org/sase/commit/de7805278926e3a9abd97b475afca158363d7ffc) | fix: publish sidecar work inline on the commit path | [sase-fa.1](sase-fa.1.md) | 2026-08-05 15:51:02 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.39.grk][1] | Cite epic and phase evidence for async publication and live errors | 3 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.39.grk/README.md
+
+<!-- sase:referenced-by:end -->

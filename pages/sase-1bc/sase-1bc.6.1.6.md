@@ -37,12 +37,6 @@ sase tool run check 5fbb1cd273741dc7c46b5259208bfa59 (monitor svx1hmhdcs09) fail
 
 Follow-up triage is recorded in this epic's LANDING TRIAGE note. Phase 2 deliberately routes run-log, revive, Files, and link-trail through _try_reveal_agent_row in both flag states per the epic plan no-worse-than-before rule.
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1bc.6.1.6.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1bc.6.1.6.land/README.md) | [sase-1bc.6.1.6](sase-1bc.6.1.6.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

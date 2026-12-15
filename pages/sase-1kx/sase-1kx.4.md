@@ -74,8 +74,14 @@ Evidence:
 - **Depends on:** [sase-1kx.2](sase-1kx.2.md) ✓ · ⧖ 2026-10-14
 - **Depends on:** [sase-1kx.3](sase-1kx.3.md) ✓ · ⧖ 2026-10-14
 
-## Agents
+<!-- sase:referenced-by:start -->
 
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1kx.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1kx.4.md) | [sase-1kx.4](sase-1kx.4.md) | 0 |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:13s][1] | Classify bead type of an agent lane that started a wait monitor (zero-weight monitor research) | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.13s/README.md
+
+<!-- sase:referenced-by:end -->

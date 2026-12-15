@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1dr](README.md) / sase-1dr.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.3o](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.3o.md) · **Assignee:** `sase-1dr.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.3o` · **Assignee:** `sase-1dr.2` · **Size:** medium
 **Created:** 2026-09-30 19:09:18 EDT · **Closed:** 2026-09-30 20:09:03 EDT
 **Plan:** [202609/memory\_history.md](https://github.com/sase-org/sase--plans/blob/main/202609/memory_history.md)
 
@@ -41,6 +41,6 @@ prose-diff: add a pure sase-core `prose_diff` module and binding. Given two Mark
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1dr.2][1] | Need the phase scope and design file | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1dr.2/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1dr.2/README.md
 
 <!-- sase:referenced-by:end -->

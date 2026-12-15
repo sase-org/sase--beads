@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-h7
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.v2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.v2/README.md) · **Assignee:** `sase-h7.land`
-**Created:** 2026-08-07 17:05:53 EDT
+**Created:** 2026-08-07 17:05:53 EDT · **Closed:** 2026-08-11 06:12:02 EDT
 **Plan:** [202608/gate\_input\_collection.md](https://github.com/sase-org/sase--plans/blob/main/202608/gate_input_collection.md)
 
 ## Description
@@ -44,6 +44,8 @@ Two gaps this epic caused were found and fixed during that landing rather than d
 
 Plan files: 202608/gate_input_collection.md is already status: done (c03880e1); 202608/gate_inputs_landing.md is now status: done in the plans sidecar working tree.
 
+[2026-08-11T10:12:02Z · xr] OWNER-DIRECTED CLOSE (audit of open epics with no open child phases, 2026-08-11). Evidence: sase-h7.13.land recorded a LANDING STATUS note on this bead stating every one of the 12 phases plus the follow-up epic are closed, that this bead was unblocked for its own close, and that it left the close to sase-h7.land only because its prompt was scoped to sase-h7.13 -- that land agent never ran. sase-h7.13 verified on this epic's behalf that the 6 self-inflicted gate-fixture failures are gone, just check-full was 1 failed/27555 passed (the one failure belonging to sase-hb, since resolved), just symvision clean, and both linked plans are status: done. Re-verified today: tests/test_content_layout.py now asserts schema_version 5, so the cross-epic schema drift noted here is long resolved. Closing on that evidence.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -58,14 +60,14 @@ Plan files: 202608/gate_input_collection.md is already status: done (c03880e1); 
 | [sase-h7.5](sase-h7.5.md) | Fail closed at creation for unanswerable gates | ✓ closed | medium | 2026-08-07 | 1 | 1 |
 | [sase-h7.6](sase-h7.6.md) | Generic typed input collection in the ACE gate modals | ✓ closed | large | 2026-08-07 | 1 | 1 |
 | [sase-h7.7](sase-h7.7.md) | Gate actions in the ACE modals and the plan edit round trip | ✓ closed | medium | 2026-08-07 | 1 | 1 |
-| [sase-h7.8](sase-h7.8.md) | Mobile wire and Telegram step flow for declared inputs | ✓ closed | large | 2026-08-07 | 1 | 3 |
+| [sase-h7.8](sase-h7.8.md) | Mobile wire and Telegram step flow for declared inputs | ✓ closed | large | 2026-08-07 | 1 | 2 |
 | [sase-h7.9](sase-h7.9.md) | sase gate answer, act, and show | ✓ closed | medium | 2026-08-07 | 1 | 1 |
 
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["sase-h7: Gate input collection and repeatable non-terminal gate actions [in_progress]"]
+    n0["sase-h7: Gate input collection and repeatable non-terminal gate actions [closed]"]
     n1["sase-h7.1: Diagnosable input failures and non-destructive retry [closed]"]
     n2["sase-h7.10: Show the input a gate asks for and the input it received [closed]"]
     n3["sase-h7.11: Retire free-text smuggling from snooze, triage, and launch [closed]"]
@@ -136,20 +138,18 @@ flowchart TD
 | [bbugyi200.athena.sase-h7.11](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-h7.11/README.md) | [sase-h7.11](sase-h7.11.md) | 1 |
 | [bbugyi200.athena.sase-h7.12](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-h7.12/README.md) | [sase-h7.12](sase-h7.12.md) | 1 |
 | [bbugyi200.athena.sase-h7.13.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-h7.13.1/README.md) | [sase-h7.13.1](sase-h7.13.1.md) | 1 |
-| [bbugyi200.athena.sase-h7.13.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-h7.13.2/README.md) | [sase-h7.13.2](sase-h7.13.2.md) | 1 |
 | [bbugyi200.athena.sase-h7.13.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-h7.13.3/README.md) | [sase-h7.13.3](sase-h7.13.3.md) | 1 |
 | [bbugyi200.athena.sase-h7.13.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-h7.13.4/README.md) | [sase-h7.13.4](sase-h7.13.4.md) | 1 |
 | [bbugyi200.athena.sase-h7.13.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-h7.13.5/README.md) | [sase-h7.13.5](sase-h7.13.5.md) | 1 |
 | [bbugyi200.athena.sase-h7.13.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-h7.13.land/README.md) | [sase-h7.13](sase-h7.13.md) | 2 |
 | [bbugyi200.athena.sase-h7.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-h7.2/README.md) | [sase-h7.2](sase-h7.2.md) | 1 |
-| [bbugyi200.athena.sase-h7.3](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-h7.3.md) | [sase-h7.3](sase-h7.3.md) | 3 |
+| [bbugyi200.athena.sase-h7.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-h7.3.md) | [sase-h7.3](sase-h7.3.md) | 3 |
 | [bbugyi200.athena.sase-h7.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-h7.4/README.md) | [sase-h7.4](sase-h7.4.md) | 1 |
 | [bbugyi200.athena.sase-h7.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-h7.5/README.md) | [sase-h7.5](sase-h7.5.md) | 1 |
-| [bbugyi200.athena.sase-h7.6](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-h7.6.md) | [sase-h7.6](sase-h7.6.md) | 1 |
+| [bbugyi200.athena.sase-h7.6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-h7.6.md) | [sase-h7.6](sase-h7.6.md) | 1 |
 | [bbugyi200.athena.sase-h7.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-h7.7/README.md) | [sase-h7.7](sase-h7.7.md) | 1 |
-| [bbugyi200.athena.sase-h7.8](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-h7.8.md) | [sase-h7.8](sase-h7.8.md) | 3 |
+| [bbugyi200.athena.sase-h7.8](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-h7.8.md) | [sase-h7.8](sase-h7.8.md) | 2 |
 | [bbugyi200.athena.sase-h7.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-h7.9/README.md) | [sase-h7.9](sase-h7.9.md) | 1 |
-| [bbugyi200.athena.sase-h7.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-h7.land/README.md) | [sase-h7](README.md) | 0 |
 
 ## Commits
 
@@ -167,14 +167,24 @@ flowchart TD
 | sase | [`a78b105`](https://github.com/sase-org/sase/commit/a78b105b5fc1055345fe9d783fe71c6d798f42ef) | feat(notification-gates): run gate actions from the ACE modals | [sase-h7.7](sase-h7.7.md) | 2026-08-07 19:30:40 EDT |
 | sase | [`7bbd82a`](https://github.com/sase-org/sase/commit/7bbd82a47ed7b3e2aec55ec0dfce76ed128f1cb5) | feat(mobile): accept per-option gate inputs on the mobile bridge | [sase-h7.8](sase-h7.8.md) | 2026-08-07 19:31:45 EDT |
 | sase | [`a1cc172`](https://github.com/sase-org/sase/commit/a1cc172d337957f2d68d42ec9fe6c3187907ae87) | feat(notification-gates): surface declared and submitted gate input | [sase-h7.10](sase-h7.10.md) | 2026-08-07 20:41:46 EDT |
-| sase-telegram | [`sase-telegram@afa933b`](https://github.com/sase-org/sase-telegram/commit/afa933b2ac74aef579de3b1517df005f8a665355) | feat: add declared-input step flow for gate options | [sase-h7.8](sase-h7.8.md) | 2026-08-07 20:49:52 EDT |
 | sase | [`e1da6d1`](https://github.com/sase-org/sase/commit/e1da6d1b76fd1ea28bc620ab20ad63085842e932) | feat(notification-gates): collect typed gate inputs in the ACE modals | [sase-h7.6](sase-h7.6.md) | 2026-08-07 21:37:07 EDT |
 | sase | [`27d04a6`](https://github.com/sase-org/sase/commit/27d04a679981f65c9efb655df8518da1731f2bf6) | feat(notification-gates)!: retire free-text smuggling from snooze, triage, and launch | [sase-h7.11](sase-h7.11.md) | 2026-08-07 22:29:07 EDT |
 | sase | [`6b8c690`](https://github.com/sase-org/sase/commit/6b8c690fcc314447dba8b03f3ab3314ee70fb4fd) | docs(gate): document gate input and action contracts | [sase-h7.12](sase-h7.12.md) | 2026-08-07 22:53:38 EDT |
-| sase-telegram | [`sase-telegram@b550ad2`](https://github.com/sase-org/sase-telegram/commit/b550ad22131472c09a46ed40c1c969a28649f8ad) | test(gates): add missing presentation.title to custom-gate spec fixture | [sase-h7.13.2](sase-h7.13.2.md) | 2026-08-07 23:23:06 EDT |
 | sase | [`0a13ffe`](https://github.com/sase-org/sase/commit/0a13ffed4da876cca0f00efd8611136d34dda961) | fix(gate): close the three input-enforcement gaps the epic left open | [sase-h7.13.3](sase-h7.13.3.md) | 2026-08-07 23:27:27 EDT |
 | sase | [`f2c6f18`](https://github.com/sase-org/sase/commit/f2c6f1889dce19dac2a34ecfc9b543315a19b241) | fix(gate): credit the raw-schema escape hatch in the answerability probe | [sase-h7.13.1](sase-h7.13.1.md) | 2026-08-07 23:38:18 EDT |
 | sase | [`86a54a6`](https://github.com/sase-org/sase/commit/86a54a674ca14ae3313602b26af3bc9e2022bc39) | test(gate): assert the mobile leg the gate-input epic shipped | [sase-h7.13.4](sase-h7.13.4.md) | 2026-08-07 23:48:29 EDT |
 | sase--plans | [`sase--plans@c03880e`](https://github.com/sase-org/sase--plans/commit/c03880e1c13e9a6aaee3321fae2532a835f44062) | docs(plans): mark the gate input collection epic done | [sase-h7.13.5](sase-h7.13.5.md) | 2026-08-08 00:05:38 EDT |
 | sase | [`ed50d45`](https://github.com/sase-org/sase/commit/ed50d45ee67018f5a77bef87b8cabf6bbed1af9b) | fix(gate): keep submitted secrets out of response.json too | [sase-h7.13](sase-h7.13.md) | 2026-08-08 01:00:03 EDT |
 | sase--plans | [`sase--plans@5701a7d`](https://github.com/sase-org/sase--plans/commit/5701a7d64bb470e9d625e4ae1cfbcd71c26487c2) | docs(plan): mark the gate-input landing plan done | [sase-h7.13](sase-h7.13.md) | 2026-08-08 01:01:31 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.7x.cld][1] | Research design motivation for gate inputs for a blog record on custom gate options | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.7x.cld/README.md
+
+<!-- sase:referenced-by:end -->

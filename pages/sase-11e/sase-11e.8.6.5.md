@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-11e.8.6](sase-11e.8.6.md) / sase-11e.8.6.5
 
 **Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-11e.8.6.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-11e.8.6.land.md) · **Assignee:** `sase-11e.8.6.5.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-11e.8.6.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-11e.8.6.land.md) · **Assignee:** `sase-11e.8.6.5.land`
 **Created:** 2026-09-16 09:55:17 EDT
 **Plan:** [202609/routine\_job\_identity\_diagnostic\_completion.md](https://github.com/sase-org/sase--plans/blob/main/202609/routine_job_identity_diagnostic_completion.md)
 
@@ -42,12 +42,6 @@ Remaining gaps, all reproduced in source:
 5. doctor checks_axe._public_axe_text still does a whole-string chop->job / lumberjack->routine rewrite, which rewrites ids, script names, user names, and legacy config paths. The plan forbids this.
 6. Old wording remains in live Python text: the digest "Lumberjack:" label, external-mirror "chop probe", "per-chop env", backfill "chop budget", the chops/report.py ValueErrors (reached via sase.jobs.JobReport), the launch_log "chop launch failure" labels, bead/patch help text, the mirrored-issue description, and the routine editor (shows chop_timeout, has chop/lumberjack invariant errors).
 7. Old wording remains in live sase-core Rust text: axe_chop/validation.rs and targets.rs "chop result"/"chop name" messages, and the PyO3 "chop result" label.
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-11e.8.6.5.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-11e.8.6.5.land.md) | [sase-11e.8.6.5](sase-11e.8.6.5.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 

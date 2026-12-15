@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-b2](README.md) / sase-b2.6
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b2.6` · **Size:** medium
-**Created:** 2026-07-30 01:33:38 UTC · **Closed:** 2026-07-30 02:39:52 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b2.6` · **Size:** medium
+**Created:** 2026-07-29 21:33:38 EDT · **Closed:** 2026-07-29 22:39:52 EDT
 **Plan:** [202607/bead\_and\_agent\_artifact\_refs.md](https://github.com/sase-org/sase--plans/blob/main/202607/bead_and_agent_artifact_refs.md)
 
 ## Description
@@ -19,8 +19,8 @@ py_ace: add bounded, off-thread bead and agent payload catalogs to the grouped `
 
 ## Dependencies
 
-- **Depends on:** [sase-b2.4](sase-b2.4.md) ✓
-- **Blocks:** [sase-b2.7](sase-b2.7.md) ✓
+- **Depends on:** [sase-b2.4](sase-b2.4.md) ✓ · ⧖ 2026-07-29
+- **Blocks:** [sase-b2.7](sase-b2.7.md) ✓ · ⧖ 2026-07-29
 
 ## Agents
 
@@ -30,6 +30,6 @@ py_ace: add bounded, off-thread bead and agent payload catalogs to the grouped `
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`3173dae`](https://github.com/sase-org/sase/commit/3173dae12003cace00cb98563e8c134398bd87fc) | feat(ace): add bead and agent completion catalogs | [sase-b2.6](sase-b2.6.md) | 2026-07-30 02:41:25 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`3173dae`](https://github.com/sase-org/sase/commit/3173dae12003cace00cb98563e8c134398bd87fc) | feat(ace): add bead and agent completion catalogs | [sase-b2.6](sase-b2.6.md) | 2026-07-29 22:41:25 EDT |

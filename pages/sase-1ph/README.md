@@ -36,8 +36,8 @@ Every source change that a land or closeout agent made and then lost by ending i
 | [sase-1ph.1](sase-1ph.1.md) | Restore the lost sase-core ToolRun contention and quarantine fix (sase-1p6) | ✓ closed | small | 2026-10-28 | 1 | 1 |
 | [sase-1ph.2](sase-1ph.2.md) | Restore the lost sase flake-baseline reconciliation | ✓ closed | medium | 2026-10-28 | 1 | 1 |
 | [sase-1ph.3](sase-1ph.3.md) | Re-implement nested committed-plan validation read context in sase | ✓ closed | medium | 2026-10-28 | 1 | 1 |
-| [sase-1ph.4](sase-1ph.4.md) | Restore bob-cli's manual-heading-number predicate fix | ✓ closed | small | 2026-10-28 | 1 | 0 |
-| [sase-1ph.5](sase-1ph.5.md) | Port bob-cli's lost theme-rename trailing-whitespace verifier fix | ✓ closed | medium | 2026-10-28 | 1 | 0 |
+| [sase-1ph.4](sase-1ph.4.md) | Restore bob-cli's manual-heading-number predicate fix | ✓ closed | small | 2026-10-28 | 0 | 0 |
+| [sase-1ph.5](sase-1ph.5.md) | Port bob-cli's lost theme-rename trailing-whitespace verifier fix | ✓ closed | medium | 2026-10-28 | 0 | 0 |
 
 ## Lineage
 
@@ -63,8 +63,6 @@ flowchart TD
 | [bbugyi200.athena.sase-1ph.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ph.1/README.md) | [sase-1ph.1](sase-1ph.1.md) | 1 |
 | [bbugyi200.athena.sase-1ph.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ph.2/README.md) | [sase-1ph.2](sase-1ph.2.md) | 1 |
 | [bbugyi200.athena.sase-1ph.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ph.3/README.md) | [sase-1ph.3](sase-1ph.3.md) | 1 |
-| [bbugyi200.athena.sase-1ph.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ph.4/README.md) | [sase-1ph.4](sase-1ph.4.md) | 0 |
-| [bbugyi200.athena.sase-1ph.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ph.5/README.md) | [sase-1ph.5](sase-1ph.5.md) | 0 |
 | [bbugyi200.athena.sase-1ph.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ph.land/README.md) | [sase-1ph](README.md) | 1 |
 
 ## Commits

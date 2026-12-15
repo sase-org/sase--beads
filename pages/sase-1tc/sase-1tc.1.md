@@ -21,12 +21,6 @@ cmdsub: close every model-output and agent-writable channel into host command su
 
 - **Blocks:** [sase-1tc.2](sase-1tc.2.md) ✓ · ⧖ 2026-11-17
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1tc.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1tc.1.md) | [sase-1tc.1](sase-1tc.1.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

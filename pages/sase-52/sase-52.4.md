@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-52](README.md) / sase-52.4
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-52.4`
-**Created:** 2026-06-20 18:32:05 UTC · **Closed:** 2026-06-20 19:36:39 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-52.4`
+**Created:** 2026-06-20 14:32:05 EDT · **Closed:** 2026-06-20 15:34:21 EDT
 **Plan:** [202606/alt\_brace\_syntax.md](https://github.com/sase-org/sase--plans/blob/main/202606/alt_brace_syntax.md)
 
 ## Description
@@ -13,12 +13,12 @@ Repo: sase workspace 10. Add visual treatment for %{...} in the prompt input wid
 
 ## Notes
 
-COMMIT: e34d8e91b
+[2026-06-20T19:37:32Z · bryanbugyi34@gmail.com] COMMIT: e34d8e91b
 
 ## Dependencies
 
-- **Depends on:** [sase-52.1](sase-52.1.md) ✓
-- **Blocks:** [sase-52.7](sase-52.7.md) ✓
+- **Depends on:** [sase-52.1](sase-52.1.md) ✓ · ⧖ 2026-06-20
+- **Blocks:** [sase-52.7](sase-52.7.md) ✓ · ⧖ 2026-06-20
 
 ## Agents
 
@@ -28,6 +28,6 @@ COMMIT: e34d8e91b
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`57e9fd6`](https://github.com/sase-org/sase/commit/57e9fd6f35f9ef2f197d65ffe97a6dd422b426df) | feat(tui): highlight %{...} alt shorthand in ACE prompt input (sase-52.4) | [sase-52.4](sase-52.4.md) | 2026-06-20 19:37:49 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`57e9fd6`](https://github.com/sase-org/sase/commit/57e9fd6f35f9ef2f197d65ffe97a6dd422b426df) | feat(tui): highlight %{...} alt shorthand in ACE prompt input (sase-52.4) | [sase-52.4](sase-52.4.md) | 2026-06-20 15:37:49 EDT |

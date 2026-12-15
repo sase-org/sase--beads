@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-157](README.md) / sase-157.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0oj](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0oj.md) · **Assignee:** `sase-157.5` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0oj](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0oj.md) · **Assignee:** `sase-157.5` · **Size:** medium
 **Created:** 2026-09-21 06:25:48 EDT · **Closed:** 2026-09-21 10:59:51 EDT
 **Plan:** [202609/macos\_portability.md](https://github.com/sase-org/sase--plans/blob/main/202609/macos_portability.md)
 

@@ -42,7 +42,7 @@ NOT COMMITTED: the working tree carries the change; no commit was requested.
 
 ## Dependencies
 
-- **Blocks:** [sase-fp.8.3](sase-fp.8.3.md) ◐ · ⧖ 2026-08-06
+- **Blocks:** [sase-fp.8.3](sase-fp.8.3.md) ✓ · ⧖ 2026-08-06
 
 ## Agents
 

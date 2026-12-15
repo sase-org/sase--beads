@@ -2,9 +2,23 @@
 
 [Bead Pages](../README.md) / sase-in
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** · untyped
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-i9.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-i9.land/README.md) · **Assignee:** `sase-in` · **Size:** medium
 **Created:** 2026-08-09 17:24:23 EDT · **Closed:** 2026-08-10 09:50:04 EDT
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:sase-1g1][1] | Prior bug where Justfile sase_core_dir resolution let agent-shell rust installs target the wrong sase-core checkout; same resolution surface |
+| related | [bead:sase-jv][2] | closed bead that fixed the same primary_dir/workspace-dir ambient-env-var confusion for sase-core, but scoped to the Justfile's sase_core_dir recipe variable. Confirms SASE_LINKED_REPO_SASE_CORE_PRIMARY_DIR=/home/bryan/projects/github/sa... |
+
+[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1g1/README.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-jv/README.md
+
+<!-- sase:links:end -->
 
 ## Description
 

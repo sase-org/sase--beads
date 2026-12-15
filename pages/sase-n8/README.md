@@ -3,9 +3,21 @@
 [Bead Pages](../README.md) / sase-n8
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.03t](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.03t.md) · **Assignee:** `sase-n8.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.03t](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.03t.md) · **Assignee:** `sase-n8.land`
 **Created:** 2026-08-16 11:30:23 EDT · **Closed:** 2026-08-16 18:40:50 EDT
 **Plan:** [202608/launch\_control\_alias\_history.md](https://github.com/sase-org/sase--plans/blob/main/202608/launch_control_alias_history.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/launch_control_alias_history.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/launch_control_alias_history.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -38,7 +50,7 @@ Pressing `H` on any alias-bearing Launch Control row opens a pop-up panel that a
 Reproduced on master 35d75b24e in workspace sase_12 after a from-scratch 'just install':
   (1) .venv/bin/python -m mypy src/sase/ace/tui/widgets/_history_word_rows.py -> error: Module "sase.ace.tui.widgets.history_word_completion" has n
 
-… and 10676 more characters
+… and 13297 more characters
 
 ## Phases
 
@@ -52,7 +64,7 @@ Reproduced on master 35d75b24e in workspace sase_12 after a from-scratch 'just i
 | [sase-n8.6](sase-n8.6.md) | The Launch Control agent-history panel and its \`H\` keymap | ✓ closed | large | 2026-08-16 | 1 | 1 |
 | [sase-n8.7](sase-n8.7.md) | PNG goldens for the history panel | ✓ closed | medium | 2026-08-16 | 1 | 1 |
 | [sase-n8.8](sase-n8.8.md) | Raise the sase-core-rs dependency window | ✓ closed | small | 2026-08-16 | 1 | 2 |
-| [sase-n8.9](sase-n8.9.md) | Acceptance against real agent history | ✓ closed | small | 2026-08-16 | 1 | 0 |
+| [sase-n8.9](sase-n8.9.md) | Acceptance against real agent history | ✓ closed | small | 2026-08-16 | 0 | 0 |
 
 ## Lineage
 
@@ -92,15 +104,14 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-n8.1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-n8.1.md) | [sase-n8.1](sase-n8.1.md) | 1 |
-| [bbugyi200.athena.sase-n8.2](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-n8.2.md) | [sase-n8.2](sase-n8.2.md) | 1 |
+| [bbugyi200.athena.sase-n8.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-n8.1.md) | [sase-n8.1](sase-n8.1.md) | 1 |
+| [bbugyi200.athena.sase-n8.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-n8.2.md) | [sase-n8.2](sase-n8.2.md) | 1 |
 | [bbugyi200.athena.sase-n8.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-n8.3/README.md) | [sase-n8.3](sase-n8.3.md) | 1 |
 | [bbugyi200.athena.sase-n8.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-n8.4/README.md) | [sase-n8.4](sase-n8.4.md) | 1 |
 | [bbugyi200.athena.sase-n8.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-n8.5/README.md) | [sase-n8.5](sase-n8.5.md) | 1 |
-| [bbugyi200.athena.sase-n8.6](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-n8.6.md) | [sase-n8.6](sase-n8.6.md) | 1 |
+| [bbugyi200.athena.sase-n8.6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-n8.6.md) | [sase-n8.6](sase-n8.6.md) | 1 |
 | [bbugyi200.athena.sase-n8.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-n8.7/README.md) | [sase-n8.7](sase-n8.7.md) | 1 |
-| [bbugyi200.athena.sase-n8.8](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-n8.8.md) | [sase-n8.8](sase-n8.8.md) | 2 |
-| [bbugyi200.athena.sase-n8.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-n8.9/README.md) | [sase-n8.9](sase-n8.9.md) | 0 |
+| [bbugyi200.athena.sase-n8.8](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-n8.8.md) | [sase-n8.8](sase-n8.8.md) | 2 |
 | [bbugyi200.athena.sase-n8.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-n8.land/README.md) | [sase-n8](README.md) | 2 |
 
 ## Commits

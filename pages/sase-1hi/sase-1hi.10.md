@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1hi](README.md) / sase-1hi.10
 
 **Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.sase-1hi.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1hi.land.md) · **Assignee:** `sase-1hi.10.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.sase-1hi.land` · **Assignee:** `sase-1hi.10.land`
 **Created:** 2026-10-08 05:26:40 EDT
 **Plan:** [202610/plan\_decisions\_landing\_repairs.md](https://github.com/sase-org/sase--plans/blob/main/202610/plan_decisions_landing_repairs.md)
 
@@ -48,12 +48,6 @@ BROKEN or MISSING, epic-caused:
 - Item-9 route tests and several handler/flow tests are missing.
 INTEGRATION: the f92bde8abe cli_answer split kept detached review_revision/source forwarding (cli_answer_submit/cli_answer_inputs). The 9aa7ff2485 adapters split kept the receipt hook (adapter_plan.py). The 6e5b74a396 read-only get_read_view is caught fail-closed by epic_decision_context. Telegram's sase imports all resolve; two telegram comments name the moved _reject_detached_tty_options. Nothing else in the 19 non-epic commits duplicates or conflicts with the epic. Epic-symbols for sase-1hi.10: none.
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.sase-1hi.10.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1hi.10.land.md) | [sase-1hi.10](sase-1hi.10.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -66,10 +60,10 @@ INTEGRATION: the f92bde8abe cli_answer split kept detached review_revision/sourc
 | read-by | [agent:sase-1hi.10.5--1][4] | Need epic DECISIONS for phase work | 2 |
 | read-by | [agent:sase-1hi.10.7.2][5] | Need DECISIONS and scope for cli phase | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.research.0m.cld/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.research.0m.final/README.md
-[3]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1hi.10.3.md
-[4]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1hi.10.5.md
-[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1hi.10.7.2/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.0m.cld/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.0m.final/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1hi.10.3.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1hi.10.5.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1hi.10.7.2/README.md
 
 <!-- sase:referenced-by:end -->

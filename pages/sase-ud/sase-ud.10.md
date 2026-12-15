@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-ud](README.md) / sase-ud.10
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0eg](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0eg.md) · **Assignee:** `sase-ud.10` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0eg](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0eg.md) · **Assignee:** `sase-ud.10` · **Size:** large
 **Created:** 2026-08-26 14:02:57 EDT · **Closed:** 2026-08-27 00:15:26 EDT
 **Plan:** [202608/gate\_shells.md](https://github.com/sase-org/sase--plans/blob/main/202608/gate_shells.md)
 
@@ -25,7 +25,7 @@ questions-migration: make the question gate a gate shell behind the epic's beta 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-ud.10](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-ud.10.md) | [sase-ud.10](sase-ud.10.md) | 1 |
+| [bbugyi200.athena.sase-ud.10](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-ud.10.md) | [sase-ud.10](sase-ud.10.md) | 1 |
 
 ## Commits
 

@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | related | file:explicit:de36399b1d1123473fa3ec0f | attached via sase artifact create --bead |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -53,8 +53,10 @@ core: stamp issue_closed events with the acting closer plus a durable closed_by 
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-19o.3--1][1] | Need whether this phase bumped scan schema to 10 | 1 |
 | read-by | [agent:sase-19p.1][2] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-19p.4.land][3] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-19o.3.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-19p.1/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-19p.4.land/README.md
 
 <!-- sase:referenced-by:end -->

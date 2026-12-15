@@ -49,12 +49,6 @@ purge-rehearsal: bind the private removal manifest to frozen refs, rehearse the 
 - **Depends on:** [sase-1ou.5.1.2](sase-1ou.5.1.2.md) ✓ · ⧖ 2026-10-27
 - **Blocks:** [sase-1ou.5.1.4](sase-1ou.5.1.4.md) ✓ · ⧖ 2026-10-27
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1ou.5.1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ou.5.1.3.md) | [sase-1ou.5.1.3](sase-1ou.5.1.3.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -62,7 +56,9 @@ purge-rehearsal: bind the private removal manifest to frozen refs, rehearse the 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1ou.5.1.land][1] | Need the child scope and notes | 1 |
+| read-by | [agent:sase-1ou.6.land--3][2] | Recheck every nested descendant and note for parent readiness | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ou.5.1.land/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ou.6.land.md
 
 <!-- sase:referenced-by:end -->

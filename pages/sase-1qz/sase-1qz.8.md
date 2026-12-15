@@ -42,8 +42,10 @@ tui_render: add the ⏏ HIJACKED row styling, the HIJACKING…/RECOVERING… ove
 | --- | --- | --- | ---: |
 | read-by | [agent:research.3a.final][1] | Check active epic phase scopes for conflict screening of task bead recommendations | 1 |
 | read-by | [agent:sase-1qz.8--5][2] | Verify the clean-base follow-up note before closing the completed phase | 2 |
+| read-by | [agent:sase-1qz.land][3] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.3a.final/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1qz.8.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1qz.land/README.md
 
 <!-- sase:referenced-by:end -->

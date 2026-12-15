@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-1lh
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** superseded · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.10q](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.10q.md) · **Assignee:** `sase-1lh.land`
-**Created:** 2026-10-16 13:00:19 EDT
+**Created:** 2026-10-16 13:00:19 EDT · **Closed:** 2026-10-19 08:51:29 EDT
 **Plan:** [202610/v0\_18\_0\_green\_ci\_release.md](https://github.com/sase-org/sase--plans/blob/main/202610/v0_18_0_green_ci_release.md)
 
 <!-- sase:links:start -->
@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202610/v0_18_0_green_ci_release.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 10 automatic references — see [Referenced By](#referenced-by)._
+_Plus 13 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202610/v0_18_0_green_ci_release.md
 
@@ -79,6 +79,8 @@ After the child lands, the resumed landing still owes:
 - stale_epics = supersede for the sase-1kx tree and sase-1jz;
 - close sase-1lh, run `just symvision`, and mark its plan done.
 
+[2026-10-19T12:51:29Z · sase-1mk.9.7.land] SUPERSEDED AFTER RELEASE PROOF: sase v0.18.0 is published and the compatible core, gates, install, corrected watcher, and required checks are verified. Stale release scope is superseded; preserved completed/canceled history and unrelated tracked work remain. Evidence: file:explicit:9081ec33b5a3236258f4df39.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -88,46 +90,46 @@ After the child lands, the resumed landing still owes:
 | [sase-1lh.3](sase-1lh.3.md) | Stop one-off capture drift from failing the visual lane | ✓ closed | medium | 2026-10-16 | 1 | 1 |
 | [sase-1lh.4](sase-1lh.4.md) | Fix the perf-floor flake and the Full CI time budget | ✓ closed | small | 2026-10-16 | 1 | 1 |
 | [sase-1lh.5](sase-1lh.5.md) | Harden tools/release\_watch so its bead close is guaranteed | ✓ closed | medium | 2026-10-16 | 1 | 1 |
-| [sase-1lh.6](sase-1lh.6.md) | Watch v0.18.0 to PyPI without editing files | ✓ closed | small | 2026-10-16 | 1 | 0 |
+| [sase-1lh.6](sase-1lh.6.md) | Watch v0.18.0 to PyPI without editing files | ✓ closed | small | 2026-10-16 | 0 | 0 |
 
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["sase-1lh: Green Master Gate and Full CI, then ship sase v0.18.0 through ci_watch [in_progress]"]
+    n0["sase-1lh: Green Master Gate and Full CI, then ship sase v0.18.0 through ci_watch [closed]"]
     n1["sase-1lh.1: Fix every Master Gate red at master HEAD [closed]"]
     n2["sase-1lh.2: Fix the deterministic visual-test failures [closed]"]
     n3["sase-1lh.3: Stop one-off capture drift from failing the visual lane [closed]"]
     n4["sase-1lh.4: Fix the perf-floor flake and the Full CI time budget [closed]"]
     n5["sase-1lh.5: Harden tools/release_watch so its bead close is guaranteed [closed]"]
     n6["sase-1lh.6: Watch v0.18.0 to PyPI without editing files [closed]"]
-    n7["sase-1lh.7: Repair the release watcher and check-mode recapture, then ship sase v0.18.0 [in_progress]"]
+    n7["sase-1lh.7: Repair the release watcher and check-mode recapture, then ship sase v0.18.0 [closed]"]
     n8["sase-1lh.7.1: Refresh stale release-PR heads instead of declaring CORE_FLOOR_BLOCKED [closed]"]
     n9["sase-1lh.7.2: Make check-mode recapture report failures honestly and fit the job budget [closed]"]
     n10["sase-1lh.7.3: Fix nested drop pointers that resolve anchor_target through the source anchor map [closed]"]
     n11["sase-1lh.7.4: Watch v0.18.0 to PyPI without editing files [closed]"]
-    n12["sase-1lh.7.5: Finish recapture correctness and release gate integration, then confirm sase v0.18.0 [in_progress]"]
+    n12["sase-1lh.7.5: Finish recapture correctness and release gate integration, then confirm sase v0.18.0 [closed]"]
     n13["sase-1lh.7.5.1: Finish strict check-mode recovery and enforce the retry deadline [closed]"]
     n14["sase-1lh.7.5.2: Reconcile current release-blocking tests, docs anchors, and four visual diffs [closed]"]
     n15["sase-1lh.7.5.3: Watch v0.18.0 to PyPI after the repair commits land [closed]"]
-    n16["sase-1lh.7.5.4: Finish visual subprocess deadlines and restore the 0.18.0 release target [in_progress]"]
+    n16["sase-1lh.7.5.4: Finish visual subprocess deadlines and restore the 0.18.0 release target [closed]"]
     n17["sase-1lh.7.5.4.1: Bound every subprocess exit path and declare the intended release version [closed]"]
     n18["sase-1lh.7.5.4.2: Restore the generated release PR target and verify publication [closed]"]
-    n19["sase-1lh.7.5.4.3: Restore the parsed release declaration and reconcile current release gates [in_progress]"]
+    n19["sase-1lh.7.5.4.3: Restore the parsed release declaration and reconcile current release gates [closed]"]
     n20["sase-1lh.7.5.4.3.1: Reconcile concurrent gate changes and issue a parseable release declaration [closed]"]
     n21["sase-1lh.7.5.4.3.2: Verify the committed declaration and observe guarded publication [closed]"]
-    n22["sase-1lh.7.5.4.3.3: Green master's release gates and ship sase v0.18.0 through a watch that always releases its lander [in_progress]"]
+    n22["sase-1lh.7.5.4.3.3: Green master's release gates and ship sase v0.18.0 through a watch that always releases its lander [closed]"]
     n23["sase-1lh.7.5.4.3.3.1: Fix the aged-out auto-restart fixture stamps (sase-1ma) [closed]"]
     n24["sase-1lh.7.5.4.3.3.2: Fix the intermittent tutorial gate and any other current gate red [closed]"]
     n25["sase-1lh.7.5.4.3.3.3: Watch v0.18.0 to PyPI with a self-closing, follow-up-free monitor [closed]"]
-    n26["sase-1lh.7.5.4.3.3.4: Repair portable core publication and the remaining sase release gates [in_progress]"]
+    n26["sase-1lh.7.5.4.3.3.4: Repair portable core publication and the remaining sase release gates [closed]"]
     n27["sase-1lh.7.5.4.3.3.4.1: Make mobile pairing file modes portable to macOS [closed]"]
     n28["sase-1lh.7.5.4.3.3.4.2: Repair the launch timestamp fixture and rescue audit integration [closed]"]
     n29["sase-1lh.7.5.4.3.3.4.3: Observe the compatible core and guarded sase 0.18.0 publication [closed]"]
-    n30["sase-1lh.7.5.4.3.3.4.4: Finish core variadic portability and observe the compatible release [in_progress]"]
+    n30["sase-1lh.7.5.4.3.3.4.4: Finish core variadic portability and observe the compatible release [closed]"]
     n31["sase-1lh.7.5.4.3.3.4.4.1: Promote variadic openat modes without changing permissions [closed]"]
     n32["sase-1lh.7.5.4.3.3.4.4.2: Pin the committed portable core and verify the consumer [closed]"]
-    n33["sase-1lh.7.5.4.3.3.4.4.3: Observe the containing core release and sase 0.18.0 [in_progress]"]
+    n33["sase-1lh.7.5.4.3.3.4.4.3: Observe the containing core release and sase 0.18.0 [closed]"]
     n0 --> n1
     n0 --> n2
     n0 --> n3
@@ -190,35 +192,20 @@ flowchart TD
 | [bbugyi200.athena.sase-1lh.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1lh.3/README.md) | [sase-1lh.3](sase-1lh.3.md) | 1 |
 | [bbugyi200.athena.sase-1lh.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1lh.4/README.md) | [sase-1lh.4](sase-1lh.4.md) | 1 |
 | [bbugyi200.athena.sase-1lh.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1lh.5/README.md) | [sase-1lh.5](sase-1lh.5.md) | 1 |
-| [bbugyi200.athena.sase-1lh.6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1lh.6.md) | [sase-1lh.6](sase-1lh.6.md) | 0 |
 | [bbugyi200.athena.sase-1lh.7.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1lh.7.1/README.md) | [sase-1lh.7.1](sase-1lh.7.1.md) | 1 |
 | [bbugyi200.athena.sase-1lh.7.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1lh.7.2.md) | [sase-1lh.7.2](sase-1lh.7.2.md) | 1 |
 | [bbugyi200.athena.sase-1lh.7.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1lh.7.3/README.md) | [sase-1lh.7.3](sase-1lh.7.3.md) | 1 |
-| [bbugyi200.athena.sase-1lh.7.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1lh.7.4.md) | [sase-1lh.7.4](sase-1lh.7.4.md) | 0 |
 | [bbugyi200.athena.sase-1lh.7.5.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1lh.7.5.1.md) | [sase-1lh.7.5.1](sase-1lh.7.5.1.md) | 1 |
 | [bbugyi200.athena.sase-1lh.7.5.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1lh.7.5.2/README.md) | [sase-1lh.7.5.2](sase-1lh.7.5.2.md) | 1 |
-| [bbugyi200.athena.sase-1lh.7.5.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1lh.7.5.3.md) | [sase-1lh.7.5.3](sase-1lh.7.5.3.md) | 0 |
 | [bbugyi200.athena.sase-1lh.7.5.4.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1lh.7.5.4.1/README.md) | [sase-1lh.7.5.4.1](sase-1lh.7.5.4.1.md) | 1 |
-| [bbugyi200.athena.sase-1lh.7.5.4.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1lh.7.5.4.2.md) | [sase-1lh.7.5.4.2](sase-1lh.7.5.4.2.md) | 0 |
 | [bbugyi200.athena.sase-1lh.7.5.4.3.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1lh.7.5.4.3.1/README.md) | [sase-1lh.7.5.4.3.1](sase-1lh.7.5.4.3.1.md) | 1 |
-| [bbugyi200.athena.sase-1lh.7.5.4.3.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1lh.7.5.4.3.2.md) | [sase-1lh.7.5.4.3.2](sase-1lh.7.5.4.3.2.md) | 0 |
 | [bbugyi200.athena.sase-1lh.7.5.4.3.3.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1lh.7.5.4.3.3.1/README.md) | [sase-1lh.7.5.4.3.3.1](sase-1lh.7.5.4.3.3.1.md) | 1 |
 | [bbugyi200.athena.sase-1lh.7.5.4.3.3.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1lh.7.5.4.3.3.2.md) | [sase-1lh.7.5.4.3.3.2](sase-1lh.7.5.4.3.3.2.md) | 1 |
-| [bbugyi200.athena.sase-1lh.7.5.4.3.3.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1lh.7.5.4.3.3.3.md) | [sase-1lh.7.5.4.3.3.3](sase-1lh.7.5.4.3.3.3.md) | 0 |
 | [bbugyi200.athena.sase-1lh.7.5.4.3.3.4.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1lh.7.5.4.3.3.4.1/README.md) | [sase-1lh.7.5.4.3.3.4.1](sase-1lh.7.5.4.3.3.4.1.md) | 1 |
 | [bbugyi200.athena.sase-1lh.7.5.4.3.3.4.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1lh.7.5.4.3.3.4.2.md) | [sase-1lh.7.5.4.3.3.4.2](sase-1lh.7.5.4.3.3.4.2.md) | 1 |
-| [bbugyi200.athena.sase-1lh.7.5.4.3.3.4.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1lh.7.5.4.3.3.4.3.md) | [sase-1lh.7.5.4.3.3.4.3](sase-1lh.7.5.4.3.3.4.3.md) | 0 |
 | [bbugyi200.athena.sase-1lh.7.5.4.3.3.4.4.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1lh.7.5.4.3.3.4.4.1/README.md) | [sase-1lh.7.5.4.3.3.4.4.1](sase-1lh.7.5.4.3.3.4.4.1.md) | 1 |
 | [bbugyi200.athena.sase-1lh.7.5.4.3.3.4.4.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1lh.7.5.4.3.3.4.4.2/README.md) | [sase-1lh.7.5.4.3.3.4.4.2](sase-1lh.7.5.4.3.3.4.4.2.md) | 1 |
-| [bbugyi200.athena.sase-1lh.7.5.4.3.3.4.4.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1lh.7.5.4.3.3.4.4.3/README.md) | [sase-1lh.7.5.4.3.3.4.4.3](sase-1lh.7.5.4.3.3.4.4.3.md) | 0 |
-| [bbugyi200.athena.sase-1lh.7.5.4.3.3.4.4.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1lh.7.5.4.3.3.4.4.land/README.md) | [sase-1lh.7.5.4.3.3.4.4](sase-1lh.7.5.4.3.3.4.4.md) | 0 |
-| [bbugyi200.athena.sase-1lh.7.5.4.3.3.4.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1lh.7.5.4.3.3.4.land.md) | [sase-1lh.7.5.4.3.3.4](sase-1lh.7.5.4.3.3.4.md) | 0 |
-| [bbugyi200.athena.sase-1lh.7.5.4.3.3.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1lh.7.5.4.3.3.land.md) | [sase-1lh.7.5.4.3.3](sase-1lh.7.5.4.3.3.md) | 0 |
-| [bbugyi200.athena.sase-1lh.7.5.4.3.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1lh.7.5.4.3.land/README.md) | [sase-1lh.7.5.4.3](sase-1lh.7.5.4.3.md) | 0 |
-| [bbugyi200.athena.sase-1lh.7.5.4.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1lh.7.5.4.land.md) | [sase-1lh.7.5.4](sase-1lh.7.5.4.md) | 0 |
-| [bbugyi200.athena.sase-1lh.7.5.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1lh.7.5.land.md) | [sase-1lh.7.5](sase-1lh.7.5.md) | 0 |
-| [bbugyi200.athena.sase-1lh.7.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1lh.7.land.md) | [sase-1lh.7](sase-1lh.7.md) | 0 |
-| [bbugyi200.athena.sase-1lh.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1lh.land.md) | [sase-1lh](README.md) | 0 |
+| [bbugyi200.athena.sase-1lh.7.5.4.3.3.4.4.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1lh.7.5.4.3.3.4.4.land.md) | [sase-1lh.7.5.4.3.3.4.4](sase-1lh.7.5.4.3.3.4.4.md) | 0 |
 
 ## Commits
 
@@ -252,23 +239,29 @@ flowchart TD
 | read-by | [agent:research.1u.cld][1] | Check whether the current green-master epic already adds a mechanical pre-land refusal, before recommending a Refinery-style landing gate in the gastown comparison report | 1 |
 | read-by | [agent:research.1w.cld][2] | Understand why v0.18.0 release is still blocked, as evidence for merge-discipline research | 1 |
 | read-by | [agent:research.1w.mus][3] | Read epic notes for current blockers (merge-discipline research) | 3 |
-| read-by | [agent:research.4q.final][4] | Check whether installability and 0.18.0 work is already tracked before recommending epic scope | 1 |
-| read-by | [agent:sase-1lh.2][5] | need epic decisions and plan context | 1 |
-| read-by | [agent:sase-1lh.3][6] | Need parent epic context for visual-stability phase | 1 |
-| read-by | [agent:sase-1lh.5][7] | inspect epic children statuses for closed-bead output shape | 1 |
-| read-by | [agent:sase-1lh.7.5.2][8] | Need ancestor epic scope and inherited decisions for this phase | 3 |
-| read-by | [agent:sase-1lh.7.5.4.1][9] | Need accepted decisions in the plan ancestors before implementation | 1 |
-| read-by | [agent:toobig-86.rescue.0][10] | Need to check whether the active release epic owns the repo-log environment failure in addition to the existing duplicate task | 1 |
+| read-by | [agent:research.22.final][4] | Check status of Track 0 installability beads named by researchers | 1 |
+| read-by | [agent:research.2a.cld][5] | E3 readiness: check whether Track 0 stale epics/tasks were superseded | 1 |
+| read-by | [agent:research.4q.final][6] | Check whether installability and 0.18.0 work is already tracked before recommending epic scope | 1 |
+| read-by | [agent:sase-1lh.2][7] | need epic decisions and plan context | 1 |
+| read-by | [agent:sase-1lh.3][8] | Need parent epic context for visual-stability phase | 1 |
+| read-by | [agent:sase-1lh.5][9] | inspect epic children statuses for closed-bead output shape | 1 |
+| read-by | [agent:sase-1lh.7.5.2][10] | Need ancestor epic scope and inherited decisions for this phase | 3 |
+| read-by | [agent:sase-1lh.7.5.4.1][11] | Need accepted decisions in the plan ancestors before implementation | 1 |
+| read-by | [agent:toobig-86.rescue.0][12] | Need to check whether the active release epic owns the repo-log environment failure in addition to the existing duplicate task | 1 |
+| read-by | [agent:toobig-8g.publication_revision_repair.0][13] | Need to check whether the TERM rendering failure is still owned by an active epic before corroborating its CI task | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.1u.cld/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.1w.cld/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.1w.mus/README.md
-[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.4q.final/README.md
-[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1lh.2/README.md
-[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1lh.3/README.md
-[7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1lh.5/README.md
-[8]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1lh.7.5.2/README.md
-[9]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1lh.7.5.4.1/README.md
-[10]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.toobig-86.rescue.0/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.22.final/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.2a.cld/README.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.4q.final/README.md
+[7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1lh.2/README.md
+[8]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1lh.3/README.md
+[9]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1lh.5/README.md
+[10]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1lh.7.5.2/README.md
+[11]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1lh.7.5.4.1/README.md
+[12]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.toobig-86.rescue.0/README.md
+[13]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.toobig-8g.publication_revision_repair.0/README.md
 
 <!-- sase:referenced-by:end -->

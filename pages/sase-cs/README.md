@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-cs
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** · untyped
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.w.cdx](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.w.cdx/README.md) · **Assignee:** `sase-cs`
-**Created:** 2026-07-31 20:22:50 UTC · **Closed:** 2026-07-31 20:39:03 UTC
+**Created:** 2026-07-31 16:22:50 EDT · **Closed:** 2026-07-31 16:39:03 EDT
 
 ## Description
 
@@ -29,6 +29,6 @@ flowchart TD
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`bc359cc`](https://github.com/sase-org/sase/commit/bc359cca664cc00070ab4f9bbc2959e9668761e9) | feat(opencode): recognize ZHIPU\_API\_KEY in OpenCode auth checks | [sase-cs](README.md) | 2026-07-31 20:39:58 |
+| sase | [`bc359cc`](https://github.com/sase-org/sase/commit/bc359cca664cc00070ab4f9bbc2959e9668761e9) | feat(opencode): recognize ZHIPU\_API\_KEY in OpenCode auth checks | [sase-cs](README.md) | 2026-07-31 16:39:58 EDT |

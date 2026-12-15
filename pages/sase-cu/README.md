@@ -2,9 +2,17 @@
 
 [Bead Pages](../README.md) / sase-cu
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.ci\_fix.sase.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.ci_fix.sase.2/README.md) · **Assignee:** `sase-cu`
-**Created:** 2026-07-31 22:58:13 UTC · **Closed:** 2026-07-31 23:29:24 UTC
+**Status:** ✓ closed · **Resolution:** superseded · **Type:** ◆ task · **Task type:** · untyped · **+1 reports:** +1 · **↺ Reopened:** ↺1
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.ci\_fix.sase.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.ci_fix.sase.2/README.md)
+**Created:** 2026-07-31 18:58:13 EDT · **Closed:** 2026-08-05 14:59:54 EDT
+
+## Previously Closed
+
+> ↺ Closed 2026-07-31T23:29:24Z · done
+>
+> (none)
+>
+> Reopened 2026-08-02T18:20:42Z by a +1 from @sase-eb.land
 
 ## Description
 
@@ -22,6 +30,12 @@ Verified:
 - Ran full `just test` three times back-to-back to stress-test under real xdist contention: the fixed test passed all 3 times. The 3 runs did surface other pre-existing, unrelated flakiness (a temp-leak-guard failure, two xprompt-selector test failures, one PNG-snapshot failure) — none touching the clipboard-modal file — filed as separate follow-up task beads sase-cv, sase-cw, sase-cx rather than expanding this bead's scope.
 - `just check` (fmt/lint/mypy/symvision/etc., prior to the test stage) passed cleanly.
 
+## +1 Evidence
+
+> **+1** by `sase-eb.land` · 2026-08-02 14:20:42 EDT
+>
+> Proposed by phase sase-eb.1: a full just check failed tests/ace/tui/modals/test_artifact_files_modal_copy.py::test_artifact_file_modal_copy_palette_copies_every_single_representation after 25,422 passes, then the exact test and a full rerun passed. Independent source review confirms this sibling palette loop presses six representations but, unlike the sase-cu-fixed marked-set loop, never awaits _drain_clipboard_tasks between iterations; it has the same pump-free clipboard delivery ordering race under xdist contention. Not caused by sase-eb.
+
 ## Lineage
 
 ```mermaid
@@ -37,6 +51,6 @@ flowchart TD
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`bba5aa1`](https://github.com/sase-org/sase/commit/bba5aa19dc5dc0a27426e8bd09a9a41fa1edc8df) | fix(tests): drain clipboard tasks between palette key presses | [sase-cu](README.md) | 2026-07-31 23:30:15 |
+| sase | [`bba5aa1`](https://github.com/sase-org/sase/commit/bba5aa19dc5dc0a27426e8bd09a9a41fa1edc8df) | fix(tests): drain clipboard tasks between palette key presses | [sase-cu](README.md) | 2026-07-31 19:30:15 EDT |

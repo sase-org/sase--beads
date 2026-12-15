@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202610/v0_19_0_release.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202610/v0_19_0_release.md
 
@@ -56,8 +56,8 @@ Integration: since the epic started, sase-1q4 (wait_target) moved sase-core-revi
 | [sase-1q2.4](sase-1q2.4.md) | Fix the pager, footprint, import-budget, and visual-lane reds | ✓ closed | medium | 2026-10-30 | 1 | 1 |
 | [sase-1q2.5](sase-1q2.5.md) | Fix the suite-gate, nested-preservation, and remaining non-TUI reds | ✓ closed | medium | 2026-10-30 | 1 | 1 |
 | [sase-1q2.6](sase-1q2.6.md) | Run Full CI on a tip with every fix and repair what is still red | ✓ closed | medium | 2026-10-30 | 1 | 1 |
-| [sase-1q2.7](sase-1q2.7.md) | Prove a green release.yml rehearsal at master | ✓ closed | small | 2026-10-30 | 1 | 0 |
-| [sase-1q2.8](sase-1q2.8.md) | Watch sase v0.19.0 through the steward, release.yml, and PyPI with a self-closing monitor | ✓ closed | small | 2026-10-30 | 1 | 0 |
+| [sase-1q2.7](sase-1q2.7.md) | Prove a green release.yml rehearsal at master | ✓ closed | small | 2026-10-30 | 0 | 0 |
+| [sase-1q2.8](sase-1q2.8.md) | Watch sase v0.19.0 through the steward, release.yml, and PyPI with a self-closing monitor | ✓ closed | small | 2026-10-30 | 0 | 0 |
 
 ## Lineage
 
@@ -113,14 +113,7 @@ flowchart TD
 | [bbugyi200.athena.sase-1q2.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1q2.4.md) | [sase-1q2.4](sase-1q2.4.md) | 1 |
 | [bbugyi200.athena.sase-1q2.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1q2.5/README.md) | [sase-1q2.5](sase-1q2.5.md) | 1 |
 | [bbugyi200.athena.sase-1q2.6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1q2.6.md) | [sase-1q2.6](sase-1q2.6.md) | 1 |
-| [bbugyi200.athena.sase-1q2.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1q2.7/README.md) | [sase-1q2.7](sase-1q2.7.md) | 0 |
-| [bbugyi200.athena.sase-1q2.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1q2.8/README.md) | [sase-1q2.8](sase-1q2.8.md) | 0 |
 | [bbugyi200.athena.sase-1q2.9.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1q2.9.1.md) | [sase-1q2.9.1](sase-1q2.9.1.md) | 1 |
-| [bbugyi200.athena.sase-1q2.9.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1q2.9.2.md) | [sase-1q2.9.2](sase-1q2.9.2.md) | 0 |
-| [bbugyi200.athena.sase-1q2.9.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1q2.9.3/README.md) | [sase-1q2.9.3](sase-1q2.9.3.md) | 0 |
-| [bbugyi200.athena.sase-1q2.9.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1q2.9.4/README.md) | [sase-1q2.9.4](sase-1q2.9.4.md) | 0 |
-| [bbugyi200.athena.sase-1q2.9.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1q2.9.land/README.md) | [sase-1q2.9](sase-1q2.9.md) | 0 |
-| [bbugyi200.athena.sase-1q2.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1q2.land.md) | [sase-1q2](README.md) | 0 |
 
 ## Commits
 
@@ -141,11 +134,15 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:16a--1][1] | Check whether the active release-blocker epic owns the stale Symvision closed-epic whitelist failure | 1 |
-| read-by | [agent:sase-1q2.1][2] | Need epic DECISIONS and remaining work for core-match phase | 1 |
-| read-by | [agent:toobig-8x.agent_loader_artifacts.0][3] | Need to assess whether current check blockers are within the active release epic scope | 1 |
+| read-by | [agent:research.3a.grk][2] | Need live epic scopes and high-impact candidate task details to rank work without colliding with in-flight epics | 1 |
+| read-by | [agent:research.5l.grk][3] | Need prior publication-materialization beads and the failing agent beads to diagnose current agent_publication drain errors | 1 |
+| read-by | [agent:sase-1q2.1][4] | Need epic DECISIONS and remaining work for core-match phase | 1 |
+| read-by | [agent:toobig-8x.agent_loader_artifacts.0][5] | Need to assess whether current check blockers are within the active release epic scope | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.16a.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1q2.1/README.md
-[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.toobig-8x.agent_loader_artifacts.0/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.3a.grk/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.5l.grk/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1q2.1/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.toobig-8x.agent_loader_artifacts.0/README.md
 
 <!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-18i](README.md) / sase-18i.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0rr](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0rr.md) · **Assignee:** `sase-18i.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0rr](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0rr.md) · **Assignee:** `sase-18i.2` · **Size:** medium
 **Created:** 2026-09-24 19:04:57 EDT · **Closed:** 2026-09-24 20:56:17 EDT
 **Plan:** [202609/plan\_approve\_gateless\_tales.md](https://github.com/sase-org/sase--plans/blob/main/202609/plan_approve_gateless_tales.md)
 

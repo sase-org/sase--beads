@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-1kx.5.3](sase-1kx.5.3.md) / sase-1kx.5.3.3
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** superseded · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-1kx.5.3.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1kx.5.3.land.md) · **Assignee:** `sase-1kx.5.3.3.land`
-**Created:** 2026-10-14 22:37:10 EDT
+**Created:** 2026-10-14 22:37:10 EDT · **Closed:** 2026-10-19 08:51:44 EDT
 **Plan:** [202610/v0\_18\_0\_capture\_convergence.md](https://github.com/sase-org/sase--plans/blob/main/202610/v0_18_0_capture_convergence.md)
 
 <!-- sase:links:start -->
@@ -51,11 +51,7 @@ Added DISCOVERED ISSUE evidence to causally related active epic sase-1jz, citing
 
 sase bead epic-symbols sase-1kx.5.3.3 reports no entries. The epic and plan stay open because actual promised capture behavior and publication are incomplete, not because of a check-full-only failure. A validated child epic plan will use one medium coding phase and one small no-edit publication phase. This split preserves the accepted requirement to observe the future repair commit in guarded CI/publication; the coder must not wait for its own commit. The child parent_bead is sase-1kx.5.3.3. Its lander must resume this epic and the ready plan ancestors only after full readiness and drift checks, normal symbol cleanup/close, symvision, and linked-plan status updates. No force-close is authorized to advance successful nested landing.
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1kx.5.3.3.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1kx.5.3.3.land.md) | [sase-1kx.5.3.3](sase-1kx.5.3.3.md) | 0 |
+[2026-10-19T12:51:44Z · sase-1mk.9.7.land] SUPERSEDED AFTER RELEASE PROOF: sase v0.18.0 is published and the compatible core, visual/full CI gates, install, corrected watcher, and required checks are verified. Stale release scope is superseded; preserve completed/canceled history and the separate sase-1jz golden work. Evidence: file:explicit:9081ec33b5a3236258f4df39.
 
 <!-- sase:referenced-by:start -->
 

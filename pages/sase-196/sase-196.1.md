@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-196](README.md) / sase-196.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0ry.f0](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0ry.f0.md) · **Assignee:** `sase-196.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0ry.f0](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0ry.f0.md) · **Assignee:** `sase-196.1` · **Size:** medium
 **Created:** 2026-09-25 09:05:34 EDT · **Closed:** 2026-09-25 10:21:45 EDT
 **Plan:** [202609/agents\_sidecar\_orphan\_objects.md](https://github.com/sase-org/sase--plans/blob/main/202609/agents_sidecar_orphan_objects.md)
 
@@ -38,7 +38,9 @@ archive-objects: stage files/objects in both prompt-archive commit paths, never 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-196.1][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-196.6.land--1][2] | Recheck parent descendant scope and notes after child epic | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-196.1/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-196.6.land.md
 
 <!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-170](README.md) / sase-170.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0pw.w0](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0pw.w0.md) · **Assignee:** `sase-170.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0pw.w0](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0pw.w0.md) · **Assignee:** `sase-170.3` · **Size:** medium
 **Created:** 2026-09-23 11:39:55 EDT · **Closed:** 2026-09-23 13:42:28 EDT
 **Plan:** [202609/tribe\_clan\_summaries\_and\_clan\_records.md](https://github.com/sase-org/sase--plans/blob/main/202609/tribe_clan_summaries_and_clan_records.md)
 
@@ -42,9 +42,11 @@ clan_record_wiring: bump the sase-core pin, add the Python facade, pass the reco
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-16y.land][1] | Read its pre-existing failures follow-up | 1 |
-| read-by | [agent:sase-170.land][2] | Need the child scope and notes | 1 |
+| read-by | [agent:sase-170.3][2] | Check bead status for final declaration retry | 2 |
+| read-by | [agent:sase-170.land][3] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-16y.land/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-170.land/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-170.3/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-170.land/README.md
 
 <!-- sase:referenced-by:end -->

@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-cd
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** · untyped
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-cd`
-**Created:** 2026-07-31 15:09:09 UTC · **Closed:** 2026-08-01 12:51:53 UTC
+**Created:** 2026-07-31 11:09:09 EDT · **Closed:** 2026-08-01 08:51:53 EDT
 
 ## Description
 
@@ -40,7 +40,7 @@ flowchart TD
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase-core | [`sase-core@15630de`](https://github.com/sase-org/sase-core/commit/15630dec07a434c27d84e2a2877736a6b869dfd7) | fix(bead): align compact search type column | [sase-cd](README.md) | 2026-08-01 12:54:57 |
-| sase | [`d3c2dee`](https://github.com/sase-org/sase/commit/d3c2dee7357125d37472964fedfafe687fba4adb) | fix(bead): align compact search type column | [sase-cd](README.md) | 2026-08-01 12:55:42 |
+| sase-core | [`sase-core@15630de`](https://github.com/sase-org/sase-core/commit/15630dec07a434c27d84e2a2877736a6b869dfd7) | fix(bead): align compact search type column | [sase-cd](README.md) | 2026-08-01 08:54:57 EDT |
+| sase | [`d3c2dee`](https://github.com/sase-org/sase/commit/d3c2dee7357125d37472964fedfafe687fba4adb) | fix(bead): align compact search type column | [sase-cd](README.md) | 2026-08-01 08:55:42 EDT |

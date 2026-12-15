@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-a8](README.md) / sase-a8.1
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-a8.1` · **Size:** small
-**Created:** 2026-07-27 19:46:16 UTC · **Closed:** 2026-07-27 20:02:52 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-a8.1` · **Size:** small
+**Created:** 2026-07-27 15:46:16 EDT · **Closed:** 2026-07-27 16:02:52 EDT
 **Plan:** [202607/beads\_sidecar\_repo.md](https://github.com/sase-org/sase--plans/blob/main/202607/beads_sidecar_repo.md)
 
 ## Description
@@ -17,7 +17,7 @@ core: teach sase_core's bead-store path heuristics about the `sase/repos/beads` 
 
 ## Dependencies
 
-- **Blocks:** [sase-a8.5](sase-a8.5.md) ✓
+- **Blocks:** [sase-a8.5](sase-a8.5.md) ✓ · ⧖ 2026-07-27
 
 ## Agents
 
@@ -27,6 +27,6 @@ core: teach sase_core's bead-store path heuristics about the `sase/repos/beads` 
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`sase-core@2b1f323`](https://github.com/sase-org/sase-core/commit/2b1f323c94ef5be08331064e4acb2e607a657905) | feat(bead): recognize the beads sidecar root in path heuristics (sase-a8.1) | [sase-a8.1](sase-a8.1.md) | 2026-07-27 20:04:03 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@2b1f323`](https://github.com/sase-org/sase-core/commit/2b1f323c94ef5be08331064e4acb2e607a657905) | feat(bead): recognize the beads sidecar root in path heuristics (sase-a8.1) | [sase-a8.1](sase-a8.1.md) | 2026-07-27 16:04:03 EDT |

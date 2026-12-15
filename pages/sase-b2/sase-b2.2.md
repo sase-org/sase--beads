@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-b2](README.md) / sase-b2.2
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b2.2` · **Size:** medium
-**Created:** 2026-07-30 01:33:17 UTC · **Closed:** 2026-07-30 02:00:49 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b2.2` · **Size:** medium
+**Created:** 2026-07-29 21:33:17 EDT · **Closed:** 2026-07-29 22:00:49 EDT
 **Plan:** [202607/bead\_and\_agent\_artifact\_refs.md](https://github.com/sase-org/sase--plans/blob/main/202607/bead_and_agent_artifact_refs.md)
 
 ## Description
@@ -19,9 +19,9 @@ core_resolve: extend `ArtifactRefContextWire` with bead stores, agent roots, and
 
 ## Dependencies
 
-- **Depends on:** [sase-b2.1](sase-b2.1.md) ✓
-- **Blocks:** [sase-b2.3](sase-b2.3.md) ✓
-- **Blocks:** [sase-b2.4](sase-b2.4.md) ✓
+- **Depends on:** [sase-b2.1](sase-b2.1.md) ✓ · ⧖ 2026-07-29
+- **Blocks:** [sase-b2.3](sase-b2.3.md) ✓ · ⧖ 2026-07-29
+- **Blocks:** [sase-b2.4](sase-b2.4.md) ✓ · ⧖ 2026-07-29
 
 ## Agents
 
@@ -31,6 +31,6 @@ core_resolve: extend `ArtifactRefContextWire` with bead stores, agent roots, and
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`sase-core@858d24c`](https://github.com/sase-org/sase-core/commit/858d24c8dddec225961734cfbd74bd37da2a976d) | feat(artifact-ref): resolve bead and agent page references | [sase-b2.2](sase-b2.2.md) | 2026-07-30 02:04:04 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@858d24c`](https://github.com/sase-org/sase-core/commit/858d24c8dddec225961734cfbd74bd37da2a976d) | feat(artifact-ref): resolve bead and agent page references | [sase-b2.2](sase-b2.2.md) | 2026-07-29 22:04:04 EDT |

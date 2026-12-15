@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / sase-y3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.04n](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.04n.md) · **Assignee:** `sase-y3.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.04n](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.04n.md) · **Assignee:** `sase-y3.land`
 **Created:** 2026-09-07 15:14:44 EDT · **Closed:** 2026-09-08 08:52:21 EDT
 **Plan:** [202609/machine\_link\_mutations\_off\_primary.md](https://github.com/sase-org/sase--plans/blob/main/202609/machine_link_mutations_off_primary.md)
 
@@ -14,6 +14,8 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202609/machine_link_mutations_off_primary.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202609/machine_link_mutations_off_primary.md
 
@@ -65,8 +67,8 @@ ALSO: sase-y2 is a stray never-worked duplicate epic bead of this one, created b
 |---|---|---|---|---|---:|---:|
 | [sase-y3.1](sase-y3.1.md) | Make removed link indexes committable | ✓ closed | small | 2026-09-07 | 1 | 1 |
 | [sase-y3.2](sase-y3.2.md) | Authorize before mutating, with honest machine origin | ✓ closed | medium | 2026-09-07 | 1 | 1 |
-| [sase-y3.3](sase-y3.3.md) | Machine writes move to hidden host-owned sidecar clones | ✓ closed | large | 2026-09-07 | 1 | 0 |
-| [sase-y3.4](sase-y3.4.md) | Heal stranded deletions and add a doctor guardrail | ✓ closed | small | 2026-09-07 | 1 | 0 |
+| [sase-y3.3](sase-y3.3.md) | Machine writes move to hidden host-owned sidecar clones | ✓ closed | large | 2026-09-07 | 0 | 0 |
+| [sase-y3.4](sase-y3.4.md) | Heal stranded deletions and add a doctor guardrail | ✓ closed | small | 2026-09-07 | 0 | 0 |
 
 ## Lineage
 
@@ -93,8 +95,6 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.sase-y3.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-y3.1/README.md) | [sase-y3.1](sase-y3.1.md) | 1 |
 | [bbugyi200.athena.sase-y3.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-y3.2/README.md) | [sase-y3.2](sase-y3.2.md) | 1 |
-| [bbugyi200.athena.sase-y3.3](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-y3.3.md) | [sase-y3.3](sase-y3.3.md) | 0 |
-| [bbugyi200.athena.sase-y3.4](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-y3.4.md) | [sase-y3.4](sase-y3.4.md) | 0 |
 | [bbugyi200.athena.sase-y3.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-y3.land.md) | [sase-y3](README.md) | 2 |
 
 ## Commits
@@ -105,3 +105,15 @@ flowchart TD
 | sase | [`87f4cf1`](https://github.com/sase-org/sase/commit/87f4cf1416da9963e599e4e3fc0e04eeef64b6b5) | fix(sdd): gate background artifact-link writers on machine writability | [sase-y3.2](sase-y3.2.md) | 2026-09-07 18:09:28 EDT |
 | sase | [`2edf986`](https://github.com/sase-org/sase/commit/2edf986b6dc2921ae297d556d12ffaf60d874523) | feat(sdd): route machine artifact-link writes to hidden host-owned clones | [sase-y3](README.md) | 2026-09-08 08:55:45 EDT |
 | sase--plans | [`sase--plans@6501730`](https://github.com/sase-org/sase--plans/commit/6501730abeaf56cc36460121cdb4c0835c6aeef4) | docs(plans): mark machine\_link\_mutations\_off\_primary done | [sase-y3](README.md) | 2026-09-08 08:58:19 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.d.cld][1] | Audit memory beads: check epic status | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.d.cld/README.md
+
+<!-- sase:referenced-by:end -->

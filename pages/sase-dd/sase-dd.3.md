@@ -4,7 +4,7 @@
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.r7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.r7/README.md) · **Assignee:** `sase-dd.3` · **Size:** small
-**Created:** 2026-08-01 13:53:35 UTC · **Closed:** 2026-08-01 16:44:58 UTC
+**Created:** 2026-08-01 09:53:35 EDT · **Closed:** 2026-08-01 12:44:58 EDT
 **Plan:** [202608/artifacts\_beads\_and\_files\_subtabs.md](https://github.com/sase-org/sase--plans/blob/main/202608/artifacts_beads_and_files_subtabs.md)
 
 ## Description
@@ -21,8 +21,8 @@ beads_filters: parse a bead filter query covering type, status, tier, size, proj
 
 ## Dependencies
 
-- **Depends on:** [sase-dd.2](sase-dd.2.md) ✓
-- **Blocks:** [sase-dd.6](sase-dd.6.md) ✓
+- **Depends on:** [sase-dd.2](sase-dd.2.md) ✓ · ⧖ 2026-08-01
+- **Blocks:** [sase-dd.6](sase-dd.6.md) ✓ · ⧖ 2026-08-01
 
 ## Agents
 
@@ -32,6 +32,6 @@ beads_filters: parse a bead filter query covering type, status, tier, size, proj
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`c194459`](https://github.com/sase-org/sase/commit/c1944592a025e618ab4a6168815c3c7ea73ff052) | feat(artifacts): add Beads pane filtering | [sase-dd.3](sase-dd.3.md) | 2026-08-01 16:49:09 |
+| sase | [`c194459`](https://github.com/sase-org/sase/commit/c1944592a025e618ab4a6168815c3c7ea73ff052) | feat(artifacts): add Beads pane filtering | [sase-dd.3](sase-dd.3.md) | 2026-08-01 12:49:09 EDT |

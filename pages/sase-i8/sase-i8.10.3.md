@@ -22,9 +22,3 @@ accept: run the full acceptance matrix the closed verify phase never recorded, a
 - **Depends on:** [sase-i8.10.1](sase-i8.10.1.md) ✓ · ⧖ 2026-08-10
 - **Depends on:** [sase-i8.10.2](sase-i8.10.2.md) ✓ · ⧖ 2026-08-10
 - **Blocks:** [sase-i8.10.4](sase-i8.10.4.md) ✓ · ⧖ 2026-08-10
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-i8.10.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-i8.10.3/README.md) | [sase-i8.10.3](sase-i8.10.3.md) | 0 |

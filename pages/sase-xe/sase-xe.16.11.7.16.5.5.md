@@ -3,9 +3,21 @@
 [Bead Pages](../README.md) / [sase-xe.16.11.7.16.5](sase-xe.16.11.7.16.5.md) / sase-xe.16.11.7.16.5.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.sase-xe.16.11.7.16.5.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.apollo.sase-xe.16.11.7.16.5.land.md) · **Assignee:** `sase-xe.16.11.7.16.5.5.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.sase-xe.16.11.7.16.5.land` · **Assignee:** `sase-xe.16.11.7.16.5.5.land`
 **Created:** 2026-09-15 16:01:51 EDT · **Closed:** 2026-09-15 17:12:37 EDT
 **Plan:** [202609/finish\_fleet\_acceptance\_evidence.md](https://github.com/sase-org/sase--plans/blob/main/202609/finish_fleet_acceptance_evidence.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/finish_fleet_acceptance_evidence.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/finish_fleet_acceptance_evidence.md
+
+<!-- sase:links:end -->
 
 ## Description
 

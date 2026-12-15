@@ -16,7 +16,7 @@
 | implemented-by | [plan:202610/unblock_e2_release_cutover.md][1] | derived from the plan's `bead_id:` frontmatter field |
 | related | [bead:sase-1of][2] | Active E2-unblock epic whose phase sase-1oe.4 must prove a green master; a red Full CI visual-test blocks ci_watch release prerequisites, so coordinate before regenerating goldens |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202610/unblock_e2_release_cutover.md
 [2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1of/README.md
@@ -34,7 +34,7 @@ sase-1n6.10 can watch and prove the first steward release. A master rehearsal of
 | [sase-1oe.1](sase-1oe.1.md) | release.yml finds the previous release in a throwaway venv and fails loudly on real errors | ✓ closed | medium | 2026-10-26 | 1 | 1 |
 | [sase-1oe.2](sase-1oe.2.md) | A failed core cut stops counting as red once a newer cut succeeds | ✓ closed | small | 2026-10-26 | 1 | 2 |
 | [sase-1oe.3](sase-1oe.3.md) | Master pins the published core that contains its source revision | ✓ closed | small | 2026-10-26 | 1 | 1 |
-| [sase-1oe.4](sase-1oe.4.md) | Prove a green master rehearsal, then raise a handover gate that really executes | ◐ in_progress | medium | 2026-10-26 | 1 | 0 |
+| [sase-1oe.4](sase-1oe.4.md) | Prove a green master rehearsal, then raise a handover gate that really executes | ◐ in_progress | medium | 2026-10-26 | 0 | 0 |
 
 ## Lineage
 
@@ -61,7 +61,6 @@ flowchart TD
 | [bbugyi200.athena.sase-1oe.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1oe.1/README.md) | [sase-1oe.1](sase-1oe.1.md) | 1 |
 | [bbugyi200.athena.sase-1oe.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1oe.2/README.md) | [sase-1oe.2](sase-1oe.2.md) | 2 |
 | [bbugyi200.athena.sase-1oe.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1oe.3.md) | [sase-1oe.3](sase-1oe.3.md) | 1 |
-| [bbugyi200.athena.sase-1oe.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1oe.4/README.md) | [sase-1oe.4](sase-1oe.4.md) | 0 |
 | [bbugyi200.athena.sase-1oe.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1oe.land/README.md) | [sase-1oe](README.md) | 0 |
 
 ## Commits
@@ -81,8 +80,10 @@ flowchart TD
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1oe.1][1] | parent epic scope and DECISIONS for phase work | 1 |
 | read-by | [agent:sase-1oe.2][2] | Need parent epic scope, notes, and remaining phases | 1 |
+| read-by | [agent:sase-1pi.1][3] | Need related E2 and cutover bead state for macOS-core work | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1oe.1/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1oe.2/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1pi.1.md
 
 <!-- sase:referenced-by:end -->

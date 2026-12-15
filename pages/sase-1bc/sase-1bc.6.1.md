@@ -31,12 +31,6 @@ Behind the new `agent_tabs` beta flag, the Agents tab shows one agent tab at a t
 
 [2026-09-28T11:18:45Z · 0tf--1] Child repair epic sase-1bc.6.1.6 landed and closed (this turn pending commit); the sase-1bc.6.1 landing can resume.
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1bc.6.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1bc.6.1.land.md) | [sase-1bc.6.1](sase-1bc.6.1.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

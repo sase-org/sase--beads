@@ -4,7 +4,7 @@
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.rl](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.rl/README.md) · **Assignee:** `sase-dr.1` · **Size:** medium
-**Created:** 2026-08-01 17:10:41 UTC · **Closed:** 2026-08-01 17:55:33 UTC
+**Created:** 2026-08-01 13:10:41 EDT · **Closed:** 2026-08-01 13:55:33 EDT
 **Plan:** [202608/task\_bead\_plus\_one.md](https://github.com/sase-org/sase--plans/blob/main/202608/task_bead_plus_one.md)
 
 ## Description
@@ -23,8 +23,8 @@ core-contract: add the Rust-backed structured +1 evidence operation, compatibili
 
 ## Dependencies
 
-- **Blocks:** [sase-dr.2](sase-dr.2.md) ✓
-- **Blocks:** [sase-dr.3](sase-dr.3.md) ✓
+- **Blocks:** [sase-dr.2](sase-dr.2.md) ✓ · ⧖ 2026-08-01
+- **Blocks:** [sase-dr.3](sase-dr.3.md) ✓ · ⧖ 2026-08-01
 
 ## Agents
 
@@ -34,7 +34,7 @@ core-contract: add the Rust-backed structured +1 evidence operation, compatibili
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase-core | [`sase-core@e101432`](https://github.com/sase-org/sase-core/commit/e101432e3df537a58a8581cbba5dfdff57c93239) | feat(beads): add atomic task evidence contract | [sase-dr.1](sase-dr.1.md) | 2026-08-01 17:57:39 |
-| sase | [`c9aed8a`](https://github.com/sase-org/sase/commit/c9aed8a6fca8eeaca467f60234d5a74d05a84800) | feat(beads): integrate atomic task evidence contract | [sase-dr.1](sase-dr.1.md) | 2026-08-01 17:58:19 |
+| sase-core | [`sase-core@e101432`](https://github.com/sase-org/sase-core/commit/e101432e3df537a58a8581cbba5dfdff57c93239) | feat(beads): add atomic task evidence contract | [sase-dr.1](sase-dr.1.md) | 2026-08-01 13:57:39 EDT |
+| sase | [`c9aed8a`](https://github.com/sase-org/sase/commit/c9aed8a6fca8eeaca467f60234d5a74d05a84800) | feat(beads): integrate atomic task evidence contract | [sase-dr.1](sase-dr.1.md) | 2026-08-01 13:58:19 EDT |

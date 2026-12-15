@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-t2](README.md) / sase-t2.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase · **↺ Reopened:** ↺1
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0ct](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0ct.md) · **Assignee:** `sase-t2.4` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0ct](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0ct.md) · **Assignee:** `sase-t2.4` · **Size:** small
 **Created:** 2026-08-24 14:37:57 EDT · **Closed:** 2026-08-25 07:24:51 EDT
 **Plan:** [202608/timestamped\_bead\_notes.md](https://github.com/sase-org/sase--plans/blob/main/202608/timestamped_bead_notes.md)
 

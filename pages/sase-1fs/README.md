@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / sase-1fs
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.4s.f1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.4s.f1.md) · **Assignee:** `sase-1fs.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.4s.f1` · **Assignee:** `sase-1fs.land`
 **Created:** 2026-10-03 12:42:00 EDT · **Closed:** 2026-10-05 10:24:13 EDT
 **Plan:** [202610/bob\_cli\_agents\_publication\_recovery.md](https://github.com/sase-org/sase--plans/blob/main/202610/bob_cli_agents_publication_recovery.md)
 
@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202610/bob_cli_agents_publication_recovery.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202610/bob_cli_agents_publication_recovery.md
 
@@ -51,7 +51,7 @@ Closed defect sase-1fm in the same landing. epic-symbols listed nothing. No pare
 |---|---|---|---|---|---:|---:|
 | [sase-1fs.1](sase-1fs.1.md) | Accept intact legacy session manifests through the Rust core | ✓ closed | medium | 2026-10-03 | 1 | 2 |
 | [sase-1fs.2](sase-1fs.2.md) | Add explicit retired-request recovery with correct completion checks | ✓ closed | medium | 2026-10-03 | 1 | 2 |
-| [sase-1fs.3](sase-1fs.3.md) | Run bob-cli recovery and prove remote completeness | ✓ closed | medium | 2026-10-03 | 1 | 0 |
+| [sase-1fs.3](sase-1fs.3.md) | Run bob-cli recovery and prove remote completeness | ✓ closed | medium | 2026-10-03 | 0 | 0 |
 
 ## Lineage
 
@@ -75,7 +75,6 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.apollo.sase-1fs.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1fs.1/README.md) | [sase-1fs.1](sase-1fs.1.md) | 2 |
 | [bbugyi200.apollo.sase-1fs.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1fs.2/README.md) | [sase-1fs.2](sase-1fs.2.md) | 2 |
-| [bbugyi200.apollo.sase-1fs.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1fs.3.md) | [sase-1fs.3](sase-1fs.3.md) | 0 |
 | [bbugyi200.apollo.sase-1fs.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1fs.land/README.md) | [sase-1fs](README.md) | 1 |
 
 ## Commits
@@ -96,8 +95,10 @@ flowchart TD
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1fs.1][1] | Need epic context for phase work | 1 |
 | read-by | [agent:sase-1fs.2][2] | Need parent epic scope, notes, and phase-1 outcomes before implementing publication recovery | 1 |
+| read-by | [agent:sase-1fs.land][3] | Need the parent link | 2 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1fs.1/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1fs.2/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1fs.1/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1fs.2/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1fs.land/README.md
 
 <!-- sase:referenced-by:end -->

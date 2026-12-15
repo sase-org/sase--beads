@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-1cj
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.2x` · **Assignee:** `sase-1cj.land`
-**Created:** 2026-09-29 07:14:24 EDT
+**Created:** 2026-09-29 07:14:24 EDT · **Closed:** 2026-09-30 16:14:21 EDT
 **Plan:** [202609/prompt\_next\_word\_prediction.md](https://github.com/sase-org/sase--plans/blob/main/202609/prompt_next_word_prediction.md)
 
 <!-- sase:links:start -->
@@ -55,7 +55,7 @@ In the prompt input, pressing Ctrl+T repeatedly first completes the current word
 
 ```mermaid
 flowchart TD
-    n0["sase-1cj: Next-word prediction chains in the prompt input [in_progress]"]
+    n0["sase-1cj: Next-word prediction chains in the prompt input [closed]"]
     n1["sase-1cj.1: Ctrl+T accepts the highlighted word-menu row [closed]"]
     n2["sase-1cj.10: Cross-machine prompt archive as a low-weight source [closed]"]
     n3["sase-1cj.11: Opt-in automatic ghost at word boundaries [closed]"]
@@ -132,7 +132,6 @@ flowchart TD
 | [bbugyi200.athena.sase-1cj.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1cj.7/README.md) | [sase-1cj.7](sase-1cj.7.md) | 1 |
 | [bbugyi200.athena.sase-1cj.8](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1cj.8.md) | [sase-1cj.8](sase-1cj.8.md) | 1 |
 | [bbugyi200.athena.sase-1cj.9](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1cj.9.md) | [sase-1cj.9](sase-1cj.9.md) | 2 |
-| [bbugyi200.athena.sase-1cj.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1cj.land.md) | [sase-1cj](README.md) | 0 |
 
 ## Commits
 

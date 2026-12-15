@@ -14,10 +14,12 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202610/update_skew_agent_auto_restart.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:sase-1ma][2] | This test was added with the update-skew auto-restart sweep-safety contract; the fixture stamp has now aged past the healer 7-day lookback. |
 
-_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202610/update_skew_agent_auto_restart.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1ma/README.md
 
 <!-- sase:links:end -->
 
@@ -125,7 +127,6 @@ flowchart TD
 | [bbugyi200.athena.sase-1j6.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1j6.7/README.md) | [sase-1j6.7](sase-1j6.7.md) | 1 |
 | [bbugyi200.athena.sase-1j6.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1j6.8/README.md) | [sase-1j6.8](sase-1j6.8.md) | 1 |
 | [bbugyi200.athena.sase-1j6.9](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1j6.9.md) | [sase-1j6.9](sase-1j6.9.md) | 1 |
-| [bbugyi200.athena.sase-1j6.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1j6.land.md) | [sase-1j6](README.md) | 0 |
 
 ## Commits
 
@@ -157,14 +158,16 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1j6.10.land--1][1] | Recheck the parent epic before closing it | 2 |
-| read-by | [agent:sase-1j6.2][2] | Check epic scope for phase boundaries | 1 |
-| read-by | [agent:sase-1j6.4][3] | need epic scope | 1 |
-| read-by | [agent:sase-1j6.8][4] | Need epic DECISIONS and scope | 1 |
+| read-by | [agent:17s][1] | Check whether the epic that landed ced5901dd5 or the update-skew epic is still active | 1 |
+| read-by | [agent:sase-1j6.10.land--1][2] | Recheck the parent epic before closing it | 2 |
+| read-by | [agent:sase-1j6.2][3] | Check epic scope for phase boundaries | 1 |
+| read-by | [agent:sase-1j6.4][4] | need epic scope | 1 |
+| read-by | [agent:sase-1j6.8][5] | Need epic DECISIONS and scope | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1j6.10.land.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1j6.2/README.md
-[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1j6.4/README.md
-[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1j6.8/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.17s/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1j6.10.land.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1j6.2/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1j6.4/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1j6.8/README.md
 
 <!-- sase:referenced-by:end -->

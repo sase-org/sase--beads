@@ -3,9 +3,21 @@
 [Bead Pages](../README.md) / [sase-ku](README.md) / sase-ku.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-kp.land.w1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-kp.land.w1.md) · **Assignee:** `sase-ku.1` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-kp.land.w1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-kp.land.w1.md) · **Assignee:** `sase-ku.1` · **Size:** small
 **Created:** 2026-08-13 09:02:27 EDT · **Closed:** 2026-08-13 09:29:10 EDT
 **Plan:** [202608/monitor\_hardening.md](https://github.com/sase-org/sase--plans/blob/main/202608/monitor_hardening.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:sase-kw][1] | its phase worker recorded this exact collection failure as a PROPOSED FOLLOW-UP on 2026-08-13T13:28:34Z ('circular import (sase.project_aliases <-> sase.memory.read_log) ... reproduces on clean master'). Epic phase workers cannot create... |
+
+[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-kw/README.md
+
+<!-- sase:links:end -->
 
 ## Description
 

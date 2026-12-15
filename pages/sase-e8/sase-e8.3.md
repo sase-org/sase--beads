@@ -4,7 +4,7 @@
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.ry](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.ry/README.md) · **Assignee:** `sase-e8.3` · **Size:** small
-**Created:** 2026-08-02 14:04:40 UTC · **Closed:** 2026-08-02 15:04:38 UTC
+**Created:** 2026-08-02 10:04:40 EDT · **Closed:** 2026-08-02 11:04:38 EDT
 **Plan:** [202608/commit\_ref\_completion.md](https://github.com/sase-org/sase--plans/blob/main/202608/commit_ref_completion.md)
 
 ## Description
@@ -19,8 +19,8 @@ core_bridge: expose `artifact_ref_payload_inventory(kind, context)` through `sas
 
 ## Dependencies
 
-- **Depends on:** [sase-e8.2](sase-e8.2.md) ✓
-- **Blocks:** [sase-e8.5](sase-e8.5.md) ✓
+- **Depends on:** [sase-e8.2](sase-e8.2.md) ✓ · ⧖ 2026-08-02
+- **Blocks:** [sase-e8.5](sase-e8.5.md) ✓ · ⧖ 2026-08-02
 
 ## Agents
 
@@ -30,6 +30,6 @@ core_bridge: expose `artifact_ref_payload_inventory(kind, context)` through `sas
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase-core | [`sase-core@d0e7630`](https://github.com/sase-org/sase-core/commit/d0e763057c1f0b375130004cc581e1fcdaada6e6) | feat(py): expose artifact ref payload inventory | [sase-e8.3](sase-e8.3.md) | 2026-08-02 15:07:10 |
+| sase-core | [`sase-core@d0e7630`](https://github.com/sase-org/sase-core/commit/d0e763057c1f0b375130004cc581e1fcdaada6e6) | feat(py): expose artifact ref payload inventory | [sase-e8.3](sase-e8.3.md) | 2026-08-02 11:07:10 EDT |

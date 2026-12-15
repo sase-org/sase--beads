@@ -31,7 +31,13 @@ parity: verify real LSP completion and quick-fix edits against the runtime binde
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1g4.2.1.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1g4.2.1.5.md) | [sase-1g4.2.1.5](sase-1g4.2.1.5.md) | 0 |
+| [bbugyi200.athena.sase-1g4.2.1.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1g4.2.1.5.md) | [sase-1g4.2.1.5](sase-1g4.2.1.5.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`8c8c47f`](https://github.com/sase-org/sase/commit/8c8c47f72090f7d28ff9ac6897bea4d3df6bb4c9) | test(parity): repair xprompt-to-macro rename fallout in LSP parity harness | [sase-1g4.2.1.5](sase-1g4.2.1.5.md) | 2026-10-05 06:48:01 EDT |
 
 <!-- sase:referenced-by:start -->
 

@@ -2,9 +2,35 @@
 
 [Bead Pages](../README.md) / sase-ob
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **+1 reports:** +3
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.04h--1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.04h.md) · **Assignee:** `sase-ob` · **Size:** small
-**Created:** 2026-08-17 08:51:14 EDT · **Closed:** 2026-08-17 12:03:28 EDT
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** · untyped · **+1 reports:** +3 · **↺ Reopened:** ↺1
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.04h--1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.04h.md) · **Assignee:** `sase-ob` · **Size:** small
+**Created:** 2026-08-17 08:51:14 EDT · **Closed:** 2026-08-17 14:28:44 EDT
+
+## Previously Closed
+
+> ↺ Closed 2026-08-17T16:03:28Z · done
+>
+> (none)
+>
+> Reopened 2026-08-17T16:06:46Z by a status update
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:sase-n4.5.4][1] | in-progress usage-limit landing epic (first-writer bindings / Antigravity routing). Topical overlap only; this flake is the claude sibling == after store reload. |
+| related | [bead:sase-nh][2] | usage-limit notifications, not this TemporaryProviderDisable equality assertion. |
+| related | [bead:sase-nt][3] | usage-limit disable test, but that node is Antigravity @small routing, not this fakey timestamp == flake. |
+| related | [bead:sase-oh][4] | sibling flake-baseline node named in the same 2026-08-17 selection-health run (fakey usage-limit ULP compare). Separate defect. |
+
+[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-n4/sase-n4.5.4.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-nh/README.md
+[3]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-nt/README.md
+[4]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-oh/README.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -41,6 +67,12 @@ Verified: focused node passed; just test-scoped 453 passed including that node; 
 just check itself did not finish: lint (feature flags) failed on unrelated live flag bead sase-om (completion_refresh_on_update has no registry definition). Routed via /sase_new_task to a DISCOVERED ISSUE on in-progress epic sase-oc (created by sase-oc.7). A later SASE validation init-memory --check failure was host chezmoi home-shim drift, not this change. Remaining flake-gate exceed is tests/test_models_panel_edit_outcomes.py::test_on_alias_edited_offers_commit_when_in_repo (already ready as sase-oh).
 
 [2026-08-17T16:04:36Z · sase-ob] Stopped exact == on the reloaded TemporaryProviderDisable sibling. tests/fakey/test_usage_limit_e2e.py::test_usage_limit_failure_disables_only_fakey_and_preserves_error now freezes the planted Claude window at now=1_800_000_000.0 and asserts provider/source, pytest.approx(created_at/expires_at), and duration ~= 900.0; fakey remains the only usage_limit write. Verified: focused node passed; just test-scoped 453 passed including that node; fmt, ruff, mypy, keep-sorted, pyscripts, test-waits, changelog, terminology, symvision, toobig, and committed-plans passed. Added # fixed-at: 2026-08-17T15:40:00Z for this nodeid; just selection-health --fail-on-new-flake retired its historical records and no longer names it as an exceeding flake.
+
+[2026-08-25T22:02:31Z · bryanbugyi34@gmail.com] MIGRATED: linked as related/sase-nt
+
+[2026-08-25T22:02:32Z · bryanbugyi34@gmail.com] MIGRATED: linked as related/sase-nh
+
+[2026-08-25T22:02:34Z · bryanbugyi34@gmail.com] MIGRATED: linked as related/sase-n4.5.4
 
 ## +1 Evidence
 

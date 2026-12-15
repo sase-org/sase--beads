@@ -21,9 +21,9 @@ archive: remove the appended rendered-prompt section and the xprompt link rewrit
 
 ## Dependencies
 
-- **Blocks:** [sase-f2.3](sase-f2.3.md) ✓
-- **Blocks:** [sase-f2.4](sase-f2.4.md) ✓
-- **Blocks:** [sase-f2.6](sase-f2.6.md) ✓
+- **Blocks:** [sase-f2.3](sase-f2.3.md) ✓ · ⧖ 2026-08-03
+- **Blocks:** [sase-f2.4](sase-f2.4.md) ✓ · ⧖ 2026-08-03
+- **Blocks:** [sase-f2.6](sase-f2.6.md) ✓ · ⧖ 2026-08-03
 
 ## Agents
 

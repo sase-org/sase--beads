@@ -19,7 +19,7 @@ perf-floors: shorten the tmux socket directory (sase-18w), bring the smoke_sase_
 
 ## Dependencies
 
-- **Blocks:** [sase-1c1.13](sase-1c1.13.md) ◐ · ⧖ 2026-09-28
+- **Blocks:** [sase-1c1.13](sase-1c1.13.md) ✓ · ⧖ 2026-09-28
 
 ## Agents
 
@@ -32,3 +32,15 @@ perf-floors: shorten the tmux socket directory (sase-18w), bring the smoke_sase_
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`5b68fd9`](https://github.com/sase-org/sase/commit/5b68fd9729fb751f379d8209bff70d72dbc5e109) | fix(perf): clear prompt hint regression and perf floors | [sase-1c1.11](sase-1c1.11.md) | 2026-09-28 12:36:10 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1c1.11--4][1] | Confirm the final follow-up note and clean-base evidence before closure | 3 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1c1.11.md
+
+<!-- sase:referenced-by:end -->

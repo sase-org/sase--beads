@@ -48,7 +48,9 @@ flake-baseline: drop the duplicate fixed-at directive that makes tools/selection
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1ou.1][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:sase-1ou.6.land--3][2] | Recheck each parent phase scope, all notes, child links and follow-up dispositions | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ou.1/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ou.6.land.md
 
 <!-- sase:referenced-by:end -->

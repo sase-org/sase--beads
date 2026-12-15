@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / sase-142
 
 **Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-13i.4.f0.f0](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-13i.4.f0.f0.md) · **Assignee:** `sase-142.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-13i.4.f0.f0](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-13i.4.f0.f0.md) · **Assignee:** `sase-142.land`
 **Created:** 2026-09-20 12:14:19 EDT
 **Plan:** [202609/epic\_panel\_new\_node\_flicker.md](https://github.com/sase-org/sase--plans/blob/main/202609/epic_panel_new_node_flicker.md)
 
@@ -14,6 +14,8 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202609/epic_panel_new_node_flicker.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202609/epic_panel_new_node_flicker.md
 
@@ -120,7 +122,7 @@ phases and the symvision whitelist needs no retirement when this does close.
 | [sase-142.1](sase-142.1.md) | Deterministic frame-level repro for a node joining @epic | ✓ closed | medium | 2026-09-20 | 1 | 1 |
 | [sase-142.2](sase-142.2.md) | Stop collapsed panels forcing a full rebuild on every apply | ✓ closed | small | 2026-09-20 | 1 | 1 |
 | [sase-142.3](sase-142.3.md) | Add rows in place and settle the column in one frame | ✓ closed | medium | 2026-09-20 | 1 | 1 |
-| [sase-142.4](sase-142.4.md) | Prove it on athena with real node arrivals and close sase-13i.4 | ✓ closed | medium | 2026-09-20 | 1 | 0 |
+| [sase-142.4](sase-142.4.md) | Prove it on athena with real node arrivals and close sase-13i.4 | ✓ closed | medium | 2026-09-20 | 0 | 0 |
 
 ## Lineage
 
@@ -163,13 +165,9 @@ flowchart TD
 | [bbugyi200.athena.sase-142.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-142.1/README.md) | [sase-142.1](sase-142.1.md) | 1 |
 | [bbugyi200.athena.sase-142.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-142.2/README.md) | [sase-142.2](sase-142.2.md) | 1 |
 | [bbugyi200.athena.sase-142.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-142.3/README.md) | [sase-142.3](sase-142.3.md) | 1 |
-| [bbugyi200.athena.sase-142.4](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-142.4.md) | [sase-142.4](sase-142.4.md) | 0 |
 | [bbugyi200.athena.sase-142.5.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-142.5.1/README.md) | [sase-142.5.1](sase-142.5.1.md) | 1 |
 | [bbugyi200.athena.sase-142.5.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-142.5.2/README.md) | [sase-142.5.2](sase-142.5.2.md) | 1 |
 | [bbugyi200.athena.sase-142.5.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-142.5.3/README.md) | [sase-142.5.3](sase-142.5.3.md) | 1 |
-| [bbugyi200.athena.sase-142.5.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-142.5.4/README.md) | [sase-142.5.4](sase-142.5.4.md) | 0 |
-| [bbugyi200.athena.sase-142.5.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-142.5.land/README.md) | [sase-142.5](sase-142.5.md) | 0 |
-| [bbugyi200.athena.sase-142.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-142.land.md) | [sase-142](README.md) | 0 |
 
 ## Commits
 
@@ -181,3 +179,15 @@ flowchart TD
 | sase | [`6302207`](https://github.com/sase-org/sase/commit/630220713d23e94bb839787922c44b06982ec8fb) | refactor(tui): decide Agents-tab rebuild scope per panel instead of per roster | [sase-142.5.1](sase-142.5.1.md) | 2026-09-20 18:41:11 EDT |
 | sase | [`baf07cf`](https://github.com/sase-org/sase/commit/baf07cf13ceb9bada37390b98b61cab188f086f2) | test(tui): pin the whole-family row-insert decline behind its banner invariant | [sase-142.5.2](sase-142.5.2.md) | 2026-09-20 19:18:45 EDT |
 | sase | [`8464f4b`](https://github.com/sase-org/sase/commit/8464f4bcb011a7976094fa25dd72c42fa0c323d3) | fix(tui): scope panel paint keys per panel and settle removal collapses in-frame | [sase-142.5.3](sase-142.5.3.md) | 2026-09-20 19:26:43 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:1fj--code][1] | Check whether an active Agents-tab epic owns the reproduced focus-test fixture failure | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.1fj.md
+
+<!-- sase:referenced-by:end -->

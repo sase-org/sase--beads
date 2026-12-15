@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-9w](README.md) / sase-9w.1
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-9w.1` · **Size:** medium
-**Created:** 2026-07-26 17:59:59 UTC · **Closed:** 2026-07-27 10:12:57 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-9w.1` · **Size:** medium
+**Created:** 2026-07-26 13:59:59 EDT · **Closed:** 2026-07-26 14:10:08 EDT
 **Plan:** [202607/axe\_multiline\_descriptions.md](https://github.com/sase-org/sase--plans/blob/main/202607/axe_multiline_descriptions.md)
 
 ## Description
@@ -13,7 +13,7 @@ core_description_grammar: teach sase_core's AXE config authority the summary/bod
 
 ## Dependencies
 
-- **Blocks:** [sase-9w.2](sase-9w.2.md) ✓
+- **Blocks:** [sase-9w.2](sase-9w.2.md) ✓ · ⧖ 2026-07-26
 
 ## Agents
 
@@ -23,6 +23,6 @@ core_description_grammar: teach sase_core's AXE config authority the summary/bod
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`sase-core@740aa4f`](https://github.com/sase-org/sase-core/commit/740aa4f06421f076f678a7768a9e9cec2415f81f) | feat(axe): add description summary-body grammar (sase-9w.1) | [sase-9w.1](sase-9w.1.md) | 2026-07-26 18:10:14 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@740aa4f`](https://github.com/sase-org/sase-core/commit/740aa4f06421f076f678a7768a9e9cec2415f81f) | feat(axe): add description summary-body grammar (sase-9w.1) | [sase-9w.1](sase-9w.1.md) | 2026-07-26 14:10:14 EDT |

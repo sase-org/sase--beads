@@ -4,7 +4,7 @@
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.r3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.r3/README.md) · **Assignee:** `sase-d9.5` · **Size:** medium
-**Created:** 2026-08-01 12:39:20 UTC · **Closed:** 2026-08-01 14:27:08 UTC
+**Created:** 2026-08-01 08:39:20 EDT · **Closed:** 2026-08-01 10:27:08 EDT
 **Plan:** [202608/clan\_summary\_view\_hints.md](https://github.com/sase-org/sase--plans/blob/main/202608/clan_summary_view_hints.md)
 
 ## Description
@@ -25,8 +25,8 @@ commits: aggregate member commits from already-loaded step output into a new COM
 
 ## Dependencies
 
-- **Depends on:** [sase-d9.3](sase-d9.3.md) ✓
-- **Blocks:** [sase-d9.7](sase-d9.7.md) ✓
+- **Depends on:** [sase-d9.3](sase-d9.3.md) ✓ · ⧖ 2026-08-01
+- **Blocks:** [sase-d9.7](sase-d9.7.md) ✓ · ⧖ 2026-08-01
 
 ## Agents
 
@@ -36,6 +36,6 @@ commits: aggregate member commits from already-loaded step output into a new COM
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`1b29a74`](https://github.com/sase-org/sase/commit/1b29a74183de99e9e50cec95b1287e7188511939) | feat(ace): add clan commit context lane | [sase-d9.5](sase-d9.5.md) | 2026-08-01 14:29:20 |
+| sase | [`1b29a74`](https://github.com/sase-org/sase/commit/1b29a74183de99e9e50cec95b1287e7188511939) | feat(ace): add clan commit context lane | [sase-d9.5](sase-d9.5.md) | 2026-08-01 10:29:20 EDT |

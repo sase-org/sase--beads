@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-14j](README.md) / sase-14j.6
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0oa](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0oa.md) · **Assignee:** `sase-14j.6` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0oa](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0oa.md) · **Assignee:** `sase-14j.6` · **Size:** small
 **Created:** 2026-09-20 16:31:11 EDT · **Closed:** 2026-09-21 08:56:29 EDT
 **Plan:** [202609/agent\_bead\_touches.md](https://github.com/sase-org/sase--plans/blob/main/202609/agent_bead_touches.md)
 

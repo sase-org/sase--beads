@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1bd](README.md) / sase-1bd.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.2d](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.2d.md) · **Assignee:** `sase-1bd.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.2d` · **Assignee:** `sase-1bd.2` · **Size:** medium
 **Created:** 2026-09-27 13:23:01 EDT · **Closed:** 2026-09-27 14:46:02 EDT
 **Plan:** [202609/update\_gear\_states.md](https://github.com/sase-org/sase--plans/blob/main/202609/update_gear_states.md)
 
@@ -40,7 +40,9 @@ attempt-journal: add a best-effort, flock-guarded, atomically written JSON journ
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1bd.2--1][1] | finish phase after monitor failure triage | 2 |
+| read-by | [agent:sase-1bd.5.land][2] | Need descendant notes and scope for the landing recheck | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1bd.2.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1bd.2.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1bd.5.land/README.md
 
 <!-- sase:referenced-by:end -->

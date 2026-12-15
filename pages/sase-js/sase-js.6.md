@@ -29,7 +29,7 @@ linking: rewrite published prompts to numbered `[@kind:arg][N]` reference links 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-js.6](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-js.6.md) | [sase-js.6](sase-js.6.md) | 2 |
+| [bbugyi200.athena.sase-js.6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-js.6.md) | [sase-js.6](sase-js.6.md) | 2 |
 
 ## Commits
 

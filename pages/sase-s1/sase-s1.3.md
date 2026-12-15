@@ -3,8 +3,8 @@
 [Bead Pages](../README.md) / [sase-s1](README.md) / sase-s1.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0al](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0al.md) · **Assignee:** `sase-s1.3` · **Size:** medium
-**Created:** 2026-08-22 12:30:20 UTC · **Closed:** 2026-08-22 13:31:18 UTC
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0al](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0al.md) · **Assignee:** `sase-s1.3` · **Size:** medium
+**Created:** 2026-08-22 08:30:20 EDT · **Closed:** 2026-08-22 09:31:18 EDT
 **Plan:** [202608/restore\_github\_actions.md](https://github.com/sase-org/sase--plans/blob/main/202608/restore_github_actions.md)
 
 ## Description
@@ -25,7 +25,7 @@ visual-cursor-convergence: normalize focused and blurred input cursor caches bef
 
 ## Dependencies
 
-- **Blocks:** [sase-s1.6](sase-s1.6.md) ◐ · ⧖ 2026-08-22
+- **Blocks:** [sase-s1.6](sase-s1.6.md) ✓ · ⧖ 2026-08-22
 
 ## Agents
 
@@ -37,4 +37,4 @@ visual-cursor-convergence: normalize focused and blurred input cursor caches bef
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`e52cc27`](https://github.com/sase-org/sase/commit/e52cc27d8a3db54fb5340f25e475f40f2665ad09) | test(ace): clear stale TextArea caret cache in visual snapshots | [sase-s1.3](sase-s1.3.md) | 2026-08-22 13:33:00 UTC |
+| sase | [`e52cc27`](https://github.com/sase-org/sase/commit/e52cc27d8a3db54fb5340f25e475f40f2665ad09) | test(ace): clear stale TextArea caret cache in visual snapshots | [sase-s1.3](sase-s1.3.md) | 2026-08-22 09:33:00 EDT |

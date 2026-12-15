@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-um.5.1](sase-um.5.1.md) / sase-um.5.1.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-um.5](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-um.5.md) · **Assignee:** `sase-um.5.1.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-um.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-um.5.md) · **Assignee:** `sase-um.5.1.2` · **Size:** medium
 **Created:** 2026-08-27 08:17:50 EDT · **Closed:** 2026-08-27 09:09:18 EDT
 **Plan:** [202608/master\_gate\_green.md](https://github.com/sase-org/sase--plans/blob/main/202608/master_gate_green.md)
 

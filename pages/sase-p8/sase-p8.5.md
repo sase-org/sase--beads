@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-p8](README.md) / sase-p8.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.05f](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.05f.md) · **Assignee:** `sase-p8.5` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.05f](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.05f.md) · **Assignee:** `sase-p8.5` · **Size:** small
 **Created:** 2026-08-17 19:01:02 EDT · **Closed:** 2026-08-17 22:31:59 EDT
 **Plan:** [202608/agent\_pipe.md](https://github.com/sase-org/sase--plans/blob/main/202608/agent_pipe.md)
 

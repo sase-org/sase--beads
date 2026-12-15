@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-11t](README.md) / sase-11t.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0lw.r0.f0](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0lw.r0.f0.md) · **Assignee:** `sase-11t.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0lw.r0.f0](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0lw.r0.f0.md) · **Assignee:** `sase-11t.2` · **Size:** medium
 **Created:** 2026-09-16 10:42:00 EDT · **Closed:** 2026-09-16 14:44:12 EDT
 **Plan:** [202609/sudo\_gate\_crash\_safe\_handoff.md](https://github.com/sase-org/sase--plans/blob/main/202609/sudo_gate_crash_safe_handoff.md)
 
@@ -19,7 +19,7 @@ codex-turn-integrity: treat a codex turn that ends with an empty final answer pl
 
 ## Dependencies
 
-- **Blocks:** [sase-11t.4](sase-11t.4.md) ◐ · ⧖ 2026-09-16
+- **Blocks:** [sase-11t.4](sase-11t.4.md) ✓ · ⧖ 2026-09-16
 
 ## Agents
 

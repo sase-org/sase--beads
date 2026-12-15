@@ -2,14 +2,14 @@
 
 [Bead Pages](../README.md) / [sase-4j](README.md) / sase-4j.5
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-4j.5`
-**Created:** 2026-06-09 22:44:09 UTC · **Closed:** 2026-06-10 00:42:07 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-4j.5`
+**Created:** 2026-06-09 18:44:09 EDT · **Closed:** 2026-06-09 20:42:07 EDT
 **Plan:** /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase\_11/sdd/plans/202606/p0\_onboarding.md
 
 ## Notes
 
-COMMIT: f4bcb42e3
+[2026-07-27T21:33:36Z · sase-a1.land] COMMIT: f4bcb42e3
 
 [2026-07-27T21:33:36Z · sase-a1.land] [2026-06-10T00:40:56Z · bryanbugyi34@gmail.com] (restored 2026-07-27) Launch readiness audit closeout (2026-06-09):
 - PyPI: latest is still 0.1.0 (stale). v0.1.4 release exists (release-please) and its build + install-smoke jobs passed, but the publish job of Release run 27245... (gh run 27244950800) failed: trusted-publishing token exchange rejected with invalid-publisher. PyPI project 'sase' has no trusted publisher matching repo:sase-org/sase, workflow release.yml, environment pypi. External account-level blocker: configure the trusted publisher on pypi.org, then 'gh run rerun 27244950800 --failed' to publish the already-built 0.1.4 dist.
@@ -20,4 +20,4 @@ COMMIT: f4bcb42e3
 
 ## Dependencies
 
-- **Depends on:** [sase-4j.4](sase-4j.4.md) ✓
+- **Depends on:** [sase-4j.4](sase-4j.4.md) ✓ · ⧖ 2026-06-09

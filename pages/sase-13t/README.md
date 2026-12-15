@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / sase-13t
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.11](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.apollo.11.md) · **Assignee:** `sase-13t.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.11` · **Assignee:** `sase-13t.land`
 **Created:** 2026-09-20 08:29:25 EDT · **Closed:** 2026-09-20 15:21:00 EDT
 **Plan:** [202609/pypi\_quota\_and\_release\_publishing.md](https://github.com/sase-org/sase--plans/blob/main/202609/pypi_quota_and_release_publishing.md)
 
@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202609/pypi_quota_and_release_publishing.md][1] | derived from the plan's `bead_id:` frontmatter field |
 | related | [bead:sase-10d][2] | Epic sase-13t's PyPI retention deletion removed every sase-core-rs 0.32.x release, which is the window every published sase pins; this bead's floor raise plus a sase release is the only way to make 'pip install sase' resolve again. |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202609/pypi_quota_and_release_publishing.md
 [2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-10d/README.md
@@ -76,11 +78,11 @@ The scheduled daily cut has never run (item 6 above). Everything else in this ep
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [sase-13t.1](sase-13t.1.md) | Reclaim PyPI storage below the limit | ✓ closed | medium | 2026-09-20 | 1 | 1 |
-| [sase-13t.2](sase-13t.2.md) | Measure and reduce per-release wheel bytes | ✓ closed | medium | 2026-09-20 | 1 | 0 |
+| [sase-13t.2](sase-13t.2.md) | Measure and reduce per-release wheel bytes | ✓ closed | medium | 2026-09-20 | 0 | 0 |
 | [sase-13t.3](sase-13t.3.md) | Gate on file-set completeness and heal the partial 0.34.48 release | ✓ closed | medium | 2026-09-20 | 1 | 1 |
 | [sase-13t.4](sase-13t.4.md) | Pre-flight PyPI quota guard and headroom reporting | ✓ closed | small | 2026-09-20 | 1 | 1 |
 | [sase-13t.5](sase-13t.5.md) | Bound release cadence to a daily cut | ✓ closed | medium | 2026-09-20 | 1 | 1 |
-| [sase-13t.6](sase-13t.6.md) | End-to-end verification and downstream unblock | ✓ closed | small | 2026-09-20 | 1 | 0 |
+| [sase-13t.6](sase-13t.6.md) | End-to-end verification and downstream unblock | ✓ closed | small | 2026-09-20 | 0 | 0 |
 
 ## Lineage
 
@@ -113,11 +115,9 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.sase-13t.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-13t.1/README.md) | [sase-13t.1](sase-13t.1.md) | 1 |
-| [bbugyi200.apollo.sase-13t.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-13t.2/README.md) | [sase-13t.2](sase-13t.2.md) | 0 |
 | [bbugyi200.apollo.sase-13t.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-13t.3/README.md) | [sase-13t.3](sase-13t.3.md) | 1 |
 | [bbugyi200.apollo.sase-13t.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-13t.4/README.md) | [sase-13t.4](sase-13t.4.md) | 1 |
 | [bbugyi200.apollo.sase-13t.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-13t.5/README.md) | [sase-13t.5](sase-13t.5.md) | 1 |
-| [bbugyi200.apollo.sase-13t.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-13t.6/README.md) | [sase-13t.6](sase-13t.6.md) | 0 |
 | [bbugyi200.apollo.sase-13t.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-13t.land/README.md) | [sase-13t](README.md) | 2 |
 
 ## Commits
@@ -130,3 +130,15 @@ flowchart TD
 | sase-core | [`sase-core@4987457`](https://github.com/sase-org/sase-core/commit/4987457d2d86f36d622223cedf009925a5e529ea) | ci(release): cut releases once a day instead of merging the release PR on every push | [sase-13t.5](sase-13t.5.md) | 2026-09-20 14:19:10 EDT |
 | sase-core | [`sase-core@696fa37`](https://github.com/sase-org/sase-core/commit/696fa37ea2c007ff94070a57a21f4a7ad98f445a) | ci(release): settle a yanked release instead of rebuilding it forever | [sase-13t](README.md) | 2026-09-20 15:43:08 EDT |
 | sase--plans | [`sase--plans@d1f1a92`](https://github.com/sase-org/sase--plans/commit/d1f1a92506c9d5df1c4cf4ade15046fd96e5051c) | docs(plan): mark the PyPI quota and release publishing plan done | [sase-13t](README.md) | 2026-09-20 15:44:52 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.4q.cld][1] | Understand PyPI retention deletion that broke sase 0.17.1 installability | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.4q.cld/README.md
+
+<!-- sase:referenced-by:end -->

@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202611/linked_repo_commit_finalization_fixes.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/sase-org/sase--plans/blob/main/202611/linked_repo_commit_finalization_fixes.md
 
 <!-- sase:links:end -->
@@ -67,3 +69,15 @@ flowchart TD
 | sase | [`312a030`](https://github.com/sase-org/sase/commit/312a030e9f5bd0acad532ac000d18887d374dadd) | feat(commit): key release evidence to the publication project | [sase-1vc.1](sase-1vc.1.md) | 2026-11-26 08:11:49 EST |
 | sase | [`45a205c`](https://github.com/sase-org/sase/commit/45a205c5490f0a2624319f1fcddf0ba53bb5a5d5) | fix(monitor): preserve starter workspace for scratch monitors | [sase-1vc.3](sase-1vc.3.md) | 2026-11-26 08:15:45 EST |
 | sase--plans | [`sase--plans@dc799f9`](https://github.com/sase-org/sase--plans/commit/dc799f9257c3b5dfc2b4862d87576bf1faad828e) | docs(plans): mark sase-1vc complete after landing verification | [sase-1vc](README.md) | 2026-11-26 08:22:59 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1vc.land][1] | Verify all descendants remain closed before epic closeout | 3 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1vc.land/README.md
+
+<!-- sase:referenced-by:end -->

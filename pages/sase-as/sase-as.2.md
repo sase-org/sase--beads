@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-as](README.md) / sase-as.2
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-as.2` · **Size:** medium
-**Created:** 2026-07-29 14:31:01 UTC · **Closed:** 2026-07-29 15:38:39 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-as.2` · **Size:** medium
+**Created:** 2026-07-29 10:31:01 EDT · **Closed:** 2026-07-29 11:38:39 EDT
 **Plan:** [202607/artifact\_tranche\_zero\_and\_generic\_sidecar\_roles.md](https://github.com/sase-org/sase--plans/blob/main/202607/artifact_tranche_zero_and_generic_sidecar_roles.md)
 
 ## Description
@@ -19,7 +19,7 @@ subtab-marks: route `toggle_mark`/`clear_marks` on the Artifacts tab through the
 
 ## Dependencies
 
-- **Depends on:** [sase-as.1](sase-as.1.md) ✓
+- **Depends on:** [sase-as.1](sase-as.1.md) ✓ · ⧖ 2026-07-29
 
 ## Agents
 
@@ -29,6 +29,6 @@ subtab-marks: route `toggle_mark`/`clear_marks` on the Artifacts tab through the
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`d867a44`](https://github.com/sase-org/sase/commit/d867a44ff21343d9a193f9480c46435f881ef5fd) | feat(ace): support marks across artifact panes | [sase-as.2](sase-as.2.md) | 2026-07-29 15:40:10 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`d867a44`](https://github.com/sase-org/sase/commit/d867a44ff21343d9a193f9480c46435f881ef5fd) | feat(ace): support marks across artifact panes | [sase-as.2](sase-as.2.md) | 2026-07-29 11:40:10 EDT |

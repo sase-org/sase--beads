@@ -41,7 +41,9 @@ record-demand: pin the core, capture provider and ceiling context at run start, 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1dm.2--2][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:sase-1tc.3.1.6.3][2] | Check whether this existing task tracks the scoped pytest failures | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1dm.2.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1tc.3.1.6.3/README.md
 
 <!-- sase:referenced-by:end -->

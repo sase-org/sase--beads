@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-12o](README.md) / sase-12o.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.0f](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.apollo.0f.md) · **Assignee:** `sase-12o.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.0f` · **Assignee:** `sase-12o.1` · **Size:** medium
 **Created:** 2026-09-18 06:05:20 EDT · **Closed:** 2026-09-18 08:57:58 EDT
 **Plan:** [202609/completion\_freshness.md](https://github.com/sase-org/sase--plans/blob/main/202609/completion_freshness.md)
 
@@ -31,3 +31,17 @@ runtime-loaders: add a lightweight completion ensure fast path, runtime-aware gr
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`22c6659`](https://github.com/sase-org/sase/commit/22c66592f715eadcebc45973361c5f24c7cfcae0) | feat(completion): cache runtime grammars and loaders | [sase-12o.1](sase-12o.1.md) | 2026-09-18 09:00:32 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:9n--3][1] | Check causal scope before routing the reproduced zsh timeout | 1 |
+| read-by | [agent:sase-1ss.land][2] | Confirm active shell freshness phase is unrelated to intentionally alias-only concrete model candidates | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.9n.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ss.land/README.md
+
+<!-- sase:referenced-by:end -->

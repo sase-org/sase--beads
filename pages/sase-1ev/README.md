@@ -7,6 +7,20 @@
 **Created:** 2026-10-02 14:43:02 EDT · **Closed:** 2026-10-03 07:12:17 EDT
 **Plan:** [202610/memory\_history\_tui.md](https://github.com/sase-org/sase--plans/blob/main/202610/memory_history_tui.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202610/memory_history_tui.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202610/memory_history_tui.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 The ACE Memory pane knows about time. Every memory note, web, strand, and agent instruction file can be stepped through, diffed, and reviewed in place, in the pager's exact visual language. Cross-file memory changes can be reviewed without leaving ACE, agents show which memory version they actually read, and every hand-off to the pager lands on the exact version that was on screen. No key blocks, nothing fails silently, and there is no second history engine.
@@ -162,9 +176,11 @@ flowchart TD
 | read-by | [agent:sase-1ev.11][1] | Need parent epic design and watermark spec | 1 |
 | read-by | [agent:sase-1ev.13][2] | Need epic children status | 1 |
 | read-by | [agent:sase-1ev.6][3] | epic context for phase | 1 |
+| read-by | [agent:sase-1ev.land][4] | Need the parent link | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ev.11/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ev.13/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ev.6/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ev.land/README.md
 
 <!-- sase:referenced-by:end -->

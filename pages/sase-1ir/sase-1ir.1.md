@@ -15,8 +15,14 @@ implementation: deliver and verify the approved implementation.
 
 [2026-10-09T09:35:54Z · sase-1ir.1] Epic plan is a placeholder with no requested change and no DECISIONS; tree clean with no edits needed. Verified: sase tool run check passed (run a4a38e74, exit 0, all gates green incl. scoped tests); epic-symbols clean.
 
-## Agents
+<!-- sase:referenced-by:start -->
 
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1ir.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ir.1/README.md) | [sase-1ir.1](sase-1ir.1.md) | 0 |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1ir.land][1] | Need the child scope and notes | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ir.land/README.md
+
+<!-- sase:referenced-by:end -->

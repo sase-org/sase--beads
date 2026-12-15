@@ -3,9 +3,29 @@
 [Bead Pages](../README.md) / sase-tj
 
 **Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0da](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0da.md) · **Assignee:** `sase-tj.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0da](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0da.md) · **Assignee:** `sase-tj.land`
 **Created:** 2026-08-25 08:09:37 EDT
 **Plan:** [202608/artifacts\_agents\_pane.md](https://github.com/sase-org/sase--plans/blob/main/202608/artifacts_agents_pane.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/artifacts_agents_pane.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:sase-1nr][2] | Same artifact pane surface, but historical duplicate-agents assertion was fixed and is not this ref:plan/files signature |
+| related | [bead:sase-v5][3] | sase-tj owns 'sase agent search' (phase sase-tj.8) and the agents query profile this token would extend |
+| related | [bead:sase-we][4] | sase-tj is building the queryable agent catalog with revival; its revival surfaces may share or collide with the read paths this task rewires to prefer revival_inputs |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/artifacts_agents_pane.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1nr/README.md
+[3]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-v5/README.md
+[4]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-we/README.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -147,7 +167,7 @@ agents case today) and a _copy_as_palette_helpers.PaletteHarness._agents_pane re
 
 WHY THIS IS RECORDED HERE: th
 
-… and 2466 more characters
+… and 3301 more characters
 
 ## Phases
 
@@ -224,7 +244,6 @@ flowchart TD
 | [bbugyi200.athena.sase-tj.7](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-tj.7.md) | [sase-tj.7](sase-tj.7.md) | 1 |
 | [bbugyi200.athena.sase-tj.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-tj.8/README.md) | [sase-tj.8](sase-tj.8.md) | 1 |
 | [bbugyi200.athena.sase-tj.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-tj.9/README.md) | [sase-tj.9](sase-tj.9.md) | 1 |
-| [bbugyi200.athena.sase-tj.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-tj.land.md) | [sase-tj](README.md) | 0 |
 
 ## Commits
 
@@ -244,3 +263,15 @@ flowchart TD
 | sase | [`9b4f7d4`](https://github.com/sase-org/sase/commit/9b4f7d41a6d4de19454f1972d1e8f54391723205) | feat(artifacts-agents): bind j/k navigation on the Agent pane and guard capability reachability | [sase-tj.10.2](sase-tj.10.2.md) | 2026-08-25 15:35:02 EDT |
 | sase | [`e8de34f`](https://github.com/sase-org/sase/commit/e8de34fe0c52a13610fd78ae865f982ffde1b4c6) | feat: Put the Agent pane in the fast-startup inventory and rebaseline and rebase the goldens (sase-tj.10.3) | [sase-tj.10.3](sase-tj.10.3.md) | 2026-08-26 06:37:43 EDT |
 | sase | [`a5989a8`](https://github.com/sase-org/sase/commit/a5989a8738023567daf8b215a2b2a1c4865453bc) | test(artifacts-agents): repair the Agent pane visual fixture and rebaseline one golden | [sase-tj.10](sase-tj.10.md) | 2026-08-26 08:21:15 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.m.cld][1] | Understand original rationale for Artifacts Agent pane and the query-language unification epic, to critique folding the pane into the Agents tab | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.m.cld/README.md
+
+<!-- sase:referenced-by:end -->

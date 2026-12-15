@@ -24,12 +24,6 @@ sase-syntax: create the legacy_xprompt_syntax sunset flag. Switch every user-fac
 - **Blocks:** [sase-1eq.8](sase-1eq.8.md) ✓ · ⧖ 2026-10-02
 - **Blocks:** [sase-1eq.9](sase-1eq.9.md) ✓ · ⧖ 2026-10-02
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1eq.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1eq.4.md) | [sase-1eq.4](sase-1eq.4.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

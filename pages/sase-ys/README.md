@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / sase-ys
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-yf.land.w3](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-yf.land.w3.md) · **Assignee:** `sase-ys.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-yf.land.w3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-yf.land.w3.md) · **Assignee:** `sase-ys.land`
 **Created:** 2026-09-09 06:57:13 EDT · **Closed:** 2026-09-09 10:38:36 EDT
 **Plan:** [202609/lsp\_star\_model\_alias\_completion.md](https://github.com/sase-org/sase--plans/blob/main/202609/lsp_star_model_alias_completion.md)
 
@@ -56,7 +56,6 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.sase-ys.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-ys.1/README.md) | [sase-ys.1](sase-ys.1.md) | 1 |
 | [bbugyi200.athena.sase-ys.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-ys.2/README.md) | [sase-ys.2](sase-ys.2.md) | 1 |
-| [bbugyi200.athena.sase-ys.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-ys.land.md) | [sase-ys](README.md) | 0 |
 
 ## Commits
 

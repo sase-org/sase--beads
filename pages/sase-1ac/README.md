@@ -40,3 +40,17 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`fa285b2`](https://github.com/sase-org/sase/commit/fa285b261f94a7b93b24cb3f7b69b6e0a73ccc42) | docs(memory): document %queue \<M\>x capacity multipliers in xprompts | [sase-1ac](README.md) | 2026-09-26 05:01:34 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-19f.6.4.land][1] | Confirm parent follow-up memory correction outcome | 1 |
+| read-by | [agent:sase-1ac][2] | Need the task scope | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-19f.6.4.land/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ac/README.md
+
+<!-- sase:referenced-by:end -->

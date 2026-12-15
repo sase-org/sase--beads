@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202611/backlog_epic_1.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/sase-org/sase--plans/blob/main/202611/backlog_epic_1.md
 
 <!-- sase:links:end -->
@@ -60,8 +62,8 @@ FOLLOW-UP TRIAGE:
 |---|---|---|---|---|---:|---:|
 | [sase-1vn.1](sase-1vn.1.md) | After-rebase import gate and screenshot --window safety | ✓ closed | medium | 2026-11-27 | 1 | 1 |
 | [sase-1vn.2](sase-1vn.2.md) | Green, meaningful test-cost budgets | ✓ closed | large | 2026-11-27 | 1 | 1 |
-| [sase-1vn.3](sase-1vn.3.md) | Held staged handoffs from failed turns strand visibly | ✓ closed | large | 2026-11-27 | 1 | 0 |
-| [sase-1vn.4](sase-1vn.4.md) | Host-owned liveness for zombie epics | ✓ closed | large | 2026-11-27 | 1 | 0 |
+| [sase-1vn.3](sase-1vn.3.md) | Held staged handoffs from failed turns strand visibly | ✓ closed | large | 2026-11-27 | 0 | 0 |
+| [sase-1vn.4](sase-1vn.4.md) | Host-owned liveness for zombie epics | ✓ closed | large | 2026-11-27 | 0 | 0 |
 
 ## Lineage
 
@@ -110,11 +112,9 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.sase-1vn.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1vn.1.md) | [sase-1vn.1](sase-1vn.1.md) | 1 |
 | [bbugyi200.athena.sase-1vn.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1vn.2.md) | [sase-1vn.2](sase-1vn.2.md) | 1 |
-| [bbugyi200.athena.sase-1vn.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1vn.3.md) | [sase-1vn.3](sase-1vn.3.md) | 0 |
 | [bbugyi200.athena.sase-1vn.3.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1vn.3.1.1/README.md) | [sase-1vn.3.1.1](sase-1vn.3.1.1.md) | 1 |
 | [bbugyi200.athena.sase-1vn.3.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1vn.3.1.2/README.md) | [sase-1vn.3.1.2](sase-1vn.3.1.2.md) | 1 |
 | [bbugyi200.athena.sase-1vn.3.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1vn.3.1.land.md) | [sase-1vn.3.1](sase-1vn.3.1.md) | 2 |
-| [bbugyi200.athena.sase-1vn.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1vn.4.md) | [sase-1vn.4](sase-1vn.4.md) | 0 |
 | [bbugyi200.athena.sase-1vn.4.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1vn.4.1.1/README.md) | [sase-1vn.4.1.1](sase-1vn.4.1.1.md) | 1 |
 | [bbugyi200.athena.sase-1vn.4.1.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1vn.4.1.2.md) | [sase-1vn.4.1.2](sase-1vn.4.1.2.md) | 1 |
 | [bbugyi200.athena.sase-1vn.4.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1vn.4.1.3/README.md) | [sase-1vn.4.1.3](sase-1vn.4.1.3.md) | 2 |
@@ -143,3 +143,15 @@ flowchart TD
 | sase--plans | [`sase--plans@3da1f6b`](https://github.com/sase-org/sase--plans/commit/3da1f6b4ea094a164543e378042e5b94cd5bd85d) | chore(plans): mark zombie\_epic\_liveness plan done | [sase-1vn.4.1](sase-1vn.4.1.md) | 2026-11-28 02:25:49 EST |
 | sase | [`4010ecd`](https://github.com/sase-org/sase/commit/4010ecd89aec66a64f78b6591f4157d214f994aa) | fix(rebase-gate): certify committed tree from a single ls-tree index | [sase-1vn](README.md) | 2026-11-28 03:11:54 EST |
 | sase--plans | [`sase--plans@7c5fb1c`](https://github.com/sase-org/sase--plans/commit/7c5fb1c667fdfb3923e90ac25b8fdb9c583a2924) | docs(plans): mark backlog\_epic\_1 done after sase-1vn close | [sase-1vn](README.md) | 2026-11-28 03:13:03 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1vy.land][1] | Check whether the pre-existing Master Gate test_coordinated_writers_keep_unique_child_ids failure is already owned | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1vy.land/README.md
+
+<!-- sase:referenced-by:end -->

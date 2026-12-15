@@ -46,9 +46,11 @@ trust-root: make enforcement and `sase config trust` derive the same checkout ro
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1t2.8.1.4][1] | Determine whether the two unchanged Symvision failures are already tracked by this active bead | 1 |
-| read-by | [agent:toobig-9u.test_agent_hijack_canary.0][2] | Check whether the active trust enforcement phase covers symvision failures in local trust modules | 1 |
+| read-by | [agent:sase-1t3.land][2] | Need the child scope and notes | 1 |
+| read-by | [agent:toobig-9u.test_agent_hijack_canary.0][3] | Check whether the active trust enforcement phase covers symvision failures in local trust modules | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1t2.8.1.4/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.toobig-9u.test_agent_hijack_canary.0/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1t3.land/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.toobig-9u.test_agent_hijack_canary.0/README.md
 
 <!-- sase:referenced-by:end -->

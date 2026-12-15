@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-av](README.md) / sase-av.8
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-av.8` · **Size:** medium
-**Created:** 2026-07-29 16:49:18 UTC · **Closed:** 2026-07-29 19:34:23 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-av.8` · **Size:** medium
+**Created:** 2026-07-29 12:49:18 EDT · **Closed:** 2026-07-29 15:34:23 EDT
 **Plan:** [202607/artifact\_refs\_and\_prompt\_bar.md](https://github.com/sase-org/sase--plans/blob/main/202607/artifact_refs_and_prompt_bar.md)
 
 ## Description
@@ -17,7 +17,7 @@ lsp-tokens: add a semantic-tokens provider to the xprompt LSP that colors artifa
 
 ## Dependencies
 
-- **Depends on:** [sase-av.7](sase-av.7.md) ✓
+- **Depends on:** [sase-av.7](sase-av.7.md) ✓ · ⧖ 2026-07-29
 
 ## Agents
 
@@ -27,7 +27,7 @@ lsp-tokens: add a semantic-tokens provider to the xprompt LSP that colors artifa
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`a0ca459`](https://github.com/sase-org/sase/commit/a0ca459ea1c0e9b4b938df8e42bcb1b0ba33d51d) | docs(editor): document artifact semantic highlighting | [sase-av.8](sase-av.8.md) | 2026-07-29 19:35:44 |
-| [`sase-core@cea6266`](https://github.com/sase-org/sase-core/commit/cea62669565bcd7fc69e1872898bbae08255f170) | feat(lsp): highlight artifact references with semantic tokens | [sase-av.8](sase-av.8.md) | 2026-07-29 19:36:32 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`a0ca459`](https://github.com/sase-org/sase/commit/a0ca459ea1c0e9b4b938df8e42bcb1b0ba33d51d) | docs(editor): document artifact semantic highlighting | [sase-av.8](sase-av.8.md) | 2026-07-29 15:35:44 EDT |
+| sase-core | [`sase-core@cea6266`](https://github.com/sase-org/sase-core/commit/cea62669565bcd7fc69e1872898bbae08255f170) | feat(lsp): highlight artifact references with semantic tokens | [sase-av.8](sase-av.8.md) | 2026-07-29 15:36:32 EDT |

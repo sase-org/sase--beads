@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-5l](README.md) / sase-5l.12
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-5l.12`
-**Created:** 2026-07-08 05:14:42 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-5l.12`
+**Created:** 2026-07-08 01:14:42 EDT
 **Plan:** [sdd/plans/202607/sase\_doctor\_diagnostics.md](https://github.com/sase-org/sase--plans/blob/main/sdd/plans/202607/sase_doctor_diagnostics.md)
 
 ## Description
@@ -13,12 +13,12 @@ Add deep checks. resources.ulimits: compare soft RLIMIT_NOFILE and RLIMIT_NPROC 
 
 ## Notes
 
-COMMIT: f15c9a337
+[2026-07-08T21:07:58Z · bryanbugyi34@gmail.com] COMMIT: f15c9a337
 
 ## Dependencies
 
-- **Depends on:** [sase-5l.11](sase-5l.11.md) ✓
-- **Blocks:** [sase-5l.13](sase-5l.13.md) ✓
+- **Depends on:** [sase-5l.11](sase-5l.11.md) ✓ · ⧖ 2026-07-08
+- **Blocks:** [sase-5l.13](sase-5l.13.md) ✓ · ⧖ 2026-07-08
 
 ## Agents
 
@@ -28,6 +28,6 @@ COMMIT: f15c9a337
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`f15c9a3`](https://github.com/sase-org/sase/commit/f15c9a33758bf82d0cc1e4a4372b5edd5d8b38ed) | feat(doctor): add deep host limit checks (sase-5l.12) | [sase-5l.12](sase-5l.12.md) | 2026-07-08 21:07:57 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`f15c9a3`](https://github.com/sase-org/sase/commit/f15c9a33758bf82d0cc1e4a4372b5edd5d8b38ed) | feat(doctor): add deep host limit checks (sase-5l.12) | [sase-5l.12](sase-5l.12.md) | 2026-07-08 17:07:57 EDT |

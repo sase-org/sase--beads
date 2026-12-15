@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-ac](README.md) / sase-ac.4
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ac.4` · **Size:** small
-**Created:** 2026-07-28 11:41:42 UTC · **Closed:** 2026-07-28 12:56:49 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ac.4` · **Size:** small
+**Created:** 2026-07-28 07:41:42 EDT · **Closed:** 2026-07-28 08:56:49 EDT
 **Plan:** [202607/xprompt\_project\_identity.md](https://github.com/sase-org/sase--plans/blob/main/202607/xprompt_project_identity.md)
 
 ## Description
@@ -17,7 +17,7 @@ tui: normalize the project identity the ACE prompt bar derives from the VCS tag 
 
 ## Dependencies
 
-- **Depends on:** [sase-ac.2](sase-ac.2.md) ✓
+- **Depends on:** [sase-ac.2](sase-ac.2.md) ✓ · ⧖ 2026-07-28
 
 ## Agents
 
@@ -27,6 +27,6 @@ tui: normalize the project identity the ACE prompt bar derives from the VCS tag 
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`b449b8a`](https://github.com/sase-org/sase/commit/b449b8a4b5a133ded4771fa07e22307bf97620cb) | fix(xprompt): normalize ACE completion project identity (sase-ac.4) | [sase-ac.4](sase-ac.4.md) | 2026-07-28 12:58:11 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`b449b8a`](https://github.com/sase-org/sase/commit/b449b8a4b5a133ded4771fa07e22307bf97620cb) | fix(xprompt): normalize ACE completion project identity (sase-ac.4) | [sase-ac.4](sase-ac.4.md) | 2026-07-28 08:58:11 EDT |

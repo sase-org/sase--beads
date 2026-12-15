@@ -40,7 +40,9 @@ card-block-model: add the transparent CardBlock and BlockSpreadOnly wrappers, va
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-19x.1--1][1] | Verify phase scope before close | 2 |
+| read-by | [agent:sase-19x.11.5.land][2] | Need root ancestor descendant scope and notes before readiness decision | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-19x.1.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-19x.11.5.land/README.md
 
 <!-- sase:referenced-by:end -->

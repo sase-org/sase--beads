@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-yh.5.4](sase-yh.5.4.md) / sase-yh.5.4.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-yh.5.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-yh.5.land.md) · **Assignee:** `sase-yh.5.4.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-yh.5.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-yh.5.land.md) · **Assignee:** `sase-yh.5.4.1` · **Size:** medium
 **Created:** 2026-09-09 09:27:43 EDT · **Closed:** 2026-09-09 10:54:24 EDT
 **Plan:** [202609/finish\_stitch\_recovery\_landing.md](https://github.com/sase-org/sase--plans/blob/main/202609/finish_stitch_recovery_landing.md)
 

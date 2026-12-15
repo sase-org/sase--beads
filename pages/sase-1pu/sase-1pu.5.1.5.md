@@ -17,7 +17,7 @@
 | related | file:explicit:80004e2a57ce240ac8f0ef75 | attached via sase artifact create --bead |
 | related | file:explicit:ed35fecafbc1e54897ae808e | attached via sase artifact create --bead |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202611/published_state_landing_repairs.md
 
@@ -62,8 +62,12 @@ Follow-up triage already on this epic: phase .1 note 1 declined as a new task be
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1pu.5.1.5.2][1] | Need parent epic DECISIONS and phase split | 2 |
+| read-by | [agent:research.30.cdx][1] | Measure nested decomposition and landing overhead in the five-round chain | 1 |
+| read-by | [agent:research.30.cld][2] | research: phase timing in backlog epic chain | 1 |
+| read-by | [agent:sase-1pu.5.1.5.2][3] | Need parent epic DECISIONS and phase split | 2 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1pu.5.1.5.2/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.30.cdx/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.30.cld/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1pu.5.1.5.2/README.md
 
 <!-- sase:referenced-by:end -->

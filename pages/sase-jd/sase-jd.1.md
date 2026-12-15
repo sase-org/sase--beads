@@ -24,7 +24,7 @@ bead_ref: add the nullable, partially-unique external_ref column to the sase-cor
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-jd.1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-jd.1.md) | [sase-jd.1](sase-jd.1.md) | 2 |
+| [bbugyi200.athena.sase-jd.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-jd.1.md) | [sase-jd.1](sase-jd.1.md) | 2 |
 
 ## Commits
 

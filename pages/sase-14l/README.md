@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / sase-14l
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.17](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.apollo.17.md) · **Assignee:** `sase-14l.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.17` · **Assignee:** `sase-14l.land`
 **Created:** 2026-09-20 16:56:53 EDT · **Closed:** 2026-09-20 21:33:52 EDT
 **Plan:** [202609/epic\_launch\_read\_dismiss.md](https://github.com/sase-org/sase--plans/blob/main/202609/epic_launch_read_dismiss.md)
 

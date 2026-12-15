@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202610/tui_index_lock_speedup.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202610/tui_index_lock_speedup.md
 
@@ -125,8 +125,12 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1q5.6][1] | Need epic context and prior phase notes | 1 |
+| read-by | [agent:research.5l.grk][1] | Need prior publication-materialization beads and the failing agent beads to diagnose current agent_publication drain errors | 1 |
+| read-by | [agent:sase-1q5.6][2] | Need epic context and prior phase notes | 1 |
+| read-by | [agent:sase-1q5.land--1][3] | Need the approved epic verification summary and plan path for closeout | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1q5.6/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.5l.grk/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1q5.6/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1q5.land.md
 
 <!-- sase:referenced-by:end -->

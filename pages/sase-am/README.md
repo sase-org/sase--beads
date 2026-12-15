@@ -2,10 +2,22 @@
 
 [Bead Pages](../README.md) / sase-am
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-am.land`
-**Created:** 2026-07-28 22:05:46 UTC · **Closed:** 2026-07-28 23:43:48 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-am.land`
+**Created:** 2026-07-28 18:05:46 EDT · **Closed:** 2026-07-28 19:43:48 EDT
 **Plan:** [202607/ci\_flakiness\_redesign.md](https://github.com/sase-org/sase--plans/blob/main/202607/ci_flakiness_redesign.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202607/ci_flakiness_redesign.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202607/ci_flakiness_redesign.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -19,12 +31,12 @@ Every started master CI run completes with trustworthy results: no starvation-by
 
 ## Phases
 
-| Bead | Title | Status | Size | Agents | Commits |
-|---|---|---|---|---:|---:|
-| [sase-am.1](sase-am.1.md) | Restore completed-run signal and unbreak lint | ✓ closed | small | 1 | 1 |
-| [sase-am.2](sase-am.2.md) | Build the Rust core once per run | ✓ closed | medium | 1 | 1 |
-| [sase-am.3](sase-am.3.md) | Consolidate lanes without losing coverage | ✓ closed | medium | 1 | 1 |
-| [sase-am.4](sase-am.4.md) | Derive the CI sidecar environment from configuration | ✓ closed | small | 1 | 1 |
+| Bead | Title | Status | Size | Created | Agents | Commits |
+|---|---|---|---|---|---:|---:|
+| [sase-am.1](sase-am.1.md) | Restore completed-run signal and unbreak lint | ✓ closed | small | 2026-07-28 | 1 | 1 |
+| [sase-am.2](sase-am.2.md) | Build the Rust core once per run | ✓ closed | medium | 2026-07-28 | 1 | 1 |
+| [sase-am.3](sase-am.3.md) | Consolidate lanes without losing coverage | ✓ closed | medium | 2026-07-28 | 1 | 1 |
+| [sase-am.4](sase-am.4.md) | Derive the CI sidecar environment from configuration | ✓ closed | small | 2026-07-28 | 1 | 1 |
 
 ## Lineage
 
@@ -52,14 +64,14 @@ flowchart TD
 | [bbugyi200.athena.sase-am.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-am.2/README.md) | [sase-am.2](sase-am.2.md) | 1 |
 | [bbugyi200.athena.sase-am.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-am.3/README.md) | [sase-am.3](sase-am.3.md) | 1 |
 | [bbugyi200.athena.sase-am.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-am.4/README.md) | [sase-am.4](sase-am.4.md) | 1 |
-| [bbugyi200.athena.sase-am.land--code](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-am.land.md#member-code) | [sase-am](README.md) | 1 |
+| [bbugyi200.athena.sase-am.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-am.land.md) | [sase-am](README.md) | 1 |
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`4d55dab`](https://github.com/sase-org/sase/commit/4d55dabc17152d033c195fcebdf21df4e16b2170) | ci: restore completed-run signal and unbreak lint | [sase-am.1](sase-am.1.md) | 2026-07-28 22:17:35 |
-| [`61c812a`](https://github.com/sase-org/sase/commit/61c812a7b7f1e04c44e50330f803868154500e3d) | ci: reuse one prebuilt core wheel across jobs | [sase-am.2](sase-am.2.md) | 2026-07-28 22:39:22 |
-| [`29ca9ac`](https://github.com/sase-org/sase/commit/29ca9ac511433323f872213603b1ead19db565c3) | ci: consolidate workflow lanes | [sase-am.3](sase-am.3.md) | 2026-07-28 23:04:01 |
-| [`b5efaf7`](https://github.com/sase-org/sase/commit/b5efaf7e7929d41e94c53fc01d1e2e143cc011f9) | ci: derive sidecar checkouts from sase.yml | [sase-am.4](sase-am.4.md) | 2026-07-28 23:24:57 |
-| [`sase--plans@fe4dc62`](https://github.com/sase-org/sase--plans/commit/fe4dc62512a971e2dc0f3a7e810bd606b80152c0) | docs: close CI redesign plan and track flaky fetch test | [sase-am](README.md) | 2026-07-28 23:46:30 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`4d55dab`](https://github.com/sase-org/sase/commit/4d55dabc17152d033c195fcebdf21df4e16b2170) | ci: restore completed-run signal and unbreak lint | [sase-am.1](sase-am.1.md) | 2026-07-28 18:17:35 EDT |
+| sase | [`61c812a`](https://github.com/sase-org/sase/commit/61c812a7b7f1e04c44e50330f803868154500e3d) | ci: reuse one prebuilt core wheel across jobs | [sase-am.2](sase-am.2.md) | 2026-07-28 18:39:22 EDT |
+| sase | [`29ca9ac`](https://github.com/sase-org/sase/commit/29ca9ac511433323f872213603b1ead19db565c3) | ci: consolidate workflow lanes | [sase-am.3](sase-am.3.md) | 2026-07-28 19:04:01 EDT |
+| sase | [`b5efaf7`](https://github.com/sase-org/sase/commit/b5efaf7e7929d41e94c53fc01d1e2e143cc011f9) | ci: derive sidecar checkouts from sase.yml | [sase-am.4](sase-am.4.md) | 2026-07-28 19:24:57 EDT |
+| sase--plans | [`sase--plans@fe4dc62`](https://github.com/sase-org/sase--plans/commit/fe4dc62512a971e2dc0f3a7e810bd606b80152c0) | docs: close CI redesign plan and track flaky fetch test | [sase-am](README.md) | 2026-07-28 19:46:30 EDT |

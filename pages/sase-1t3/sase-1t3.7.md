@@ -26,20 +26,16 @@ Verification: sase tool run check 9300cd9e612bc0a92abc71995bf1e853 lint-green; f
 - **Blocks:** [sase-1t3.14](sase-1t3.14.md) ✓ · ⧖ 2026-11-16
 - **Depends on:** [sase-1t3.4](sase-1t3.4.md) ✓ · ⧖ 2026-11-16
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1t3.7](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1t3.7.md) | [sase-1t3.7](sase-1t3.7.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:toobig-9v.local_trust_management.0][1] | Check whether the provider-tab phase owns the unrelated artifacts_navigation mypy error | 1 |
+| read-by | [agent:sase-1t3.land][1] | Need the child scope and notes | 1 |
+| read-by | [agent:toobig-9v.local_trust_management.0][2] | Check whether the provider-tab phase owns the unrelated artifacts_navigation mypy error | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.toobig-9v.local_trust_management.0/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1t3.land/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.toobig-9v.local_trust_management.0/README.md
 
 <!-- sase:referenced-by:end -->

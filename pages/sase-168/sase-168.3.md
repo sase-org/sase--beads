@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-168](README.md) / sase-168.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0pa](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0pa.md) · **Assignee:** `sase-168.3` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0pa](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0pa.md) · **Assignee:** `sase-168.3` · **Size:** small
 **Created:** 2026-09-22 10:05:59 EDT · **Closed:** 2026-09-22 11:08:47 EDT
 **Plan:** [202609/remote\_attention\_dismissal\_fix.md](https://github.com/sase-org/sase--plans/blob/main/202609/remote_attention_dismissal_fix.md)
 
@@ -24,8 +24,14 @@ deploy-dismiss-verify: run sase update -y, restart pre-update TUIs through their
 - **Depends on:** [sase-168.1](sase-168.1.md) ✓ · ⧖ 2026-09-22
 - **Depends on:** [sase-168.2](sase-168.2.md) ✓ · ⧖ 2026-09-22
 
-## Agents
+<!-- sase:referenced-by:start -->
 
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-168.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-168.3/README.md) | [sase-168.3](sase-168.3.md) | 0 |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-168.land][1] | Need the child scope and notes | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-168.land/README.md
+
+<!-- sase:referenced-by:end -->

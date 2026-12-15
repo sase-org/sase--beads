@@ -30,9 +30,3 @@ host-acceptance: after deployment, prove on apollo and athena that the registry 
 - **Depends on:** [sase-1bf.3](sase-1bf.3.md) ✓ · ⧖ 2026-09-27
 - **Depends on:** [sase-1bf.4](sase-1bf.4.md) ✓ · ⧖ 2026-09-27
 - **Depends on:** [sase-1bf.5](sase-1bf.5.md) ✓ · ⧖ 2026-09-27
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.sase-1bf.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1bf.6/README.md) | [sase-1bf.6](sase-1bf.6.md) | 0 |

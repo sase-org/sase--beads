@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-vs](README.md) / sase-vs.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0ga](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0ga.md) · **Assignee:** `sase-vs.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0ga](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0ga.md) · **Assignee:** `sase-vs.4` · **Size:** medium
 **Created:** 2026-08-30 07:22:01 EDT · **Closed:** 2026-08-30 09:16:51 EDT
 **Plan:** [202608/approval\_wait\_argument.md](https://github.com/sase-org/sase--plans/blob/main/202608/approval_wait_argument.md)
 

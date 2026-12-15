@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / sase-yj
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.09b](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.09b.md) · **Assignee:** `sase-yj.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.09b](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.09b.md) · **Assignee:** `sase-yj.land`
 **Created:** 2026-09-08 17:56:08 EDT · **Closed:** 2026-09-09 08:53:26 EDT
 **Plan:** [202609/queue\_directive.md](https://github.com/sase-org/sase--plans/blob/main/202609/queue_directive.md)
 
@@ -41,8 +41,8 @@ Move runners and priority from %wait to %queue, support positional runners and p
 |---|---|---|---|---|---:|---:|
 | [sase-yj.1](sase-yj.1.md) | Shared queue grammar and editor contract | ✓ closed | medium | 2026-09-08 | 1 | 2 |
 | [sase-yj.2](sase-yj.2.md) | Python runtime and prompt editing integration | ✓ closed | medium | 2026-09-08 | 1 | 1 |
-| [sase-yj.3](sase-yj.3.md) | Repository migration and unconditional cutover | ✓ closed | medium | 2026-09-08 | 1 | 2 |
-| [sase-yj.4](sase-yj.4.md) | Cross-repository acceptance and landing preparation | ✓ closed | medium | 2026-09-08 | 1 | 3 |
+| [sase-yj.3](sase-yj.3.md) | Repository migration and unconditional cutover | ✓ closed | medium | 2026-09-08 | 1 | 1 |
+| [sase-yj.4](sase-yj.4.md) | Cross-repository acceptance and landing preparation | ✓ closed | medium | 2026-09-08 | 1 | 2 |
 
 ## Lineage
 
@@ -71,9 +71,9 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.sase-yj.1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-yj.1.md) | [sase-yj.1](sase-yj.1.md) | 2 |
 | [bbugyi200.athena.sase-yj.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-yj.2/README.md) | [sase-yj.2](sase-yj.2.md) | 1 |
-| [bbugyi200.athena.sase-yj.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-yj.3/README.md) | [sase-yj.3](sase-yj.3.md) | 2 |
-| [bbugyi200.athena.sase-yj.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-yj.4/README.md) | [sase-yj.4](sase-yj.4.md) | 3 |
-| [bbugyi200.athena.sase-yj.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-yj.land.md) | [sase-yj](README.md) | 2 |
+| [bbugyi200.athena.sase-yj.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-yj.3/README.md) | [sase-yj.3](sase-yj.3.md) | 1 |
+| [bbugyi200.athena.sase-yj.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-yj.4/README.md) | [sase-yj.4](sase-yj.4.md) | 2 |
+| [bbugyi200.athena.sase-yj.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-yj.land.md) | [sase-yj](README.md) | 1 |
 
 ## Commits
 
@@ -83,9 +83,6 @@ flowchart TD
 | sase-core | [`sase-core@2d8b662`](https://github.com/sase-org/sase-core/commit/2d8b66269bfe2d779612c79ae4beec64716f5464) | feat(core): add shared %queue/%q contract behind queue\_directive flag | [sase-yj.1](sase-yj.1.md) | 2026-09-08 19:55:39 EDT |
 | sase | [`0770357`](https://github.com/sase-org/sase/commit/0770357cd84dfc16b7bd1ac59f0bfae3dc3408b7) | feat(xprompt): wire queue directive into python runtime | [sase-yj.2](sase-yj.2.md) | 2026-09-08 20:48:30 EDT |
 | sase | [`3f23a53`](https://github.com/sase-org/sase/commit/3f23a53745761c38d0c25a268f634d98b5720bdf) | refactor(xprompt): retire wait\_queue flag, make %queue directive unconditional | [sase-yj.3](sase-yj.3.md) | 2026-09-08 21:37:51 EDT |
-| chezmoi | [`chezmoi@93e4fd2`](https://github.com/bbugyi200/dotfiles/commit/93e4fd2b744fe43dfbe1e07036ab0d560f9cd500) | refactor(config): switch runners abbreviation to %q directive | [sase-yj.3](sase-yj.3.md) | 2026-09-08 21:40:40 EDT |
 | sase | [`ff6271e`](https://github.com/sase-org/sase/commit/ff6271e53ad2a0f87a961e9c05c4a2b4da549a68) | chore(xprompt): require queue directive core support | [sase-yj.4](sase-yj.4.md) | 2026-09-09 06:23:40 EDT |
-| sase-research-artifacts | [`sase-research-artifacts@cebc7c4`](https://github.com/sase-org/sase-research-artifacts/commit/cebc7c4c6a1403f9df7e0bdf40681f1d898b935d) | fix(xprompts): emit queue priority directive | [sase-yj.4](sase-yj.4.md) | 2026-09-09 06:26:21 EDT |
 | sase-core | [`sase-core@30e31a1`](https://github.com/sase-org/sase-core/commit/30e31a1d8053c7478ef744b7a00f259f03c09c8a) | refactor(xprompt): make queue directive unconditional | [sase-yj.4](sase-yj.4.md) | 2026-09-09 06:32:18 EDT |
 | sase | [`f4ca78c`](https://github.com/sase-org/sase/commit/f4ca78c0ff3413aad43086051d892a0ae1e5fea0) | fix(queue): land directive core floor | [sase-yj](README.md) | 2026-09-09 08:50:49 EDT |
-| sase-nvim | [`sase-nvim@2618517`](https://github.com/sase-org/sase-nvim/commit/261851742104de5c23adcda21529bafd73b04e9b) | test: cover queue directive lsp completion | [sase-yj](README.md) | 2026-09-09 08:53:57 EDT |

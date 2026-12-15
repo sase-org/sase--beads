@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-to](README.md) / sase-to.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0dm](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0dm.md) · **Assignee:** `sase-to.4` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0dm](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0dm.md) · **Assignee:** `sase-to.4` · **Size:** small
 **Created:** 2026-08-25 13:05:38 EDT · **Closed:** 2026-08-25 14:37:26 EDT
 **Plan:** [202608/git\_fallback\_and\_bugyi\_chops\_release.md](https://github.com/sase-org/sase--plans/blob/main/202608/git_fallback_and_bugyi_chops_release.md)
 

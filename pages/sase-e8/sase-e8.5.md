@@ -4,7 +4,7 @@
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.ry](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.ry/README.md) · **Assignee:** `sase-e8.5` · **Size:** medium
-**Created:** 2026-08-02 14:05:26 UTC · **Closed:** 2026-08-02 16:00:02 UTC
+**Created:** 2026-08-02 10:05:26 EDT · **Closed:** 2026-08-02 12:00:02 EDT
 **Plan:** [202608/commit\_ref\_completion.md](https://github.com/sase-org/sase--plans/blob/main/202608/commit_ref_completion.md)
 
 ## Description
@@ -19,8 +19,8 @@ tui_commits: replace the mounted-Commits-pane projection with a TTL-revalidated 
 
 ## Dependencies
 
-- **Depends on:** [sase-e8.3](sase-e8.3.md) ✓
-- **Blocks:** [sase-e8.6](sase-e8.6.md) ✓
+- **Depends on:** [sase-e8.3](sase-e8.3.md) ✓ · ⧖ 2026-08-02
+- **Blocks:** [sase-e8.6](sase-e8.6.md) ✓ · ⧖ 2026-08-02
 
 ## Agents
 
@@ -30,6 +30,6 @@ tui_commits: replace the mounted-Commits-pane projection with a TTL-revalidated 
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`6b7284c`](https://github.com/sase-org/sase/commit/6b7284ce4d21a62c274bf016c9c6ef9ca4ece0f2) | feat(ace-tui): load prompt commit snapshots independently | [sase-e8.5](sase-e8.5.md) | 2026-08-02 16:02:30 |
+| sase | [`6b7284c`](https://github.com/sase-org/sase/commit/6b7284ce4d21a62c274bf016c9c6ef9ca4ece0f2) | feat(ace-tui): load prompt commit snapshots independently | [sase-e8.5](sase-e8.5.md) | 2026-08-02 12:02:30 EDT |

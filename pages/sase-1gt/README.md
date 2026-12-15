@@ -7,6 +7,20 @@
 **Created:** 2026-10-05 12:16:20 EDT · **Closed:** 2026-10-05 14:10:48 EDT
 **Plan:** [202610/fix\_sase\_ci\_failures.md](https://github.com/sase-org/sase--plans/blob/main/202610/fix_sase_ci_failures.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202610/fix_sase_ci_failures.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202610/fix_sase_ci_failures.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Master Gate, the scheduled Full CI lanes, and the scheduled Publish workflow stop failing for reasons this repo owns. The persistent failures get root-cause fixes and the recurring flakes get race-free fixes. The only remaining release-PR blocker is the upstream sase-core 0.36.6 publish.
@@ -62,3 +76,17 @@ flowchart TD
 | sase | [`3569571`](https://github.com/sase-org/sase/commit/3569571a737f2ab31aacc97bdc3c7e1b16b742b4) | fix(gate-flakes): remove five recurring Master Gate test races | [sase-1gt.3](sase-1gt.3.md) | 2026-10-05 13:15:43 EDT |
 | sase | [`1c9a2cd`](https://github.com/sase-org/sase/commit/1c9a2cd5df1f90c5d8bf2f8e1ca81d858b2092e3) | fix(ci): stop full-ci perf-floor, visual, and timing flakes | [sase-1gt.4](sase-1gt.4.md) | 2026-10-05 13:29:11 EDT |
 | sase--plans | [`sase--plans@1fcba7b`](https://github.com/sase-org/sase--plans/commit/1fcba7bde2735e7cbb829f301cb9217e0cc26b7c) | chore(plans): mark sase-1gt CI repair epic done | [sase-1gt](README.md) | 2026-10-05 14:13:47 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.3y.final][1] | Lead researcher verifying whether sase-1gs linked bead reads still fail | 1 |
+| read-by | [agent:sase-1gt.land][2] | Need the parent link | 3 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.3y.final/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1gt.land/README.md
+
+<!-- sase:referenced-by:end -->

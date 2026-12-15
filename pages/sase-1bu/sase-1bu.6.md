@@ -42,7 +42,9 @@ artifact-kind: make goal: a first-class builtin artifact kind across the sase-co
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1bu.6][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:sase-1bu.8.land][2] | Need descendant scope and notes for parent landing readiness | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1bu.6/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1bu.8.land/README.md
 
 <!-- sase:referenced-by:end -->

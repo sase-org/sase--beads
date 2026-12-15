@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-11y](README.md) / sase-11y.7
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0m3](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0m3.md) · **Assignee:** `sase-11y.7` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0m3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0m3.md) · **Assignee:** `sase-11y.7` · **Size:** large
 **Created:** 2026-09-16 14:42:04 EDT · **Closed:** 2026-09-20 10:29:33 EDT
 **Plan:** [202609/service\_host\_1.md](https://github.com/sase-org/sase--plans/blob/main/202609/service_host_1.md)
 
@@ -48,7 +48,7 @@ The 13 --epic-symbol "sase-11y(...)" entries in the Justfile are unchanged; they
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-11y.7](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-11y.7.md) | [sase-11y.7](sase-11y.7.md) | 2 |
+| [bbugyi200.athena.sase-11y.7](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-11y.7.md) | [sase-11y.7](sase-11y.7.md) | 2 |
 
 ## Commits
 

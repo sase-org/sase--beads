@@ -3,9 +3,23 @@
 [Bead Pages](../README.md) / [sase-18d](README.md) / sase-18d.7
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-18d.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-18d.land.md) · **Assignee:** `sase-18d.7.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-18d.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-18d.land.md) · **Assignee:** `sase-18d.7.land`
 **Created:** 2026-09-24 22:00:15 EDT · **Closed:** 2026-09-25 01:34:48 EDT
 **Plan:** [202609/x\_kill\_e2e\_completion.md](https://github.com/sase-org/sase--plans/blob/main/202609/x_kill_e2e_completion.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/x_kill_e2e_completion.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/x_kill_e2e_completion.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -26,3 +40,15 @@ Exercise the sase-18d kill and dismissal contract through the real Agents tab, d
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase--plans | [`sase--plans@a8f152f`](https://github.com/sase-org/sase--plans/commit/a8f152f1274f99385b54eef086db01d8646ae1bc) | docs(plans): mark sase-18d and sase-18d.7 x-kill plans done | [sase-18d.7](sase-18d.7.md) | 2026-09-25 01:39:43 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-18d.7.land][1] | Need the epic scope, children, and linked plan file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-18d.7.land/README.md
+
+<!-- sase:referenced-by:end -->

@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-1io.7](sase-1io.7.md) / sase-1io.7.6
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** canceled · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-1io.7.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1io.7.land.md) · **Assignee:** `sase-1io.7.6.land`
-**Created:** 2026-10-09 14:56:41 EDT
+**Created:** 2026-10-09 14:56:41 EDT · **Closed:** 2026-10-11 09:09:32 EDT
 **Plan:** [202610/ship\_v0\_18\_0\_after\_full\_ci\_fixes.md](https://github.com/sase-org/sase--plans/blob/main/202610/ship_v0_18_0_after_full_ci_fixes.md)
 
 <!-- sase:links:start -->
@@ -14,6 +14,8 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202610/ship_v0_18_0_after_full_ci_fixes.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202610/ship_v0_18_0_after_full_ci_fixes.md
 
@@ -72,8 +74,14 @@ FOLLOW-UP OUTCOMES (do not re-file):
 
 Child epic proposed for the remaining work only: fix that mount race, then ship v0.18.0 once sase-1j6.10 and sase-1jc have closed and the gates are green. This epic does not absorb their in-flight edits and does not cut another sase-core-rs release. Do not use --force.
 
-## Agents
+<!-- sase:referenced-by:start -->
 
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1io.7.6.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1io.7.6.land.md) | [sase-1io.7.6](sase-1io.7.6.md) | 0 |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1io.7.6.4.1][1] | parent land triage and decisions | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1io.7.6.4.1/README.md
+
+<!-- sase:referenced-by:end -->

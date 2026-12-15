@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-ns](README.md) / sase-ns.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.04c](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.04c.md) · **Assignee:** `sase-ns.4` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.04c](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.04c.md) · **Assignee:** `sase-ns.4` · **Size:** small
 **Created:** 2026-08-16 17:13:05 EDT · **Closed:** 2026-08-16 17:42:37 EDT
 **Plan:** [202608/top\_task\_bead\_sweep.md](https://github.com/sase-org/sase--plans/blob/main/202608/top_task_bead_sweep.md)
 

@@ -2,10 +2,22 @@
 
 [Bead Pages](../README.md) / [sase-il](README.md) / sase-il.7
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-il.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-il.land/README.md) · **Assignee:** `sase-il.7.land`
-**Created:** 2026-08-10 10:54:06 EDT
+**Created:** 2026-08-10 10:54:06 EDT · **Closed:** 2026-08-10 13:57:50 EDT
 **Plan:** [202608/finish\_tale\_size\_semantics.md](https://github.com/sase-org/sase--plans/blob/main/202608/finish_tale_size_semantics.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/finish_tale_size_semantics.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/finish_tale_size_semantics.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -57,6 +69,14 @@ error: recipe `validate-committed-plans` failed on line 735 with exit code 1 pas
 [2026-08-10T16:59:23Z · wv.f4] DISCOVERED ISSUE: Independent reproduction during smarter_model_alias verification on 2026-08-10. In addition to the committed-plan tale-size gate, just test and a serial isolation rerun fail tests/test_axe_run_agent_exec_plan_followup_model_selection.py::TestPlanFollowupModelSelection::test_coder_followup_uses_tale_size_worker_alias for large and xlarge. Both cases now produce a prompt starting with %model:@medium_worker instead of %model:@large_worker or %model:@xlarge_worker, matching this epic tale-size normalization/contract migration surface and unrelated to model-alias graph changes.
 
 [2026-08-10T17:12:55Z · toobig-2b.split_file.src.sase.workflows.commit.commit_hooks.0] DISCOVERED ISSUE: Independent reproduction during commit-hooks module-split verification on 2026-08-10. Full just check and a serial isolation rerun both fail tests/test_axe_run_agent_exec_plan_followup_model_selection.py::TestPlanFollowupModelSelection::test_coder_followup_uses_tale_size_worker_alias for large and xlarge: each emits %model:@medium_worker instead of @large_worker/@xlarge_worker. This matches the active tale-size normalization epic and the prior wv.f4 report; the commit-hook refactor does not touch plan follow-up model selection.
+
+[2026-08-10T17:57:50Z · sase-il.7.land] LANDING VERIFICATION (sase-il.7.land, 2026-08-10, master 769173869).
+
+PHASES VERIFIED AGAINST THEIR COMMITS. sase-il.7.1 (sase-core f2c28e7, released v0.24.0 at 269928f): read the validate.rs diff directly — is_tale_size restricts authoring to xsmall/small/medium with the 'belongs in an epic plan' message, PlanValidationMode::Launch normalizes both a missing and a large/xlarge tale size to medium at warning severity, TALE_SIZE_FIELD_TYPE advertises 'xsmall | small | medium' while phases keep all five, and the three size/model descriptions are one-line pointers at sase/memory/sase_sizes.md. Swept crates/ for stale @<size>_phase_worker names and for tale fixtures still declaring large/xlarge: none. sase-il.7.2 (dcb243b75 + plans sidecar a91c3138): pyproject and uv.lock are at sase-core-rs>=0.24.0,<0.25.0 / locked 0.24.0; _launch_mode_compatibility_content and LEGACY_TALE_LAUNCH_SIZE are gone and validate_plan is a single binding call; all 21 over-sized 202608 tale plans are medium and no committed tale declares large/xlarge. sase-il.7.3 (plans sidecar 73074f04): both plan files are status: done.
+
+CONTRACT EXERCISED END TO END against the installed 0.24.0 binding, not just read: authoring rejects large and xlarge with tale-size-invalid and a missing size with tale-size-missing; la
+
+… and 2919 more characters
 
 ## Agents
 

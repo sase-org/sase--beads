@@ -55,7 +55,9 @@ files-landing: rebuild the CI-like Python 3.12 / Textual 8.2.8 environment, prov
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1ou.6.1][1] | Need full description and notes | 4 |
+| read-by | [agent:sase-1ou.6.land--3][2] | Need untruncated final repair notes | 3 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ou.6.1/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ou.6.land.md
 
 <!-- sase:referenced-by:end -->

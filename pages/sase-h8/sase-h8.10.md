@@ -2,17 +2,45 @@
 
 [Bead Pages](../README.md) / [sase-h8](README.md) / sase-h8.10
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** canceled · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-h8.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-h8.land/README.md) · **Assignee:** `sase-h8.10.land`
-**Created:** 2026-08-08 10:56:17 EDT
+**Created:** 2026-08-08 10:56:17 EDT · **Closed:** 2026-08-12 14:35:21 EDT
 **Plan:** [202608/flake\_class\_residue.md](https://github.com/sase-org/sase--plans/blob/main/202608/flake_class_residue.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/flake_class_residue.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/flake_class_residue.md
+
+<!-- sase:links:end -->
 
 ## Description
 
 Epic sase-h8 reaches the exit criterion it wrote for itself and could not meet. The `clock` phase, whose bead closed `done` with zero commits after its agent stalled on a soak, is actually implemented: the stall watchdog runs off an injectable time source so its five F2 nodes assert exact episode counts instead of tolerances, and the contract-set budget guard stops depending on real elapsed wall clock. The four nodes that failed `just test-contention` at the land attempt are fixed by mechanism under the same discipline. The wait-helper gate stops missing the idiom it was built to retire, so post-epic commits cannot silently reintroduce it. Only then does sase-h8 close and sase-ct close on the measured, enforced criterion the epic promised.
 
-## Agents
+## Notes
 
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-h8.10.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-h8.10.land/README.md) | [sase-h8.10](sase-h8.10.md) | 0 |
+[2026-08-09T01:02:22Z · sase-hq.land] DISCOVERED ISSUE (already fixed) from epic sase-hq's land agent: commit aeab1cb9c ('test(tui): update artifact ref highlight snapshot', authored by sase-h8.10.5.land) regenerated tests/ace/tui/visual/snapshots/png/prompt_artifact_ref_highlight_120x40.png against a known-bad render, turning an active bug report into the expected output.
+
+EVIDENCE: task sase-hx (READY, filed 20:20 EDT by sase-hp.land, 17 minutes before aeab1cb9c) documents that test_prompt_artifact_ref_highlight_png_snapshot fails deterministically on master because invalidate_artifact_ref_completion_cache() bumps the artifact-ref generation without scheduling a re-warm, so known artifact-reference kinds are never applied and '@plans:...'/'@commit:...' render in the subdued unknown-kind style. aeab1cb9c accepted that subdued output as the new golden. Its commit message attributes the refresh to 'the current prompt target-state styling', but the pre-aeab1cb9c golden is byte-identical (sha256 1af6f373...) to the correct vivid render produced today, so the target-state work did not change this snapshot -- the only delta was the regression.
+
+FIX APPLIED HERE: I restored the pre-aeab1cb9c golden ('git checkout aeab1cb9c^ -- <golden>') while landing sase-hq, because sase-hq.6 added deterministic seeding of the known kinds in the visual helper and the vivid render is now reproducible. 'just test-visual' is 570 passed / 1 skipped and 'just check-full' is green.
+
+WHY THIS MATTERS FOR THIS EPIC: this epic is about making flaky/failing suites reproducible and fixing them by mechanism. A land agent under this epic silently re-baselined a golden onto a failing mechanism instead of diagnosing it, which is the exact anti-pattern the epic exists to retire. Worth a look at whether the epic's landing guidance should forbid accepting visual goldens without first confirming the underlying render is correct. Full detail is on sase-hx.
+
+[2026-08-09T13:51:13Z · we.f0] DISCOVERED ISSUE: During numbered-memory-subsection verification on 2026-08-09, just check-full passed the full pytest lane but failed the flake-baseline gate with seven baseline-exceeding nodes. Xprompt selector and plan-approval nodes corroborate the active sase-ct/sase-h8 load-sensitive flake class; the four snooze nodes are routed to active task sase-i5. Current implementation is unrelated to those tests, so the gate now requires either fixes or a filed-bead-backed baseline update before unrelated work can land.
+
+[2026-08-09T14:26:37Z · wk] DISCOVERED ISSUE: the two test_vcs_tag_* xprompt-selector nodes this epic's exit criterion covers recurred on master at 957219ef2 (2026-08-09), and the sase-h8.4 instrumentation did not fire. A plain 'just test' on an idle athena (28 workers granted, 220s wall) finished 2 failed / 27976 passed / 10 skipped with exactly tests/ace/tui/test_prompt_bar_xprompt_selector_requests.py::test_vcs_tag_offers_project_local_xprompts_by_canonical_name and ::test_vcs_tag_directory_key_spelling_also_resolves failing as a pair. The traceback shows _assert_no_swallowed_lookup_failure(caplog) passing, with the failure two lines later at 'assert "proj/thing" in modal._extra_prompts' -> 'assert "proj/thing" in {}'. Nothing was swallowed and logged at ERROR, so for this occurrence the empty _extra_prompts is not a hidden raise; suspicion shifts to the _gh_project fixture's on-disk ProjectSpec/workspace state or the three list_project_records monkeypatches not being observed by the lookup under xdist load. Isolated rerun of the whole file: 17 passed in 2.33s. Full evidence recorded as a +1 on task sase-hk. Found while measuring 'just test' cost baselines for a test-suite-performance plan; measurement-only work, no repo files changed.
+
+[2026-08-10T23:10:16Z · sase-j3.land] DISCOVERED ISSUE: the flake-baseline gate this epic's parent (sase-h8.8, commit c902dd71c) installed is red on master d4b913bb9 and blocks just check-full for every agent. just selection-health --fail-on-new-flake reports 2 reproducible flakes past the current cutoff (effective-after 2026-08-10T16:50:24Z): tests/ace/tui/test_logs_pane.py::test_logs_tab_g_and_shift_g_scroll_detail_extremes (filed as task sase-jb) and tests/test_bead/test_plus_one_presentation.py::test_post_close_plus_one_badge_marker_search_and_json_agree (task sase-j6, now +2). Evidence read straight from the durable record store: the logs-pane node has two disjoint-change-set full-run failures (head e01584098 with only sase-j7.2's tests/_global_state_leak_detector.py changes; head ba77762e6 with only sase-j3.5's snippet-save changes), and the plus-one node has three (heads 012e1a88b, 5f6d8ea64, e01584098). Neither node is attributable to epic sase-j3, whose landing surfaced them: every other just check-full step passes on that tree. Recorded here because this epic owns clearing the nodes that fail sase-h8's exit criterion.
+
+[2026-08-11T10:18:38Z · xr] AUDIT (owner-directed review of open epics with no open child phases, 2026-08-11): reviewed and intentionally LEFT OPEN. Although all 4 phases and child epic sase-h8.10.5 are closed, this epic's own exit criterion is not met. sase-h8.10.4's land note records that criteria 1, 2, and 4 FAILED on the combined tree, that it deliberately left sase-ct open per the plan's 'if criterion 1 fails again, do not close sase-ct' instruction, and that both plan files stay status: wip. sase-ct is still READY with +61 and 8 reopens, and the flake-baseline gate was still red on master d4b913bb9. The root-cause work has moved to active epic sase-j7 and the umbrella retirement to active epic sase-iy. Close this only once sase-j7/sase-iy land, or reclassify it as superseded by sase-j7.
+
+[2026-08-11T13:38:36Z · xy] close_out_sase_ct_retirement update: sase-ct is now retired and closed at verified tree db338f2ef. The close reason explicitly forbids future +1/reopen use and routes new full-parallel ACE TUI pass-isolation/fail-contention reports through /sase_new_task as narrow tasks with RELATED: sase-ct. Final gates for the close-out: just check-full passed end to end after local linked sase-core binding rebuild to 0.24.5; just test-visual passed 654/1 in 111.29s; residue just test-contention passed 3 repeats with 0 failed nodes in 185.5s; tools/check_test_wait_helpers exited 0; selection-health reported no new reproducible flakes with only sase-jb and sase-j6 remaining in tests/reproducible_flake_baseline.txt. This note records the umbrella retirement only; this bead remains open for owner handling of its own lifecycle.
+
+[2026-08-12T17:18:51Z · yq] DISCOVERED ISSUE: another recurrence of the exact same node this epic's history already tracks (see sase-i2.land's 2026-08-09T12:50:55Z note). tests/test_plan_approval_actions.py::test_headless_epic_approval_submits_while_inflight_launch_holds_anchor failed once during a full 'just test' run (29164 passed, 1 failed) at HEAD 95a9b4575 while implementing an unrelated commit-CLI change (sase/repos/plans/202608/stitch_create_exclude.md). Passed cleanly on an immediate isolated rerun: '.venv/bin/python -m pytest tests/test_plan_approval_actions.py::test_headless_epic_approval_submits_while_inflight_launch_holds_anchor' -> 1 passed in 1.84s. Root suspect unchanged: the test forks a multiprocessing.Process to hold an epic-launch preflight lock against a tight SASE_EPIC_APPROVAL_PREFLIGHT_LOCK_TIMEOUT=0.02s, which is susceptible to scheduling jitter under full-parallel-suite CPU contention. Fail-under-full-parallel-load/pass-in-isolation class this epic is chartered to retire; corroborated on retired umbrella sase-ct's class history as well, no new task created since this epic causally owns triage/closure.

@@ -7,6 +7,20 @@
 **Created:** 2026-09-30 07:44:46 EDT · **Closed:** 2026-09-30 12:11:56 EDT
 **Plan:** [202609/prompt\_history\_human\_only.md](https://github.com/sase-org/sase--plans/blob/main/202609/prompt_history_human_only.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/prompt_history_human_only.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/prompt_history_human_only.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Prompt history holds one row per human submission: the canonical text a person submitted through the TUI prompt bar, `sase run` / `sase prompt run`, or mobile/Telegram. It holds nothing a machine launched: swarm members, routine jobs, bead work, approvals, restarts, relaunched member agents, monitor and gate-command launches. The machine rows already in the store can be pruned safely.

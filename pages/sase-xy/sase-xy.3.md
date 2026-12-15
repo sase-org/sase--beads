@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-xy](README.md) / sase-xy.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.01q](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.01q.md) · **Assignee:** `sase-xy.3` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.01q](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.01q.md) · **Assignee:** `sase-xy.3` · **Size:** small
 **Created:** 2026-09-07 10:02:21 EDT · **Closed:** 2026-09-07 11:07:27 EDT
 **Plan:** [202609/pager\_link\_reliability.md](https://github.com/sase-org/sase--plans/blob/main/202609/pager_link_reliability.md)
 

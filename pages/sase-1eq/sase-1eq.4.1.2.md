@@ -43,7 +43,9 @@ config-frontmatter: normalize each authored layer before merging, migrate schema
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1eq.4.1.2--1][1] | Need phase notes for handoff | 2 |
+| read-by | [agent:toobig-6w.memory_pane_changes_lens.0--1][2] | decide bead_action for conflict-repair final declaration | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1eq.4.1.2.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.toobig-6w.memory_pane_changes_lens.0.md
 
 <!-- sase:referenced-by:end -->

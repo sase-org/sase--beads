@@ -3,9 +3,23 @@
 [Bead Pages](../README.md) / sase-177
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0qc--1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0qc.md) · **Assignee:** `sase-177.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0qc--1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0qc.md) · **Assignee:** `sase-177.land`
 **Created:** 2026-09-23 17:47:06 EDT · **Closed:** 2026-09-23 19:26:30 EDT
 **Plan:** [202609/muse\_single\_turn\_normalization.md](https://github.com/sase-org/sase--plans/blob/main/202609/muse_single_turn_normalization.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/muse_single_turn_normalization.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/muse_single_turn_normalization.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -59,3 +73,15 @@ flowchart TD
 | sase | [`7c41709`](https://github.com/sase-org/sase/commit/7c41709a7c2925af3845dd61e47d5660208d02a1) | docs(sase-177.4): up-front monitor routing in skills, memory, and decision text | [sase-177.4](sase-177.4.md) | 2026-09-23 18:38:54 EDT |
 | sase | [`eda6741`](https://github.com/sase-org/sase/commit/eda67411640ea58995921352f54af9e3b454f5a5) | feat(llm-provider): add Muse wait-claim continuation guard | [sase-177.2](sase-177.2.md) | 2026-09-23 19:02:43 EDT |
 | sase--plans | [`sase--plans@ebfe077`](https://github.com/sase-org/sase--plans/commit/ebfe0773b453352dd02bd4b77bafb7bff625ea13) | chore(plans): mark muse\_single\_turn\_normalization plan done after sase-177 landing | [sase-177](README.md) | 2026-09-23 19:28:54 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-177.land][1] | Need the epic scope, children, and linked plan file | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-177.land/README.md
+
+<!-- sase:referenced-by:end -->

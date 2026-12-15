@@ -3,9 +3,21 @@
 [Bead Pages](../README.md) / [sase-157](README.md) / sase-157.10
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-157.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-157.land.md) · **Assignee:** `sase-157.10.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-157.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-157.land.md) · **Assignee:** `sase-157.10.land`
 **Created:** 2026-09-21 12:36:15 EDT · **Closed:** 2026-09-21 13:21:10 EDT
 **Plan:** [202609/macos\_ci\_leg\_green.md](https://github.com/sase-org/sase--plans/blob/main/202609/macos_ci_leg_green.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/macos_ci_leg_green.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/macos_ci_leg_green.md
+
+<!-- sase:links:end -->
 
 ## Description
 

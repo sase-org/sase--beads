@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-ba](README.md) / sase-ba.2
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ba.2` · **Size:** medium
-**Created:** 2026-07-30 14:39:51 UTC · **Closed:** 2026-07-30 16:08:28 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ba.2` · **Size:** medium
+**Created:** 2026-07-30 10:39:51 EDT · **Closed:** 2026-07-30 12:08:28 EDT
 **Plan:** [202607/artifact\_store\_lifecycle.md](https://github.com/sase-org/sase--plans/blob/main/202607/artifact_store_lifecycle.md)
 
 ## Description
@@ -17,8 +17,8 @@ py-report: raise the `sase-core-rs` pin, add the Python bridges for economics an
 
 ## Dependencies
 
-- **Depends on:** [sase-ba.1](sase-ba.1.md) ✓
-- **Blocks:** [sase-ba.3](sase-ba.3.md) ✓
+- **Depends on:** [sase-ba.1](sase-ba.1.md) ✓ · ⧖ 2026-07-30
+- **Blocks:** [sase-ba.3](sase-ba.3.md) ✓ · ⧖ 2026-07-30
 
 ## Agents
 
@@ -28,6 +28,6 @@ py-report: raise the `sase-core-rs` pin, add the Python bridges for economics an
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`18c01a1`](https://github.com/sase-org/sase/commit/18c01a15257c3cb5b3d8540b65a91eab69e5e065) | feat(artifact): add store lifecycle statistics | [sase-ba.2](sase-ba.2.md) | 2026-07-30 16:10:04 |
+| sase | [`18c01a1`](https://github.com/sase-org/sase/commit/18c01a15257c3cb5b3d8540b65a91eab69e5e065) | feat(artifact): add store lifecycle statistics | [sase-ba.2](sase-ba.2.md) | 2026-07-30 12:10:04 EDT |

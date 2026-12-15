@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-ay](README.md) / sase-ay.7
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ay.7` · **Size:** medium
-**Created:** 2026-07-29 22:25:17 UTC · **Closed:** 2026-07-30 00:05:43 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ay.7` · **Size:** medium
+**Created:** 2026-07-29 18:25:17 EDT · **Closed:** 2026-07-29 20:05:43 EDT
 **Plan:** [202607/at\_reference\_completion\_menu.md](https://github.com/sase-org/sase--plans/blob/main/202607/at_reference_completion_menu.md)
 
 ## Description
@@ -17,9 +17,9 @@ render: give the merged menu its aligned row anatomy, group rule line, adaptive 
 
 ## Dependencies
 
-- **Depends on:** [sase-ay.4](sase-ay.4.md) ✓
-- **Depends on:** [sase-ay.6](sase-ay.6.md) ✓
-- **Blocks:** [sase-ay.8](sase-ay.8.md) ✓
+- **Depends on:** [sase-ay.4](sase-ay.4.md) ✓ · ⧖ 2026-07-29
+- **Depends on:** [sase-ay.6](sase-ay.6.md) ✓ · ⧖ 2026-07-29
+- **Blocks:** [sase-ay.8](sase-ay.8.md) ✓ · ⧖ 2026-07-29
 
 ## Agents
 
@@ -29,6 +29,6 @@ render: give the merged menu its aligned row anatomy, group rule line, adaptive 
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`fedea3a`](https://github.com/sase-org/sase/commit/fedea3aa9b28d063add5edc2e83fbe108d0bae19) | feat(tui): render grouped @ reference completions | [sase-ay.7](sase-ay.7.md) | 2026-07-30 00:06:55 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`fedea3a`](https://github.com/sase-org/sase/commit/fedea3aa9b28d063add5edc2e83fbe108d0bae19) | feat(tui): render grouped @ reference completions | [sase-ay.7](sase-ay.7.md) | 2026-07-29 20:06:55 EDT |

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1aa](README.md) / sase-1aa.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.1t](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.1t.md) · **Assignee:** `sase-1aa.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.1t` · **Assignee:** `sase-1aa.1` · **Size:** medium
 **Created:** 2026-09-25 22:26:16 EDT · **Closed:** 2026-09-25 22:49:22 EDT
 **Plan:** [202609/model\_catalog\_maintenance.md](https://github.com/sase-org/sase--plans/blob/main/202609/model_catalog_maintenance.md)
 
@@ -23,8 +23,14 @@ data_driven_tests: derive routing and completion expectations from shipped data,
 
 - **Blocks:** [sase-1aa.2](sase-1aa.2.md) ✓ · ⧖ 2026-09-25
 
-## Agents
+<!-- sase:referenced-by:start -->
 
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.sase-1aa.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1aa.1/README.md) | [sase-1aa.1](sase-1aa.1.md) | 0 |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1aa.5.land][1] | Need the child scope and notes | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1aa.5.land/README.md
+
+<!-- sase:referenced-by:end -->

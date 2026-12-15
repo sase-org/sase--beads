@@ -4,7 +4,7 @@
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.r3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.r3/README.md) · **Assignee:** `sase-d9.7` · **Size:** small
-**Created:** 2026-08-01 12:39:51 UTC · **Closed:** 2026-08-01 15:13:23 UTC
+**Created:** 2026-08-01 08:39:51 EDT · **Closed:** 2026-08-01 11:13:23 EDT
 **Plan:** [202608/clan\_summary\_view\_hints.md](https://github.com/sase-org/sase--plans/blob/main/202608/clan_summary_view_hints.md)
 
 ## Description
@@ -23,11 +23,11 @@ polish: update the ace docs and help popup for clan view hints, audit hint numbe
 
 ## Dependencies
 
-- **Depends on:** [sase-d9.2](sase-d9.2.md) ✓
-- **Depends on:** [sase-d9.3](sase-d9.3.md) ✓
-- **Depends on:** [sase-d9.4](sase-d9.4.md) ✓
-- **Depends on:** [sase-d9.5](sase-d9.5.md) ✓
-- **Depends on:** [sase-d9.6](sase-d9.6.md) ✓
+- **Depends on:** [sase-d9.2](sase-d9.2.md) ✓ · ⧖ 2026-08-01
+- **Depends on:** [sase-d9.3](sase-d9.3.md) ✓ · ⧖ 2026-08-01
+- **Depends on:** [sase-d9.4](sase-d9.4.md) ✓ · ⧖ 2026-08-01
+- **Depends on:** [sase-d9.5](sase-d9.5.md) ✓ · ⧖ 2026-08-01
+- **Depends on:** [sase-d9.6](sase-d9.6.md) ✓ · ⧖ 2026-08-01
 
 ## Agents
 
@@ -37,6 +37,6 @@ polish: update the ace docs and help popup for clan view hints, audit hint numbe
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`624db9a`](https://github.com/sase-org/sase/commit/624db9a9f7baf4545451cd460a026684198a34f1) | docs(ace): document clan view hints and cover the clan \`v\` flow | [sase-d9.7](sase-d9.7.md) | 2026-08-01 15:15:01 |
+| sase | [`624db9a`](https://github.com/sase-org/sase/commit/624db9a9f7baf4545451cd460a026684198a34f1) | docs(ace): document clan view hints and cover the clan \`v\` flow | [sase-d9.7](sase-d9.7.md) | 2026-08-01 11:15:01 EDT |

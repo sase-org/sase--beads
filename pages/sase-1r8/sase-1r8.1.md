@@ -39,8 +39,10 @@ core: in sase-core, add a left token boundary to the prefix credential rules, bu
 | --- | --- | --- | ---: |
 | read-by | [agent:research.3a.final][1] | Check active epic phase scopes for conflict screening of task bead recommendations | 1 |
 | read-by | [agent:sase-1r8.1--1][2] | Need phase scope and design file for monitor follow-up close | 1 |
+| read-by | [agent:sase-1r8.land][3] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.3a.final/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1r8.1.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1r8.land/README.md
 
 <!-- sase:referenced-by:end -->

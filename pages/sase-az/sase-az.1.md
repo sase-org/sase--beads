@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-az](README.md) / sase-az.1
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-az.1` · **Size:** medium
-**Created:** 2026-07-29 23:12:31 UTC · **Closed:** 2026-07-29 23:49:32 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-az.1` · **Size:** medium
+**Created:** 2026-07-29 19:12:31 EDT · **Closed:** 2026-07-29 19:49:32 EDT
 **Plan:** [202607/copy\_as\_palette.md](https://github.com/sase-org/sase--plans/blob/main/202607/copy_as_palette.md)
 
 ## Description
@@ -17,7 +17,7 @@ delivery: add a unified copy-delivery module that pairs Textual's OSC 52 write w
 
 ## Dependencies
 
-- **Blocks:** [sase-az.2](sase-az.2.md) ✓
+- **Blocks:** [sase-az.2](sase-az.2.md) ✓ · ⧖ 2026-07-29
 
 ## Agents
 
@@ -27,6 +27,6 @@ delivery: add a unified copy-delivery module that pairs Textual's OSC 52 write w
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`77ec879`](https://github.com/sase-org/sase/commit/77ec8798e0c6f435e3b32a4f24e161ce268fb81f) | feat(ace): unify clipboard delivery | [sase-az.1](sase-az.1.md) | 2026-07-29 23:50:42 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`77ec879`](https://github.com/sase-org/sase/commit/77ec8798e0c6f435e3b32a4f24e161ce268fb81f) | feat(ace): unify clipboard delivery | [sase-az.1](sase-az.1.md) | 2026-07-29 19:50:42 EDT |

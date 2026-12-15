@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1fs](README.md) / sase-1fs.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.4s.f1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.4s.f1.md) · **Assignee:** `sase-1fs.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.4s.f1` · **Assignee:** `sase-1fs.1` · **Size:** medium
 **Created:** 2026-10-03 12:42:02 EDT · **Closed:** 2026-10-03 15:04:15 EDT
 **Plan:** [202610/bob\_cli\_agents\_publication\_recovery.md](https://github.com/sase-org/sase--plans/blob/main/202610/bob_cli_agents_publication_recovery.md)
 
@@ -44,9 +44,11 @@ manifest_compatibility: narrowly accept the historical family-only file set, pre
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1fs.1][1] | Need the phase scope and design file | 1 |
-| read-by | [agent:sase-1fu.3--1][2] | Check whether this existing bead tracks the KNOWN Symvision findings in runner_kill_provenance.py | 1 |
+| read-by | [agent:sase-1fs.land][2] | Need the child scope and notes | 1 |
+| read-by | [agent:sase-1fu.3--1][3] | Check whether this existing bead tracks the KNOWN Symvision findings in runner_kill_provenance.py | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1fs.1/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1fu.3.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1fs.1/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1fs.land/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1fu.3.md
 
 <!-- sase:referenced-by:end -->

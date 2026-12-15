@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-7p](README.md) / sase-7p.3
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-7p.3`
-**Created:** 2026-07-19 21:23:23 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-7p.3`
+**Created:** 2026-07-19 17:23:23 EDT
 **Plan:** [202607/axe\_restart\_reliability.md](https://github.com/sase-org/sase--plans/blob/main/202607/axe_restart_reliability.md)
 
 ## Description
@@ -13,12 +13,12 @@
 
 ## Notes
 
-COMMIT: 10eeaf723
+[2026-07-19T22:48:12Z · bryanbugyi34@gmail.com] COMMIT: 10eeaf723
 
 ## Dependencies
 
-- **Blocks:** [sase-7p.4](sase-7p.4.md) ✓
-- **Blocks:** [sase-7p.5](sase-7p.5.md) ✓
+- **Blocks:** [sase-7p.4](sase-7p.4.md) ✓ · ⧖ 2026-07-19
+- **Blocks:** [sase-7p.5](sase-7p.5.md) ✓ · ⧖ 2026-07-19
 
 ## Agents
 
@@ -28,6 +28,6 @@ COMMIT: 10eeaf723
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`10eeaf7`](https://github.com/sase-org/sase/commit/10eeaf72302a97eca47272754c1cfdd91c935b20) | fix(axe): verify and journal daemon restarts (sase-7p.3) | [sase-7p.3](sase-7p.3.md) | 2026-07-19 21:48:27 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`10eeaf7`](https://github.com/sase-org/sase/commit/10eeaf72302a97eca47272754c1cfdd91c935b20) | fix(axe): verify and journal daemon restarts (sase-7p.3) | [sase-7p.3](sase-7p.3.md) | 2026-07-19 17:48:27 EDT |

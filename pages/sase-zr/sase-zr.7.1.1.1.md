@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-zr.7.1.1](sase-zr.7.1.1.md) / sase-zr.7.1.1.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.sase-zr.7.1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.apollo.sase-zr.7.1.md) · **Assignee:** `sase-zr.7.1.1.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.sase-zr.7.1` · **Assignee:** `sase-zr.7.1.1.1` · **Size:** medium
 **Created:** 2026-09-17 06:47:31 EDT · **Closed:** 2026-09-17 07:10:40 EDT
 **Plan:** [202609/gate\_decision\_integrity\_1.md](https://github.com/sase-org/sase--plans/blob/main/202609/gate_decision_integrity_1.md)
 

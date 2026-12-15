@@ -16,12 +16,6 @@ core-link-index: replace the Python per-row walks behind the app-wide LinkIndex 
 - **Depends on:** [sase-1kj.5](sase-1kj.5.md) ✓ · ⧖ 2026-10-13
 - **Depends on:** [sase-1kj.6](sase-1kj.6.md) ✓ · ⧖ 2026-10-13
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1kj.8](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1kj.8.md) | [sase-1kj.8](sase-1kj.8.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

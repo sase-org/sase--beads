@@ -7,6 +7,18 @@
 **Created:** 2026-08-10 08:27:16 EDT · **Closed:** 2026-08-10 10:30:45 EDT
 **Plan:** [202608/merge\_visibility\_dispatch\_fix.md](https://github.com/sase-org/sase--plans/blob/main/202608/merge_visibility_dispatch_fix.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:sase-jn][1] | closed phase whose land triage first proposed both surfaces; its notes on closed epic sase-i8 hold the original wording. |
+
+[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-jn/README.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 land: refresh the stale contract manifest, file the surviving follow-up proposals as sized task beads, close the epic with a verification note, run symvision, and mark both plan files done.
@@ -36,9 +48,3 @@ land: refresh the stale contract manifest, file the surviving follow-up proposal
 ## Dependencies
 
 - **Depends on:** [sase-i8.10.3](sase-i8.10.3.md) ✓ · ⧖ 2026-08-10
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-i8.10.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-i8.10.4/README.md) | [sase-i8.10.4](sase-i8.10.4.md) | 0 |

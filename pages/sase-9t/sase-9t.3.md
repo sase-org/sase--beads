@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-9t](README.md) / sase-9t.3
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-9t.3` · **Size:** small
-**Created:** 2026-07-26 12:53:22 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-9t.3` · **Size:** small
+**Created:** 2026-07-26 08:53:22 EDT
 **Plan:** [sase/repos/plans/202607/axe\_required\_descriptions.md](https://github.com/sase-org/sase--plans/blob/main/sase/repos/plans/202607/axe_required_descriptions.md)
 
 ## Description
@@ -13,5 +13,5 @@
 
 ## Dependencies
 
-- **Depends on:** [sase-9t.2](sase-9t.2.md) ✓
-- **Blocks:** [sase-9t.6](sase-9t.6.md) ✓
+- **Depends on:** [sase-9t.2](sase-9t.2.md) ✓ · ⧖ 2026-07-26
+- **Blocks:** [sase-9t.6](sase-9t.6.md) ✓ · ⧖ 2026-07-26

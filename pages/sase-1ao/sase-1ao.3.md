@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1ao](README.md) / sase-1ao.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.sase-1ao.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1ao.land.md) · **Assignee:** `sase-1ao.3.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.sase-1ao.land` · **Assignee:** `sase-1ao.3.land`
 **Created:** 2026-09-26 13:15:19 EDT · **Closed:** 2026-09-26 15:46:15 EDT
 **Plan:** [202609/model\_shortcut\_adjacent\_directives.md](https://github.com/sase-org/sase--plans/blob/main/202609/model_shortcut_adjacent_directives.md)
 
@@ -14,6 +14,8 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202609/model_shortcut_adjacent_directives.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202609/model_shortcut_adjacent_directives.md
 
@@ -39,3 +41,15 @@ Accepting =alias or ==model leaves exactly one standalone model directive in the
 |---|---|---|---|---|
 | sase | [`00f4975`](https://github.com/sase-org/sase/commit/00f4975d9c7236fb6eccf78cb1dc183769007955) | fix(core): pin the published adjacent model-directive cleanup | [sase-1ao.3](sase-1ao.3.md) | 2026-09-26 15:50:22 EDT |
 | sase--plans | [`sase--plans@0f2736d`](https://github.com/sase-org/sase--plans/commit/0f2736de8a9ee40140d7e08428d5933fe5a553cb) | docs(plans): mark the model shortcut epics done | [sase-1ao.3](sase-1ao.3.md) | 2026-09-26 15:52:28 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1ao.3.land][1] | Need the epic scope, children, and linked plan file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ao.3.land/README.md
+
+<!-- sase:referenced-by:end -->

@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-b3.10](sase-b3.10.md) / sase-b3.10.3
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b3.10.3` · **Size:** medium
-**Created:** 2026-07-30 10:57:14 UTC · **Closed:** 2026-07-30 11:35:40 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b3.10.3` · **Size:** medium
+**Created:** 2026-07-30 06:57:14 EDT · **Closed:** 2026-07-30 07:35:40 EDT
 **Plan:** [202607/editor\_artifact\_ref\_parity.md](https://github.com/sase-org/sase--plans/blob/main/202607/editor_artifact_ref_parity.md)
 
 ## Description
@@ -17,9 +17,9 @@ reach: raise the per-root 200-row bound so editors see the corpus ACE sees, cach
 
 ## Dependencies
 
-- **Depends on:** [sase-b3.10.1](sase-b3.10.1.md) ✓
-- **Depends on:** [sase-b3.10.2](sase-b3.10.2.md) ✓
-- **Blocks:** [sase-b3.10.4](sase-b3.10.4.md) ✓
+- **Depends on:** [sase-b3.10.1](sase-b3.10.1.md) ✓ · ⧖ 2026-07-30
+- **Depends on:** [sase-b3.10.2](sase-b3.10.2.md) ✓ · ⧖ 2026-07-30
+- **Blocks:** [sase-b3.10.4](sase-b3.10.4.md) ✓ · ⧖ 2026-07-30
 
 ## Agents
 
@@ -29,6 +29,6 @@ reach: raise the per-root 200-row bound so editors see the corpus ACE sees, cach
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`sase-core@24e773e`](https://github.com/sase-org/sase-core/commit/24e773ec2789199613e53b32d9169dce0423d6c7) | feat(editor): expand cached artifact payload inventory | [sase-b3.10.3](sase-b3.10.3.md) | 2026-07-30 11:38:37 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@24e773e`](https://github.com/sase-org/sase-core/commit/24e773ec2789199613e53b32d9169dce0423d6c7) | feat(editor): expand cached artifact payload inventory | [sase-b3.10.3](sase-b3.10.3.md) | 2026-07-30 07:38:37 EDT |

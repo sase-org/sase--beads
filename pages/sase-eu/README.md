@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / sase-eu
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-en.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-en.land.md) · **Assignee:** `sase-eu` · **Size:** small
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** · untyped
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-en.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-en.land.md) · **Assignee:** `sase-eu` · **Size:** small
 **Created:** 2026-08-03 10:49:08 EDT · **Closed:** 2026-08-05 15:52:06 EDT
 
 ## Description

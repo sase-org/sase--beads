@@ -3,9 +3,25 @@
 [Bead Pages](../README.md) / sase-18g
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0rk](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0rk.md) · **Assignee:** `sase-18g.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0rk](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0rk.md) · **Assignee:** `sase-18g.land`
 **Created:** 2026-09-24 17:41:27 EDT · **Closed:** 2026-09-24 23:14:12 EDT
 **Plan:** [202609/agent\_header\_xprompt\_preview.md](https://github.com/sase-org/sase--plans/blob/main/202609/agent_header_xprompt_preview.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/agent_header_xprompt_preview.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:sase-18y][2] | sase-18g.2 commit 4af219eba made the session-panel AGENT XPROMPT section conditional on non-detached xprompts, removing the anchor this test scrolls to |
+
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/agent_header_xprompt_preview.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-18y/README.md
+
+<!-- sase:links:end -->
 
 ## Description
 

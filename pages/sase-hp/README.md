@@ -7,6 +7,18 @@
 **Created:** 2026-08-08 15:51:55 EDT · **Closed:** 2026-08-08 20:22:44 EDT
 **Plan:** [202608/xprompt\_target\_mode.md](https://github.com/sase-org/sase--plans/blob/main/202608/xprompt_target_mode.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/xprompt_target_mode.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/xprompt_target_mode.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Editing an existing xprompt definition from the ACE TUI is a first-class, obvious, reliable loop: loading a definition from any surface puts the prompt input widget stack into a visibly distinct "targeting" state, <enter> offers a single-keypress "save to the targeted xprompt" option, and saving writes the correct file (chezmoi source included) and then offers exactly the follow-up actions that file needs — commit/push, a scoped chezmoi apply, or the matching `sase memory init` / `sase skill init`.
@@ -55,7 +67,7 @@ sase-hx and sase-hy were both checked for semantic duplicates across all task st
 | [sase-hp.4](sase-hp.4.md) | Post-write follow-up actions with memory and skill init integration | ✓ closed | medium | 2026-08-08 | 1 | 1 |
 | [sase-hp.5](sase-hp.5.md) | Visual language for the targeting state | ✓ closed | medium | 2026-08-08 | 1 | 3 |
 | [sase-hp.6](sase-hp.6.md) | Help modal, footer, and documentation | ✓ closed | small | 2026-08-08 | 1 | 1 |
-| [sase-hp.7](sase-hp.7.md) | End-to-end verification of the edit loop | ✓ closed | small | 2026-08-08 | 1 | 0 |
+| [sase-hp.7](sase-hp.7.md) | End-to-end verification of the edit loop | ✓ closed | small | 2026-08-08 | 0 | 0 |
 
 ## Lineage
 
@@ -98,7 +110,6 @@ flowchart TD
 | [bbugyi200.athena.sase-hp.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-hp.4/README.md) | [sase-hp.4](sase-hp.4.md) | 1 |
 | [bbugyi200.athena.sase-hp.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-hp.5/README.md) | [sase-hp.5](sase-hp.5.md) | 3 |
 | [bbugyi200.athena.sase-hp.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-hp.6/README.md) | [sase-hp.6](sase-hp.6.md) | 1 |
-| [bbugyi200.athena.sase-hp.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-hp.7/README.md) | [sase-hp.7](sase-hp.7.md) | 0 |
 | [bbugyi200.athena.sase-hp.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-hp.land/README.md) | [sase-hp](README.md) | 1 |
 
 ## Commits

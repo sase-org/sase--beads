@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-ab](README.md) / sase-ab.2
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ab.2` · **Size:** small
-**Created:** 2026-07-28 11:36:32 UTC · **Closed:** 2026-07-28 11:53:59 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ab.2` · **Size:** small
+**Created:** 2026-07-28 07:36:32 EDT · **Closed:** 2026-07-28 07:53:59 EDT
 **Plan:** [202607/land\_beads\_sidecar\_epic.md](https://github.com/sase-org/sase--plans/blob/main/202607/land_beads_sidecar_epic.md)
 
 ## Description
@@ -17,8 +17,8 @@ flatroot: require a nested plans directory to hold month directories before it d
 
 ## Dependencies
 
-- **Blocks:** [sase-ab.3](sase-ab.3.md) ✓
-- **Blocks:** [sase-ab.5](sase-ab.5.md) ✓
+- **Blocks:** [sase-ab.3](sase-ab.3.md) ✓ · ⧖ 2026-07-28
+- **Blocks:** [sase-ab.5](sase-ab.5.md) ✓ · ⧖ 2026-07-28
 
 ## Agents
 
@@ -28,6 +28,6 @@ flatroot: require a nested plans directory to hold month directories before it d
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`8137b10`](https://github.com/sase-org/sase/commit/8137b10480ef0e1c03613c3cad862f707e56d95d) | fix: preserve flat plans sidecar with plans README (sase-ab.2) | [sase-ab.2](sase-ab.2.md) | 2026-07-28 11:56:04 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`8137b10`](https://github.com/sase-org/sase/commit/8137b10480ef0e1c03613c3cad862f707e56d95d) | fix: preserve flat plans sidecar with plans README (sase-ab.2) | [sase-ab.2](sase-ab.2.md) | 2026-07-28 07:56:04 EDT |

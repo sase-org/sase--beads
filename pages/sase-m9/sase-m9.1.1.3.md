@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-m9.1.1](sase-m9.1.1.md) / sase-m9.1.1.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-m9.1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-m9.1.md) · **Assignee:** `sase-m9.1.1.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-m9.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-m9.1.md) · **Assignee:** `sase-m9.1.1.3` · **Size:** medium
 **Created:** 2026-08-14 19:24:33 EDT · **Closed:** 2026-08-14 20:25:16 EDT
 **Plan:** [202608/shell\_taxonomy.md](https://github.com/sase-org/sase--plans/blob/main/202608/shell_taxonomy.md)
 

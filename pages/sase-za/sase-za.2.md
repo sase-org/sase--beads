@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-za](README.md) / sase-za.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0ih](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0ih.md) · **Assignee:** `sase-za.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0ih](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0ih.md) · **Assignee:** `sase-za.2` · **Size:** medium
 **Created:** 2026-09-10 11:44:17 EDT · **Closed:** 2026-09-10 13:49:34 EDT
 **Plan:** [202609/host\_resource\_diet.md](https://github.com/sase-org/sase--plans/blob/main/202609/host_resource_diet.md)
 
@@ -31,3 +31,15 @@ slot-poll-diet: switch the runner-slot wait loop to the capacity-only scan, shar
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`755ef4a`](https://github.com/sase-org/sase/commit/755ef4a7b60a3bae79072a94b3c8cf4f010f7574) | perf(axe): cheapen parked runner-slot waiters | [sase-za.2](sase-za.2.md) | 2026-09-10 13:50:52 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:a4][1] | Check whether parked-runner fallback rebuild of the bead read model observed on athena is already tracked/fixed | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.a4.md
+
+<!-- sase:referenced-by:end -->

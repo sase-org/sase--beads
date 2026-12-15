@@ -3,9 +3,23 @@
 [Bead Pages](../README.md) / sase-198
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.1n](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.apollo.1n.md) · **Assignee:** `sase-198.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.1n` · **Assignee:** `sase-198.land`
 **Created:** 2026-09-25 09:48:59 EDT · **Closed:** 2026-09-25 13:44:38 EDT
 **Plan:** [202609/queue\_zero\_weight.md](https://github.com/sase-org/sase--plans/blob/main/202609/queue_zero_weight.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/queue_zero_weight.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/queue_zero_weight.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -21,8 +35,8 @@ A user can author `%queue(weight=0)` or `%q(w=0)` to launch a sase agent that ad
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [sase-198.1](sase-198.1.md) | Rust queue contract accepts authored zero weight | ✓ closed | medium | 2026-09-25 | 1 | 1 |
-| [sase-198.2](sase-198.2.md) | Python runtime honors explicit zero weight | ✓ closed | medium | 2026-09-25 | 1 | 1 |
+| [sase-198.1](sase-198.1.md) | Rust queue contract accepts authored zero weight | ✓ closed | medium | 2026-09-25 | 0 | 1 |
+| [sase-198.2](sase-198.2.md) | Python runtime honors explicit zero weight | ✓ closed | medium | 2026-09-25 | 0 | 1 |
 | [sase-198.3](sase-198.3.md) | Core pin bump, end-to-end directive tests, and docs | ✓ closed | small | 2026-09-25 | 1 | 1 |
 
 ## Lineage
@@ -44,8 +58,6 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.sase-198.1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.apollo.sase-198.1.md) | [sase-198.1](sase-198.1.md) | 0 |
-| [bbugyi200.apollo.sase-198.2](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.apollo.sase-198.2.md) | [sase-198.2](sase-198.2.md) | 0 |
 | [bbugyi200.apollo.sase-198.3](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.apollo.sase-198.3.md) | [sase-198.3](sase-198.3.md) | 1 |
 | [bbugyi200.apollo.sase-198.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-198.land/README.md) | [sase-198](README.md) | 1 |
 
@@ -57,3 +69,15 @@ flowchart TD
 | sase | [`4e18680`](https://github.com/sase-org/sase/commit/4e18680d3d98c3d82cef1b026edd9bf9b3590bf9) | feat: Python runtime honors explicit zero weight (sase-198.2) | [sase-198.2](sase-198.2.md) | 2026-09-25 12:20:11 EDT |
 | sase | [`0607f7a`](https://github.com/sase-org/sase/commit/0607f7a083d80a96d3b1e9e0b5d6174417a6ce4e) | feat(queue): allow zero-load agents with %queue(weight=0) (sase-198.3) | [sase-198.3](sase-198.3.md) | 2026-09-25 13:12:21 EDT |
 | sase--plans | [`sase--plans@35018ba`](https://github.com/sase-org/sase--plans/commit/35018ba8f841927e3d18541af40555856f40a17f) | docs(plan): mark zero-weight queue epic done | [sase-198](README.md) | 2026-09-25 14:08:33 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-198.land][1] | Need the parent link | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-198.land/README.md
+
+<!-- sase:referenced-by:end -->

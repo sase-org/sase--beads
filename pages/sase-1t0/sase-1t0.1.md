@@ -41,7 +41,9 @@ retention: let the trash store accept a missing payload on opt-in, pass the flag
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1t0.1--2][1] | Need the assigned phase scope and current status before verification and close | 3 |
+| read-by | [agent:sase-1t0.land--1][2] | Confirm child-note outcomes and tracked follow-up at landing | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1t0.1.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1t0.land.md
 
 <!-- sase:referenced-by:end -->

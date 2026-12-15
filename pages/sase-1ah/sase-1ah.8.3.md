@@ -29,12 +29,6 @@ live-acceptance: run focused and required check gates, demonstrate live athena p
 
 - **Depends on:** [sase-1ah.8.2](sase-1ah.8.2.md) ✓ · ⧖ 2026-09-26
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1ah.8.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ah.8.3.md) | [sase-1ah.8.3](sase-1ah.8.3.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -42,7 +36,9 @@ live-acceptance: run focused and required check gates, demonstrate live athena p
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:0sz][1] | Identify actual blockers and last progress on E4 receipt landing | 1 |
+| read-by | [agent:sase-1ah.8.4.land][2] | Need child notes for parent landing recheck | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.0sz/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ah.8.4.land/README.md
 
 <!-- sase:referenced-by:end -->

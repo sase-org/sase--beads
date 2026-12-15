@@ -3,8 +3,8 @@
 [Bead Pages](../README.md) / [sase-s2](README.md) / sase-s2.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0an](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0an.md) · **Assignee:** `sase-s2.2` · **Size:** medium
-**Created:** 2026-08-22 12:48:39 UTC · **Closed:** 2026-08-22 13:48:26 UTC
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0an](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0an.md) · **Assignee:** `sase-s2.2` · **Size:** medium
+**Created:** 2026-08-22 08:48:39 EDT · **Closed:** 2026-08-22 09:48:26 EDT
 **Plan:** [202608/plan\_approval\_launch\_reliability.md](https://github.com/sase-org/sase--plans/blob/main/202608/plan_approval_launch_reliability.md)
 
 ## Description
@@ -27,4 +27,4 @@ swap-safe-epic-launch: keep direct bead work fail-fast while making the detached
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`f8a0dd8`](https://github.com/sase-org/sase/commit/f8a0dd8585d364db9c0f92fcb676f4f6c951c367) | feat: Hold approved epic launches through developer source swaps (sase-s2.2) | [sase-s2.2](sase-s2.2.md) | 2026-08-22 13:51:00 UTC |
+| sase | [`f8a0dd8`](https://github.com/sase-org/sase/commit/f8a0dd8585d364db9c0f92fcb676f4f6c951c367) | feat: Hold approved epic launches through developer source swaps (sase-s2.2) | [sase-s2.2](sase-s2.2.md) | 2026-08-22 09:51:00 EDT |

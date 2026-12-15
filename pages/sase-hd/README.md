@@ -2,9 +2,21 @@
 
 [Bead Pages](../README.md) / sase-hd
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** · untyped
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-h7.13.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-h7.13.land/README.md) · **Assignee:** `sase-hd` · **Size:** small
 **Created:** 2026-08-08 00:26:54 EDT · **Closed:** 2026-08-08 00:41:25 EDT
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:sase-xg][1] | Same Telegram gate test module; earlier keyboard expectations were fixed, while new report concerns later API removal |
+
+[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-xg/README.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -38,10 +50,4 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-hd](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-hd/README.md) | [sase-hd](README.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| sase-telegram | [`sase-telegram@197d9f4`](https://github.com/sase-org/sase-telegram/commit/197d9f48958da0d5705c41ac372d0428148b1fff) | test: update test\_custom\_gates.py for current gate keyboards and kinds | [sase-hd](README.md) | 2026-08-08 00:44:01 EDT |
+| [bbugyi200.athena.sase-hd](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-hd/README.md) | [sase-hd](README.md) | 0 |

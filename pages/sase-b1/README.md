@@ -2,10 +2,22 @@
 
 [Bead Pages](../README.md) / sase-b1
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b1.land`
-**Created:** 2026-07-30 01:09:41 UTC · **Closed:** 2026-07-30 03:18:28 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b1.land`
+**Created:** 2026-07-29 21:09:41 EDT · **Closed:** 2026-07-29 23:18:28 EDT
 **Plan:** [202607/xprompt\_swarm\_stats.md](https://github.com/sase-org/sase--plans/blob/main/202607/xprompt_swarm_stats.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202607/xprompt_swarm_stats.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202607/xprompt_swarm_stats.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -17,14 +29,14 @@ Every agent launched by an xprompt swarm records that swarm at its launch bounda
 
 ## Phases
 
-| Bead | Title | Status | Size | Agents | Commits |
-|---|---|---|---|---:|---:|
-| [sase-b1.1](sase-b1.1.md) | Carry the swarm chain on expansion records | ✓ closed | small | 1 | 1 |
-| [sase-b1.2](sase-b1.2.md) | Thread provenance to the spawn point | ✓ closed | medium | 1 | 1 |
-| [sase-b1.3](sase-b1.3.md) | Teach the Rust scanner the swarm kind | ✓ closed | small | 1 | 1 |
-| [sase-b1.4](sase-b1.4.md) | Write the swarm into launch-boundary metadata | ✓ closed | medium | 1 | 1 |
-| [sase-b1.5](sase-b1.5.md) | Render the swarm kind everywhere kinds are rendered | ✓ closed | small | 1 | 1 |
-| [sase-b1.6](sase-b1.6.md) | Floor bump, docs, snapshots, full check | ✓ closed | small | 1 | 2 |
+| Bead | Title | Status | Size | Created | Agents | Commits |
+|---|---|---|---|---|---:|---:|
+| [sase-b1.1](sase-b1.1.md) | Carry the swarm chain on expansion records | ✓ closed | small | 2026-07-29 | 1 | 1 |
+| [sase-b1.2](sase-b1.2.md) | Thread provenance to the spawn point | ✓ closed | medium | 2026-07-29 | 1 | 1 |
+| [sase-b1.3](sase-b1.3.md) | Teach the Rust scanner the swarm kind | ✓ closed | small | 2026-07-29 | 1 | 1 |
+| [sase-b1.4](sase-b1.4.md) | Write the swarm into launch-boundary metadata | ✓ closed | medium | 2026-07-29 | 1 | 1 |
+| [sase-b1.5](sase-b1.5.md) | Render the swarm kind everywhere kinds are rendered | ✓ closed | small | 2026-07-29 | 1 | 1 |
+| [sase-b1.6](sase-b1.6.md) | Floor bump, docs, snapshots, full check | ✓ closed | small | 2026-07-29 | 1 | 2 |
 
 ## Lineage
 
@@ -64,14 +76,14 @@ flowchart TD
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`sase-core@009036d`](https://github.com/sase-org/sase-core/commit/009036d3298873f093ab96e2a05716a5540f31d1) | feat(agent-scan): preserve swarm xprompt kind | [sase-b1.3](sase-b1.3.md) | 2026-07-30 01:18:06 |
-| [`3054ea5`](https://github.com/sase-org/sase/commit/3054ea56f2fbaa4709c02bfad2124c7636552c46) | feat: track xprompt swarm provenance on expansion records | [sase-b1.1](sase-b1.1.md) | 2026-07-30 01:25:22 |
-| [`0683114`](https://github.com/sase-org/sase/commit/068311411b65de0931d755cdfc88e66114a918b3) | feat(agent): carry swarm provenance through launches | [sase-b1.2](sase-b1.2.md) | 2026-07-30 01:57:40 |
-| [`01f9912`](https://github.com/sase-org/sase/commit/01f9912ce6ef3042d2761de1d40aba7d602c29b4) | feat(xprompts): capture swarm launch provenance | [sase-b1.4](sase-b1.4.md) | 2026-07-30 02:14:48 |
-| [`e62f9a6`](https://github.com/sase-org/sase/commit/e62f9a6ee5bbe1072e517ca3adae4265e8479033) | feat(tui): render the swarm xprompt kind | [sase-b1.5](sase-b1.5.md) | 2026-07-30 02:38:07 |
-| [`6e35387`](https://github.com/sase-org/sase/commit/6e35387e2ba5564c134ccc7ce1b84c5cd5957850) | feat(xprompts): require sase-core-rs with the swarm xprompt kind | [sase-b1.6](sase-b1.6.md) | 2026-07-30 02:53:56 |
-| [`sase--plans@605f113`](https://github.com/sase-org/sase--plans/commit/605f11382296a5879b404efcb313b5339a4574f5) | fix: add missing PROMPT links to three plans | [sase-b1.6](sase-b1.6.md) | 2026-07-30 02:55:28 |
-| [`9e5657b`](https://github.com/sase-org/sase/commit/9e5657bf465f0bf4fd8871c337fd492f879d5112) | refactor(ace): share one kind-label map across the XPrompts views | [sase-b1](README.md) | 2026-07-30 03:21:52 |
-| [`sase--plans@2845e96`](https://github.com/sase-org/sase--plans/commit/2845e96f90da3c86d60394cfa9deda935e47f26f) | docs(plans): mark the xprompt swarm stats plan done | [sase-b1](README.md) | 2026-07-30 03:23:05 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@009036d`](https://github.com/sase-org/sase-core/commit/009036d3298873f093ab96e2a05716a5540f31d1) | feat(agent-scan): preserve swarm xprompt kind | [sase-b1.3](sase-b1.3.md) | 2026-07-29 21:18:06 EDT |
+| sase | [`3054ea5`](https://github.com/sase-org/sase/commit/3054ea56f2fbaa4709c02bfad2124c7636552c46) | feat: track xprompt swarm provenance on expansion records | [sase-b1.1](sase-b1.1.md) | 2026-07-29 21:25:22 EDT |
+| sase | [`0683114`](https://github.com/sase-org/sase/commit/068311411b65de0931d755cdfc88e66114a918b3) | feat(agent): carry swarm provenance through launches | [sase-b1.2](sase-b1.2.md) | 2026-07-29 21:57:40 EDT |
+| sase | [`01f9912`](https://github.com/sase-org/sase/commit/01f9912ce6ef3042d2761de1d40aba7d602c29b4) | feat(xprompts): capture swarm launch provenance | [sase-b1.4](sase-b1.4.md) | 2026-07-29 22:14:48 EDT |
+| sase | [`e62f9a6`](https://github.com/sase-org/sase/commit/e62f9a6ee5bbe1072e517ca3adae4265e8479033) | feat(tui): render the swarm xprompt kind | [sase-b1.5](sase-b1.5.md) | 2026-07-29 22:38:07 EDT |
+| sase | [`6e35387`](https://github.com/sase-org/sase/commit/6e35387e2ba5564c134ccc7ce1b84c5cd5957850) | feat(xprompts): require sase-core-rs with the swarm xprompt kind | [sase-b1.6](sase-b1.6.md) | 2026-07-29 22:53:56 EDT |
+| sase--plans | [`sase--plans@605f113`](https://github.com/sase-org/sase--plans/commit/605f11382296a5879b404efcb313b5339a4574f5) | fix: add missing PROMPT links to three plans | [sase-b1.6](sase-b1.6.md) | 2026-07-29 22:55:28 EDT |
+| sase | [`9e5657b`](https://github.com/sase-org/sase/commit/9e5657bf465f0bf4fd8871c337fd492f879d5112) | refactor(ace): share one kind-label map across the XPrompts views | [sase-b1](README.md) | 2026-07-29 23:21:52 EDT |
+| sase--plans | [`sase--plans@2845e96`](https://github.com/sase-org/sase--plans/commit/2845e96f90da3c86d60394cfa9deda935e47f26f) | docs(plans): mark the xprompt swarm stats plan done | [sase-b1](README.md) | 2026-07-29 23:23:05 EDT |

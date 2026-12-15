@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-142.5](sase-142.5.md) / sase-142.5.3
 
 **Status:** ◐ in_progress · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-142.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-142.land.md) · **Assignee:** `sase-142.5.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-142.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-142.land.md) · **Assignee:** `sase-142.5.3` · **Size:** medium
 **Created:** 2026-09-20 17:09:30 EDT
 **Plan:** [202609/reachable\_row\_insert.md](https://github.com/sase-org/sase--plans/blob/main/202609/reachable_row_insert.md)
 
@@ -35,3 +35,15 @@ quiet-applies: scope each panel's paint key to its own rows so a fold-count chan
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`8464f4b`](https://github.com/sase-org/sase/commit/8464f4bcb011a7976094fa25dd72c42fa0c323d3) | fix(tui): scope panel paint keys per panel and settle removal collapses in-frame | [sase-142.5.3](sase-142.5.3.md) | 2026-09-20 19:26:43 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.29.cld][1] | Audit whether beads whose agents were killed mid-wait were left open (headless early-exit research) | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.29.cld/README.md
+
+<!-- sase:referenced-by:end -->

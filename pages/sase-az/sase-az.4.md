@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-az](README.md) / sase-az.4
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-az.4` · **Size:** medium
-**Created:** 2026-07-29 23:12:41 UTC · **Closed:** 2026-07-30 01:46:53 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-az.4` · **Size:** medium
+**Created:** 2026-07-29 19:12:41 EDT · **Closed:** 2026-07-29 21:46:53 EDT
 **Plan:** [202607/copy\_as\_palette.md](https://github.com/sase-org/sase--plans/blob/main/202607/copy_as_palette.md)
 
 ## Description
@@ -19,7 +19,7 @@ files: give the artifact-files modal the same palette on the copy prefix with th
 
 ## Dependencies
 
-- **Depends on:** [sase-az.3](sase-az.3.md) ✓
+- **Depends on:** [sase-az.3](sase-az.3.md) ✓ · ⧖ 2026-07-29
 
 ## Agents
 
@@ -29,6 +29,6 @@ files: give the artifact-files modal the same palette on the copy prefix with th
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`132bd79`](https://github.com/sase-org/sase/commit/132bd79c77d514bc109d3fecf0a6d2a4a0c0bc02) | feat(ace): add artifact file copy representations | [sase-az.4](sase-az.4.md) | 2026-07-30 01:51:16 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`132bd79`](https://github.com/sase-org/sase/commit/132bd79c77d514bc109d3fecf0a6d2a4a0c0bc02) | feat(ace): add artifact file copy representations | [sase-az.4](sase-az.4.md) | 2026-07-29 21:51:16 EDT |

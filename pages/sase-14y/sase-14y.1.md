@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-14y](README.md) / sase-14y.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.0s.f0.f0.w2](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.apollo.0s.f0.f0.w2.md) · **Assignee:** `sase-14y.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.0s.f0.f0.w2` · **Assignee:** `sase-14y.1` · **Size:** medium
 **Created:** 2026-09-20 22:21:52 EDT · **Closed:** 2026-09-21 00:49:37 EDT
 **Plan:** [202609/launch\_context\_row.md](https://github.com/sase-org/sase--plans/blob/main/202609/launch_context_row.md)
 
@@ -34,3 +34,15 @@ launch-context-source: move launch-default and current-project polling and resol
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`42acc29`](https://github.com/sase-org/sase/commit/42acc29794b3a3dadc7e8a000c767a7f1d1074d0) | refactor(tui): share launch-context polling through LaunchContextSource | [sase-14y.1](sase-14y.1.md) | 2026-09-21 00:52:21 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-14y.land][1] | Need the child scope and notes | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-14y.land/README.md
+
+<!-- sase:referenced-by:end -->

@@ -36,7 +36,9 @@ publish-scrollbar-sync: rename _sync_scrollbar_position to the public sync_scrol
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-19x.11.5.1][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-19x.11.5.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-19x.11.5.1/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-19x.11.5.land/README.md
 
 <!-- sase:referenced-by:end -->

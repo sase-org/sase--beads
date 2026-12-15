@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-sp](README.md) / sase-sp.6
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase · **↺ Reopened:** ↺1
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0ca](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0ca.md) · **Assignee:** `sase-sp.6` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0ca](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0ca.md) · **Assignee:** `sase-sp.6` · **Size:** medium
 **Created:** 2026-08-24 09:19:11 EDT · **Closed:** 2026-08-24 15:24:25 EDT
 **Plan:** [202608/finalizer\_commit\_authoring.md](https://github.com/sase-org/sase--plans/blob/main/202608/finalizer_commit_authoring.md)
 
@@ -21,7 +21,7 @@ acceptance: replay every historical refusal as a regression fixture, prove the p
 
 ## Notes
 
-There was a problem with the other agent's commit.
+[2026-08-24T18:05:54Z · bbugyi200.athena.0ca] There was a problem with the other agent's commit.
 
 [2026-08-24T19:05:47Z · sase-sp.6] PROPOSED FOLLOW-UP: symvision unused-symbol lint failure on master, not caused by this phase — AuthenticatedFinalizerPlan (src/sase/finalizers/plan.py), configured_instance_from_json and configured_instance_to_json (src/sase/finalizers/config.py) are flagged unused by `just lint`/`just check`/`just check-full` as of commit 43f4538f8 (feat(finalizers): seal config snapshot into authority artifact and report live drift as diagnostics). Reproduced on a clean checkout of that commit with none of this phase's changes applied. Blocks the whole-repo symvision gate for any agent until fixed or given an --epic-symbol entry; owning epic should privatize these symbols or wire up their real caller.
 

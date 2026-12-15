@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-x7.2](sase-x7.2.md) / sase-x7.2.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-x7.2](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-x7.2.md) · **Assignee:** `sase-x7.2.1.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-x7.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-x7.2.md) · **Assignee:** `sase-x7.2.1.land`
 **Created:** 2026-09-05 19:32:03 EDT · **Closed:** 2026-09-06 08:50:00 EDT
 **Plan:** [202609/migration\_kit.md](https://github.com/sase-org/sase--plans/blob/main/202609/migration_kit.md)
 
@@ -47,4 +47,4 @@ FOLLOW-UP TRIAGE (step 3), all six PROPOSED FOLLOW-UP entries across the four ph
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-x7.2.1.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-x7.2.1.land.md) | [sase-x7.2.1](sase-x7.2.1.md) | 0 |
+| [bbugyi200.athena.sase-x7.2.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-x7.2.1.land.md) | [sase-x7.2.1](sase-x7.2.1.md) | 0 |

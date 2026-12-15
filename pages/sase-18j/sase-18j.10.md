@@ -13,11 +13,15 @@
 
 | Relation | Artifact | Why |
 | --- | --- | --- |
-| related | [bead:sase-1a9][1] | sase-18j.10 note #1/#2: phase 10.1 grew executor.py from 1113 to 1168 lines |
+| implemented-by | [plan:202609/e3_live_triage_repair.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:sase-1a9][2] | sase-18j.10 note #1/#2: phase 10.1 grew executor.py from 1113 to 1168 lines |
+| related | [bead:sase-1ha][3] | Closed plan that was meant to fix owner matching and prove it on athena; this bead shows it is not attaching owners |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
-[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1a9/README.md
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/e3_live_triage_repair.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1a9/README.md
+[3]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1ha/README.md
 
 <!-- sase:links:end -->
 
@@ -69,7 +73,9 @@ Follow-ups:
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-17x.13.10.land][1] | Avoid duplicating DISCOVERED ISSUE notes | 3 |
+| read-by | [agent:sase-18j.10.land][2] | Need the epic scope, children, and linked plan file | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-17x.13.10.land/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-18j.10.land/README.md
 
 <!-- sase:referenced-by:end -->

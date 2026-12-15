@@ -18,9 +18,3 @@ watch: after prerequisite and preflight checks, start a no-follow-up monitor who
 ## Dependencies
 
 - **Depends on:** [sase-1q2.7](sase-1q2.7.md) ✓ · ⧖ 2026-10-30
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1q2.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1q2.8/README.md) | [sase-1q2.8](sase-1q2.8.md) | 0 |

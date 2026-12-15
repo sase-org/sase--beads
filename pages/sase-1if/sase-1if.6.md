@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1if](README.md) / sase-1if.6
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.0n.linker.w0](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.research.0n.linker.w0.md) · **Assignee:** `sase-1if.6` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.0n.linker.w0` · **Assignee:** `sase-1if.6` · **Size:** small
 **Created:** 2026-10-08 15:26:25 EDT · **Closed:** 2026-10-09 05:25:09 EDT
 **Plan:** [202610/plugin\_commands.md](https://github.com/sase-org/sase--plans/blob/main/202610/plugin_commands.md)
 
@@ -42,8 +42,12 @@ command-preview: read an uninstalled plugin's declared sase_commands from its up
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1if.1][1] | Check phase is open before keying epic-symbol rows to it | 1 |
 | read-by | [agent:sase-1if.6][2] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-1if.land][3] | Need the child scope and notes | 1 |
+| read-by | [agent:sase-1ir.land][4] | Need the plugin preview causal scope and notes before routing the five post-close Symvision failures | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1if.1/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1if.6/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1if.1/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1if.6/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1if.land/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ir.land/README.md
 
 <!-- sase:referenced-by:end -->

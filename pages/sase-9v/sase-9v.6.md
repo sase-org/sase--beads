@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-9v](README.md) / sase-9v.6
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-9v.6` · **Size:** small
-**Created:** 2026-07-26 15:32:22 UTC · **Closed:** 2026-07-26 16:23:22 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-9v.6` · **Size:** small
+**Created:** 2026-07-26 11:32:22 EDT · **Closed:** 2026-07-26 12:23:22 EDT
 **Plan:** [sase/repos/plans/202607/bead\_review\_hardening.md](https://github.com/sase-org/sase--plans/blob/main/sase/repos/plans/202607/bead_review_hardening.md)
 
 ## Description
@@ -13,7 +13,7 @@ refresh_chop_budget: bound the per-project lock wait of the chop's blocking refr
 
 ## Notes
 
-refresh_chop_budget landed.
+[2026-07-26T16:22:59Z · bryanbugyi34@gmail.com] refresh_chop_budget landed.
 
 Implementation:
 - refresh_bead_store(beads_dir, *, lock_timeout=None) threads the bound into its
@@ -51,6 +51,6 @@ load-induced flakes (different set each run, none in bead code) that pass indivi
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`54f4203`](https://github.com/sase-org/sase/commit/54f42034b81f28bc6b08294c43505cec8c2b2890) | fix(axe): fit bead\_store\_refresh chop inside its time budget (sase-9v.6) | [sase-9v.6](sase-9v.6.md) | 2026-07-26 16:26:16 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`54f4203`](https://github.com/sase-org/sase/commit/54f42034b81f28bc6b08294c43505cec8c2b2890) | fix(axe): fit bead\_store\_refresh chop inside its time budget (sase-9v.6) | [sase-9v.6](sase-9v.6.md) | 2026-07-26 12:26:16 EDT |

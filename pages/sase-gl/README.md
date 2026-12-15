@@ -2,7 +2,7 @@
 
 [Bead Pages](../README.md) / sase-gl
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **+1 reports:** +1
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** · untyped · **+1 reports:** +1
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-gj.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-gj.land/README.md) · **Assignee:** `sase-gl` · **Size:** small
 **Created:** 2026-08-06 18:49:23 EDT · **Closed:** 2026-08-07 10:33:24 EDT
 
@@ -29,6 +29,8 @@ Scope: confirm the mechanism under load, then either give cached_baselines a det
 [2026-08-07T14:20:54Z · un] Reopened by +1 threshold: reached 1 +1s while snoozed until 2026-08-10T09:23:59-04:00.
 
 [2026-08-07T14:33:24Z · sase-gl] Confirmed suspected root cause: cached_baselines sorted purely on _mtime (st_mtime, float, ~238ns precision) with no tie-break, so ties fell back to filesystem-arbitrary directory.iterdir() order. Fixed by sorting on (st_mtime_ns, sha) via a new _mtime_ns helper -- nanosecond precision plus a deterministic sha tie-break. Verified: tests/test_install_coverage_contexts_tool.py 15/15 pass; the target test test_installing_prunes_the_cache_to_the_keep_limit passed 20/20 consecutive standalone runs with fresh random seeds; the broader selection-contexts suite (135 tests across test_suite_gate_integration, test_select_tests_tool, test_test_selection_contexts_{baseline,diff,reporting,depth_boost,selection}, test_install_coverage_contexts_tool, test_run_pytest_command, test_github_actions_ci) all pass; ruff and mypy clean on the changed file. just check's SASE-validation step separately failed on pre-existing, unrelated init-skills/chezmoi drift (confirmed via clean git status showing only the one test file changed) -- corroborated as a duplicate on existing task sase-gw rather than expanding this bead's scope.
+
+[2026-08-07T17:24:11Z · sase-gn.10.land] CORROBORATION (from epic sase-gn.10 landing, not a new report): phase bead sase-gn.10.3 recorded a PROPOSED FOLLOW-UP at 2026-08-07T04:35Z after test_installing_prunes_the_cache_to_the_keep_limit flaked once under a full parallel 'just check' run and passed standalone and on rerun. That is the same test and the same load-sensitive, non-order-dependent signature this bead diagnoses, observed ~6h before the (st_mtime_ns, sha) tie-break landed in aec67f31c. Recorded as a note rather than a +1 because a +1 on a closed task would reopen an already-fixed defect; no new work is implied.
 
 ## +1 Evidence
 

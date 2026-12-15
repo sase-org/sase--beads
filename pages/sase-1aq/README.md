@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-1aq
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.athena.0sw` · **Assignee:** `sase-1aq.land`
-**Created:** 2026-09-26 11:53:24 EDT
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0sw](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0sw.md) · **Assignee:** `sase-1aq.land`
+**Created:** 2026-09-26 11:53:24 EDT · **Closed:** 2026-09-27 06:52:00 EDT
 **Plan:** [202609/finish\_blocking\_epics\_and\_memory.md](https://github.com/sase-org/sase--plans/blob/main/202609/finish_blocking_epics_and_memory.md)
 
 <!-- sase:links:start -->
@@ -25,6 +25,17 @@ _Plus 1 automatic references — see [Referenced By](#referenced-by)._
 
 Land the existing hold, remote-dispatch, and Agents-parity epics with verified acceptance, publish the two deferred memory updates, and close their descendants and the sase-1ae backlog.
 
+## Notes
+
+[2026-09-27T10:52:00Z · sase-1aq.10.7.5.7.4.land] Rechecked after child sase-1aq.10 closed. Every phase .1-.9 is closed and the child epic is closed. The goal holds: hold epics sase-11l and sase-11l.11 are closed, the remote-dispatch chain through sase-xe is closed, parity epics sase-133 and sase-133.5 are closed, dispatch.md and the %dispatch row are published, sase-ya and sase-1ae are closed, and the memory census is zero. Live exact stop/retry and the claims-cache reconverge are on file:explicit:1b071b131efc527dce16b7a1 and file:explicit:57ab136da98adf4847356be3. No --epic-symbol entries for this epic. Direct symvision (the just recipe died rebuilding sase-core 0.35.0 with no space left on device) reports only the 13 pre-existing unused publics owned by sase-1ay, plus the still-open sase-18i exemptions already in the recipe.
+
+Follow-ups:
+- .2 note #1 flag-rule race: declined. It named closed flags sase-1ad and sase-1am and was already attributed to sase-19x/sase-1ah.
+- .3 note #1 PyPI-versus-pin install cutover: declined. It is an undecided install-mode choice, not a defect. This chain's supported update stays the dev/pin path.
+- .4 note #1 frozen owner snapshot: new task sase-1b3, linked to sase-1aq.4. No existing task matched.
+- .4 note #2 status=FAILED while status_bucket=running: new task sase-1b4, linked to sase-1aq.4. No existing task matched.
+- Later-phase follow-ups were already routed by the child landings (sase-1an, sase-1av, sase-1aw, sase-1ax, sase-1ay, sase-1az, sase-1b0, sase-ua, sase-zz, sase-1ab).
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -43,34 +54,34 @@ Land the existing hold, remote-dispatch, and Agents-parity epics with verified a
 
 ```mermaid
 flowchart TD
-    n0["sase-1aq: Finish the hold and remote-dispatch blockers of the memory backlog [in_progress]"]
+    n0["sase-1aq: Finish the hold and remote-dispatch blockers of the memory backlog [closed]"]
     n1["sase-1aq.1: Reconcile live ownership and the closeout ledger [closed]"]
-    n2["sase-1aq.10: Finish the live dispatch, parity, and memory gates of sase-1aq [in_progress]"]
+    n2["sase-1aq.10: Finish the live dispatch, parity, and memory gates of sase-1aq [closed]"]
     n3["sase-1aq.10.1: Reconcile the uncertain dispatch and close the accepted snapshot proof [closed]"]
     n4["sase-1aq.10.2: Complete the unified live dispatch and exact-operation matrix [closed]"]
     n5["sase-1aq.10.3: Land the original remote-dispatch epic chain [closed]"]
     n6["sase-1aq.10.4: Prove and land deployed owner-to-viewer Agents parity [closed]"]
     n7["sase-1aq.10.5: Publish the landed hold and dispatch guidance [closed]"]
     n8["sase-1aq.10.6: Audit the backlog and close sase-1ae and sase-1aq [closed]"]
-    n9["sase-1aq.10.7: Finish the remaining sase-1aq live acceptance [in_progress]"]
+    n9["sase-1aq.10.7: Finish the remaining sase-1aq live acceptance [closed]"]
     n10["sase-1aq.10.7.1: Repair exact remote operations on fleet-dispatched agents [closed]"]
     n11["sase-1aq.10.7.2: Finish the viewer acceptance matrix and dispatch landing [closed]"]
     n12["sase-1aq.10.7.3: Capture and land same-build owner-to-viewer parity [closed]"]
     n13["sase-1aq.10.7.4: Publish dispatch guidance and finish the memory backlog [closed]"]
-    n14["sase-1aq.10.7.5: Close the original sase-1aq live gates in place [in_progress]"]
+    n14["sase-1aq.10.7.5: Close the original sase-1aq live gates in place [closed]"]
     n15["sase-1aq.10.7.5.1: Prove healthy-beside-hung host and real-locator fencing [closed]"]
     n16["sase-1aq.10.7.5.2: Make exact remote stop and retry settle certainly [closed]"]
     n17["sase-1aq.10.7.5.3: Run the Athena-driven live matrix and close the dispatch phases [closed]"]
     n18["sase-1aq.10.7.5.4: Capture same-build owner and viewer parity and close sase-133.5.4 [closed]"]
     n19["sase-1aq.10.7.5.5: Audit and land the original remote-dispatch and parity ancestors [closed]"]
     n20["sase-1aq.10.7.5.6: Publish dispatch memory and close the memory backlog [closed]"]
-    n21["sase-1aq.10.7.5.7: Deploy the settled-receipt contract to both hosts and prove it live [in_progress]"]
+    n21["sase-1aq.10.7.5.7: Deploy the settled-receipt contract to both hosts and prove it live [closed]"]
     n22["sase-1aq.10.7.5.7.1: Land the settled-receipt type and kill-wrapper fixes [closed]"]
     n23["sase-1aq.10.7.5.7.2: Bring Apollo and Athena to the same build carrying the receipt contract [closed]"]
     n24["sase-1aq.10.7.5.7.3: Prove settled stop, fresh-row stop, and retry-after-kill live from Athena [closed]"]
-    n25["sase-1aq.10.7.5.7.4: Land the fleet claims-cache fix and reconverge Apollo and Athena builds [in_progress]"]
+    n25["sase-1aq.10.7.5.7.4: Land the fleet claims-cache fix and reconverge Apollo and Athena builds [closed]"]
     n26["sase-1aq.10.7.5.7.4.1: Commit the host_liveness claims-cache recheck fix to sase-core [closed]"]
-    n27["sase-1aq.10.7.5.7.4.2: Reconverge both hosts on the fixed build and recheck fresh-row visibility [in_progress]"]
+    n27["sase-1aq.10.7.5.7.4.2: Reconverge both hosts on the fixed build and recheck fresh-row visibility [closed]"]
     n28["sase-1aq.2: Verify and land the existing hold epics [closed]"]
     n29["sase-1aq.3: Finish released runtime adoption for remote dispatch [closed]"]
     n30["sase-1aq.4: Complete the live Apollo snapshot and dismissal proof [closed]"]
@@ -149,32 +160,16 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.sase-1aq.10.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1aq.10.1/README.md) | [sase-1aq.10.1](sase-1aq.10.1.md) | 0 |
 | [bbugyi200.apollo.sase-1aq.10.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1aq.10.2.md) | [sase-1aq.10.2](sase-1aq.10.2.md) | 1 |
-| [bbugyi200.apollo.sase-1aq.10.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1aq.10.3/README.md) | [sase-1aq.10.3](sase-1aq.10.3.md) | 0 |
-| [bbugyi200.apollo.sase-1aq.10.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1aq.10.4/README.md) | [sase-1aq.10.4](sase-1aq.10.4.md) | 0 |
 | [bbugyi200.apollo.sase-1aq.10.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1aq.10.5/README.md) | [sase-1aq.10.5](sase-1aq.10.5.md) | 1 |
-| [bbugyi200.apollo.sase-1aq.10.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1aq.10.6/README.md) | [sase-1aq.10.6](sase-1aq.10.6.md) | 0 |
 | [bbugyi200.apollo.sase-1aq.10.7.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1aq.10.7.1/README.md) | [sase-1aq.10.7.1](sase-1aq.10.7.1.md) | 2 |
 | [bbugyi200.apollo.sase-1aq.10.7.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1aq.10.7.2/README.md) | [sase-1aq.10.7.2](sase-1aq.10.7.2.md) | 1 |
-| [bbugyi200.apollo.sase-1aq.10.7.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1aq.10.7.3/README.md) | [sase-1aq.10.7.3](sase-1aq.10.7.3.md) | 0 |
-| [bbugyi200.apollo.sase-1aq.10.7.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1aq.10.7.4/README.md) | [sase-1aq.10.7.4](sase-1aq.10.7.4.md) | 0 |
 | [bbugyi200.apollo.sase-1aq.10.7.5.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1aq.10.7.5.1.md) | [sase-1aq.10.7.5.1](sase-1aq.10.7.5.1.md) | 1 |
 | [bbugyi200.apollo.sase-1aq.10.7.5.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1aq.10.7.5.2.md) | [sase-1aq.10.7.5.2](sase-1aq.10.7.5.2.md) | 2 |
-| [bbugyi200.apollo.sase-1aq.10.7.5.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1aq.10.7.5.3/README.md) | [sase-1aq.10.7.5.3](sase-1aq.10.7.5.3.md) | 0 |
-| [bbugyi200.apollo.sase-1aq.10.7.5.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1aq.10.7.5.4/README.md) | [sase-1aq.10.7.5.4](sase-1aq.10.7.5.4.md) | 0 |
 | [bbugyi200.apollo.sase-1aq.10.7.5.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1aq.10.7.5.5/README.md) | [sase-1aq.10.7.5.5](sase-1aq.10.7.5.5.md) | 1 |
 | [bbugyi200.apollo.sase-1aq.10.7.5.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1aq.10.7.5.6/README.md) | [sase-1aq.10.7.5.6](sase-1aq.10.7.5.6.md) | 2 |
 | [bbugyi200.apollo.sase-1aq.10.7.5.7.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1aq.10.7.5.7.1/README.md) | [sase-1aq.10.7.5.7.1](sase-1aq.10.7.5.7.1.md) | 1 |
-| [bbugyi200.apollo.sase-1aq.10.7.5.7.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1aq.10.7.5.7.2/README.md) | [sase-1aq.10.7.5.7.2](sase-1aq.10.7.5.7.2.md) | 0 |
-| [bbugyi200.apollo.sase-1aq.10.7.5.7.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1aq.10.7.5.7.3/README.md) | [sase-1aq.10.7.5.7.3](sase-1aq.10.7.5.7.3.md) | 0 |
 | [bbugyi200.apollo.sase-1aq.10.7.5.7.4.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1aq.10.7.5.7.4.1/README.md) | [sase-1aq.10.7.5.7.4.1](sase-1aq.10.7.5.7.4.1.md) | 1 |
-| [bbugyi200.apollo.sase-1aq.10.7.5.7.4.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1aq.10.7.5.7.4.2/README.md) | [sase-1aq.10.7.5.7.4.2](sase-1aq.10.7.5.7.4.2.md) | 0 |
-| [bbugyi200.apollo.sase-1aq.10.7.5.7.4.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1aq.10.7.5.7.4.land/README.md) | [sase-1aq.10.7.5.7.4](sase-1aq.10.7.5.7.4.md) | 0 |
-| [bbugyi200.apollo.sase-1aq.10.7.5.7.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1aq.10.7.5.7.land.md) | [sase-1aq.10.7.5.7](sase-1aq.10.7.5.7.md) | 0 |
-| [bbugyi200.apollo.sase-1aq.10.7.5.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1aq.10.7.5.land.md) | [sase-1aq.10.7.5](sase-1aq.10.7.5.md) | 0 |
-| [bbugyi200.apollo.sase-1aq.10.7.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1aq.10.7.land.md) | [sase-1aq.10.7](sase-1aq.10.7.md) | 0 |
-| [bbugyi200.apollo.sase-1aq.10.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1aq.10.land.md) | [sase-1aq.10](sase-1aq.10.md) | 0 |
 
 ## Commits
 
@@ -202,6 +197,6 @@ flowchart TD
 | --- | --- | --- | ---: |
 | read-by | [agent:0sz][1] | Find each epic status, child phase, notes, and blockers for the requested stall report | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.0sz/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.0sz/README.md
 
 <!-- sase:referenced-by:end -->

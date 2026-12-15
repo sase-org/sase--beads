@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-35](README.md) / sase-35.4
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-35.4`
-**Created:** 2026-05-12 16:20:41 UTC · **Closed:** 2026-05-12 16:58:38 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-35.4`
+**Created:** 2026-05-12 12:20:41 EDT · **Closed:** 2026-05-12 12:58:38 EDT
 **Plan:** [202605/phase7\_notification\_perf.md](https://github.com/sase-org/sase--plans/blob/main/202605/phase7_notification_perf.md)
 
 ## Description
@@ -78,8 +78,8 @@ and preserves the structured pass/fail report for the 11 anchors.
 
 ## Notes
 
-COMMIT: 5a3c2b17
+[2026-05-12T16:20:41Z · bryanbugyi34@gmail.com] COMMIT: 5a3c2b17
 
 ## Dependencies
 
-- **Depends on:** [sase-35.3](sase-35.3.md) ✓
+- **Depends on:** [sase-35.3](sase-35.3.md) ✓ · ⧖ 2026-05-12

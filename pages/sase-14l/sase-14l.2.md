@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-14l](README.md) / sase-14l.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.17](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.apollo.17.md) · **Assignee:** `sase-14l.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.17` · **Assignee:** `sase-14l.2` · **Size:** medium
 **Created:** 2026-09-20 16:56:56 EDT · **Closed:** 2026-09-20 18:40:49 EDT
 **Plan:** [202609/epic\_launch\_read\_dismiss.md](https://github.com/sase-org/sase--plans/blob/main/202609/epic_launch_read_dismiss.md)
 

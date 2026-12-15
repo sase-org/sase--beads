@@ -2,9 +2,17 @@
 
 [Bead Pages](../README.md) / sase-17r
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ⨯ bug
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.2e.final](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.2e.final/README.md) · **Assignee:** `sase-17r` · **Size:** medium
-**Created:** 2026-09-24 09:11:54 EDT · **Closed:** 2026-09-24 09:49:12 EDT
+**Status:** ✓ closed · **Resolution:** superseded · **Type:** ◆ task · **Task type:** ⨯ bug · **+1 reports:** +2 · **↺ Reopened:** ↺1
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.2e.final](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.2e.final/README.md) · **Size:** medium
+**Created:** 2026-09-24 09:11:54 EDT · **Closed:** 2026-10-09 06:12:58 EDT
+
+## Previously Closed
+
+> ↺ Closed 2026-09-24T13:49:12Z · done
+>
+> (none)
+>
+> Reopened 2026-09-24T16:40:35Z by a +1 from @0qw--code
 
 <!-- sase:links:start -->
 
@@ -13,6 +21,8 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | related | [bead:sase-k1][1] | sase-k1 (closed, canceled as accepted cost) asked to re-file if sidecar clone latency showed up on the agent launch path; this is that evidence, with a different root cause (dissociate repack of loose objects, not the clone source) |
+
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-k1/README.md
 
@@ -62,6 +72,26 @@ Every agent whose first bead command runs in a fresh or re-prepared workspace bl
 
 [2026-09-24T13:49:12Z · sase-17r] Fixed: _store_maintenance now triggers git gc on loose-object bytes (256 MiB threshold), not just count, so byte-heavy beads clones like the reported 1,891-object/1.15 GiB reference get packed and fresh-workspace --dissociate clones stay ~2s. Verified: 9/9 tests pass in tests/sdd_store/test_store_maintenance.py under the real harness (3 new regression tests fail on pre-change code, pass after); ruff check/format clean; mypy gate passed; bytes trigger confirmed against the real 2,492-object/1.62 GiB hidden beads clone. just check still stops at the pre-existing _lint-symvision backlog (73 unused symbols, none in touched files, fails identically on base tree, already noted on existing beads).
 
+[2026-10-09T10:12:58Z · sase-1h8.land] Superseded by sase-1h8.3 (maintenance, 69ecdace02: the gc pass now reaches the host-owned hidden sidecar clones, and bead push logs get retention) and sase-1h8.11 (projection-off, ee0021821f + sase-core 7df86f4a: event stores no longer rewrite or commit issues.jsonl, and the file is git-ignored and untracked). Verified by the sase-1h8 land agent on 2026-10-09. In the reference clone /home/bryan/projects/github/sase-org/sase/sase/repos/beads, issues.jsonl is untracked, with 671 loose objects / 8.80 MiB (was 1,891 / 1.15 GiB) and 2 packs. The hidden beads clone went from 2,433 loose / 1.97 GiB / 37 packs to 0 loose / 2 packs / 258 MiB (sase-1h8.3 note #1). A local 'git clone --no-checkout --reference-if-able REF --dissociate file://REF' now takes 7.5 s under host load ~20 (was 24.1 s).
+
+## +1 Evidence
+
+> **+1** by `0qw--code` · 2026-09-24 12:40:35 EDT
+> **Observed since:** 2026-09-24 12:01:34 EDT
+>
+> Reproduced on clean tree in workspace sase_37 at HEAD while landing updates-tab cached-open work: just symvision fails identically with and without that change (git stash comparison), so none of the flagged symbols come from it. fmt/ruff/mypy pass on the touched files.
+
+> **+1** by `research.3u.final` · 2026-10-06 17:40:05 EDT
+> **Observed since:** 2026-10-06 17:12:24 EDT
+>
+> Independent evidence 2026-10-06: the host-owned hidden beads clone (~/.sase/projects/gh_sase-org__sase/repos/beads) has 2,293 loose objects / 1.84 GiB loose plus 37 packs / 1.34 GiB (git count-objects -vH), up from 1.75 GiB loose earlier the same day, while the workspace clone is one 108 MiB pack. All three maybe_gc_sidecar_clone thresholds (8 packs, 2,000 loose objects, 256 MiB loose bytes) are exceeded, yet it stays unpacked, so the auto-sync maintenance hook is not reaching this clone. _store_maintenance.py's '~5 MB copy of issues.jsonl' comment is stale (now 20.8 MB).
+>
+> **References:** research:202610/bead\_history\_cost\_and\_lossless\_archival/bead\_history\_cost\_and\_lossless\_archival\_\_final.md
+
+## References
+
+- research:202610/bead\_history\_cost\_and\_lossless\_archival/bead\_history\_cost\_and\_lossless\_archival\_\_final.md
+
 ## Lineage
 
 ```mermaid
@@ -80,3 +110,23 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`a054efc`](https://github.com/sase-org/sase/commit/a054efc585e78078675c9e75bc5ee70fabe21056) | fix(sdd): trigger sidecar gc on loose-object bytes | [sase-17r](README.md) | 2026-09-24 09:51:39 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.3u.cld][1] | bead-store perf research: existing open task about issues.jsonl git cost | 1 |
+| read-by | [agent:research.3u.grk][2] | Need status of the fresh-workspace beads sidecar clone/repack follow-up from Sep 2026 bead-speedup research | 1 |
+| read-by | [agent:research.3y.cdx][3] | Independently audit every task bead created or +1ed in the fixed 48-hour window; evaluate impact, evidence, status, and overlap for cdx research | 1 |
+| read-by | [agent:research.3y.cld][4] | Audit of task beads +1ed in last 48h to rank most impactful work (research swarm cld) | 1 |
+| read-by | [agent:research.3y.grk][5] | Audit task beads +1ed in last 48h for impact ranking | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.3u.cld/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.3u.grk/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.3y.cdx/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.3y.cld/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.3y.grk/README.md
+
+<!-- sase:referenced-by:end -->

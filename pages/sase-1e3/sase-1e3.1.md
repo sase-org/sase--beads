@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1e3](README.md) / sase-1e3.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.3z](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.3z.md) · **Assignee:** `sase-1e3.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.3z` · **Assignee:** `sase-1e3.1` · **Size:** medium
 **Created:** 2026-10-01 14:42:39 EDT · **Closed:** 2026-10-01 15:02:58 EDT
 **Plan:** [202610/sase\_listen.md](https://github.com/sase-org/sase--plans/blob/main/202610/sase_listen.md)
 
@@ -25,12 +25,6 @@ scaffold: build the sase-listen package skeleton. That covers every runtime depe
 - **Blocks:** [sase-1e3.4](sase-1e3.4.md) ✓ · ⧖ 2026-10-01
 - **Blocks:** [sase-1e3.5](sase-1e3.5.md) ✓ · ⧖ 2026-10-01
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.sase-1e3.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1e3.1/README.md) | [sase-1e3.1](sase-1e3.1.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -41,8 +35,8 @@ scaffold: build the sase-listen package skeleton. That covers every runtime depe
 | read-by | [agent:research.38.grk][2] | Need child phase scope for sase-listen user-facing research | 1 |
 | read-by | [agent:research.38.mus][3] | research sase-listen scope | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.research.38.cld/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.research.38.grk/README.md
-[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.research.38.mus/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.38.cld/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.38.grk/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.38.mus/README.md
 
 <!-- sase:referenced-by:end -->

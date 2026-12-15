@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-b3](README.md) / sase-b3.6
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b3.6` · **Size:** medium
-**Created:** 2026-07-30 08:18:35 UTC · **Closed:** 2026-07-30 09:29:36 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b3.6` · **Size:** medium
+**Created:** 2026-07-30 04:18:35 EDT · **Closed:** 2026-07-30 05:29:36 EDT
 **Plan:** [202607/fuzzy\_artifact\_ref\_completion.md](https://github.com/sase-org/sase--plans/blob/main/202607/fuzzy_artifact_ref_completion.md)
 
 ## Description
@@ -17,9 +17,9 @@ catalog: load document payloads per document role with per-role caps instead of 
 
 ## Dependencies
 
-- **Depends on:** [sase-b3.2](sase-b3.2.md) ✓
-- **Depends on:** [sase-b3.4](sase-b3.4.md) ✓
-- **Blocks:** [sase-b3.7](sase-b3.7.md) ✓
+- **Depends on:** [sase-b3.2](sase-b3.2.md) ✓ · ⧖ 2026-07-30
+- **Depends on:** [sase-b3.4](sase-b3.4.md) ✓ · ⧖ 2026-07-30
+- **Blocks:** [sase-b3.7](sase-b3.7.md) ✓ · ⧖ 2026-07-30
 
 ## Agents
 
@@ -29,6 +29,6 @@ catalog: load document payloads per document role with per-role caps instead of 
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`cbe3d21`](https://github.com/sase-org/sase/commit/cbe3d214af47a9e645bfac725cd64960f337409c) | perf(artifact-refs): cache bounded payload catalogs | [sase-b3.6](sase-b3.6.md) | 2026-07-30 09:31:13 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`cbe3d21`](https://github.com/sase-org/sase/commit/cbe3d214af47a9e645bfac725cd64960f337409c) | perf(artifact-refs): cache bounded payload catalogs | [sase-b3.6](sase-b3.6.md) | 2026-07-30 05:31:13 EDT |

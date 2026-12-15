@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-bc](README.md) / sase-bc.3
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-bc.3` · **Size:** medium
-**Created:** 2026-07-30 17:33:25 UTC · **Closed:** 2026-07-30 18:46:58 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-bc.3` · **Size:** medium
+**Created:** 2026-07-30 13:33:25 EDT · **Closed:** 2026-07-30 14:46:58 EDT
 **Plan:** [202607/commit\_file\_hooks.md](https://github.com/sase-org/sase--plans/blob/main/202607/commit_file_hooks.md)
 
 ## Description
@@ -17,8 +17,8 @@ hooks-engine: capture per-file ADD/MODIFY/REMOVE events at both commit seams (Co
 
 ## Dependencies
 
-- **Depends on:** [sase-bc.2](sase-bc.2.md) ✓
-- **Blocks:** [sase-bc.4](sase-bc.4.md) ✓
+- **Depends on:** [sase-bc.2](sase-bc.2.md) ✓ · ⧖ 2026-07-30
+- **Blocks:** [sase-bc.4](sase-bc.4.md) ✓ · ⧖ 2026-07-30
 
 ## Agents
 
@@ -28,6 +28,6 @@ hooks-engine: capture per-file ADD/MODIFY/REMOVE events at both commit seams (Co
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`f40c517`](https://github.com/sase-org/sase/commit/f40c517bfc7d0421d2a8df1fabb526b21964278e) | feat(file-hooks): run hooks for committed files | [sase-bc.3](sase-bc.3.md) | 2026-07-30 18:48:18 |
+| sase | [`f40c517`](https://github.com/sase-org/sase/commit/f40c517bfc7d0421d2a8df1fabb526b21964278e) | feat(file-hooks): run hooks for committed files | [sase-bc.3](sase-bc.3.md) | 2026-07-30 14:48:18 EDT |

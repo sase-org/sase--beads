@@ -14,8 +14,12 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202609/ace_typing_lag_athena.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:sase-1h5][2] | Same class of O(corpus) ACE refresh work that the typing-lag epic fixed elsewhere; the Beads pane was not in its scope |
+
+_Plus 7 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202609/ace_typing_lag_athena.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1h5/README.md
 
 <!-- sase:links:end -->
 
@@ -51,6 +55,8 @@ BOOKKEEPING LIMIT: audit artifact creation succeeded and scratch moved, but atta
 
 [2026-09-14T12:23:48Z · sase-zn.9.land--2] Child epic sase-zn.9 closed on 2026-09-14 by its land agent: all 5 phases verified real in code, integration review of ~82 post-epic commits done, combined-tree check-full green except failures triaged pre-existing/unrelated (sase-10s, sase-10p, sase-10q, sase-10g; new machines-pane flake noted on sase-xe.16.11.7), plan finish_ace_typing_lag.md marked done. sase-zn itself is NOT ready to close — its interrupted landing has two unresolved epic-caused defects recorded as notes #2 and #3 (from sase-zu.8.land, 2026-09-13): (1) bounded index reads fall back to 6.7-7.4 s full source scans on RLock timeout, introduced by phase sase-zn.9.5's scope; (2) that fallback path shows dismissed-family members the Rust index hides, introduced by phase .2's scope. Additionally the original multi-day sustained acceptance was waived only at the sase-zn.9.5 child level by the owner; sase-zn's own acceptance criteria were never re-evaluated against that waiver. sase-zn's already-waiting land agent should resolve notes #2/#3 (or plan them) and decide the acceptance question before closing.
 
+[2026-09-18T05:09:40Z · sase-124.8.4.land] DISCOVERED ISSUE: PROPOSED BY sase-124.8.4.1 note #2. On commit f90c6b549f during loaded athena acceptance, tests/ace/tui/bench_tui_jk_panes.py::test_bench_axe_jk exceeded the 16 ms p95 target for next navigation (20 samples, p50/p95/max 14.035/29.416/34.937 ms; prev 10.781/13.627/14.337 ms). Evidence file:explicit:f5f58a0ec40e12dd1aa9bebc. Exact bug/all-type searches and the last-week task sweep found no semantic duplicate. This active epic already recorded AXE/Fleet excursions as remaining responsiveness evidence, so route the independent AXE measurement here rather than creating a standalone task.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -61,7 +67,7 @@ BOOKKEEPING LIMIT: audit artifact creation succeeded and scratch moved, but atta
 | [sase-zn.4](sase-zn.4.md) | Bound retained child-process output in the session proc reporter | ✓ closed | small | 2026-09-11 | 0 | 1 |
 | [sase-zn.5](sase-zn.5.md) | Narrow the artifact-index lock and stop authoritative syncs bypassing the signature check | ✓ closed | medium | 2026-09-11 | 1 | 1 |
 | [sase-zn.6](sase-zn.6.md) | Extend scratch hygiene to agent-created build directories and disk pressure | ✓ closed | medium | 2026-09-11 | 1 | 1 |
-| [sase-zn.7](sase-zn.7.md) | Attribute and fix the residual ACE heap growth | ✓ closed | medium | 2026-09-11 | 1 | 1 |
+| [sase-zn.7](sase-zn.7.md) | Attribute and fix the residual ACE heap growth | ✓ closed | medium | 2026-09-11 | 0 | 1 |
 | [sase-zn.8](sase-zn.8.md) | Re-measure on athena against explicit responsiveness targets | ✓ closed | small | 2026-09-11 | 1 | 1 |
 
 ## Lineage
@@ -121,15 +127,13 @@ flowchart TD
 | [bbugyi200.athena.sase-zn.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-zn.3/README.md) | [sase-zn.3](sase-zn.3.md) | 1 |
 | [bbugyi200.athena.sase-zn.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-zn.5/README.md) | [sase-zn.5](sase-zn.5.md) | 1 |
 | [bbugyi200.athena.sase-zn.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-zn.6/README.md) | [sase-zn.6](sase-zn.6.md) | 1 |
-| [bbugyi200.athena.sase-zn.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-zn.7/README.md) | [sase-zn.7](sase-zn.7.md) | 0 |
 | [bbugyi200.athena.sase-zn.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-zn.8/README.md) | [sase-zn.8](sase-zn.8.md) | 1 |
 | [bbugyi200.athena.sase-zn.9.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-zn.9.1/README.md) | [sase-zn.9.1](sase-zn.9.1.md) | 1 |
 | [bbugyi200.athena.sase-zn.9.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-zn.9.2/README.md) | [sase-zn.9.2](sase-zn.9.2.md) | 1 |
 | [bbugyi200.athena.sase-zn.9.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-zn.9.3/README.md) | [sase-zn.9.3](sase-zn.9.3.md) | 1 |
 | [bbugyi200.athena.sase-zn.9.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-zn.9.4/README.md) | [sase-zn.9.4](sase-zn.9.4.md) | 1 |
-| [bbugyi200.athena.sase-zn.9.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-zn.9.5/README.md) | [sase-zn.9.5](sase-zn.9.5.md) | 0 |
 | [bbugyi200.athena.sase-zn.9.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-zn.9.land.md) | [sase-zn.9](sase-zn.9.md) | 1 |
-| [bbugyi200.athena.sase-zn.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-zn.land.md) | [sase-zn](README.md) | 0 |
+| [bbugyi200.athena.sase-zn.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-zn.land.md) | [sase-zn](README.md) | 0 |
 
 ## Commits
 
@@ -150,3 +154,27 @@ flowchart TD
 | sase | [`63e16c0`](https://github.com/sase-org/sase/commit/63e16c0fd2d84bd6c59edc4c2a09d6bc908de982) | fix(ace): reduce prompt panel render hitches | [sase-zn.9.4](sase-zn.9.4.md) | 2026-09-13 10:59:56 EDT |
 | sase | [`e5f902d`](https://github.com/sase-org/sase/commit/e5f902ddd66c2c0c63e447f9365d7c99b0deef02) | fix(ace-tui): bound six unbounded module-level caches driving residual heap growth | [sase-zn.9.3](sase-zn.9.3.md) | 2026-09-13 11:32:39 EDT |
 | sase | [`8987960`](https://github.com/sase-org/sase/commit/89879609d10a65c49c5cec2e591458455bfc3be5) | refactor(core): land sase-zn.9 typing-lag epic integration | [sase-zn.9](sase-zn.9.md) | 2026-09-14 09:08:21 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:12g][1] | Determine whether current log failures duplicate existing work or belong to its causal scope | 1 |
+| read-by | [agent:a4][2] | Check existing athena memory-pressure / TUI GC work to relate it to today's swap thrash in the athena load report | 1 |
+| read-by | [agent:research.2e.final][3] | Check status of related in-flight bead work for consolidated bead-daemon research report | 1 |
+| read-by | [agent:research.3a.mus][4] | top-10 prioritization research | 1 |
+| read-by | [agent:research.3u.final][5] | Check whether the TUI Beads pane forced refresh and quadratic grouping belongs to this TUI-lag epic | 1 |
+| read-by | [agent:research.3y.grk][6] | Need related epic/task context to judge impact of recently active task beads | 1 |
+| read-by | [agent:research.4a.grk][7] | Need hijack/publication/TUI epic status and remaining small-CI candidate details | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.12g/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.a4.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.2e.final/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.3a.mus/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.3u.final/README.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.3y.grk/README.md
+[7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.4a.grk/README.md
+
+<!-- sase:referenced-by:end -->

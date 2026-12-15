@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-oc](README.md) / sase-oc.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.04p](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.04p.md) · **Assignee:** `sase-oc.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.04p](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.04p.md) · **Assignee:** `sase-oc.2` · **Size:** medium
 **Created:** 2026-08-17 08:54:23 EDT · **Closed:** 2026-08-17 10:51:59 EDT
 **Plan:** [202608/cli\_completion.md](https://github.com/sase-org/sase--plans/blob/main/202608/cli_completion.md)
 

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-yy.8](sase-yy.8.md) / sase-yy.8.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-yy.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-yy.land.md) · **Assignee:** `sase-yy.8.4` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-yy.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-yy.land.md) · **Assignee:** `sase-yy.8.4` · **Size:** large
 **Created:** 2026-09-10 14:27:27 EDT · **Closed:** 2026-09-10 19:35:23 EDT
 **Plan:** [202609/artifact\_link\_landing\_repairs.md](https://github.com/sase-org/sase--plans/blob/main/202609/artifact_link_landing_repairs.md)
 
@@ -30,7 +30,7 @@ cutover_recovery: preserve legacy outbox rows during ordinary drains, resume int
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-yy.8.4](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-yy.8.4.md) | [sase-yy.8.4](sase-yy.8.4.md) | 2 |
+| [bbugyi200.athena.sase-yy.8.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-yy.8.4.md) | [sase-yy.8.4](sase-yy.8.4.md) | 2 |
 
 ## Commits
 

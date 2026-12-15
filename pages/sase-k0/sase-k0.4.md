@@ -7,6 +7,18 @@
 **Created:** 2026-08-12 12:46:15 EDT · **Closed:** 2026-08-12 14:52:48 EDT
 **Plan:** [202608/finish\_task\_gate\_convergence.md](https://github.com/sase-org/sase--plans/blob/main/202608/finish_task_gate_convergence.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/finish_task_gate_convergence.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/finish_task_gate_convergence.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Restore the two promised convergence regressions missing from epic sase-k0, verify the combined implementation against intervening master changes, close the epic with a complete audit record, clean post-close Symvision findings, and mark its durable plan done.

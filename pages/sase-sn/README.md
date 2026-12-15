@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / sase-sn
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0c5](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0c5.md) · **Assignee:** `sase-sn.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0c5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0c5.md) · **Assignee:** `sase-sn.land`
 **Created:** 2026-08-24 06:11:46 EDT · **Closed:** 2026-08-24 10:10:40 EDT
 **Plan:** [202608/xprompt\_text\_block\_args.md](https://github.com/sase-org/sase--plans/blob/main/202608/xprompt_text_block_args.md)
 
@@ -13,13 +13,17 @@
 
 | Relation | Artifact | Why |
 | --- | --- | --- |
-| related | [bead:sase-sr][1] | Epic sase-sn shared the [[...]] closing rule and the + decoding across these same six scanners and deliberately left quoting, escapes, and bracket nesting divergent |
-| related | [bead:sase-ss][2] | Epic sase-sn narrowed + decoding to bare colon args, which is what made these two sase-core guards stale |
-| related | [bead:sase-st][3] | Epic sase-sn defined the closing rule and updated docs/xprompt.md; this note is the memory-file counterpart it could not edit |
+| implemented-by | [plan:202608/xprompt_text_block_args.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:sase-sr][2] | Epic sase-sn shared the [[...]] closing rule and the + decoding across these same six scanners and deliberately left quoting, escapes, and bracket nesting divergent |
+| related | [bead:sase-ss][3] | Epic sase-sn narrowed + decoding to bare colon args, which is what made these two sase-core guards stale |
+| related | [bead:sase-st][4] | Epic sase-sn defined the closing rule and updated docs/xprompt.md; this note is the memory-file counterpart it could not edit |
 
-[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-sr/README.md
-[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-ss/README.md
-[3]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-st/README.md
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/xprompt_text_block_args.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-sr/README.md
+[3]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-ss/README.md
+[4]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-st/README.md
 
 <!-- sase:links:end -->
 
@@ -108,3 +112,15 @@ flowchart TD
 | sase | [`1907346`](https://github.com/sase-org/sase/commit/1907346f8e4170ee31f639db9fe452930bff9ce5) | test(xprompt): add text-block launch regression and shared corpus | [sase-sn.6](sase-sn.6.md) | 2026-08-24 09:28:05 EDT |
 | sase-core | [`sase-core@81f114a`](https://github.com/sase-org/sase-core/commit/81f114a2ac7f1f01d1ffa4e0988fcedada214236) | test(xprompt): parse the shared text-block argument corpus | [sase-sn.6](sase-sn.6.md) | 2026-08-24 09:30:35 EDT |
 | sase | [`04af855`](https://github.com/sase-org/sase/commit/04af855998fd1d8d9b7e5a9096aa8b3b2ddade6d) | build(deps): raise the sase-core-rs floor to 0.31.11 | [sase-sn](README.md) | 2026-08-24 10:13:15 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.d.cld][1] | Audit memory beads: check whether the epic that proposed a memory follow-up has landed | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.d.cld/README.md
+
+<!-- sase:referenced-by:end -->

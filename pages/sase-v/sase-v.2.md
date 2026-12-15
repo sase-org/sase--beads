@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-v](README.md) / sase-v.2
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-v.2`
-**Created:** 2026-04-26 07:31:00 UTC · **Closed:** 2026-04-26 07:58:12 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-v.2`
+**Created:** 2026-04-26 03:31:00 EDT · **Closed:** 2026-04-26 03:58:12 EDT
 **Plan:** [202604/agents\_tab\_query\_filters.md](https://github.com/sase-org/sase--plans/blob/main/202604/agents_tab_query_filters.md)
 
 ## Description
@@ -13,15 +13,15 @@ Semantics layer. Create src/sase/ace/agent_query/evaluator.py with evaluate_agen
 
 ## Notes
 
-COMMIT: 27f18d23
+[2026-04-26T07:31:00Z · bryanbugyi34@gmail.com] COMMIT: 27f18d23
 
 ## Dependencies
 
-- **Depends on:** [sase-v.1](sase-v.1.md) ✓
-- **Blocks:** [sase-v.3](sase-v.3.md) ✓
+- **Depends on:** [sase-v.1](sase-v.1.md) ✓ · ⧖ 2026-04-26
+- **Blocks:** [sase-v.3](sase-v.3.md) ✓ · ⧖ 2026-04-26
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`8ca4684`](https://github.com/sase-org/sase/commit/8ca46840d49ef809c216eae66ae5151d8fa4e0e6) | feat: add agent\_query evaluator + agent helpers — phase 2 of agents-tab structured query filters (sase-v.2) | [sase-v.2](sase-v.2.md) | 2026-04-26 07:58:15 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`8ca4684`](https://github.com/sase-org/sase/commit/8ca46840d49ef809c216eae66ae5151d8fa4e0e6) | feat: add agent\_query evaluator + agent helpers — phase 2 of agents-tab structured query filters (sase-v.2) | [sase-v.2](sase-v.2.md) | 2026-04-26 03:58:15 EDT |

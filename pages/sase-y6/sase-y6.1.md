@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-y6](README.md) / sase-y6.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.05k](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.05k.md) · **Assignee:** `sase-y6.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.05k](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.05k.md) · **Assignee:** `sase-y6.1` · **Size:** medium
 **Created:** 2026-09-07 17:06:57 EDT · **Closed:** 2026-09-07 17:37:56 EDT
 **Plan:** [202609/ci\_watch\_notification\_plus\_one.md](https://github.com/sase-org/sase--plans/blob/main/202609/ci_watch_notification_plus_one.md)
 

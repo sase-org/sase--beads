@@ -44,7 +44,9 @@ agent-identity: a kill or reboot that never writes done.json leaves the TUI show
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1sd.6][1] | Confirm resolved follow-up notes before closing the phase | 3 |
+| read-by | [agent:sase-1sd.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1sd.6/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1sd.land/README.md
 
 <!-- sase:referenced-by:end -->

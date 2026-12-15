@@ -2,7 +2,7 @@
 
 [Bead Pages](../README.md) / sase-gw
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **+1 reports:** +2
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** · untyped · **+1 reports:** +2
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-gt.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-gt.land/README.md) · **Assignee:** `sase-gw` · **Size:** small
 **Created:** 2026-08-07 10:02:58 EDT · **Closed:** 2026-08-07 11:41:53 EDT
 

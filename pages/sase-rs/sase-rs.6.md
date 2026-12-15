@@ -3,8 +3,8 @@
 [Bead Pages](../README.md) / [sase-rs](README.md) / sase-rs.6
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.09g](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.09g.md) · **Assignee:** `sase-rs.6` · **Size:** small
-**Created:** 2026-08-21 13:58:43 UTC · **Closed:** 2026-08-21 19:18:09 UTC
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.09g](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.09g.md) · **Assignee:** `sase-rs.6` · **Size:** small
+**Created:** 2026-08-21 09:58:43 EDT · **Closed:** 2026-08-21 15:18:09 EDT
 **Plan:** [202608/feature\_flag\_control\_center.md](https://github.com/sase-org/sase--plans/blob/main/202608/feature_flag_control_center.md)
 
 ## Description
@@ -38,4 +38,4 @@ polish: align all user documentation and help, exercise the complete CLI and TUI
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`48f1365`](https://github.com/sase-org/sase/commit/48f1365d3ae94ae21226a8e8203a6efdf89a2e3e) | feat(flags): polish Config Flags docs, journeys, and chrome goldens | [sase-rs.6](sase-rs.6.md) | 2026-08-21 19:25:34 UTC |
+| sase | [`48f1365`](https://github.com/sase-org/sase/commit/48f1365d3ae94ae21226a8e8203a6efdf89a2e3e) | feat(flags): polish Config Flags docs, journeys, and chrome goldens | [sase-rs.6](sase-rs.6.md) | 2026-08-21 15:25:34 EDT |

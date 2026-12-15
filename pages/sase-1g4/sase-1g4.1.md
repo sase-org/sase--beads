@@ -19,12 +19,6 @@ vocab: add the sase-core macro_input_types module (type catalog, resolver, did-y
 
 - **Blocks:** [sase-1g4.2](sase-1g4.2.md) ✓ · ⧖ 2026-10-04
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1g4.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1g4.1.md) | [sase-1g4.1](sase-1g4.1.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

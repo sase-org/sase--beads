@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1oj](README.md) / sase-1oj.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.ae](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.ae.md) · **Assignee:** `sase-1oj.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.ae` · **Assignee:** `sase-1oj.1` · **Size:** medium
 **Created:** 2026-10-26 16:07:27 EDT · **Closed:** 2026-10-26 17:19:31 EDT
 **Plan:** [202610/athena\_disk\_write\_diet.md](https://github.com/sase-org/sase--plans/blob/main/202610/athena_disk_write_diet.md)
 
@@ -39,7 +39,9 @@ core-capacity-prune: in sase-core's agent_scan scanner, extend the capacity_only
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1oj.1][1] | Confirm the phase is closed and its verification note is accurate | 3 |
+| read-by | [agent:sase-1oj.land][2] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1oj.1/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1oj.1/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1oj.land/README.md
 
 <!-- sase:referenced-by:end -->

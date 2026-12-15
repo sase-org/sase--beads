@@ -2,9 +2,23 @@
 
 [Bead Pages](../README.md) / sase-hu
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-h8.10.5.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-h8.10.5.land.md) · **Assignee:** `sase-hu` · **Size:** small
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** · untyped
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-h8.10.5.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-h8.10.5.land.md) · **Assignee:** `sase-hu` · **Size:** small
 **Created:** 2026-08-08 18:00:11 EDT · **Closed:** 2026-08-08 18:13:21 EDT
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:sase-1xb][1] | Earlier stale sase_core_rs binding defect; a broken binding import is what pushes agents to --noconftest |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1xb/README.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -38,3 +52,15 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`71ceee7`](https://github.com/sase-org/sase/commit/71ceee7f88e5ec94b726cb68b508410dfa22cff6) | fix: track editable core binding rebuilds | [sase-hu](README.md) | 2026-08-08 18:15:43 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:1m4--code][1] | Checking whether the stale-binding conftest import bead relates to the --noconftest follow-up | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.1m4.md
+
+<!-- sase:referenced-by:end -->

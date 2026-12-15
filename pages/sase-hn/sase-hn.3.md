@@ -27,7 +27,7 @@ workflows-cli-contracts: migrate lifecycle, automation, command, and machine-fac
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-hn.3](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-hn.3.md) | [sase-hn.3](sase-hn.3.md) | 1 |
+| [bbugyi200.athena.sase-hn.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-hn.3.md) | [sase-hn.3](sase-hn.3.md) | 1 |
 
 ## Commits
 

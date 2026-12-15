@@ -7,6 +7,20 @@
 **Created:** 2026-10-03 15:03:50 EDT · **Closed:** 2026-10-04 09:43:48 EDT
 **Plan:** [202610/muse\_reply\_streaming.md](https://github.com/sase-org/sase--plans/blob/main/202610/muse_reply_streaming.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202610/muse_reply_streaming.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202610/muse_reply_streaming.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Muse reply deltas reach the selected agent's visible Reply card during generation, before terminal completion, with intact text, responsive navigation, and correctly framed interactive console output.
@@ -36,7 +50,7 @@ Empty-snapshot placeholder clobber is caused by this epic and is the remaining t
 | [sase-1fu.1](sase-1fu.1.md) | Refresh the selected live Reply card | ✓ closed | medium | 2026-10-03 | 1 | 1 |
 | [sase-1fu.2](sase-1fu.2.md) | Drain provider JSONL promptly and preserve UTF-8 | ✓ closed | medium | 2026-10-03 | 1 | 1 |
 | [sase-1fu.3](sase-1fu.3.md) | Preserve complete console lines under the provider timer | ✓ closed | small | 2026-10-03 | 1 | 1 |
-| [sase-1fu.4](sase-1fu.4.md) | Verify the complete Muse streaming path and document its behavior | ✓ closed | medium | 2026-10-03 | 1 | 0 |
+| [sase-1fu.4](sase-1fu.4.md) | Verify the complete Muse streaming path and document its behavior | ✓ closed | medium | 2026-10-03 | 0 | 0 |
 
 ## Lineage
 
@@ -63,7 +77,6 @@ flowchart TD
 | [bbugyi200.athena.sase-1fu.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1fu.1/README.md) | [sase-1fu.1](sase-1fu.1.md) | 1 |
 | [bbugyi200.athena.sase-1fu.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1fu.2/README.md) | [sase-1fu.2](sase-1fu.2.md) | 1 |
 | [bbugyi200.athena.sase-1fu.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1fu.3.md) | [sase-1fu.3](sase-1fu.3.md) | 1 |
-| [bbugyi200.athena.sase-1fu.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1fu.4.md) | [sase-1fu.4](sase-1fu.4.md) | 0 |
 | [bbugyi200.athena.sase-1fu.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1fu.land.md) | [sase-1fu](README.md) | 2 |
 
 ## Commits
@@ -82,8 +95,10 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1fu.4--5][1] | Verify the parent epic remains open after closing only phase four | 1 |
+| read-by | [agent:research.0r.grk][1] | Need landing notes and remaining Muse streaming failure modes | 2 |
+| read-by | [agent:sase-1fu.4--5][2] | Verify the parent epic remains open after closing only phase four | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1fu.4.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.0r.grk/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1fu.4.md
 
 <!-- sase:referenced-by:end -->

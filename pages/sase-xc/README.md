@@ -2,9 +2,17 @@
 
 [Bead Pages](../README.md) / sase-xc
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ⨯ bug · **+1 reports:** +7
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.sase-ws.land--4` · **Assignee:** `sase-xc` · **Size:** medium
-**Created:** 2026-09-06 00:28:43 EDT · **Closed:** 2026-09-09 11:28:58 EDT
+**Status:** ✓ closed · **Resolution:** superseded · **Type:** ◆ task · **Task type:** ⨯ bug · **+1 reports:** +13 · **↺ Reopened:** ↺1
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.sase-ws.land--4` · **Size:** medium
+**Created:** 2026-09-06 00:28:43 EDT · **Closed:** 2026-10-26 13:47:41 EDT
+
+## Previously Closed
+
+> ↺ Closed 2026-09-09T15:28:58Z · done
+>
+> (none)
+>
+> Reopened 2026-09-09T23:59:35Z by a +1 from @sase-yz.2--5
 
 <!-- sase:links:start -->
 
@@ -72,6 +80,10 @@ check-full is the monitor-only landing gate (two-speed verification), so every e
 
 [2026-09-09T15:28:58Z · sase-xc] Updated tests/perf/baselines/test_cost_budgets.json using tools/check_test_cost_budgets --suggest --history 8 over the 8 retained 2026-09-09 athena recordings; raised only ace_settle_pilot/parser_create/pilot_pause_delay hard CPU limits. Verified jq parse; tools/check_test_cost_budgets passes latest recording 20260909T143821Z-2284602 with advisories only; all 8 retained cost recordings pass hard budgets; pytest tests/test_test_cost_budgets.py tests/test_test_cost_committed_budgets.py: 42 passed; just check: passed, with scoped tests escalated to the full suite.
 
+[2026-09-20T16:20:55Z · sase-zr.7.land] REPORT RELAYED by the sase-zr.7 land agent (not an independent reproduction, so no +1): epic phase sase-zr.7.5 recorded a PROPOSED FOLLOW-UP on 2026-09-20 that 'just test-cost' hung for over 2 hours in its workspace and never completed, so its explicitly-requested just check-full could not finish and the phase landed on just check plus targeted suites instead. Consistent with this bead's finding that the test-cost budget evaluation is stale/unbounded on a clean tree. Impact: it cost an epic phase its combined-verification evidence.
+
+[2026-10-26T17:47:41Z · 14m] Backlog triage 2026-10-26 (sase 60832648be, sase-core 4121de03): DUPLICATE of sase-j0. Same defect and fix as older in-progress sase-j0 (+38): committed tests/perf/baselines/test_cost_budgets.json hard budgets lag suite growth, so the check-full test-cost budget step fails on clean trees, and the fix is to rebaseline. Still live: the latest athena recording 20260919T182806Z fails 4 hard budgets against master (ace_settle_pilot.cpu, parser_create.cpu, pilot_pause_delay.cpu, subprocess_run.count 53787>52000). Merge this evidence into sase-j0.
+
 ## +1 Evidence
 
 > **+1** by `sase-x7.3.1.land--2` · 2026-09-06 17:01:11 EDT
@@ -119,6 +131,38 @@ check-full is the monitor-only landing gate (two-speed verification), so every e
 >
 > PROPOSED FOLLOW-UP disposition for proposing bead sase-yh.5.4.1 note #1: independently reproduced the existing stale/flapping test-cost hard-budget defect during monitored just check-full on the phase tree. All lints and 39,963 tests passed (14 skipped); only ace_settle_pilot, parser_create, and pilot_pause_delay CPU ceilings failed, while same-day retained records alternate pass/fail under stable call counts and another workspace was concurrently running the cost lane. This is unrelated to sase-yh.5.4's deadline-only source change and is an exact duplicate of sase-xc; no new task created.
 
+> **+1** by `sase-yz.2--5` · 2026-09-09 19:59:35 EDT
+> **Observed since:** 2026-09-09 19:59:35 EDT
+>
+> Verified-after-close reproduction from sase-yz.2 check-full monitor 544spgexwjpz on 2026-09-09: all lint/validation stages passed and the full cost lane reported 40072 passed, 14 skipped, then test-cost hard budgets failed only total_file_cpu_seconds 3186.381 > 3000 tolerated and causes.textual_app_run_test_enter.cpu 868.497 > 862.500 tolerated. The sase-yz.2 diff is confined to usage collector strategy/probe fixtures plus flake-baseline/Justfile maintenance and does not touch Textual App.run_test setup cost, so this corroborates the existing cost-budget baseline defect after its close.
+
+> **+1** by `sase-zt.land` · 2026-09-13 07:00:47 EDT
+> **Observed since:** 2026-09-13 06:51:48 EDT
+>
+> PROPOSED FOLLOW-UP disposition for sase-zt.4 note #1: its monitored full gate passed 41069 tests, then failed ace_page_enter CPU 1064.219 > 1050 and ace_settle_pilot count 8718 > 8600. Land audit confirms the CPU ceiling remains 840 + 25% = 1050; the count ceiling was independently raised to 12000 by monitor rollout commit 638647694b, so that historical count report is resolved. Historical CPU evidence corroborates the existing budget defect, not a fresh full-lane reproduction in this audit. No calibration change and no duplicate task; rerun the full gate after sase-zt remaining work.
+
+> **+1** by `sase-100.4--3` · 2026-09-13 12:26:24 EDT
+> **Observed since:** 2026-09-13 12:19:04 EDT
+>
+> Independent sase-100.4 finish-gate reproduction on host apollo (workspace sase_11). Monitor 8px5smmck4s2 ran `just test-visual tests/ace/tui/visual/test_ace_png_snapshots_refresh_panel.py && just check-full && just test-visual`. Targeted PNG snapshots passed (2 in 13.34s). check-full lints/SASE/plans passed, then the cost lane recorded 41213 passed, 21 skipped, 0 failed in 6061.75s (7 workers, 41233 nodes) as 20260913T161843Z-406131.json. Only the budget-evaluation step failed: collection_cpu 47.977 vs 35 allowed, total_file_cpu 5023.946 vs 3250, plus the usual per-cause CPU ceilings. Counts stayed inside committed limits (ace_page_enter 753/840, textual enter 3905/4500, yaml_load 58663/71000). `tools/check_test_cost_budgets --ci` on that recording exits 0 (CPU becomes advisory). The prior same-day apollo recording 20260913T142442Z-174854.json is the same shape (41233 nodes, 4779 CPU). Do not raise athena-calibrated limits from this apollo sample; this is the standing sase-xc host/budget mismatch, not a sase-100.4 cost regression.
+
+> **+1** by `sase-xe.16.11.7.16.5.5.land` · 2026-09-15 17:18:40 EDT
+> **Observed since:** 2026-09-15 16:56:58 EDT
+>
+> PROPOSED FOLLOW-UP disposition for proposing bead sase-xe.16.11.7.16.5.3 note #2: check-full run 20260915T170253Z passed 41,756 tests (21 skipped) then failed only the established test-cost hard-budget drift, with total_file_cpu_seconds=6703s versus 3250s tolerated and multiple ACE/Textual/parser/YAML CPU buckets over budget. This epic's fleet changes do not explain those suite-wide costs. Exact semantic duplicate of the active stale-budget task; no new task created. A prior parent-lander report also corroborated related timeout/rebudget task sase-11a.
+
+> **+1** by `sase-zr.7.1.1.5.4.2--a` · 2026-09-19 07:30:56 EDT
+> **Observed since:** 2026-09-19 07:17:27 EDT
+>
+> Independent sase-zr.7.1.1.5.4.2 check-full reproduction on host apollo (workspace sase_16). Monitor 1bes2ae4hwtc ran just check-full after leak-detector session-env ignore plus origin/master catch-up at 9cfa20067; later this turn fast-forwarded to 423316a05. The cost lane recorded 43338 passed, 23 skipped, 0 failed in 6685.41s (7 workers, 43360 nodes) as 20260919T111659Z-2429418.json. Leak detector: 0 poisoning changes (65765 warming / 633 cooling / 2799 invalidation filtered). Only the budget-evaluation step failed: collection_cpu 50.678 vs 35 allowed, total_file_cpu 5799.693 vs 3875, ace_page_enter.cpu 1819.320 vs 1187.500, ace_settle_pilot.cpu 689.585 vs 525, parser_create.cpu 150.241 vs 85, pilot_pause_delay.cpu 579.808 vs 462.500, subprocess_run.cpu 73.088 vs 48.750, subprocess_run.count 53216 vs 52000, textual_app_run_test_enter.cpu 1402.992 vs 937.500, yaml_load.cpu 55.928 vs 30. This phase's unique work is requester-recovery tests plus leak-guard/isolation; it does not explain suite-wide ACE/parser/YAML CPU. tools/check_test_cost_budgets --ci would treat CPU as advisory. Do not raise athena-calibrated CPU limits from this apollo sample; this is the standing sase-xc host/budget mismatch. The subprocess_run.count overage is host-independent organic growth for the rebaseline. No budgets or suppressions changed.
+>
+> **References:** file:monitor-retained-log:1bes2ae4hwtc, file:monitor-diagnostic-manifest:1bes2ae4hwtc
+
+> **+1** by `sase-12z.5.land` · 2026-09-20 12:19:39 EDT
+> **Observed since:** 2026-09-20 11:21:47 EDT
+>
+> Independent reproduction forwarded by the land agent for epic sase-12z.5 (2026-09-20). Phase bead sase-12z.5.2 hit two distinct hard cost budgets in tests/perf/baselines/test_cost_budgets.json on clean trees during its check-full runs: (1) causes.subprocess_run.count 53382 vs the committed hard limit 52000, with all 8 retained athena recordings already above it (min/median/max 52043/53137.5/53494); (2) causes.parser_create.cpu 86.383 vs the committed hard limit 68.0 under load (sampled min/median/max 73.085/78.922/86.383 over count 2042-2045). Both were recalibrated locally via --suggest --history 8 (52000->67000 and 68->70) but those edits were never committed, so master still carries the stale ceilings: I confirmed subprocess_run.count_limit is still 52000 and parser_create.cpu_limit still 68.0 at 624a29ea7. Impact: check-full budget evaluation stays red on a clean tree.
+
 ## References
 
 - file:explicit:f4003f52b99267a503bf1f5b
@@ -126,6 +170,8 @@ check-full is the monitor-only landing gate (two-speed verification), so every e
 - file:explicit:b663003900337a9a013cc8da
 - file:explicit:1fa997a5a5daf52abd86ea90
 - file:explicit:cfdd2c7e9c2bc6a7137a14d8
+- file:monitor-retained-log:1bes2ae4hwtc
+- file:monitor-diagnostic-manifest:1bes2ae4hwtc
 
 ## Lineage
 

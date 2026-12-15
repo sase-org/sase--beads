@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-96](README.md) / sase-96.5
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-96.5` · **Size:** small
-**Created:** 2026-07-25 12:15:49 UTC · **Closed:** 2026-07-25 13:12:17 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-96.5` · **Size:** small
+**Created:** 2026-07-25 08:15:49 EDT · **Closed:** 2026-07-25 09:12:17 EDT
 **Plan:** [202607/tmp\_space\_exhaustion.md](https://github.com/sase-org/sase--plans/blob/main/202607/tmp_space_exhaustion.md)
 
 ## Description
@@ -13,8 +13,8 @@
 
 ## Notes
 
-COMMIT: 1b135404
+[2026-07-25T13:13:12Z · bryanbugyi34@gmail.com] COMMIT: 1b135404
 
 ## Dependencies
 
-- **Blocks:** [sase-96.7](sase-96.7.md) ✓
+- **Blocks:** [sase-96.7](sase-96.7.md) ✓ · ⧖ 2026-07-25

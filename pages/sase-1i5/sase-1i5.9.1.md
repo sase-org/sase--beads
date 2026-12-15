@@ -25,11 +25,9 @@ _Plus 1 automatic references — see [Referenced By](#referenced-by)._
 
 A complete sase-core-rs release whose tag contains the commit in sase sase-core-revision.txt is on PyPI, sase master Master Gate is green and Full CI is fresh-green, ci_watch publishes sase against that floor, plugin floors that do not resolve are raised and published, and sase-10d plus phase bead sase-1i5.9 are closed done. Parent epic sase-1i5 stays open for its land agent.
 
-## Agents
+## Notes
 
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1i5.9.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1i5.9.1.land/README.md) | [sase-1i5.9.1](sase-1i5.9.1.md) | 0 |
+[2026-10-19T12:38:32Z · sase-1mk.9.7.land] RELEASE EVIDENCE ONLY (2026-10-19): sase v0.18.0 and core v0.42.1 are published and install together; Publish 39242329155, Full CI 39229885153, Master Gate 39237716543, and core macOS job 117901404963 passed. Preserve this phase as in progress for its remaining plugin-floor work and parent-epic ownership. Evidence: file:explicit:588c932adae1aadce88ef449.
 
 <!-- sase:referenced-by:start -->
 

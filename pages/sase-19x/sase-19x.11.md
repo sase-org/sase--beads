@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202609/card_block_landing_gaps.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202609/card_block_landing_gaps.md
 
@@ -54,20 +54,16 @@ Outcomes:
 
 Follow-up outcomes from the phase notes and previous landing note: .1 #1 PNG fixture and .2 #2 AcePage timeout were declined after current targeted PNG passes; .1 #2 new-subject tall-to-short stale thumb is reproduced and recorded as a DISCOVERED ISSUE on open parent sase-19x, beyond this mode-transition scope; .1 #3 and .4 #1 stale Node Finder epic-symbol proposal was declined because the entry is gone and the function has a non-test caller; .1 #4 broad failure list was declined as an unsized grab-bag, with named cases triaged separately. .2 #1 and .3 #1 Symvision: the child resolved _sync_scrollbar_position and active sase-1ab owns the remaining private import. .3 #2 deck tests: the Ctrl+J node belongs to open flake sase-1a7, and both retired PROC_SHELL enum cases were routed to sase-1ab. .3 #3 benchmark sample-count variance was declined because coalesced paints do not affect the measured in-process cycle time or under-50ms criterion. Epic note #1 from sase-1ap.4.land is fully resolved by the repair child. The child .5.1 #1 proposed three clean-base tests: the PROC_SHELL case and schema-v3 named-proc validator expectation were corroborated on active sase-1ab, while the expanded-header scroll case was corroborated on active sase-th. No distinct unowned follow-up remains for this epic.
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-19x.11.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-19x.11.land.md) | [sase-19x.11](sase-19x.11.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1ap.4.land][1] | Need epic notes before recording the memory regression and scrollbar import | 1 |
+| read-by | [agent:sase-19x.11.5.land][1] | Recheck previous landing note, all descendants, and parent readiness after repair child closed | 2 |
+| read-by | [agent:sase-1ap.4.land][2] | Need epic notes before recording the memory regression and scrollbar import | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ap.4.land/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-19x.11.5.land/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ap.4.land/README.md
 
 <!-- sase:referenced-by:end -->

@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-w](README.md) / sase-w.3
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-w.3`
-**Created:** 2026-04-27 16:16:45 UTC · **Closed:** 2026-04-27 17:09:40 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-w.3`
+**Created:** 2026-04-27 12:16:45 EDT · **Closed:** 2026-04-27 13:09:40 EDT
 **Plan:** [202604/tui\_perf\_overhaul\_1.md](https://github.com/sase-org/sase--plans/blob/main/202604/tui_perf_overhaul_1.md)
 
 ## Description
@@ -13,11 +13,11 @@ Add ChangeSpecSnapshotCache in src/sase/ace/changespec/cache.py keyed by (path, 
 
 ## Dependencies
 
-- **Depends on:** [sase-w.2](sase-w.2.md) ✓
-- **Blocks:** [sase-w.4](sase-w.4.md) ✓
+- **Depends on:** [sase-w.2](sase-w.2.md) ✓ · ⧖ 2026-04-27
+- **Blocks:** [sase-w.4](sase-w.4.md) ✓ · ⧖ 2026-04-27
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`e180e93`](https://github.com/sase-org/sase/commit/e180e93796d728b1dc43c0cd6396abae2d086688) | feat(ace/tui/perf): ChangeSpec snapshot cache + query context + graph index (sase-w.3) | [sase-w.3](sase-w.3.md) | 2026-04-27 17:10:44 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`e180e93`](https://github.com/sase-org/sase/commit/e180e93796d728b1dc43c0cd6396abae2d086688) | feat(ace/tui/perf): ChangeSpec snapshot cache + query context + graph index (sase-w.3) | [sase-w.3](sase-w.3.md) | 2026-04-27 13:10:44 EDT |

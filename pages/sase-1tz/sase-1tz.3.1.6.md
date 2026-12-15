@@ -23,12 +23,6 @@ tg_transport: in sase-telegram, plain-text fallback fires only for an entity-par
 
 - **Blocks:** [sase-1tz.3.1.7](sase-1tz.3.1.7.md) ✓ · ⧖ 2026-11-20
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1tz.3.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1tz.3.1.6/README.md) | [sase-1tz.3.1.6](sase-1tz.3.1.6.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202611/bead_k_preview.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202611/bead_k_preview.md
 
@@ -94,8 +94,10 @@ flowchart TD
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1sy.1][1] | Need parent epic status and notes before implementing peek | 1 |
 | read-by | [agent:sase-1sy.3][2] | Need parent epic context and decisions | 1 |
+| read-by | [agent:sase-1sy.land--1][3] | Confirm the completed epic is closed and has no parent after the approved plan is marked done. | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1sy.1/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1sy.3/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1sy.land.md
 
 <!-- sase:referenced-by:end -->

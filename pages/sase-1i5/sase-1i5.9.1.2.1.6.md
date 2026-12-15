@@ -23,9 +23,3 @@ visual: fix the four Reply-card navigation failures and snippet finder failure, 
 
 - **Depends on:** [sase-1i5.9.1.2.1.5](sase-1i5.9.1.2.1.5.md) ✓ · ⧖ 2026-10-08
 - **Blocks:** [sase-1i5.9.1.2.1.7](sase-1i5.9.1.2.1.7.md) ◐ · ⧖ 2026-10-08
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1i5.9.1.2.1.6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1i5.9.1.2.1.6.md) | [sase-1i5.9.1.2.1.6](sase-1i5.9.1.2.1.6.md) | 0 |

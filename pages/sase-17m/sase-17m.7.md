@@ -22,18 +22,6 @@ telegram: move the /show session kind, formatting, help, docs, and tests to the 
 - **Depends on:** [sase-17m.4](sase-17m.4.md) ✓ · ⧖ 2026-09-23
 - **Blocks:** [sase-17m.8](sase-17m.8.md) ✓ · ⧖ 2026-09-23
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-17m.7](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-17m.7.md) | [sase-17m.7](sase-17m.7.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| sase-telegram | [`sase-telegram@5daae9d`](https://github.com/sase-org/sase-telegram/commit/5daae9d0639daf994db2a894aac64b3051c603af) | feat(telegram): cut /show over to agent-session APIs | [sase-17m.7](sase-17m.7.md) | 2026-09-25 00:55:26 EDT |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

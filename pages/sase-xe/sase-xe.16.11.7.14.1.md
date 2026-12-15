@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-xe.16.11.7.14](sase-xe.16.11.7.14.md) / sase-xe.16.11.7.14.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.athena.0it` · **Assignee:** `sase-xe.16.11.7.14.1` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0it](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0it.md) · **Assignee:** `sase-xe.16.11.7.14.1` · **Size:** large
 **Created:** 2026-09-10 13:39:03 EDT · **Closed:** 2026-09-10 14:45:59 EDT
 **Plan:** [202609/fleet\_stale\_remote\_rows.md](https://github.com/sase-org/sase--plans/blob/main/202609/fleet_stale_remote_rows.md)
 
@@ -34,10 +34,22 @@ PROPOSED FOLLOW-UP: scripts/check.sh's PYO3_PYTHON auto-selection finds a qualif
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-xe.16.11.7.14.1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-xe.16.11.7.14.1.md) | [sase-xe.16.11.7.14.1](sase-xe.16.11.7.14.1.md) | 1 |
+| [bbugyi200.athena.sase-xe.16.11.7.14.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-xe.16.11.7.14.1.md) | [sase-xe.16.11.7.14.1](sase-xe.16.11.7.14.1.md) | 1 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@270e501`](https://github.com/sase-org/sase-core/commit/270e50168391d38a32083f12ebac5afda0a8247d) | feat(fleet): bound owner-side presentation and derive honest freshness | [sase-xe.16.11.7.14.1](sase-xe.16.11.7.14.1.md) | 2026-09-10 14:47:06 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1aq.10.7.2][1] | Need stale-row chain for viewer_matrix audit | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1aq.10.7.2/README.md
+
+<!-- sase:referenced-by:end -->

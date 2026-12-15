@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1i4](README.md) / sase-1i4.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.5s](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.5s.md) · **Assignee:** `sase-1i4.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.5s` · **Assignee:** `sase-1i4.3` · **Size:** medium
 **Created:** 2026-10-08 06:37:36 EDT · **Closed:** 2026-10-08 09:48:11 EDT
 **Plan:** [202610/agent\_scope\_leak\_reaping.md](https://github.com/sase-org/sase--plans/blob/main/202610/agent_scope_leak_reaping.md)
 
@@ -45,8 +45,8 @@ scope-reaper: add a checks-routine job that discovers sase-agent scopes with no 
 | read-by | [agent:sase-1i4.land][2] | Need proposed follow-up notes before close | 2 |
 | read-by | [agent:toobig-7d.agent_list_entry_builder.0--2][3] | Confirm bead closed before filing stale-whitelist follow-up | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1i4.3.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1i4.land/README.md
-[3]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.toobig-7d.agent_list_entry_builder.0.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1i4.3.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1i4.land/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.toobig-7d.agent_list_entry_builder.0.md
 
 <!-- sase:referenced-by:end -->

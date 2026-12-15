@@ -2,9 +2,17 @@
 
 [Bead Pages](../README.md) / sase-iq
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **+1 reports:** +9
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-ii](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-ii/README.md) · **Assignee:** `sase-iq` · **Size:** large
-**Created:** 2026-08-10 09:26:57 EDT · **Closed:** 2026-08-10 10:25:32 EDT
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** · untyped · **+1 reports:** +11 · **↺ Reopened:** ↺1
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-ii](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-ii/README.md) · **Size:** large
+**Created:** 2026-08-10 09:26:57 EDT · **Closed:** 2026-08-10 11:20:14 EDT
+
+## Previously Closed
+
+> ↺ Closed 2026-08-10T14:25:32Z · done
+>
+> (none)
+>
+> Reopened 2026-08-10T14:27:11Z by a +1 from @x2
 
 ## Description
 
@@ -33,6 +41,8 @@ Scope: tools/run_pytest's cost-mode arg assembly (the `main(["cost", ...])` path
 [2026-08-10T14:19:05Z · x0] SUPPLEMENTARY (same reporter as the 2026-08-10 task-launch prompt +1): just check-full on origin/master 9fddbbe77 plus local prompt/doc diff also failed tests/test_run_pytest_main.py::test_main_ace_page_group_isolation_uses_manifest_without_recorders, matching this bead's existing note about inherited cost-lane health recorder state leaking into modes that expect no recorder. Same root cause as the cost-mode HEALTH_PLUGIN_MODULE failure; unrelated to bd/work_task/#commit removal.
 
 [2026-08-10T14:25:32Z · sase-iq] Implemented cost-mode health recorder contract and ACE isolation env cleanup; verified with just install, focused pytest nodes, cost-lane reproduction, and just check.
+
+[2026-08-10T15:20:14Z · sase-iy.1] Closeout re-verification on current origin/master a9770ee19 after just install: .venv/bin/python -m pytest -q -p no:randomly tests/ace/tui/test_tasks_pane_store.py::test_following_a_live_store_row_bypasses_the_mtime_cache tests/test_run_pytest_main.py::test_main_cost_mode_arms_cost_and_health_recorders tests/test_run_pytest_main.py::test_main_ace_page_group_isolation_uses_manifest_without_recorders -> 4 passed in 3.26s. Fix commit 1417de7db (test: update cost mode recorder contracts) is an ancestor of origin/master. The bead's original node test_main_cost_mode_arms_only_the_cost_recorder was intentionally replaced by test_main_cost_mode_arms_cost_and_health_recorders, and the companion ACE page group isolation recorder-env node now passes. The reopening +1 from x2 at 2026-08-10T14:27:11Z came from runner-slot queue display ordering verification on a tree that did not contain the landed cost-recorder contract update; superseded by current-master verification.
 
 ## +1 Evidence
 
@@ -72,6 +82,14 @@ Scope: tools/run_pytest's cost-mode arg assembly (the `main(["cost", ...])` path
 >
 > Independent recurrence while implementing task_agent_plan_lane on 2026-08-10: the required just check passed all lint/validation gates, then its scoped pytest lane failed tests/test_run_pytest_main.py::test_main_cost_mode_arms_only_the_cost_recorder with the same assertion that runner.HEALTH_PLUGIN_MODULE is present in the cost-mode command. Focused associated-plan/model/widget suites passed (122 passed), and this patch only touches task-agent associated-plan enrichment, SASE CONTEXT rendering tests, and docs. A direct rerun of the three failed scoped nodes reproduced only this node; the commits-filter and Hypothesis health-check failures passed on rerun.
 
+> **+1** by `x2` · 2026-08-10 10:27:11 EDT
+>
+> Independent reproduction while verifying runner-slot queue display ordering on 2026-08-10. Required just check escalated to the full non-visual suite and failed tests/test_run_pytest_main.py::test_main_cost_mode_arms_only_the_cost_recorder with the same assertion: runner.HEALTH_PLUGIN_MODULE was present in the cost-mode command. Serial rerun of the exact node reproduced deterministically. This patch touches runner-slot display ordering, queue rendering/docs, and related tests, not tools/run_pytest or cost-mode command assembly.
+
+> **+1** by `x3` · 2026-08-10 10:42:42 EDT
+>
+> Independent reproduction during distinct_notification_tab_icons verification on 2026-08-10: full non-visual just test failed tests/test_run_pytest_main.py::test_main_cost_mode_arms_only_the_cost_recorder with the same assertion that runner.HEALTH_PLUGIN_MODULE is present in the cost-mode command. This patch touches notification tab icon rendering/resolution, Rust notification tab icon donation, doctor config checks, docs, and notification tests; it does not touch tools/run_pytest or tests/test_run_pytest_main.py.
+
 ## Lineage
 
 ```mermaid
@@ -83,7 +101,7 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-iq](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-iq.md) | [sase-iq](README.md) | 1 |
+| [bbugyi200.athena.sase-iq](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-iq.md) | [sase-iq](README.md) | 1 |
 
 ## Commits
 

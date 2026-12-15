@@ -14,7 +14,7 @@
 | --- | --- | --- |
 | related | [bead:sase-li][1] | sase-li's silent event deletion is what the shrink guard defends against; keep that protection while making the guard read only changed/new streams |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-li/README.md
 
@@ -76,7 +76,13 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:research.2e.final][1] | Check status of related in-flight bead work for consolidated bead-daemon research report | 1 |
+| read-by | [agent:research.3u.cld][2] | bead-store perf research: when/how the guard fix landed | 2 |
+| read-by | [agent:research.3u.grk][3] | Need status of the integrity-guard walk follow-up from Sep 2026 bead-speedup research, to see whether that 20s write cost still exists | 1 |
+| read-by | [agent:sase-17q][4] | Need the task scope | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.2e.final/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.3u.cld/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.3u.grk/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-17q/README.md
 
 <!-- sase:referenced-by:end -->

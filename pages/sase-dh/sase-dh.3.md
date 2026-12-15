@@ -4,7 +4,7 @@
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.rh](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.rh/README.md) · **Assignee:** `sase-dh.3` · **Size:** medium
-**Created:** 2026-08-01 15:07:01 UTC · **Closed:** 2026-08-01 17:08:43 UTC
+**Created:** 2026-08-01 11:07:01 EDT · **Closed:** 2026-08-01 13:08:43 EDT
 **Plan:** [202608/artifact\_persistence\_sidecars.md](https://github.com/sase-org/sase--plans/blob/main/202608/artifact_persistence_sidecars.md)
 
 ## Description
@@ -25,9 +25,9 @@ archive: write prompts/<YYYYMM>/ and artifacts/<YYYYMM>/ into the agents sidecar
 
 ## Dependencies
 
-- **Depends on:** [sase-dh.1](sase-dh.1.md) ✓
-- **Depends on:** [sase-dh.2](sase-dh.2.md) ✓
-- **Blocks:** [sase-dh.4](sase-dh.4.md) ✓
+- **Depends on:** [sase-dh.1](sase-dh.1.md) ✓ · ⧖ 2026-08-01
+- **Depends on:** [sase-dh.2](sase-dh.2.md) ✓ · ⧖ 2026-08-01
+- **Blocks:** [sase-dh.4](sase-dh.4.md) ✓ · ⧖ 2026-08-01
 
 ## Agents
 
@@ -37,6 +37,6 @@ archive: write prompts/<YYYYMM>/ and artifacts/<YYYYMM>/ into the agents sidecar
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`149b57e`](https://github.com/sase-org/sase/commit/149b57e4f42fa70fa2bda7dde41a760cc3cc6c53) | feat: archive committed prompts and artifacts | [sase-dh.3](sase-dh.3.md) | 2026-08-01 17:11:23 |
+| sase | [`149b57e`](https://github.com/sase-org/sase/commit/149b57e4f42fa70fa2bda7dde41a760cc3cc6c53) | feat: archive committed prompts and artifacts | [sase-dh.3](sase-dh.3.md) | 2026-08-01 13:11:23 EDT |

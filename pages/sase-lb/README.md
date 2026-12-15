@@ -2,9 +2,29 @@
 
 [Bead Pages](../README.md) / sase-lb
 
-**Status:** ◐ in_progress · **Type:** ◆ task
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-l2.land--1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-l2.land.md) · **Assignee:** `015` · **Size:** large
-**Created:** 2026-08-13 15:43:31 EDT
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** · untyped
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-l2.land--1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-l2.land.md) · **Assignee:** `015` · **Size:** large
+**Created:** 2026-08-13 15:43:31 EDT · **Closed:** 2026-08-24 13:30:37 EDT
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:sase-hc][1] | 'sase commit's before-commit hook closes a phase bead while its agent is still working' is the same class of defect (SASE acting on a resource whose owning agent is still live); its liveness-check approach may be reusable here. |
+| related | [bead:sase-l6.1][2] | the concurrently-RUNNING phase worker whose in-flight edit surfaced this. Its uncommitted change was deliberately left untouched by sase-l2.land; sase-l6.1 owns and will commit it. |
+| related | [bead:sase-lj][3] | 'Workspace allocator hands a sase_<N> clone to a second agent while another agent is still RUNNING in it' is a different defect in the same workspace-claim subsystem; a fix here should not assume the allocator's claims are authoritative. |
+| related | [bead:sase-ly][4] | 'Workspace allocator hands a sase_<N> clone to a second agent while another agent is still RUNNING in it'. Same family of concurrent-agent workspace-safety defects; a fix that makes repo open non-destructive should be checked against the... |
+| related | [bead:sase-r4][5] | Workspace allocator hands a sase_<N> clone to a second agent while another agent is still RUNNING in it. Same occupancy subsystem, different defect: sase-lb is about the allocator's real-world behavior, this bead is about a unit test rea... |
+
+[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-hc/README.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-l6/sase-l6.1.md
+[3]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-lj/README.md
+[4]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-ly/README.md
+[5]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-r4/README.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -28,11 +48,15 @@ Workspace allocation must not hand a sase_<N> directory to a second agent while 
 
 [2026-08-13T19:44:23Z · sase-l2.land--1] RELATED: sase-l6.1 — the concurrently-RUNNING phase worker whose in-flight edit surfaced this. Its uncommitted change was deliberately left untouched by sase-l2.land; sase-l6.1 owns and will commit it.
 
+[2026-08-25T21:59:56Z · bryanbugyi34@gmail.com] MIGRATED: linked as related/sase-hc
+
+[2026-08-25T21:59:57Z · bryanbugyi34@gmail.com] MIGRATED: linked as related/sase-l6.1
+
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["sase-lb: Workspace allocator hands a sase_&lt;N&gt; clone to a second agent while another agent is still RUNNING in it [in_progress]"]
+    n0["sase-lb: Workspace allocator hands a sase_&lt;N&gt; clone to a second agent while another agent is still RUNNING in it [closed]"]
     n1["sase-lb.1: One live agent per numbered workspace — close the monitor claim hole [closed]"]
     n2["sase-lb.1.1: Record the agent's real workspace number in agent_meta.json [closed]"]
     n3["sase-lb.1.2: Authoritative workspace-directory to workspace-number lookup [closed]"]
@@ -70,7 +94,7 @@ flowchart TD
 | [bbugyi200.athena.sase-lb.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-lb.1.5/README.md) | [sase-lb.1.5](sase-lb.1.5.md) | 1 |
 | [bbugyi200.athena.sase-lb.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-lb.1.6/README.md) | [sase-lb.1.6](sase-lb.1.6.md) | 1 |
 | [bbugyi200.athena.sase-lb.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-lb.1.7/README.md) | [sase-lb.1.7](sase-lb.1.7.md) | 1 |
-| [bbugyi200.athena.sase-lb.1.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-lb.1.land.md) | [sase-lb.1](sase-lb.1.md) | 2 |
+| [bbugyi200.athena.sase-lb.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-lb.1.land.md) | [sase-lb.1](sase-lb.1.md) | 2 |
 
 ## Commits
 

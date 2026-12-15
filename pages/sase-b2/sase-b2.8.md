@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-b2](README.md) / sase-b2.8
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b2.8` · **Size:** small
-**Created:** 2026-07-30 01:33:48 UTC · **Closed:** 2026-07-30 03:29:45 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b2.8` · **Size:** small
+**Created:** 2026-07-29 21:33:48 EDT · **Closed:** 2026-07-29 23:29:45 EDT
 **Plan:** [202607/bead\_and\_agent\_artifact\_refs.md](https://github.com/sase-org/sase--plans/blob/main/202607/bead_and_agent_artifact_refs.md)
 
 ## Description
@@ -19,10 +19,10 @@ docs: update the artifact-reference, ACE, editor, beads, and agents-sidecar docu
 
 ## Dependencies
 
-- **Depends on:** [sase-b2.3](sase-b2.3.md) ✓
-- **Depends on:** [sase-b2.5](sase-b2.5.md) ✓
-- **Depends on:** [sase-b2.7](sase-b2.7.md) ✓
-- **Blocks:** [sase-b2.9](sase-b2.9.md) ✓
+- **Depends on:** [sase-b2.3](sase-b2.3.md) ✓ · ⧖ 2026-07-29
+- **Depends on:** [sase-b2.5](sase-b2.5.md) ✓ · ⧖ 2026-07-29
+- **Depends on:** [sase-b2.7](sase-b2.7.md) ✓ · ⧖ 2026-07-29
+- **Blocks:** [sase-b2.9](sase-b2.9.md) ✓ · ⧖ 2026-07-29
 
 ## Agents
 
@@ -32,6 +32,6 @@ docs: update the artifact-reference, ACE, editor, beads, and agents-sidecar docu
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`34b2f7f`](https://github.com/sase-org/sase/commit/34b2f7f2fdb1038d2c0ff3b82300a9b199b34732) | docs: document bead and agent artifact refs | [sase-b2.8](sase-b2.8.md) | 2026-07-30 03:31:40 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`34b2f7f`](https://github.com/sase-org/sase/commit/34b2f7f2fdb1038d2c0ff3b82300a9b199b34732) | docs: document bead and agent artifact refs | [sase-b2.8](sase-b2.8.md) | 2026-07-29 23:31:40 EDT |

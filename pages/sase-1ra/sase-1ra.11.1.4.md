@@ -15,9 +15,3 @@ scheduler: register the boot-recovery job and durable proc submission, retain pe
 
 - **Depends on:** [sase-1ra.11.1.3](sase-1ra.11.1.3.md) ◐ · ⧖ 2026-11-04
 - **Blocks:** [sase-1ra.11.1.5](sase-1ra.11.1.5.md) ◐ · ⧖ 2026-11-04
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1ra.11.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ra.11.1.4/README.md) | [sase-1ra.11.1.4](sase-1ra.11.1.4.md) | 0 |

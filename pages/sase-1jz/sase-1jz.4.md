@@ -18,8 +18,16 @@ rebaseline: on the integrated tip, regenerate the remaining legitimately stale g
 - **Depends on:** [sase-1jz.3](sase-1jz.3.md) ◐ · ⧖ 2026-10-11
 - **Blocks:** [sase-1jz.5](sase-1jz.5.md) ◐ · ⧖ 2026-10-11
 
-## Agents
+<!-- sase:referenced-by:start -->
 
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1jz.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1jz.4/README.md) | [sase-1jz.4](sase-1jz.4.md) | 0 |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:103][1] | Determine v0.18.0 release blockers for PyPI release research | 2 |
+| read-by | [agent:sase-1kx.2--1][2] | See if unrelated visual rebaseline already tracks these goldens | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.103/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1kx.2.md
+
+<!-- sase:referenced-by:end -->

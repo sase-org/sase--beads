@@ -13,7 +13,7 @@ ga: delete the flag's Off branches and close the flag bead. Finish user docs, he
 
 ## Notes
 
-[2026-09-30T02:36:20Z · sase-1ck.10] PROPOSED FOLLOW-UP: same-text @attachment reuse rejected — note with @./shot.png plus @attachment:shot.png fails core one-to-one manifest validation (tokens [shot.png x2] vs manifest [shot.png]); reproduces on pristine base binary with flag on; suspect sase-core validate_note_attachment_manifest multiset comparison vs the grammar same-text reuse rule -r Recording pre-existing defect found in ga sweep
+[2026-09-30T02:36:20Z · sase-1ck.10] PROPOSED FOLLOW-UP: same-text @attachment reuse rejected — note with @./shot.png plus [shot.png] fails core one-to-one manifest validation (tokens [shot.png x2] vs manifest [shot.png]); reproduces on pristine base binary with flag on; suspect sase-core validate_note_attachment_manifest multiset comparison vs the grammar same-text reuse rule -r Recording pre-existing defect found in ga sweep
 
 [2026-09-30T02:40:20Z · sase-1ck.10] PROPOSED FOLLOW-UP: show -i cells crashes on TTY with multi-attachment bead — pager attached-target span exceeds body length (span 16767:16777 vs body ~4360, bead:tmp-1); reproduces on clean base tree in tmux PTY with flag on; piped show degrades fine; suspect show_images cell-thumbnail span accounting -r Recording pre-existing defect found in ga sweep
 
@@ -25,7 +25,7 @@ ga: delete the flag's Off branches and close the flag bead. Finish user docs, he
 
 [2026-09-30T02:56:25Z · sase-1ck.10] PROPOSED FOLLOW-UP: attachments in bead descriptions and sase bead create (-d/-f values) -r Ga follow-up from epic plan
 
-[2026-09-30T02:56:36Z · sase-1ck.10] PROPOSED FOLLOW-UP: @attachment:<bead>/<name> prompt expansion and cross-bead reuse -r Ga follow-up from epic plan
+[2026-09-30T02:56:36Z · sase-1ck.10] PROPOSED FOLLOW-UP: [\<bead\>/\<name]> prompt expansion and cross-bead reuse -r Ga follow-up from epic plan
 
 [2026-09-30T02:56:47Z · sase-1ck.10] PROPOSED FOLLOW-UP: fold sase artifact create --bead into attachments -r Ga follow-up from epic plan
 

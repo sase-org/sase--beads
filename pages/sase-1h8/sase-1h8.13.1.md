@@ -39,12 +39,6 @@ Child epic sase-1h8.13.1.9 delivered all of it and just closed: (a) every ordina
 
 Rechecks this turn: all 8 phases and child epic sase-1h8.13.1.9 closed; epic-symbols clean for sase-1h8.13.1; plan Landing section re-read; post-child drift clean - sase-core HEAD == 2d009388 (only this tale's uncommitted lock_wait_ms normalization + golden-file split, verified by sase tool run check 9cf66105568384cf112faf7137b2780a green), sase has only 3b3d876911 + 6bc2a18bbc (plugin/ACE surface, no bead-mutation files). just symvision in sase shows only 3 pre-existing findings from 3b3d876911 (plugin snapshot/completion symbols), untouched by this epic.
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1h8.13.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1h8.13.1.land.md) | [sase-1h8.13.1](sase-1h8.13.1.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

@@ -2,10 +2,22 @@
 
 [Bead Pages](../README.md) / sase-9q
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-9q.land`
-**Created:** 2026-07-26 10:06:46 UTC · **Closed:** 2026-07-26 16:24:31 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-9q.land`
+**Created:** 2026-07-26 06:06:46 EDT · **Closed:** 2026-07-26 12:24:31 EDT
 **Plan:** [sase/repos/plans/202607/raw\_placeholder\_inputs.md](https://github.com/sase-org/sase--plans/blob/main/sase/repos/plans/202607/raw_placeholder_inputs.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202607/raw_placeholder_inputs.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202607/raw_placeholder_inputs.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -13,15 +25,15 @@ Submitting a prompt that contains raw `<placeholder>` tags opens one page that c
 
 ## Phases
 
-| Bead | Title | Status | Size | Agents | Commits |
-|---|---|---|---|---:|---:|
-| [sase-9q.1](sase-9q.1.md) | Raw-placeholder rules and transforms in sase-core | ✓ closed | medium | 1 | 1 |
-| [sase-9q.2](sase-9q.2.md) | Python facade and raw-only placeholder semantics | ✓ closed | small | 1 | 1 |
-| [sase-9q.3](sase-9q.3.md) | Unified prompt input plan and placeholder substitution | ✓ closed | small | 0 | 1 |
-| [sase-9q.4](sase-9q.4.md) | Prompt Inputs panel | ✓ closed | medium | 1 | 1 |
-| [sase-9q.5](sase-9q.5.md) | Wire collection into the prompt-bar launch path | ✓ closed | small | 1 | 1 |
-| [sase-9q.6](sase-9q.6.md) | Placeholders become xprompt input arguments | ✓ closed | medium | 0 | 1 |
-| [sase-9q.7](sase-9q.7.md) | Documentation, help popup, and end-to-end check | ✓ closed | small | 1 | 1 |
+| Bead | Title | Status | Size | Created | Agents | Commits |
+|---|---|---|---|---|---:|---:|
+| [sase-9q.1](sase-9q.1.md) | Raw-placeholder rules and transforms in sase-core | ✓ closed | medium | 2026-07-26 | 1 | 1 |
+| [sase-9q.2](sase-9q.2.md) | Python facade and raw-only placeholder semantics | ✓ closed | small | 2026-07-26 | 1 | 1 |
+| [sase-9q.3](sase-9q.3.md) | Unified prompt input plan and placeholder substitution | ✓ closed | small | 2026-07-26 | 0 | 1 |
+| [sase-9q.4](sase-9q.4.md) | Prompt Inputs panel | ✓ closed | medium | 2026-07-26 | 1 | 1 |
+| [sase-9q.5](sase-9q.5.md) | Wire collection into the prompt-bar launch path | ✓ closed | small | 2026-07-26 | 1 | 1 |
+| [sase-9q.6](sase-9q.6.md) | Placeholders become xprompt input arguments | ✓ closed | medium | 2026-07-26 | 0 | 1 |
+| [sase-9q.7](sase-9q.7.md) | Documentation, help popup, and end-to-end check | ✓ closed | small | 2026-07-26 | 1 | 1 |
 
 ## Lineage
 
@@ -60,19 +72,18 @@ flowchart TD
 | [bbugyi200.athena.sase-9q.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-9q.4/README.md) | [sase-9q.4](sase-9q.4.md) | 1 |
 | [bbugyi200.athena.sase-9q.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-9q.5/README.md) | [sase-9q.5](sase-9q.5.md) | 1 |
 | [bbugyi200.athena.sase-9q.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-9q.7/README.md) | [sase-9q.7](sase-9q.7.md) | 1 |
-| [bbugyi200.athena.sase-9q.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-9q.land/README.md) | [sase-9q](README.md) | 2 |
-| [bbugyi200.athena.sase-9q.land--code](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-9q.land.md#member-code) | [sase-9q](README.md) | 0 |
+| [bbugyi200.athena.sase-9q.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-9q.land.md) | [sase-9q](README.md) | 2 |
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`sase-core@61f4162`](https://github.com/sase-org/sase-core/commit/61f41627ec1e56730e2b3ae542c292b6ac57ca2b) | feat(editor): add raw placeholder transforms (sase-9q.1) | [sase-9q.1](sase-9q.1.md) | 2026-07-26 10:25:10 |
-| [`aedbb6b`](https://github.com/sase-org/sase/commit/aedbb6b07ad73fb4c61c4c02db2e0d3e71d8029f) | feat(xprompt): add raw placeholder facade (sase-9q.2) | [sase-9q.2](sase-9q.2.md) | 2026-07-26 11:06:51 |
-| [`73269f8`](https://github.com/sase-org/sase/commit/73269f8e47a788be43ec5d2c6f5ebd5768a6b345) | feat: add prompt input plan for raw placeholders (sase-9q.3) | [sase-9q.3](sase-9q.3.md) | 2026-07-26 11:38:49 |
-| [`5654ed2`](https://github.com/sase-org/sase/commit/5654ed2bd7a19bafb60f42730de84038c699617b) | feat(xprompt): convert placeholders to input arguments (sase-9q.6) | [sase-9q.6](sase-9q.6.md) | 2026-07-26 11:49:49 |
-| [`1106561`](https://github.com/sase-org/sase/commit/11065612bcdb544d9f1e41036b9f23d9ad950898) | feat(tui): add unified prompt inputs panel (sase-9q.4) | [sase-9q.4](sase-9q.4.md) | 2026-07-26 12:29:13 |
-| [`2ce0f95`](https://github.com/sase-org/sase/commit/2ce0f956da2facb017cfcb5f1874388fb10e2b5c) | feat(tui): collect prompt inputs on prompt-bar submit (sase-9q.5) | [sase-9q.5](sase-9q.5.md) | 2026-07-26 12:53:37 |
-| [`a397e5b`](https://github.com/sase-org/sase/commit/a397e5b6bef5c0d46749bb8e47c8c9ed6b1a856c) | docs: document raw placeholder prompt inputs (sase-9q.7) | [sase-9q.7](sase-9q.7.md) | 2026-07-26 14:52:23 |
-| [`f5f30f9`](https://github.com/sase-org/sase/commit/f5f30f91e6f5c76b02d58b371d64761910448e39) | feat(ace): honor xprompt placeholder argument toggle (sase-9q) | [sase-9q](README.md) | 2026-07-26 16:28:25 |
-| [`sase--plans@3f89ac9`](https://github.com/sase-org/sase--plans/commit/3f89ac9e8acc0496c69ef4e1cbf8eb2e90140ada) | chore(plans): mark raw placeholder epic complete (sase-9q) | [sase-9q](README.md) | 2026-07-26 16:37:52 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@61f4162`](https://github.com/sase-org/sase-core/commit/61f41627ec1e56730e2b3ae542c292b6ac57ca2b) | feat(editor): add raw placeholder transforms (sase-9q.1) | [sase-9q.1](sase-9q.1.md) | 2026-07-26 06:25:10 EDT |
+| sase | [`aedbb6b`](https://github.com/sase-org/sase/commit/aedbb6b07ad73fb4c61c4c02db2e0d3e71d8029f) | feat(xprompt): add raw placeholder facade (sase-9q.2) | [sase-9q.2](sase-9q.2.md) | 2026-07-26 07:06:51 EDT |
+| sase | [`73269f8`](https://github.com/sase-org/sase/commit/73269f8e47a788be43ec5d2c6f5ebd5768a6b345) | feat: add prompt input plan for raw placeholders (sase-9q.3) | [sase-9q.3](sase-9q.3.md) | 2026-07-26 07:38:49 EDT |
+| sase | [`5654ed2`](https://github.com/sase-org/sase/commit/5654ed2bd7a19bafb60f42730de84038c699617b) | feat(xprompt): convert placeholders to input arguments (sase-9q.6) | [sase-9q.6](sase-9q.6.md) | 2026-07-26 07:49:49 EDT |
+| sase | [`1106561`](https://github.com/sase-org/sase/commit/11065612bcdb544d9f1e41036b9f23d9ad950898) | feat(tui): add unified prompt inputs panel (sase-9q.4) | [sase-9q.4](sase-9q.4.md) | 2026-07-26 08:29:13 EDT |
+| sase | [`2ce0f95`](https://github.com/sase-org/sase/commit/2ce0f956da2facb017cfcb5f1874388fb10e2b5c) | feat(tui): collect prompt inputs on prompt-bar submit (sase-9q.5) | [sase-9q.5](sase-9q.5.md) | 2026-07-26 08:53:37 EDT |
+| sase | [`a397e5b`](https://github.com/sase-org/sase/commit/a397e5b6bef5c0d46749bb8e47c8c9ed6b1a856c) | docs: document raw placeholder prompt inputs (sase-9q.7) | [sase-9q.7](sase-9q.7.md) | 2026-07-26 10:52:23 EDT |
+| sase | [`f5f30f9`](https://github.com/sase-org/sase/commit/f5f30f91e6f5c76b02d58b371d64761910448e39) | feat(ace): honor xprompt placeholder argument toggle (sase-9q) | [sase-9q](README.md) | 2026-07-26 12:28:25 EDT |
+| sase--plans | [`sase--plans@3f89ac9`](https://github.com/sase-org/sase--plans/commit/3f89ac9e8acc0496c69ef4e1cbf8eb2e90140ada) | chore(plans): mark raw placeholder epic complete (sase-9q) | [sase-9q](README.md) | 2026-07-26 12:37:52 EDT |

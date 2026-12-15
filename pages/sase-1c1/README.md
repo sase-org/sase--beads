@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-1c1
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** superseded · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0ti](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0ti.md) · **Assignee:** `sase-1c1.land`
-**Created:** 2026-09-28 07:09:22 EDT
+**Created:** 2026-09-28 07:09:22 EDT · **Closed:** 2026-10-19 08:52:17 EDT
 **Plan:** [202609/master\_ci\_green\_and\_0\_18\_release.md](https://github.com/sase-org/sase--plans/blob/main/202609/master_ci_green_and_0_18_release.md)
 
 <!-- sase:links:start -->
@@ -14,14 +14,32 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202609/master_ci_green_and_0_18_release.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:sase-1gd][2] | Green-master-CI epic; this deterministic parser help test failure is in the CI suite |
+
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202609/master_ci_green_and_0_18_release.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1gd/README.md
 
 <!-- sase:links:end -->
 
 ## Description
 
 sase-core-rs 0.36.0 and sase 0.18.0 are live on PyPI and install cleanly from a fresh venv. They get there through the normal release path: Master Gate green on master HEAD, a green Full CI no older than 6 hours, the core-floor smoke on PR #299, and ci_watch merging #299. Full CI is restructured so that measurement and soak lanes can no longer block a release.
+
+## Notes
+
+[2026-10-01T17:28:43Z · 0uw] green_master_ci_repair: stop-the-line repair commit implementing plan 202610/green_master_ci_repair.md (items 1-18, four PNG goldens refreshed); watch Master Gate on landed SHA then trigger Full CI to confirm green.
+
+[2026-10-04T11:26:24Z · sase-1fv.2--1] DISCOVERED ISSUE: just check lint (symvision) reports NEW unused-public reset_oom_baseline in src/sase/axe/runner_kill_provenance.py on clean master 9fe4405683 (tests-only); same file has KNOWN unused KillProvenance/classify_runner_kill/format_kill_classification/oom_kill_evidence. Observed in sase-1fv.2 tool run 0ccd39e44d3b0ec9a2ef99ec7b0ea9b5. Related sase-1ay.
+
+[2026-10-04T13:33:39Z · sase-1fu.land] DISCOVERED ISSUE: sase-1fu.3 note #1 independently reported the same five pre-existing Symvision unused-public symbols in src/sase/axe/runner_kill_provenance.py (KillProvenance, classify_runner_kill, format_kill_classification, oom_kill_evidence, reset_oom_baseline). sase-1fu did not change that file. ToolRun 36fe89baea7b23b1af881edd8a1f96af classified all five KNOWN under witness a0f7a0a8506dc6222c50650d47dd4f95. This corroborates note #2. No separate task.
+
+[2026-10-04T15:35:52Z · sase-1fv.5--1] DISCOVERED ISSUE: sase-1fv.5 independently reproduced the same five unused-public Symvision symbols in src/sase/axe/runner_kill_provenance.py after a private-import mask was lifted. Task bead sase-1g0 now tracks the file-level failure. This phase does not touch that file.
+
+[2026-10-06T12:34:14Z · sase-1eq.12.land] DISCOVERED ISSUE / RELEASE INTEGRATION: sase-1eq.12.2 PROPOSED FOLLOW-UP note #3, independently checked by sase-1eq.12.land at sase 312f17dc3f/core b19690e3. The published-floor probe remains blocked_unpublished (0.35.0 missing 95 capabilities; load_macro_input_type_registry from af5df61 is unreleased). Existing duplicate task sase-10d corroborated. Phase sase-1c1.14 currently describes ratcheting #299 only to >=0.36.0,<0.37.0, which cannot satisfy the current registry binding and post-flip schema 7. Its release-floor smoke/clean-venv acceptance must use a published core containing the current required cohort, including the macro flip. This is advisory for local/dev gates, so do not make rename closeout depend on release, push, or its own final commit.
+
+[2026-10-19T12:52:17Z · sase-1mk.9.7.land] SUPERSEDED AFTER RELEASE PROOF: The old release chain is complete by replacement: Full CI 39229885153, Master Gate 39237716543, compatible core v0.42.1, sase v0.18.0 publication, and fresh PyPI install all verified. Previously discovered unrelated tasks remain tracked separately. Evidence: file:explicit:9081ec33b5a3236258f4df39.
 
 ## Phases
 
@@ -30,9 +48,9 @@ sase-core-rs 0.36.0 and sase 0.18.0 are live on PyPI and install cleanly from a 
 | [sase-1c1.1](sase-1c1.1.md) | Fix macOS path canonicalization in sase-core | ✓ closed | small | 2026-09-28 | 1 | 1 |
 | [sase-1c1.10](sase-1c1.10.md) | Move measurement lanes out of the release-gating Full CI | ✓ closed | medium | 2026-09-28 | 1 | 1 |
 | [sase-1c1.11](sase-1c1.11.md) | Fix the real perf-floors regressions | ✓ closed | medium | 2026-09-28 | 1 | 1 |
-| [sase-1c1.12](sase-1c1.12.md) | Make the visual-test lane green without bulk acceptance | ◐ in_progress | medium | 2026-09-28 | 1 | 0 |
-| [sase-1c1.13](sase-1c1.13.md) | Integrate and observe green Master Gate and Full CI | ◐ in_progress | medium | 2026-09-28 | 1 | 0 |
-| [sase-1c1.14](sase-1c1.14.md) | Release sase 0.18.0 to PyPI through ci\_watch | ◐ in_progress | small | 2026-09-28 | 1 | 0 |
+| [sase-1c1.12](sase-1c1.12.md) | Make the visual-test lane green without bulk acceptance | ✓ closed | medium | 2026-09-28 | 0 | 0 |
+| [sase-1c1.13](sase-1c1.13.md) | Integrate and observe green Master Gate and Full CI | ✓ closed | medium | 2026-09-28 | 0 | 0 |
+| [sase-1c1.14](sase-1c1.14.md) | Release sase 0.18.0 to PyPI through ci\_watch | ✓ closed | small | 2026-09-28 | 0 | 0 |
 | [sase-1c1.2](sase-1c1.2.md) | Cut and verify sase-core-rs 0.36.0 on PyPI | ✓ closed | small | 2026-09-28 | 1 | 1 |
 | [sase-1c1.3](sase-1c1.3.md) | Move the sase core source pin and stop ratchet PR pileup | ✓ closed | small | 2026-09-28 | 1 | 1 |
 | [sase-1c1.4](sase-1c1.4.md) | Repair whole-repo contract and guard drift | ✓ closed | medium | 2026-09-28 | 1 | 1 |
@@ -46,13 +64,13 @@ sase-core-rs 0.36.0 and sase 0.18.0 are live on PyPI and install cleanly from a 
 
 ```mermaid
 flowchart TD
-    n0["sase-1c1: Green sase master CI and ship sase 0.18.0 to PyPI [in_progress]"]
+    n0["sase-1c1: Green sase master CI and ship sase 0.18.0 to PyPI [closed]"]
     n1["sase-1c1.1: Fix macOS path canonicalization in sase-core [closed]"]
     n2["sase-1c1.10: Move measurement lanes out of the release-gating Full CI [closed]"]
     n3["sase-1c1.11: Fix the real perf-floors regressions [closed]"]
-    n4["sase-1c1.12: Make the visual-test lane green without bulk acceptance [in_progress]"]
-    n5["sase-1c1.13: Integrate and observe green Master Gate and Full CI [in_progress]"]
-    n6["sase-1c1.14: Release sase 0.18.0 to PyPI through ci_watch [in_progress]"]
+    n4["sase-1c1.12: Make the visual-test lane green without bulk acceptance [closed]"]
+    n5["sase-1c1.13: Integrate and observe green Master Gate and Full CI [closed]"]
+    n6["sase-1c1.14: Release sase 0.18.0 to PyPI through ci_watch [closed]"]
     n7["sase-1c1.2: Cut and verify sase-core-rs 0.36.0 on PyPI [closed]"]
     n8["sase-1c1.3: Move the sase core source pin and stop ratchet PR pileup [closed]"]
     n9["sase-1c1.4: Repair whole-repo contract and guard drift [closed]"]
@@ -101,10 +119,7 @@ flowchart TD
 | [bbugyi200.athena.sase-1c1.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1c1.1.md) | [sase-1c1.1](sase-1c1.1.md) | 1 |
 | [bbugyi200.athena.sase-1c1.10](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1c1.10.md) | [sase-1c1.10](sase-1c1.10.md) | 1 |
 | [bbugyi200.athena.sase-1c1.11](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1c1.11.md) | [sase-1c1.11](sase-1c1.11.md) | 1 |
-| [bbugyi200.athena.sase-1c1.12](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1c1.12/README.md) | [sase-1c1.12](sase-1c1.12.md) | 0 |
-| [bbugyi200.athena.sase-1c1.13](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1c1.13/README.md) | [sase-1c1.13](sase-1c1.13.md) | 0 |
-| [bbugyi200.athena.sase-1c1.14](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1c1.14/README.md) | [sase-1c1.14](sase-1c1.14.md) | 0 |
-| [bbugyi200.athena.sase-1c1.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1c1.2.md) | [sase-1c1.2](sase-1c1.2.md) | 1 |
+| [bbugyi200.athena.sase-1c1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1c1.2/README.md) | [sase-1c1.2](sase-1c1.2.md) | 1 |
 | [bbugyi200.athena.sase-1c1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1c1.3.md) | [sase-1c1.3](sase-1c1.3.md) | 1 |
 | [bbugyi200.athena.sase-1c1.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1c1.4.md) | [sase-1c1.4](sase-1c1.4.md) | 1 |
 | [bbugyi200.athena.sase-1c1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1c1.5/README.md) | [sase-1c1.5](sase-1c1.5.md) | 1 |
@@ -112,7 +127,6 @@ flowchart TD
 | [bbugyi200.athena.sase-1c1.7](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1c1.7.md) | [sase-1c1.7](sase-1c1.7.md) | 1 |
 | [bbugyi200.athena.sase-1c1.8](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1c1.8.md) | [sase-1c1.8](sase-1c1.8.md) | 1 |
 | [bbugyi200.athena.sase-1c1.9](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1c1.9.md) | [sase-1c1.9](sase-1c1.9.md) | 1 |
-| [bbugyi200.athena.sase-1c1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1c1.land/README.md) | [sase-1c1](README.md) | 0 |
 
 ## Commits
 
@@ -129,3 +143,23 @@ flowchart TD
 | sase-core | [`sase-core@d437782`](https://github.com/sase-org/sase-core/commit/d43778255b9dca28b4cdb1de38d413bda5e6cbe2) | test(launch-scratch-liveness): compare canonical paths in symlink regression | [sase-1c1.2](sase-1c1.2.md) | 2026-09-28 10:04:23 EDT |
 | sase | [`f760d30`](https://github.com/sase-org/sase/commit/f760d30a9115a0c5d1c7fd0b341a6142888f58bc) | fix(ace-tui): wait for chrome layout resize settle (sase-1c1.8) | [sase-1c1.8](sase-1c1.8.md) | 2026-09-28 11:54:36 EDT |
 | sase | [`5b68fd9`](https://github.com/sase-org/sase/commit/5b68fd9729fb751f379d8209bff70d72dbc5e109) | fix(perf): clear prompt hint regression and perf floors | [sase-1c1.11](sase-1c1.11.md) | 2026-09-28 12:36:10 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:0zw--code][1] | Check whether this active epic causally owns the two reported CI flakes | 1 |
+| read-by | [agent:research.34.final][2] | Confirm status of master CI repair beads for consolidated research report | 1 |
+| read-by | [agent:research.34.grk][3] | Need Master Gate failure beads and green-CI epic context to diagnose why master is red | 1 |
+| read-by | [agent:research.3z.final][4] | Verify bead title/status before citing it in consolidated reading-list report | 1 |
+| read-by | [agent:sase-1eq.5.1.5--2][5] | Need whether this tracks clean-tree just-check leftovers | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0zw.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.34.final/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.34.grk/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.3z.final/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1eq.5.1.5.md
+
+<!-- sase:referenced-by:end -->

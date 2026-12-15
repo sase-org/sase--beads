@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-16n.11.7](sase-16n.11.7.md) / sase-16n.11.7.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-16n.11.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-16n.11.land.md) · **Assignee:** `sase-16n.11.7.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-16n.11.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-16n.11.land.md) · **Assignee:** `sase-16n.11.7.1` · **Size:** medium
 **Created:** 2026-09-23 14:10:52 EDT · **Closed:** 2026-09-23 14:33:06 EDT
 **Plan:** [202609/project\_tags\_landing\_gaps\_finish.md](https://github.com/sase-org/sase--plans/blob/main/202609/project_tags_landing_gaps_finish.md)
 

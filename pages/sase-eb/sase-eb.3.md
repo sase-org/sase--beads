@@ -3,8 +3,8 @@
 [Bead Pages](../README.md) / [sase-eb](README.md) / sase-eb.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.athena.s3` · **Assignee:** `sase-eb.3` · **Size:** medium
-**Created:** 2026-08-02 15:50:14 UTC · **Closed:** 2026-08-02 17:31:42 UTC
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.s3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.s3/README.md) · **Assignee:** `sase-eb.3` · **Size:** medium
+**Created:** 2026-08-02 11:50:14 EDT · **Closed:** 2026-08-02 13:31:42 EDT
 **Plan:** [202608/xprompt\_show.md](https://github.com/sase-org/sase--plans/blob/main/202608/xprompt_show.md)
 
 ## Description
@@ -21,9 +21,9 @@ render: build the Rich renderables for the header, properties, inputs, local xpr
 
 ## Dependencies
 
-- **Depends on:** [sase-eb.1](sase-eb.1.md) ✓
-- **Depends on:** [sase-eb.2](sase-eb.2.md) ✓
-- **Blocks:** [sase-eb.4](sase-eb.4.md) ✓
+- **Depends on:** [sase-eb.1](sase-eb.1.md) ✓ · ⧖ 2026-08-02
+- **Depends on:** [sase-eb.2](sase-eb.2.md) ✓ · ⧖ 2026-08-02
+- **Blocks:** [sase-eb.4](sase-eb.4.md) ✓ · ⧖ 2026-08-02
 
 ## Agents
 
@@ -33,6 +33,6 @@ render: build the Rich renderables for the header, properties, inputs, local xpr
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| gh\_sase-org\_\_sase | [`d26d663`](https://github.com/sase-org/sase/commit/d26d6635febfe1ace3a6d60d07cfe8ba76f5c4d7) | feat(xprompt): add rich show renderer | [sase-eb.3](sase-eb.3.md) | 2026-08-02 17:33:50 |
+| sase | [`d26d663`](https://github.com/sase-org/sase/commit/d26d6635febfe1ace3a6d60d07cfe8ba76f5c4d7) | feat(xprompt): add rich show renderer | [sase-eb.3](sase-eb.3.md) | 2026-08-02 13:33:50 EDT |

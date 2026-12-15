@@ -49,7 +49,7 @@ contribute-move: whole-page moves of development, rust_backend (stub), fakey, te
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1le.20.1.12][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:sase-1le.20.1.12][1] | Need the phase scope and design file | 3 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1le.20.1.12/README.md
 

@@ -27,7 +27,7 @@ registry: add the `sase_artifact` pluggy project with ref-provider and file-hook
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-js.3](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-js.3.md) | [sase-js.3](sase-js.3.md) | 1 |
+| [bbugyi200.athena.sase-js.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-js.3.md) | [sase-js.3](sase-js.3.md) | 1 |
 
 ## Commits
 

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / sase-18d
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0ra](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0ra.md) · **Assignee:** `sase-18d.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0ra](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0ra.md) · **Assignee:** `sase-18d.land`
 **Created:** 2026-09-24 16:28:29 EDT · **Closed:** 2026-09-25 01:38:58 EDT
 **Plan:** [202609/x\_kill\_removal\_reliability.md](https://github.com/sase-org/sase--plans/blob/main/202609/x_kill_removal_reliability.md)
 
@@ -13,11 +13,13 @@
 
 | Relation | Artifact | Why |
 | --- | --- | --- |
-| related | [bead:sase-18x][1] | Parent kill/dismiss epic whose pilot harness exposed the stale mirror |
+| implemented-by | [plan:202609/x_kill_removal_reliability.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:sase-18x][2] | Parent kill/dismiss epic whose pilot harness exposed the stale mirror |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
-[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-18x/README.md
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/x_kill_removal_reliability.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-18x/README.md
 
 <!-- sase:links:end -->
 
@@ -42,7 +44,7 @@ Pressing `x` on any Agents-tab node (agent, clan container, workflow, monitor, p
 | [sase-18d.3](sase-18d.3.md) | Verified process-tree termination in the durable cleanup proc | ✓ closed | medium | 2026-09-24 | 1 | 1 |
 | [sase-18d.4](sase-18d.4.md) | x stops every member kind instead of skipping it | ✓ closed | medium | 2026-09-24 | 1 | 1 |
 | [sase-18d.5](sase-18d.5.md) | Additive dismissed-index persistence for every writer | ✓ closed | medium | 2026-09-24 | 1 | 1 |
-| [sase-18d.6](sase-18d.6.md) | End-to-end x regression coverage | ✓ closed | small | 2026-09-24 | 1 | 0 |
+| [sase-18d.6](sase-18d.6.md) | End-to-end x regression coverage | ✓ closed | small | 2026-09-24 | 0 | 0 |
 
 ## Lineage
 
@@ -85,11 +87,9 @@ flowchart TD
 | [bbugyi200.athena.sase-18d.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-18d.3/README.md) | [sase-18d.3](sase-18d.3.md) | 1 |
 | [bbugyi200.athena.sase-18d.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-18d.4/README.md) | [sase-18d.4](sase-18d.4.md) | 1 |
 | [bbugyi200.athena.sase-18d.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-18d.5/README.md) | [sase-18d.5](sase-18d.5.md) | 1 |
-| [bbugyi200.athena.sase-18d.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-18d.6/README.md) | [sase-18d.6](sase-18d.6.md) | 0 |
 | [bbugyi200.athena.sase-18d.7.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-18d.7.1/README.md) | [sase-18d.7.1](sase-18d.7.1.md) | 1 |
 | [bbugyi200.athena.sase-18d.7.2](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-18d.7.2.md) | [sase-18d.7.2](sase-18d.7.2.md) | 1 |
 | [bbugyi200.athena.sase-18d.7.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-18d.7.land/README.md) | [sase-18d.7](sase-18d.7.md) | 1 |
-| [bbugyi200.athena.sase-18d.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-18d.land.md) | [sase-18d](README.md) | 0 |
 
 ## Commits
 
@@ -113,7 +113,9 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:0rt][1] | Check whether epic sase-18d owns the unused symvision symbols | 1 |
+| read-by | [agent:sase-18d.7.land][2] | Need the parent link and status for post-close handling | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.0rt/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-18d.7.land/README.md
 
 <!-- sase:referenced-by:end -->

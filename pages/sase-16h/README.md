@@ -3,9 +3,25 @@
 [Bead Pages](../README.md) / sase-16h
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0pf](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0pf.md) · **Assignee:** `sase-16h.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0pf](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0pf.md) · **Assignee:** `sase-16h.land`
 **Created:** 2026-09-22 13:05:38 EDT · **Closed:** 2026-09-22 20:04:01 EDT
 **Plan:** [202609/tool\_e15\_enforced\_adoption.md](https://github.com/sase-org/sase--plans/blob/main/202609/tool_e15_enforced_adoption.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/tool_e15_enforced_adoption.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:sase-182][2] | E1.5 phase 16h.6 gave linked repos their own check catalogs; their runs inherit SASE_PROJECT identity |
+
+_Plus 8 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/tool_e15_enforced_adoption.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-182/README.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -30,7 +46,7 @@ FOLLOW-UPS: 16h.1#1 geometry -> +1 sase-16f; shard drift -> note on sase-14r (dr
 | [sase-16h.3](sase-16h.3.md) | Make the wrapper as faithful as the raw command | ✓ closed | medium | 2026-09-22 | 1 | 1 |
 | [sase-16h.4](sase-16h.4.md) | Refuse a raw agent invocation of a guarded recipe | ✓ closed | medium | 2026-09-22 | 1 | 1 |
 | [sase-16h.5](sase-16h.5.md) | Wrap a monitor's command in sase tool run | ✓ closed | medium | 2026-09-22 | 1 | 1 |
-| [sase-16h.6](sase-16h.6.md) | Give the linked repos catalogs and guards | ✓ closed | medium | 2026-09-22 | 1 | 5 |
+| [sase-16h.6](sase-16h.6.md) | Give the linked repos catalogs and guards | ✓ closed | medium | 2026-09-22 | 1 | 2 |
 
 ## Lineage
 
@@ -65,7 +81,7 @@ flowchart TD
 | [bbugyi200.athena.sase-16h.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-16h.3/README.md) | [sase-16h.3](sase-16h.3.md) | 1 |
 | [bbugyi200.athena.sase-16h.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-16h.4/README.md) | [sase-16h.4](sase-16h.4.md) | 1 |
 | [bbugyi200.athena.sase-16h.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-16h.5/README.md) | [sase-16h.5](sase-16h.5.md) | 1 |
-| [bbugyi200.athena.sase-16h.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-16h.6/README.md) | [sase-16h.6](sase-16h.6.md) | 5 |
+| [bbugyi200.athena.sase-16h.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-16h.6/README.md) | [sase-16h.6](sase-16h.6.md) | 2 |
 | [bbugyi200.athena.sase-16h.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-16h.land/README.md) | [sase-16h](README.md) | 2 |
 
 ## Commits
@@ -80,9 +96,6 @@ flowchart TD
 | sase | [`6167ec4`](https://github.com/sase-org/sase/commit/6167ec42cb1df33bb670ddf3d9c81ea75303a9c2) | feat(monitor): wrap supervised commands in sase tool run | [sase-16h.5](sase-16h.5.md) | 2026-09-22 17:56:24 EDT |
 | sase | [`49bf158`](https://github.com/sase-org/sase/commit/49bf158ce6b99362e31ea58d07812fc0cc8d3bf5) | docs(memory): linked repos use sase tool run check too | [sase-16h.6](sase-16h.6.md) | 2026-09-22 18:31:08 EDT |
 | sase-core | [`sase-core@2017dbe`](https://github.com/sase-org/sase-core/commit/2017dbe95e6e030e6793dcb7ed99d2ebbef5524d) | feat(tool): add check catalog and recipe guard | [sase-16h.6](sase-16h.6.md) | 2026-09-22 18:34:25 EDT |
-| sase-github | [`sase-github@e807f82`](https://github.com/sase-org/sase-github/commit/e807f823f6ee137c72503d8367d0a80543196b97) | feat(tool): add check catalog and recipe guard | [sase-16h.6](sase-16h.6.md) | 2026-09-22 18:36:52 EDT |
-| sase-research-artifacts | [`sase-research-artifacts@760ff40`](https://github.com/sase-org/sase-research-artifacts/commit/760ff407f24fc25ce91facd5b984051d09d668e4) | feat(tool): add check catalog and recipe guard | [sase-16h.6](sase-16h.6.md) | 2026-09-22 18:39:38 EDT |
-| sase-telegram | [`sase-telegram@5b7f583`](https://github.com/sase-org/sase-telegram/commit/5b7f5834e6b8d317dbdefb138ac2b2a8179010c8) | feat(tool): add check catalog and recipe guard | [sase-16h.6](sase-16h.6.md) | 2026-09-22 18:47:18 EDT |
 | sase | [`d3fa979`](https://github.com/sase-org/sase/commit/d3fa9796823bf547a8117bfd73cdb8ce154e54a1) | fix(tool): land sase-16h by moving the core pin past tool\_run\_observe | [sase-16h](README.md) | 2026-09-22 20:16:26 EDT |
 | sase--plans | [`sase--plans@46f7e25`](https://github.com/sase-org/sase--plans/commit/46f7e258a9c6572f94f76c93246f42d082112877) | chore(plans): mark tool\_e15\_enforced\_adoption done after sase-16h landed | [sase-16h](README.md) | 2026-09-22 20:18:11 EDT |
 
@@ -92,12 +105,22 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-16h.2][1] | Need parent epic context for phase 2 | 1 |
-| read-by | [agent:sase-16h.4][2] | epic scope check | 1 |
-| read-by | [agent:sase-16j.land][3] | Check if tool observe flake belongs to this epic | 2 |
+| read-by | [agent:research.2i.cdx][1] | Assess delivered E1.5 adoption and monitor-wrapping contracts that E3 and E4 must build on | 1 |
+| read-by | [agent:research.2i.cld][2] | E1.5 landed scope (guarded recipes), to assess E3/E4 premises | 1 |
+| read-by | [agent:research.q.cld][3] | Check prerequisite/status for E6-E8 re-evaluation | 1 |
+| read-by | [agent:research.q.grk][4] | Confirm E2 E3 E4 and E1.5 completion status and remaining gaps vs original E6-E8 prerequisites | 1 |
+| read-by | [agent:sase-16h.2][5] | Need parent epic context for phase 2 | 1 |
+| read-by | [agent:sase-16h.4][6] | epic scope check | 1 |
+| read-by | [agent:sase-16h.land][7] | Need the parent link | 3 |
+| read-by | [agent:sase-16j.land][8] | Check if tool observe flake belongs to this epic | 2 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-16h.2/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-16h.4/README.md
-[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-16j.land/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.2i.cdx/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.2i.cld/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.q.cld/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.q.grk/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-16h.2/README.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-16h.4/README.md
+[7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-16h.land/README.md
+[8]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-16j.land/README.md
 
 <!-- sase:referenced-by:end -->

@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-a0.5](sase-a0.5.md) / sase-a0.5.3
 
-**Status:** ✓ closed · **Resolution:** canceled · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-a0.5.3` · **Size:** medium
-**Created:** 2026-07-27 17:14:34 UTC · **Closed:** 2026-07-28 09:44:53 UTC
+**Status:** ✓ closed · **Resolution:** canceled · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-a0.5.3` · **Size:** medium
+**Created:** 2026-07-27 13:14:34 EDT · **Closed:** 2026-07-28 05:44:53 EDT
 **Plan:** [202607/finish\_sase\_a0.md](https://github.com/sase-org/sase--plans/blob/main/202607/finish_sase_a0.md)
 
 ## Description
@@ -17,4 +17,4 @@ verify-and-land: require a settled green CI run, close sase-a0, perform post-clo
 
 ## Dependencies
 
-- **Depends on:** [sase-a0.5.2](sase-a0.5.2.md) ✓
+- **Depends on:** [sase-a0.5.2](sase-a0.5.2.md) ✓ · ⧖ 2026-07-27

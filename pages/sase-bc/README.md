@@ -2,10 +2,22 @@
 
 [Bead Pages](../README.md) / sase-bc
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-bc.land`
-**Created:** 2026-07-30 17:32:27 UTC · **Closed:** 2026-07-30 19:38:01 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-bc.land`
+**Created:** 2026-07-30 13:32:27 EDT · **Closed:** 2026-07-30 15:38:01 EDT
 **Plan:** [202607/commit\_file\_hooks.md](https://github.com/sase-org/sase--plans/blob/main/202607/commit_file_hooks.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202607/commit_file_hooks.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202607/commit_file_hooks.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -19,12 +31,12 @@ Files that sase agents add/modify/remove — via VCS commits or `sase artifact c
 
 ## Phases
 
-| Bead | Title | Status | Size | Agents | Commits |
-|---|---|---|---|---:|---:|
-| [sase-bc.1](sase-bc.1.md) | Add \`bob highlights create \<md\_file\>\` to bob-cli | ✓ closed | medium | 1 | 0 |
-| [sase-bc.2](sase-bc.2.md) | file\_hooks config section, matcher, and list CLI | ✓ closed | medium | 1 | 1 |
-| [sase-bc.3](sase-bc.3.md) | Commit/artifact event capture, detached runner, notifications | ✓ closed | medium | 1 | 1 |
-| [sase-bc.4](sase-bc.4.md) | Configure the research-highlights hook and verify end to end | ✓ closed | small | 1 | 1 |
+| Bead | Title | Status | Size | Created | Agents | Commits |
+|---|---|---|---|---|---:|---:|
+| [sase-bc.1](sase-bc.1.md) | Add \`bob highlights create \<md\_file\>\` to bob-cli | ✓ closed | medium | 2026-07-30 | 0 | 0 |
+| [sase-bc.2](sase-bc.2.md) | file\_hooks config section, matcher, and list CLI | ✓ closed | medium | 2026-07-30 | 1 | 1 |
+| [sase-bc.3](sase-bc.3.md) | Commit/artifact event capture, detached runner, notifications | ✓ closed | medium | 2026-07-30 | 1 | 1 |
+| [sase-bc.4](sase-bc.4.md) | Configure the research-highlights hook and verify end to end | ✓ closed | small | 2026-07-30 | 0 | 0 |
 
 ## Lineage
 
@@ -48,17 +60,14 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-bc.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-bc.1/README.md) | [sase-bc.1](sase-bc.1.md) | 0 |
 | [bbugyi200.athena.sase-bc.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-bc.2/README.md) | [sase-bc.2](sase-bc.2.md) | 1 |
 | [bbugyi200.athena.sase-bc.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-bc.3/README.md) | [sase-bc.3](sase-bc.3.md) | 1 |
-| [bbugyi200.athena.sase-bc.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-bc.4/README.md) | [sase-bc.4](sase-bc.4.md) | 1 |
 | [bbugyi200.athena.sase-bc.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-bc.land/README.md) | [sase-bc](README.md) | 1 |
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`57e41fd`](https://github.com/sase-org/sase/commit/57e41fd860155633e75aa73fc8eac831273bbf22) | feat(config): add file hook configuration and listing | [sase-bc.2](sase-bc.2.md) | 2026-07-30 18:03:44 |
-| sase | [`f40c517`](https://github.com/sase-org/sase/commit/f40c517bfc7d0421d2a8df1fabb526b21964278e) | feat(file-hooks): run hooks for committed files | [sase-bc.3](sase-bc.3.md) | 2026-07-30 18:48:18 |
-| chezmoi | [`chezmoi@1a14721`](https://github.com/bbugyi200/dotfiles/commit/1a14721daaeea1431400e0e039824d1f809c4f60) | feat(sase): render new research reports into Highlights PDFs | [sase-bc.4](sase-bc.4.md) | 2026-07-30 19:23:01 |
-| sase--plans | [`sase--plans@8b062b8`](https://github.com/sase-org/sase--plans/commit/8b062b876b34e8fdc7f865c791eb3348fd80160f) | docs: mark file hooks epic complete | [sase-bc](README.md) | 2026-07-30 19:40:11 |
+| sase | [`57e41fd`](https://github.com/sase-org/sase/commit/57e41fd860155633e75aa73fc8eac831273bbf22) | feat(config): add file hook configuration and listing | [sase-bc.2](sase-bc.2.md) | 2026-07-30 14:03:44 EDT |
+| sase | [`f40c517`](https://github.com/sase-org/sase/commit/f40c517bfc7d0421d2a8df1fabb526b21964278e) | feat(file-hooks): run hooks for committed files | [sase-bc.3](sase-bc.3.md) | 2026-07-30 14:48:18 EDT |
+| sase--plans | [`sase--plans@8b062b8`](https://github.com/sase-org/sase--plans/commit/8b062b876b34e8fdc7f865c791eb3348fd80160f) | docs: mark file hooks epic complete | [sase-bc](README.md) | 2026-07-30 15:40:11 EDT |

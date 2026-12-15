@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-16h](README.md) / sase-16h.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0pf](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0pf.md) · **Assignee:** `sase-16h.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0pf](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0pf.md) · **Assignee:** `sase-16h.4` · **Size:** medium
 **Created:** 2026-09-22 13:05:42 EDT · **Closed:** 2026-09-22 17:00:58 EDT
 **Plan:** [202609/tool\_e15\_enforced\_adoption.md](https://github.com/sase-org/sase--plans/blob/main/202609/tool_e15_enforced_adoption.md)
 
@@ -43,7 +43,9 @@ recipe-guard: add the dependency-free tools/require_tool_run script, wire it int
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-16h.4][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-16h.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-16h.4/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-16h.land/README.md
 
 <!-- sase:referenced-by:end -->

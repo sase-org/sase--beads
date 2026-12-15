@@ -7,6 +7,20 @@
 **Created:** 2026-09-23 19:16:45 EDT · **Closed:** 2026-09-25 19:53:34 EDT
 **Plan:** [202609/agents\_tab\_decks\_and\_cards.md](https://github.com/sase-org/sase--plans/blob/main/202609/agents_tab_decks_and_cards.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/agents_tab_decks_and_cards.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 13 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/agents_tab_decks_and_cards.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 The Agents tab replaces its metadata panel and its Files and LLM Calls panels with one deck-panel type. It shows one or two panels, stacked top and bottom or side by side, and each panel shows an agent data deck (Main, Files or Tools) made of agent data cards. A deck renders all of its cards on one page when they fit a configurable threshold and one card per page otherwise. Keys cycle cards (Ctrl+J/K) and decks (Ctrl+N/P), split and unsplit panels (\ and |), move focus (Ctrl+F), collapse the node panel (Ctrl+S) and zoom a deck in place (Z). The p view picker, the Z zoom modal and the legacy panel modes are deleted, and glossary strands describe the new vocabulary.
@@ -79,7 +93,7 @@ FOLLOW-UP DISPOSITIONS
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [sase-17d.1](sase-17d.1.md) | LLM Calls stale-worker fix and split-key display | ✓ closed | small | 2026-09-23 | 1 | 1 |
-| [sase-17d.10](sase-17d.10.md) | Cut over to decks and delete the legacy UI | ✓ closed | large | 2026-09-23 | 1 | 0 |
+| [sase-17d.10](sase-17d.10.md) | Cut over to decks and delete the legacy UI | ✓ closed | large | 2026-09-23 | 0 | 0 |
 | [sase-17d.11](sase-17d.11.md) | Docs, glossary strands and key-change notice | ✓ closed | medium | 2026-09-23 | 1 | 1 |
 | [sase-17d.2](sase-17d.2.md) | Card-partitioned Main documents | ✓ closed | large | 2026-09-23 | 1 | 1 |
 | [sase-17d.3](sase-17d.3.md) | Deck panel core behind the agent\_decks beta flag | ✓ closed | large | 2026-09-23 | 1 | 1 |
@@ -167,17 +181,14 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.0ru](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0ru.md) | [sase-17d.10.1.4](sase-17d.10.1.4.md) | 1 |
 | [bbugyi200.athena.sase-17d.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-17d.1/README.md) | [sase-17d.1](sase-17d.1.md) | 1 |
-| [bbugyi200.athena.sase-17d.10](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-17d.10.md) | [sase-17d.10](sase-17d.10.md) | 0 |
 | [bbugyi200.athena.sase-17d.10.1.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-17d.10.1.1.md) | [sase-17d.10.1.1](sase-17d.10.1.1.md) | 1 |
 | [bbugyi200.athena.sase-17d.10.1.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-17d.10.1.2.md) | [sase-17d.10.1.2](sase-17d.10.1.2.md) | 1 |
-| [bbugyi200.athena.sase-17d.10.1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-17d.10.1.3.md) | [sase-17d.10.1.3](sase-17d.10.1.3.md) | 1 |
+| [bbugyi200.athena.sase-17d.10.1.3](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-17d.10.1.3.md) | [sase-17d.10.1.3](sase-17d.10.1.3.md) | 1 |
 | [bbugyi200.athena.sase-17d.10.1.4.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-17d.10.1.4.3/README.md) | [sase-17d.10.1.4.3](sase-17d.10.1.4.3.md) | 0 |
 | [bbugyi200.athena.sase-17d.10.1.4.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-17d.10.1.4.land/README.md) | [sase-17d.10.1.4](sase-17d.10.1.4.md) | 0 |
-| [bbugyi200.athena.sase-17d.10.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-17d.10.1.land.md) | [sase-17d.10.1](sase-17d.10.1.md) | 0 |
 | [bbugyi200.athena.sase-17d.11](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-17d.11/README.md) | [sase-17d.11](sase-17d.11.md) | 1 |
 | [bbugyi200.athena.sase-17d.12.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-17d.12.1/README.md) | [sase-17d.12.1](sase-17d.12.1.md) | 1 |
 | [bbugyi200.athena.sase-17d.12.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-17d.12.2.md) | [sase-17d.12.2](sase-17d.12.2.md) | 1 |
-| [bbugyi200.athena.sase-17d.12.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-17d.12.3/README.md) | [sase-17d.12.3](sase-17d.12.3.md) | 0 |
 | [bbugyi200.athena.sase-17d.12.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-17d.12.land/README.md) | [sase-17d.12](sase-17d.12.md) | 1 |
 | [bbugyi200.athena.sase-17d.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-17d.2.md) | [sase-17d.2](sase-17d.2.md) | 1 |
 | [bbugyi200.athena.sase-17d.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-17d.3.md) | [sase-17d.3](sase-17d.3.md) | 1 |
@@ -186,7 +197,6 @@ flowchart TD
 | [bbugyi200.athena.sase-17d.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-17d.7/README.md) | [sase-17d.7](sase-17d.7.md) | 1 |
 | [bbugyi200.athena.sase-17d.8](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-17d.8.md) | [sase-17d.8](sase-17d.8.md) | 1 |
 | [bbugyi200.athena.sase-17d.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-17d.9/README.md) | [sase-17d.9](sase-17d.9.md) | 1 |
-| [bbugyi200.athena.sase-17d.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-17d.land.md) | [sase-17d](README.md) | 0 |
 
 ## Commits
 
@@ -220,23 +230,27 @@ flowchart TD
 | read-by | [agent:research.2j.cld][3] | research card blocks design for agent data cards | 1 |
 | read-by | [agent:research.2j.final][4] | Context for consolidating card blocks design research | 1 |
 | read-by | [agent:research.2j.mus][5] | researching agent data card blocks design | 2 |
-| read-by | [agent:sase-17d.7][6] | parent status | 1 |
-| read-by | [agent:sase-17d.9][7] | parent epic plan for deck persistence context | 1 |
-| read-by | [agent:sase-17m.2.1.land][8] | Check existing notes for the mypy issue | 2 |
-| read-by | [agent:sase-17m.3.1.land][9] | Check whether decks/panel.py toobig and agent_decks flag-lint failures are already tracked by this epic | 1 |
-| read-by | [agent:sase-17p.land][10] | Route sase-17p land gate failures: check whether this epic is still active | 3 |
-| read-by | [agent:sase-17y.land][11] | Check whether the decks/panel.py toobig failure belongs to an active epic | 2 |
+| read-by | [agent:research.a.cld][6] | Check decks epic status and whether card blocks or finalizer deck are planned children | 1 |
+| read-by | [agent:sase-17d.12.land][7] | Need the parent link | 2 |
+| read-by | [agent:sase-17d.7][8] | parent status | 1 |
+| read-by | [agent:sase-17d.9][9] | parent epic plan for deck persistence context | 1 |
+| read-by | [agent:sase-17m.2.1.land][10] | Check existing notes for the mypy issue | 2 |
+| read-by | [agent:sase-17m.3.1.land][11] | Check whether decks/panel.py toobig and agent_decks flag-lint failures are already tracked by this epic | 1 |
+| read-by | [agent:sase-17p.land][12] | Route sase-17p land gate failures: check whether this epic is still active | 3 |
+| read-by | [agent:sase-17y.land][13] | Check whether the decks/panel.py toobig failure belongs to an active epic | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.0ql/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.2j.cdx/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.2j.cld/README.md
 [4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.2j.final/README.md
 [5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.2j.mus/README.md
-[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-17d.7/README.md
-[7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-17d.9/README.md
-[8]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-17m.2.1.land/README.md
-[9]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-17m.3.1.land/README.md
-[10]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-17p.land/README.md
-[11]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-17y.land/README.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.a.cld/README.md
+[7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-17d.12.land/README.md
+[8]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-17d.7/README.md
+[9]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-17d.9/README.md
+[10]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-17m.2.1.land/README.md
+[11]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-17m.3.1.land/README.md
+[12]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-17p.land/README.md
+[13]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-17y.land/README.md
 
 <!-- sase:referenced-by:end -->

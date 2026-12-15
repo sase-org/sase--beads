@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-133.5](sase-133.5.md) / sase-133.5.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-133.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-133.land.md) · **Assignee:** `sase-133.5.1` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-133.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-133.land.md) · **Assignee:** `sase-133.5.1` · **Size:** large
 **Created:** 2026-09-19 08:06:10 EDT · **Closed:** 2026-09-19 11:36:17 EDT
 **Plan:** [202609/remote\_parity\_landing\_repairs.md](https://github.com/sase-org/sase--plans/blob/main/202609/remote_parity_landing_repairs.md)
 
@@ -23,7 +23,7 @@ owner-roster: reconcile gateway selection with the actual local loader and moder
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-133.5.1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-133.5.1.md) | [sase-133.5.1](sase-133.5.1.md) | 2 |
+| [bbugyi200.athena.sase-133.5.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-133.5.1.md) | [sase-133.5.1](sase-133.5.1.md) | 2 |
 
 ## Commits
 

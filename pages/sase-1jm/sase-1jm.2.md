@@ -23,12 +23,6 @@ archive-projection: build a cached sase-core archive corpus over the v3 index. I
 - **Blocks:** [sase-1jm.3](sase-1jm.3.md) ✓ · ⧖ 2026-10-10
 - **Blocks:** [sase-1jm.4](sase-1jm.4.md) ✓ · ⧖ 2026-10-10
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1jm.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1jm.2.md) | [sase-1jm.2](sase-1jm.2.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

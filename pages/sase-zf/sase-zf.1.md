@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-zf](README.md) / sase-zf.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0iy](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0iy.md) · **Assignee:** `sase-zf.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0iy](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0iy.md) · **Assignee:** `sase-zf.1` · **Size:** medium
 **Created:** 2026-09-10 18:01:46 EDT · **Closed:** 2026-09-10 18:54:31 EDT
 **Plan:** [202609/agents\_query\_unification.md](https://github.com/sase-org/sase--plans/blob/main/202609/agents_query_unification.md)
 

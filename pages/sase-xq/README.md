@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / sase-xq
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0h2](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0h2.md) · **Assignee:** `sase-xq.land.r0`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0h2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0h2.md) · **Assignee:** `sase-xq.land.r0`
 **Created:** 2026-09-06 17:12:35 EDT · **Closed:** 2026-09-07 02:30:47 EDT
 **Plan:** [202609/beads\_projection\_determinism.md](https://github.com/sase-org/sase--plans/blob/main/202609/beads_projection_determinism.md)
 
@@ -90,7 +90,7 @@ flowchart TD
 | [bbugyi200.athena.sase-xq.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-xq.1/README.md) | [sase-xq.1](sase-xq.1.md) | 1 |
 | [bbugyi200.athena.sase-xq.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-xq.2/README.md) | [sase-xq.2](sase-xq.2.md) | 1 |
 | [bbugyi200.athena.sase-xq.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-xq.3/README.md) | [sase-xq.3](sase-xq.3.md) | 1 |
-| [bbugyi200.athena.sase-xq.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-xq.land.md) | [sase-xq](README.md) | 0 |
+| [bbugyi200.athena.sase-xq.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-xq.land.md) | [sase-xq](README.md) | 0 |
 | [bbugyi200.athena.sase-xq.land.r0](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-xq.land.r0.md) | [sase-xq](README.md) | 2 |
 
 ## Commits

@@ -3,9 +3,21 @@
 [Bead Pages](../README.md) / [sase-tj](README.md) / sase-tj.10
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-tj.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-tj.land.md) · **Assignee:** `sase-tj.10.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-tj.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-tj.land.md) · **Assignee:** `sase-tj.10.land`
 **Created:** 2026-08-25 15:02:46 EDT · **Closed:** 2026-08-26 08:17:06 EDT
 **Plan:** [202608/agent\_pane\_landing\_gaps.md](https://github.com/sase-org/sase--plans/blob/main/202608/agent_pane_landing_gaps.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/agent_pane_landing_gaps.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/agent_pane_landing_gaps.md
+
+<!-- sase:links:end -->
 
 ## Description
 

@@ -39,8 +39,10 @@ stale-row-repair: add a report-first, audited `sase agent sync` repair that maps
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1nv.4--1][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:research.5l.grk][1] | Need prior publication-materialization beads and the failing agent beads to diagnose current agent_publication drain errors | 1 |
+| read-by | [agent:sase-1nv.4--1][2] | Need the phase scope and design file | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1nv.4.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.5l.grk/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1nv.4.md
 
 <!-- sase:referenced-by:end -->

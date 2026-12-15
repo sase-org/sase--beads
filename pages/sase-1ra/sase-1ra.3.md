@@ -39,8 +39,14 @@ pytest_env: add SASE_MODEL_OVERRIDE to the autouse env scrub and replace the per
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1ra.3][1] | Confirm the assigned phase was closed after the verification note | 2 |
+| read-by | [agent:18t][1] | Check causal ownership of baseline test isolation failures introduced by the active next-ten epic | 1 |
+| read-by | [agent:research.4a.cdx][2] | Verify existing repair ownership and closed prerequisites before recommending further task work | 1 |
+| read-by | [agent:research.4a.grk][3] | Need live next-ten/release epic scopes and whether prior picks are already owned | 1 |
+| read-by | [agent:sase-1ra.3][4] | Confirm the assigned phase was closed after the verification note | 2 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ra.3/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.18t/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.4a.cdx/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.4a.grk/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ra.3/README.md
 
 <!-- sase:referenced-by:end -->

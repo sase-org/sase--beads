@@ -24,7 +24,7 @@ hide-hop-deadlocks: stop awaiting `dismiss()` from the panel's own key handler (
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-17x.13.10.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-17x.13.10.2.md) | [sase-17x.13.10.2](sase-17x.13.10.2.md) | 1 |
+| [bbugyi200.athena.sase-17x.13.10.2](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-17x.13.10.2.md) | [sase-17x.13.10.2](sase-17x.13.10.2.md) | 1 |
 
 ## Commits
 
@@ -39,7 +39,9 @@ hide-hop-deadlocks: stop awaiting `dismiss()` from the panel's own key handler (
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-17x.13.10.2--1][1] | Need the already-completed phase scope and design evidence to investigate the verification timeout | 1 |
+| read-by | [agent:sase-17x.13.10.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-17x.13.10.2.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-17x.13.10.land/README.md
 
 <!-- sase:referenced-by:end -->

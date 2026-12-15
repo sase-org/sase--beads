@@ -3,9 +3,21 @@
 [Bead Pages](../README.md) / sase-rp
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-ri.land.w2](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-ri.land.w2.md) · **Assignee:** `sase-rp.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-ri.land.w2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-ri.land.w2.md) · **Assignee:** `sase-rp.land`
 **Created:** 2026-08-21 06:23:55 EDT · **Closed:** 2026-08-21 08:53:59 EDT
 **Plan:** [202608/admin\_center\_launch.md](https://github.com/sase-org/sase--plans/blob/main/202608/admin_center_launch.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/admin_center_launch.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/admin_center_launch.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -45,7 +57,7 @@ flowchart TD
 | [bbugyi200.athena.sase-rp.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-rp.1/README.md) | [sase-rp.1](sase-rp.1.md) | 1 |
 | [bbugyi200.athena.sase-rp.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-rp.2/README.md) | [sase-rp.2](sase-rp.2.md) | 1 |
 | [bbugyi200.athena.sase-rp.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-rp.3/README.md) | [sase-rp.3](sase-rp.3.md) | 1 |
-| [bbugyi200.athena.sase-rp.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-rp.land.md) | [sase-rp](README.md) | 1 |
+| [bbugyi200.athena.sase-rp.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-rp.land.md) | [sase-rp](README.md) | 1 |
 
 ## Commits
 

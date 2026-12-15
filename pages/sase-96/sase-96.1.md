@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-96](README.md) / sase-96.1
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-96.1` · **Size:** medium
-**Created:** 2026-07-25 12:15:10 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-96.1` · **Size:** medium
+**Created:** 2026-07-25 08:15:10 EDT
 **Plan:** [202607/tmp\_space\_exhaustion.md](https://github.com/sase-org/sase--plans/blob/main/202607/tmp_space_exhaustion.md)
 
 ## Description
@@ -13,7 +13,7 @@
 
 ## Dependencies
 
-- **Blocks:** [sase-96.6](sase-96.6.md) ✓
+- **Blocks:** [sase-96.6](sase-96.6.md) ✓ · ⧖ 2026-07-25
 
 ## Agents
 
@@ -23,6 +23,6 @@
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`15ea05a`](https://github.com/sase-org/sase/commit/15ea05af681131a2266531414b69cf823d574520) | fix(test): move pytest scratch off tmpfs (sase-96.1) | [sase-96.1](sase-96.1.md) | 2026-07-25 15:25:23 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`15ea05a`](https://github.com/sase-org/sase/commit/15ea05af681131a2266531414b69cf823d574520) | fix(test): move pytest scratch off tmpfs (sase-96.1) | [sase-96.1](sase-96.1.md) | 2026-07-25 11:25:23 EDT |

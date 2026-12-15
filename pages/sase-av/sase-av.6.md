@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-av](README.md) / sase-av.6
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-av.6` · **Size:** large
-**Created:** 2026-07-29 16:48:22 UTC · **Closed:** 2026-07-29 19:06:17 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-av.6` · **Size:** large
+**Created:** 2026-07-29 12:48:22 EDT · **Closed:** 2026-07-29 15:06:17 EDT
 **Plan:** [202607/artifact\_refs\_and\_prompt\_bar.md](https://github.com/sase-org/sase--plans/blob/main/202607/artifact_refs_and_prompt_bar.md)
 
 ## Description
@@ -19,18 +19,17 @@ prompt-complete: complete artifact references in the prompt bar — kinds after 
 
 ## Dependencies
 
-- **Depends on:** [sase-av.2](sase-av.2.md) ✓
-- **Depends on:** [sase-av.5](sase-av.5.md) ✓
+- **Depends on:** [sase-av.2](sase-av.2.md) ✓ · ⧖ 2026-07-29
+- **Depends on:** [sase-av.5](sase-av.5.md) ✓ · ⧖ 2026-07-29
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-av.6--code](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-av.6.md#member-code) | [sase-av.6](sase-av.6.md) | 1 |
-| [bbugyi200.athena.sase-av.6--plan](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-av.6.md#member-plan) | [sase-av.6](sase-av.6.md) | 0 |
+| [bbugyi200.athena.sase-av.6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-av.6.md) | [sase-av.6](sase-av.6.md) | 1 |
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`e55aab9`](https://github.com/sase-org/sase/commit/e55aab9c92f73f5f902fa58ee39641da6a78686a) | feat(ace): add artifact reference prompt completion | [sase-av.6](sase-av.6.md) | 2026-07-29 19:07:54 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`e55aab9`](https://github.com/sase-org/sase/commit/e55aab9c92f73f5f902fa58ee39641da6a78686a) | feat(ace): add artifact reference prompt completion | [sase-av.6](sase-av.6.md) | 2026-07-29 15:07:54 EDT |

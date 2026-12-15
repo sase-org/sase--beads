@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-8w.7](sase-8w.7.md) / sase-8w.7.2
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-8w.7.2` · **Size:** small
-**Created:** 2026-07-23 23:13:03 UTC · **Closed:** 2026-07-23 23:24:07 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-8w.7.2` · **Size:** small
+**Created:** 2026-07-23 19:13:03 EDT · **Closed:** 2026-07-23 19:24:07 EDT
 **Plan:** [202607/finish\_phase\_sizes.md](https://github.com/sase-org/sase--plans/blob/main/202607/finish_phase_sizes.md)
 
 ## Description
@@ -13,11 +13,11 @@
 
 ## Notes
 
-COMMIT: 39c9fe7dc
+[2026-07-23T23:25:32Z · bryanbugyi34@gmail.com] COMMIT: 39c9fe7dc
 
 ## Dependencies
 
-- **Blocks:** [sase-8w.7.3](sase-8w.7.3.md) ✓
+- **Blocks:** [sase-8w.7.3](sase-8w.7.3.md) ✓ · ⧖ 2026-07-23
 
 ## Agents
 
@@ -27,6 +27,6 @@ COMMIT: 39c9fe7dc
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`39c9fe7`](https://github.com/sase-org/sase/commit/39c9fe7dca53caf21b23e86049efeb346219d4ff) | docs: reconcile manuals with five-size phase routing (sase-8w.7.2) | [sase-8w.7.2](sase-8w.7.2.md) | 2026-07-23 23:25:32 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`39c9fe7`](https://github.com/sase-org/sase/commit/39c9fe7dca53caf21b23e86049efeb346219d4ff) | docs: reconcile manuals with five-size phase routing (sase-8w.7.2) | [sase-8w.7.2](sase-8w.7.2.md) | 2026-07-23 19:25:32 EDT |

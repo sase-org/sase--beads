@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / sase-1kh
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.7c.f0](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.7c.f0.md) · **Assignee:** `sase-1kh.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.7c.f0` · **Assignee:** `sase-1kh.land`
 **Created:** 2026-10-13 08:22:36 EDT · **Closed:** 2026-10-13 13:18:44 EDT
 **Plan:** [202610/protect\_linked\_repo\_work.md](https://github.com/sase-org/sase--plans/blob/main/202610/protect_linked_repo_work.md)
 
@@ -16,6 +16,8 @@
 | implemented-by | [plan:202610/protect_linked_repo_work.md][1] | derived from the plan's `bead_id:` frontmatter field |
 | related | file:explicit:5a1c98b7060a59115e90bd29 | attached via sase artifact create --bead |
 | related | file:explicit:9f6497f057c13ec447c0eac6 | attached via sase artifact create --bead |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202610/protect_linked_repo_work.md
 
@@ -80,3 +82,15 @@ flowchart TD
 | sase | [`1a638ea`](https://github.com/sase-org/sase/commit/1a638eac95b42c13014dd76c384dbfb56f5b323f) | feat(workspace): rescue linked and external clones before eviction | [sase-1kh.1](sase-1kh.1.md) | 2026-10-13 10:51:55 EDT |
 | sase | [`c3d7a7e`](https://github.com/sase-org/sase/commit/c3d7a7e9b5bd4a5ef9697b3411a97a7a8f01c10e) | fix(finalizer): restrict raw commit absorption to owned suffixes | [sase-1kh](README.md) | 2026-10-13 13:24:06 EDT |
 | sase--plans | [`sase--plans@bbc579f`](https://github.com/sase-org/sase--plans/commit/bbc579f9aef31bcaae61676fef8f90679db00698) | docs(plan): mark linked repo landing plan done | [sase-1kh](README.md) | 2026-10-13 13:26:45 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:107][1] | Check whether the linked-clone rescue epic is still active and owns this defect | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.107/README.md
+
+<!-- sase:referenced-by:end -->

@@ -4,8 +4,20 @@
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.ry](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.ry/README.md) · **Assignee:** `sase-e8.land`
-**Created:** 2026-08-02 14:03:48 UTC · **Closed:** 2026-08-02 17:31:12 UTC
+**Created:** 2026-08-02 10:03:48 EDT · **Closed:** 2026-08-02 13:31:12 EDT
 **Plan:** [202608/commit\_ref\_completion.md](https://github.com/sase-org/sase--plans/blob/main/202608/commit_ref_completion.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/commit_ref_completion.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/commit_ref_completion.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -25,14 +37,14 @@ just check: fmt, keep-sorted, ruff, mypy, pyscripts, changelog, symvision, toobi
 
 ## Phases
 
-| Bead | Title | Status | Size | Agents | Commits |
-|---|---|---|---|---:|---:|
-| [sase-e8.1](sase-e8.1.md) | Scoped payload rows and stable payload ranking | ✓ closed | medium | 1 | 1 |
-| [sase-e8.2](sase-e8.2.md) | Local commit enumeration in the shared payload inventory | ✓ closed | medium | 1 | 1 |
-| [sase-e8.3](sase-e8.3.md) | Python binding for the payload inventory | ✓ closed | small | 1 | 1 |
-| [sase-e8.4](sase-e8.4.md) | Commit-aware LSP completion items | ✓ closed | small | 1 | 1 |
-| [sase-e8.5](sase-e8.5.md) | Pane-independent commit snapshots in the prompt bar | ✓ closed | medium | 1 | 1 |
-| [sase-e8.6](sase-e8.6.md) | Documentation and end-to-end verification | ✓ closed | small | 1 | 1 |
+| Bead | Title | Status | Size | Created | Agents | Commits |
+|---|---|---|---|---|---:|---:|
+| [sase-e8.1](sase-e8.1.md) | Scoped payload rows and stable payload ranking | ✓ closed | medium | 2026-08-02 | 1 | 1 |
+| [sase-e8.2](sase-e8.2.md) | Local commit enumeration in the shared payload inventory | ✓ closed | medium | 2026-08-02 | 1 | 1 |
+| [sase-e8.3](sase-e8.3.md) | Python binding for the payload inventory | ✓ closed | small | 2026-08-02 | 1 | 1 |
+| [sase-e8.4](sase-e8.4.md) | Commit-aware LSP completion items | ✓ closed | small | 2026-08-02 | 1 | 1 |
+| [sase-e8.5](sase-e8.5.md) | Pane-independent commit snapshots in the prompt bar | ✓ closed | medium | 2026-08-02 | 1 | 1 |
+| [sase-e8.6](sase-e8.6.md) | Documentation and end-to-end verification | ✓ closed | small | 2026-08-02 | 1 | 1 |
 
 ## Lineage
 
@@ -73,13 +85,13 @@ flowchart TD
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase-core | [`sase-core@c48c265`](https://github.com/sase-org/sase-core/commit/c48c26591d2dd5caaee743d9d4c83458a8684719) | feat(editor): support scoped at-reference payload ranking | [sase-e8.1](sase-e8.1.md) | 2026-08-02 14:25:22 |
-| sase-core | [`sase-core@c66f0ff`](https://github.com/sase-org/sase-core/commit/c66f0ffda73e2f06a2ad0f4b4d5920da9d65a0a6) | feat(editor): enumerate local commit references | [sase-e8.2](sase-e8.2.md) | 2026-08-02 14:48:38 |
-| sase-core | [`sase-core@d0e7630`](https://github.com/sase-org/sase-core/commit/d0e763057c1f0b375130004cc581e1fcdaada6e6) | feat(py): expose artifact ref payload inventory | [sase-e8.3](sase-e8.3.md) | 2026-08-02 15:07:10 |
-| sase-core | [`sase-core@3e94424`](https://github.com/sase-org/sase-core/commit/3e944248031d305fcd8500576a7e15db72192f82) | feat(lsp): describe artifact payload rows by kind and render commit bodies | [sase-e8.4](sase-e8.4.md) | 2026-08-02 15:09:35 |
-| sase | [`6b7284c`](https://github.com/sase-org/sase/commit/6b7284ce4d21a62c274bf016c9c6ef9ca4ece0f2) | feat(ace-tui): load prompt commit snapshots independently | [sase-e8.5](sase-e8.5.md) | 2026-08-02 16:02:30 |
-| sase | [`dfab05f`](https://github.com/sase-org/sase/commit/dfab05f8c81d13b851aa8669ba06a80b2f3cf302) | docs: document commit reference completion | [sase-e8.6](sase-e8.6.md) | 2026-08-02 16:44:49 |
-| sase | [`aab4899`](https://github.com/sase-org/sase/commit/aab489997eb1c745d34cfda0978089696aed1135) | fix(ace-tui): repair prompt commit inventory binding and worker lifecycle | [sase-e8](README.md) | 2026-08-02 17:34:28 |
-| sase--plans | [`sase--plans@7617b97`](https://github.com/sase-org/sase--plans/commit/7617b972d08b073143907caaf086654af186a21d) | chore(sdd): mark the commit\_ref\_completion plan done | [sase-e8](README.md) | 2026-08-02 17:36:57 |
+| sase-core | [`sase-core@c48c265`](https://github.com/sase-org/sase-core/commit/c48c26591d2dd5caaee743d9d4c83458a8684719) | feat(editor): support scoped at-reference payload ranking | [sase-e8.1](sase-e8.1.md) | 2026-08-02 10:25:22 EDT |
+| sase-core | [`sase-core@c66f0ff`](https://github.com/sase-org/sase-core/commit/c66f0ffda73e2f06a2ad0f4b4d5920da9d65a0a6) | feat(editor): enumerate local commit references | [sase-e8.2](sase-e8.2.md) | 2026-08-02 10:48:38 EDT |
+| sase-core | [`sase-core@d0e7630`](https://github.com/sase-org/sase-core/commit/d0e763057c1f0b375130004cc581e1fcdaada6e6) | feat(py): expose artifact ref payload inventory | [sase-e8.3](sase-e8.3.md) | 2026-08-02 11:07:10 EDT |
+| sase-core | [`sase-core@3e94424`](https://github.com/sase-org/sase-core/commit/3e944248031d305fcd8500576a7e15db72192f82) | feat(lsp): describe artifact payload rows by kind and render commit bodies | [sase-e8.4](sase-e8.4.md) | 2026-08-02 11:09:35 EDT |
+| sase | [`6b7284c`](https://github.com/sase-org/sase/commit/6b7284ce4d21a62c274bf016c9c6ef9ca4ece0f2) | feat(ace-tui): load prompt commit snapshots independently | [sase-e8.5](sase-e8.5.md) | 2026-08-02 12:02:30 EDT |
+| sase | [`dfab05f`](https://github.com/sase-org/sase/commit/dfab05f8c81d13b851aa8669ba06a80b2f3cf302) | docs: document commit reference completion | [sase-e8.6](sase-e8.6.md) | 2026-08-02 12:44:49 EDT |
+| sase | [`aab4899`](https://github.com/sase-org/sase/commit/aab489997eb1c745d34cfda0978089696aed1135) | fix(ace-tui): repair prompt commit inventory binding and worker lifecycle | [sase-e8](README.md) | 2026-08-02 13:34:28 EDT |
+| sase--plans | [`sase--plans@7617b97`](https://github.com/sase-org/sase--plans/commit/7617b972d08b073143907caaf086654af186a21d) | chore(sdd): mark the commit\_ref\_completion plan done | [sase-e8](README.md) | 2026-08-02 13:36:57 EDT |

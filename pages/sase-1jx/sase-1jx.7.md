@@ -23,12 +23,6 @@ cli-add: build facts gathering, plan documents, the convergent step executor wit
 - **Depends on:** [sase-1jx.6](sase-1jx.6.md) ✓ · ⧖ 2026-10-11
 - **Blocks:** [sase-1jx.8](sase-1jx.8.md) ✓ · ⧖ 2026-10-11
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1jx.7](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1jx.7.md) | [sase-1jx.7](sase-1jx.7.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

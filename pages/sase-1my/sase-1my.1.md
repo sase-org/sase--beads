@@ -38,8 +38,12 @@ retention: derive a consumer-driven protected set in pypi_retention.py, add a de
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1my.1][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:research.2a.cld][1] | Understand E1 epic outcome for E3 readiness research | 1 |
+| read-by | [agent:sase-1my.1][2] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-1n6.1][3] | Need E1's accepted live retention plan output for core-release verification | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1my.1/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.2a.cld/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1my.1/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1n6.1/README.md
 
 <!-- sase:referenced-by:end -->

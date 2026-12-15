@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1kh](README.md) / sase-1kh.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.7c.f0](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.7c.f0.md) · **Assignee:** `sase-1kh.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.7c.f0` · **Assignee:** `sase-1kh.2` · **Size:** medium
 **Created:** 2026-10-13 08:22:37 EDT · **Closed:** 2026-10-13 09:41:27 EDT
 **Plan:** [202610/protect\_linked\_repo\_work.md](https://github.com/sase-org/sase--plans/blob/main/202610/protect_linked_repo_work.md)
 
@@ -37,6 +37,6 @@ raw-commit-adopt: record baseline HEAD, detect unrecorded local-only commits, fa
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1kh.2--1][1] | Need phase scope | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1kh.2.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1kh.2.md
 
 <!-- sase:referenced-by:end -->

@@ -7,6 +7,18 @@
 **Created:** 2026-08-07 00:13:34 EDT · **Closed:** 2026-08-07 13:48:17 EDT
 **Plan:** [202608/snooze\_close\_corruption.md](https://github.com/sase-org/sase--plans/blob/main/202608/snooze_close_corruption.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/snooze_close_corruption.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/snooze_close_corruption.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Closing a snoozed task bead succeeds, drops the snooze record, and leaves the store readable, including stores already bricked by the defect; the bead event log can no longer be persisted ahead of the state it derives; the dead wake-due-snooze selector is gone from the Rust core; the two rival snooze parsers are one; `sase bead list` shows snoozed beads by default like `sase bead search` already does; and epic sase-gn is closed with its plan file marked done.

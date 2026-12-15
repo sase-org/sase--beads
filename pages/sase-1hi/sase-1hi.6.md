@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1hi](README.md) / sase-1hi.6
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.5n](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.5n.md) · **Assignee:** `sase-1hi.6` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.5n` · **Assignee:** `sase-1hi.6` · **Size:** large
 **Created:** 2026-10-07 18:48:29 EDT · **Closed:** 2026-10-08 03:39:54 EDT
 **Plan:** [202610/plan\_decisions.md](https://github.com/sase-org/sase--plans/blob/main/202610/plan_decisions.md)
 
@@ -48,6 +48,6 @@ tui: build the ACE Decisions accordion above a compact docked Verdict with the o
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1hi.6--2][1] | verify epic symbols before close | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1hi.6.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1hi.6.md
 
 <!-- sase:referenced-by:end -->

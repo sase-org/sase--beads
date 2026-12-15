@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1hi.1.1](sase-1hi.1.1.md) / sase-1hi.1.1.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.sase-1hi.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1hi.1.md) · **Assignee:** `sase-1hi.1.1.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.sase-1hi.1` · **Assignee:** `sase-1hi.1.1.2` · **Size:** medium
 **Created:** 2026-10-07 19:00:07 EDT · **Closed:** 2026-10-07 20:34:09 EDT
 **Plan:** [202610/core\_plan\_decisions.md](https://github.com/sase-org/sase--plans/blob/main/202610/core_plan_decisions.md)
 
@@ -42,6 +42,6 @@ resolve: define host facts, effective defaults, the definitions digest, strict v
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1hi.1.1.2][1] | Need the phase scope and design file | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1hi.1.1.2/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1hi.1.1.2/README.md
 
 <!-- sase:referenced-by:end -->

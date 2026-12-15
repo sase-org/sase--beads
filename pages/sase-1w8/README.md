@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/composer_placeholder_fill.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/composer_placeholder_fill.md
 
 <!-- sase:links:end -->
@@ -103,3 +105,15 @@ flowchart TD
 | sase | [`5292014`](https://github.com/sase-org/sase/commit/5292014f753242476ba93a2c65751e596a2d0359) | feat(prompt-inputs): apply placeholder values back to composer panes | [sase-1w8.4](sase-1w8.4.md) | 2026-12-01 20:41:49 EST |
 | sase | [`458090d`](https://github.com/sase-org/sase/commit/458090dfcd3c0bd720a1a06e323332a8f100413a) | feat(tui): add g\< opener to fill composer placeholders | [sase-1w8.5](sase-1w8.5.md) | 2026-12-01 21:24:55 EST |
 | sase--plans | [`sase--plans@b78ed5d`](https://github.com/sase-org/sase--plans/commit/b78ed5d01ac2f08329b42e40b28c06f54f2bd2f2) | chore(plans): mark composer\_placeholder\_fill plan done after sase-1w8 landing | [sase-1w8](README.md) | 2026-12-01 21:40:41 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1w8.land][1] | Confirm closed status and absence of parent bead | 3 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w8.land/README.md
+
+<!-- sase:referenced-by:end -->

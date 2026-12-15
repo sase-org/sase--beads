@@ -61,9 +61,3 @@ https://github.com/sase-org/sase/actions/runs/40140518872
 - **Depends on:** [sase-1nn.8.4.3.1](sase-1nn.8.4.3.1.md) ✓ · ⧖ 2026-10-24
 - **Depends on:** [sase-1nn.8.4.3.2](sase-1nn.8.4.3.2.md) ✓ · ⧖ 2026-10-24
 - **Depends on:** [sase-1nn.8.4.3.3](sase-1nn.8.4.3.3.md) ✓ · ⧖ 2026-10-24
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1nn.8.4.3.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1nn.8.4.3.4.md) | [sase-1nn.8.4.3.4](sase-1nn.8.4.3.4.md) | 0 |

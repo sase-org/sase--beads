@@ -4,7 +4,7 @@
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.rh](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.rh/README.md) · **Assignee:** `sase-dh.5` · **Size:** medium
-**Created:** 2026-08-01 15:07:34 UTC · **Closed:** 2026-08-01 18:42:31 UTC
+**Created:** 2026-08-01 11:07:34 EDT · **Closed:** 2026-08-01 14:42:31 EDT
 **Plan:** [202608/artifact\_persistence\_sidecars.md](https://github.com/sase-org/sase--plans/blob/main/202608/artifact_persistence_sidecars.md)
 
 ## Description
@@ -19,8 +19,8 @@ validate: add sase agent prompts validate, teach plan links validate about cross
 
 ## Dependencies
 
-- **Depends on:** [sase-dh.4](sase-dh.4.md) ✓
-- **Blocks:** [sase-dh.6](sase-dh.6.md) ✓
+- **Depends on:** [sase-dh.4](sase-dh.4.md) ✓ · ⧖ 2026-08-01
+- **Blocks:** [sase-dh.6](sase-dh.6.md) ✓ · ⧖ 2026-08-01
 
 ## Agents
 
@@ -30,6 +30,6 @@ validate: add sase agent prompts validate, teach plan links validate about cross
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`64c26f1`](https://github.com/sase-org/sase/commit/64c26f106fac8b03237761f420079fae71c116b3) | feat(agent): add canonical prompt archive validation | [sase-dh.5](sase-dh.5.md) | 2026-08-01 18:44:18 |
+| sase | [`64c26f1`](https://github.com/sase-org/sase/commit/64c26f106fac8b03237761f420079fae71c116b3) | feat(agent): add canonical prompt archive validation | [sase-dh.5](sase-dh.5.md) | 2026-08-01 14:44:18 EDT |

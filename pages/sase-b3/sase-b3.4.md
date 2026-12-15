@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-b3](README.md) / sase-b3.4
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b3.4` · **Size:** medium
-**Created:** 2026-07-30 08:18:27 UTC · **Closed:** 2026-07-30 09:01:59 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b3.4` · **Size:** medium
+**Created:** 2026-07-30 04:18:27 EDT · **Closed:** 2026-07-30 05:01:59 EDT
 **Plan:** [202607/fuzzy\_artifact\_ref\_completion.md](https://github.com/sase-org/sase--plans/blob/main/202607/fuzzy_artifact_ref_completion.md)
 
 ## Description
@@ -17,8 +17,8 @@ binding: add the opaque AtReferenceInventory pyclass built once off-thread, let 
 
 ## Dependencies
 
-- **Depends on:** [sase-b3.3](sase-b3.3.md) ✓
-- **Blocks:** [sase-b3.6](sase-b3.6.md) ✓
+- **Depends on:** [sase-b3.3](sase-b3.3.md) ✓ · ⧖ 2026-07-30
+- **Blocks:** [sase-b3.6](sase-b3.6.md) ✓ · ⧖ 2026-07-30
 
 ## Agents
 
@@ -28,6 +28,6 @@ binding: add the opaque AtReferenceInventory pyclass built once off-thread, let 
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`sase-core@1290667`](https://github.com/sase-org/sase-core/commit/12906673cb769a4c2f9d9d499df4968e2132329c) | feat(editor): add indexed at-reference payload binding | [sase-b3.4](sase-b3.4.md) | 2026-07-30 09:02:20 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@1290667`](https://github.com/sase-org/sase-core/commit/12906673cb769a4c2f9d9d499df4968e2132329c) | feat(editor): add indexed at-reference payload binding | [sase-b3.4](sase-b3.4.md) | 2026-07-30 05:02:20 EDT |

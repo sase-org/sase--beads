@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-1kx](README.md) / sase-1kx.5
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** superseded · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-1kx.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1kx.land.md) · **Assignee:** `sase-1kx.5.land`
-**Created:** 2026-10-14 09:33:40 EDT
+**Created:** 2026-10-14 09:33:40 EDT · **Closed:** 2026-10-19 08:51:54 EDT
 **Plan:** [202610/v0\_18\_0\_release\_finish.md](https://github.com/sase-org/sase--plans/blob/main/202610/v0_18_0_release_finish.md)
 
 <!-- sase:links:start -->
@@ -42,11 +42,7 @@ sase bead epic-symbols sase-1kx.5 reports none. Epic and plan remain in progress
 
 [2026-10-15T02:34:58Z · sase-1kx.5.3.land] PARENT LANDING BLOCKER: child sase-1kx.5.3 remains incomplete. Its landing audit independently verifies the check pass and 60 watcher tests, but Full CI 38653006628 still has five real ACE capture mismatches (file:explicit:3435087f16e0e38529c2fe7f), no 0.18.0 publication, and no required clean full visual proof. Current origin/master is 2465bc7a18. All child follow-ups are triaged on the child landing note (sase-1f9, sase-1l5, sase-1a2, sase-1ii, causal note to sase-1jz; separate newer smoke flake sase-1l6). A validated two-phase remaining-work child epic is being proposed under sase-1kx.5.3 because publication proof must follow the future repair commit. Keep this parent and its plan in progress; preserve dispatch/notes decisions and earlier follow-up dispositions.
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1kx.5.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1kx.5.land.md) | [sase-1kx.5](sase-1kx.5.md) | 0 |
+[2026-10-19T12:51:54Z · sase-1mk.9.7.land] SUPERSEDED AFTER RELEASE PROOF: sase v0.18.0 is published and the compatible core, visual/full CI gates, install, corrected watcher, and required checks are verified. Stale release scope is superseded; preserve completed/canceled history and the separate sase-1jz golden work. Evidence: file:explicit:9081ec33b5a3236258f4df39.
 
 <!-- sase:referenced-by:start -->
 

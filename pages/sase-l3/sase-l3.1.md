@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-l3](README.md) / sase-l3.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.zu](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.zu.md) · **Assignee:** `sase-l3.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.zu](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.zu.md) · **Assignee:** `sase-l3.1` · **Size:** medium
 **Created:** 2026-08-13 14:40:48 EDT · **Closed:** 2026-08-13 15:17:19 EDT
 **Plan:** [202608/grok\_provider.md](https://github.com/sase-org/sase--plans/blob/main/202608/grok_provider.md)
 

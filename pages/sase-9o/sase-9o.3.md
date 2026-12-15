@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-9o](README.md) / sase-9o.3
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-9o.3` · **Size:** medium
-**Created:** 2026-07-25 19:11:14 UTC · **Closed:** 2026-07-26 10:54:54 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-9o.3` · **Size:** medium
+**Created:** 2026-07-25 15:11:14 EDT · **Closed:** 2026-07-26 06:54:54 EDT
 **Plan:** [202607/ghost\_imported\_agents.md](https://github.com/sase-org/sase--plans/blob/main/202607/ghost_imported_agents.md)
 
 ## Description
@@ -13,7 +13,7 @@
 
 ## Dependencies
 
-- **Blocks:** [sase-9o.5](sase-9o.5.md) ✓
+- **Blocks:** [sase-9o.5](sase-9o.5.md) ✓ · ⧖ 2026-07-25
 
 ## Agents
 
@@ -23,6 +23,6 @@
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`e0fbcec`](https://github.com/sase-org/sase/commit/e0fbcecc8f3b4709c1aeea7fa9769fbce8064e72) | fix(agents-sync): prevent future import timestamps (sase-9o.3) | [sase-9o.3](sase-9o.3.md) | 2026-07-26 10:15:48 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`e0fbcec`](https://github.com/sase-org/sase/commit/e0fbcecc8f3b4709c1aeea7fa9769fbce8064e72) | fix(agents-sync): prevent future import timestamps (sase-9o.3) | [sase-9o.3](sase-9o.3.md) | 2026-07-26 06:15:48 EDT |

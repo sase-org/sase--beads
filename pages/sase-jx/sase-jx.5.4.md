@@ -18,9 +18,3 @@ close_epic: verify the combined cross-repo tree, record all verification, integr
 ## Dependencies
 
 - **Depends on:** [sase-jx.5.3](sase-jx.5.3.md) ✓ · ⧖ 2026-08-12
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-jx.5.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-jx.5.4/README.md) | [sase-jx.5.4](sase-jx.5.4.md) | 0 |

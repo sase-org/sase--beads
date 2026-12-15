@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-xe.16.11.7](sase-xe.16.11.7.md) / sase-xe.16.11.7.14
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.athena.0it` · **Assignee:** `sase-xe.16.11.7.14.land`
-**Created:** 2026-09-10 13:39:02 EDT
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0it](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0it.md) · **Assignee:** `sase-xe.16.11.7.14.land`
+**Created:** 2026-09-10 13:39:02 EDT · **Closed:** 2026-09-27 00:06:30 EDT
 **Plan:** [202609/fleet\_stale\_remote\_rows.md](https://github.com/sase-org/sase--plans/blob/main/202609/fleet_stale_remote_rows.md)
 
 <!-- sase:links:start -->
@@ -14,8 +14,12 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202609/fleet_stale_remote_rows.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:sase-1aw][2] | Closed honest-freshness epic that carried this defect as DISCOVERED ISSUE note #4 |
+
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202609/fleet_stale_remote_rows.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1aw/README.md
 
 <!-- sase:links:end -->
 
@@ -53,3 +57,29 @@ VERIFICATION LIMIT: no full suite run or source edits in this audit. The checkou
 HANDOFF: authored and validated sase_plan_fleet_remaining_acceptance.md as a child epic with parent_bead=sase-xe.16.11.7.14. Six dependency-ordered phases cover payload/fixtures, dismissal, catalog snapshots/history, real published builds, viewer integration, and live acceptance. Parent close, post-close symvision, and parent plan status are deliberately absent from child phases; the parent link resumes this landing. This epic, its original plan, and every ancestor remain open until the actual work is complete.
 
 [2026-09-11T15:14:14Z · sase-yy.8.6.land--2] DISCOVERED ISSUE from sase-yy.8.6.5 note #2, also covered by .2/.6 broad verification reports: eight tests in tests/main/test_artifact_cli_link_health.py fail because their monkeypatch target sase.artifact_cli.link_health.resolve_cli_reference no longer exists. Reproduced at primary 2b811499c/core 7f9a346 in monitor xpyxmjs6tzen (64 passed, 8 existing fixture failures plus 3 temporary probe setup failures). Introducing commit 05df2e0ce split link_health into _link_health_refs and sibling modules and is tagged SASE_BEAD=sase-xe.16.11.7.14.5. It moved the resolver without updating these eight string monkeypatch targets. Route this maintenance-hook integration regression to the owning epic; do not create a duplicate umbrella task or restore a fake public alias instead of checking the consumer seam. Durable log file:explicit:cde143710785378d59eaae39. This audit changes no link-health source.
+
+[2026-09-22T15:16:28Z · sase-168.land] DISCOVERED ISSUE (from epic sase-168 land; proposed by sase-168.1, sase-168.2, sase-168.3): after a failed network read the federation worker serves its last good fleet attention inventory to cache-only reads as status: ok, cached: true, error: null, so a stale snapshot looks healthy. Observed on athena 2026-09-22: apollo's inventory endpoint hard-failed (invalid_request, >200 rows; fixed in sase-core 19ee7a0) and athena replayed a 2026-09-16 payload (~499k s old) as ok, re-asserting 8 settled/dismissed apollo gates as pending (root cause of sase-168). The network path already reports stale status + error; cache-only reads after a network failure should carry the same stale status and last error. Fits this epic's honest-freshness scope (phase .14.1 owner-side; this is the viewer/
+
+… and 920 more characters
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-xe.16.11.7.14.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-xe.16.11.7.14.land.md) | [sase-xe.16.11.7.14](sase-xe.16.11.7.14.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-168.land][1] | Need the epic scope | 1 |
+| read-by | [agent:sase-1aq.10.7.2][2] | Need stale-row chain for viewer_matrix audit | 2 |
+| read-by | [agent:sase-1aq.10.7.5.5][3] | ancestor_landing audit: check descendant status | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-168.land/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1aq.10.7.2/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1aq.10.7.5.5/README.md
+
+<!-- sase:referenced-by:end -->

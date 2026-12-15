@@ -19,10 +19,4 @@ coreinit: fix the maturin star-import template in the sase-core repo so the pack
 
 ## Dependencies
 
-- **Blocks:** [sase-gg.5](sase-gg.5.md) ◐ · ⧖ 2026-08-06
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-gg.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-gg.4/README.md) | [sase-gg.4](sase-gg.4.md) | 0 |
+- **Blocks:** [sase-gg.5](sase-gg.5.md) ✓ · ⧖ 2026-08-06

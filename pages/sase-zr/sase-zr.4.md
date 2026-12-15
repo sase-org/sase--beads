@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-zr](README.md) / sase-zr.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.athena.0js` · **Assignee:** `sase-zr.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0js](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0js.md) · **Assignee:** `sase-zr.4` · **Size:** medium
 **Created:** 2026-09-12 05:06:17 EDT · **Closed:** 2026-09-14 09:39:55 EDT
 **Plan:** [202609/prompt\_gate\_approval.md](https://github.com/sase-org/sase--plans/blob/main/202609/prompt_gate_approval.md)
 
@@ -28,10 +28,4 @@ telegram-prompt-actions: In the sase-telegram repository, replace synchronous re
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.sase-zr.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-zr.4/README.md) | [sase-zr.4](sase-zr.4.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| sase-telegram | [`sase-telegram@c34432c`](https://github.com/sase-org/sase-telegram/commit/c34432cac2dcf8fb27a8139c877446350607b89b) | feat(gate,inbound): submit Telegram gate answers through the shared supervised proc | [sase-zr.4](sase-zr.4.md) | 2026-09-14 09:41:27 EDT |
+| [bbugyi200.athena.sase-zr.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-zr.4/README.md) | [sase-zr.4](sase-zr.4.md) | 0 |

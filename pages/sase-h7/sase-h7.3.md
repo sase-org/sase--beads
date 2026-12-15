@@ -49,7 +49,7 @@ inputs-core: add the closed per-option `inputs:` authoring vocabulary built on `
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-h7.3](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-h7.3.md) | [sase-h7.3](sase-h7.3.md) | 3 |
+| [bbugyi200.athena.sase-h7.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-h7.3.md) | [sase-h7.3](sase-h7.3.md) | 3 |
 
 ## Commits
 

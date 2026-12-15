@@ -17,8 +17,8 @@ validate: remove the dead prompt-to-plan link validation and make every remainin
 
 ## Dependencies
 
-- **Depends on:** [sase-ej.4](sase-ej.4.md) ✓
-- **Blocks:** [sase-ej.6](sase-ej.6.md) ◐
+- **Depends on:** [sase-ej.4](sase-ej.4.md) ✓ · ⧖ 2026-08-03
+- **Blocks:** [sase-ej.6](sase-ej.6.md) ✓ · ⧖ 2026-08-03
 
 ## Agents
 

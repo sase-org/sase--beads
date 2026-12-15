@@ -43,3 +43,15 @@ import-budget-churn: the first-party TUI import-count guard in tests/ace/tui/tes
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`5d7a79c`](https://github.com/sase-org/sase/commit/5d7a79c3c01bb947078afc5fcabf7f21257cd6a7) | test(tui): measure the import budget in source footprint, not module count | [sase-1qn.2](sase-1qn.2.md) | 2026-11-01 17:33:29 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.30.cld][1] | research: phase close timing in backlog epic chain | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.30.cld/README.md
+
+<!-- sase:referenced-by:end -->

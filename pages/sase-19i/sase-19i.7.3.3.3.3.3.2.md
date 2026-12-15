@@ -36,3 +36,17 @@ open-margin: stop dismissed finder modals from keeping their snapshot rows alive
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`092fb8b`](https://github.com/sase-org/sase/commit/092fb8bf106f624d63a6fa419e816095fce48fe8) | fix(ace): release node-finder modal per-open state on unmount | [sase-19i.7.3.3.3.3.3.2](sase-19i.7.3.3.3.3.3.2.md) | 2026-09-27 16:11:07 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.3e.cld][1] | Read GC/gen2 probe notes for full-GC freeze research | 2 |
+| read-by | [agent:sase-19i.7.3.3.3.3.3.2][2] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.3e.cld/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-19i.7.3.3.3.3.3.2/README.md
+
+<!-- sase:referenced-by:end -->

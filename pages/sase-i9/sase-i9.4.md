@@ -25,7 +25,7 @@ prebuild: build the Rust artifacts in the background from a dedicated mirror clo
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-i9.4](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-i9.4.md) | [sase-i9.4](sase-i9.4.md) | 1 |
+| [bbugyi200.athena.sase-i9.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-i9.4.md) | [sase-i9.4](sase-i9.4.md) | 1 |
 
 ## Commits
 

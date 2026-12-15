@@ -41,7 +41,9 @@ sigterm-import: importing sase.axe.run_agent_runner (line 87) or sase.axe.mentor
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1sd.2--1][1] | Need phase scope, notes, and status after stale host completion | 1 |
+| read-by | [agent:sase-1sd.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1sd.2.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1sd.land/README.md
 
 <!-- sase:referenced-by:end -->

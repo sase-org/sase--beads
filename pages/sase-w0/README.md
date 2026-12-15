@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / sase-w0
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.5](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.apollo.5.md) · **Assignee:** `sase-w0.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.5` · **Assignee:** `sase-w0.land`
 **Created:** 2026-09-03 06:53:38 EDT · **Closed:** 2026-09-04 07:09:23 EDT
 **Plan:** [202609/unified\_updates\_tab\_1.md](https://github.com/sase-org/sase--plans/blob/main/202609/unified_updates_tab_1.md)
 
@@ -41,7 +41,7 @@ KNOWN BLOCKER, NOT THIS EPIC: whole-repo mypy is red on master 719275bc8 (25 err
 | [sase-w0.2](sase-w0.2.md) | One list, domain sections, and the scope filter | ✓ closed | large | 2026-09-03 | 1 | 1 |
 | [sase-w0.3](sase-w0.3.md) | Digest header, promoted all-current banner, and the truthfulness invariant | ✓ closed | medium | 2026-09-03 | 1 | 1 |
 | [sase-w0.4](sase-w0.4.md) | One mark set, global clear, and the marked-work aggregate | ✓ closed | small | 2026-09-03 | 1 | 1 |
-| [sase-w0.5](sase-w0.5.md) | Documentation, new snapshot scenarios, and bench baselines | ✓ closed | medium | 2026-09-03 | 1 | 1 |
+| [sase-w0.5](sase-w0.5.md) | Documentation, new snapshot scenarios, and bench baselines | ✓ closed | medium | 2026-09-03 | 0 | 1 |
 
 ## Lineage
 
@@ -73,7 +73,6 @@ flowchart TD
 | [bbugyi200.apollo.sase-w0.2](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.apollo.sase-w0.2.md) | [sase-w0.2](sase-w0.2.md) | 1 |
 | [bbugyi200.apollo.sase-w0.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-w0.3/README.md) | [sase-w0.3](sase-w0.3.md) | 1 |
 | [bbugyi200.apollo.sase-w0.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-w0.4/README.md) | [sase-w0.4](sase-w0.4.md) | 1 |
-| [bbugyi200.apollo.sase-w0.5](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.apollo.sase-w0.5.md) | [sase-w0.5](sase-w0.5.md) | 0 |
 | [bbugyi200.apollo.sase-w0.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-w0.land/README.md) | [sase-w0](README.md) | 1 |
 
 ## Commits

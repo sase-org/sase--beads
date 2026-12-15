@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-ax](README.md) / sase-ax.3
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ax.3` · **Size:** large
-**Created:** 2026-07-29 21:06:43 UTC · **Closed:** 2026-07-29 22:46:45 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ax.3` · **Size:** large
+**Created:** 2026-07-29 17:06:43 EDT · **Closed:** 2026-07-29 18:46:45 EDT
 **Plan:** [202607/artifact\_read\_cli.md](https://github.com/sase-org/sase--plans/blob/main/202607/artifact_read_cli.md)
 
 ## Description
@@ -17,19 +17,18 @@ artifact-read-cli: rename the artifact-file group to sase artifact with a compat
 
 ## Dependencies
 
-- **Depends on:** [sase-ax.1](sase-ax.1.md) ✓
-- **Depends on:** [sase-ax.2](sase-ax.2.md) ✓
-- **Blocks:** [sase-ax.4](sase-ax.4.md) ✓
+- **Depends on:** [sase-ax.1](sase-ax.1.md) ✓ · ⧖ 2026-07-29
+- **Depends on:** [sase-ax.2](sase-ax.2.md) ✓ · ⧖ 2026-07-29
+- **Blocks:** [sase-ax.4](sase-ax.4.md) ✓ · ⧖ 2026-07-29
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-ax.3--code](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-ax.3.md#member-code) | [sase-ax.3](sase-ax.3.md) | 1 |
-| [bbugyi200.athena.sase-ax.3--plan](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-ax.3.md#member-plan) | [sase-ax.3](sase-ax.3.md) | 0 |
+| [bbugyi200.athena.sase-ax.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-ax.3.md) | [sase-ax.3](sase-ax.3.md) | 1 |
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`30e2ed3`](https://github.com/sase-org/sase/commit/30e2ed37ed28cc2dab894e69419d206fec79ce05) | feat(cli): add artifact read commands | [sase-ax.3](sase-ax.3.md) | 2026-07-29 22:50:18 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`30e2ed3`](https://github.com/sase-org/sase/commit/30e2ed37ed28cc2dab894e69419d206fec79ce05) | feat(cli): add artifact read commands | [sase-ax.3](sase-ax.3.md) | 2026-07-29 18:50:18 EDT |

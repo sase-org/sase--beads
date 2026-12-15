@@ -39,8 +39,10 @@ core-duration-class: in sase-core, add the optional duration_class catalog field
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1cp.1][1] | Need the phase scope and design file | 2 |
 | read-by | [agent:sase-1cp.3][2] | Check core phase status for dependency | 1 |
+| read-by | [agent:sase-1cp.land][3] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1cp.1/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1cp.3/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1cp.land/README.md
 
 <!-- sase:referenced-by:end -->

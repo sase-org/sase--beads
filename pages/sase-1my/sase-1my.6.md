@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | related | [bead:sase-1n0][1] | The looping run; notes #5-#26 are the duplicate rechecks |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1n0/README.md
 
@@ -105,8 +105,12 @@ exit: prove V-E1a to V-E1c live, run the drill if it is set up, write the decisi
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1my.6][1] | finish and close: verify fix landed, canary, drill, soak | 4 |
+| read-by | [agent:research.2a.cld][1] | Understand E1 epic outcome for E3 readiness research | 1 |
+| read-by | [agent:sase-1my.6][2] | finish and close: verify fix landed, canary, drill, soak | 4 |
+| read-by | [agent:sase-1n6.1][3] | Need E1's accepted live retention plan output for core-release verification | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1my.6/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.2a.cld/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1my.6/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1n6.1/README.md
 
 <!-- sase:referenced-by:end -->

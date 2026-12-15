@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / sase-vk
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0g6.w0](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0g6.w0.md) · **Assignee:** `sase-vk.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0g6.w0](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0g6.w0.md) · **Assignee:** `sase-vk.land`
 **Created:** 2026-08-29 11:29:33 EDT · **Closed:** 2026-08-30 07:32:51 EDT
 **Plan:** [202608/memory\_webs\_agents\_section.md](https://github.com/sase-org/sase--plans/blob/main/202608/memory_webs_agents_section.md)
 
@@ -14,8 +14,10 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202608/memory_webs_agents_section.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:sase-vy][2] | stale test assertion after memory-webs section numbering |
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202608/memory_webs_agents_section.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-vy/README.md
 
 <!-- sase:links:end -->
 

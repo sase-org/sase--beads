@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-1kx
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** superseded · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.10b](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.10b.md) · **Assignee:** `sase-1kx.land`
-**Created:** 2026-10-14 07:18:02 EDT
+**Created:** 2026-10-14 07:18:02 EDT · **Closed:** 2026-10-19 08:52:01 EDT
 **Plan:** [202610/v0\_18\_0\_release.md](https://github.com/sase-org/sase--plans/blob/main/202610/v0_18_0_release.md)
 
 <!-- sase:links:start -->
@@ -73,6 +73,8 @@ Existing task corroborations are explicitly relayed phase evidence.
 
 [2026-10-14T19:26:15Z · sase-1kx.5.land] PARENT LANDING BLOCKER: child sase-1kx.5 remains incomplete after its audit. Core 0.40.0 and PR #299 floor smoke are now green, but 0.18.0 remains unpublished and Full CI 38604579828 has five real visual drifts; the complete image report is file:explicit:280388d2d1c4308e7a8bbe18. The .5 landing note records all child-note verification, integration, remaining watcher defects, and completed follow-up dispositions. A remaining-work child epic under .5 is being proposed because release proof must observe the repair commit after it lands. Preserve current plan status and dispatch/notes decisions; no ancestor closure is justified yet.
 
+[2026-10-19T12:52:01Z · sase-1mk.9.7.land] SUPERSEDED AFTER RELEASE PROOF: sase v0.18.0 is published and the compatible core, visual/full CI gates, install, corrected watcher, and required checks are verified. Stale release scope is superseded; preserve completed/canceled history and the separate sase-1jz golden work. Evidence: file:explicit:9081ec33b5a3236258f4df39.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -80,29 +82,29 @@ Existing task corroborations are explicitly relayed phase evidence.
 | [sase-1kx.1](sase-1kx.1.md) | Fix the Master Gate test reds at master HEAD | ✓ closed | medium | 2026-10-14 | 1 | 1 |
 | [sase-1kx.2](sase-1kx.2.md) | Make the Full CI visual lane pass and stay clean | ✓ closed | medium | 2026-10-14 | 1 | 1 |
 | [sase-1kx.3](sase-1kx.3.md) | A tested release watcher that always reports and can close its bead | ✓ closed | medium | 2026-10-14 | 1 | 1 |
-| [sase-1kx.4](sase-1kx.4.md) | Watch v0.18.0 to PyPI without editing code, then hand off | ✓ closed | small | 2026-10-14 | 1 | 0 |
+| [sase-1kx.4](sase-1kx.4.md) | Watch v0.18.0 to PyPI without editing code, then hand off | ✓ closed | small | 2026-10-14 | 0 | 0 |
 
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["sase-1kx: Ship sase v0.18.0: green CI, a floor-satisfying core, and a release wait that always closes [in_progress]"]
+    n0["sase-1kx: Ship sase v0.18.0: green CI, a floor-satisfying core, and a release wait that always closes [closed]"]
     n1["sase-1kx.1: Fix the Master Gate test reds at master HEAD [closed]"]
     n2["sase-1kx.2: Make the Full CI visual lane pass and stay clean [closed]"]
     n3["sase-1kx.3: A tested release watcher that always reports and can close its bead [closed]"]
     n4["sase-1kx.4: Watch v0.18.0 to PyPI without editing code, then hand off [closed]"]
-    n5["sase-1kx.5: Finish v0.18.0 watcher correctness, visual proof, and publication [in_progress]"]
+    n5["sase-1kx.5: Finish v0.18.0 watcher correctness, visual proof, and publication [closed]"]
     n6["sase-1kx.5.1: Repair the watcher edge cases and finish the clean visual proof [closed]"]
     n7["sase-1kx.5.2: Watch the committed fixes through core publication, CI, and sase publication [closed]"]
-    n8["sase-1kx.5.3: Finish the five release-blocking visual drifts and prove v0.18.0 publication [in_progress]"]
+    n8["sase-1kx.5.3: Finish the five release-blocking visual drifts and prove v0.18.0 publication [closed]"]
     n9["sase-1kx.5.3.1: Repair the five capture states and remaining watcher parsing gaps [closed]"]
     n10["sase-1kx.5.3.2: Observe committed fixes through CI and publication without editing files [closed]"]
-    n11["sase-1kx.5.3.3: Finish the remaining capture races and confirm sase 0.18.0 publication [in_progress]"]
+    n11["sase-1kx.5.3.3: Finish the remaining capture races and confirm sase 0.18.0 publication [closed]"]
     n12["sase-1kx.5.3.3.1: Finish the five observed capture states and prove the full visual lane [closed]"]
     n13["sase-1kx.5.3.3.2: Observe the committed repairs through guarded publication [closed]"]
-    n14["sase-1kx.5.3.3.3: Finish deck repaint and scroll convergence, then confirm sase 0.18.0 [in_progress]"]
+    n14["sase-1kx.5.3.3.3: Finish deck repaint and scroll convergence, then confirm sase 0.18.0 [closed]"]
     n15["sase-1kx.5.3.3.3.1: Repair the remaining Tool Runs and Main deck state transitions [closed]"]
-    n16["sase-1kx.5.3.3.3.2: Observe the committed repairs through guarded publication [in_progress]"]
+    n16["sase-1kx.5.3.3.3.2: Observe the committed repairs through guarded publication [closed]"]
     n0 --> n1
     n0 --> n2
     n0 --> n3
@@ -135,20 +137,10 @@ flowchart TD
 | [bbugyi200.athena.sase-1kx.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1kx.1/README.md) | [sase-1kx.1](sase-1kx.1.md) | 1 |
 | [bbugyi200.athena.sase-1kx.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1kx.2.md) | [sase-1kx.2](sase-1kx.2.md) | 1 |
 | [bbugyi200.athena.sase-1kx.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1kx.3/README.md) | [sase-1kx.3](sase-1kx.3.md) | 1 |
-| [bbugyi200.athena.sase-1kx.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1kx.4.md) | [sase-1kx.4](sase-1kx.4.md) | 0 |
 | [bbugyi200.athena.sase-1kx.5.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1kx.5.1.md) | [sase-1kx.5.1](sase-1kx.5.1.md) | 1 |
-| [bbugyi200.athena.sase-1kx.5.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1kx.5.2.md) | [sase-1kx.5.2](sase-1kx.5.2.md) | 0 |
 | [bbugyi200.athena.sase-1kx.5.3.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1kx.5.3.1.md) | [sase-1kx.5.3.1](sase-1kx.5.3.1.md) | 1 |
-| [bbugyi200.athena.sase-1kx.5.3.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1kx.5.3.2.md) | [sase-1kx.5.3.2](sase-1kx.5.3.2.md) | 0 |
 | [bbugyi200.athena.sase-1kx.5.3.3.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1kx.5.3.3.1.md) | [sase-1kx.5.3.3.1](sase-1kx.5.3.3.1.md) | 1 |
-| [bbugyi200.athena.sase-1kx.5.3.3.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1kx.5.3.3.2.md) | [sase-1kx.5.3.3.2](sase-1kx.5.3.3.2.md) | 0 |
 | [bbugyi200.athena.sase-1kx.5.3.3.3.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1kx.5.3.3.3.1.md) | [sase-1kx.5.3.3.3.1](sase-1kx.5.3.3.3.1.md) | 1 |
-| [bbugyi200.athena.sase-1kx.5.3.3.3.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1kx.5.3.3.3.2/README.md) | [sase-1kx.5.3.3.3.2](sase-1kx.5.3.3.3.2.md) | 0 |
-| [bbugyi200.athena.sase-1kx.5.3.3.3.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1kx.5.3.3.3.land/README.md) | [sase-1kx.5.3.3.3](sase-1kx.5.3.3.3.md) | 0 |
-| [bbugyi200.athena.sase-1kx.5.3.3.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1kx.5.3.3.land.md) | [sase-1kx.5.3.3](sase-1kx.5.3.3.md) | 0 |
-| [bbugyi200.athena.sase-1kx.5.3.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1kx.5.3.land.md) | [sase-1kx.5.3](sase-1kx.5.3.md) | 0 |
-| [bbugyi200.athena.sase-1kx.5.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1kx.5.land.md) | [sase-1kx.5](sase-1kx.5.md) | 0 |
-| [bbugyi200.athena.sase-1kx.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1kx.land.md) | [sase-1kx](README.md) | 0 |
 
 ## Commits
 

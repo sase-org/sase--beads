@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-bc](README.md) / sase-bc.4
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-bc.4` · **Size:** small
-**Created:** 2026-07-30 17:33:40 UTC · **Closed:** 2026-07-30 19:12:33 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-bc.4` · **Size:** small
+**Created:** 2026-07-30 13:33:40 EDT · **Closed:** 2026-07-30 15:12:33 EDT
 **Plan:** [202607/commit\_file\_hooks.md](https://github.com/sase-org/sase--plans/blob/main/202607/commit_file_hooks.md)
 
 ## Description
@@ -17,17 +17,5 @@ deploy-verify: add the research-highlights file_hooks entry to the chezmoi-manag
 
 ## Dependencies
 
-- **Depends on:** [sase-bc.1](sase-bc.1.md) ✓
-- **Depends on:** [sase-bc.3](sase-bc.3.md) ✓
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-bc.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-bc.4/README.md) | [sase-bc.4](sase-bc.4.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|---|
-| chezmoi | [`chezmoi@1a14721`](https://github.com/bbugyi200/dotfiles/commit/1a14721daaeea1431400e0e039824d1f809c4f60) | feat(sase): render new research reports into Highlights PDFs | [sase-bc.4](sase-bc.4.md) | 2026-07-30 19:23:01 |
+- **Depends on:** [sase-bc.1](sase-bc.1.md) ✓ · ⧖ 2026-07-30
+- **Depends on:** [sase-bc.3](sase-bc.3.md) ✓ · ⧖ 2026-07-30

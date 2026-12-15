@@ -35,12 +35,6 @@ Per the approved child plan's explicit ownership rule, this phase's completion l
 
 - **Depends on:** [sase-1ou.1](sase-1ou.1.md) ✓ · ⧖ 2026-10-27
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1ou.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ou.2.md) | [sase-1ou.2](sase-1ou.2.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -49,8 +43,10 @@ Per the approved child plan's explicit ownership rule, this phase's completion l
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1ou.2.1.1][1] | Need outer phase context, DECISIONS, and sase-18t evidence | 1 |
 | read-by | [agent:sase-1ou.2.1.land--1][2] | Verify the parent phase scope and child-plan completion before closing only this phase | 2 |
+| read-by | [agent:sase-1ou.6.land--3][3] | Recheck each parent phase scope, all notes, child links and follow-up dispositions | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ou.2.1.1/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ou.2.1.land.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ou.6.land.md
 
 <!-- sase:referenced-by:end -->

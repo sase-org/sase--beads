@@ -28,3 +28,17 @@ acceptance: once the host runs the landed code, request one Grok probe and one C
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-1gu.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1gu.6/README.md) | [sase-1gu.6](sase-1gu.6.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1qz.9--1][1] | Determine whether this existing phase tracks the same stale linked-core schema failure | 1 |
+| read-by | [agent:sase-1qz.land][2] | Check owner of stale sase-core schema validator follow-up | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1qz.9.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1qz.land/README.md
+
+<!-- sase:referenced-by:end -->

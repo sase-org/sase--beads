@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-11e](README.md) / sase-11e.6
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase · **↺ Reopened:** ↺1
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0l8.r0](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0l8.r0.md) · **Assignee:** `sase-11e.6` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0l8.r0](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0l8.r0.md) · **Assignee:** `sase-11e.6` · **Size:** medium
 **Created:** 2026-09-15 15:18:45 EDT · **Closed:** 2026-09-15 23:36:18 EDT
 **Plan:** [202609/axe\_routines\_jobs.md](https://github.com/sase-org/sase--plans/blob/main/202609/axe_routines_jobs.md)
 

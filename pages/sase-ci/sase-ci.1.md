@@ -4,7 +4,7 @@
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.qh](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.qh/README.md) · **Assignee:** `sase-ci.1` · **Size:** medium
-**Created:** 2026-07-31 16:13:15 UTC · **Closed:** 2026-07-31 16:26:39 UTC
+**Created:** 2026-07-31 12:13:15 EDT · **Closed:** 2026-07-31 12:26:39 EDT
 **Plan:** [202607/telegram\_generic\_gate\_support.md](https://github.com/sase-org/sase--plans/blob/main/202607/telegram_generic_gate_support.md)
 
 ## Description
@@ -23,7 +23,7 @@ core-registry: add default_feedback, generic_form, and branch_actionable to Gate
 
 ## Dependencies
 
-- **Blocks:** [sase-ci.2](sase-ci.2.md) ✓
+- **Blocks:** [sase-ci.2](sase-ci.2.md) ✓ · ⧖ 2026-07-31
 
 ## Agents
 
@@ -33,6 +33,6 @@ core-registry: add default_feedback, generic_form, and branch_actionable to Gate
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`6e5b360`](https://github.com/sase-org/sase/commit/6e5b36028a879f2f86d2678d7d07dde30970ebef) | feat: derive gate behavior from adapter capabilities | [sase-ci.1](sase-ci.1.md) | 2026-07-31 16:28:17 |
+| sase | [`6e5b360`](https://github.com/sase-org/sase/commit/6e5b36028a879f2f86d2678d7d07dde30970ebef) | feat: derive gate behavior from adapter capabilities | [sase-ci.1](sase-ci.1.md) | 2026-07-31 12:28:17 EDT |

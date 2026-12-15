@@ -3,9 +3,21 @@
 [Bead Pages](../README.md) / [sase-l6](README.md) / sase-l6.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.zw](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.zw.md) · **Assignee:** `sase-l6.1` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.zw](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.zw.md) · **Assignee:** `sase-l6.1` · **Size:** small
 **Created:** 2026-08-13 15:23:48 EDT · **Closed:** 2026-08-13 16:00:39 EDT
 **Plan:** [202608/sase\_context\_incremental.md](https://github.com/sase-org/sase--plans/blob/main/202608/sase_context_incremental.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:sase-lb][1] | the concurrently-RUNNING phase worker whose in-flight edit surfaced this. Its uncommitted change was deliberately left untouched by sase-l2.land; sase-l6.1 owns and will commit it. |
+
+[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-lb/README.md
+
+<!-- sase:links:end -->
 
 ## Description
 

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-17p](README.md) / sase-17p.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0qj](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0qj.md) · **Assignee:** `sase-17p.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0qj](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0qj.md) · **Assignee:** `sase-17p.3` · **Size:** medium
 **Created:** 2026-09-24 08:40:22 EDT · **Closed:** 2026-09-24 12:00:31 EDT
 **Plan:** [202609/tool\_e2\_durable\_handoff.md](https://github.com/sase-org/sase--plans/blob/main/202609/tool_e2_durable_handoff.md)
 

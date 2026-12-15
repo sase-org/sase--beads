@@ -32,8 +32,14 @@ CAVEAT for relaunch phase: sase bead attachment push reports no shared store on 
 
 - **Blocks:** [sase-1d6.3](sase-1d6.3.md) ✓ · ⧖ 2026-09-30
 
-## Agents
+<!-- sase:referenced-by:start -->
 
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1d6.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1d6.2/README.md) | [sase-1d6.2](sase-1d6.2.md) | 0 |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1d6.land][1] | Need the epic scope, children, and linked plan file including all notes | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1d6.land/README.md
+
+<!-- sase:referenced-by:end -->

@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202610/e4_readable_agents_md.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202610/e4_readable_agents_md.md
 
@@ -117,10 +117,12 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1lj.1][1] | parent epic scope | 1 |
-| read-by | [agent:sase-1lj.5][2] | Check epic scope and prior phase completion for record phase | 1 |
+| read-by | [agent:sase-1lh.7.5.2][1] | Need existing owner records before adding resolution evidence for launch fakes, identity audit, and image drift | 1 |
+| read-by | [agent:sase-1lj.1][2] | parent epic scope | 1 |
+| read-by | [agent:sase-1lj.5][3] | Check epic scope and prior phase completion for record phase | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1lj.1/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1lj.5/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1lh.7.5.2/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1lj.1/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1lj.5/README.md
 
 <!-- sase:referenced-by:end -->

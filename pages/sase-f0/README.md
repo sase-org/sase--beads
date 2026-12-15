@@ -2,9 +2,23 @@
 
 [Bead Pages](../README.md) / sase-f0
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.t0](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.t0.md) · **Assignee:** `sase-f0` · **Size:** medium
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** · untyped
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.t0](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.t0.md) · **Assignee:** `sase-f0` · **Size:** medium
 **Created:** 2026-08-03 12:18:33 EDT · **Closed:** 2026-08-05 16:14:23 EDT
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:sase-li][1] | an adjacent bead-sync wedge (duplicate bead-id allocation) whose fix touched the same sync/conflict path; worth reading before changing conflict_resolver.py. |
+| related | [bead:sase-oi][2] | closed task 'Fix duplicate bead-id allocation conflicts that wedge bead sync'. Its fix (merge_bead_event_streams_with_relocation in sase-core, plus the _RelocationIds allocator in src/sase/bead/conflict_resolver.py) is what relocated my... |
+
+[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-li/README.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-oi/README.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -16,7 +30,7 @@ Approved plan plans:202608/epic_launch_sync_lock_skip.md documented a distinct o
 
 ## References
 
-- [plans:202608/epic\_launch\_sync\_lock\_skip.md](https://github.com/sase-org/sase--plans/blob/main/202608/epic_launch_sync_lock_skip.md)
+- [plan:202608/epic\_launch\_sync\_lock\_skip.md](https://github.com/sase-org/sase--plans/blob/main/202608/epic_launch_sync_lock_skip.md)
 
 ## Lineage
 

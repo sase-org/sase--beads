@@ -35,5 +35,23 @@ PROPOSED FOLLOW-UP: Clean up the unrelated bob-cli agent-sync quarantine diagnos
 
 ## Dependencies
 
-- **Depends on:** [sase-ez.1](sase-ez.1.md) ✓
-- **Blocks:** [sase-ez.5](sase-ez.5.md) ✓
+- **Depends on:** [sase-ez.1](sase-ez.1.md) ✓ · ⧖ 2026-08-03
+- **Blocks:** [sase-ez.5](sase-ez.5.md) ✓ · ⧖ 2026-08-03
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-ez.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-ez.4.md) | [sase-ez.4](sase-ez.4.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:1ms--code][1] | Plan names it as the procedural precedent for the beads-1 rename | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.1ms.md
+
+<!-- sase:referenced-by:end -->

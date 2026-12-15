@@ -36,7 +36,9 @@ create-path: give the TUI create submission a parse_create_ref-valid ref, hide v
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1jx.13.6.2][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-1n6.1][2] | Check whether existing beads already track the reproducible clean-tree check failures | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1jx.13.6.2/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1n6.1/README.md
 
 <!-- sase:referenced-by:end -->

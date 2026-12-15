@@ -44,8 +44,10 @@ detach-run: pin the new core, create the `tool_run_escalation` beta flag, and sh
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1cx.3--2][1] | verification follow-up for detach-run phase: need bead state and evidence before close | 2 |
 | read-by | [agent:sase-1cx.land][2] | Need the child scope and notes | 1 |
+| read-by | [agent:toobig-6y.test_xprompt_completion_spacer.0][3] | Check whether this recent Symvision report is the same root cause or related epic work as the runner kill provenance lint failure | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1cx.3.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1cx.land/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.toobig-6y.test_xprompt_completion_spacer.0/README.md
 
 <!-- sase:referenced-by:end -->

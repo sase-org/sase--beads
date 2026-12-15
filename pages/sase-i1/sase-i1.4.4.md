@@ -2,14 +2,18 @@
 
 [Bead Pages](../README.md) / [sase-i1.4](sase-i1.4.md) / sase-i1.4.4
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-i1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-i1.land/README.md) · **Assignee:** `sase-i1.4.4` · **Size:** small
-**Created:** 2026-08-09 09:05:58 EDT
+**Created:** 2026-08-09 09:05:58 EDT · **Closed:** 2026-08-09 10:34:18 EDT
 **Plan:** [202608/bead\_search\_regex\_landing.md](https://github.com/sase-org/sase--plans/blob/main/202608/bead_search_regex_landing.md)
 
 ## Description
 
 land-epic: re-audit the integrated tree, record every follow-up outcome, close sase-i1 without force, run post-close Symvision, and mark the plans done.
+
+## Notes
+
+[2026-08-09T14:34:18Z · sase-i1.4.4] Verified main d7e9ae8ae with sase-core-rs floor and lock at 0.21.3, core v0.21.3 tag c8c1f2c containing matcher fix 49650a0, local-source lane via just install plus focused pytest 61 passed, telemetry minimum 0.21.3, published-minimum validation, exact published-wheel smoke for regex/literal/zero-width/invalid-regex behavior, core cargo fmt/clippy/test, and main just check-full including symvision, SASE validation, pytest, and flake baseline. Plans sidecar commit 71be784c marks bead_search_regex and bead_search_regex_landing done. Follow-up routing remains: commit resume on sase-hn.8; VCS flakes on sase-hk/sase-cw and sase-h8; plan-approval flake on sase-ct; release proposal resolved as epic work; snippet parity remains ready task sase-i4. Parent epic intentionally not closed by this phase worker prompt.
 
 ## Dependencies
 

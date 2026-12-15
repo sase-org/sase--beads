@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-9n](README.md) / sase-9n.1
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-9n.1` · **Size:** small
-**Created:** 2026-07-25 16:59:26 UTC · **Closed:** 2026-07-25 17:05:04 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-9n.1` · **Size:** small
+**Created:** 2026-07-25 12:59:26 EDT · **Closed:** 2026-07-25 13:05:04 EDT
 **Plan:** [202607/toobig\_split\_at\_names.md](https://github.com/sase-org/sase--plans/blob/main/202607/toobig_split_at_names.md)
 
 ## Description
@@ -13,7 +13,7 @@
 
 ## Dependencies
 
-- **Blocks:** [sase-9n.2](sase-9n.2.md) ✓
+- **Blocks:** [sase-9n.2](sase-9n.2.md) ✓ · ⧖ 2026-07-25
 
 ## Agents
 
@@ -23,6 +23,6 @@
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`sase-core@5372a48`](https://github.com/sase-org/sase-core/commit/5372a4877fc970222311f1a3b4a734b85c83208b) | feat(axe\_chop): allow one template marker in each of a chop clan and member (sase-9n.1) | [sase-9n.1](sase-9n.1.md) | 2026-07-25 17:06:22 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@5372a48`](https://github.com/sase-org/sase-core/commit/5372a4877fc970222311f1a3b4a734b85c83208b) | feat(axe\_chop): allow one template marker in each of a chop clan and member (sase-9n.1) | [sase-9n.1](sase-9n.1.md) | 2026-07-25 13:06:22 EDT |

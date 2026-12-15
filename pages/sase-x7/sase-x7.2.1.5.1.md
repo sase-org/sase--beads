@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-x7.2.1.5](sase-x7.2.1.5.md) / sase-x7.2.1.5.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-x7.2.1.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-x7.2.1.land.md) · **Assignee:** `sase-x7.2.1.5.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-x7.2.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-x7.2.1.land.md) · **Assignee:** `sase-x7.2.1.5.1` · **Size:** medium
 **Created:** 2026-09-06 00:20:47 EDT · **Closed:** 2026-09-06 07:52:42 EDT
 **Plan:** [202609/mac\_rehearsal\_leg.md](https://github.com/sase-org/sase--plans/blob/main/202609/mac_rehearsal_leg.md)
 
@@ -30,9 +30,3 @@ mac-leg: Wait for a `mac` reachability window, build the kit revision in an isol
 ## Dependencies
 
 - **Blocks:** [sase-x7.2.1.5.2](sase-x7.2.1.5.2.md) ✓ · ⧖ 2026-09-06
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-x7.2.1.5.1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-x7.2.1.5.1.md) | [sase-x7.2.1.5.1](sase-x7.2.1.5.1.md) | 0 |

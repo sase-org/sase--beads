@@ -39,14 +39,16 @@ drain-accounting: thread structured failure provenance and selected logical keys
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:9n--3][1] | Verify unchanged upstream Symvision whitelist is stale after its owning phase closed | 1 |
-| read-by | [agent:sase-1nf.10.1.1][2] | Need later-phase consumers so unused facade APIs can be epic-symbol keyed to still-open beads | 1 |
-| read-by | [agent:sase-1nf.10.1.3][3] | Need the phase scope and design file | 3 |
-| read-by | [agent:toobig-8c.test_deck_split_pilot.0][4] | Confirm the closed drain-accounting phase tied to the stale Symvision whitelist failure | 1 |
+| read-by | [agent:17s][1] | Research: find which stranded beads block the WAITING sase-1nv/sase-1nf landers since Nov 1 | 1 |
+| read-by | [agent:9n--3][2] | Verify unchanged upstream Symvision whitelist is stale after its owning phase closed | 1 |
+| read-by | [agent:sase-1nf.10.1.1][3] | Need later-phase consumers so unused facade APIs can be epic-symbol keyed to still-open beads | 1 |
+| read-by | [agent:sase-1nf.10.1.3][4] | Need the phase scope and design file | 3 |
+| read-by | [agent:toobig-8c.test_deck_split_pilot.0][5] | Confirm the closed drain-accounting phase tied to the stale Symvision whitelist failure | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.9n.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1nf.10.1.1/README.md
-[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1nf.10.1.3/README.md
-[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.toobig-8c.test_deck_split_pilot.0/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.17s/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.9n.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1nf.10.1.1/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1nf.10.1.3/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.toobig-8c.test_deck_split_pilot.0/README.md
 
 <!-- sase:referenced-by:end -->

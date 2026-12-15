@@ -4,7 +4,7 @@
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.ry](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.ry/README.md) · **Assignee:** `sase-e8.2` · **Size:** medium
-**Created:** 2026-08-02 14:04:21 UTC · **Closed:** 2026-08-02 14:41:10 UTC
+**Created:** 2026-08-02 10:04:21 EDT · **Closed:** 2026-08-02 10:41:10 EDT
 **Plan:** [202608/commit\_ref\_completion.md](https://github.com/sase-org/sase--plans/blob/main/202608/commit_ref_completion.md)
 
 ## Description
@@ -19,9 +19,9 @@ core_commits: enumerate each repository checkout's recent revisions with a bound
 
 ## Dependencies
 
-- **Depends on:** [sase-e8.1](sase-e8.1.md) ✓
-- **Blocks:** [sase-e8.3](sase-e8.3.md) ✓
-- **Blocks:** [sase-e8.4](sase-e8.4.md) ✓
+- **Depends on:** [sase-e8.1](sase-e8.1.md) ✓ · ⧖ 2026-08-02
+- **Blocks:** [sase-e8.3](sase-e8.3.md) ✓ · ⧖ 2026-08-02
+- **Blocks:** [sase-e8.4](sase-e8.4.md) ✓ · ⧖ 2026-08-02
 
 ## Agents
 
@@ -31,6 +31,6 @@ core_commits: enumerate each repository checkout's recent revisions with a bound
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase-core | [`sase-core@c66f0ff`](https://github.com/sase-org/sase-core/commit/c66f0ffda73e2f06a2ad0f4b4d5920da9d65a0a6) | feat(editor): enumerate local commit references | [sase-e8.2](sase-e8.2.md) | 2026-08-02 14:48:38 |
+| sase-core | [`sase-core@c66f0ff`](https://github.com/sase-org/sase-core/commit/c66f0ffda73e2f06a2ad0f4b4d5920da9d65a0a6) | feat(editor): enumerate local commit references | [sase-e8.2](sase-e8.2.md) | 2026-08-02 10:48:38 EDT |

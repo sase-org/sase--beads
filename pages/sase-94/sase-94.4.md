@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-94](README.md) / sase-94.4
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-94.4` · **Size:** small
-**Created:** 2026-07-25 11:37:04 UTC · **Closed:** 2026-07-25 15:14:20 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-94.4` · **Size:** small
+**Created:** 2026-07-25 07:37:04 EDT · **Closed:** 2026-07-25 11:14:20 EDT
 **Plan:** [202607/claimed\_bead\_publication\_race.md](https://github.com/sase-org/sase--plans/blob/main/202607/claimed_bead_publication_race.md)
 
 ## Description
@@ -13,7 +13,7 @@
 
 ## Dependencies
 
-- **Depends on:** [sase-94.3](sase-94.3.md) ✓
+- **Depends on:** [sase-94.3](sase-94.3.md) ✓ · ⧖ 2026-07-25
 
 ## Agents
 
@@ -23,6 +23,6 @@
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`792b019`](https://github.com/sase-org/sase/commit/792b019473512d0acff042c1c8fcfc0caa3b24b7) | feat(doctor): add unclaimed-live-agent advisory and claim race coverage (sase-94.4) | [sase-94.4](sase-94.4.md) | 2026-07-25 15:14:58 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`792b019`](https://github.com/sase-org/sase/commit/792b019473512d0acff042c1c8fcfc0caa3b24b7) | feat(doctor): add unclaimed-live-agent advisory and claim race coverage (sase-94.4) | [sase-94.4](sase-94.4.md) | 2026-07-25 11:14:58 EDT |

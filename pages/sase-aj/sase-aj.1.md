@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-aj](README.md) / sase-aj.1
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-aj.1` · **Size:** medium
-**Created:** 2026-07-28 20:21:32 UTC · **Closed:** 2026-07-28 20:33:28 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-aj.1` · **Size:** medium
+**Created:** 2026-07-28 16:21:32 EDT · **Closed:** 2026-07-28 16:33:28 EDT
 **Plan:** [202607/beads\_commit\_consolidation.md](https://github.com/sase-org/sase--plans/blob/main/202607/beads_commit_consolidation.md)
 
 ## Description
@@ -17,10 +17,10 @@ core: make runtime claim/close/update mutations quiet no-ops when they would not
 
 ## Dependencies
 
-- **Blocks:** [sase-aj.2](sase-aj.2.md) ✓
-- **Blocks:** [sase-aj.3](sase-aj.3.md) ✓
-- **Blocks:** [sase-aj.4](sase-aj.4.md) ✓
-- **Blocks:** [sase-aj.5](sase-aj.5.md) ✓
+- **Blocks:** [sase-aj.2](sase-aj.2.md) ✓ · ⧖ 2026-07-28
+- **Blocks:** [sase-aj.3](sase-aj.3.md) ✓ · ⧖ 2026-07-28
+- **Blocks:** [sase-aj.4](sase-aj.4.md) ✓ · ⧖ 2026-07-28
+- **Blocks:** [sase-aj.5](sase-aj.5.md) ✓ · ⧖ 2026-07-28
 
 ## Agents
 
@@ -30,6 +30,6 @@ core: make runtime claim/close/update mutations quiet no-ops when they would not
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`sase-core@00d7ebf`](https://github.com/sase-org/sase-core/commit/00d7ebf10b1044c0800feed59c17ca12d7174452) | feat(beads): add epic-aware idempotent preclaims | [sase-aj.1](sase-aj.1.md) | 2026-07-28 20:36:00 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@00d7ebf`](https://github.com/sase-org/sase-core/commit/00d7ebf10b1044c0800feed59c17ca12d7174452) | feat(beads): add epic-aware idempotent preclaims | [sase-aj.1](sase-aj.1.md) | 2026-07-28 16:36:00 EDT |

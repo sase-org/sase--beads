@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-ao](README.md) / sase-ao.5
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ao.5` · **Size:** small
-**Created:** 2026-07-29 11:46:39 UTC · **Closed:** 2026-07-29 12:47:53 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ao.5` · **Size:** small
+**Created:** 2026-07-29 07:46:39 EDT · **Closed:** 2026-07-29 08:47:53 EDT
 **Plan:** [202607/model\_alias\_completion.md](https://github.com/sase-org/sase--plans/blob/main/202607/model_alias_completion.md)
 
 ## Description
@@ -17,8 +17,8 @@ polish: add ACE PNG snapshots for the mixed and alias-only menus, and update the
 
 ## Dependencies
 
-- **Depends on:** [sase-ao.3](sase-ao.3.md) ✓
-- **Depends on:** [sase-ao.4](sase-ao.4.md) ✓
+- **Depends on:** [sase-ao.3](sase-ao.3.md) ✓ · ⧖ 2026-07-29
+- **Depends on:** [sase-ao.4](sase-ao.4.md) ✓ · ⧖ 2026-07-29
 
 ## Agents
 
@@ -28,6 +28,6 @@ polish: add ACE PNG snapshots for the mixed and alias-only menus, and update the
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`fe53df8`](https://github.com/sase-org/sase/commit/fe53df885faf473a7ec5e459258e35764e6f8049) | docs(ace): document the %model alias completion rows | [sase-ao.5](sase-ao.5.md) | 2026-07-29 12:48:59 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`fe53df8`](https://github.com/sase-org/sase/commit/fe53df885faf473a7ec5e459258e35764e6f8049) | docs(ace): document the %model alias completion rows | [sase-ao.5](sase-ao.5.md) | 2026-07-29 08:48:59 EDT |

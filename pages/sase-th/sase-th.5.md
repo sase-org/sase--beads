@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-th](README.md) / sase-th.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0d8](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0d8.md) · **Assignee:** `sase-th.5` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0d8](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0d8.md) · **Assignee:** `sase-th.5` · **Size:** medium
 **Created:** 2026-08-25 07:32:02 EDT · **Closed:** 2026-08-25 07:53:58 EDT
 **Plan:** [202608/repair\_red\_master\_ci.md](https://github.com/sase-org/sase--plans/blob/main/202608/repair_red_master_ci.md)
 
@@ -19,10 +19,16 @@ pool-cursor: stop the machine-global llm_lb.json cursor from leaking between con
 
 ## Dependencies
 
-- **Blocks:** [sase-th.7](sase-th.7.md) ◐ · ⧖ 2026-08-25
+- **Blocks:** [sase-th.7](sase-th.7.md) ✓ · ⧖ 2026-08-25
 
-## Agents
+<!-- sase:referenced-by:start -->
 
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-th.5](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-th.5.md) | [sase-th.5](sase-th.5.md) | 0 |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:13s][1] | Classify bead type of an agent lane that started a wait monitor (zero-weight monitor research) | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.13s/README.md
+
+<!-- sase:referenced-by:end -->

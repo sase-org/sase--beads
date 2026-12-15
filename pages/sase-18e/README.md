@@ -2,10 +2,24 @@
 
 [Bead Pages](../README.md) / sase-18e
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0re](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0re.md) · **Assignee:** `sase-18e.land`
-**Created:** 2026-09-24 16:48:53 EDT
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0re](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0re.md) · **Assignee:** `sase-18e.land`
+**Created:** 2026-09-24 16:48:53 EDT · **Closed:** 2026-09-24 20:26:02 EDT
 **Plan:** [202609/codex\_monitor\_handoff\_cutoff.md](https://github.com/sase-org/sase--plans/blob/main/202609/codex_monitor_handoff_cutoff.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/codex_monitor_handoff_cutoff.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/codex_monitor_handoff_cutoff.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -14,6 +28,8 @@ An agent's in-agent handoff (above all `sase monitor start`) either completes or
 ## Notes
 
 [2026-09-24T23:25:59Z · sase-18e.land] LAND AUDIT (2026-09-24): Reviewed all three closed phase beads, their notes, plan:202609/codex_monitor_handoff_cutoff.md, and phase commits 6a9bac885/c9da1f164/db337969b against current source. Remaining epic work: phase sase-18e.2's core pin is 6d0d0e6, before committed/remote sase-core AgentSession filter 20ac645; the lane-index test still conditionally skips. Proposed a small tale for the pin and removal of that skip. Follow-up triage for resumed land agent: phase .1 note #1, .2 note #3, and .3 notes #1/#3 are the same clean-master mypy/Symvision/test failures already recorded on active epic sase-18f; commit 114fbca89 fixed the lint subset and sase-18f owns the rest. Phase .2 note #2 (speed up explicit -a monitor starts) and .3 note #2 (extend in-flight markers to other handoff CLI commands) are out-of-scope capability expansions, not defects caused by this epic; searched task beads and found no matching active task, and the feature task catalog refuses agent-created feature beads, so retain the source phase notes without creating misclassified bug tasks. Phase .2 note #1 remains epic work in the new tale. Later commits through 33e41c72e were reviewed for overlap; adjacent changes to monitor naming, Codex lint, and process cleanup do not conflict. No --epic-symbol entries remain. Recheck all this and include every outcome in the final close note after the child lands.
+
+[2026-09-25T00:26:02Z · sase-18e.land--1] Closed by explicit `sase stitch create -B close` after create_commit landed 4fb83bb4f ("feat(monitor): pin sase-core past agent_session filter and fix symvision survivors"). The commit author requested bead completion after verifying the bead scope. Reopen with `sase bead open sase-18e` if more work remains.
 
 ## Phases
 
@@ -27,7 +43,7 @@ An agent's in-agent handoff (above all `sase monitor start`) either completes or
 
 ```mermaid
 flowchart TD
-    n0["sase-18e: Stop Codex monitor handoffs from being silently cut off [in_progress]"]
+    n0["sase-18e: Stop Codex monitor handoffs from being silently cut off [closed]"]
     n1["sase-18e.1: Codex adapter conformance for handoff commands [closed]"]
     n2["sase-18e.2: Make in-agent sase monitor start fast and never silent [closed]"]
     n3["sase-18e.3: Host records and surfaces a killed handoff [closed]"]
@@ -44,7 +60,7 @@ flowchart TD
 | [bbugyi200.athena.sase-18e.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-18e.1/README.md) | [sase-18e.1](sase-18e.1.md) | 1 |
 | [bbugyi200.athena.sase-18e.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-18e.2/README.md) | [sase-18e.2](sase-18e.2.md) | 2 |
 | [bbugyi200.athena.sase-18e.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-18e.3/README.md) | [sase-18e.3](sase-18e.3.md) | 1 |
-| [bbugyi200.athena.sase-18e.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-18e.land.md) | [sase-18e](README.md) | 1 |
+| [bbugyi200.athena.sase-18e.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-18e.land.md) | [sase-18e](README.md) | 1 |
 
 ## Commits
 

@@ -14,11 +14,13 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202612/agy_reply_card_live_streaming.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:sase-1wc][2] | Closed agy streaming epic whose land commit 650adbf3db grew test_agy_stream.py past the toobig limit |
 | related | file:explicit:3bc65282f02451a54bf8daa3 | attached via sase artifact create --bead |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/agy_reply_card_live_streaming.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1wc/README.md
 
 <!-- sase:links:end -->
 
@@ -121,7 +123,9 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1w3.1][1] | Need parent epic scope | 1 |
+| read-by | [agent:sase-1w8.land][2] | Check whether the agy streaming epic that introduced the toobig violation is still active | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w3.1/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w8.land/README.md
 
 <!-- sase:referenced-by:end -->

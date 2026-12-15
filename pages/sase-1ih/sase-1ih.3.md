@@ -33,3 +33,17 @@ top-bar-tools-bg: carrier classifier and the bg/tool/monitor/update partition; n
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`c04b04d`](https://github.com/sase-org/sase/commit/c04b04d9e6a493c9182c44737ff3ca6cb9ff15bf) | feat(ace-tui): split top-bar tools/bg indicators with privatized carriers | [sase-1ih.3](sase-1ih.3.md) | 2026-10-08 23:50:23 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1ih.3--3][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:sase-1ou.6.land--3][2] | Verify causal ownership of the repeated tools/bg header visual timeout introduced by c04b04d9e6 | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ih.3.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ou.6.land.md
+
+<!-- sase:referenced-by:end -->

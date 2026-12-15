@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-xe
 
-**Status:** ○ open · **Type:** ▸ plan · **Tier:** epic · **↺ Reopened:** ↺1
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.athena.0gq` · **Assignee:** `sase-xe.land`
-**Created:** 2026-09-06 14:06:39 EDT
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic · **↺ Reopened:** ↺1
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0gq](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0gq.md) · **Assignee:** `sase-xe.land`
+**Created:** 2026-09-06 14:06:39 EDT · **Closed:** 2026-09-27 00:07:47 EDT
 **Plan:** [202609/remote\_dispatch\_fleet.md](https://github.com/sase-org/sase--plans/blob/main/202609/remote_dispatch_fleet.md)
 
 ## Previously Closed
@@ -25,7 +25,7 @@
 | related | [bead:sase-y9][2] | epic sase-xe landed the %dispatch directive vocabulary (50b1405f4) whose head produced two of the three promoting records |
 | related | [bead:sase-ya][3] | Epic sase-xe shipped the remote dispatch feature this memory note must document; its plan and phase notes are the primary sources. |
 
-_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+_Plus 11 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202609/remote_dispatch_fleet.md
 [2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-y9/README.md
@@ -95,7 +95,7 @@ RELATED: sase-y9 filed these same parity nodes as a flake ('pass in isolation');
 
 [2026-09-08T00:07:04Z · sase-xe.land] LANDING PROGRESS (sase-xe.land, 2026-09-07): steps 1-2 verified and integrated; close deferred pending remaining epic work. State of this landing turn,
 
-… and 9419 more characters
+… and 10161 more characters
 
 ## Phases
 
@@ -107,13 +107,13 @@ RELATED: sase-y9 filed these same parity nodes as a flake ('pass in isolation');
 | [sase-xe.12](sase-xe.12.md) | The %dispatch directive and reliable remote launch | ✓ closed | large | 2026-09-06 | 1 | 2 |
 | [sase-xe.13](sase-xe.13.md) | Remote lifecycle management parity | ✓ closed | large | 2026-09-06 | 1 | 2 |
 | [sase-xe.14](sase-xe.14.md) | Remote questions, gates, and notification deduplication | ✓ closed | large | 2026-09-06 | 1 | 2 |
-| [sase-xe.15](sase-xe.15.md) | Fleet-wide acceptance, flag removal, and polish | ✓ closed | medium | 2026-09-06 | 0 | 1 |
+| [sase-xe.15](sase-xe.15.md) | Fleet-wide acceptance, flag removal, and polish | ✓ closed | medium | 2026-09-06 | 1 | 1 |
 | [sase-xe.2](sase-xe.2.md) | Portable identity, resolved records, and operation contracts in sase-core | ✓ closed | large | 2026-09-06 | 1 | 2 |
 | [sase-xe.3](sase-xe.3.md) | Split owner resolution from pure presentation in ACE loaders | ✓ closed | medium | 2026-09-06 | 1 | 1 |
 | [sase-xe.4](sase-xe.4.md) | Authenticated enrollment and hardened gateway access | ✓ closed | large | 2026-09-06 | 1 | 1 |
 | [sase-xe.5](sase-xe.5.md) | Bounded remote read protocol with recoverable events | ✓ closed | large | 2026-09-06 | 1 | 1 |
-| [sase-xe.6](sase-xe.6.md) | Durable mutation journal and launch admission recovery | ✓ closed | large | 2026-09-06 | 0 | 0 |
-| [sase-xe.7](sase-xe.7.md) | Dispatch provider plugin hooks, built-in providers, and config schema | ✓ closed | large | 2026-09-06 | 0 | 0 |
+| [sase-xe.6](sase-xe.6.md) | Durable mutation journal and launch admission recovery | ✓ closed | large | 2026-09-06 | 1 | 0 |
+| [sase-xe.7](sase-xe.7.md) | Dispatch provider plugin hooks, built-in providers, and config schema | ✓ closed | large | 2026-09-06 | 1 | 0 |
 | [sase-xe.8](sase-xe.8.md) | sase machine CLI group and sase init enrollment | ✓ closed | large | 2026-09-06 | 1 | 1 |
 | [sase-xe.9](sase-xe.9.md) | Durable follow subscriptions with family continuity | ✓ closed | medium | 2026-09-06 | 1 | 2 |
 
@@ -124,11 +124,9 @@ RELATED: sase-y9 filed these same parity nodes as a flake ('pass in isolation');
 | [bbugyi200.apollo.sase-xe.16.11.7.15.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-xe.16.11.7.15.1/README.md) | [sase-xe.16.11.7.15.1](sase-xe.16.11.7.15.1.md) | 1 |
 | [bbugyi200.apollo.sase-xe.16.11.7.15.2](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.apollo.sase-xe.16.11.7.15.2.md) | [sase-xe.16.11.7.15.2](sase-xe.16.11.7.15.2.md) | 1 |
 | [bbugyi200.apollo.sase-xe.16.11.7.15.3](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.apollo.sase-xe.16.11.7.15.3.md) | [sase-xe.16.11.7.15.3](sase-xe.16.11.7.15.3.md) | 1 |
-| [bbugyi200.apollo.sase-xe.16.11.7.15.4](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.apollo.sase-xe.16.11.7.15.4.md) | [sase-xe.16.11.7.15.4](sase-xe.16.11.7.15.4.md) | 3 |
+| [bbugyi200.apollo.sase-xe.16.11.7.15.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-xe.16.11.7.15.4/README.md) | [sase-xe.16.11.7.15.4](sase-xe.16.11.7.15.4.md) | 3 |
 | [bbugyi200.apollo.sase-xe.16.11.7.15.5](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.apollo.sase-xe.16.11.7.15.5.md) | [sase-xe.16.11.7.15.5](sase-xe.16.11.7.15.5.md) | 1 |
 | [bbugyi200.apollo.sase-xe.16.11.7.15.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-xe.16.11.7.15.6/README.md) | [sase-xe.16.11.7.15.6](sase-xe.16.11.7.15.6.md) | 1 |
-| [bbugyi200.apollo.sase-xe.16.11.7.15.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-xe.16.11.7.15.7/README.md) | [sase-xe.16.11.7.15.7](sase-xe.16.11.7.15.7.md) | 0 |
-| [bbugyi200.apollo.sase-xe.16.11.7.16.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-xe.16.11.7.16.1/README.md) | [sase-xe.16.11.7.16.1](sase-xe.16.11.7.16.1.md) | 0 |
 | [bbugyi200.apollo.sase-xe.16.11.7.16.2](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.apollo.sase-xe.16.11.7.16.2.md) | [sase-xe.16.11.7.16.2](sase-xe.16.11.7.16.2.md) | 1 |
 | [bbugyi200.apollo.sase-xe.16.11.7.16.3](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.apollo.sase-xe.16.11.7.16.3.md) | [sase-xe.16.11.7.16.3](sase-xe.16.11.7.16.3.md) | 1 |
 | [bbugyi200.apollo.sase-xe.16.11.7.16.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-xe.16.11.7.16.4/README.md) | [sase-xe.16.11.7.16.4](sase-xe.16.11.7.16.4.md) | 1 |
@@ -136,43 +134,45 @@ RELATED: sase-y9 filed these same parity nodes as a flake ('pass in isolation');
 | [bbugyi200.apollo.sase-xe.16.11.7.16.5.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-xe.16.11.7.16.5.2/README.md) | [sase-xe.16.11.7.16.5.2](sase-xe.16.11.7.16.5.2.md) | 1 |
 | [bbugyi200.apollo.sase-xe.16.11.7.16.5.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-xe.16.11.7.16.5.3/README.md) | [sase-xe.16.11.7.16.5.3](sase-xe.16.11.7.16.5.3.md) | 1 |
 | [bbugyi200.apollo.sase-xe.16.11.7.16.5.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-xe.16.11.7.16.5.4/README.md) | [sase-xe.16.11.7.16.5.4](sase-xe.16.11.7.16.5.4.md) | 1 |
-| [bbugyi200.apollo.sase-xe.16.11.7.16.5.5.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-xe.16.11.7.16.5.5.1/README.md) | [sase-xe.16.11.7.16.5.5.1](sase-xe.16.11.7.16.5.5.1.md) | 0 |
 | [bbugyi200.apollo.sase-xe.16.11.7.16.5.5.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-xe.16.11.7.16.5.5.land/README.md) | [sase-xe.16.11.7.16.5.5](sase-xe.16.11.7.16.5.5.md) | 1 |
-| [bbugyi200.apollo.sase-xe.16.11.7.16.5.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.apollo.sase-xe.16.11.7.16.5.land.md) | [sase-xe.16.11.7.16.5](sase-xe.16.11.7.16.5.md) | 0 |
-| [bbugyi200.apollo.sase-xe.16.11.7.16.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.apollo.sase-xe.16.11.7.16.land.md) | [sase-xe.16.11.7.16](sase-xe.16.11.7.16.md) | 0 |
 | [bbugyi200.athena.sase-xe.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-xe.1/README.md) | [sase-xe.1](sase-xe.1.md) | 1 |
-| [bbugyi200.athena.sase-xe.10](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-xe.10.md) | [sase-xe.10](sase-xe.10.md) | 2 |
-| [bbugyi200.athena.sase-xe.11](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-xe.11.md) | [sase-xe.11](sase-xe.11.md) | 1 |
-| [bbugyi200.athena.sase-xe.12](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-xe.12.md) | [sase-xe.12](sase-xe.12.md) | 2 |
-| [bbugyi200.athena.sase-xe.13](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-xe.13.md) | [sase-xe.13](sase-xe.13.md) | 2 |
-| [bbugyi200.athena.sase-xe.14](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-xe.14.md) | [sase-xe.14](sase-xe.14.md) | 2 |
-| [bbugyi200.athena.sase-xe.16.1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-xe.16.1.md) | [sase-xe.16.1](sase-xe.16.1.md) | 1 |
-| [bbugyi200.athena.sase-xe.16.10](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-xe.16.10.md) | [sase-xe.16.10](sase-xe.16.10.md) | 1 |
+| [bbugyi200.athena.sase-xe.10](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-xe.10.md) | [sase-xe.10](sase-xe.10.md) | 2 |
+| [bbugyi200.athena.sase-xe.11](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-xe.11.md) | [sase-xe.11](sase-xe.11.md) | 1 |
+| [bbugyi200.athena.sase-xe.12](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-xe.12.md) | [sase-xe.12](sase-xe.12.md) | 2 |
+| [bbugyi200.athena.sase-xe.13](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-xe.13.md) | [sase-xe.13](sase-xe.13.md) | 2 |
+| [bbugyi200.athena.sase-xe.14](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-xe.14.md) | [sase-xe.14](sase-xe.14.md) | 2 |
+| [bbugyi200.athena.sase-xe.15](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-xe.15.md) | [sase-xe.15](sase-xe.15.md) | 0 |
+| [bbugyi200.athena.sase-xe.16.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-xe.16.1.md) | [sase-xe.16.1](sase-xe.16.1.md) | 1 |
+| [bbugyi200.athena.sase-xe.16.10](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-xe.16.10.md) | [sase-xe.16.10](sase-xe.16.10.md) | 1 |
 | [bbugyi200.athena.sase-xe.16.11.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-xe.16.11.1/README.md) | [sase-xe.16.11.1](sase-xe.16.11.1.md) | 1 |
 | [bbugyi200.athena.sase-xe.16.11.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-xe.16.11.2/README.md) | [sase-xe.16.11.2](sase-xe.16.11.2.md) | 1 |
 | [bbugyi200.athena.sase-xe.16.11.3](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-xe.16.11.3.md) | [sase-xe.16.11.3](sase-xe.16.11.3.md) | 2 |
 | [bbugyi200.athena.sase-xe.16.11.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-xe.16.11.4/README.md) | [sase-xe.16.11.4](sase-xe.16.11.4.md) | 1 |
 | [bbugyi200.athena.sase-xe.16.11.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-xe.16.11.5/README.md) | [sase-xe.16.11.5](sase-xe.16.11.5.md) | 1 |
 | [bbugyi200.athena.sase-xe.16.11.6.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-xe.16.11.6.1/README.md) | [sase-xe.16.11.6.1](sase-xe.16.11.6.1.md) | 1 |
+| [bbugyi200.athena.sase-xe.16.11.6.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-xe.16.11.6.2/README.md) | [sase-xe.16.11.6.2](sase-xe.16.11.6.2.md) | 0 |
+| [bbugyi200.athena.sase-xe.16.11.6.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-xe.16.11.6.3/README.md) | [sase-xe.16.11.6.3](sase-xe.16.11.6.3.md) | 0 |
+| [bbugyi200.athena.sase-xe.16.11.6.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-xe.16.11.6.4/README.md) | [sase-xe.16.11.6.4](sase-xe.16.11.6.4.md) | 0 |
+| [bbugyi200.athena.sase-xe.16.11.6.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-xe.16.11.6.5/README.md) | [sase-xe.16.11.6.5](sase-xe.16.11.6.5.md) | 0 |
+| [bbugyi200.athena.sase-xe.16.11.6.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-xe.16.11.6.6/README.md) | [sase-xe.16.11.6.6](sase-xe.16.11.6.6.md) | 0 |
 | [bbugyi200.athena.sase-xe.16.11.7.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-xe.16.11.7.1/README.md) | [sase-xe.16.11.7.1](sase-xe.16.11.7.1.md) | 1 |
 | [bbugyi200.athena.sase-xe.16.11.7.10](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-xe.16.11.7.10/README.md) | [sase-xe.16.11.7.10](sase-xe.16.11.7.10.md) | 1 |
 | [bbugyi200.athena.sase-xe.16.11.7.11](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-xe.16.11.7.11/README.md) | [sase-xe.16.11.7.11](sase-xe.16.11.7.11.md) | 1 |
 | [bbugyi200.athena.sase-xe.16.11.7.12](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-xe.16.11.7.12/README.md) | [sase-xe.16.11.7.12](sase-xe.16.11.7.12.md) | 1 |
-| [bbugyi200.athena.sase-xe.16.11.7.14.1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-xe.16.11.7.14.1.md) | [sase-xe.16.11.7.14.1](sase-xe.16.11.7.14.1.md) | 1 |
+| [bbugyi200.athena.sase-xe.16.11.7.14.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-xe.16.11.7.14.1.md) | [sase-xe.16.11.7.14.1](sase-xe.16.11.7.14.1.md) | 1 |
 | [bbugyi200.athena.sase-xe.16.11.7.14.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-xe.16.11.7.14.2/README.md) | [sase-xe.16.11.7.14.2](sase-xe.16.11.7.14.2.md) | 2 |
 | [bbugyi200.athena.sase-xe.16.11.7.14.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-xe.16.11.7.14.3/README.md) | [sase-xe.16.11.7.14.3](sase-xe.16.11.7.14.3.md) | 1 |
 | [bbugyi200.athena.sase-xe.16.11.7.14.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-xe.16.11.7.14.4/README.md) | [sase-xe.16.11.7.14.4](sase-xe.16.11.7.14.4.md) | 1 |
+| [bbugyi200.athena.sase-xe.16.11.7.14.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-xe.16.11.7.14.5.md) | [sase-xe.16.11.7.14.5](sase-xe.16.11.7.14.5.md) | 0 |
 | [bbugyi200.athena.sase-xe.16.11.7.14.6.1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-xe.16.11.7.14.6.1.md) | [sase-xe.16.11.7.14.6.1](sase-xe.16.11.7.14.6.1.md) | 2 |
 | [bbugyi200.athena.sase-xe.16.11.7.14.6.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-xe.16.11.7.14.6.2/README.md) | [sase-xe.16.11.7.14.6.2](sase-xe.16.11.7.14.6.2.md) | 2 |
-| [bbugyi200.athena.sase-xe.16.11.7.14.6.3](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-xe.16.11.7.14.6.3.md) | [sase-xe.16.11.7.14.6.3](sase-xe.16.11.7.14.6.3.md) | 1 |
+| [bbugyi200.athena.sase-xe.16.11.7.14.6.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-xe.16.11.7.14.6.3.md) | [sase-xe.16.11.7.14.6.3](sase-xe.16.11.7.14.6.3.md) | 1 |
 | [bbugyi200.athena.sase-xe.16.11.7.14.6.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-xe.16.11.7.14.6.5/README.md) | [sase-xe.16.11.7.14.6.5](sase-xe.16.11.7.14.6.5.md) | 1 |
 | [bbugyi200.athena.sase-xe.16.11.7.14.6.7.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-xe.16.11.7.14.6.7.1/README.md) | [sase-xe.16.11.7.14.6.7.1](sase-xe.16.11.7.14.6.7.1.md) | 2 |
 | [bbugyi200.athena.sase-xe.16.11.7.14.6.7.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-xe.16.11.7.14.6.7.2/README.md) | [sase-xe.16.11.7.14.6.7.2](sase-xe.16.11.7.14.6.7.2.md) | 2 |
-| [bbugyi200.athena.sase-xe.16.11.7.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-xe.16.11.7.2/README.md) | [sase-xe.16.11.7.2](sase-xe.16.11.7.2.md) | 2 |
-| [bbugyi200.athena.sase-xe.16.11.7.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-xe.16.11.7.3/README.md) | [sase-xe.16.11.7.3](sase-xe.16.11.7.3.md) | 2 |
-| [bbugyi200.athena.sase-xe.16.11.7.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-xe.16.11.7.4/README.md) | [sase-xe.16.11.7.4](sase-xe.16.11.7.4.md) | 2 |
+| [bbugyi200.athena.sase-xe.16.11.7.14.6.7.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-xe.16.11.7.14.6.7.5/README.md) | [sase-xe.16.11.7.14.6.7.5](sase-xe.16.11.7.14.6.7.5.md) | 0 |
 
-… and 36 more agents
+… and 46 more agents
 
 ## Commits
 
@@ -240,9 +240,25 @@ RELATED: sase-y9 filed these same parity nodes as a flake ('pass in isolation');
 | read-by | [agent:research.1n.final][1] | Record direct epic evidence for the consolidated initialization report | 1 |
 | read-by | [agent:research.1p.final][2] | Record parent epic history as context for the Fleet contract repair recommendation | 1 |
 | read-by | [agent:research.1q.final_2][3] | Record epic context after the bead command refreshed the published page | 1 |
+| read-by | [agent:research.2s.final][4] | Verify status of epic cited in Goals epic-split reports | 2 |
+| read-by | [agent:research.46.final][5] | Check fleet reliability bead status for research.46 consolidation | 1 |
+| read-by | [agent:research.d.cld][6] | Audit memory bead sase-ya: determine whether remote dispatch epic is landed or reopened | 3 |
+| read-by | [agent:research.d.final][7] | Check whether epics blocking memory beads sase-134/sase-ya/sase-sa/sase-16r have closed, for consolidated memory bead audit | 2 |
+| read-by | [agent:research.d.grk][8] | Need remote-dispatch epic status for dispatch.md memory recommendation | 1 |
+| read-by | [agent:sase-1aq.10.5][9] | publish_memory gate check on landed contracts | 1 |
+| read-by | [agent:sase-1aq.10.7.2][10] | Need dispatch chain status for viewer_matrix landing audit | 1 |
+| read-by | [agent:sase-1aq.10.7.5.5][11] | ancestor_landing audit: check descendant status | 3 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.research.1n.final/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.research.1p.final/README.md
-[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.research.1q.final_2/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.1n.final/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.1p.final/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.1q.final_2/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.2s.final/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.46.final/README.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.d.cld/README.md
+[7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.d.final/README.md
+[8]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.d.grk/README.md
+[9]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1aq.10.5/README.md
+[10]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1aq.10.7.2/README.md
+[11]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1aq.10.7.5.5/README.md
 
 <!-- sase:referenced-by:end -->

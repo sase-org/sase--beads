@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-b1](README.md) / sase-b1.6
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b1.6` · **Size:** small
-**Created:** 2026-07-30 01:10:03 UTC · **Closed:** 2026-07-30 02:52:50 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b1.6` · **Size:** small
+**Created:** 2026-07-29 21:10:03 EDT · **Closed:** 2026-07-29 22:52:50 EDT
 **Plan:** [202607/xprompt\_swarm\_stats.md](https://github.com/sase-org/sase--plans/blob/main/202607/xprompt_swarm_stats.md)
 
 ## Description
@@ -17,7 +17,7 @@ docs-and-goldens: bump the sase-core-rs floor to the published version containin
 
 ## Dependencies
 
-- **Depends on:** [sase-b1.5](sase-b1.5.md) ✓
+- **Depends on:** [sase-b1.5](sase-b1.5.md) ✓ · ⧖ 2026-07-29
 
 ## Agents
 
@@ -27,7 +27,7 @@ docs-and-goldens: bump the sase-core-rs floor to the published version containin
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`6e35387`](https://github.com/sase-org/sase/commit/6e35387e2ba5564c134ccc7ce1b84c5cd5957850) | feat(xprompts): require sase-core-rs with the swarm xprompt kind | [sase-b1.6](sase-b1.6.md) | 2026-07-30 02:53:56 |
-| [`sase--plans@605f113`](https://github.com/sase-org/sase--plans/commit/605f11382296a5879b404efcb313b5339a4574f5) | fix: add missing PROMPT links to three plans | [sase-b1.6](sase-b1.6.md) | 2026-07-30 02:55:28 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`6e35387`](https://github.com/sase-org/sase/commit/6e35387e2ba5564c134ccc7ce1b84c5cd5957850) | feat(xprompts): require sase-core-rs with the swarm xprompt kind | [sase-b1.6](sase-b1.6.md) | 2026-07-29 22:53:56 EDT |
+| sase--plans | [`sase--plans@605f113`](https://github.com/sase-org/sase--plans/commit/605f11382296a5879b404efcb313b5339a4574f5) | fix: add missing PROMPT links to three plans | [sase-b1.6](sase-b1.6.md) | 2026-07-29 22:55:28 EDT |

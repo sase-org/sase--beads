@@ -4,7 +4,7 @@
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.rw](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.rw/README.md) · **Assignee:** `sase-e9.3` · **Size:** small
-**Created:** 2026-08-02 14:13:03 UTC · **Closed:** 2026-08-02 17:21:45 UTC
+**Created:** 2026-08-02 10:13:03 EDT · **Closed:** 2026-08-02 13:21:45 EDT
 **Plan:** [202608/just\_test\_contention\_flakes.md](https://github.com/sase-org/sase--plans/blob/main/202608/just_test_contention_flakes.md)
 
 ## Description
@@ -17,8 +17,8 @@ baseline: rerun the visual contention harness and the suite-gate integration tes
 
 ## Dependencies
 
-- **Depends on:** [sase-e9.1](sase-e9.1.md) ✓
-- **Depends on:** [sase-e9.2](sase-e9.2.md) ✓
+- **Depends on:** [sase-e9.1](sase-e9.1.md) ✓ · ⧖ 2026-08-02
+- **Depends on:** [sase-e9.2](sase-e9.2.md) ✓ · ⧖ 2026-08-02
 
 ## Agents
 
@@ -28,6 +28,6 @@ baseline: rerun the visual contention harness and the suite-gate integration tes
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`f55b797`](https://github.com/sase-org/sase/commit/f55b79787d72807b407c20246c55e3aae20329bd) | test: stabilize visual snapshots under contention | [sase-e9.3](sase-e9.3.md) | 2026-08-02 17:24:08 |
+| sase | [`f55b797`](https://github.com/sase-org/sase/commit/f55b79787d72807b407c20246c55e3aae20329bd) | test: stabilize visual snapshots under contention | [sase-e9.3](sase-e9.3.md) | 2026-08-02 13:24:08 EDT |

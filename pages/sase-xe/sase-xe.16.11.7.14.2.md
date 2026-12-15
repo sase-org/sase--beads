@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-xe.16.11.7.14](sase-xe.16.11.7.14.md) / sase-xe.16.11.7.14.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.athena.0it` · **Assignee:** `sase-xe.16.11.7.14.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0it](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0it.md) · **Assignee:** `sase-xe.16.11.7.14.2` · **Size:** medium
 **Created:** 2026-09-10 13:39:04 EDT · **Closed:** 2026-09-10 15:38:35 EDT
 **Plan:** [202609/fleet\_stale\_remote\_rows.md](https://github.com/sase-org/sase--plans/blob/main/202609/fleet_stale_remote_rows.md)
 
@@ -33,3 +33,15 @@ dismissal-reconcile: extend the cleanup cascade to cover member records discover
 |---|---|---|---|---|
 | sase | [`f22339c`](https://github.com/sase-org/sase/commit/f22339c182702051cd2d8dd104414912721e8172) | fix(agent-index): reconcile dismissed family identities | [sase-xe.16.11.7.14.2](sase-xe.16.11.7.14.2.md) | 2026-09-10 15:40:21 EDT |
 | sase-core | [`sase-core@70df126`](https://github.com/sase-org/sase-core/commit/70df1267359f4a5e5edf01c70b1cb99aeb1b9d99) | fix(agent-scan): backfill dismissed family identities | [sase-xe.16.11.7.14.2](sase-xe.16.11.7.14.2.md) | 2026-09-10 15:42:24 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1aq.10.7.2][1] | Need stale-row chain for viewer_matrix audit | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1aq.10.7.2/README.md
+
+<!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-m9.2.1.6](sase-m9.2.1.6.md) / sase-m9.2.1.6.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-m9.2.1.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-m9.2.1.land.md) · **Assignee:** `sase-m9.2.1.6.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-m9.2.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-m9.2.1.land.md) · **Assignee:** `sase-m9.2.1.6.3` · **Size:** medium
 **Created:** 2026-08-15 10:21:22 EDT · **Closed:** 2026-08-15 12:30:24 EDT
 **Plan:** [202608/finish\_unified\_proc\_shell\_platform.md](https://github.com/sase-org/sase--plans/blob/main/202608/finish_unified_proc_shell_platform.md)
 
@@ -25,9 +25,3 @@ land-unified-proc-platform: perform the final land-agent audit for epic sase-m9.
 
 - **Depends on:** [sase-m9.2.1.6.1](sase-m9.2.1.6.1.md) ✓ · ⧖ 2026-08-15
 - **Depends on:** [sase-m9.2.1.6.2](sase-m9.2.1.6.2.md) ✓ · ⧖ 2026-08-15
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-m9.2.1.6.3](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-m9.2.1.6.3.md) | [sase-m9.2.1.6.3](sase-m9.2.1.6.3.md) | 0 |

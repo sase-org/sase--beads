@@ -7,6 +7,18 @@
 **Created:** 2026-08-03 14:48:17 EDT · **Closed:** 2026-08-03 17:06:01 EDT
 **Plan:** [202608/revert\_stored\_prompt\_duality.md](https://github.com/sase-org/sase--plans/blob/main/202608/revert_stored_prompt_duality.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/revert_stored_prompt_duality.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/revert_stored_prompt_duality.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Chat markdown and published prompt archive entries store exactly what they stored before sase-e6 — one `## Prompt` section in a chat, one verbatim body in an archive entry — every already-written file in the sase-e6 format is rewritten to the pre-sase-e6 format, and no code anywhere in sase or sase-core knows the sase-e6 format exists.
@@ -27,14 +39,14 @@ Repo state at close: working tree clean, HEAD 15e4213cc matching origin/master, 
 
 ## Phases
 
-| Bead | Title | Status | Size | Agents | Commits |
-|---|---|---|---|---:|---:|
-| [sase-f2.1](sase-f2.1.md) | Chat markdown returns to a single Prompt section | ✓ closed | medium | 1 | 1 |
-| [sase-f2.2](sase-f2.2.md) | Prompt archive publishes only the verbatim body | ✓ closed | medium | 1 | 1 |
-| [sase-f2.3](sase-f2.3.md) | Read surfaces and documentation | ✓ closed | medium | 1 | 1 |
-| [sase-f2.4](sase-f2.4.md) | Launch-time provenance capture removal | ✓ closed | small | 1 | 1 |
-| [sase-f2.5](sase-f2.5.md) | Rust prompt\_xprompt module removal | ✓ closed | small | 1 | 1 |
-| [sase-f2.6](sase-f2.6.md) | One-shot rewrite of stored files | ✓ closed | medium | 0 | 0 |
+| Bead | Title | Status | Size | Created | Agents | Commits |
+|---|---|---|---|---|---:|---:|
+| [sase-f2.1](sase-f2.1.md) | Chat markdown returns to a single Prompt section | ✓ closed | medium | 2026-08-03 | 1 | 1 |
+| [sase-f2.2](sase-f2.2.md) | Prompt archive publishes only the verbatim body | ✓ closed | medium | 2026-08-03 | 1 | 1 |
+| [sase-f2.3](sase-f2.3.md) | Read surfaces and documentation | ✓ closed | medium | 2026-08-03 | 1 | 1 |
+| [sase-f2.4](sase-f2.4.md) | Launch-time provenance capture removal | ✓ closed | small | 2026-08-03 | 1 | 1 |
+| [sase-f2.5](sase-f2.5.md) | Rust prompt\_xprompt module removal | ✓ closed | small | 2026-08-03 | 1 | 1 |
+| [sase-f2.6](sase-f2.6.md) | One-shot rewrite of stored files | ✓ closed | medium | 2026-08-03 | 0 | 0 |
 
 ## Lineage
 

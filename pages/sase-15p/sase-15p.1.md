@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-15p](README.md) / sase-15p.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0os](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0os.md) · **Assignee:** `sase-15p.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0os](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0os.md) · **Assignee:** `sase-15p.1` · **Size:** medium
 **Created:** 2026-09-21 15:31:52 EDT · **Closed:** 2026-09-21 15:49:23 EDT
 **Plan:** [202609/agy\_usage\_windows.md](https://github.com/sase-org/sase--plans/blob/main/202609/agy_usage_windows.md)
 

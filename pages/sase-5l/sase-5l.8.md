@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-5l](README.md) / sase-5l.8
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-5l.8`
-**Created:** 2026-07-08 05:13:05 UTC · **Closed:** 2026-07-08 20:25:32 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-5l.8`
+**Created:** 2026-07-08 01:13:05 EDT · **Closed:** 2026-07-08 16:25:32 EDT
 **Plan:** [sdd/plans/202607/sase\_doctor\_diagnostics.md](https://github.com/sase-org/sase--plans/blob/main/sdd/plans/202607/sase_doctor_diagnostics.md)
 
 ## Description
@@ -13,8 +13,8 @@ Add a tools.fzf check to sase doctor (default if top-level doctor is first-run r
 
 ## Dependencies
 
-- **Depends on:** [sase-5l.7](sase-5l.7.md) ✓
-- **Blocks:** [sase-5l.9](sase-5l.9.md) ✓
+- **Depends on:** [sase-5l.7](sase-5l.7.md) ✓ · ⧖ 2026-07-08
+- **Blocks:** [sase-5l.9](sase-5l.9.md) ✓ · ⧖ 2026-07-08
 
 ## Agents
 
@@ -24,6 +24,6 @@ Add a tools.fzf check to sase doctor (default if top-level doctor is first-run r
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`35d813f`](https://github.com/sase-org/sase/commit/35d813fb2df084180bd70d353e7b422fd044071a) | feat(doctor): add fzf tool diagnostic (sase-5l.8) | [sase-5l.8](sase-5l.8.md) | 2026-07-08 07:29:24 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`35d813f`](https://github.com/sase-org/sase/commit/35d813fb2df084180bd70d353e7b422fd044071a) | feat(doctor): add fzf tool diagnostic (sase-5l.8) | [sase-5l.8](sase-5l.8.md) | 2026-07-08 03:29:24 EDT |

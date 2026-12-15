@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-tt](README.md) / sase-tt.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0do](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0do.md) · **Assignee:** `sase-tt.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0do](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0do.md) · **Assignee:** `sase-tt.4` · **Size:** medium
 **Created:** 2026-08-25 14:59:14 EDT · **Closed:** 2026-08-25 16:26:16 EDT
 **Plan:** [202608/artifacts\_query\_performance.md](https://github.com/sase-org/sase--plans/blob/main/202608/artifacts_query_performance.md)
 

@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-87](README.md) / sase-87.4
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-87.4` · **Size:** medium
-**Created:** 2026-07-20 15:01:57 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-87.4` · **Size:** medium
+**Created:** 2026-07-20 11:01:57 EDT
 **Plan:** [202607/bead\_gated\_wait.md](https://github.com/sase-org/sase--plans/blob/main/202607/bead_gated_wait.md)
 
 ## Description
@@ -13,24 +13,25 @@
 
 ## Notes
 
-COMMIT: 0ee641f6c
+[2026-07-20T17:19:54Z · bryanbugyi34@gmail.com] COMMIT: 0ee641f6c
+
+[2026-07-30T22:11:36Z · bryanbugyi34@gmail.com] [2026-07-20T17:17:16Z · bryanbugyi34@gmail.com] (restored 2026-07-30) COMMIT: 2f379be6e
 
 ## Dependencies
 
-- **Depends on:** [sase-87.1](sase-87.1.md) ✓
-- **Depends on:** [sase-87.2](sase-87.2.md) ✓
-- **Blocks:** [sase-87.5](sase-87.5.md) ✓
-- **Blocks:** [sase-87.6](sase-87.6.md) ✓
+- **Depends on:** [sase-87.1](sase-87.1.md) ✓ · ⧖ 2026-07-20
+- **Depends on:** [sase-87.2](sase-87.2.md) ✓ · ⧖ 2026-07-20
+- **Blocks:** [sase-87.5](sase-87.5.md) ✓ · ⧖ 2026-07-20
+- **Blocks:** [sase-87.6](sase-87.6.md) ✓ · ⧖ 2026-07-20
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-87.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-87.4/README.md) | [sase-87.4](sase-87.4.md) | 1 |
-| [bbugyi200.athena.sase-87.4--code](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-87.4.md#member-code) | [sase-87.4](sase-87.4.md) | 0 |
+| [bbugyi200.athena.sase-87.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-87.4.md) | [sase-87.4](sase-87.4.md) | 1 |
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`0ee641f`](https://github.com/sase-org/sase/commit/0ee641f6c047f73870a345f682e484e152321409) | feat(bead): emit bead-gated waits for epic work (sase-87.4) | [sase-87.4](sase-87.4.md) | 2026-07-20 17:19:48 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`0ee641f`](https://github.com/sase-org/sase/commit/0ee641f6c047f73870a345f682e484e152321409) | feat(bead): emit bead-gated waits for epic work (sase-87.4) | [sase-87.4](sase-87.4.md) | 2026-07-20 13:19:48 EDT |

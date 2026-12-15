@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202610/published_run_state_convergence.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 5 automatic references — see [Referenced By](#referenced-by)._
+_Plus 7 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202610/published_run_state_convergence.md
 
@@ -51,12 +51,6 @@ Verification: focused publication repair/targeted pytest 50 passed in 38.47s; ju
 
 Prior lander follow-up outcomes (sase-1pu.5.1 note 2): phase .2 note 1 missing miniature-repo helper declined as fixed by 86bec79ca4; phase .3 note 1 unobserved check/timeout declined as historical verification debt (ToolRun d437d7ae eventually failed; NEW helper/completion nodes now pass; sase-1pv/sase-1pw not corroborated); phase .4 note 2 one-hour check timeout declined (ToolRun 434baebb signaled/undetermined); epic note 1 oversized repair module addressed by cf68c745f1 and closed sase-1q1. Child lander follow-ups: phase sase-1pu.5.1.5.1 note 1 declined (dc119c0b + closed sase-1qk.1; evidence on sase-1pj.6.1); phase sase-1pu.5.1.5.2 note 1 +1 on sase-19m (ToolRun af92a91bfbe6635cd5c072966a9dc112). No new tasks.
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1pu.5.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1pu.5.1.land.md) | [sase-1pu.5.1](sase-1pu.5.1.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -64,15 +58,19 @@ Prior lander follow-up outcomes (sase-1pu.5.1 note 2): phase .2 note 1 missing m
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:162][1] | Comparing phase bead sase-1pu.5.1 against epic sase-1pt to check for a conflict | 1 |
-| read-by | [agent:sase-1pu.5.1.1--1][2] | Check the epic decisions governing this phase before close | 1 |
-| read-by | [agent:sase-1pu.5.1.3--1][3] | epic decisions | 4 |
-| read-by | [agent:sase-1pu.5.1.4--1][4] | Need parent epic decisions | 1 |
-| read-by | [agent:sase-1pu.5.1.5.2][5] | Need DECISIONS section from truncated parent | 2 |
+| read-by | [agent:research.30.cdx][2] | Measure nested decomposition and landing overhead in the five-round chain | 1 |
+| read-by | [agent:research.30.cld][3] | research: phase timing in backlog epic chain | 1 |
+| read-by | [agent:sase-1pu.5.1.1--1][4] | Check the epic decisions governing this phase before close | 1 |
+| read-by | [agent:sase-1pu.5.1.3--1][5] | epic decisions | 4 |
+| read-by | [agent:sase-1pu.5.1.4--1][6] | Need parent epic decisions | 1 |
+| read-by | [agent:sase-1pu.5.1.5.2][7] | Need DECISIONS section from truncated parent | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.162/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1pu.5.1.1.md
-[3]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1pu.5.1.3.md
-[4]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1pu.5.1.4.md
-[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1pu.5.1.5.2/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.30.cdx/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.30.cld/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1pu.5.1.1.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1pu.5.1.3.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1pu.5.1.4.md
+[7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1pu.5.1.5.2/README.md
 
 <!-- sase:referenced-by:end -->

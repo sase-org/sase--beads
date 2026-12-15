@@ -43,7 +43,9 @@ lane: add in-memory scoping of question gate rows for container, asking turn, an
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1o5.4--1][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-1o5.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1o5.4.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1o5.land/README.md
 
 <!-- sase:referenced-by:end -->

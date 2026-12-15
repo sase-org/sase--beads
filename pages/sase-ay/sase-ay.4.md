@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-ay](README.md) / sase-ay.4
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ay.4` · **Size:** small
-**Created:** 2026-07-29 22:24:41 UTC · **Closed:** 2026-07-29 22:48:01 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ay.4` · **Size:** small
+**Created:** 2026-07-29 18:24:41 EDT · **Closed:** 2026-07-29 18:48:01 EDT
 **Plan:** [202607/at\_reference\_completion\_menu.md](https://github.com/sase-org/sase--plans/blob/main/202607/at_reference_completion_menu.md)
 
 ## Description
@@ -17,7 +17,7 @@ panel_rows: derive the visible-row budget from the panel's real content capacity
 
 ## Dependencies
 
-- **Blocks:** [sase-ay.7](sase-ay.7.md) ✓
+- **Blocks:** [sase-ay.7](sase-ay.7.md) ✓ · ⧖ 2026-07-29
 
 ## Agents
 
@@ -27,6 +27,6 @@ panel_rows: derive the visible-row budget from the panel's real content capacity
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`53b3496`](https://github.com/sase-org/sase/commit/53b34965f1cf960e92935ca1ec999ff9c24ec4f7) | fix(ace): keep completion panel rows within budget | [sase-ay.4](sase-ay.4.md) | 2026-07-29 22:49:21 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`53b3496`](https://github.com/sase-org/sase/commit/53b34965f1cf960e92935ca1ec999ff9c24ec4f7) | fix(ace): keep completion panel rows within budget | [sase-ay.4](sase-ay.4.md) | 2026-07-29 18:49:21 EDT |

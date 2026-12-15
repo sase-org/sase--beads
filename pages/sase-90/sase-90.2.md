@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-90](README.md) / sase-90.2
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-90.2` · **Size:** medium
-**Created:** 2026-07-24 23:29:40 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-90.2` · **Size:** medium
+**Created:** 2026-07-24 19:29:40 EDT
 **Plan:** [sase/repos/plans/202607/artifacts\_chats\_subtab.md](https://github.com/sase-org/sase--plans/blob/main/sase/repos/plans/202607/artifacts_chats_subtab.md)
 
 ## Description
@@ -13,11 +13,11 @@
 
 ## Notes
 
-COMMIT: 2cea066d2
+[2026-07-25T00:23:35Z · bryanbugyi34@gmail.com] COMMIT: 2cea066d2
 
 ## Dependencies
 
-- **Blocks:** [sase-90.5](sase-90.5.md) ✓
+- **Blocks:** [sase-90.5](sase-90.5.md) ✓ · ⧖ 2026-07-24
 
 ## Agents
 
@@ -27,6 +27,6 @@ COMMIT: 2cea066d2
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`5fa1507`](https://github.com/sase-org/sase/commit/5fa15073914d71aec5271d46db369b45ec371bf4) | feat(tui): scaffold artifacts chats pane (sase-90.2) | [sase-90.2](sase-90.2.md) | 2026-07-25 00:23:41 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`5fa1507`](https://github.com/sase-org/sase/commit/5fa15073914d71aec5271d46db369b45ec371bf4) | feat(tui): scaffold artifacts chats pane (sase-90.2) | [sase-90.2](sase-90.2.md) | 2026-07-24 20:23:41 EDT |

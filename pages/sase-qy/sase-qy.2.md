@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-qy](README.md) / sase-qy.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.07r](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.07r.md) · **Assignee:** `sase-qy.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.07r](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.07r.md) · **Assignee:** `sase-qy.2` · **Size:** medium
 **Created:** 2026-08-19 10:02:24 EDT · **Closed:** 2026-08-19 12:48:01 EDT
 **Plan:** [202608/artifacts\_persistent\_query\_bar.md](https://github.com/sase-org/sase--plans/blob/main/202608/artifacts_persistent_query_bar.md)
 

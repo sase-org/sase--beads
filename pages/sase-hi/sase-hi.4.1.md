@@ -30,9 +30,3 @@ Worktrees clean after verification. No PROPOSED FOLLOW-UP entries were needed.
 ## Dependencies
 
 - **Blocks:** [sase-hi.4.2](sase-hi.4.2.md) ✓ · ⧖ 2026-08-08
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-hi.4.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-hi.4.1/README.md) | [sase-hi.4.1](sase-hi.4.1.md) | 0 |

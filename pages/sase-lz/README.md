@@ -3,9 +3,21 @@
 [Bead Pages](../README.md) / sase-lz
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.014](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.014.md) · **Assignee:** `sase-lz.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.014](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.014.md) · **Assignee:** `sase-lz.land`
 **Created:** 2026-08-14 10:49:15 EDT · **Closed:** 2026-08-14 13:08:34 EDT
 **Plan:** [202608/models\_panel\_pool\_authoring.md](https://github.com/sase-org/sase--plans/blob/main/202608/models_panel_pool_authoring.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/models_panel_pool_authoring.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/models_panel_pool_authoring.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -50,7 +62,7 @@ flowchart TD
 | [bbugyi200.athena.sase-lz.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-lz.2/README.md) | [sase-lz.2](sase-lz.2.md) | 1 |
 | [bbugyi200.athena.sase-lz.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-lz.3/README.md) | [sase-lz.3](sase-lz.3.md) | 1 |
 | [bbugyi200.athena.sase-lz.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-lz.4/README.md) | [sase-lz.4](sase-lz.4.md) | 1 |
-| [bbugyi200.athena.sase-lz.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-lz.land.md) | [sase-lz](README.md) | 2 |
+| [bbugyi200.athena.sase-lz.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-lz.land.md) | [sase-lz](README.md) | 2 |
 
 ## Commits
 

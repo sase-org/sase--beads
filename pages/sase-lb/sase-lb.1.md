@@ -3,9 +3,21 @@
 [Bead Pages](../README.md) / [sase-lb](README.md) / sase-lb.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.015](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.015.md) · **Assignee:** `sase-lb.1.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.015](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.015.md) · **Assignee:** `sase-lb.1.land`
 **Created:** 2026-08-14 11:09:07 EDT · **Closed:** 2026-08-14 14:06:25 EDT
 **Plan:** [202608/workspace\_claim\_invariant.md](https://github.com/sase-org/sase--plans/blob/main/202608/workspace_claim_invariant.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/workspace_claim_invariant.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/workspace_claim_invariant.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -25,7 +37,7 @@ Baseline-inheritance regression and fix (plan 202608/lane_baseline_inheritance.m
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-lb.1.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-lb.1.land.md) | [sase-lb.1](sase-lb.1.md) | 2 |
+| [bbugyi200.athena.sase-lb.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-lb.1.land.md) | [sase-lb.1](sase-lb.1.md) | 2 |
 
 ## Commits
 

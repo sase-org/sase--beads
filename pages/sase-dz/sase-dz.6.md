@@ -4,7 +4,7 @@
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.rm](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.rm/README.md) · **Assignee:** `sase-dz.6` · **Size:** small
-**Created:** 2026-08-02 10:46:10 UTC · **Closed:** 2026-08-02 13:05:21 UTC
+**Created:** 2026-08-02 06:46:10 EDT · **Closed:** 2026-08-02 09:05:21 EDT
 **Plan:** [202608/ci\_green\_restoration.md](https://github.com/sase-org/sase--plans/blob/main/202608/ci_green_restoration.md)
 
 ## Description
@@ -21,11 +21,11 @@ verify-green: watch a full master run after the other phases land, confirm every
 
 ## Dependencies
 
-- **Depends on:** [sase-dz.1](sase-dz.1.md) ✓
-- **Depends on:** [sase-dz.2](sase-dz.2.md) ✓
-- **Depends on:** [sase-dz.3](sase-dz.3.md) ✓
-- **Depends on:** [sase-dz.4](sase-dz.4.md) ✓
-- **Depends on:** [sase-dz.5](sase-dz.5.md) ✓
+- **Depends on:** [sase-dz.1](sase-dz.1.md) ✓ · ⧖ 2026-08-02
+- **Depends on:** [sase-dz.2](sase-dz.2.md) ✓ · ⧖ 2026-08-02
+- **Depends on:** [sase-dz.3](sase-dz.3.md) ✓ · ⧖ 2026-08-02
+- **Depends on:** [sase-dz.4](sase-dz.4.md) ✓ · ⧖ 2026-08-02
+- **Depends on:** [sase-dz.5](sase-dz.5.md) ✓ · ⧖ 2026-08-02
 
 ## Agents
 
@@ -35,6 +35,6 @@ verify-green: watch a full master run after the other phases land, confirm every
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`d0f0b61`](https://github.com/sase-org/sase/commit/d0f0b6161984c44f80d5e0eeaf242033a6399892) | test: stabilize ci restoration checks | [sase-dz.6](sase-dz.6.md) | 2026-08-02 13:07:48 |
+| sase | [`d0f0b61`](https://github.com/sase-org/sase/commit/d0f0b6161984c44f80d5e0eeaf242033a6399892) | test: stabilize ci restoration checks | [sase-dz.6](sase-dz.6.md) | 2026-08-02 09:07:48 EDT |

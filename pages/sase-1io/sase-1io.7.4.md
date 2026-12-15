@@ -28,8 +28,14 @@ core-release: wait for green sase-core CI on the race fix, dispatch the urgent r
 - **Depends on:** [sase-1io.7.1](sase-1io.7.1.md) ✓ · ⧖ 2026-10-09
 - **Blocks:** [sase-1io.7.5](sase-1io.7.5.md) ✓ · ⧖ 2026-10-09
 
-## Agents
+<!-- sase:referenced-by:start -->
 
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1io.7.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1io.7.4.md) | [sase-1io.7.4](sase-1io.7.4.md) | 0 |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:13s][1] | Classify bead type of an agent lane that started a wait monitor (zero-weight monitor research) | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.13s/README.md
+
+<!-- sase:referenced-by:end -->

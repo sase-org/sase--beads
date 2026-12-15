@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202609/agents_dynamic_tabs.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+_Plus 6 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202609/agents_dynamic_tabs.md
 
@@ -43,6 +43,8 @@ The Agents tab gains dynamic, launch-assigned sub-tabs. `%tab:<name>` places an 
 
 [2026-09-28T20:17:40Z · bryanbugyi34@gmail.com] Disregard the previous message (it was meant for sase-1bt)
 
+[2026-09-28T23:20:06Z · sase-1ca.land] DISCOVERED ISSUE (sase-1ca.land, master 4f4764b42d): tools/check_feature_flags exits 1, which fails just check lint (feature flags) for every agent: 'rule 8: live flag bead sase-1be has no definition (key agent_tabs)'. Sequence: sase-1be was closed at 20:31Z while the agent_tabs definition still existed (rule 7, reported by sase-1ca.1/.2/.4/.5 as PROPOSED FOLLOW-UPs), then reopened at 21:59Z by agent 0tq--4. After that, sase-1bc.12 (f379c64179, 'unflag agent tabs') removed the registry definition but left sase-1be open. Fix: close flag bead sase-1be now that the agent_tabs definition is gone (sase-1bc.12 removed it), then rerun tools/check_feature_flags.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -55,7 +57,7 @@ The Agents tab gains dynamic, launch-assigned sub-tabs. `%tab:<name>` places an 
 | [sase-1bc.3](sase-1bc.3.md) | sase-core scan wire and fleet contract carry agent\_tab | ✓ closed | medium | 2026-09-27 | 1 | 1 |
 | [sase-1bc.4](sase-1bc.4.md) | %tab launch path, storage, query field, and completion | ✓ closed | large | 2026-09-27 | 1 | 1 |
 | [sase-1bc.5](sase-1bc.5.md) | Lineage inheritance and dispatch preflight | ✓ closed | medium | 2026-09-27 | 1 | 1 |
-| [sase-1bc.6](sase-1bc.6.md) | Tab index, active-tab scope, keys, and cross-tab navigation | ✓ closed | large | 2026-09-27 | 1 | 0 |
+| [sase-1bc.6](sase-1bc.6.md) | Tab index, active-tab scope, keys, and cross-tab navigation | ✓ closed | large | 2026-09-27 | 0 | 0 |
 | [sase-1bc.7](sase-1bc.7.md) | The beautiful tab strip | ✓ closed | large | 2026-09-27 | 1 | 1 |
 | [sase-1bc.8](sase-1bc.8.md) | The o/O layout ladder | ✓ closed | medium | 2026-09-27 | 1 | 1 |
 | [sase-1bc.9](sase-1bc.9.md) | Machine tabs | ✓ closed | medium | 2026-09-27 | 1 | 1 |
@@ -145,7 +147,6 @@ flowchart TD
 | [bbugyi200.athena.sase-1bc.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1bc.3/README.md) | [sase-1bc.3](sase-1bc.3.md) | 1 |
 | [bbugyi200.athena.sase-1bc.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1bc.4.md) | [sase-1bc.4](sase-1bc.4.md) | 1 |
 | [bbugyi200.athena.sase-1bc.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1bc.5/README.md) | [sase-1bc.5](sase-1bc.5.md) | 1 |
-| [bbugyi200.athena.sase-1bc.6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1bc.6.md) | [sase-1bc.6](sase-1bc.6.md) | 0 |
 | [bbugyi200.athena.sase-1bc.6.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1bc.6.1.1/README.md) | [sase-1bc.6.1.1](sase-1bc.6.1.1.md) | 1 |
 | [bbugyi200.athena.sase-1bc.6.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1bc.6.1.2/README.md) | [sase-1bc.6.1.2](sase-1bc.6.1.2.md) | 1 |
 | [bbugyi200.athena.sase-1bc.6.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1bc.6.1.3/README.md) | [sase-1bc.6.1.3](sase-1bc.6.1.3.md) | 1 |
@@ -154,12 +155,9 @@ flowchart TD
 | [bbugyi200.athena.sase-1bc.6.1.6.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1bc.6.1.6.1.md) | [sase-1bc.6.1.6.1](sase-1bc.6.1.6.1.md) | 1 |
 | [bbugyi200.athena.sase-1bc.6.1.6.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1bc.6.1.6.2.md) | [sase-1bc.6.1.6.2](sase-1bc.6.1.6.2.md) | 1 |
 | [bbugyi200.athena.sase-1bc.6.1.6.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1bc.6.1.6.3.md) | [sase-1bc.6.1.6.3](sase-1bc.6.1.6.3.md) | 1 |
-| [bbugyi200.athena.sase-1bc.6.1.6.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1bc.6.1.6.land/README.md) | [sase-1bc.6.1.6](sase-1bc.6.1.6.md) | 0 |
-| [bbugyi200.athena.sase-1bc.6.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1bc.6.1.land.md) | [sase-1bc.6.1](sase-1bc.6.1.md) | 0 |
 | [bbugyi200.athena.sase-1bc.7](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1bc.7.md) | [sase-1bc.7](sase-1bc.7.md) | 1 |
 | [bbugyi200.athena.sase-1bc.8](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1bc.8.md) | [sase-1bc.8](sase-1bc.8.md) | 1 |
 | [bbugyi200.athena.sase-1bc.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1bc.9/README.md) | [sase-1bc.9](sase-1bc.9.md) | 1 |
-| [bbugyi200.athena.sase-1bc.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1bc.land/README.md) | [sase-1bc](README.md) | 0 |
 
 ## Commits
 
@@ -192,13 +190,17 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:0tf--1][1] | Need DISCOVERED ISSUE notes #1/#2 on agent completion | 1 |
-| read-by | [agent:research.2s.cld][2] | Check whether this in-flight epic overlaps Goals seams (finalizers, notifications, FINAL deck, tabs/grouping) | 1 |
-| read-by | [agent:research.2s.final][3] | Verify status of epics cited as precedents/coordination points in Goals epic-split reports | 2 |
-| read-by | [agent:sase-1c1.5][4] | Need agent-tabs contract for tab completion | 2 |
+| read-by | [agent:39--3][2] | verify local-machine-tab-label plan scope and bead_action for final manifest | 1 |
+| read-by | [agent:research.2s.cld][3] | Check whether this in-flight epic overlaps Goals seams (finalizers, notifications, FINAL deck, tabs/grouping) | 1 |
+| read-by | [agent:research.2s.final][4] | Verify status of epics cited as precedents/coordination points in Goals epic-split reports | 2 |
+| read-by | [agent:sase-1bu.8.land][5] | Determine whether the agent tab completion gap belongs to an active epic | 1 |
+| read-by | [agent:sase-1c1.5][6] | Need agent-tabs contract for tab completion | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0tf.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.2s.cld/README.md
-[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.2s.final/README.md
-[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1c1.5/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.39.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.2s.cld/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.2s.final/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1bu.8.land/README.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1c1.5/README.md
 
 <!-- sase:referenced-by:end -->

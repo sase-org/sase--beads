@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-nb](README.md) / sase-nb.8
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.03v](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.03v.md) · **Assignee:** `sase-nb.8` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.03v](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.03v.md) · **Assignee:** `sase-nb.8` · **Size:** large
 **Created:** 2026-08-16 12:26:12 EDT · **Closed:** 2026-08-16 19:34:48 EDT
 **Plan:** [202608/feature\_flags.md](https://github.com/sase-org/sase--plans/blob/main/202608/feature_flags.md)
 
@@ -26,7 +26,7 @@ ui: render flag beads distinctly in the bead CLI rows and detail, bead pages, th
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-nb.8](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-nb.8.md) | [sase-nb.8](sase-nb.8.md) | 3 |
+| [bbugyi200.athena.sase-nb.8](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-nb.8.md) | [sase-nb.8](sase-nb.8.md) | 3 |
 
 ## Commits
 

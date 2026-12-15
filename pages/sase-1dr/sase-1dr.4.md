@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1dr](README.md) / sase-1dr.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.3o](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.3o.md) · **Assignee:** `sase-1dr.4` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.3o` · **Assignee:** `sase-1dr.4` · **Size:** large
 **Created:** 2026-09-30 19:09:22 EDT · **Closed:** 2026-09-30 23:58:52 EDT
 **Plan:** [202609/memory\_history.md](https://github.com/sase-org/sase--plans/blob/main/202609/memory_history.md)
 
@@ -21,12 +21,6 @@ memory-history-core: build the semantic layer over file_history. This covers sub
 - **Depends on:** [sase-1dr.3](sase-1dr.3.md) ✓ · ⧖ 2026-09-30
 - **Blocks:** [sase-1dr.5](sase-1dr.5.md) ✓ · ⧖ 2026-09-30
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.sase-1dr.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1dr.4.md) | [sase-1dr.4](sase-1dr.4.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -35,6 +29,6 @@ memory-history-core: build the semantic layer over file_history. This covers sub
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1dr.4.1.land][1] | Need parent phase status and notes | 3 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1dr.4.1.land/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1dr.4.1.land/README.md
 
 <!-- sase:referenced-by:end -->

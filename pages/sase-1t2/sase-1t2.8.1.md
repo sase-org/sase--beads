@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202611/hijack_latch_boundaries.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 6 automatic references — see [Referenced By](#referenced-by)._
+_Plus 7 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202611/hijack_latch_boundaries.md
 
@@ -86,6 +86,7 @@ No --epic-symbol entries remain.
 | read-by | [agent:sase-1t2.8.1.5][4] | Need parent epic DECISIONS and phase status | 2 |
 | read-by | [agent:sase-1t2.8.1.7][5] | Need the epic's DECISIONS and named requirements before implementing the phase | 2 |
 | read-by | [agent:sase-1t2.8.1.land][6] | Need the epic scope, children, and linked plan file | 1 |
+| read-by | [agent:sase-1t2.land][7] | Need nested child epic scope, children, and notes for landing verification | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.ef/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1t2.8.1.1/README.md
@@ -93,5 +94,6 @@ No --epic-symbol entries remain.
 [4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1t2.8.1.5/README.md
 [5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1t2.8.1.7/README.md
 [6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1t2.8.1.land/README.md
+[7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1t2.land/README.md
 
 <!-- sase:referenced-by:end -->

@@ -41,7 +41,11 @@ reference: update existing source files, regenerate memory outputs, verify them,
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1ae.2][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:sase-1aq.10.7.5.6][2] | dispatch_memory land audit for follow-ups | 1 |
+| read-by | [agent:sase-1jm.7][3] | Need its prior proposed follow-up context for the stale-symbol check failure | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ae.2/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1aq.10.7.5.6/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1jm.7/README.md
 
 <!-- sase:referenced-by:end -->

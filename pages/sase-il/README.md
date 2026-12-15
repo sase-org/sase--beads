@@ -2,10 +2,22 @@
 
 [Bead Pages](../README.md) / sase-il
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.wt](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.wt/README.md) · **Assignee:** `sase-il.land`
-**Created:** 2026-08-09 16:43:06 EDT
+**Created:** 2026-08-09 16:43:06 EDT · **Closed:** 2026-08-10 13:58:28 EDT
 **Plan:** [202608/sase\_sizes\_memory.md](https://github.com/sase-org/sase--plans/blob/main/202608/sase_sizes_memory.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/sase_sizes_memory.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/sase_sizes_memory.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -34,6 +46,18 @@ ALREADY TRACKED, NO NEW TASK FILED:
 REMAINING EPIC WORK (not resolved, now planned):
 - sase-il.4's PROPOSED FOLLOW-UP 'Tighten core-owned tale size semantics' is real and still open, plus two more gaps in the same phase (sase-il.3). Verified against the installed 0.23.0 binding: (1) a tale with size: large validates ok=True, though sase_sizes.md and the sase_plan skill both say tales are xsmall|small|medium only; (2) PHASE_SIZE_DESCRIPTION/PHASE_MODEL_DESCRIPTION/TALE_SIZE_DESCRIPTION still restate the whole taxonomy instead of pointing at sase/memory/sase_sizes.md, and those strings reach agents through plan_frontmatter_schema and plan_validate_render, so the epic's core goal is unmet; (3) launch-mode tale-size normalization lives in the Python shim _launch_mode_compatibility_content ('until older core wheels catch up') rather than in core's validate_tale_size, which still errors in launch mode. Also found: 21 committed 202608 tale plans declare size: large, all assigned by sase-il.3's own backfill and none authored, so they must be migrated when core narrows. Proposing an epic plan (finish_tale_size_semantics) whose final phase closes this bead, runs symvision, and marks plans:202608/sase_sizes_memory.md done.
 
+[2026-08-10T17:58:28Z · sase-il.7.land] CLOSED BY sase-il.7.land (2026-08-10, master 769173869), completing the deliverable that child epic sase-il.7's land phase (sase-il.7.3) could not execute itself: the descendant-close guard rejects a parent close from a still-open descendant, the known sase-gf pattern.
+
+All six phases were verified against their commits by sase-il.land's 14:53Z LAND TRIAGE (2f71b6bc4, f21c8d850, 46fbdc07a, f42a68c07, b9008c535, 344a0b8ff; sase-core 3c10a0c released as 119495d/0.23.0), and everything that triage left as REMAINING EPIC WORK is now done and verified by this agent on the combined tree.
+
+sase-il.4's PROPOSED FOLLOW-UP 'Tighten core-owned tale size semantics' and the two sibling gaps are closed by epic sase-il.7. Verified against the installed 0.24.0 binding rather than from its notes: authoring rejects a tale declaring large or xlarge with tale-size-invalid and a sizeless tale with tale-size-missing, launch accepts all three cases with a warning and returns a normalized size of medium, the three schema descriptions are one-line pointers at sase/memory/sase_sizes.md, and the Python launch shim _launch_mode_compatibility_content is deleted so core owns the behavior. The 21 committed 202608 tale plans the sase-il.3 backfill over-sized are migrated to medium (plans sidecar a91c3138) and just validate-committed-plans passes.
+
+The three tale-size-missing DISCOVERED ISSUE notes on this bead were already resolved and remain resolved: committed-plan validation is green in this workspace's full check-full run.
+
+Landing gate: just install then just check-full on the pre-integration tree passed every lint gate, SASE validation, committed plans, and the full pytest suite, failing only the final suite-cost budget checker on six budgets that are unrelated to this epic and are now tracked as task sase-j0. just check passed after the integration commit 769173869, which documented the tale size contract in docs/sdd.md and made both plan display paths report a legacy over-sized tale as a defaulted medium.
+
+Both plan files are status: done (plans sidecar 73074f04). Follow-ups from sase-il.7's children were routed to sase-iy (agent-group revival flake, sase-ct class) and filed as sase-j0 and sase-j1; see the close note on sase-il.7 for the full accounting.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -49,14 +73,14 @@ REMAINING EPIC WORK (not resolved, now planned):
 
 ```mermaid
 flowchart TD
-    n0["sase-il: Canonical sase-size memory and size-driven agent routing [in_progress]"]
+    n0["sase-il: Canonical sase-size memory and size-driven agent routing [closed]"]
     n1["sase-il.1: Robust long-note parent support [closed]"]
     n2["sase-il.2: Generated sase_sizes.md memory note [closed]"]
     n3["sase-il.3: Required tale size in sase-core [closed]"]
     n4["sase-il.4: Adopt tale size in sase [closed]"]
     n5["sase-il.5: Retire the coder alias bucket [closed]"]
     n6["sase-il.6: Verify plan handoff for large task beads [closed]"]
-    n7["sase-il.7: Finish core-owned tale size semantics and land sase-il [in_progress]"]
+    n7["sase-il.7: Finish core-owned tale size semantics and land sase-il [closed]"]
     n8["sase-il.7.1: Complete the tale size contract in sase-core [closed]"]
     n9["sase-il.7.2: Adopt the completed contract in sase [closed]"]
     n10["sase-il.7.3: Land and close epic sase-il [closed]"]
@@ -86,13 +110,12 @@ flowchart TD
 | [bbugyi200.athena.sase-il.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-il.2/README.md) | [sase-il.2](sase-il.2.md) | 1 |
 | [bbugyi200.athena.sase-il.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-il.3/README.md) | [sase-il.3](sase-il.3.md) | 3 |
 | [bbugyi200.athena.sase-il.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-il.4/README.md) | [sase-il.4](sase-il.4.md) | 2 |
-| [bbugyi200.athena.sase-il.5](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-il.5.md) | [sase-il.5](sase-il.5.md) | 1 |
+| [bbugyi200.athena.sase-il.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-il.5.md) | [sase-il.5](sase-il.5.md) | 1 |
 | [bbugyi200.athena.sase-il.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-il.6/README.md) | [sase-il.6](sase-il.6.md) | 1 |
 | [bbugyi200.athena.sase-il.7.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-il.7.1/README.md) | [sase-il.7.1](sase-il.7.1.md) | 2 |
 | [bbugyi200.athena.sase-il.7.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-il.7.2/README.md) | [sase-il.7.2](sase-il.7.2.md) | 2 |
 | [bbugyi200.athena.sase-il.7.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-il.7.3/README.md) | [sase-il.7.3](sase-il.7.3.md) | 1 |
 | [bbugyi200.athena.sase-il.7.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-il.7.land/README.md) | [sase-il.7](sase-il.7.md) | 1 |
-| [bbugyi200.athena.sase-il.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-il.land/README.md) | [sase-il](README.md) | 0 |
 
 ## Commits
 

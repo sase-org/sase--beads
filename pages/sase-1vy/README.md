@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202611/backlog_epic_2.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202611/backlog_epic_2.md
 
@@ -106,7 +106,9 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1vy.2][1] | Need the governing epic decisions and plan context for phase sase-1vy.2 | 1 |
+| read-by | [agent:sase-1vy.land][2] | Need the parent link | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1vy.2/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1vy.land/README.md
 
 <!-- sase:referenced-by:end -->

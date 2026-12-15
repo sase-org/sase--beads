@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1b6](README.md) / sase-1b6.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.2a](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.2a.md) · **Assignee:** `sase-1b6.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.2a` · **Assignee:** `sase-1b6.2` · **Size:** medium
 **Created:** 2026-09-27 08:18:55 EDT · **Closed:** 2026-09-27 10:14:34 EDT
 **Plan:** [202609/snippet\_project\_variable.md](https://github.com/sase-org/sase--plans/blob/main/202609/snippet_project_variable.md)
 
@@ -41,7 +41,9 @@ tui-snippet-vars: in sase, ratchet the core pin, thread `variables` through the 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1b6.2--2][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-1b6.land][2] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1b6.2.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1b6.2.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1b6.land/README.md
 
 <!-- sase:referenced-by:end -->

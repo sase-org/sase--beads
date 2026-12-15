@@ -23,7 +23,7 @@ visual-lane: fix the capture races and host differences behind 5 of the 57 drift
 
 ## Dependencies
 
-- **Blocks:** [sase-1kl.4](sase-1kl.4.md) ◐ · ⧖ 2026-10-13
+- **Blocks:** [sase-1kl.4](sase-1kl.4.md) ✓ · ⧖ 2026-10-13
 
 ## Agents
 

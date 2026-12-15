@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-n](README.md) / sase-n.1
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com`
-**Created:** 2026-04-24 18:02:53 UTC · **Closed:** 2026-04-24 18:11:50 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com`
+**Created:** 2026-04-24 14:02:53 EDT · **Closed:** 2026-04-24 14:11:50 EDT
 **Plan:** /home/bryan/projects/github/sase-org/sase/plans/202604/llm\_provider\_plugins.md
 
 ## Description
@@ -13,14 +13,14 @@ Introduce the pluggy plumbing in parallel with the existing registry. Create src
 
 ## Notes
 
-COMMIT: 2daa5f7b
+[2026-04-24T18:02:53Z · bryanbugyi34@gmail.com] COMMIT: 2daa5f7b
 
 ## Dependencies
 
-- **Blocks:** [sase-n.2](sase-n.2.md) ✓
+- **Blocks:** [sase-n.2](sase-n.2.md) ✓ · ⧖ 2026-04-24
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`863a0d9`](https://github.com/sase-org/sase/commit/863a0d99c96798be4520575bae40e53f9a6ddf74) | feat: add pluggy hookspec and plugin manager for LLM providers (sase-n.1) | [sase-n.1](sase-n.1.md) | 2026-04-24 18:11:53 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`863a0d9`](https://github.com/sase-org/sase/commit/863a0d99c96798be4520575bae40e53f9a6ddf74) | feat: add pluggy hookspec and plugin manager for LLM providers (sase-n.1) | [sase-n.1](sase-n.1.md) | 2026-04-24 14:11:53 EDT |

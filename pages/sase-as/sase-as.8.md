@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-as](README.md) / sase-as.8
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-as.8` · **Size:** medium
-**Created:** 2026-07-29 14:31:26 UTC · **Closed:** 2026-07-29 15:24:21 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-as.8` · **Size:** medium
+**Created:** 2026-07-29 10:31:26 EDT · **Closed:** 2026-07-29 11:24:21 EDT
 **Plan:** [202607/artifact\_tranche\_zero\_and\_generic\_sidecar\_roles.md](https://github.com/sase-org/sase--plans/blob/main/202607/artifact_tranche_zero_and_generic_sidecar_roles.md)
 
 ## Description
@@ -17,9 +17,9 @@ plan-search-roles: make the Python plan-search facade discover every configured 
 
 ## Dependencies
 
-- **Depends on:** [sase-as.5](sase-as.5.md) ✓
-- **Depends on:** [sase-as.7](sase-as.7.md) ✓
-- **Blocks:** [sase-as.9](sase-as.9.md) ✓
+- **Depends on:** [sase-as.5](sase-as.5.md) ✓ · ⧖ 2026-07-29
+- **Depends on:** [sase-as.7](sase-as.7.md) ✓ · ⧖ 2026-07-29
+- **Blocks:** [sase-as.9](sase-as.9.md) ✓ · ⧖ 2026-07-29
 
 ## Agents
 
@@ -29,6 +29,6 @@ plan-search-roles: make the Python plan-search facade discover every configured 
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`5f554c3`](https://github.com/sase-org/sase/commit/5f554c3ea4112ef6e472ef5eced04978776298d5) | feat(plan-search): support generic document sidecar roles | [sase-as.8](sase-as.8.md) | 2026-07-29 15:25:44 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`5f554c3`](https://github.com/sase-org/sase/commit/5f554c3ea4112ef6e472ef5eced04978776298d5) | feat(plan-search): support generic document sidecar roles | [sase-as.8](sase-as.8.md) | 2026-07-29 11:25:44 EDT |

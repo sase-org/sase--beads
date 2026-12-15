@@ -28,12 +28,6 @@ verify: propose the human-only reinstall through a gate if the installed build p
 - **Depends on:** [sase-1r8.3](sase-1r8.3.md) ✓ · ⧖ 2026-11-04
 - **Depends on:** [sase-1r8.5](sase-1r8.5.md) ✓ · ⧖ 2026-11-04
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1r8.6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1r8.6.md) | [sase-1r8.6](sase-1r8.6.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -41,7 +35,9 @@ verify: propose the human-only reinstall through a gate if the installed build p
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:research.3a.final][1] | Check active epic phase scopes for conflict screening of task bead recommendations | 1 |
+| read-by | [agent:sase-1r8.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.3a.final/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1r8.land/README.md
 
 <!-- sase:referenced-by:end -->

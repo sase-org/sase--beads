@@ -2,9 +2,21 @@
 
 [Bead Pages](../README.md) / sase-hc
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** · untyped
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-h7.13.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-h7.13.land/README.md) · **Assignee:** `sase-hc` · **Size:** medium
 **Created:** 2026-08-08 00:26:31 EDT · **Closed:** 2026-08-08 00:46:43 EDT
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:sase-lb][1] | 'sase commit's before-commit hook closes a phase bead while its agent is still working' is the same class of defect (SASE acting on a resource whose owning agent is still live); its liveness-check approach may be reusable here. |
+
+[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-lb/README.md
+
+<!-- sase:links:end -->
 
 ## Description
 

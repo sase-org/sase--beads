@@ -4,7 +4,7 @@
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.rm](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.rm/README.md) · **Assignee:** `sase-dz.3` · **Size:** small
-**Created:** 2026-08-02 10:45:56 UTC · **Closed:** 2026-08-02 11:18:32 UTC
+**Created:** 2026-08-02 06:45:56 EDT · **Closed:** 2026-08-02 07:18:32 EDT
 **Plan:** [202608/ci\_green\_restoration.md](https://github.com/sase-org/sase--plans/blob/main/202608/ci_green_restoration.md)
 
 ## Description
@@ -19,7 +19,7 @@ ci-budget: raise the test job timeout and stop running coverage on the matrix le
 
 ## Dependencies
 
-- **Blocks:** [sase-dz.6](sase-dz.6.md) ✓
+- **Blocks:** [sase-dz.6](sase-dz.6.md) ✓ · ⧖ 2026-08-02
 
 ## Agents
 
@@ -29,6 +29,6 @@ ci-budget: raise the test job timeout and stop running coverage on the matrix le
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`e11c992`](https://github.com/sase-org/sase/commit/e11c9925c26642dbb16690ec738310a1b030de6b) | ci: fit the test matrix inside its job timeout | [sase-dz.3](sase-dz.3.md) | 2026-08-02 11:19:50 |
+| sase | [`e11c992`](https://github.com/sase-org/sase/commit/e11c9925c26642dbb16690ec738310a1b030de6b) | ci: fit the test matrix inside its job timeout | [sase-dz.3](sase-dz.3.md) | 2026-08-02 07:19:50 EDT |

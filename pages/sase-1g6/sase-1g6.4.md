@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1g6](README.md) / sase-1g6.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.0b.linker.w0](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.research.0b.linker.w0.md) · **Assignee:** `sase-1g6.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.0b.linker.w0` · **Assignee:** `sase-1g6.4` · **Size:** medium
 **Created:** 2026-10-04 18:40:14 EDT · **Closed:** 2026-10-04 20:43:34 EDT
 **Plan:** [202610/research\_swarm\_listen\_card.md](https://github.com/sase-org/sase--plans/blob/main/202610/research_swarm_listen_card.md)
 
@@ -26,12 +26,6 @@ bob-scan-audio: move same-stem audio with its PDF, late-pair orphan audio to an 
 - **Depends on:** [sase-1g6.2](sase-1g6.2.md) ✓ · ⧖ 2026-10-04
 - **Depends on:** [sase-1g6.3](sase-1g6.3.md) ✓ · ⧖ 2026-10-04
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.sase-1g6.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1g6.4/README.md) | [sase-1g6.4](sase-1g6.4.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -40,6 +34,6 @@ bob-scan-audio: move same-stem audio with its PDF, late-pair orphan audio to an 
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1g6.4][1] | Need the phase scope and design file | 2 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1g6.4/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1g6.4/README.md
 
 <!-- sase:referenced-by:end -->

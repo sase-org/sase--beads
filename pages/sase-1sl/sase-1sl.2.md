@@ -33,3 +33,15 @@ sase-adopt-pin: move sase-core-revision.txt past the core commit, adopt any new 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`9285c4f`](https://github.com/sase-org/sase/commit/9285c4f55eec790693c7bcae9dc88e87a847a21f) | chore(rust): ratchet capacity scan core revision | [sase-1sl.2](sase-1sl.2.md) | 2026-11-13 01:23:18 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1sl.2][1] | Need the phase scope, design file, and prior notes before completing this assigned phase | 4 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1sl.2/README.md
+
+<!-- sase:referenced-by:end -->

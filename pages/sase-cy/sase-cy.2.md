@@ -4,7 +4,7 @@
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.qu](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.qu/README.md) · **Assignee:** `sase-cy.2` · **Size:** medium
-**Created:** 2026-08-01 10:46:00 UTC · **Closed:** 2026-08-01 12:20:25 UTC
+**Created:** 2026-08-01 06:46:00 EDT · **Closed:** 2026-08-01 08:20:25 EDT
 **Plan:** [202608/reliable\_notification\_snoozing.md](https://github.com/sase-org/sase--plans/blob/main/202608/reliable_notification_snoozing.md)
 
 ## Description
@@ -25,8 +25,8 @@ ace-deadlines: add a pump-free nearest-deadline coordinator that remains reliabl
 
 ## Dependencies
 
-- **Depends on:** [sase-cy.1](sase-cy.1.md) ✓
-- **Blocks:** [sase-cy.4](sase-cy.4.md) ✓
+- **Depends on:** [sase-cy.1](sase-cy.1.md) ✓ · ⧖ 2026-08-01
+- **Blocks:** [sase-cy.4](sase-cy.4.md) ✓ · ⧖ 2026-08-01
 
 ## Agents
 
@@ -36,6 +36,6 @@ ace-deadlines: add a pump-free nearest-deadline coordinator that remains reliabl
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`38c57e1`](https://github.com/sase-org/sase/commit/38c57e178101114294aee51a8563e23ed9dbceec) | feat(ace): schedule snooze reminders by deadline | [sase-cy.2](sase-cy.2.md) | 2026-08-01 12:22:52 |
+| sase | [`38c57e1`](https://github.com/sase-org/sase/commit/38c57e178101114294aee51a8563e23ed9dbceec) | feat(ace): schedule snooze reminders by deadline | [sase-cy.2](sase-cy.2.md) | 2026-08-01 08:22:52 EDT |

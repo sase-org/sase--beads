@@ -19,7 +19,7 @@ ci-telemetry-split: move test-cost, coverage-contexts, and contention into a new
 
 ## Dependencies
 
-- **Blocks:** [sase-1c1.13](sase-1c1.13.md) ◐ · ⧖ 2026-09-28
+- **Blocks:** [sase-1c1.13](sase-1c1.13.md) ✓ · ⧖ 2026-09-28
 
 ## Agents
 

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-11h](README.md) / sase-11h.4
 
 **Status:** ◐ in_progress · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0ln.f0](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0ln.f0.md) · **Assignee:** `sase-11h.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0ln.f0](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0ln.f0.md) · **Assignee:** `sase-11h.4` · **Size:** medium
 **Created:** 2026-09-15 19:35:50 EDT
 **Plan:** [202609/disk\_safety\_and\_epic\_retirement.md](https://github.com/sase-org/sase--plans/blob/main/202609/disk_safety_and_epic_retirement.md)
 
@@ -32,3 +32,15 @@ verify_delivery: repair the fourteen-node baseline addition, verify the exact pi
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`7fe9f7d`](https://github.com/sase-org/sase/commit/7fe9f7d2534cf9dd7e43d13e22e7c681c016a0d3) | fix(test): repair flake baseline and core pin | [sase-11h.4](sase-11h.4.md) | 2026-09-16 01:14:17 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:9b][1] | Determine whether audit issues are already being addressed by existing epics/phases | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.9b/README.md
+
+<!-- sase:referenced-by:end -->

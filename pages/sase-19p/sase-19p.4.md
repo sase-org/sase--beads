@@ -7,6 +7,20 @@
 **Created:** 2026-09-25 21:50:31 EDT · **Closed:** 2026-09-26 06:59:29 EDT
 **Plan:** [202609/agent\_closed\_bead\_landing\_cleanup.md](https://github.com/sase-org/sase--plans/blob/main/202609/agent_closed_bead_landing_cleanup.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/agent_closed_bead_landing_cleanup.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/agent_closed_bead_landing_cleanup.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 The close-attribution epic passes its terminology contract on the integrated tree, with no remaining failures caused by sase-19p.
@@ -28,3 +42,15 @@ Follow-ups declined, both already fixed on master: sase-19p.4.1#1 ruff F601 dupl
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase--plans | [`sase--plans@c141c1d`](https://github.com/sase-org/sase--plans/commit/c141c1d35680e45d7c3eb6817f8a2c6c26efd0cc) | chore(plan): mark agent-closed bead landing plans done | [sase-19p.4](sase-19p.4.md) | 2026-09-26 07:12:02 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-19p.4.land][1] | Need the epic scope, children, and linked plan file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-19p.4.land/README.md
+
+<!-- sase:referenced-by:end -->

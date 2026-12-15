@@ -7,6 +7,18 @@
 **Created:** 2026-08-07 08:37:32 EDT · **Closed:** 2026-08-07 10:04:48 EDT
 **Plan:** [202608/prettier\_width\_100.md](https://github.com/sase-org/sase--plans/blob/main/202608/prettier_width_100.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/prettier_width_100.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/prettier_width_100.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Every place that wraps Markdown prose derives its width from a single declared source of truth guarded by a test, and that source declares 100 columns instead of 120 across the sase repo and the chezmoi dotfiles repo.
@@ -34,7 +46,7 @@ FOLLOW-UP OUTCOMES. (1) sase-gt.1's proposal to gitignore the maturin abi3 build
 |---|---|---|---|---|---:|---:|
 | [sase-gt.1](sase-gt.1.md) | Collapse every prose-width declaration onto one source of truth | ✓ closed | medium | 2026-08-07 | 1 | 2 |
 | [sase-gt.2](sase-gt.2.md) | Move the declared width from 120 to 100 and reflow the repo | ✓ closed | medium | 2026-08-07 | 1 | 1 |
-| [sase-gt.3](sase-gt.3.md) | Move the chezmoi repo and the editor formatter to 100 | ✓ closed | small | 2026-08-07 | 1 | 1 |
+| [sase-gt.3](sase-gt.3.md) | Move the chezmoi repo and the editor formatter to 100 | ✓ closed | small | 2026-08-07 | 0 | 0 |
 
 ## Lineage
 
@@ -57,7 +69,6 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.sase-gt.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-gt.1/README.md) | [sase-gt.1](sase-gt.1.md) | 2 |
 | [bbugyi200.athena.sase-gt.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-gt.2/README.md) | [sase-gt.2](sase-gt.2.md) | 1 |
-| [bbugyi200.athena.sase-gt.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-gt.3/README.md) | [sase-gt.3](sase-gt.3.md) | 1 |
 | [bbugyi200.athena.sase-gt.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-gt.land/README.md) | [sase-gt](README.md) | 2 |
 
 ## Commits
@@ -67,6 +78,5 @@ flowchart TD
 | sase | [`c37e68f`](https://github.com/sase-org/sase/commit/c37e68f7a5bcf73ceaa90923cb60a12ffd91b7e0) | refactor: collapse every prose-width declaration onto one source of truth | [sase-gt.1](sase-gt.1.md) | 2026-08-07 08:55:19 EDT |
 | sase-core | [`sase-core@6bcad2f`](https://github.com/sase-org/sase-core/commit/6bcad2f638826ab92ba6b986c9af85e785248eaa) | build: ignore maturin-built abi3 extension modules | [sase-gt.1](sase-gt.1.md) | 2026-08-07 08:59:38 EDT |
 | sase | [`57a045c`](https://github.com/sase-org/sase/commit/57a045cfc6a7f72308d71d0ec66fb1b39f9af13f) | refactor: narrow the declared prose width from 120 to 100 and reflow | [sase-gt.2](sase-gt.2.md) | 2026-08-07 09:31:51 EDT |
-| chezmoi | [`chezmoi@28079df`](https://github.com/bbugyi200/dotfiles/commit/28079df80bf1772a129be640e131621fe998903d) | build: move chezmoi's prettier prose width and the nvim conform formatter to 100 | [sase-gt.3](sase-gt.3.md) | 2026-08-07 09:43:42 EDT |
 | sase | [`c710d96`](https://github.com/sase-org/sase/commit/c710d966cf1a09b4cdf32d7b4d20ceea37c54563) | test: guard inline prose-width literals, not just named constants | [sase-gt](README.md) | 2026-08-07 10:08:26 EDT |
 | sase | [`bfdc6ca`](https://github.com/sase-org/sase/commit/bfdc6ca25bce04bfc2193f3a1275a45a07d58566) | build: sync uv.lock to the released 0.16.0 version | [sase-gt](README.md) | 2026-08-07 10:13:43 EDT |

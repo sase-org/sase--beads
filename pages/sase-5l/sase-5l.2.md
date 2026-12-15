@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-5l](README.md) / sase-5l.2
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-5l.2`
-**Created:** 2026-07-08 05:10:18 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-5l.2`
+**Created:** 2026-07-08 01:10:18 EDT
 **Plan:** [sdd/plans/202607/sase\_doctor\_diagnostics.md](https://github.com/sase-org/sase--plans/blob/main/sdd/plans/202607/sase_doctor_diagnostics.md)
 
 ## Description
@@ -13,12 +13,14 @@ Add a default install.management (or runtime.install_management) diagnostic reus
 
 ## Notes
 
-COMMIT: 312921ac7
+[2026-07-08T06:03:17Z · bryanbugyi34@gmail.com] COMMIT: 312921ac7
+
+[2026-07-30T21:45:07Z · bryanbugyi34@gmail.com] [2026-07-08T06:00:08Z · bryanbugyi34@gmail.com] (restored 2026-07-30) Implemented default install.management doctor diagnostic using the uv_tool detector. Added OK/WARN unit coverage for confirmed uv-tool installs and unmanaged install reasons, plus registry coverage. Verified with .venv/bin/python -m pytest -q tests/doctor/test_checks_runtime.py tests/main/test_doctor_command.py and just check.
 
 ## Dependencies
 
-- **Depends on:** [sase-5l.1](sase-5l.1.md) ✓
-- **Blocks:** [sase-5l.3](sase-5l.3.md) ✓
+- **Depends on:** [sase-5l.1](sase-5l.1.md) ✓ · ⧖ 2026-07-08
+- **Blocks:** [sase-5l.3](sase-5l.3.md) ✓ · ⧖ 2026-07-08
 
 ## Agents
 
@@ -28,6 +30,6 @@ COMMIT: 312921ac7
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`6bdd008`](https://github.com/sase-org/sase/commit/6bdd00894b11267f06cf49b7c8a0a25f8fbcd94d) | feat: add install management doctor check (sase-5l.2) | [sase-5l.2](sase-5l.2.md) | 2026-07-08 06:03:31 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`6bdd008`](https://github.com/sase-org/sase/commit/6bdd00894b11267f06cf49b7c8a0a25f8fbcd94d) | feat: add install management doctor check (sase-5l.2) | [sase-5l.2](sase-5l.2.md) | 2026-07-08 02:03:31 EDT |

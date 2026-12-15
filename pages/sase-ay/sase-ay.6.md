@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-ay](README.md) / sase-ay.6
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ay.6` · **Size:** medium
-**Created:** 2026-07-29 22:25:09 UTC · **Closed:** 2026-07-29 23:41:36 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ay.6` · **Size:** medium
+**Created:** 2026-07-29 18:25:09 EDT · **Closed:** 2026-07-29 19:41:36 EDT
 **Plan:** [202607/at\_reference\_completion\_menu.md](https://github.com/sase-org/sase--plans/blob/main/202607/at_reference_completion_menu.md)
 
 ## Description
@@ -17,9 +17,9 @@ tui_menu: rewire the TUI provider onto the shared binding, open on a bare `@`, m
 
 ## Dependencies
 
-- **Depends on:** [sase-ay.2](sase-ay.2.md) ✓
-- **Depends on:** [sase-ay.5](sase-ay.5.md) ✓
-- **Blocks:** [sase-ay.7](sase-ay.7.md) ✓
+- **Depends on:** [sase-ay.2](sase-ay.2.md) ✓ · ⧖ 2026-07-29
+- **Depends on:** [sase-ay.5](sase-ay.5.md) ✓ · ⧖ 2026-07-29
+- **Blocks:** [sase-ay.7](sase-ay.7.md) ✓ · ⧖ 2026-07-29
 
 ## Agents
 
@@ -29,6 +29,6 @@ tui_menu: rewire the TUI provider onto the shared binding, open on a bare `@`, m
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`9eb1f5d`](https://github.com/sase-org/sase/commit/9eb1f5d29e4182d3a41049ec67e80ca2907b7d93) | feat(tui): unify @ reference completion menu | [sase-ay.6](sase-ay.6.md) | 2026-07-29 23:43:13 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`9eb1f5d`](https://github.com/sase-org/sase/commit/9eb1f5d29e4182d3a41049ec67e80ca2907b7d93) | feat(tui): unify @ reference completion menu | [sase-ay.6](sase-ay.6.md) | 2026-07-29 19:43:13 EDT |

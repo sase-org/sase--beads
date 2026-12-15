@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-oo](README.md) / sase-oo.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.04y](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.04y.md) · **Assignee:** `sase-oo.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.04y](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.04y.md) · **Assignee:** `sase-oo.4` · **Size:** medium
 **Created:** 2026-08-17 12:01:59 EDT · **Closed:** 2026-08-17 13:16:19 EDT
 **Plan:** [202608/statistics\_tab\_accuracy\_round\_two.md](https://github.com/sase-org/sase--plans/blob/main/202608/statistics_tab_accuracy_round_two.md)
 

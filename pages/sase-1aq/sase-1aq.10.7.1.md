@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1aq.10.7](sase-1aq.10.7.md) / sase-1aq.10.7.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.sase-1aq.10.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1aq.10.land.md) · **Assignee:** `sase-1aq.10.7.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.sase-1aq.10.land` · **Assignee:** `sase-1aq.10.7.1` · **Size:** medium
 **Created:** 2026-09-26 20:01:52 EDT · **Closed:** 2026-09-26 20:57:21 EDT
 **Plan:** [202609/1aq\_remaining\_acceptance.md](https://github.com/sase-org/sase--plans/blob/main/202609/1aq_remaining_acceptance.md)
 
@@ -47,7 +47,7 @@ exact_ops: make settled dispatch rows addressable and prove exact stop and retry
 | read-by | [agent:sase-1aq.10.7.1][1] | Need full phase history and notes for exact_ops work | 2 |
 | read-by | [agent:sase-1aq.10.7.2][2] | Need exact_ops completion evidence to build on | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1aq.10.7.1/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1aq.10.7.2/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1aq.10.7.1/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1aq.10.7.2/README.md
 
 <!-- sase:referenced-by:end -->

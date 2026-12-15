@@ -34,7 +34,9 @@ finalizer_failure_not_provider_failure: keep success-path finalizer exceptions o
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1vc.2][1] | Verify the assigned phase is closed before finalizing this turn | 2 |
+| read-by | [agent:sase-1vc.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1vc.2/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1vc.land/README.md
 
 <!-- sase:referenced-by:end -->

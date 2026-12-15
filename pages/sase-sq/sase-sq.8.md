@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-sq](README.md) / sase-sq.8
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0cb](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0cb.md) · **Assignee:** `sase-sq.8` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0cb](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0cb.md) · **Assignee:** `sase-sq.8` · **Size:** large
 **Created:** 2026-08-24 09:32:19 EDT · **Closed:** 2026-08-25 02:49:09 EDT
 **Plan:** [202608/memory\_webs.md](https://github.com/sase-org/sase--plans/blob/main/202608/memory_webs.md)
 
@@ -19,9 +19,3 @@ retire: delete the config-backed glossary package, schema, completion source, an
 
 - **Depends on:** [sase-sq.6](sase-sq.6.md) ✓ · ⧖ 2026-08-24
 - **Depends on:** [sase-sq.7](sase-sq.7.md) ✓ · ⧖ 2026-08-24
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-sq.8](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-sq.8.md) | [sase-sq.8](sase-sq.8.md) | 0 |

@@ -42,7 +42,9 @@ context_presentation: show a prominent created state and its reason, clarify ass
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1ap.3][1] | check full description and notes | 2 |
+| read-by | [agent:sase-1ap.4.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ap.3/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ap.4.land/README.md
 
 <!-- sase:referenced-by:end -->

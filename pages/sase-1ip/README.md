@@ -23,7 +23,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202610/auto_e1_autonomy_record.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+_Plus 6 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202610/auto_e1_autonomy_record.md
 
@@ -189,14 +189,18 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1ip.2][1] | epic scope decisions | 1 |
-| read-by | [agent:sase-1ip.3][2] | epic scope and decisions | 1 |
-| read-by | [agent:sase-1ip.4][3] | epic decisions and scope | 1 |
-| read-by | [agent:sase-1ip.land--3][4] | finish_auto_e1_landing closeout: confirm exit criteria and children before sase-core re-verify | 2 |
+| read-by | [agent:1l5][1] | Status of %auto improvement work for research report | 1 |
+| read-by | [agent:sase-1ip.2][2] | epic scope decisions | 1 |
+| read-by | [agent:sase-1ip.3][3] | epic scope and decisions | 1 |
+| read-by | [agent:sase-1ip.4][4] | epic decisions and scope | 1 |
+| read-by | [agent:sase-1ip.land--3][5] | finish_auto_e1_landing closeout: confirm exit criteria and children before sase-core re-verify | 2 |
+| read-by | [agent:sase-1ir.land][6] | Need causal scope before routing historical test fixture publication and launch evidence | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ip.2/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ip.3/README.md
-[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ip.4/README.md
-[4]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ip.land.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1l5/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ip.2/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ip.3/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ip.4/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ip.land.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ir.land/README.md
 
 <!-- sase:referenced-by:end -->

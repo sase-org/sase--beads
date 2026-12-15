@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-bb](README.md) / sase-bb.1
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-bb.1` · **Size:** medium
-**Created:** 2026-07-30 14:53:38 UTC · **Closed:** 2026-07-30 15:33:38 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-bb.1` · **Size:** medium
+**Created:** 2026-07-30 10:53:38 EDT · **Closed:** 2026-07-30 11:33:38 EDT
 **Plan:** [202607/spec\_artifact\_references.md](https://github.com/sase-org/sase--plans/blob/main/202607/spec_artifact_references.md)
 
 ## Description
@@ -17,7 +17,7 @@ core-refs: add the Rust parse/normalize/render/batch-resolve API for stored arti
 
 ## Dependencies
 
-- **Blocks:** [sase-bb.2](sase-bb.2.md) ✓
+- **Blocks:** [sase-bb.2](sase-bb.2.md) ✓ · ⧖ 2026-07-30
 
 ## Agents
 
@@ -27,7 +27,7 @@ core-refs: add the Rust parse/normalize/render/batch-resolve API for stored arti
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase-core | [`sase-core@a25d174`](https://github.com/sase-org/sase-core/commit/a25d174abcb17e181a4145f4c793a5968f126313) | feat!: add artifact reference list APIs | [sase-bb.1](sase-bb.1.md) | 2026-07-30 15:35:52 |
-| sase | [`2433d6b`](https://github.com/sase-org/sase/commit/2433d6bb83edfddbd0b2b3d2e1974906faea3560) | feat!: support ChangeSpec reference lists | [sase-bb.1](sase-bb.1.md) | 2026-07-30 15:37:50 |
+| sase-core | [`sase-core@a25d174`](https://github.com/sase-org/sase-core/commit/a25d174abcb17e181a4145f4c793a5968f126313) | feat!: add artifact reference list APIs | [sase-bb.1](sase-bb.1.md) | 2026-07-30 11:35:52 EDT |
+| sase | [`2433d6b`](https://github.com/sase-org/sase/commit/2433d6bb83edfddbd0b2b3d2e1974906faea3560) | feat!: support ChangeSpec reference lists | [sase-bb.1](sase-bb.1.md) | 2026-07-30 11:37:50 EDT |

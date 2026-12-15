@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202610/new_project_wizard_landing_repairs.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 5 automatic references — see [Referenced By](#referenced-by)._
+_Plus 6 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202610/new_project_wizard_landing_repairs.md
 
@@ -37,28 +37,24 @@ Prior landing triage stands: sase-1ke (notifications NoMatches, not caused here)
 
 sase bead epic-symbols sase-1jx.13 empty. just symvision clean in the child landing check. origin/master still c69c31236f. Linked plan 202610/new_project_wizard_landing_repairs.md marked done. No forced close. Remaining KNOWN/NEW check failures are pre-existing and already owned (sase-1k4, sase-1ic, sase-120, sase-1jm).
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1jx.13.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1jx.13.land.md) | [sase-1jx.13](sase-1jx.13.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1jx.13.1][1] | Need epic DECISIONS for phase work | 1 |
-| read-by | [agent:sase-1jx.13.2][2] | Need DECISIONS section of parent epic | 2 |
-| read-by | [agent:sase-1jx.13.3][3] | Need epic DECISIONS and parent scope | 1 |
-| read-by | [agent:sase-1jx.13.4][4] | Need the child epic decisions governing tui-entry-repairs | 1 |
-| read-by | [agent:sase-1jx.13.6.2][5] | Need inherited decisions for this repair phase | 1 |
+| read-by | [agent:0zw--code][1] | Assess whether the existing import-budget record owns this observed check failure | 1 |
+| read-by | [agent:sase-1jx.13.1][2] | Need epic DECISIONS for phase work | 1 |
+| read-by | [agent:sase-1jx.13.2][3] | Need DECISIONS section of parent epic | 2 |
+| read-by | [agent:sase-1jx.13.3][4] | Need epic DECISIONS and parent scope | 1 |
+| read-by | [agent:sase-1jx.13.4][5] | Need the child epic decisions governing tui-entry-repairs | 1 |
+| read-by | [agent:sase-1jx.13.6.2][6] | Need inherited decisions for this repair phase | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1jx.13.1/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1jx.13.2/README.md
-[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1jx.13.3/README.md
-[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1jx.13.4/README.md
-[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1jx.13.6.2/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0zw.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1jx.13.1/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1jx.13.2/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1jx.13.3/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1jx.13.4/README.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1jx.13.6.2/README.md
 
 <!-- sase:referenced-by:end -->

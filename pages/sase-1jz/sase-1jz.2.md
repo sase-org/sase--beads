@@ -36,3 +36,17 @@ clock-seams: make the FINAL and epic-follow fixture epochs zone-explicit, route 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`40dd537`](https://github.com/sase-org/sase/commit/40dd5371b9538c23302e99af20affe477b60a4af) | fix(pager): pin visual clocks and hide chrome rule with the time band | [sase-1jz.2](sase-1jz.2.md) | 2026-10-11 16:10:43 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:103][1] | Determine v0.18.0 release blockers for PyPI release research | 1 |
+| read-by | [agent:sase-1jz.2--2][2] | Need phase notes, PROPOSED FOLLOW-UP, and scope before diagnosing visual drift | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.103/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1jz.2.md
+
+<!-- sase:referenced-by:end -->

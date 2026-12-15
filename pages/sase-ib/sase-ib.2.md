@@ -25,7 +25,7 @@ idle: replace the 20ms-granularity CPU-idle heuristic behind every `pilot.pause(
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-ib.2](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-ib.2.md) | [sase-ib.2](sase-ib.2.md) | 1 |
+| [bbugyi200.athena.sase-ib.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-ib.2.md) | [sase-ib.2](sase-ib.2.md) | 1 |
 
 ## Commits
 

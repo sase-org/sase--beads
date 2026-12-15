@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202610/fork_wait_session_turn_target.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202610/fork_wait_session_turn_target.md
 
@@ -135,10 +135,12 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1q4.2][1] | Need parent epic DECISIONS and remaining phases | 2 |
-| read-by | [agent:toobig-8x.agent_loader_artifacts.0][2] | Need to assess whether wait target completion failures belong to this active epic | 1 |
+| read-by | [agent:research.5l.grk][1] | Need prior publication-materialization beads and the failing agent beads to diagnose current agent_publication drain errors | 1 |
+| read-by | [agent:sase-1q4.2][2] | Need parent epic DECISIONS and remaining phases | 2 |
+| read-by | [agent:toobig-8x.agent_loader_artifacts.0][3] | Need to assess whether wait target completion failures belong to this active epic | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1q4.2/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.toobig-8x.agent_loader_artifacts.0/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.5l.grk/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1q4.2/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.toobig-8x.agent_loader_artifacts.0/README.md
 
 <!-- sase:referenced-by:end -->

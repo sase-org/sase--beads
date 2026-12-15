@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-at](README.md) / sase-at.2
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-at.2` · **Size:** medium
-**Created:** 2026-07-29 14:55:07 UTC · **Closed:** 2026-07-29 15:51:24 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-at.2` · **Size:** medium
+**Created:** 2026-07-29 10:55:07 EDT · **Closed:** 2026-07-29 11:51:24 EDT
 **Plan:** [202607/notification\_release\_report.md](https://github.com/sase-org/sase--plans/blob/main/202607/notification_release_report.md)
 
 ## Description
@@ -13,8 +13,8 @@ ui: render the loaded report in the notification modal's right pane with a prove
 
 ## Dependencies
 
-- **Depends on:** [sase-at.1](sase-at.1.md) ✓
-- **Blocks:** [sase-at.4](sase-at.4.md) ✓
+- **Depends on:** [sase-at.1](sase-at.1.md) ✓ · ⧖ 2026-07-29
+- **Blocks:** [sase-at.4](sase-at.4.md) ✓ · ⧖ 2026-07-29
 
 ## Agents
 
@@ -24,6 +24,6 @@ ui: render the loaded report in the notification modal's right pane with a prove
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`1a4ad18`](https://github.com/sase-org/sase/commit/1a4ad1828148b7ae17fd9eaca457c82793224246) | feat(tui): add notification report viewer | [sase-at.2](sase-at.2.md) | 2026-07-29 15:42:29 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`1a4ad18`](https://github.com/sase-org/sase/commit/1a4ad1828148b7ae17fd9eaca457c82793224246) | feat(tui): add notification report viewer | [sase-at.2](sase-at.2.md) | 2026-07-29 11:42:29 EDT |

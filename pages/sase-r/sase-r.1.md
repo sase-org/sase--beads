@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-r](README.md) / sase-r.1
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `bryanbugyi34@gmail.com`
-**Created:** 2026-04-25 21:20:52 UTC · **Closed:** 2026-04-25 21:39:07 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `bryanbugyi34@gmail.com`
+**Created:** 2026-04-25 17:20:52 EDT · **Closed:** 2026-04-25 17:39:07 EDT
 **Plan:** [202604/epic\_work\_automation.md](https://github.com/sase-org/sase--plans/blob/main/202604/epic_work_automation.md)
 
 ## Description
@@ -13,14 +13,14 @@ Schema migration adding is_ready_to_work column (Issue dataclass, db.py, jsonl.p
 
 ## Notes
 
-COMMIT: c50f15db
+[2026-04-25T21:20:52Z · bryanbugyi34@gmail.com] COMMIT: c50f15db
 
 ## Dependencies
 
-- **Blocks:** [sase-r.4](sase-r.4.md) ✓
+- **Blocks:** [sase-r.4](sase-r.4.md) ✓ · ⧖ 2026-04-25
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`bb7ae76`](https://github.com/sase-org/sase/commit/bb7ae76706fe798f96f2b4b0cf3a7df362c5a9cd) | feat: \`is\_ready\_to\_work\` field + \`sase bead work\` CLI flag-flip (sase-r.1) | [sase-r.1](sase-r.1.md) | 2026-04-25 21:39:11 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`bb7ae76`](https://github.com/sase-org/sase/commit/bb7ae76706fe798f96f2b4b0cf3a7df362c5a9cd) | feat: \`is\_ready\_to\_work\` field + \`sase bead work\` CLI flag-flip (sase-r.1) | [sase-r.1](sase-r.1.md) | 2026-04-25 17:39:11 EDT |

@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202611/actionable_run_prune_notifications.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202611/actionable_run_prune_notifications.md
 
@@ -97,11 +97,13 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1qz.6.1.4.1.3][1] | Confirm the unrelated symvision symbol bead status for clean-base comparison | 2 |
-| read-by | [agent:sase-1rd.1][2] | Need the epic plan and phase history before implementing core quarantine | 1 |
-| read-by | [agent:sase-1rd.land][3] | Need the epic scope, children, and linked plan file | 2 |
+| read-by | [agent:sase-1qz.land][2] | Check whether the run-prune epic is still open for integrating hijack protections | 1 |
+| read-by | [agent:sase-1rd.1][3] | Need the epic plan and phase history before implementing core quarantine | 1 |
+| read-by | [agent:sase-1rd.land][4] | Need the epic scope, children, and linked plan file | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1qz.6.1.4.1.3/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rd.1/README.md
-[3]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1rd.land.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1qz.land/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rd.1/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1rd.land.md
 
 <!-- sase:referenced-by:end -->

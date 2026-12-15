@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-rm](README.md) / sase-rm.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.08u](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.08u.md) · **Assignee:** `sase-rm.3` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.08u](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.08u.md) · **Assignee:** `sase-rm.3` · **Size:** large
 **Created:** 2026-08-20 14:47:51 EDT · **Closed:** 2026-08-20 15:51:34 EDT
 **Plan:** [202608/task\_backlog\_closeout.md](https://github.com/sase-org/sase--plans/blob/main/202608/task_backlog_closeout.md)
 
@@ -53,7 +53,7 @@ PROPOSED FOLLOW-UP: just check is blocked at lint (symvision) by Justfile `--epi
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-rm.3](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-rm.3.md) | [sase-rm.3](sase-rm.3.md) | 2 |
+| [bbugyi200.athena.sase-rm.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-rm.3.md) | [sase-rm.3](sase-rm.3.md) | 2 |
 
 ## Commits
 

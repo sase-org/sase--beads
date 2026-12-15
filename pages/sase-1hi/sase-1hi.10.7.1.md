@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1hi.10.7](sase-1hi.10.7.md) / sase-1hi.10.7.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.sase-1hi.10.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1hi.10.land.md) · **Assignee:** `sase-1hi.10.7.1` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.sase-1hi.10.land` · **Assignee:** `sase-1hi.10.7.1` · **Size:** large
 **Created:** 2026-10-08 13:17:03 EDT · **Closed:** 2026-10-08 14:58:44 EDT
 **Plan:** [202610/plan\_decisions\_landing\_finish.md](https://github.com/sase-org/sase--plans/blob/main/202610/plan_decisions_landing_finish.md)
 
@@ -43,6 +43,6 @@ gate: stop sase bead work from re-resolving accepted plans, record stale_review 
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1hi.10.7.1--5][1] | inspect gate-finish check failure to repair verification | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1hi.10.7.1.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1hi.10.7.1.md
 
 <!-- sase:referenced-by:end -->

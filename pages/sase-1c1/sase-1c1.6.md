@@ -25,8 +25,8 @@ Verified: all 6 mapped tests green (88 passed under tests/ace/tui/test_admin_cen
 
 ## Dependencies
 
-- **Blocks:** [sase-1c1.12](sase-1c1.12.md) ◐ · ⧖ 2026-09-28
-- **Blocks:** [sase-1c1.13](sase-1c1.13.md) ◐ · ⧖ 2026-09-28
+- **Blocks:** [sase-1c1.12](sase-1c1.12.md) ✓ · ⧖ 2026-09-28
+- **Blocks:** [sase-1c1.13](sase-1c1.13.md) ✓ · ⧖ 2026-09-28
 
 ## Agents
 

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-16n](README.md) / sase-16n.8
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0pl](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0pl.md) · **Assignee:** `sase-16n.8` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0pl](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0pl.md) · **Assignee:** `sase-16n.8` · **Size:** small
 **Created:** 2026-09-22 18:48:53 EDT · **Closed:** 2026-09-22 21:27:42 EDT
 **Plan:** [202609/project\_tags.md](https://github.com/sase-org/sase--plans/blob/main/202609/project_tags.md)
 
@@ -20,18 +20,6 @@ nvim: accent highlight groups built from the server palette, a semantic-token ha
 - **Blocks:** [sase-16n.10](sase-16n.10.md) ✓ · ⧖ 2026-09-22
 - **Depends on:** [sase-16n.3](sase-16n.3.md) ✓ · ⧖ 2026-09-22
 - **Depends on:** [sase-16n.4](sase-16n.4.md) ✓ · ⧖ 2026-09-22
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-16n.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-16n.8/README.md) | [sase-16n.8](sase-16n.8.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| sase-nvim | [`sase-nvim@2e6f1ac`](https://github.com/sase-org/sase-nvim/commit/2e6f1acf6c47e72d58e94953b9c602f2175ab261) | feat(nvim): project tag highlight, plus-tag completion and LSP wiring | [sase-16n.8](sase-16n.8.md) | 2026-09-22 21:29:40 EDT |
 
 <!-- sase:referenced-by:start -->
 

@@ -2,9 +2,25 @@
 
 [Bead Pages](../README.md) / sase-ly
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** · untyped
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.0i.final](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.0i.final/README.md) · **Assignee:** `sase-ly` · **Size:** large
 **Created:** 2026-08-14 09:14:25 EDT · **Closed:** 2026-08-14 11:16:40 EDT
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:sase-lb][1] | 'Workspace allocator hands a sase_<N> clone to a second agent while another agent is still RUNNING in it'. Same family of concurrent-agent workspace-safety defects; a fix that makes repo open non-destructive should be checked against the... |
+| related | [bead:sase-ln][2] | 'sase stitch create's _stage_all_except swept a concurrent agent's uncommitted work into an unrelated commit'. The mirror-image defect on the commit side (one agent's uncommitted work absorbed rather than destroyed); both stem from share... |
+| related | [bead:sase-m0][3] | same research.0i incident exposed this independent output-path race; repo-open cleanup destroyed one file, but even after non-destructive opens the shared research month directory still allows parallel agents to choose the same report fi... |
+
+[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-lb/README.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-ln/README.md
+[3]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-m0/README.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -66,6 +82,10 @@ because only one of the two expected reports existed.
 
 [2026-08-14T15:17:52Z · sase-ly] Implemented repo open safety and commit finalizer lost-work detection; verified with just install, focused pytest set (55 passed), just _lint-symvision, and just check.
 
+[2026-08-25T22:00:25Z · bryanbugyi34@gmail.com] MIGRATED: linked as related/sase-lb
+
+[2026-08-25T22:00:26Z · bryanbugyi34@gmail.com] MIGRATED: linked as related/sase-ln
+
 ## References
 
 - file:explicit:b2230a5f3dd3fdc68b2d523d
@@ -81,7 +101,7 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-ly](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-ly.md) | [sase-ly](README.md) | 1 |
+| [bbugyi200.athena.sase-ly](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-ly.md) | [sase-ly](README.md) | 1 |
 
 ## Commits
 

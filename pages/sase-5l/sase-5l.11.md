@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-5l](README.md) / sase-5l.11
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-5l.11`
-**Created:** 2026-07-08 05:14:22 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-5l.11`
+**Created:** 2026-07-08 01:14:22 EDT
 **Plan:** [sdd/plans/202607/sase\_doctor\_diagnostics.md](https://github.com/sase-org/sase--plans/blob/main/sdd/plans/202607/sase_doctor_diagnostics.md)
 
 ## Description
@@ -13,12 +13,12 @@ Add deep checks. tools.xprompt_lsp: mirror the sase lsp resolver read-only (SASE
 
 ## Notes
 
-COMMIT: 7fbfc5620
+[2026-07-08T20:56:15Z · bryanbugyi34@gmail.com] COMMIT: 7fbfc5620
 
 ## Dependencies
 
-- **Depends on:** [sase-5l.10](sase-5l.10.md) ✓
-- **Blocks:** [sase-5l.12](sase-5l.12.md) ✓
+- **Depends on:** [sase-5l.10](sase-5l.10.md) ✓ · ⧖ 2026-07-08
+- **Blocks:** [sase-5l.12](sase-5l.12.md) ✓ · ⧖ 2026-07-08
 
 ## Agents
 
@@ -28,6 +28,6 @@ COMMIT: 7fbfc5620
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`7fbfc56`](https://github.com/sase-org/sase/commit/7fbfc5620664696b155e90ae80f32fa4d51465db) | feat(doctor): add xprompt and terminal deep checks (sase-5l.11) | [sase-5l.11](sase-5l.11.md) | 2026-07-08 20:56:15 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`7fbfc56`](https://github.com/sase-org/sase/commit/7fbfc5620664696b155e90ae80f32fa4d51465db) | feat(doctor): add xprompt and terminal deep checks (sase-5l.11) | [sase-5l.11](sase-5l.11.md) | 2026-07-08 16:56:15 EDT |

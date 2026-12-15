@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-bg](README.md) / sase-bg.9
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-bg.9` · **Size:** medium
-**Created:** 2026-07-30 22:55:55 UTC · **Closed:** 2026-07-31 02:29:46 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-bg.9` · **Size:** medium
+**Created:** 2026-07-30 18:55:55 EDT · **Closed:** 2026-07-30 22:29:46 EDT
 **Plan:** [202607/task\_beads.md](https://github.com/sase-org/sase--plans/blob/main/202607/task_beads.md)
 
 ## Description
@@ -19,8 +19,8 @@ triage-chop: add the bead_task_triage chop to the checks lumberjack lane with pe
 
 ## Dependencies
 
-- **Blocks:** [sase-bg.10](sase-bg.10.md) ✓
-- **Depends on:** [sase-bg.8](sase-bg.8.md) ✓
+- **Blocks:** [sase-bg.10](sase-bg.10.md) ✓ · ⧖ 2026-07-30
+- **Depends on:** [sase-bg.8](sase-bg.8.md) ✓ · ⧖ 2026-07-30
 
 ## Agents
 
@@ -30,6 +30,6 @@ triage-chop: add the bead_task_triage chop to the checks lumberjack lane with pe
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`d8028ee`](https://github.com/sase-org/sase/commit/d8028eeebf7f240c76a5f0cd034f0629b066d5c0) | feat(axe): triage ready task beads | [sase-bg.9](sase-bg.9.md) | 2026-07-31 02:31:17 |
+| sase | [`d8028ee`](https://github.com/sase-org/sase/commit/d8028eeebf7f240c76a5f0cd034f0629b066d5c0) | feat(axe): triage ready task beads | [sase-bg.9](sase-bg.9.md) | 2026-07-30 22:31:17 EDT |

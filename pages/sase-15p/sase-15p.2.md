@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-15p](README.md) / sase-15p.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0os](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0os.md) · **Assignee:** `sase-15p.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0os](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0os.md) · **Assignee:** `sase-15p.2` · **Size:** medium
 **Created:** 2026-09-21 15:31:53 EDT · **Closed:** 2026-09-21 16:28:06 EDT
 **Plan:** [202609/agy\_usage\_windows.md](https://github.com/sase-org/sase--plans/blob/main/202609/agy_usage_windows.md)
 
@@ -35,9 +35,11 @@ agy-collector: add collect_agy_usage (version floor, own process group, stderr a
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:research.24.cld][1] | research sase-core agent maintainability (non-split sase-core feature run evidence) | 1 |
-| read-by | [agent:sase-15p.2][2] | Need the phase scope and design file | 1 |
+| read-by | [agent:research.29.cld][2] | Audit whether beads whose agents were killed mid-wait were left open (headless early-exit research) | 2 |
+| read-by | [agent:sase-15p.2][3] | Need the phase scope and design file | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.24.cld/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-15p.2/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.29.cld/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-15p.2/README.md
 
 <!-- sase:referenced-by:end -->

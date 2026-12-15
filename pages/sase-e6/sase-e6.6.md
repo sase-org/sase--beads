@@ -3,8 +3,8 @@
 [Bead Pages](../README.md) / [sase-e6](README.md) / sase-e6.6
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.athena.rs` · **Assignee:** `sase-e6.6` · **Size:** small
-**Created:** 2026-08-02 13:22:59 UTC · **Closed:** 2026-08-02 18:41:17 UTC
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.rs](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.rs/README.md) · **Assignee:** `sase-e6.6` · **Size:** small
+**Created:** 2026-08-02 09:22:59 EDT · **Closed:** 2026-08-02 14:41:17 EDT
 **Plan:** [202608/stored\_prompt\_duality.md](https://github.com/sase-org/sase--plans/blob/main/202608/stored_prompt_duality.md)
 
 ## Description
@@ -21,17 +21,17 @@ surfaces: teach the ACE chat detail view and the `sase agent prompts show` / `sa
 
 ## Dependencies
 
-- **Depends on:** [sase-e6.4](sase-e6.4.md) ✓
-- **Depends on:** [sase-e6.5](sase-e6.5.md) ✓
+- **Depends on:** [sase-e6.4](sase-e6.4.md) ✓ · ⧖ 2026-08-02
+- **Depends on:** [sase-e6.5](sase-e6.5.md) ✓ · ⧖ 2026-08-02
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| bbugyi200.athena.sase-e6.6 | [sase-e6.6](sase-e6.6.md) | 1 |
+| [bbugyi200.athena.sase-e6.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-e6.6/README.md) | [sase-e6.6](sase-e6.6.md) | 1 |
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| gh\_sase-org\_\_sase | [`e3ca2c1`](https://github.com/sase-org/sase/commit/e3ca2c11c53040a67e50010e683f270efc1c624a) | feat: expose stored prompt renderings | [sase-e6.6](sase-e6.6.md) | 2026-08-02 18:43:36 |
+| sase | [`e3ca2c1`](https://github.com/sase-org/sase/commit/e3ca2c11c53040a67e50010e683f270efc1c624a) | feat: expose stored prompt renderings | [sase-e6.6](sase-e6.6.md) | 2026-08-02 14:43:36 EDT |

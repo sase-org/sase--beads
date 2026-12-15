@@ -38,7 +38,9 @@ staged-join: stop the end-of-turn cleanup and starter watchdog from stopping too
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1rg.6][1] | Verify the phase close after successful implementation | 2 |
+| read-by | [agent:sase-1rg.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rg.6/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rg.land/README.md
 
 <!-- sase:referenced-by:end -->

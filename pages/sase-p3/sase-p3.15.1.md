@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-p3.15](sase-p3.15.md) / sase-p3.15.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-p3.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-p3.land.md) · **Assignee:** `sase-p3.15.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-p3.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-p3.land.md) · **Assignee:** `sase-p3.15.1` · **Size:** medium
 **Created:** 2026-08-18 04:37:37 EDT · **Closed:** 2026-08-18 05:42:35 EDT
 **Plan:** [202608/required\_plugin\_install\_repair.md](https://github.com/sase-org/sase--plans/blob/main/202608/required_plugin_install_repair.md)
 

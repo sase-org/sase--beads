@@ -3,9 +3,23 @@
 [Bead Pages](../README.md) / [sase-1kh](README.md) / sase-1kh.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.7c.f0](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.7c.f0.md) · **Assignee:** `sase-1kh.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.7c.f0` · **Assignee:** `sase-1kh.1` · **Size:** medium
 **Created:** 2026-10-13 08:22:36 EDT · **Closed:** 2026-10-13 10:50:03 EDT
 **Plan:** [202610/protect\_linked\_repo\_work.md](https://github.com/sase-org/sase--plans/blob/main/202610/protect_linked_repo_work.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:sase-1km][1] | Phase that added rescue_repo_clones_before_eviction, which surfaced this false positive |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1km/README.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -37,6 +51,6 @@ linked-rescue: rescue_git_repo every sase/repos/linked and external clone before
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1kh.1][1] | Need the phase scope and design file | 2 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1kh.1/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1kh.1/README.md
 
 <!-- sase:referenced-by:end -->

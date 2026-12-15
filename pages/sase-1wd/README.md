@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/capacity_row_models.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/capacity_row_models.md
 
@@ -93,6 +93,7 @@ flowchart TD
 | read-by | [agent:sase-1wd.2][2] | need epic decisions and context | 2 |
 | read-by | [agent:sase-1wd.4][3] | Need epic DECISIONS that bind this phase | 1 |
 | read-by | [agent:sase-1wd.land--1][4] | Re-read the landing epic, descendants, evidence notes, and linked plan before closing it | 1 |
+| read-by | [agent:sase-1wd.land--2][4] | Confirm the epic and its descendants are eligible for verified closeout after the passing full gate | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1wd.1/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1wd.2/README.md

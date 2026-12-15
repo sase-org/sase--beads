@@ -19,9 +19,3 @@ core-release: land the release-plz version bump for sase-core, record the publis
 
 - **Depends on:** [sase-ik.1](sase-ik.1.md) ✓ · ⧖ 2026-08-09
 - **Blocks:** [sase-ik.3](sase-ik.3.md) ✓ · ⧖ 2026-08-09
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-ik.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-ik.2/README.md) | [sase-ik.2](sase-ik.2.md) | 0 |

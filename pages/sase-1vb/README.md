@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202611/green_github_actions.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202611/green_github_actions.md
 
@@ -61,7 +61,7 @@ Follow-ups:
 | [sase-1vb.3](sase-1vb.3.md) | Clear the four globals that fail the test-cost leak gate | ✓ closed | medium | 2026-11-26 | 1 | 1 |
 | [sase-1vb.4](sase-1vb.4.md) | Root-cause the flakes that turned recent master SHAs red | ✓ closed | medium | 2026-11-26 | 1 | 1 |
 | [sase-1vb.5](sase-1vb.5.md) | Rebaseline the November golden drift after proving each change is intended | ✓ closed | medium | 2026-11-26 | 1 | 1 |
-| [sase-1vb.6](sase-1vb.6.md) | Prove the workflows green on the landed tip | ✓ closed | small | 2026-11-26 | 1 | 0 |
+| [sase-1vb.6](sase-1vb.6.md) | Prove the workflows green on the landed tip | ✓ closed | small | 2026-11-26 | 0 | 0 |
 
 ## Lineage
 
@@ -97,7 +97,6 @@ flowchart TD
 | [bbugyi200.athena.sase-1vb.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1vb.3/README.md) | [sase-1vb.3](sase-1vb.3.md) | 1 |
 | [bbugyi200.athena.sase-1vb.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1vb.4/README.md) | [sase-1vb.4](sase-1vb.4.md) | 1 |
 | [bbugyi200.athena.sase-1vb.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1vb.5.md) | [sase-1vb.5](sase-1vb.5.md) | 1 |
-| [bbugyi200.athena.sase-1vb.6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1vb.6.md) | [sase-1vb.6](sase-1vb.6.md) | 0 |
 | [bbugyi200.athena.sase-1vb.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1vb.land/README.md) | [sase-1vb](README.md) | 1 |
 
 ## Commits
@@ -118,7 +117,9 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1vb.4][1] | epic context | 1 |
+| read-by | [agent:sase-1vb.land][2] | Need the epic scope, children, and linked plan file | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1vb.4/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1vb.land/README.md
 
 <!-- sase:referenced-by:end -->

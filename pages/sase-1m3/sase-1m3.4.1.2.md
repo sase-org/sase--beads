@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1m3.4.1](sase-1m3.4.1.md) / sase-1m3.4.1.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.sase-1m3.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1m3.4.md) · **Assignee:** `sase-1m3.4.1.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.sase-1m3.4` · **Assignee:** `sase-1m3.4.1.2` · **Size:** medium
 **Created:** 2026-10-16 22:16:01 EDT · **Closed:** 2026-10-16 23:01:57 EDT
 **Plan:** [202610/project\_stats\_core\_engine.md](https://github.com/sase-org/sase--plans/blob/main/202610/project_stats_core_engine.md)
 
@@ -57,6 +57,6 @@ git-runner: scrub repository-routing environment variables in file_history::runn
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1m3.4.1.2][1] | Need the phase scope and design file | 3 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1m3.4.1.2/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1m3.4.1.2/README.md
 
 <!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-17z](README.md) / sase-17z.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0qx](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0qx.md) · **Assignee:** `sase-17z.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0qx](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0qx.md) · **Assignee:** `sase-17z.2` · **Size:** medium
 **Created:** 2026-09-24 12:07:28 EDT · **Closed:** 2026-09-24 13:57:00 EDT
 **Plan:** [202609/plan\_approve\_names.md](https://github.com/sase-org/sase--plans/blob/main/202609/plan_approve_names.md)
 
@@ -42,7 +42,9 @@ completion: add the `pending_plan` value kind with a fast-path provider that mir
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-17z.2][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-17z.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-17z.2/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-17z.land/README.md
 
 <!-- sase:referenced-by:end -->

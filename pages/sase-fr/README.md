@@ -2,10 +2,22 @@
 
 [Bead Pages](../README.md) / sase-fr
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.tr](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.tr/README.md) · **Assignee:** `sase-fr.land`
-**Created:** 2026-08-05 21:17:46 EDT
+**Created:** 2026-08-05 21:17:46 EDT · **Closed:** 2026-08-06 12:49:25 EDT
 **Plan:** [202608/bead\_close\_history.md](https://github.com/sase-org/sase--plans/blob/main/202608/bead_close_history.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/bead_close_history.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/bead_close_history.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -27,6 +39,16 @@ FOLLOW-UP TRIAGE: sase-fr.1's second proposal (sase bead history not surfacing c
 
 Remaining work is epic work, so this bead stays open. Proposing an epic plan (core-search / adopt / land) whose final phase closes sase-fr, runs symvision, and marks 202608/bead_close_history.md done.
 
+[2026-08-06T16:49:25Z · u7] LAND VERIFICATION (u7, 2026-08-06): epic complete and live. All eight original phases were verified against the source and the epic's seven commits (1da5a3e27, 9d0422fda, d0e59dfdd, 413072167, 81d6191e3, bf448ef99, d7ac0dab5), and the two gaps that blocked landing were closed by child epic sase-fr.9 (core-search / adopt / land, plans:202608/close_history_landing.md).
+
+WHAT MADE IT LIVE: sase-core PR #86 merged as 60f96d1 and released as v0.18.3, so the reducer archives close metadata instead of calling clear_close_metadata; search.rs gained close_history in BEAD_SEARCH_FIELD_NAMES and searchable_fields so the Rust matcher agrees with the Python snippet map; and 6b0976bcb adopted the release in this repo (pin now sase-core-rs>=0.18.4,<0.19.0), dropped the end-to-end test's pytest.skip guard, and added tests/test_bead/test_close_history_cli_integration.py.
+
+VERIFIED HERE: 1487 tests pass across tests/test_bead/, the ACE beads-pane suites, and the chop task-triage suite; the reopened-detail PNG snapshot passes under just test-visual; just symvision is clean (no epic-symbol whitelist entries remain in the Justfile). Live probe on a scratch store against sase-core-rs 0.18.4 confirms the whole user-visible promise: sase bead show renders [+1] [↺1] and a PREVIOUSLY CLOSED section with the archived reason, resolution, and 'Reopened ... by a +1 from @claude.probe'; the reopening +1 is marked '↺ reopened this task'; sase bead list carries the badges; --format json carries issue.close_history and plus_one_evidence[].reopened_bead; and sase bead search finds a close reason recorded before the reopen.
+
+FOLLOW-UP OUTCOMES: (a) Rust search index missing close_history (proposed by sase-fr.1 and sase-fr.4) — RESOLVED by sase-fr.9.1. (b) sase-core-rs floor bump blocked on an unreleased reducer (proposed by sase-fr.2) — RESOLVED by sase-fr.9.2. (c) sase bead history not surfacing close_history (proposed by sase-fr.1) — DECLINED as a false alarm: history.rs::issue_fields serializes the whole IssueWire, so the field is tracked for free, and sase-fr.9.2 added a test pinning it. (d) Contended-host test flakes (proposed by sase-fr.3 through sase-fr.8) — corroborated on existing umbrella beads rather than filed as new tasks: +1 on sase-e2 (bead-mutation lock node), +1 on sase-ct (three ACE TUI nodes), and a DISCOVERED ISSUE note on in-progress epic sase-fp for test_contract_set_serial_runtime_stays_within_budget; all three confirmed present on those beads.
+
+Plan plans:202608/bead_close_history.md set to status: done. Closed by the project owner's direction: sase-fr.9.3 recorded that the descendant-close guard blocked this close while sase-fr.9 was open, and no land agent remained running to do it.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -44,7 +66,7 @@ Remaining work is epic work, so this bead stays open. Proposing an epic plan (co
 
 ```mermaid
 flowchart TD
-    n0["sase-fr: Preserve close provenance when a +1 reopens a bead [in_progress]"]
+    n0["sase-fr: Preserve close provenance when a +1 reopens a bead [closed]"]
     n1["sase-fr.1: Durable close history in the bead event reducer [closed]"]
     n2["sase-fr.2: Adopt the release and carry close history through Python storage [closed]"]
     n3["sase-fr.3: Shared reopen presentation vocabulary [closed]"]
@@ -53,7 +75,7 @@ flowchart TD
     n6["sase-fr.6: ACE beads pane close history [closed]"]
     n7["sase-fr.7: Generated bead pages close history [closed]"]
     n8["sase-fr.8: Document close history and reopen provenance [closed]"]
-    n9["sase-fr.9: Ship the close-history reducer so bead reopen provenance actually works [in_progress]"]
+    n9["sase-fr.9: Ship the close-history reducer so bead reopen provenance actually works [closed]"]
     n10["sase-fr.9.1: Make archived close reasons searchable and release the reducer [closed]"]
     n11["sase-fr.9.2: Adopt the release and prove close history end to end [closed]"]
     n12["sase-fr.9.3: Close epic sase-fr and retire its plan [closed]"]
@@ -94,10 +116,9 @@ flowchart TD
 | [bbugyi200.athena.sase-fr.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-fr.6/README.md) | [sase-fr.6](sase-fr.6.md) | 1 |
 | [bbugyi200.athena.sase-fr.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-fr.7/README.md) | [sase-fr.7](sase-fr.7.md) | 1 |
 | [bbugyi200.athena.sase-fr.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-fr.8/README.md) | [sase-fr.8](sase-fr.8.md) | 1 |
-| [bbugyi200.athena.sase-fr.9.1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-fr.9.1.md) | [sase-fr.9.1](sase-fr.9.1.md) | 1 |
-| [bbugyi200.athena.sase-fr.9.2](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-fr.9.2.md) | [sase-fr.9.2](sase-fr.9.2.md) | 0 |
+| [bbugyi200.athena.sase-fr.9.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-fr.9.1.md) | [sase-fr.9.1](sase-fr.9.1.md) | 1 |
+| [bbugyi200.athena.sase-fr.9.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-fr.9.2.md) | [sase-fr.9.2](sase-fr.9.2.md) | 0 |
 | [bbugyi200.athena.sase-fr.9.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-fr.9.3/README.md) | [sase-fr.9.3](sase-fr.9.3.md) | 1 |
-| [bbugyi200.athena.sase-fr.9.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-fr.9.land/README.md) | [sase-fr.9](sase-fr.9.md) | 0 |
 
 ## Commits
 

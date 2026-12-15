@@ -34,3 +34,19 @@ token_fifo: give WorkerTokenLease waiters cross-process FIFO arrival tickets wit
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`0c67730`](https://github.com/sase-org/sase/commit/0c677302d95d9f1eb45c51b4697c2e978ac25393) | feat(tests): add fair FIFO worker-token leases | [sase-1ra.4](sase-1ra.4.md) | 2026-11-04 19:46:04 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.4a.cdx][1] | Verify existing repair ownership and closed prerequisites before recommending further task work | 1 |
+| read-by | [agent:research.4a.grk][2] | Need live next-ten/release epic scopes and whether prior picks are already owned | 1 |
+| read-by | [agent:sase-1ra.4--1][3] | Need current phase notes and final status before closing | 3 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.4a.cdx/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.4a.grk/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ra.4.md
+
+<!-- sase:referenced-by:end -->

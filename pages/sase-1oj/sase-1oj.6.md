@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1oj](README.md) / sase-1oj.6
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.ae](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.ae.md) · **Assignee:** `sase-1oj.6` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.ae` · **Assignee:** `sase-1oj.6` · **Size:** small
 **Created:** 2026-10-26 16:07:29 EDT · **Closed:** 2026-10-27 12:52:21 EDT
 **Plan:** [202610/athena\_disk\_write\_diet.md](https://github.com/sase-org/sase--plans/blob/main/202610/athena_disk_write_diet.md)
 
@@ -18,7 +18,7 @@
 | related | file:explicit:b06d16eb7cd09c143f556ce0 | attached via sase artifact create --bead |
 | related | file:explicit:b6d0a76cc01204986040cafe | attached via sase artifact create --bead |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 <!-- sase:links:end -->
 
@@ -46,12 +46,6 @@ verify-athena: once the host runs the landed code (propose the reinstall through
 - **Depends on:** [sase-1oj.4](sase-1oj.4.md) ✓ · ⧖ 2026-10-26
 - **Depends on:** [sase-1oj.5](sase-1oj.5.md) ✓ · ⧖ 2026-10-26
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.sase-1oj.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1oj.6/README.md) | [sase-1oj.6](sase-1oj.6.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -59,7 +53,9 @@ verify-athena: once the host runs the landed code (propose the reinstall through
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:ak--3][1] | Corroborate pre-existing ACE failures and inspect assigned unstick bead | 1 |
+| read-by | [agent:sase-1oj.land][2] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.ak.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.ak.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1oj.land/README.md
 
 <!-- sase:referenced-by:end -->

@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-76](README.md) / sase-76.2
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-76.2`
-**Created:** 2026-07-19 13:04:41 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-76.2`
+**Created:** 2026-07-19 09:04:41 EDT
 **Plan:** [202607/agent\_metadata\_vim\_search.md](https://github.com/sase-org/sase--plans/blob/main/202607/agent_metadata_vim_search.md)
 
 ## Description
@@ -13,11 +13,13 @@
 
 ## Notes
 
-COMMIT: b44d95d39
+[2026-07-19T13:54:32Z · bryanbugyi34@gmail.com] COMMIT: b44d95d39
+
+[2026-07-30T22:07:18Z · bryanbugyi34@gmail.com] [2026-07-19T13:52:33Z · bryanbugyi34@gmail.com] (restored 2026-07-30) Implemented the remap of edit-query/help from app-level / and ? to leader chords ,/ and ,? across all top-level tabs. Added reserved metadata search bindings with no-op-safe gating, stale override compatibility, command palette/availability updates, shared leader chord formatting, and refreshed all help/footer/onboarding/quickstart/artifact hint surfaces plus PNG goldens. Verification: SASE_PYTEST_WORKERS=8 just check passed (19,040 tests); dedicated visual suite passed (270 passed, 1 skipped).
 
 ## Dependencies
 
-- **Blocks:** [sase-76.3](sase-76.3.md) ✓
+- **Blocks:** [sase-76.3](sase-76.3.md) ✓ · ⧖ 2026-07-19
 
 ## Agents
 
@@ -27,6 +29,6 @@ COMMIT: b44d95d39
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`286b992`](https://github.com/sase-org/sase/commit/286b992e4289edf2ca1f1ced20d37d6833b80e30) | feat(ace)!: move query and help to leader chords (sase-76.2) | [sase-76.2](sase-76.2.md) | 2026-07-19 13:54:43 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`286b992`](https://github.com/sase-org/sase/commit/286b992e4289edf2ca1f1ced20d37d6833b80e30) | feat(ace)!: move query and help to leader chords (sase-76.2) | [sase-76.2](sase-76.2.md) | 2026-07-19 09:54:43 EDT |

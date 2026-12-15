@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-ay](README.md) / sase-ay.1
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ay.1` · **Size:** medium
-**Created:** 2026-07-29 22:23:36 UTC · **Closed:** 2026-07-29 22:43:39 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ay.1` · **Size:** medium
+**Created:** 2026-07-29 18:23:36 EDT · **Closed:** 2026-07-29 18:43:39 EDT
 **Plan:** [202607/at\_reference\_completion\_menu.md](https://github.com/sase-org/sase--plans/blob/main/202607/at_reference_completion_menu.md)
 
 ## Description
@@ -19,8 +19,8 @@ core: add the `sase_core::editor::at_reference` module — cursor context detect
 
 ## Dependencies
 
-- **Blocks:** [sase-ay.2](sase-ay.2.md) ✓
-- **Blocks:** [sase-ay.3](sase-ay.3.md) ✓
+- **Blocks:** [sase-ay.2](sase-ay.2.md) ✓ · ⧖ 2026-07-29
+- **Blocks:** [sase-ay.3](sase-ay.3.md) ✓ · ⧖ 2026-07-29
 
 ## Agents
 
@@ -30,6 +30,6 @@ core: add the `sase_core::editor::at_reference` module — cursor context detect
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`sase-core@93e6a69`](https://github.com/sase-org/sase-core/commit/93e6a69f8771a0dcf24664b20cbb173213bf6280) | feat(editor): add shared at-reference menu core | [sase-ay.1](sase-ay.1.md) | 2026-07-29 22:56:13 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@93e6a69`](https://github.com/sase-org/sase-core/commit/93e6a69f8771a0dcf24664b20cbb173213bf6280) | feat(editor): add shared at-reference menu core | [sase-ay.1](sase-ay.1.md) | 2026-07-29 18:56:13 EDT |

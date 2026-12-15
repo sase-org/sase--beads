@@ -40,7 +40,9 @@ leak-gate: fix the four leaking module globals at their root so the CI Telemetry
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1vb.3][1] | Need the phase scope, design file, decisions, and prior notes before implementation | 1 |
+| read-by | [agent:sase-1vb.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1vb.3/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1vb.land/README.md
 
 <!-- sase:referenced-by:end -->

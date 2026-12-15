@@ -7,6 +7,18 @@
 **Created:** 2026-08-06 07:05:00 EDT · **Closed:** 2026-08-06 12:24:31 EDT
 **Plan:** [202608/artifact\_ref\_scratch\_failure.md](https://github.com/sase-org/sase--plans/blob/main/202608/artifact_ref_scratch_failure.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/artifact_ref_scratch_failure.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/artifact_ref_scratch_failure.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 The artifact-ref commit inventory stops returning an empty result on GitHub runners, the failure is fixed at the cause the runtime diagnostic actually names rather than at the budget hypothesis that was already disproved, every job in the sase CI workflow passes on master, and epic sase-fq is closed out.

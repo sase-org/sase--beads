@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-b1](README.md) / sase-b1.4
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b1.4` · **Size:** medium
-**Created:** 2026-07-30 01:09:56 UTC · **Closed:** 2026-07-30 02:13:28 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b1.4` · **Size:** medium
+**Created:** 2026-07-29 21:09:56 EDT · **Closed:** 2026-07-29 22:13:28 EDT
 **Plan:** [202607/xprompt\_swarm\_stats.md](https://github.com/sase-org/sase--plans/blob/main/202607/xprompt_swarm_stats.md)
 
 ## Description
@@ -19,8 +19,8 @@ runner-capture: give the used-xprompts collector a swarm-names parameter that pr
 
 ## Dependencies
 
-- **Depends on:** [sase-b1.2](sase-b1.2.md) ✓
-- **Blocks:** [sase-b1.5](sase-b1.5.md) ✓
+- **Depends on:** [sase-b1.2](sase-b1.2.md) ✓ · ⧖ 2026-07-29
+- **Blocks:** [sase-b1.5](sase-b1.5.md) ✓ · ⧖ 2026-07-29
 
 ## Agents
 
@@ -30,6 +30,6 @@ runner-capture: give the used-xprompts collector a swarm-names parameter that pr
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`01f9912`](https://github.com/sase-org/sase/commit/01f9912ce6ef3042d2761de1d40aba7d602c29b4) | feat(xprompts): capture swarm launch provenance | [sase-b1.4](sase-b1.4.md) | 2026-07-30 02:14:48 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`01f9912`](https://github.com/sase-org/sase/commit/01f9912ce6ef3042d2761de1d40aba7d602c29b4) | feat(xprompts): capture swarm launch provenance | [sase-b1.4](sase-b1.4.md) | 2026-07-29 22:14:48 EDT |

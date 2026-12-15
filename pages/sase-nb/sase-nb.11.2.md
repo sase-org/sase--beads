@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-nb.11](sase-nb.11.md) / sase-nb.11.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-nb.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-nb.land.md) · **Assignee:** `sase-nb.11.2` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-nb.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-nb.land.md) · **Assignee:** `sase-nb.11.2` · **Size:** small
 **Created:** 2026-08-16 21:04:25 EDT · **Closed:** 2026-08-16 21:24:11 EDT
 **Plan:** [202608/feature\_flags\_landing.md](https://github.com/sase-org/sase--plans/blob/main/202608/feature_flags_landing.md)
 

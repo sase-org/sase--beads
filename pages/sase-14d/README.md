@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / sase-14d
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0o7](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0o7.md) · **Assignee:** `sase-14d.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0o7](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0o7.md) · **Assignee:** `sase-14d.land`
 **Created:** 2026-09-20 13:11:29 EDT · **Closed:** 2026-09-20 18:12:38 EDT
 **Plan:** [202609/notification\_delivery\_rules.md](https://github.com/sase-org/sase--plans/blob/main/202609/notification_delivery_rules.md)
 
@@ -105,7 +105,7 @@ SASE validation, committed plans, and test (scoped).
 | [sase-14d.3](sase-14d.3.md) | Sound file playback | ✓ closed | small | 2026-09-20 | 1 | 1 |
 | [sase-14d.4](sase-14d.4.md) | Apply rules in the notification poll | ✓ closed | medium | 2026-09-20 | 1 | 1 |
 | [sase-14d.5](sase-14d.5.md) | sase notify rules, doctor check, and docs | ✓ closed | medium | 2026-09-20 | 1 | 1 |
-| [sase-14d.6](sase-14d.6.md) | The two requested configurations | ✓ closed | small | 2026-09-20 | 1 | 1 |
+| [sase-14d.6](sase-14d.6.md) | The two requested configurations | ✓ closed | small | 2026-09-20 | 0 | 0 |
 
 ## Lineage
 
@@ -144,7 +144,6 @@ flowchart TD
 | [bbugyi200.athena.sase-14d.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-14d.3/README.md) | [sase-14d.3](sase-14d.3.md) | 1 |
 | [bbugyi200.athena.sase-14d.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-14d.4/README.md) | [sase-14d.4](sase-14d.4.md) | 1 |
 | [bbugyi200.athena.sase-14d.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-14d.5/README.md) | [sase-14d.5](sase-14d.5.md) | 1 |
-| [bbugyi200.athena.sase-14d.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-14d.6/README.md) | [sase-14d.6](sase-14d.6.md) | 1 |
 | [bbugyi200.athena.sase-14d.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-14d.land/README.md) | [sase-14d](README.md) | 2 |
 
 ## Commits
@@ -156,6 +155,5 @@ flowchart TD
 | sase | [`9a99238`](https://github.com/sase-org/sase/commit/9a99238cdf0e9e415575f5b11559cdb2f29c59c2) | feat(notifications): add ace.notification\_rules config and Python delivery facade | [sase-14d.2](sase-14d.2.md) | 2026-09-20 14:40:33 EDT |
 | sase | [`0f5a81d`](https://github.com/sase-org/sase/commit/0f5a81da70e3fa4360d0f4eab1e44efdcfcb8ca9) | feat(tui): apply notification delivery rules in the poll | [sase-14d.4](sase-14d.4.md) | 2026-09-20 15:38:12 EDT |
 | sase | [`03cc36b`](https://github.com/sase-org/sase/commit/03cc36be5c6ff17474f5390ed402bc82d3a53a5d) | feat(notify): add sase notify rules, doctor check, and delivery-rules docs | [sase-14d.5](sase-14d.5.md) | 2026-09-20 16:54:29 EDT |
-| chezmoi | [`chezmoi@f7da682`](https://github.com/bbugyi200/dotfiles/commit/f7da68203d0b2d2568496fbac7f7c4497eb45870) | feat(sase): add notification delivery rules for task beads and kellys\_mbp chime | [sase-14d.6](sase-14d.6.md) | 2026-09-20 17:05:55 EDT |
 | sase | [`2322fe5`](https://github.com/sase-org/sase/commit/2322fe5f9cc5affb97aeef8fdfc13b249bcf5230) | fix(tui): play notification sound files detached from the poll tick | [sase-14d](README.md) | 2026-09-20 18:17:20 EDT |
 | sase--plans | [`sase--plans@25ced13`](https://github.com/sase-org/sase--plans/commit/25ced1326fa26f7e61ee51577305806b2fdd1fb8) | docs(plans): mark the notification delivery rules epic plan done | [sase-14d](README.md) | 2026-09-20 18:20:30 EDT |

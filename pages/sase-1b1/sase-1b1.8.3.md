@@ -28,8 +28,14 @@ live-verify: drive the real TUI with sase screenshot at wide and narrow widths (
 - **Depends on:** [sase-1b1.8.1](sase-1b1.8.1.md) ✓ · ⧖ 2026-09-27
 - **Depends on:** [sase-1b1.8.2](sase-1b1.8.2.md) ✓ · ⧖ 2026-09-27
 
-## Agents
+<!-- sase:referenced-by:start -->
 
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1b1.8.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1b1.8.3/README.md) | [sase-1b1.8.3](sase-1b1.8.3.md) | 0 |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1b1.8.4.land][1] | Need the child scope and notes | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1b1.8.4.land/README.md
+
+<!-- sase:referenced-by:end -->

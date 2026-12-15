@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-wm](README.md) / sase-wm.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.e](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.apollo.e.md) · **Assignee:** `sase-wm.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.e` · **Assignee:** `sase-wm.4` · **Size:** medium
 **Created:** 2026-09-04 11:59:02 EDT · **Closed:** 2026-09-04 23:24:21 EDT
 **Plan:** [202609/projects\_tab\_init.md](https://github.com/sase-org/sase--plans/blob/main/202609/projects_tab_init.md)
 

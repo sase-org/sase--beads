@@ -35,3 +35,15 @@ core-pin: once a complete published sase-core-rs (expected 0.42.7) contains sase
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`816efdc`](https://github.com/sase-org/sase/commit/816efdc9d755fc26e8f832956b0ec8936c180213) | chore(core): ratchet sase-core-rs pin to published 0.42.7 | [sase-1oe.3](sase-1oe.3.md) | 2026-10-26 20:31:39 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1oi.2][1] | Verify prior clean-base evidence and whether an existing task tracks the capacity scan failures | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1oi.2/README.md
+
+<!-- sase:referenced-by:end -->

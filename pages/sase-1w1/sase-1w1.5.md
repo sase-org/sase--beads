@@ -38,7 +38,9 @@ onboarding_init: a non-interactive `sase project create --setup` that leaves ini
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1w1.5--1][1] | Check closed bead status after timed-out verify monitor | 1 |
+| read-by | [agent:sase-1w1.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1w1.5.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.land/README.md
 
 <!-- sase:referenced-by:end -->

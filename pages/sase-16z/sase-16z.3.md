@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-16z](README.md) / sase-16z.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0q3](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0q3.md) · **Assignee:** `sase-16z.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0q3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0q3.md) · **Assignee:** `sase-16z.3` · **Size:** medium
 **Created:** 2026-09-23 11:06:12 EDT · **Closed:** 2026-09-23 13:15:57 EDT
 **Plan:** [202609/usage\_window\_collection\_service\_tree.md](https://github.com/sase-org/sase--plans/blob/main/202609/usage_window_collection_service_tree.md)
 
@@ -39,6 +39,6 @@ probe-robustness: fix the runner's batch-deadline double-record, the probe TypeE
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-16z.3--4][1] | Check whether phase close completed | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-16z.3.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-16z.3.md
 
 <!-- sase:referenced-by:end -->

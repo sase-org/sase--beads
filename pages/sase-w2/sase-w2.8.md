@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-w2](README.md) / sase-w2.8
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.8--1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.apollo.8.md) · **Assignee:** `sase-w2.8` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.8--1` · **Assignee:** `sase-w2.8` · **Size:** medium
 **Created:** 2026-09-03 12:32:10 EDT · **Closed:** 2026-09-04 03:26:04 EDT
 **Plan:** [202609/athena\_agent\_sync\_repair.md](https://github.com/sase-org/sase--plans/blob/main/202609/athena_agent_sync_repair.md)
 

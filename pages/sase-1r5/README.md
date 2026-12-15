@@ -149,3 +149,15 @@ flowchart TD
 | sase | [`8b0e640`](https://github.com/sase-org/sase/commit/8b0e640242331ca08a54b8b49fb4ae7dc7359fec) | docs(retryability): document SSH publickey credential-retry budgets and kill switch | [sase-1r5.1.5](sase-1r5.1.5.md) | 2026-11-04 09:50:35 EST |
 | sase | [`75226f2`](https://github.com/sase-org/sase/commit/75226f2435623f480915cc5a0c9bf5dcba97cf8e) | refactor(retryability): match credential\_unconfirmed via the wire constant | [sase-1r5.1](sase-1r5.1.md) | 2026-11-04 10:31:14 EST |
 | sase--plans | [`sase--plans@3c9c245`](https://github.com/sase-org/sase--plans/commit/3c9c2453687cbc33c7f8b30540620629756f59c1) | chore(plans): mark github\_publickey\_retry plan done after epic sase-1r5.1 landed | [sase-1r5.1](sase-1r5.1.md) | 2026-11-04 10:32:05 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1r5.1.land][1] | Need the parent task scope; candidate home for credential-retry follow-ups and landing parent handling | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1r5.1.land/README.md
+
+<!-- sase:referenced-by:end -->

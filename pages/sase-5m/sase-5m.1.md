@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-5m](README.md) / sase-5m.1
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-5m.1`
-**Created:** 2026-07-08 23:02:09 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-5m.1`
+**Created:** 2026-07-08 19:02:09 EDT
 **Plan:** [202607/memory\_readme\_infographic.md](https://github.com/sase-org/sase--plans/blob/main/202607/memory_readme_infographic.md)
 
 ## Description
@@ -13,8 +13,8 @@ Lock README information architecture + deterministic statistics spec + shared vi
 
 ## Dependencies
 
-- **Blocks:** [sase-5m.2](sase-5m.2.md) ✓
-- **Blocks:** [sase-5m.3](sase-5m.3.md) ✓
+- **Blocks:** [sase-5m.2](sase-5m.2.md) ✓ · ⧖ 2026-07-08
+- **Blocks:** [sase-5m.3](sase-5m.3.md) ✓ · ⧖ 2026-07-08
 
 ## Agents
 
@@ -24,6 +24,6 @@ Lock README information architecture + deterministic statistics spec + shared vi
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`a9007ab`](https://github.com/sase-org/sase/commit/a9007ab34b1be216de4e25a99033b7fb2c3ba4b9) | docs(memory): add memory directory map assets (sase-5m.1) | [sase-5m.1](sase-5m.1.md) | 2026-07-08 23:22:07 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`a9007ab`](https://github.com/sase-org/sase/commit/a9007ab34b1be216de4e25a99033b7fb2c3ba4b9) | docs(memory): add memory directory map assets (sase-5m.1) | [sase-5m.1](sase-5m.1.md) | 2026-07-08 19:22:07 EDT |

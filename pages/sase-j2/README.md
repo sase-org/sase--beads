@@ -7,6 +7,18 @@
 **Created:** 2026-08-10 14:07:55 EDT · **Closed:** 2026-08-10 16:09:05 EDT
 **Plan:** [202608/tribe\_zoom\_and\_panel\_isolation\_keymap.md](https://github.com/sase-org/sase--plans/blob/main/202608/tribe_zoom_and_panel_isolation_keymap.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/tribe_zoom_and_panel_isolation_keymap.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/tribe_zoom_and_panel_isolation_keymap.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 On the Agents tab, `=` isolates or restores tribe panels from any selection (whole-panel focus or a row inside a panel), and `Z` opens the zoom modal for agent rows, clan containers, agent lanes, and selected tribe panels alike.
@@ -52,7 +64,7 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.sase-j2.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-j2.1/README.md) | [sase-j2.1](sase-j2.1.md) | 1 |
 | [bbugyi200.athena.sase-j2.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-j2.2/README.md) | [sase-j2.2](sase-j2.2.md) | 1 |
-| [bbugyi200.athena.sase-j2.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-j2.land.md) | [sase-j2](README.md) | 2 |
+| [bbugyi200.athena.sase-j2.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-j2.land.md) | [sase-j2](README.md) | 2 |
 
 ## Commits
 

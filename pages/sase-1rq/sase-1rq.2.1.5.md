@@ -25,12 +25,6 @@ full-ci: Full CI on d2aa3ef8 (run 42370668331) failed in visual-test (107 first-
 
 - **Blocks:** [sase-1rq.2.1.7](sase-1rq.2.1.7.md) ◐ · ⧖ 2026-11-07
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1rq.2.1.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1rq.2.1.5.md) | [sase-1rq.2.1.5](sase-1rq.2.1.5.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

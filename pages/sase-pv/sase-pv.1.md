@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-pv](README.md) / sase-pv.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.06a](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.06a.md) · **Assignee:** `sase-pv.1` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.06a](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.06a.md) · **Assignee:** `sase-pv.1` · **Size:** small
 **Created:** 2026-08-18 11:26:03 EDT · **Closed:** 2026-08-18 12:22:52 EDT
 **Plan:** [202608/flag\_task\_type.md](https://github.com/sase-org/sase--plans/blob/main/202608/flag_task_type.md)
 

@@ -20,9 +20,3 @@ core-cut: confirm no complete sase-core-rs release contains the current source p
 ## Dependencies
 
 - **Blocks:** [sase-1nn.8.4.3.4](sase-1nn.8.4.3.4.md) ✓ · ⧖ 2026-10-24
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1nn.8.4.3.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1nn.8.4.3.1.md) | [sase-1nn.8.4.3.1](sase-1nn.8.4.3.1.md) | 0 |

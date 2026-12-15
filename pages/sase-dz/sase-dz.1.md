@@ -4,7 +4,7 @@
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.rm](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.rm/README.md) · **Assignee:** `sase-dz.1` · **Size:** small
-**Created:** 2026-08-02 10:45:45 UTC · **Closed:** 2026-08-02 11:06:03 UTC
+**Created:** 2026-08-02 06:45:45 EDT · **Closed:** 2026-08-02 07:06:03 EDT
 **Plan:** [202608/ci\_green\_restoration.md](https://github.com/sase-org/sase--plans/blob/main/202608/ci_green_restoration.md)
 
 ## Description
@@ -19,7 +19,7 @@ core-floor: bump the pyproject dependency window so the published-core smoke lan
 
 ## Dependencies
 
-- **Blocks:** [sase-dz.6](sase-dz.6.md) ✓
+- **Blocks:** [sase-dz.6](sase-dz.6.md) ✓ · ⧖ 2026-08-02
 
 ## Agents
 
@@ -29,6 +29,6 @@ core-floor: bump the pyproject dependency window so the published-core smoke lan
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`10843b5`](https://github.com/sase-org/sase/commit/10843b52209eb76d35040b3212800fe2e5cfd66b) | build(deps): raise sase-core-rs floor to 0.17.8 | [sase-dz.1](sase-dz.1.md) | 2026-08-02 11:09:11 |
+| sase | [`10843b5`](https://github.com/sase-org/sase/commit/10843b52209eb76d35040b3212800fe2e5cfd66b) | build(deps): raise sase-core-rs floor to 0.17.8 | [sase-dz.1](sase-dz.1.md) | 2026-08-02 07:09:11 EDT |

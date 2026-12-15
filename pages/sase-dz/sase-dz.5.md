@@ -4,7 +4,7 @@
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.rm](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.rm/README.md) · **Assignee:** `sase-dz.5` · **Size:** medium
-**Created:** 2026-08-02 10:46:05 UTC · **Closed:** 2026-08-02 11:01:00 UTC
+**Created:** 2026-08-02 06:46:05 EDT · **Closed:** 2026-08-02 07:01:00 EDT
 **Plan:** [202608/ci\_green\_restoration.md](https://github.com/sase-org/sase--plans/blob/main/202608/ci_green_restoration.md)
 
 ## Description
@@ -21,10 +21,4 @@ publish-migration: finish and publish the historical prompt migration so the pla
 
 ## Dependencies
 
-- **Blocks:** [sase-dz.6](sase-dz.6.md) ✓
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-dz.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-dz.5/README.md) | [sase-dz.5](sase-dz.5.md) | 0 |
+- **Blocks:** [sase-dz.6](sase-dz.6.md) ✓ · ⧖ 2026-08-02

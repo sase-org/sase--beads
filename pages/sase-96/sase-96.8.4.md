@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-96.8](sase-96.8.md) / sase-96.8.4
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-96.8.4` · **Size:** small
-**Created:** 2026-07-25 18:15:51 UTC · **Closed:** 2026-07-26 10:33:06 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-96.8.4` · **Size:** small
+**Created:** 2026-07-25 14:15:51 EDT · **Closed:** 2026-07-26 06:33:06 EDT
 **Plan:** [202607/managed\_tmp\_reaping.md](https://github.com/sase-org/sase--plans/blob/main/202607/managed_tmp_reaping.md)
 
 ## Description
@@ -13,7 +13,7 @@
 
 ## Dependencies
 
-- **Blocks:** [sase-96.8.9](sase-96.8.9.md) ✓
+- **Blocks:** [sase-96.8.9](sase-96.8.9.md) ✓ · ⧖ 2026-07-25
 
 ## Agents
 
@@ -23,6 +23,6 @@
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`88cb087`](https://github.com/sase-org/sase/commit/88cb0876d1990363dae046381a6ce22eab5de516) | fix: reap stale pytest scratch entries (sase-96.8.4) | [sase-96.8.4](sase-96.8.4.md) | 2026-07-25 18:54:50 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`88cb087`](https://github.com/sase-org/sase/commit/88cb0876d1990363dae046381a6ce22eab5de516) | fix: reap stale pytest scratch entries (sase-96.8.4) | [sase-96.8.4](sase-96.8.4.md) | 2026-07-25 14:54:50 EDT |

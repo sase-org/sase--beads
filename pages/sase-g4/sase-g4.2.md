@@ -17,7 +17,7 @@ links-parity: `_link_validation.py` silently skips a plan whose header dispositi
 
 ## Dependencies
 
-- **Blocks:** [sase-g4.5](sase-g4.5.md) ◐ · ⧖ 2026-08-06
+- **Blocks:** [sase-g4.5](sase-g4.5.md) ✓ · ⧖ 2026-08-06
 
 ## Agents
 

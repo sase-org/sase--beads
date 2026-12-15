@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1m3](README.md) / sase-1m3.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.1s.linker.w0](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.research.1s.linker.w0.md) · **Assignee:** `sase-1m3.4` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.1s.linker.w0` · **Assignee:** `sase-1m3.4` · **Size:** large
 **Created:** 2026-10-16 22:05:22 EDT · **Closed:** 2026-10-17 02:47:51 EDT
 **Plan:** [202610/sase\_stats\_project.md](https://github.com/sase-org/sase--plans/blob/main/202610/sase_stats_project.md)
 
@@ -28,12 +28,6 @@ Guarded sase tool run check 31b152b8a1c739389915263e812608ea stopped on clean-ba
 - **Blocks:** [sase-1m3.7](sase-1m3.7.md) ✓ · ⧖ 2026-10-16
 - **Blocks:** [sase-1m3.8](sase-1m3.8.md) ✓ · ⧖ 2026-10-16
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.sase-1m3.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1m3.4.md) | [sase-1m3.4](sase-1m3.4.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -42,6 +36,6 @@ Guarded sase tool run check 31b152b8a1c739389915263e812608ea stopped on clean-ba
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1m3.6][1] | Need parent epic plan and predecessor phase scope | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1m3.6/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1m3.6/README.md
 
 <!-- sase:referenced-by:end -->

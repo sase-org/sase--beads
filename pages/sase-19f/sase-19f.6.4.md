@@ -3,9 +3,23 @@
 [Bead Pages](../README.md) / [sase-19f.6](sase-19f.6.md) / sase-19f.6.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.sase-19f.6.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-19f.6.land.md) · **Assignee:** `sase-19f.6.4.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.sase-19f.6.land` · **Assignee:** `sase-19f.6.4.land`
 **Created:** 2026-09-26 08:08:36 EDT · **Closed:** 2026-09-26 09:33:21 EDT
 **Plan:** [202609/queue\_multiplier\_loaded\_display.md](https://github.com/sase-org/sase--plans/blob/main/202609/queue_multiplier_loaded_display.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/queue_multiplier_loaded_display.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/queue_multiplier_loaded_display.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -28,3 +42,15 @@ A persisted queue_capacity_multiplier of 1.5 with no queue_capacity_explicit fla
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase--plans | [`sase--plans@a18218f`](https://github.com/sase-org/sase--plans/commit/a18218f77fc3b41242d05f6ba7678925cb9bd6eb) | docs(plans): mark queue multiplier epic plans done | [sase-19f.6.4](sase-19f.6.4.md) | 2026-09-26 10:33:08 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-19f.6.4.land][1] | Need the parent link after epic close | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-19f.6.4.land/README.md
+
+<!-- sase:referenced-by:end -->

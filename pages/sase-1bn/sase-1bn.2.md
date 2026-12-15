@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1bn](README.md) / sase-1bn.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.2h](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.2h.md) · **Assignee:** `sase-1bn.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.2h` · **Assignee:** `sase-1bn.2` · **Size:** medium
 **Created:** 2026-09-27 17:33:14 EDT · **Closed:** 2026-09-27 18:22:47 EDT
 **Plan:** [202609/agents\_node\_rail\_and\_zoom.md](https://github.com/sase-org/sase--plans/blob/main/202609/agents_node_rail_and_zoom.md)
 
@@ -40,6 +40,6 @@ rail-vocabulary: add one pure module that owns the rail geometry constants, the 
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1bn.2--1][1] | Need phase scope and design | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1bn.2.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1bn.2.md
 
 <!-- sase:referenced-by:end -->

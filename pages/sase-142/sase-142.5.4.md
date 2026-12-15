@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-142.5](sase-142.5.md) / sase-142.5.4
 
 **Status:** ◐ in_progress · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-142.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-142.land.md) · **Assignee:** `sase-142.5.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-142.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-142.land.md) · **Assignee:** `sase-142.5.4` · **Size:** medium
 **Created:** 2026-09-20 17:09:31 EDT
 **Plan:** [202609/reachable\_row\_insert.md](https://github.com/sase-org/sase--plans/blob/main/202609/reachable_row_insert.md)
 
@@ -15,9 +15,3 @@ reverify-arrivals-on-athena: re-run the landed-SHA athena soak with probes that 
 
 - **Depends on:** [sase-142.5.2](sase-142.5.2.md) ◐ · ⧖ 2026-09-20
 - **Depends on:** [sase-142.5.3](sase-142.5.3.md) ◐ · ⧖ 2026-09-20
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-142.5.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-142.5.4/README.md) | [sase-142.5.4](sase-142.5.4.md) | 0 |

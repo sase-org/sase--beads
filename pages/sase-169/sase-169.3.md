@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-169](README.md) / sase-169.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.1i](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.apollo.1i.md) · **Assignee:** `sase-169.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.1i` · **Assignee:** `sase-169.3` · **Size:** medium
 **Created:** 2026-09-22 10:18:01 EDT · **Closed:** 2026-09-22 13:59:54 EDT
 **Plan:** [202609/fix\_tui\_screenshots\_never\_fail.md](https://github.com/sase-org/sase--plans/blob/main/202609/fix_tui_screenshots_never_fail.md)
 
@@ -35,3 +35,15 @@ verify-agreement: replace the all-or-nothing determinism verification with per-g
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`716291a`](https://github.com/sase-org/sase/commit/716291a9fdb3601c10c9519a77e53b760f2bc1b6) | feat(screenshots): per-golden agreement voting over bounded serial re-verification | [sase-169.3](sase-169.3.md) | 2026-09-22 14:02:26 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-169.3--4][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-169.3.md
+
+<!-- sase:referenced-by:end -->

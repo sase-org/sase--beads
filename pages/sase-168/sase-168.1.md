@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-168](README.md) / sase-168.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0pa](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0pa.md) · **Assignee:** `sase-168.1` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0pa](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0pa.md) · **Assignee:** `sase-168.1` · **Size:** small
 **Created:** 2026-09-22 10:05:57 EDT · **Closed:** 2026-09-22 10:49:11 EDT
 **Plan:** [202609/remote\_attention\_dismissal\_fix.md](https://github.com/sase-org/sase--plans/blob/main/202609/remote_attention_dismissal_fix.md)
 
@@ -42,7 +42,9 @@ inbox-dismissal: stop reconcile_remote_attention_inbox from un-dismissing same-r
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-168.1--1][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-168.land][2] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-168.1.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-168.1.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-168.land/README.md
 
 <!-- sase:referenced-by:end -->

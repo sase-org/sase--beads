@@ -20,9 +20,3 @@ research-readme: regenerate the research sidecar README that commit dcbfd0dc han
 ## Dependencies
 
 - **Blocks:** [sase-1mk.9.6](sase-1mk.9.6.md) ✓ · ⧖ 2026-10-18
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1mk.9.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1mk.9.1/README.md) | [sase-1mk.9.1](sase-1mk.9.1.md) | 0 |

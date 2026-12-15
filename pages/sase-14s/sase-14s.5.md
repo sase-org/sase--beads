@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-14s](README.md) / sase-14s.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0oh](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0oh.md) · **Assignee:** `sase-14s.5` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0oh](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0oh.md) · **Assignee:** `sase-14s.5` · **Size:** medium
 **Created:** 2026-09-20 19:06:12 EDT · **Closed:** 2026-09-21 00:20:09 EDT
 **Plan:** [202609/sase\_core\_big\_file\_split.md](https://github.com/sase-org/sase--plans/blob/main/202609/sase_core_big_file_split.md)
 
@@ -33,3 +33,15 @@ gateway_routes: decompose the 10,062-line axum router module into state, router 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@a14f559`](https://github.com/sase-org/sase-core/commit/a14f559996789dea6eadbeee9ed736ad73d92c25) | refactor(gateway): split routes.rs into routes/ module tree by API area | [sase-14s.5](sase-14s.5.md) | 2026-09-21 00:22:38 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.24.cld][1] | research sase-core agent maintainability (split epic phase evidence) | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.24.cld/README.md
+
+<!-- sase:referenced-by:end -->

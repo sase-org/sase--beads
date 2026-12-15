@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-th](README.md) / sase-th.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0d8](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0d8.md) · **Assignee:** `sase-th.2` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0d8](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0d8.md) · **Assignee:** `sase-th.2` · **Size:** small
 **Created:** 2026-08-25 07:32:00 EDT · **Closed:** 2026-08-25 07:57:43 EDT
 **Plan:** [202608/repair\_red\_master\_ci.md](https://github.com/sase-org/sase--plans/blob/main/202608/repair_red_master_ci.md)
 
@@ -17,7 +17,7 @@ bead-notes: regenerate the six bead CLI goldens for the structured-note wire, re
 
 ## Dependencies
 
-- **Blocks:** [sase-th.7](sase-th.7.md) ◐ · ⧖ 2026-08-25
+- **Blocks:** [sase-th.7](sase-th.7.md) ✓ · ⧖ 2026-08-25
 
 ## Agents
 

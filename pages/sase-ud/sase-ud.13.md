@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-ud](README.md) / sase-ud.13
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0eg](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0eg.md) · **Assignee:** `sase-ud.13` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0eg](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0eg.md) · **Assignee:** `sase-ud.13` · **Size:** large
 **Created:** 2026-08-26 14:02:59 EDT · **Closed:** 2026-08-28 13:08:14 EDT
 **Plan:** [202608/gate\_shells.md](https://github.com/sase-org/sase--plans/blob/main/202608/gate_shells.md)
 
@@ -21,9 +21,3 @@ status-collapse: fold the flat monitor_* and gate_* wire blocks into one nested 
 - **Blocks:** [sase-ud.14](sase-ud.14.md) ✓ · ⧖ 2026-08-26
 - **Depends on:** [sase-ud.6](sase-ud.6.md) ✓ · ⧖ 2026-08-26
 - **Depends on:** [sase-ud.9](sase-ud.9.md) ✓ · ⧖ 2026-08-26
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-ud.13](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-ud.13.md) | [sase-ud.13](sase-ud.13.md) | 0 |

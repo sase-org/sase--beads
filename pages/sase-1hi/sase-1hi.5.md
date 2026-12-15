@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1hi](README.md) / sase-1hi.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.5n](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.5n.md) · **Assignee:** `sase-1hi.5` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.5n` · **Assignee:** `sase-1hi.5` · **Size:** medium
 **Created:** 2026-10-07 18:48:27 EDT · **Closed:** 2026-10-08 02:36:19 EDT
 **Plan:** [202610/plan\_decisions.md](https://github.com/sase-org/sase--plans/blob/main/202610/plan_decisions.md)
 
@@ -43,7 +43,7 @@ cli: add `sase plan approve -D/--decide ID=VALUE` with live completions, the dec
 | read-by | [agent:sase-1hi.5][1] | Need the phase scope and design file | 1 |
 | read-by | [agent:sase-1hi.8--1][2] | check stale symbol owner | 2 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1hi.5/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1hi.8.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1hi.5/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1hi.8.md
 
 <!-- sase:referenced-by:end -->

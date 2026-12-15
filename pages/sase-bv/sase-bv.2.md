@@ -4,7 +4,7 @@
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-bv.2` · **Size:** small
-**Created:** 2026-07-31 13:12:36 UTC · **Closed:** 2026-07-31 14:17:11 UTC
+**Created:** 2026-07-31 09:12:36 EDT · **Closed:** 2026-07-31 10:17:11 EDT
 **Plan:** [202607/bead\_created\_by\_attribution.md](https://github.com/sase-org/sase--plans/blob/main/202607/bead_created_by_attribution.md)
 
 ## Description
@@ -23,8 +23,8 @@ attribution: add the `sase.bead.attribution` module that resolves the acting age
 
 ## Dependencies
 
-- **Depends on:** [sase-bv.1](sase-bv.1.md) ✓
-- **Blocks:** [sase-bv.3](sase-bv.3.md) ✓
+- **Depends on:** [sase-bv.1](sase-bv.1.md) ✓ · ⧖ 2026-07-31
+- **Blocks:** [sase-bv.3](sase-bv.3.md) ✓ · ⧖ 2026-07-31
 
 ## Agents
 
@@ -34,6 +34,6 @@ attribution: add the `sase.bead.attribution` module that resolves the acting age
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`578e4f5`](https://github.com/sase-org/sase/commit/578e4f5c6499c32d21468734e142ff1c6d092eac) | feat(bead): resolve the acting agent as a bead creator | [sase-bv.2](sase-bv.2.md) | 2026-07-31 14:18:10 |
+| sase | [`578e4f5`](https://github.com/sase-org/sase/commit/578e4f5c6499c32d21468734e142ff1c6d092eac) | feat(bead): resolve the acting agent as a bead creator | [sase-bv.2](sase-bv.2.md) | 2026-07-31 10:18:10 EDT |

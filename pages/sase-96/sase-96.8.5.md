@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-96.8](sase-96.8.md) / sase-96.8.5
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-96.8.5` · **Size:** small
-**Created:** 2026-07-25 18:16:03 UTC · **Closed:** 2026-07-25 18:25:03 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-96.8.5` · **Size:** small
+**Created:** 2026-07-25 14:16:03 EDT · **Closed:** 2026-07-25 14:25:03 EDT
 **Plan:** [202607/managed\_tmp\_reaping.md](https://github.com/sase-org/sase--plans/blob/main/202607/managed_tmp_reaping.md)
 
 ## Description
@@ -13,4 +13,4 @@
 
 ## Dependencies
 
-- **Blocks:** [sase-96.8.9](sase-96.8.9.md) ✓
+- **Blocks:** [sase-96.8.9](sase-96.8.9.md) ✓ · ⧖ 2026-07-25

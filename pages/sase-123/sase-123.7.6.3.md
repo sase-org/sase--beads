@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-123.7.6](sase-123.7.6.md) / sase-123.7.6.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-123.7.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-123.7.land.md) · **Assignee:** `sase-123.7.6.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-123.7.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-123.7.land.md) · **Assignee:** `sase-123.7.6.3` · **Size:** medium
 **Created:** 2026-09-18 00:03:34 EDT · **Closed:** 2026-09-18 00:46:58 EDT
 **Plan:** [202609/screenshot\_residual\_contracts.md](https://github.com/sase-org/sase--plans/blob/main/202609/screenshot_residual_contracts.md)
 

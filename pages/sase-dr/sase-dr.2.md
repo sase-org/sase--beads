@@ -4,7 +4,7 @@
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.rl](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.rl/README.md) · **Assignee:** `sase-dr.2` · **Size:** medium
-**Created:** 2026-08-01 17:10:50 UTC · **Closed:** 2026-08-01 18:27:53 UTC
+**Created:** 2026-08-01 13:10:50 EDT · **Closed:** 2026-08-01 14:27:53 EDT
 **Plan:** [202608/task\_bead\_plus\_one.md](https://github.com/sase-org/sase--plans/blob/main/202608/task_bead_plus_one.md)
 
 ## Description
@@ -25,9 +25,9 @@ cli-routing: expose the +1 workflow, require sizes on every task creation path, 
 
 ## Dependencies
 
-- **Depends on:** [sase-dr.1](sase-dr.1.md) ✓
-- **Blocks:** [sase-dr.4](sase-dr.4.md) ✓
-- **Blocks:** [sase-dr.5](sase-dr.5.md) ✓
+- **Depends on:** [sase-dr.1](sase-dr.1.md) ✓ · ⧖ 2026-08-01
+- **Blocks:** [sase-dr.4](sase-dr.4.md) ✓ · ⧖ 2026-08-01
+- **Blocks:** [sase-dr.5](sase-dr.5.md) ✓ · ⧖ 2026-08-01
 
 ## Agents
 
@@ -37,6 +37,6 @@ cli-routing: expose the +1 workflow, require sizes on every task creation path, 
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`767852a`](https://github.com/sase-org/sase/commit/767852ac977c63beae5e2e994fac7db5f15142c1) | feat(beads)!: add task promotion and size-based routing | [sase-dr.2](sase-dr.2.md) | 2026-08-01 18:30:57 |
+| sase | [`767852a`](https://github.com/sase-org/sase/commit/767852ac977c63beae5e2e994fac7db5f15142c1) | feat(beads)!: add task promotion and size-based routing | [sase-dr.2](sase-dr.2.md) | 2026-08-01 14:30:57 EDT |

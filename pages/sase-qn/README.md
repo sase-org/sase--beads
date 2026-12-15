@@ -3,9 +3,21 @@
 [Bead Pages](../README.md) / sase-qn
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.075](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.075.md) · **Assignee:** `sase-qn.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.075](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.075.md) · **Assignee:** `sase-qn.land`
 **Created:** 2026-08-18 20:12:38 EDT · **Closed:** 2026-08-18 23:50:44 EDT
 **Plan:** [202608/plugin\_catalog\_scale.md](https://github.com/sase-org/sase--plans/blob/main/202608/plugin_catalog_scale.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/plugin_catalog_scale.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/plugin_catalog_scale.md
+
+<!-- sase:links:end -->
 
 ## Description
 

@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-at](README.md) / sase-at.4
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-at.4` · **Size:** small
-**Created:** 2026-07-29 14:55:22 UTC · **Closed:** 2026-07-29 16:29:33 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-at.4` · **Size:** small
+**Created:** 2026-07-29 10:55:22 EDT · **Closed:** 2026-07-29 12:29:33 EDT
 **Plan:** [202607/notification\_release\_report.md](https://github.com/sase-org/sase--plans/blob/main/202607/notification_release_report.md)
 
 ## Description
@@ -17,8 +17,8 @@ verify: document the ViewReport action and the ci_watch release report, then ver
 
 ## Dependencies
 
-- **Depends on:** [sase-at.2](sase-at.2.md) ✓
-- **Depends on:** [sase-at.3](sase-at.3.md) ✓
+- **Depends on:** [sase-at.2](sase-at.2.md) ✓ · ⧖ 2026-07-29
+- **Depends on:** [sase-at.3](sase-at.3.md) ✓ · ⧖ 2026-07-29
 
 ## Agents
 
@@ -28,7 +28,7 @@ verify: document the ViewReport action and the ci_watch release report, then ver
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`7396862`](https://github.com/sase-org/sase/commit/7396862437c034428ca25b4244beb4f0f92d325b) | docs: document the ViewReport notification action | [sase-at.4](sase-at.4.md) | 2026-07-29 16:30:51 |
-| [`sase--plans@11fd5eb`](https://github.com/sase-org/sase--plans/commit/11fd5eba9c8c1cf39145e34637d75a85d55f0eb8) | docs: restore missing PROMPT backlinks on two plans | [sase-at.4](sase-at.4.md) | 2026-07-29 16:31:51 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`7396862`](https://github.com/sase-org/sase/commit/7396862437c034428ca25b4244beb4f0f92d325b) | docs: document the ViewReport notification action | [sase-at.4](sase-at.4.md) | 2026-07-29 12:30:51 EDT |
+| sase--plans | [`sase--plans@11fd5eb`](https://github.com/sase-org/sase--plans/commit/11fd5eba9c8c1cf39145e34637d75a85d55f0eb8) | docs: restore missing PROMPT backlinks on two plans | [sase-at.4](sase-at.4.md) | 2026-07-29 12:31:51 EDT |

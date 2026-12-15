@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-av](README.md) / sase-av.5
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-av.5` · **Size:** medium
-**Created:** 2026-07-29 16:48:11 UTC · **Closed:** 2026-07-29 18:30:28 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-av.5` · **Size:** medium
+**Created:** 2026-07-29 12:48:11 EDT · **Closed:** 2026-07-29 14:30:28 EDT
 **Plan:** [202607/artifact\_refs\_and\_prompt\_bar.md](https://github.com/sase-org/sase--plans/blob/main/202607/artifact_refs_and_prompt_bar.md)
 
 ## Description
@@ -19,8 +19,8 @@ prompt-highlight: syntax-highlight artifact references in the prompt editor with
 
 ## Dependencies
 
-- **Depends on:** [sase-av.2](sase-av.2.md) ✓
-- **Blocks:** [sase-av.6](sase-av.6.md) ✓
+- **Depends on:** [sase-av.2](sase-av.2.md) ✓ · ⧖ 2026-07-29
+- **Blocks:** [sase-av.6](sase-av.6.md) ✓ · ⧖ 2026-07-29
 
 ## Agents
 
@@ -30,6 +30,6 @@ prompt-highlight: syntax-highlight artifact references in the prompt editor with
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`de57f5a`](https://github.com/sase-org/sase/commit/de57f5a5f3e8563b48400f2843737ef7b4c8b33b) | feat(tui): highlight artifact references in prompts | [sase-av.5](sase-av.5.md) | 2026-07-29 18:32:47 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`de57f5a`](https://github.com/sase-org/sase/commit/de57f5a5f3e8563b48400f2843737ef7b4c8b33b) | feat(tui): highlight artifact references in prompts | [sase-av.5](sase-av.5.md) | 2026-07-29 14:32:47 EDT |

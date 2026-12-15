@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-17a](README.md) / sase-17a.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0q5--1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0q5.md) · **Assignee:** `sase-17a.2` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0q5--1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0q5.md) · **Assignee:** `sase-17a.2` · **Size:** small
 **Created:** 2026-09-23 18:26:52 EDT · **Closed:** 2026-09-23 20:16:12 EDT
 **Plan:** [202609/services\_tab\_panels.md](https://github.com/sase-org/sase--plans/blob/main/202609/services_tab_panels.md)
 

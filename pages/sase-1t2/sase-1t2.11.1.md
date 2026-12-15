@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202611/monitor_hijack_adapter.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202611/monitor_hijack_adapter.md
 
@@ -52,10 +52,12 @@ Hijack the occupying monitor, retain its workspace, and recover exactly once thr
 | read-by | [agent:sase-1t2.11.1.4][2] | Need parent epic DECISIONS and phase notes | 1 |
 | read-by | [agent:sase-1t2.11.1.7][3] | Need predecessor notes, close evidence, and remaining work before land | 2 |
 | read-by | [agent:sase-1t2.11.1.land][4] | Need the epic scope, children, and linked plan file | 1 |
+| read-by | [agent:sase-1t2.land][5] | Need nested child epic scope, children, and notes for landing verification | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1t2.11.1.1/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1t2.11.1.4/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1t2.11.1.7/README.md
 [4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1t2.11.1.land/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1t2.land/README.md
 
 <!-- sase:referenced-by:end -->

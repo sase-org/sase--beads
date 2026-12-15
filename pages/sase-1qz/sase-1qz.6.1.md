@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202611/hijack_keep_work_recovery.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202611/hijack_keep_work_recovery.md
 
@@ -63,10 +63,12 @@ Recover a hijacked agent exactly once in its held workspace while preserving its
 | read-by | [agent:research.3a.cld][2] | Check scope of nested hijack epic running on athena to avoid task conflicts | 1 |
 | read-by | [agent:research.3a.final][3] | Check active epic phase scopes for conflict screening of task bead recommendations | 1 |
 | read-by | [agent:sase-1qz.6.1.1][4] | Need parent epic DECISIONS and phase breakdown | 2 |
+| read-by | [agent:sase-1qz.land][5] | Need the child scope and notes | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.3a.cdx/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.3a.cld/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.3a.final/README.md
 [4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1qz.6.1.1/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1qz.land/README.md
 
 <!-- sase:referenced-by:end -->

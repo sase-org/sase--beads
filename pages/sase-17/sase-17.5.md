@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-17](README.md) / sase-17.5
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-17.5`
-**Created:** 2026-04-29 06:53:45 UTC · **Closed:** 2026-04-29 07:54:00 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-17.5`
+**Created:** 2026-04-29 02:53:45 EDT · **Closed:** 2026-04-29 03:54:00 EDT
 **Plan:** [202604/rust\_backend\_phase2\_query.md](https://github.com/sase-org/sase--plans/blob/main/202604/rust_backend_phase2_query.md)
 
 ## Description
@@ -13,15 +13,15 @@ Make Phase 2 measurable in user-facing paths by avoiding per-row FFI dispatch. U
 
 ## Notes
 
-COMMIT: eb8ed7ee
+[2026-04-29T06:53:45Z · bryanbugyi34@gmail.com] COMMIT: eb8ed7ee
 
 ## Dependencies
 
-- **Depends on:** [sase-17.4](sase-17.4.md) ✓
-- **Blocks:** [sase-17.6](sase-17.6.md) ✓
+- **Depends on:** [sase-17.4](sase-17.4.md) ✓ · ⧖ 2026-04-29
+- **Blocks:** [sase-17.6](sase-17.6.md) ✓ · ⧖ 2026-04-29
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`41ae7f7`](https://github.com/sase-org/sase/commit/41ae7f73d3ab6363633c25da53c43aba585aec1b) | feat(core): Phase 2E — route hot query call sites through evaluate\_query\_many (sase-17.5) | [sase-17.5](sase-17.5.md) | 2026-04-29 07:54:04 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`41ae7f7`](https://github.com/sase-org/sase/commit/41ae7f73d3ab6363633c25da53c43aba585aec1b) | feat(core): Phase 2E — route hot query call sites through evaluate\_query\_many (sase-17.5) | [sase-17.5](sase-17.5.md) | 2026-04-29 03:54:04 EDT |

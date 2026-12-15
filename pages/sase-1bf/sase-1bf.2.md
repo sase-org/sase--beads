@@ -47,6 +47,6 @@ scratch-liveness: move the procfs liveness probe into sase-core, stop treating p
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1bf.2--1][1] | Need the phase scope and design file | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1bf.2.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1bf.2.md
 
 <!-- sase:referenced-by:end -->

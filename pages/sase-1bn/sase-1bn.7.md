@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1bn](README.md) / sase-1bn.7
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.2h](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.2h.md) · **Assignee:** `sase-1bn.7` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.2h` · **Assignee:** `sase-1bn.7` · **Size:** medium
 **Created:** 2026-09-27 17:33:24 EDT · **Closed:** 2026-09-27 23:20:20 EDT
 **Plan:** [202609/agents\_node\_rail\_and\_zoom.md](https://github.com/sase-org/sase--plans/blob/main/202609/agents_node_rail_and_zoom.md)
 
@@ -44,6 +44,6 @@ mode-affordances: add a clickable reverse ZOOM info-row chip and conditional foo
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1bn.7--1][1] | Need the phase scope and design file | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1bn.7.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1bn.7.md
 
 <!-- sase:referenced-by:end -->

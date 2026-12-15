@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-yy](README.md) / sase-yy.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.09d.f1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.09d.f1.md) · **Assignee:** `sase-yy.2` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.09d.f1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.09d.f1.md) · **Assignee:** `sase-yy.2` · **Size:** large
 **Created:** 2026-09-09 11:48:16 EDT · **Closed:** 2026-09-09 13:07:16 EDT
 **Plan:** [202609/artifact\_link\_events\_v2.md](https://github.com/sase-org/sase--plans/blob/main/202609/artifact_link_events_v2.md)
 
@@ -26,7 +26,7 @@ event-contract: define content-addressed link-event files, canonical serializati
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-yy.2](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-yy.2.md) | [sase-yy.2](sase-yy.2.md) | 2 |
+| [bbugyi200.athena.sase-yy.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-yy.2.md) | [sase-yy.2](sase-yy.2.md) | 2 |
 
 ## Commits
 

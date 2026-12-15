@@ -3,9 +3,23 @@
 [Bead Pages](../README.md) / sase-124
 
 **Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0mc](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0mc.md) · **Assignee:** `sase-124.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0mc](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0mc.md) · **Assignee:** `sase-124.land`
 **Created:** 2026-09-17 10:59:40 EDT
 **Plan:** [202609/agents\_tab\_freshness.md](https://github.com/sase-org/sase--plans/blob/main/202609/agents_tab_freshness.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/agents_tab_freshness.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 6 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/agents_tab_freshness.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -29,6 +43,14 @@ CHECKS: 166 focused implementation regressions passed in 7.67 s; 139 writer/toke
 
 [2026-09-17T21:41:10Z · sase-124.land] ADDITIONAL AUDIT OUTCOME: the failed artifact-ref attachment is an independent recurrence of existing ready task sase-10y; corroborated it with sase bead +1, preserving the exact command/error and distinguishing successful snapshot creation/read from failed link attachment. No new task was created. The remaining-work plan passed validate --explain and two subsequent revalidations with zero warnings.
 
+[2026-09-24T18:22:35Z · 0r3] DISCOVERED ISSUE: the Agents load lane still misses this epic's 'unread ... within seconds' goal on athena. Evidence from ~/.sase/logs on 2026-09-24 (tui_toasts.jsonl lined up against tui_agent_load_slow in tui_agent_loads.jsonl): after completion toasts at 18:00:24, 18:00:35 and 18:02:49, the notification-sourced exact delta finished 8.0 s, 14.8 s and 20.7 s later. Each one waited behind an in-flight inflight_poll delta (up to 15 s: disk 9.3 s, prep 5.5 s) and then paid its own disk (2.3-8.1 s) and prep (1.0-4.6 s). Slow loads alone (2 s or more) kept the single _agents_loading lane busy 23-31% of every hour. By total slow-lane time, inflight_poll (sase-124.6) is the largest source at 1613 s today, ahead of auto_refresh at 1549 s. Among the slow loads, notification deltas had disk p50 3.3 s and p90 9.1 s, and inflight_poll deltas had disk p50 2.9 s, max 69.6 s. A one-dir load_agent_artifact_delta_from_disk_with_state takes about 0.3 s in an idle process. _drain_pending_agents_refresh_work also starts a pending broad refresh before a pending delta. Host load average is 22-37 on 64 cores even though sase-14x's duplicate daemons are gone (1 service, 1 scheduler). Tale plan completion_unread_same_tick works around this for completion unread markers with an off-loop exact status probe and a short-lived overlay; the lane's cost and ordering remain this epic's to fix.
+
+[2026-10-26T22:15:19Z · research.5e.cld] DISCOVERED ISSUE: the Agents load gauge and roster still miss this epic's 'load/capacity ... within seconds' goal on athena (2026-10-26, sase 0.18.1+14/15). (1) User screenshot at 17:27:51 showed load 3/8 with 6 running; reconstructing holders from run_start/stop times gives 5.0 (sase-1oh.4.1.2, sase-1oh.5.1.2, bob-cli-ct.5, sase-1oe.3--mon-1, bob-cli-ct.3--mon at 1.0 each; sase-1n6.10--mon at explicit 0). The last input_quiet_tier2_reconcile was 17:13:33; after that only ~680-row auto_refresh/roster_completion_retry loads ran, at 19-25 s disk each. (2) A private sase screenshot --keep TUI matched the launcher's own runner_capacity_snapshot (scan_runner_slot_records + record_liveness_probe) at start (7.0), then drifted -1.0/-2.0 and once +2.0 over 20 min. It was still -2.0 at 18:10-18:12 after 8+ min with no input. Root agent sase-1oi.1 (run_started 17:57:18) was absent from both the list and the gauge for ~15 min, beyond two FULL_SANITY_REFRESH_SECONDS=300 windows, while a fresh headless load_tiered_agents() saw it RUNNING. (3) Offline: feeding the TUI capacity path bounded prefixes of 200/100/50 rows gives 6.25/3.25/2.25 against 7.25 from full history, so the gauge's value depends on roster completeness. (4) The gauge tooltip's 'Held by' labels every holder with a workflow step name (checkout/diff): _apply_runner_capacity_snapshot indexes source rows by artifact dir, last-wins, and step rows share the agent's dir. Analysis, scripts, and a recommended single-snapshot design: file:explicit:93101657bbe6b77c8f84be8c (research:202610/machine_load_gauge_transparency__cld.md).
+
+[2026-10-26T22:40:13Z · research.5e.final] DISCOVERED ISSUE: the epic's bounded exact-artifact-delta path drops live monitors from the Agents load gauge (specific mechanism behind note #5's undercount). Monitors keep their supervisor PID in agent_meta.json and the project-spec RUNNING claim; workflow_state.json pid is null (workers carry it in both). Full loads repair it via dedup_running_vs_workflow from the RUNNING claim, but load_artifact_delta_agents 'intentionally do[es] not rescan ProjectSpec RUNNING claims', so _workflow_snapshot_loaders sets pid=wf_state.pid=None, _capacity_record_is_live returns False, and Rust is_real_monitor_member requires pid.is_some() -> the
+
+… and 799 more characters
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -39,7 +61,7 @@ CHECKS: 166 focused implementation regressions passed in 7.67 s; 139 writer/toke
 | [sase-124.4](sase-124.4.md) | Cut broad Tier 1 load and post-apply warmup cost on large archives | ✓ closed | large | 2026-09-17 | 1 | 1 |
 | [sase-124.5](sase-124.5.md) | Remove Agents-tab UI-thread hitches (unread ack, info-panel countdown) | ✓ closed | medium | 2026-09-17 | 1 | 1 |
 | [sase-124.6](sase-124.6.md) | Bounded marker polling so in-flight node status converges without broad loads | ✓ closed | medium | 2026-09-17 | 1 | 1 |
-| [sase-124.7](sase-124.7.md) | Before/after verification on athena and regression coverage | ✓ closed | medium | 2026-09-17 | 1 | 0 |
+| [sase-124.7](sase-124.7.md) | Before/after verification on athena and regression coverage | ✓ closed | medium | 2026-09-17 | 0 | 0 |
 
 ## Lineage
 
@@ -60,6 +82,9 @@ flowchart TD
     n12["sase-124.8.4: Complete Agents freshness acceptance [in_progress]"]
     n13["sase-124.8.4.1: Capture and attribute the missing live freshness evidence [closed]"]
     n14["sase-124.8.4.2: Repair confirmed epic regressions and complete acceptance verification [closed]"]
+    n15["sase-124.8.4.3: Finish Agents freshness acceptance verification [in_progress]"]
+    n16["sase-124.8.4.3.1: Remeasure the trace remediation and settle the failed benchmark [closed]"]
+    n17["sase-124.8.4.3.2: Verify the integrated Agents freshness cohort [in_progress]"]
     n0 --> n1
     n0 --> n2
     n0 --> n3
@@ -74,6 +99,9 @@ flowchart TD
     n8 --> n12
     n12 --> n13
     n12 --> n14
+    n12 --> n15
+    n15 --> n16
+    n15 --> n17
     n1 -.-> n6
     n1 -.-> n7
     n2 -.-> n7
@@ -85,6 +113,7 @@ flowchart TD
     n9 -.-> n11
     n10 -.-> n11
     n13 -.-> n14
+    n16 -.-> n17
 ```
 
 ## Agents
@@ -94,18 +123,14 @@ flowchart TD
 | [bbugyi200.athena.sase-124.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-124.1/README.md) | [sase-124.1](sase-124.1.md) | 1 |
 | [bbugyi200.athena.sase-124.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-124.2/README.md) | [sase-124.2](sase-124.2.md) | 1 |
 | [bbugyi200.athena.sase-124.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-124.3/README.md) | [sase-124.3](sase-124.3.md) | 1 |
-| [bbugyi200.athena.sase-124.4](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-124.4.md) | [sase-124.4](sase-124.4.md) | 1 |
+| [bbugyi200.athena.sase-124.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-124.4.md) | [sase-124.4](sase-124.4.md) | 1 |
 | [bbugyi200.athena.sase-124.5](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-124.5.md) | [sase-124.5](sase-124.5.md) | 1 |
 | [bbugyi200.athena.sase-124.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-124.6/README.md) | [sase-124.6](sase-124.6.md) | 1 |
-| [bbugyi200.athena.sase-124.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-124.7/README.md) | [sase-124.7](sase-124.7.md) | 0 |
 | [bbugyi200.athena.sase-124.8.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-124.8.1/README.md) | [sase-124.8.1](sase-124.8.1.md) | 1 |
 | [bbugyi200.athena.sase-124.8.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-124.8.2/README.md) | [sase-124.8.2](sase-124.8.2.md) | 1 |
 | [bbugyi200.athena.sase-124.8.3](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-124.8.3.md) | [sase-124.8.3](sase-124.8.3.md) | 1 |
-| [bbugyi200.athena.sase-124.8.4.1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-124.8.4.1.md) | [sase-124.8.4.1](sase-124.8.4.1.md) | 0 |
 | [bbugyi200.athena.sase-124.8.4.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-124.8.4.2/README.md) | [sase-124.8.4.2](sase-124.8.4.2.md) | 1 |
-| [bbugyi200.athena.sase-124.8.4.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-124.8.4.land/README.md) | [sase-124.8.4](sase-124.8.4.md) | 0 |
-| [bbugyi200.athena.sase-124.8.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-124.8.land.md) | [sase-124.8](sase-124.8.md) | 0 |
-| [bbugyi200.athena.sase-124.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-124.land.md) | [sase-124](README.md) | 0 |
+| [bbugyi200.athena.sase-124.8.4.3.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-124.8.4.3.land/README.md) | [sase-124.8.4.3](sase-124.8.4.3.md) | 0 |
 
 ## Commits
 
@@ -121,3 +146,25 @@ flowchart TD
 | sase | [`9a1d5d6`](https://github.com/sase-org/sase/commit/9a1d5d67a2ba99549dbd5ae5fbbc6cf533abf64a) | fix(tui): detach attention inventory polling | [sase-124.8.2](sase-124.8.2.md) | 2026-09-17 19:35:58 EDT |
 | sase | [`76df547`](https://github.com/sase-org/sase/commit/76df54778f84bacc454887815a771ef4d159e1c9) | fix(gate): provide wire ids for no-attempt failures | [sase-124.8.3](sase-124.8.3.md) | 2026-09-17 22:08:00 EDT |
 | sase | [`43d6677`](https://github.com/sase-org/sase/commit/43d66775935583c3ea525bf9bf750a357438830d) | fix(tui): defer trace file writes off event loop | [sase-124.8.4.2](sase-124.8.4.2.md) | 2026-09-18 00:58:12 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:1fj--code][1] | Check whether an active Agents-tab epic owns the reproduced focus-test fixture failure | 1 |
+| read-by | [agent:research.2t.final][2] | Check status of epics that gate or overlap sase tool TUI surfaces (E5) for the consolidated research sequencing | 1 |
+| read-by | [agent:research.5e.cld][3] | Read remaining notes on the Agents freshness epic | 3 |
+| read-by | [agent:research.5e.final][4] | Check whether the delta-loader monitor PID defect belongs on the Agents-tab freshness epic | 4 |
+| read-by | [agent:research.q.cdx][5] | Check whether the prerequisite capacity, fleet, service, and refresh contracts for roadmap E7-E8 have settled | 1 |
+| read-by | [agent:research.q.cld][6] | Check prerequisite/status for E6-E8 re-evaluation | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.1fj.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.2t.final/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.5e.cld/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.5e.final/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.q.cdx/README.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.q.cld/README.md
+
+<!-- sase:referenced-by:end -->

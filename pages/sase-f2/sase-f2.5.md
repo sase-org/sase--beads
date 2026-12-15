@@ -17,8 +17,8 @@ core: delete the `prompt_xprompt` module and its three PyO3 bindings from the si
 
 ## Dependencies
 
-- **Depends on:** [sase-f2.3](sase-f2.3.md) ✓
-- **Depends on:** [sase-f2.4](sase-f2.4.md) ✓
+- **Depends on:** [sase-f2.3](sase-f2.3.md) ✓ · ⧖ 2026-08-03
+- **Depends on:** [sase-f2.4](sase-f2.4.md) ✓ · ⧖ 2026-08-03
 
 ## Agents
 

@@ -4,7 +4,7 @@
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.r5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.r5/README.md) · **Assignee:** `sase-da.4` · **Size:** small
-**Created:** 2026-08-01 13:04:26 UTC · **Closed:** 2026-08-01 14:24:32 UTC
+**Created:** 2026-08-01 09:04:26 EDT · **Closed:** 2026-08-01 10:24:32 EDT
 **Plan:** [202608/bead\_store\_lock\_contention.md](https://github.com/sase-org/sase--plans/blob/main/202608/bead_store_lock_contention.md)
 
 ## Description
@@ -21,8 +21,8 @@ launch_retry: classify store-lock expiry as a distinct retryable failure, retry 
 
 ## Dependencies
 
-- **Depends on:** [sase-da.1](sase-da.1.md) ✓
-- **Blocks:** [sase-da.5](sase-da.5.md) ✓
+- **Depends on:** [sase-da.1](sase-da.1.md) ✓ · ⧖ 2026-08-01
+- **Blocks:** [sase-da.5](sase-da.5.md) ✓ · ⧖ 2026-08-01
 
 ## Agents
 
@@ -32,6 +32,6 @@ launch_retry: classify store-lock expiry as a distinct retryable failure, retry 
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`09c1d0d`](https://github.com/sase-org/sase/commit/09c1d0d6b793cc278a644bdbde4aa05c08c58148) | feat(bead): retry bead-work preclaims on store-lock contention | [sase-da.4](sase-da.4.md) | 2026-08-01 14:25:33 |
+| sase | [`09c1d0d`](https://github.com/sase-org/sase/commit/09c1d0d6b793cc278a644bdbde4aa05c08c58148) | feat(bead): retry bead-work preclaims on store-lock contention | [sase-da.4](sase-da.4.md) | 2026-08-01 10:25:33 EDT |

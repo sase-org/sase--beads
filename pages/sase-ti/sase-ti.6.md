@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-ti](README.md) / sase-ti.6
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0d9](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0d9.md) · **Assignee:** `sase-ti.6` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0d9](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0d9.md) · **Assignee:** `sase-ti.6` · **Size:** medium
 **Created:** 2026-08-25 07:37:59 EDT · **Closed:** 2026-08-25 10:49:30 EDT
 **Plan:** [202608/commit\_finalizer\_protection\_truth.md](https://github.com/sase-org/sase--plans/blob/main/202608/commit_finalizer_protection_truth.md)
 

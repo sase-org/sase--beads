@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-8h](README.md) / sase-8h.3
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-8h.3` · **Size:** medium
-**Created:** 2026-07-21 14:14:46 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-8h.3` · **Size:** medium
+**Created:** 2026-07-21 10:14:46 EDT
 **Plan:** [202607/commits\_filter\_correctness.md](https://github.com/sase-org/sase--plans/blob/main/202607/commits_filter_correctness.md)
 
 ## Description
@@ -13,22 +13,23 @@
 
 ## Notes
 
-COMMIT: 54e8736ea
+[2026-07-21T16:17:53Z · bryanbugyi34@gmail.com] COMMIT: 54e8736ea
+
+[2026-07-30T22:12:46Z · bryanbugyi34@gmail.com] [2026-07-21T16:16:35Z · bryanbugyi34@gmail.com] (restored 2026-07-30) COMMIT: 6cd963ecd
 
 ## Dependencies
 
-- **Depends on:** [sase-8h.1](sase-8h.1.md) ✓
-- **Depends on:** [sase-8h.2](sase-8h.2.md) ✓
+- **Depends on:** [sase-8h.1](sase-8h.1.md) ✓ · ⧖ 2026-07-21
+- **Depends on:** [sase-8h.2](sase-8h.2.md) ✓ · ⧖ 2026-07-21
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-8h.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-8h.3/README.md) | [sase-8h.3](sase-8h.3.md) | 1 |
-| [bbugyi200.athena.sase-8h.3--code](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-8h.3.md#member-code) | [sase-8h.3](sase-8h.3.md) | 0 |
+| [bbugyi200.athena.sase-8h.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-8h.3.md) | [sase-8h.3](sase-8h.3.md) | 1 |
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`54e8736`](https://github.com/sase-org/sase/commit/54e8736ea7ed487b3f600ad71939316764957b43) | fix(ace): report capped commit results truthfully (sase-8h.3) | [sase-8h.3](sase-8h.3.md) | 2026-07-21 16:17:45 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`54e8736`](https://github.com/sase-org/sase/commit/54e8736ea7ed487b3f600ad71939316764957b43) | fix(ace): report capped commit results truthfully (sase-8h.3) | [sase-8h.3](sase-8h.3.md) | 2026-07-21 12:17:45 EDT |

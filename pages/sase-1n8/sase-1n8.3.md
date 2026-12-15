@@ -37,8 +37,10 @@ recovery-reason-prompt: persist every recovery reason and render a Host completi
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1n8.3][1] | Need the phase scope and design file | 2 |
 | read-by | [agent:sase-1n8.4][2] | Need existing failure owners and clean-base evidence for phase verification follow-ups | 1 |
+| read-by | [agent:sase-1nf.2][3] | Need prior phase notes on the contract-manifest failure before recording this check result | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1n8.3/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1n8.4.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1nf.2/README.md
 
 <!-- sase:referenced-by:end -->

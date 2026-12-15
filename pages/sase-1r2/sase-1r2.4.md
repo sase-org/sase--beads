@@ -21,7 +21,7 @@ advisory-lanes: make visual-test, perf-floors, tutorial-tests, and ace-page-grou
 
 ## Dependencies
 
-- **Blocks:** [sase-1r2.6](sase-1r2.6.md) ◐ · ⧖ 2026-11-03
+- **Blocks:** [sase-1r2.6](sase-1r2.6.md) ✓ · ⧖ 2026-11-03
 
 ## Agents
 

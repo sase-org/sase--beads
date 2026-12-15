@@ -43,8 +43,10 @@ core-projection: add the pure sase_core question_round projection and its projec
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1o5.2--2][1] | check notes before close | 3 |
 | read-by | [agent:sase-1o5.4--1][2] | Need prior phase follow-up note for macro terminology witness | 1 |
+| read-by | [agent:sase-1o5.land][3] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1o5.2.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1o5.4.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1o5.land/README.md
 
 <!-- sase:referenced-by:end -->

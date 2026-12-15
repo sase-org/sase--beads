@@ -42,7 +42,9 @@ found-in-text: add a pure sase-core detector for fenced code, filtered backtick 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1vd.5--1][1] | Verify the phase close recorded before final declaration | 3 |
+| read-by | [agent:sase-1vd.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1vd.5.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1vd.land/README.md
 
 <!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / sase-11q
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ▤ memory
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0lx](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0lx.md) · **Assignee:** `sase-11q` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0lx](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0lx.md) · **Assignee:** `sase-11q` · **Size:** small
 **Created:** 2026-09-16 10:01:57 EDT · **Closed:** 2026-09-16 10:36:17 EDT
 
 ## Description

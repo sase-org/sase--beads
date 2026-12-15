@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-1lh.7.5.4.3](sase-1lh.7.5.4.3.md) / sase-1lh.7.5.4.3.3
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** superseded · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.113](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.113.md) · **Assignee:** `sase-1lh.7.5.4.3.3.land`
-**Created:** 2026-10-17 14:27:19 EDT
+**Created:** 2026-10-17 14:27:19 EDT · **Closed:** 2026-10-19 08:51:03 EDT
 **Plan:** [202610/green\_gates\_ship\_0\_18\_0.md](https://github.com/sase-org/sase--plans/blob/main/202610/green_gates_ship_0_18_0.md)
 
 <!-- sase:links:start -->
@@ -54,11 +54,7 @@ Evidence: Master Gate log file:explicit:c50fd282ffcf1c8eb77aaf14; release-floor 
 
 [2026-10-18T01:53:51Z · sase-1lh.7.5.4.3.3.4.land] CHILD LANDING BLOCKER (from sase-1lh.7.5.4.3.3.4.land): The child cannot close. Its phase .1 native mode_t change introduced macOS E0617 at the two variadic openat calls; core PR #331 remains red. The child watch closed canceled with MASTER_GATE_RED and sase 0.18.0/core 0.42.0 remain unpublished. The child has a complete source/commit/drift audit and follow-up disposition note; independent New Project collision flake is now sase-1mi. A validated three-phase remaining plan separates the core repair, committed consumer pin, and publication observation. No ancestor close or done status is justified yet.
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1lh.7.5.4.3.3.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1lh.7.5.4.3.3.land.md) | [sase-1lh.7.5.4.3.3](sase-1lh.7.5.4.3.3.md) | 0 |
+[2026-10-19T12:51:03Z · sase-1mk.9.7.land] SUPERSEDED AFTER RELEASE PROOF: sase v0.18.0 is published and the compatible core, gates, install, corrected watcher, and required checks are verified. Stale release scope is superseded; preserved completed/canceled history and unrelated tracked work remain. Evidence: file:explicit:9081ec33b5a3236258f4df39.
 
 <!-- sase:referenced-by:start -->
 

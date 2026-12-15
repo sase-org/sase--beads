@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-xe.16.11.7.15](sase-xe.16.11.7.15.md) / sase-xe.16.11.7.15.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.v](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.apollo.v.md) · **Assignee:** `sase-xe.16.11.7.15.4` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.v` · **Assignee:** `sase-xe.16.11.7.15.4` · **Size:** small
 **Created:** 2026-09-13 18:38:05 EDT · **Closed:** 2026-09-14 08:37:59 EDT
 **Plan:** [202609/remote\_agents\_display\_parity.md](https://github.com/sase-org/sase--plans/blob/main/202609/remote_agents_display_parity.md)
 
@@ -26,7 +26,7 @@ published-core-adoption: wait for release-plz to publish the new core surface, r
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.sase-xe.16.11.7.15.4](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.apollo.sase-xe.16.11.7.15.4.md) | [sase-xe.16.11.7.15.4](sase-xe.16.11.7.15.4.md) | 3 |
+| [bbugyi200.apollo.sase-xe.16.11.7.15.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-xe.16.11.7.15.4/README.md) | [sase-xe.16.11.7.15.4](sase-xe.16.11.7.15.4.md) | 3 |
 
 ## Commits
 

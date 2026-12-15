@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-11e](README.md) / sase-11e.8
 
 **Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-11e.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-11e.land.md) · **Assignee:** `sase-11e.8.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-11e.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-11e.land.md) · **Assignee:** `sase-11e.8.land`
 **Created:** 2026-09-16 01:04:10 EDT
 **Plan:** [202609/axe\_routine\_job\_landing\_repairs.md](https://github.com/sase-org/sase--plans/blob/main/202609/axe_routine_job_landing_repairs.md)
 
@@ -32,12 +32,6 @@ General configuration, automation tribe identity, and public output satisfy the 
 Landing remains incomplete. Independent production-API probes after just install reproduce: (1) public generic plan/apply of missing job_timeout under existing axe.lumberjacks.checks writes a second axe.routines.checks subtree; an existing list-form job script edit fails because its source path chops.[0].script is passed to mapping-only set_at_path. (2) a same-layer ace.tribes.chop/job conflict is reported by the Rust display resolver but absent from general config inventory diagnostics; set_tribe(..., job) still silently resolves to chop. A temporary historical job assignment becomes chop on same-name update_agent_tribe_assignment. Collision checks are only logged by TUI display; shared assignment/query/reference resolution has no collision context. (3) canonical AXE input still produces duplicate chop identity and missing-description chop/lumberjack templates, and some canonical authored paths are reported as internal lumberjacks/chops paths. Unsafe whole-string output substitution is fixed and must stay removed. (4) CI core pin a7d588263e5a1c69f49dddbb2f72a138382b53a5 predates all repair bindings; master-gate and full CI build that pin, which lacks the new tribe/status entrypoints. Current linked-HEAD checks do not prove pinned or released dependency compatibility.
 
 Integration audit: fetched origin/master equals SASE HEAD. Reviewed post-start non-epic disk-reap and git-object helper splits, xprompt highlighting/LSP work and core pin update 7fe9f7d25. Keep retention preview/borrower safeguards and queue/hold semantics. Opened Telegram, chezmoi, GitHub, Neovim and research-artifacts through sase repo; no post-start commits except Neovim 3115d9d semantic-token tests. 135 existing focused config/edit/AXE CLI/doctor/status/tribe/display tests pass (6.84s), showing missing coverage rather than resolved contracts. No full landing gate claimed. epic-symbols sase-11e.8 reports no entries. Preparing only the remaining work as a four-phase child epic with parent_bead sase-11e.8; validated plan sase_plan_routine_job_final_contract_repairs.md twice with zero warnings. No epic closed, no plan marked done, and no force used. The eventual child land agent must resume this landing and then recheck all descendants/notes/readiness for parent plan sase-11e before its normal closure.
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-11e.8.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-11e.8.land.md) | [sase-11e.8](sase-11e.8.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 

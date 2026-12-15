@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-bf](README.md) / sase-bf.5
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-bf.5` · **Size:** medium
-**Created:** 2026-07-30 21:00:40 UTC · **Closed:** 2026-07-30 22:17:28 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-bf.5` · **Size:** medium
+**Created:** 2026-07-30 17:00:40 EDT · **Closed:** 2026-07-30 18:17:28 EDT
 **Plan:** [202607/structured\_sase\_variables.md](https://github.com/sase-org/sase--plans/blob/main/202607/structured_sase_variables.md)
 
 ## Description
@@ -19,7 +19,7 @@ sidecar-var-publication: accept structured values in v2 publication validation a
 
 ## Dependencies
 
-- **Depends on:** [sase-bf.1](sase-bf.1.md) ✓
+- **Depends on:** [sase-bf.1](sase-bf.1.md) ✓ · ⧖ 2026-07-30
 
 ## Agents
 
@@ -29,6 +29,6 @@ sidecar-var-publication: accept structured values in v2 publication validation a
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`b66357e`](https://github.com/sase-org/sase/commit/b66357ee238c45291b58764504232d2397f0e872) | feat(agents-sync): publish structured output variables | [sase-bf.5](sase-bf.5.md) | 2026-07-30 22:19:33 |
+| sase | [`b66357e`](https://github.com/sase-org/sase/commit/b66357ee238c45291b58764504232d2397f0e872) | feat(agents-sync): publish structured output variables | [sase-bf.5](sase-bf.5.md) | 2026-07-30 18:19:33 EDT |

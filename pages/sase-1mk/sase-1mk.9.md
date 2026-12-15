@@ -52,12 +52,6 @@ Not a blocker: the Full CI 3.12 leg ran 83-93 min against its 120-min timeout (s
 
 [2026-10-19T13:09:30Z · sase-1mk.9.7.land] PARENT LANDING COMPLETE: Re-read this epic and every direct phase note, the canceled watch verdict, and the linked plan. Phases 9.1-9.5 are done, 9.6 remains historically canceled, and nested release repair 9.7 closed normally after all release obligations passed. Release evidence: file:explicit:f26a32de792db684b7c3d8bd. PR #299 and sase v0.18.0 are published; core v0.42.1 is published; Full CI, Master Gate, Publish and fresh install passed; final sase tool run check passed. The marker-audit repair is on origin/master. Follow-ups remain accurately scoped: 1mv and v8 are open, l8/1ky were not falsely closed, and 1i5.9.1/1jz retain their independent scope. All stale 1lh/1kx/1c1 release chains were superseded. No symbols remain.
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1mk.9.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1mk.9.land.md) | [sase-1mk.9](sase-1mk.9.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

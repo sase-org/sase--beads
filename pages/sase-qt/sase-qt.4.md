@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-qt](README.md) / sase-qt.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.07j](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.07j.md) · **Assignee:** `sase-qt.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.07j](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.07j.md) · **Assignee:** `sase-qt.4` · **Size:** medium
 **Created:** 2026-08-19 08:16:38 EDT · **Closed:** 2026-08-19 10:39:14 EDT
 **Plan:** [202608/ace\_memory\_panel.md](https://github.com/sase-org/sase--plans/blob/main/202608/ace_memory_panel.md)
 

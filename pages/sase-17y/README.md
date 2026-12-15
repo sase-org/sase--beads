@@ -3,9 +3,23 @@
 [Bead Pages](../README.md) / sase-17y
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0qv](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0qv.md) · **Assignee:** `sase-17y.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0qv](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0qv.md) · **Assignee:** `sase-17y.land`
 **Created:** 2026-09-24 11:57:10 EDT · **Closed:** 2026-09-24 15:23:24 EDT
 **Plan:** [202609/bead\_relocation\_safe\_epic\_launch.md](https://github.com/sase-org/sase--plans/blob/main/202609/bead_relocation_safe_epic_launch.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/bead_relocation_safe_epic_launch.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/bead_relocation_safe_epic_launch.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -87,7 +101,7 @@ flowchart TD
 | read-by | [agent:0qz--code][1] | triaging extra symvision symbols from 17y.2 landing | 1 |
 | read-by | [agent:sase-17y.land][2] | Need the parent link | 2 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0qz.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0qz.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-17y.land/README.md
 
 <!-- sase:referenced-by:end -->

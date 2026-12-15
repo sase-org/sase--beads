@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-vw](README.md) / sase-vw.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-vk.land.w1.w0](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-vk.land.w1.w0.md) · **Assignee:** `sase-vw.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-vk.land.w1.w0](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-vk.land.w1.w0.md) · **Assignee:** `sase-vw.4` · **Size:** medium
 **Created:** 2026-08-30 10:02:17 EDT · **Closed:** 2026-08-30 11:59:31 EDT
 **Plan:** [202608/memory\_link\_strategies.md](https://github.com/sase-org/sase--plans/blob/main/202608/memory_link_strategies.md)
 

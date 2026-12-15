@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-b0](README.md) / sase-b0.5
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b0.5` · **Size:** medium
-**Created:** 2026-07-29 23:14:06 UTC · **Closed:** 2026-07-30 01:03:41 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b0.5` · **Size:** medium
+**Created:** 2026-07-29 19:14:06 EDT · **Closed:** 2026-07-29 21:03:41 EDT
 **Plan:** [202607/artifacts\_files\_subtab.md](https://github.com/sase-org/sase--plans/blob/main/202607/artifacts_files_subtab.md)
 
 ## Description
@@ -17,8 +17,8 @@ open-actions: implement smart enter dispatch — preview reader for text-like fi
 
 ## Dependencies
 
-- **Depends on:** [sase-b0.2](sase-b0.2.md) ✓
-- **Blocks:** [sase-b0.6](sase-b0.6.md) ✓
+- **Depends on:** [sase-b0.2](sase-b0.2.md) ✓ · ⧖ 2026-07-29
+- **Blocks:** [sase-b0.6](sase-b0.6.md) ✓ · ⧖ 2026-07-29
 
 ## Agents
 
@@ -28,6 +28,6 @@ open-actions: implement smart enter dispatch — preview reader for text-like fi
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`f5df5e1`](https://github.com/sase-org/sase/commit/f5df5e12221c5da96fdd9f542ce481ee2f327914) | feat(ace): add artifact file open actions | [sase-b0.5](sase-b0.5.md) | 2026-07-30 01:05:36 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`f5df5e1`](https://github.com/sase-org/sase/commit/f5df5e12221c5da96fdd9f542ce481ee2f327914) | feat(ace): add artifact file open actions | [sase-b0.5](sase-b0.5.md) | 2026-07-29 21:05:36 EDT |

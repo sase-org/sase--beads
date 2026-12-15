@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-b4](README.md) / sase-b4.1
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b4.1` · **Size:** medium
-**Created:** 2026-07-30 11:15:04 UTC · **Closed:** 2026-07-30 11:25:22 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b4.1` · **Size:** medium
+**Created:** 2026-07-30 07:15:04 EDT · **Closed:** 2026-07-30 07:25:22 EDT
 **Plan:** [202607/at\_reference\_file\_row\_gate.md](https://github.com/sase-org/sase--plans/blob/main/202607/at_reference_file_row_gate.md)
 
 ## Description
@@ -19,8 +19,8 @@ core-gate: add an at-reference menu options wire plus a `files_suppressed` menu 
 
 ## Dependencies
 
-- **Blocks:** [sase-b4.2](sase-b4.2.md) ✓
-- **Blocks:** [sase-b4.3](sase-b4.3.md) ✓
+- **Blocks:** [sase-b4.2](sase-b4.2.md) ✓ · ⧖ 2026-07-30
+- **Blocks:** [sase-b4.3](sase-b4.3.md) ✓ · ⧖ 2026-07-30
 
 ## Agents
 
@@ -30,6 +30,6 @@ core-gate: add an at-reference menu options wire plus a `files_suppressed` menu 
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`sase-core@4e61ad0`](https://github.com/sase-org/sase-core/commit/4e61ad05ed30824e827e50a3d2d99cfca82200ef) | feat(editor): gate file reference rows behind explicit opt-in | [sase-b4.1](sase-b4.1.md) | 2026-07-30 11:27:44 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@4e61ad0`](https://github.com/sase-org/sase-core/commit/4e61ad05ed30824e827e50a3d2d99cfca82200ef) | feat(editor): gate file reference rows behind explicit opt-in | [sase-b4.1](sase-b4.1.md) | 2026-07-30 07:27:44 EDT |

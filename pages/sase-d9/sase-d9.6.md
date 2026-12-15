@@ -4,7 +4,7 @@
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.r3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.r3/README.md) · **Assignee:** `sase-d9.6` · **Size:** medium
-**Created:** 2026-08-01 12:39:44 UTC · **Closed:** 2026-08-01 14:17:56 UTC
+**Created:** 2026-08-01 08:39:44 EDT · **Closed:** 2026-08-01 10:17:56 EDT
 **Plan:** [202608/clan\_summary\_view\_hints.md](https://github.com/sase-org/sase--plans/blob/main/202608/clan_summary_view_hints.md)
 
 ## Description
@@ -27,9 +27,9 @@ resolve: compute a token-to-absolute-path index off-thread during clan enrichmen
 
 ## Dependencies
 
-- **Depends on:** [sase-d9.2](sase-d9.2.md) ✓
-- **Depends on:** [sase-d9.3](sase-d9.3.md) ✓
-- **Blocks:** [sase-d9.7](sase-d9.7.md) ✓
+- **Depends on:** [sase-d9.2](sase-d9.2.md) ✓ · ⧖ 2026-08-01
+- **Depends on:** [sase-d9.3](sase-d9.3.md) ✓ · ⧖ 2026-08-01
+- **Blocks:** [sase-d9.7](sase-d9.7.md) ✓ · ⧖ 2026-08-01
 
 ## Agents
 
@@ -39,6 +39,6 @@ resolve: compute a token-to-absolute-path index off-thread during clan enrichmen
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`d1f55ce`](https://github.com/sase-org/sase/commit/d1f55cec31a7ce1a97ec0030c8e7c9853cfe4be6) | feat(tui): resolve clan hint paths off-thread | [sase-d9.6](sase-d9.6.md) | 2026-08-01 14:20:59 |
+| sase | [`d1f55ce`](https://github.com/sase-org/sase/commit/d1f55cec31a7ce1a97ec0030c8e7c9853cfe4be6) | feat(tui): resolve clan hint paths off-thread | [sase-d9.6](sase-d9.6.md) | 2026-08-01 10:20:59 EDT |

@@ -42,12 +42,6 @@ fixed-soak: continue the retained fixed-code instances through 24 post-warmup ho
 
 - **Depends on:** [sase-1nf.14.1.7](sase-1nf.14.1.7.md) ✓ · ⧖ 2026-10-24
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1nf.14.1.8](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1nf.14.1.8.md) | [sase-1nf.14.1.8](sase-1nf.14.1.8.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

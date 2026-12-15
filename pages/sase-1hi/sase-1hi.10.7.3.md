@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1hi.10.7](sase-1hi.10.7.md) / sase-1hi.10.7.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.sase-1hi.10.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1hi.10.land.md) · **Assignee:** `sase-1hi.10.7.3` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.sase-1hi.10.land` · **Assignee:** `sase-1hi.10.7.3` · **Size:** large
 **Created:** 2026-10-08 13:17:05 EDT · **Closed:** 2026-10-08 15:46:57 EDT
 **Plan:** [202610/plan\_decisions\_landing\_finish.md](https://github.com/sase-org/sase--plans/blob/main/202610/plan_decisions_landing_finish.md)
 
@@ -41,6 +41,6 @@ tui: scope Verdict CSS so all five tale controls and every epic control sit insi
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1hi.10.7.3--3][1] | continue ace_verdict_rail implementation after monitor check failures | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1hi.10.7.3.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1hi.10.7.3.md
 
 <!-- sase:referenced-by:end -->

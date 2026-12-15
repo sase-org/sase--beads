@@ -3,9 +3,23 @@
 [Bead Pages](../README.md) / sase-qd
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.06w](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.06w.md) · **Assignee:** `sase-qd.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.06w](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.06w.md) · **Assignee:** `sase-qd.land`
 **Created:** 2026-08-18 18:14:39 EDT · **Closed:** 2026-08-18 21:27:13 EDT
 **Plan:** [202608/projects\_tab\_current\_project.md](https://github.com/sase-org/sase--plans/blob/main/202608/projects_tab_current_project.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/projects_tab_current_project.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:sase-qo][2] | in-progress epic 'Show and set the current project from the Admin Center Projects tab'. Topical overlap only: this flake is on the Projects-tab Workspaces sub-tab, but the suspected race is first-open current-project seed (closed epic sa... |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/projects_tab_current_project.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-qo/README.md
+
+<!-- sase:links:end -->
 
 ## Description
 

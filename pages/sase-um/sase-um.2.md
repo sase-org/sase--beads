@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-um](README.md) / sase-um.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0ek](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0ek.md) · **Assignee:** `sase-um.2` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0ek](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0ek.md) · **Assignee:** `sase-um.2` · **Size:** large
 **Created:** 2026-08-26 19:12:24 EDT · **Closed:** 2026-08-26 19:50:26 EDT
 **Plan:** [202608/release\_gate\_liveness.md](https://github.com/sase-org/sase--plans/blob/main/202608/release_gate_liveness.md)
 
@@ -23,4 +23,4 @@ chop: teach ci_watch a gating_workflows allowlist evaluated against HEAD-scoped 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-um.2](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-um.2.md) | [sase-um.2](sase-um.2.md) | 0 |
+| [bbugyi200.athena.sase-um.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-um.2.md) | [sase-um.2](sase-um.2.md) | 0 |

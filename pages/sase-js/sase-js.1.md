@@ -25,7 +25,7 @@ core: define the versioned provider/entry/resolution/use wire types, the closed 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-js.1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-js.1.md) | [sase-js.1](sase-js.1.md) | 2 |
+| [bbugyi200.athena.sase-js.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-js.1.md) | [sase-js.1](sase-js.1.md) | 2 |
 
 ## Commits
 

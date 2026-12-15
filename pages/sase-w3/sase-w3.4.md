@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-w3](README.md) / sase-w3.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.b](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.apollo.b.md) · **Assignee:** `sase-w3.4` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.b` · **Assignee:** `sase-w3.4` · **Size:** large
 **Created:** 2026-09-03 12:48:31 EDT · **Closed:** 2026-09-04 10:57:05 EDT
 **Plan:** [202609/link\_follow\_reliability.md](https://github.com/sase-org/sase--plans/blob/main/202609/link_follow_reliability.md)
 
@@ -33,3 +33,15 @@ reveal-ladder: replace the old fallback rungs with an ordered ladder (fold expan
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`0f66320`](https://github.com/sase-org/sase/commit/0f66320dffd890e83975d016e0d18c8b2e4d5b39) | feat(tui): add host-owned artifact link reveal ladder | [sase-w3.4](sase-w3.4.md) | 2026-09-04 10:59:05 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:127.w0--code][1] | Need the reveal-ladder phase scope to route the pending-query selection race | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.127.w0.md
+
+<!-- sase:referenced-by:end -->

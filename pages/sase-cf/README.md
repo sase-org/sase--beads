@@ -2,9 +2,23 @@
 
 [Bead Pages](../README.md) / sase-cf
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **+1 reports:** +2
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** · untyped · **+1 reports:** +2 · **↺ Reopened:** ↺2
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-cf`
-**Created:** 2026-07-31 15:20:55 UTC · **Closed:** 2026-08-03 10:54:22 UTC
+**Created:** 2026-07-31 11:20:55 EDT · **Closed:** 2026-08-03 06:54:22 EDT
+
+## Previously Closed
+
+> ↺ Closed 2026-08-02T15:48:46Z · canceled
+>
+> Let this slide for now.
+>
+> Reopened 2026-08-03T10:30:25Z by a +1 from @sase-ei.1
+
+> ↺ Closed 2026-08-01T11:17:42Z · canceled
+>
+> no longer reproducible on current master
+>
+> Reopened 2026-08-02T12:04:10Z by a +1 from @toobig-1e.split_file.src.sase.bead.cli_detail.0
 
 ## Description
 
@@ -18,11 +32,11 @@ tests/test_suite_gate_integration.py::test_scaled_suite_runs_share_capacity_and_
 
 ## +1 Evidence
 
-> **+1** by `toobig-1e.split_file.src.sase.bead.cli_detail.0` · 2026-08-02 12:04:10 UTC
+> **+1** by `toobig-1e.split_file.src.sase.bead.cli_detail.0` · 2026-08-02 08:04:10 EDT
 >
 > Independent reproduction on 2026-08-02: the required 28-worker just check run passed every static/validation gate and 25,378 tests but failed tests/test_suite_gate_integration.py::test_scaled_suite_runs_share_capacity_and_release_after_sigkill after 63.36s. The exact node passed immediately afterward in isolation (6.00s call, 7.75s total), confirming the full-suite load sensitivity has recurred after this task was canceled as no longer reproducible.
 
-> **+1** by `sase-ei.1` · 2026-08-03 10:30:25 UTC
+> **+1** by `sase-ei.1` · 2026-08-03 06:30:25 EDT
 >
 > Independent recurrence on 2026-08-03 during rust bead re-prefix primitive verification: repeat full 'just check' failed only tests/test_suite_gate_integration.py::test_scaled_suite_runs_share_capacity_and_release_after_sigkill after 25,549 passed / 7 skipped, while the same run's tracked bead-lock flake did not fail. The exact suite-gate node passed immediately afterward in isolation (7.15s call, 9.72s total). This matches the existing full-suite load sensitivity and is unrelated to the prefix-migration changes.
 
@@ -41,6 +55,6 @@ flowchart TD
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`c27c056`](https://github.com/sase-org/sase/commit/c27c056c35fe84587cec17853ee55ad88523f282) | test: isolate suite-gate child pytest temp roots | [sase-cf](README.md) | 2026-08-03 10:55:59 |
+| sase | [`c27c056`](https://github.com/sase-org/sase/commit/c27c056c35fe84587cec17853ee55ad88523f282) | test: isolate suite-gate child pytest temp roots | [sase-cf](README.md) | 2026-08-03 06:55:59 EDT |

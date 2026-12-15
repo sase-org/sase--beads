@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-90](README.md) / sase-90.3
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-90.3` · **Size:** medium
-**Created:** 2026-07-24 23:29:43 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-90.3` · **Size:** medium
+**Created:** 2026-07-24 19:29:43 EDT
 **Plan:** [sase/repos/plans/202607/artifacts\_chats\_subtab.md](https://github.com/sase-org/sase--plans/blob/main/sase/repos/plans/202607/artifacts_chats_subtab.md)
 
 ## Description
@@ -13,13 +13,13 @@
 
 ## Notes
 
-COMMIT: ec79f1bc2
+[2026-07-25T00:09:10Z · bryanbugyi34@gmail.com] COMMIT: ec79f1bc2
 
 ## Dependencies
 
-- **Depends on:** [sase-90.1](sase-90.1.md) ✓
-- **Blocks:** [sase-90.4](sase-90.4.md) ✓
-- **Blocks:** [sase-90.5](sase-90.5.md) ✓
+- **Depends on:** [sase-90.1](sase-90.1.md) ✓ · ⧖ 2026-07-24
+- **Blocks:** [sase-90.4](sase-90.4.md) ✓ · ⧖ 2026-07-24
+- **Blocks:** [sase-90.5](sase-90.5.md) ✓ · ⧖ 2026-07-24
 
 ## Agents
 
@@ -29,6 +29,6 @@ COMMIT: ec79f1bc2
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`7bb87b1`](https://github.com/sase-org/sase/commit/7bb87b1f54e9ed4da661fe169e11948740dfa595) | feat(history): add provenance-aware chat catalog (sase-90.3) | [sase-90.3](sase-90.3.md) | 2026-07-25 00:09:15 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`7bb87b1`](https://github.com/sase-org/sase/commit/7bb87b1f54e9ed4da661fe169e11948740dfa595) | feat(history): add provenance-aware chat catalog (sase-90.3) | [sase-90.3](sase-90.3.md) | 2026-07-24 20:09:15 EDT |

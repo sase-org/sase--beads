@@ -29,24 +29,20 @@ apply: implement the gate-only executor: re-checks, journaling, chunks of at mos
 - **Depends on:** [sase-1rs.6](sase-1rs.6.md) ✓ · ⧖ 2026-11-07
 - **Blocks:** [sase-1rs.9](sase-1rs.9.md) ✓ · ⧖ 2026-11-07
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1rs.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rs.8/README.md) | [sase-1rs.8](sase-1rs.8.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1rs.6][1] | Check parallel phases' assumptions about the changesets API (frozen doc, store, render) | 2 |
-| read-by | [agent:sase-1rs.8][2] | Confirm notes recorded before closing | 2 |
-| read-by | [agent:sase-1rs.9][3] | Check notes the apply/changesets phases left for the propose phase | 1 |
+| read-by | [agent:sase-1rs.10][1] | Check sibling phase notes for skill-docs inputs (probe results, follow-ups) | 1 |
+| read-by | [agent:sase-1rs.6][2] | Check parallel phases' assumptions about the changesets API (frozen doc, store, render) | 2 |
+| read-by | [agent:sase-1rs.8][3] | Confirm notes recorded before closing | 2 |
+| read-by | [agent:sase-1rs.9][4] | Check notes the apply/changesets phases left for the propose phase | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rs.6/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rs.8/README.md
-[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rs.9/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rs.10/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rs.6/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rs.8/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rs.9/README.md
 
 <!-- sase:referenced-by:end -->

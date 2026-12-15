@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-8i](README.md) / sase-8i.3
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-8i.3` · **Size:** medium
-**Created:** 2026-07-21 14:39:35 UTC · **Closed:** 2026-07-21 16:11:58 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-8i.3` · **Size:** medium
+**Created:** 2026-07-21 10:39:35 EDT · **Closed:** 2026-07-21 12:11:58 EDT
 **Plan:** [202607/race\_free\_epic\_clan\_summaries.md](https://github.com/sase-org/sase--plans/blob/main/202607/race_free_epic_clan_summaries.md)
 
 ## Description
@@ -13,21 +13,20 @@
 
 ## Notes
 
-COMMIT: 348b385dd
+[2026-07-21T16:12:44Z · bryanbugyi34@gmail.com] COMMIT: 348b385dd
 
 ## Dependencies
 
-- **Depends on:** [sase-8i.2](sase-8i.2.md) ✓
+- **Depends on:** [sase-8i.2](sase-8i.2.md) ✓ · ⧖ 2026-07-21
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-8i.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-8i.3/README.md) | [sase-8i.3](sase-8i.3.md) | 1 |
-| [bbugyi200.athena.sase-8i.3--code](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-8i.3.md#member-code) | [sase-8i.3](sase-8i.3.md) | 0 |
+| [bbugyi200.athena.sase-8i.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-8i.3.md) | [sase-8i.3](sase-8i.3.md) | 1 |
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`865d5c1`](https://github.com/sase-org/sase/commit/865d5c191e7fcecf6f7f96c9f1ba2732d6436d6b) | fix: refresh clan summaries after workspace preparation (sase-8i.3) | [sase-8i.3](sase-8i.3.md) | 2026-07-21 16:12:48 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`865d5c1`](https://github.com/sase-org/sase/commit/865d5c191e7fcecf6f7f96c9f1ba2732d6436d6b) | fix: refresh clan summaries after workspace preparation (sase-8i.3) | [sase-8i.3](sase-8i.3.md) | 2026-07-21 12:12:48 EDT |

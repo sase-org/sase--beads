@@ -7,6 +7,20 @@
 **Created:** 2026-08-10 14:49:25 EDT · **Closed:** 2026-08-10 19:15:34 EDT
 **Plan:** [202608/snippet\_target\_mode.md](https://github.com/sase-org/sase--plans/blob/main/202608/snippet_target_mode.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/snippet_target_mode.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:sase-jc][2] | the epic that added ace.snippet_config_path and resolve_snippet_save_target(); its plan (plans:202608/snippet_target_mode.md, phase 'target') specifies the six resolution rules this task proposes to extend, and its phase bead sase-j3.1 c... |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/snippet_target_mode.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-jc/README.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Authoring and editing an ACE snippet is a first-class prompt-bar loop: `gt` / `Ctrl+G t` asks for the trigger name with live collision evidence, opens one visibly distinct snippet pane at the bottom of the prompt input stack (pre-filled with the existing definition when the trigger already exists), and `<enter>` saves it to the user's configured snippet config file — showing a real diff before writing and offering exactly the follow-up actions that file needs — after which the pane disappears and the cursor returns to precisely where it was.

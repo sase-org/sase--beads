@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-13i](README.md) / sase-13i.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0ns](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0ns.md) · **Assignee:** `sase-13i.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0ns](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0ns.md) · **Assignee:** `sase-13i.3` · **Size:** medium
 **Created:** 2026-09-19 10:43:15 EDT · **Closed:** 2026-09-20 06:48:44 EDT
 **Plan:** [202609/epic\_tribe\_panel\_flicker.md](https://github.com/sase-org/sase--plans/blob/main/202609/epic_tribe_panel_flicker.md)
 

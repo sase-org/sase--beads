@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / sase-yz
 
 **Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0hd.f1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0hd.f1.md) · **Assignee:** `sase-yz.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0hd.f1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0hd.f1.md) · **Assignee:** `sase-yz.land`
 **Created:** 2026-09-09 12:39:14 EDT
 **Plan:** [202609/usage\_collector\_health\_and\_drift\_resilience.md](https://github.com/sase-org/sase--plans/blob/main/202609/usage_collector_health_and_drift_resilience.md)
 
@@ -22,6 +22,14 @@
 ## Description
 
 Provider usage collection classifies and survives vendor CLI drift, exposes an honest per-collector health state derived from failure streaks, and ACE shows a calm, distinct visual indicator whenever a collector is failing consistently.
+
+## Notes
+
+[2026-09-14T01:59:58Z · sase-zt.6.5.land] DISCOVERED ISSUE: PROPOSED BY sase-zt.6.5.3 note #6. Current selection-health reports tests/test_usage_probe_codex.py::test_registered_hook_runs_through_isolated_probe from dirty-tree full-lane records; it passed the phase final full test-cost run. No exact task matched. Routed here because this active epic owns collector probe health and vendor-drift resilience; this is historical gate evidence, not a fresh reproduction.
+
+[2026-09-14T02:06:00Z · sase-zt.6.5.land] NODE-ID UPDATE for the sase-zt.6.5.3 note #6 proposal routed here: the current collectable ID is tests/llm_provider/test_codex_usage_probe.py::test_registered_hook_runs_through_isolated_probe.
+
+[2026-09-26T18:32:44Z · sase-19x.land] DISCOVERED ISSUE: Proposed by sase-19x.5 note #4 during an unrelated full-suite check: tests/llm_provider/test_grok_usage_probe.py::test_grok_usage_probe_omitted_zero_unified_weekly_is_complete and ::test_grok_usage_probe_omitted_zero_unified_monthly_and_explicit_zero failed under loaded parallel execution and passed focused on the unchanged tree. These omitted-zero probe tests were added by the usage collector work (afc52262f4, with later db535fabda fix); active epic sase-yz owns collector probe resilience. Fail rate unknown beyond this full-suite fail/focused pass.
 
 ## Phases
 

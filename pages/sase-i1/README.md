@@ -2,10 +2,22 @@
 
 [Bead Pages](../README.md) / sase-i1
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.w8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.w8/README.md) · **Assignee:** `sase-i1.land`
-**Created:** 2026-08-09 07:40:29 EDT
+**Created:** 2026-08-09 07:40:29 EDT · **Closed:** 2026-08-11 06:12:28 EDT
 **Plan:** [202608/bead\_search\_regex.md](https://github.com/sase-org/sase--plans/blob/main/202608/bead_search_regex.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/bead_search_regex.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/bead_search_regex.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -17,27 +29,29 @@
 
 [2026-08-09T13:04:32Z · sase-i1.land] LANDING VERIFICATION: blocked after full child-note, source, commit, release, and post-start integration audit. Normal dependency sync still installs allowed core 0.21.1 and 14 focused Python CLI/facade tests fail on the new regex keyword. Core 0.21.2 focused tests pass but pin three plan violations found in source and direct reproduction: literal truth builds highlight offsets instead of using the cheap contains path, zero-width regexes match no beads, and invalid-pattern text differs between fast and fallback lanes. Release/floor work remains epic work. Follow-ups: commit resume already attached to active epic sase-hn.8; VCS flakes already tracked by sase-hk, sase-cw, and sase-h8; plan-approval flake already on sase-ct; baseline-only observation declined as non-independent evidence; pre-existing snippet parity filed as ready medium task sase-i4. Remaining work and mandatory close, Symvision, and plan-done finalizer are in validated epic plan sase_plan_bead_search_regex_landing.md.
 
+[2026-08-11T10:12:28Z · xr] OWNER-DIRECTED CLOSE (audit of open epics with no open child phases, 2026-08-11). sase-i1.land blocked this epic's first landing and routed the remaining work into corrective epic sase-i1.4 ('Finish and land opt-in regex bead search'), which is CLOSED with resolution done; both linked plans are status: done. Every blocker that land agent named has a recorded disposition: the core floor/release gap was epic work completed under sase-i1.4, the commit-resume publication failure was attached to sase-hn.8, the VCS-tag flakes are tracked by sase-hk/sase-cw/sase-j7, and the pre-existing compact-snippet parity gap became task sase-i4 (now CLOSED). No unresolved residue is attributed to this epic.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [sase-i1.1](sase-i1.1.md) | Rust core regex matcher and fast-path flag | ✓ closed | medium | 2026-08-09 | 1 | 1 |
-| [sase-i1.2](sase-i1.2.md) | Adopt the released core in the sase dependency floor | ✓ closed | small | 2026-08-09 | 1 | 0 |
+| [sase-i1.2](sase-i1.2.md) | Adopt the released core in the sase dependency floor | ✓ closed | small | 2026-08-09 | 0 | 0 |
 | [sase-i1.3](sase-i1.3.md) | Python CLI flag, rendering, tests, and docs | ✓ closed | medium | 2026-08-09 | 1 | 1 |
 
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["sase-i1: Opt-in regex mode for sase bead search [in_progress]"]
+    n0["sase-i1: Opt-in regex mode for sase bead search [closed]"]
     n1["sase-i1.1: Rust core regex matcher and fast-path flag [closed]"]
     n2["sase-i1.2: Adopt the released core in the sase dependency floor [closed]"]
     n3["sase-i1.3: Python CLI flag, rendering, tests, and docs [closed]"]
-    n4["sase-i1.4: Finish and land opt-in regex bead search [in_progress]"]
+    n4["sase-i1.4: Finish and land opt-in regex bead search [closed]"]
     n5["sase-i1.4.1: Restore the published binding floor [closed]"]
     n6["sase-i1.4.2: Correct core match semantics and the literal fast path [closed]"]
     n7["sase-i1.4.3: Adopt the corrected core release and verify both lanes [closed]"]
-    n8["sase-i1.4.4: Verify and close epic sase-i1 [in_progress]"]
+    n8["sase-i1.4.4: Verify and close epic sase-i1 [closed]"]
     n0 --> n1
     n0 --> n2
     n0 --> n3
@@ -58,14 +72,10 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-i1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-i1.1/README.md) | [sase-i1.1](sase-i1.1.md) | 1 |
-| [bbugyi200.athena.sase-i1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-i1.2/README.md) | [sase-i1.2](sase-i1.2.md) | 0 |
 | [bbugyi200.athena.sase-i1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-i1.3/README.md) | [sase-i1.3](sase-i1.3.md) | 1 |
-| [bbugyi200.athena.sase-i1.4.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-i1.4.1/README.md) | [sase-i1.4.1](sase-i1.4.1.md) | 0 |
 | [bbugyi200.athena.sase-i1.4.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-i1.4.2/README.md) | [sase-i1.4.2](sase-i1.4.2.md) | 1 |
 | [bbugyi200.athena.sase-i1.4.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-i1.4.3/README.md) | [sase-i1.4.3](sase-i1.4.3.md) | 1 |
 | [bbugyi200.athena.sase-i1.4.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-i1.4.4/README.md) | [sase-i1.4.4](sase-i1.4.4.md) | 1 |
-| [bbugyi200.athena.sase-i1.4.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-i1.4.land/README.md) | [sase-i1.4](sase-i1.4.md) | 0 |
-| [bbugyi200.athena.sase-i1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-i1.land/README.md) | [sase-i1](README.md) | 0 |
 
 ## Commits
 

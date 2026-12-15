@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-bd.9](sase-bd.9.md) / sase-bd.9.1
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-bd.9.1` · **Size:** small
-**Created:** 2026-07-30 20:14:45 UTC · **Closed:** 2026-07-30 20:21:57 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-bd.9.1` · **Size:** small
+**Created:** 2026-07-30 16:14:45 EDT · **Closed:** 2026-07-30 16:21:57 EDT
 **Plan:** [202607/bead\_close\_integrity\_landing.md](https://github.com/sase-org/sase--plans/blob/main/202607/bead_close_integrity_landing.md)
 
 ## Description
@@ -17,7 +17,7 @@ core-clippy: fix the `clippy::question_mark` denial in the doctor reader that ha
 
 ## Dependencies
 
-- **Blocks:** [sase-bd.9.2](sase-bd.9.2.md) ✓
+- **Blocks:** [sase-bd.9.2](sase-bd.9.2.md) ✓ · ⧖ 2026-07-30
 
 ## Agents
 
@@ -27,6 +27,6 @@ core-clippy: fix the `clippy::question_mark` denial in the doctor reader that ha
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase-core | [`sase-core@407965e`](https://github.com/sase-org/sase-core/commit/407965ef793c629511d972e3c30f9a767a1cd898) | fix(bead): satisfy clippy in the doctor reader | [sase-bd.9.1](sase-bd.9.1.md) | 2026-07-30 20:22:53 |
+| sase-core | [`sase-core@407965e`](https://github.com/sase-org/sase-core/commit/407965ef793c629511d972e3c30f9a767a1cd898) | fix(bead): satisfy clippy in the doctor reader | [sase-bd.9.1](sase-bd.9.1.md) | 2026-07-30 16:22:53 EDT |

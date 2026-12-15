@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-x8](README.md) / sase-x8.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0gj.f0.f0](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0gj.f0.f0.md) · **Assignee:** `sase-x8.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0gj.f0.f0](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0gj.f0.f0.md) · **Assignee:** `sase-x8.3` · **Size:** medium
 **Created:** 2026-09-05 19:26:21 EDT · **Closed:** 2026-09-05 22:19:00 EDT
 **Plan:** [202609/wait\_artifacts.md](https://github.com/sase-org/sase--plans/blob/main/202609/wait_artifacts.md)
 
@@ -18,15 +18,3 @@ research-handoff: register reports through the existing artifact command, replac
 ## Dependencies
 
 - **Depends on:** [sase-x8.2](sase-x8.2.md) ✓ · ⧖ 2026-09-05
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-x8.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-x8.3/README.md) | [sase-x8.3](sase-x8.3.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| sase-research-artifacts | [`sase-research-artifacts@babfb46`](https://github.com/sase-org/sase-research-artifacts/commit/babfb46eebf7fe47047ef89034a6456cd8474d8b) | feat(xprompts): hand research reports to the lead via wait.artifacts | [sase-x8.3](sase-x8.3.md) | 2026-09-05 22:19:52 EDT |

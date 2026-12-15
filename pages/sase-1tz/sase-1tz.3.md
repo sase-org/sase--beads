@@ -42,12 +42,6 @@ The focused suites passed 278/278 on HEAD f6b4344d87. Follow-up triage is in the
 - **Depends on:** [sase-1tz.2](sase-1tz.2.md) ✓ · ⧖ 2026-11-19
 - **Blocks:** [sase-1tz.4](sase-1tz.4.md) ✓ · ⧖ 2026-11-19
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1tz.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1tz.3.md) | [sase-1tz.3](sase-1tz.3.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -55,7 +49,9 @@ The focused suites passed 278/278 on HEAD f6b4344d87. Follow-up triage is in the
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1tz.3.1.land][1] | Need the parent link and phase scope/notes | 2 |
+| read-by | [agent:sase-1tz.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1tz.3.1.land/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1tz.land/README.md
 
 <!-- sase:referenced-by:end -->

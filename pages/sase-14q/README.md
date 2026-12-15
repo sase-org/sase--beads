@@ -2,9 +2,17 @@
 
 [Bead Pages](../README.md) / sase-14q
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ⨯ bug · **+1 reports:** +3
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.18--code` · **Assignee:** `sase-14q` · **Size:** small
-**Created:** 2026-09-20 18:52:24 EDT · **Closed:** 2026-09-21 10:07:00 EDT
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ⨯ bug · **+1 reports:** +5 · **↺ Reopened:** ↺1
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.18--code` · **Size:** small
+**Created:** 2026-09-20 18:52:24 EDT · **Closed:** 2026-09-21 19:52:44 EDT
+
+## Previously Closed
+
+> ↺ Closed 2026-09-21T14:07:00Z · done
+>
+> (none)
+>
+> Reopened 2026-09-21T23:51:49Z by a +1 from @sase-14y.land
 
 <!-- sase:links:start -->
 
@@ -13,6 +21,8 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | related | [bead:sase-144][1] | Different root cause, same class: snapshot goldens capturing live host state |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-144/README.md
 
@@ -47,6 +57,10 @@ Goldens that are correct in CI/quiet hosts are reported as drifted locally, and 
 
 [2026-09-21T14:07:00Z · sase-14q] patch_startup_loaders now no-ops UsageRefreshFallbackMixin._schedule_usage_refresh_fallback and ProcObserver.start (with bind asserts), so no live usage-refresh proc or host store state can render the top-bar gear chip; seeded proc-shell projections still apply afterwards. Verified: new tests/ace/tui/visual/test_ace_png_snapshot_startup.py 3 passed; just fix-tui-screenshots --check clean for update_panel + post_update_toast (4 unchanged), agents_proc_shells (3 unchanged), agents_auto_approve (6 unchanged) on a host with codex/claude/gemini CLIs. Pre-existing just-check mypy failure in src/sase/dev_update/prebuild.py (reproduced pristine via stash) routed to sase-th as DISCOVERED ISSUE.
 
+[2026-09-21T14:48:41Z · sase-11y.11.land] sase-11y.11.land's +1 postdates the 2026-09-21T14:07:00Z close, but its observation window does not, so the reopen was withheld and the bead was left closed. Re-file with --verified-after-close if this reproduces on a tree that already contains the close.
+
+[2026-09-21T23:52:44Z · sase-14y.land] Restoring the 2026-09-21T14:07Z close: the sase-14y.land +1 reopened this only because its observation window defaulted to the land agent's session start; the underlying observations (sase-14y.1 #2, sase-14y.2 #4/#5) predate the fix, and post-fix banking at dd1d49bf5 succeeded. No post-close reproduction.
+
 ## +1 Evidence
 
 > **+1** by `0s.f0.f0--code` · 2026-09-20 22:09:28 EDT
@@ -63,6 +77,16 @@ Goldens that are correct in CI/quiet hosts are reported as drifted locally, and 
 > **Observed since:** 2026-09-21 09:03:09 EDT
 >
 > Corroborated from sase-14j.5 (phase of epic sase-14j, note #3, 2026-09-20): while regenerating the Beads: sub-section goldens (agents_task_bead_notes / agents_phase_bead_context / agents_phase_bead_and_plan_context 120x40), the phase worker saw the top-bar proc gear badge flake goldens whenever any agent had a running proc, and left the goldens for a quiet-env regen because of it. That worker attributed it to the capture reading the live proc store. This task's evidence says isolating SASE_HOME does not remove the chip, so whoever fixes this should confirm both paths (harness-started usage-refresh proc and any live proc-store read) are pinned off, so the ProcIndicator is hermetic in visual captures.
+
+> **+1** by `sase-11y.11.land` · 2026-09-21 10:48:39 EDT
+> **Observed since:** 2026-09-21 09:56:29 EDT
+>
+> Observed by phase sase-11y.11.2 on 2026-09-21 ~08:47 EDT (before this close) while regenerating Services-tab/help/onboarding goldens with just fix-tui-screenshots: (1) the top-strip proc badge rendered at capture and was gone by the verify pass, failing the determinism gate intermittently; (2) visual runs tripped the tmp-leak guard on sase-codex-usage-* temp dirs (TemporaryDirectory in src/sase/llm_provider/usage/codex_collector.py:72), because the AceApp usage refresh spawned codex app-server probes whose temp cwd outlived test teardown. Both come from live usage-refresh collection during visual captures, which this bead's patch_startup_loaders fix neutralizes. Recorded as corroboration only; not re-verified on a tree containing the close.
+
+> **+1** by `sase-14y.land` · 2026-09-21 19:51:49 EDT
+> **Observed since:** 2026-09-21 19:45:25 EDT
+>
+> Proposed by sase-14y.1 note #2 and sase-14y.2 notes #4/#5 (2026-09-21, before/around the 14:07Z close): a transient ~5-cell top-bar element at row 3 right (y~67-90) broke fix-tui-screenshots determinism verify on pristine trees (artifacts_split, waiting single_bead_labels/missing_target_row/tribe_target_row); phase agent suspected ProcIndicator racing background work — same signature as this bead. Later takeover banking at dd1d49bf5 succeeded, consistent with the fix. Routed by sase-14y land agent.
 
 ## Lineage
 
@@ -82,3 +106,15 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`13467a5`](https://github.com/sase-org/sase/commit/13467a570f3d7f4ad839519098ca5e9bde49d671) | fix(tui): pin usage-refresh fallback and proc observer off in PNG snapshot harness | [sase-14q](README.md) | 2026-09-21 10:09:17 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:0ov--code][1] | Check whether PNG drift report duplicates the stale wait/tmux goldens | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0ov.md
+
+<!-- sase:referenced-by:end -->

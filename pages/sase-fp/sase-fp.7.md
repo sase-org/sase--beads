@@ -28,7 +28,7 @@ policy: obtain live user permission, then record the two-speed verification cont
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-fp.7](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-fp.7.md) | [sase-fp.7](sase-fp.7.md) | 1 |
+| [bbugyi200.athena.sase-fp.7](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-fp.7.md) | [sase-fp.7](sase-fp.7.md) | 1 |
 
 ## Commits
 

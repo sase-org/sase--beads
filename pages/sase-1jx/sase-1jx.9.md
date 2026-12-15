@@ -42,8 +42,10 @@ tui-source: build the NewProjectModal shell (stepper, provider strip with health
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1jx.7.1.1][1] | Need status to re-key stale epic-symbols | 1 |
 | read-by | [agent:sase-1jx.9--1][2] | Confirm phase closure and recorded verification before final declaration | 5 |
+| read-by | [agent:sase-1n6.1][3] | Check whether existing beads already track the reproducible clean-tree check failures | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1jx.7.1.1/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1jx.9.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1n6.1/README.md
 
 <!-- sase:referenced-by:end -->

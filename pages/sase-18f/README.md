@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / sase-18f
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0rh](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0rh.md) · **Assignee:** `sase-18f.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0rh](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0rh.md) · **Assignee:** `sase-18f.land`
 **Created:** 2026-09-24 17:18:50 EDT · **Closed:** 2026-09-25 01:03:21 EDT
 **Plan:** [202609/green\_just\_check.md](https://github.com/sase-org/sase--plans/blob/main/202609/green_just_check.md)
 
@@ -13,9 +13,12 @@
 
 | Relation | Artifact | Why |
 | --- | --- | --- |
+| implemented-by | [plan:202609/green_just_check.md][1] | derived from the plan's `bead_id:` frontmatter field |
 | related | file:explicit:f3e4b63c06d70e0a48574b14 | Wheel-cache source snapshot for the reproduced extensionless mypy failure |
 
 _Plus 4 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/green_just_check.md
 
 <!-- sase:links:end -->
 

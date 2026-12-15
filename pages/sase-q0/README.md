@@ -2,10 +2,24 @@
 
 [Bead Pages](../README.md) / sase-q0
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.06g](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.06g.md) · **Assignee:** `sase-q0.land`
-**Created:** 2026-08-18 13:44:17 EDT
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.06g](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.06g.md) · **Assignee:** `sase-q0.land`
+**Created:** 2026-08-18 13:44:17 EDT · **Closed:** 2026-08-18 19:07:26 EDT
 **Plan:** [202608/workspace\_exclusivity.md](https://github.com/sase-org/sase--plans/blob/main/202608/workspace_exclusivity.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/workspace_exclusivity.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:sase-qa][2] | epic 'Guarantee one agent per workspace'. This is the same failure mode (two agents in one checkout) reached through a different door; the epic plan explicitly scoped ProjectSpec-format work out and directed that it be filed as a task. F... |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/workspace_exclusivity.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-qa/README.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -45,7 +59,7 @@ PROPOSED FOLLOW-UP triage (every entry from all four phase beads):
 - gh__setup/gh__prepare/gh__checkout discrepancy (sase-q0.3): NOT a follow-up — it is the remaining epic work above.
 - centralize occupant.json write/clear inside running_field/_operations.py so all ~60 release paths clear it (sase-q0.3): DECLINED, no bead filed. It has no demonstrated defect — every release funnel that is not already wired kills or outlives the agent first, so the occupant pid is dead and the guard already treats that as a legitimate takeover; and the one residual shape (a live occupant whose claim was released elsewhere) refuses the next agent's
 
-… and 668 more characters
+… and 5922 more characters
 
 ## Phases
 
@@ -60,12 +74,12 @@ PROPOSED FOLLOW-UP triage (every entry from all four phase beads):
 
 ```mermaid
 flowchart TD
-    n0["sase-q0: Guarantee one agent per workspace [in_progress]"]
+    n0["sase-q0: Guarantee one agent per workspace [closed]"]
     n1["sase-q0.1: Durable RUNNING-field mutation ledger [closed]"]
     n2["sase-q0.2: Atomic workspace allocation on every path [closed]"]
     n3["sase-q0.3: Refuse destructive preparation of an occupied checkout [closed]"]
     n4["sase-q0.4: Detect and surface occupancy conflicts [closed]"]
-    n5["sase-q0.5: Extend the workspace-exclusivity guarantee to the sase-github plugin [in_progress]"]
+    n5["sase-q0.5: Extend the workspace-exclusivity guarantee to the sase-github plugin [closed]"]
     n6["sase-q0.5.1: Atomic, checked workspace acquisition in the sase-github plugin [closed]"]
     n7["sase-q0.5.2: Refuse gh workflow steps that would prepare an occupied checkout [closed]"]
     n0 --> n1
@@ -89,10 +103,6 @@ flowchart TD
 | [bbugyi200.athena.sase-q0.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-q0.2/README.md) | [sase-q0.2](sase-q0.2.md) | 1 |
 | [bbugyi200.athena.sase-q0.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-q0.3/README.md) | [sase-q0.3](sase-q0.3.md) | 2 |
 | [bbugyi200.athena.sase-q0.4](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-q0.4.md) | [sase-q0.4](sase-q0.4.md) | 1 |
-| [bbugyi200.athena.sase-q0.5.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-q0.5.1/README.md) | [sase-q0.5.1](sase-q0.5.1.md) | 1 |
-| [bbugyi200.athena.sase-q0.5.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-q0.5.2/README.md) | [sase-q0.5.2](sase-q0.5.2.md) | 1 |
-| [bbugyi200.athena.sase-q0.5.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-q0.5.land/README.md) | [sase-q0.5](sase-q0.5.md) | 1 |
-| [bbugyi200.athena.sase-q0.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-q0.land.md) | [sase-q0](README.md) | 0 |
 
 ## Commits
 
@@ -103,6 +113,3 @@ flowchart TD
 | sase | [`7a2906e`](https://github.com/sase-org/sase/commit/7a2906e136854a6904f5d3eda3146ac8fc63aa6a) | feat(core): guard destructive workspace prep against occupied checkouts | [sase-q0.3](sase-q0.3.md) | 2026-08-18 16:27:01 EDT |
 | sase-core | [`sase-core@35c09db`](https://github.com/sase-org/sase-core/commit/35c09db103126d4f7238729b76eec50df94da043) | feat(agent\_launch): add pure workspace-occupant conflict decision | [sase-q0.3](sase-q0.3.md) | 2026-08-18 16:32:24 EDT |
 | sase | [`716e9de`](https://github.com/sase-org/sase/commit/716e9de98f2f6346ef0ae23ba92be08f17397730) | feat(doctor): detect workspace occupancy conflicts | [sase-q0.4](sase-q0.4.md) | 2026-08-18 17:14:53 EDT |
-| sase-github | [`sase-github@61dd36f`](https://github.com/sase-org/sase-github/commit/61dd36fa1aef7ec71475608e19de3ddf91b67b74) | feat: claim GitHub workspaces atomically | [sase-q0.5.1](sase-q0.5.1.md) | 2026-08-18 18:03:55 EDT |
-| sase-github | [`sase-github@51347d4`](https://github.com/sase-org/sase-github/commit/51347d4f0a256c80785e7e2633fa589259073481) | feat(workspace): guard gh workflow steps against occupied checkouts | [sase-q0.5.2](sase-q0.5.2.md) | 2026-08-18 18:23:27 EDT |
-| sase-github | [`sase-github@99a6277`](https://github.com/sase-org/sase-github/commit/99a6277ecceb47d702c42351623ed27fbed11822) | fix(workspace): release the gh setup claim when the occupancy guard refuses | [sase-q0.5](sase-q0.5.md) | 2026-08-18 18:37:25 EDT |

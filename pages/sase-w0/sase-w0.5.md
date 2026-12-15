@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-w0](README.md) / sase-w0.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.5](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.apollo.5.md) · **Assignee:** `sase-w0.5` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.5` · **Assignee:** `sase-w0.5` · **Size:** medium
 **Created:** 2026-09-03 06:53:49 EDT · **Closed:** 2026-09-04 06:40:00 EDT
 **Plan:** [202609/unified\_updates\_tab\_1.md](https://github.com/sase-org/sase--plans/blob/main/202609/unified_updates_tab_1.md)
 
@@ -19,12 +19,6 @@ docs: rewrite the four documentation surfaces that describe the retired sub-tabs
 
 - **Depends on:** [sase-w0.3](sase-w0.3.md) ✓ · ⧖ 2026-09-03
 - **Depends on:** [sase-w0.4](sase-w0.4.md) ✓ · ⧖ 2026-09-03
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.sase-w0.5](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.apollo.sase-w0.5.md) | [sase-w0.5](sase-w0.5.md) | 0 |
 
 ## Commits
 

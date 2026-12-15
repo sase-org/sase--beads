@@ -7,6 +7,20 @@
 **Created:** 2026-09-29 20:32:20 EDT · **Closed:** 2026-09-30 13:24:09 EDT
 **Plan:** [202609/tool\_run\_escalation.md](https://github.com/sase-org/sase--plans/blob/main/202609/tool_run_escalation.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/inline_escalation.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/inline_escalation.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 inline-escalation: when the flag is on and a budget exists, an agent's plain `sase tool run` starts detached and follows the run with inline-identical output. On settlement it returns the run's exit. At the budget or on a signal it prints the escalation block and exits without stopping the run. It falls back to today's inline run whenever detaching is unavailable.

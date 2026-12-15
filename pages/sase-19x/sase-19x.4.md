@@ -48,18 +48,20 @@ legacy-followup-blocks: give the still-reachable non-session followup_agents Rep
 | read-by | [agent:sase-19f.6.4.1--1][2] | Confirm closed status for stale symvision entries | 1 |
 | read-by | [agent:sase-19i.7.3.2][3] | Check whether sase-19x.4 closed, for symvision stale entries | 1 |
 | read-by | [agent:sase-19x.11.2][4] | need sase-19x.4 note 1 legacy followup Reply heading request | 1 |
-| read-by | [agent:sase-19x.4--1][5] | Need the phase scope and design file | 1 |
-| read-by | [agent:sase-19x.7--1][6] | check if stale symvision owner is closed | 1 |
-| read-by | [agent:sase-1aa.5.3--1][7] | check closed bead owning stale epic-symbols | 1 |
-| read-by | [agent:sase-1ag.land][8] | Check whether stale epic-symbol whitelist still names a closed phase | 1 |
+| read-by | [agent:sase-19x.11.5.land][5] | Need root ancestor descendant scope and notes before readiness decision | 1 |
+| read-by | [agent:sase-19x.4--1][6] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-19x.7--1][7] | check if stale symvision owner is closed | 1 |
+| read-by | [agent:sase-1aa.5.3--1][8] | check closed bead owning stale epic-symbols | 1 |
+| read-by | [agent:sase-1ag.land][9] | Check whether stale epic-symbol whitelist still names a closed phase | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-19f.6.3.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-19f.6.4.1.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-19i.7.3.2/README.md
 [4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-19x.11.2/README.md
-[5]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-19x.4.md
-[6]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-19x.7.md
-[7]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1aa.5.3.md
-[8]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ag.land/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-19x.11.5.land/README.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-19x.4.md
+[7]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-19x.7.md
+[8]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1aa.5.3.md
+[9]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ag.land/README.md
 
 <!-- sase:referenced-by:end -->

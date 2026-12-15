@@ -2,23 +2,35 @@
 
 [Bead Pages](../README.md) / sase-4w
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com`
-**Created:** 2026-06-18 12:13:36 UTC · **Closed:** 2026-06-18 13:53:25 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com`
+**Created:** 2026-06-18 08:13:36 EDT · **Closed:** 2026-06-18 09:47:57 EDT
 **Plan:** [202606/bead\_search\_command.md](https://github.com/sase-org/sase--plans/blob/main/202606/bead_search_command.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202606/bead_search_command.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202606/bead_search_command.md
+
+<!-- sase:links:end -->
 
 ## Notes
 
-COMMIT: 99f473b0a
+[2026-06-18T13:54:07Z · bryanbugyi34@gmail.com] COMMIT: 99f473b0a
 
 ## Phases
 
-| Bead | Title | Status | Size | Agents | Commits |
-|---|---|---|---|---:|---:|
-| [sase-4w.1](sase-4w.1.md) | Phase 1: Rust core search engine | ✓ closed | small | 1 | 1 |
-| [sase-4w.2](sase-4w.2.md) | Phase 2: Rust core CLI and binding | ✓ closed | small | 1 | 1 |
-| [sase-4w.3](sase-4w.3.md) | Phase 3: Python CLI surface and fallback | ✓ closed | small | 1 | 1 |
-| [sase-4w.4](sase-4w.4.md) | Phase 4: Docs, generated skills, and verification | ✓ closed | small | 1 | 1 |
+| Bead | Title | Status | Size | Created | Agents | Commits |
+|---|---|---|---|---|---:|---:|
+| [sase-4w.1](sase-4w.1.md) | Phase 1: Rust core search engine | ✓ closed | small | 2026-06-18 | 1 | 1 |
+| [sase-4w.2](sase-4w.2.md) | Phase 2: Rust core CLI and binding | ✓ closed | small | 2026-06-18 | 1 | 1 |
+| [sase-4w.3](sase-4w.3.md) | Phase 3: Python CLI surface and fallback | ✓ closed | small | 2026-06-18 | 1 | 1 |
+| [sase-4w.4](sase-4w.4.md) | Phase 4: Docs, generated skills, and verification | ✓ closed | small | 2026-06-18 | 1 | 1 |
 
 ## Lineage
 
@@ -50,9 +62,9 @@ flowchart TD
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`sase-core@077f4aa`](https://github.com/sase-org/sase-core/commit/077f4aa6ca72708073c27190aaf48f2ff7420473) | feat(beads): add core bead search engine (sase-4w.1) | [sase-4w.1](sase-4w.1.md) | 2026-06-18 12:37:38 |
-| [`sase-core@bc5835d`](https://github.com/sase-org/sase-core/commit/bc5835d46e6f2a58046df641a56d2989aa0f957a) | feat(beads): add core bead search CLI (sase-4w.2) | [sase-4w.2](sase-4w.2.md) | 2026-06-18 13:02:45 |
-| [`90d2d6e`](https://github.com/sase-org/sase/commit/90d2d6ebec45b03e1214efe58018159d69331a40) | feat(bead): add Python search command (sase-4w.3) | [sase-4w.3](sase-4w.3.md) | 2026-06-18 13:23:21 |
-| [`0a299d7`](https://github.com/sase-org/sase/commit/0a299d7af0283f2d4095df4370c25159a769c8e5) | docs(beads): document search command (sase-4w.4) | [sase-4w.4](sase-4w.4.md) | 2026-06-18 13:36:44 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@077f4aa`](https://github.com/sase-org/sase-core/commit/077f4aa6ca72708073c27190aaf48f2ff7420473) | feat(beads): add core bead search engine (sase-4w.1) | [sase-4w.1](sase-4w.1.md) | 2026-06-18 08:37:38 EDT |
+| sase-core | [`sase-core@bc5835d`](https://github.com/sase-org/sase-core/commit/bc5835d46e6f2a58046df641a56d2989aa0f957a) | feat(beads): add core bead search CLI (sase-4w.2) | [sase-4w.2](sase-4w.2.md) | 2026-06-18 09:02:45 EDT |
+| sase | [`90d2d6e`](https://github.com/sase-org/sase/commit/90d2d6ebec45b03e1214efe58018159d69331a40) | feat(bead): add Python search command (sase-4w.3) | [sase-4w.3](sase-4w.3.md) | 2026-06-18 09:23:21 EDT |
+| sase | [`0a299d7`](https://github.com/sase-org/sase/commit/0a299d7af0283f2d4095df4370c25159a769c8e5) | docs(beads): document search command (sase-4w.4) | [sase-4w.4](sase-4w.4.md) | 2026-06-18 09:36:44 EDT |

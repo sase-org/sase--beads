@@ -16,7 +16,7 @@
 | implemented-by | [plan:202610/rebased_stitch_gate.md][1] | derived from the plan's `bead_id:` frontmatter field |
 | related | file:explicit:116bb80ebf009ce33ea6bebd | attached via sase artifact create --bead |
 
-_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+_Plus 6 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202610/rebased_stitch_gate.md
 
@@ -53,14 +53,18 @@ Block publication of confirmed broken first-party imports introduced by combinin
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1pm.5.1.1][1] | Need prior phase notes and the epic's binding decisions | 1 |
-| read-by | [agent:sase-1pm.5.1.2--1][2] | Need epic DECISIONS for gate-runner phase | 1 |
-| read-by | [agent:sase-1pm.5.1.4][3] | Need parent epic design and decisions | 2 |
-| read-by | [agent:sase-1pm.5.1.land--5][4] | Verify which beads the child epic close actually affected before continuing | 3 |
+| read-by | [agent:research.30.cdx][1] | Measure nested decomposition and landing overhead in the five-round chain | 1 |
+| read-by | [agent:research.30.cld][2] | research: phase timing in backlog epic chain | 1 |
+| read-by | [agent:sase-1pm.5.1.1][3] | Need prior phase notes and the epic's binding decisions | 1 |
+| read-by | [agent:sase-1pm.5.1.2--1][4] | Need epic DECISIONS for gate-runner phase | 1 |
+| read-by | [agent:sase-1pm.5.1.4][5] | Need parent epic design and decisions | 2 |
+| read-by | [agent:sase-1pm.5.1.land--5][6] | Verify which beads the child epic close actually affected before continuing | 3 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1pm.5.1.1/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1pm.5.1.2.md
-[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1pm.5.1.4/README.md
-[4]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1pm.5.1.land.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.30.cdx/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.30.cld/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1pm.5.1.1/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1pm.5.1.2.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1pm.5.1.4/README.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1pm.5.1.land.md
 
 <!-- sase:referenced-by:end -->

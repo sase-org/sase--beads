@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-bc](README.md) / sase-bc.2
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-bc.2` · **Size:** medium
-**Created:** 2026-07-30 17:33:06 UTC · **Closed:** 2026-07-30 18:01:49 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-bc.2` · **Size:** medium
+**Created:** 2026-07-30 13:33:06 EDT · **Closed:** 2026-07-30 14:01:49 EDT
 **Plan:** [202607/commit\_file\_hooks.md](https://github.com/sase-org/sase--plans/blob/main/202607/commit_file_hooks.md)
 
 ## Description
@@ -19,7 +19,7 @@ hooks-config: add the `file_hooks` section to the sase config schema and default
 
 ## Dependencies
 
-- **Blocks:** [sase-bc.3](sase-bc.3.md) ✓
+- **Blocks:** [sase-bc.3](sase-bc.3.md) ✓ · ⧖ 2026-07-30
 
 ## Agents
 
@@ -29,6 +29,6 @@ hooks-config: add the `file_hooks` section to the sase config schema and default
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`57e41fd`](https://github.com/sase-org/sase/commit/57e41fd860155633e75aa73fc8eac831273bbf22) | feat(config): add file hook configuration and listing | [sase-bc.2](sase-bc.2.md) | 2026-07-30 18:03:44 |
+| sase | [`57e41fd`](https://github.com/sase-org/sase/commit/57e41fd860155633e75aa73fc8eac831273bbf22) | feat(config): add file hook configuration and listing | [sase-bc.2](sase-bc.2.md) | 2026-07-30 14:03:44 EDT |

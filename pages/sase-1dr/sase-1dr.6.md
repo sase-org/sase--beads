@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1dr](README.md) / sase-1dr.6
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.3o](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.3o.md) · **Assignee:** `sase-1dr.6` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.3o` · **Assignee:** `sase-1dr.6` · **Size:** large
 **Created:** 2026-09-30 19:09:26 EDT · **Closed:** 2026-10-01 05:56:36 EDT
 **Plan:** [202609/memory\_history.md](https://github.com/sase-org/sase--plans/blob/main/202609/memory_history.md)
 
@@ -54,7 +54,7 @@ pager-axis: create the temporary beta flag. Add a generic section-history provid
 | read-by | [agent:sase-1dr.5--1][1] | Check whether pager phase will consume history vocabulary labels and hidden-filtering | 1 |
 | read-by | [agent:sase-1dr.6--3][2] | verify close-out state | 2 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1dr.5.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1dr.6.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1dr.5.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1dr.6.md
 
 <!-- sase:referenced-by:end -->

@@ -4,7 +4,7 @@
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.qw](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.qw/README.md) · **Assignee:** `sase-cz.2` · **Size:** medium
-**Created:** 2026-08-01 11:03:52 UTC · **Closed:** 2026-08-01 12:04:09 UTC
+**Created:** 2026-08-01 07:03:52 EDT · **Closed:** 2026-08-01 08:04:09 EDT
 **Plan:** [202608/bead\_notification\_panel.md](https://github.com/sase-org/sase--plans/blob/main/202608/bead_notification_panel.md)
 
 ## Description
@@ -21,8 +21,8 @@ bead-gate: rename the task triage sender to `bead`, shorten its note to `<bead-i
 
 ## Dependencies
 
-- **Depends on:** [sase-cz.1](sase-cz.1.md) ✓
-- **Blocks:** [sase-cz.5](sase-cz.5.md) ✓
+- **Depends on:** [sase-cz.1](sase-cz.1.md) ✓ · ⧖ 2026-08-01
+- **Blocks:** [sase-cz.5](sase-cz.5.md) ✓ · ⧖ 2026-08-01
 
 ## Agents
 
@@ -32,6 +32,6 @@ bead-gate: rename the task triage sender to `bead`, shorten its note to `<bead-i
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`63a24a0`](https://github.com/sase-org/sase/commit/63a24a025223680adeceac91397ab58313e0fb10) | feat: improve task triage gate presentation | [sase-cz.2](sase-cz.2.md) | 2026-08-01 12:05:51 |
+| sase | [`63a24a0`](https://github.com/sase-org/sase/commit/63a24a025223680adeceac91397ab58313e0fb10) | feat: improve task triage gate presentation | [sase-cz.2](sase-cz.2.md) | 2026-08-01 08:05:51 EDT |

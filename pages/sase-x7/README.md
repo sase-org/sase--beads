@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / sase-x7
 
 **Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0gk](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0gk.md) · **Assignee:** `sase-x7.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0gk](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0gk.md) · **Assignee:** `sase-x7.land`
 **Created:** 2026-09-05 18:55:26 EDT
 **Plan:** [202609/canonical\_only\_fleet\_cutover.md](https://github.com/sase-org/sase--plans/blob/main/202609/canonical_only_fleet_cutover.md)
 
@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202609/canonical_only_fleet_cutover.md][1] | derived from the plan's `bead_id:` frontmatter field |
 | related | file:explicit:3e0b1dd6cf40c649ab155a23 | attached via sase artifact create --bead |
+
+_Plus 7 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202609/canonical_only_fleet_cutover.md
 
@@ -60,13 +62,15 @@ Impact on this epic:
 - Workspace #29 still holds the paused rebase (x7.4's staged resolution) interleaved with sase-xy.5.1's uncommitted work; do not reset it blindly.
 - sase-x7.5 and sase-x7.7 depend on sase-x7.4 and will start from a master that lacks the transport API; they should not proceed (and sase-x7.land should not land) until the recovered commits are re-landed from the recovery bundle.
 
+[2026-10-13T22:38:06Z · sase-1kk.land] DISCOVERED ISSUE: (from epic sase-1kk.6 PROPOSED FOLLOW-UP #2, triaged by the sase-1kk land agent) The temporary migration kit built by sase-x7.2.1.2 (43164eace6) breaks the one-SQLite-library-per-file rule that sase-1kk documented in docs/rust_backend.md (SQLite Ownership). src/sase/migration_kit/sqlite_backup.py backup_sqlite_file opens every SQLite-looking file under a declared root with stdlib sqlite3, including Rust-owned WAL files such as agent_artifact_index.sqlite, dismissed_bundles/index.sqlite, tools/runs.sqlite, and telemetry/metrics.sqlite. It also reads their headers with plain open() (looks_like_sqlite_file), backup.py raw-copies live -wal/-shm files, and restore.py hashes live DB bytes. Everything is CLI-only today, so the in-process SIGBUS/corruption risk only appears if that CLI process also reaches those files through sase_core_rs. Impact: allowlisted as 'migration_kit.sqlite_backup' in tests/test_sqlite_single_owner.py with a follow-up marker. Remediation belongs with sase-x7.14 (remove the temporary migration implementation after archiving it): either quiesce or route Rust-owned files through bindings, or delete the kit, then drop the allowlist entry.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [sase-x7.1](sase-x7.1.md) | Establish the complete compatibility and fleet inventory | ✓ closed | medium | 2026-09-05 | 1 | 0 |
+| [sase-x7.1](sase-x7.1.md) | Establish the complete compatibility and fleet inventory | ✓ closed | medium | 2026-09-05 | 0 | 0 |
 | [sase-x7.10](sase-x7.10.md) | Delete renamed APIs, command aliases, and TUI test shims | ◐ in_progress | medium | 2026-09-05 | 1 | 0 |
-| [sase-x7.11](sase-x7.11.md) | Delete completed local migrations and fallback storage roots | ◐ in_progress | medium | 2026-09-05 | 1 | 0 |
+| [sase-x7.11](sase-x7.11.md) | Delete completed local migrations and fallback storage roots | ◐ in_progress | medium | 2026-09-05 | 0 | 0 |
 | [sase-x7.12](sase-x7.12.md) | Make configuration and prompt parsing canonical-only | ◐ in_progress | large | 2026-09-05 | 1 | 0 |
 | [sase-x7.13](sase-x7.13.md) | Isolate immutable bead history decoding | ◐ in_progress | medium | 2026-09-05 | 1 | 0 |
 | [sase-x7.14](sase-x7.14.md) | Close the compatibility inventory and add regression enforcement | ◐ in_progress | medium | 2026-09-05 | 1 | 0 |
@@ -75,7 +79,7 @@ Impact on this epic:
 | [sase-x7.3](sase-x7.3.md) | Migrate configuration, prompts, editor integration, and automation | ✓ closed | large | 2026-09-05 | 1 | 0 |
 | [sase-x7.4](sase-x7.4.md) | Move Telegram to the shared pending-action API | ✓ closed | medium | 2026-09-05 | 1 | 2 |
 | [sase-x7.5](sase-x7.5.md) | Prepare canonical shared formats and coordinated wire contracts | ◐ in_progress | large | 2026-09-05 | 1 | 0 |
-| [sase-x7.6](sase-x7.6.md) | Back up and migrate local state on all three machines | ✓ closed | medium | 2026-09-05 | 1 | 0 |
+| [sase-x7.6](sase-x7.6.md) | Back up and migrate local state on all three machines | ✓ closed | medium | 2026-09-05 | 0 | 0 |
 | [sase-x7.7](sase-x7.7.md) | Deploy Telegram and retire the second store | ◐ in_progress | medium | 2026-09-05 | 1 | 0 |
 | [sase-x7.8](sase-x7.8.md) | Convert shared records and prove fleet convergence | ◐ in_progress | medium | 2026-09-05 | 1 | 0 |
 | [sase-x7.9](sase-x7.9.md) | Remove legacy shared-format and cross-repo API branches | ◐ in_progress | large | 2026-09-05 | 1 | 0 |
@@ -205,40 +209,25 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-x7.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-x7.1/README.md) | [sase-x7.1](sase-x7.1.md) | 0 |
 | [bbugyi200.athena.sase-x7.10](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-x7.10/README.md) | [sase-x7.10](sase-x7.10.md) | 0 |
-| [bbugyi200.athena.sase-x7.11](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-x7.11/README.md) | [sase-x7.11](sase-x7.11.md) | 0 |
 | [bbugyi200.athena.sase-x7.12](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-x7.12/README.md) | [sase-x7.12](sase-x7.12.md) | 0 |
 | [bbugyi200.athena.sase-x7.13](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-x7.13/README.md) | [sase-x7.13](sase-x7.13.md) | 0 |
 | [bbugyi200.athena.sase-x7.14](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-x7.14/README.md) | [sase-x7.14](sase-x7.14.md) | 0 |
 | [bbugyi200.athena.sase-x7.15](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-x7.15/README.md) | [sase-x7.15](sase-x7.15.md) | 0 |
-| [bbugyi200.athena.sase-x7.2](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-x7.2.md) | [sase-x7.2](sase-x7.2.md) | 0 |
+| [bbugyi200.athena.sase-x7.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-x7.2.md) | [sase-x7.2](sase-x7.2.md) | 0 |
 | [bbugyi200.athena.sase-x7.2.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-x7.2.1.1/README.md) | [sase-x7.2.1.1](sase-x7.2.1.1.md) | 2 |
 | [bbugyi200.athena.sase-x7.2.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-x7.2.1.2/README.md) | [sase-x7.2.1.2](sase-x7.2.1.2.md) | 1 |
 | [bbugyi200.athena.sase-x7.2.1.3](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-x7.2.1.3.md) | [sase-x7.2.1.3](sase-x7.2.1.3.md) | 1 |
 | [bbugyi200.athena.sase-x7.2.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-x7.2.1.4/README.md) | [sase-x7.2.1.4](sase-x7.2.1.4.md) | 1 |
-| [bbugyi200.athena.sase-x7.2.1.5.1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-x7.2.1.5.1.md) | [sase-x7.2.1.5.1](sase-x7.2.1.5.1.md) | 0 |
-| [bbugyi200.athena.sase-x7.2.1.5.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-x7.2.1.5.2/README.md) | [sase-x7.2.1.5.2](sase-x7.2.1.5.2.md) | 0 |
-| [bbugyi200.athena.sase-x7.2.1.5.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-x7.2.1.5.land.md) | [sase-x7.2.1.5](sase-x7.2.1.5.md) | 0 |
-| [bbugyi200.athena.sase-x7.2.1.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-x7.2.1.land.md) | [sase-x7.2.1](sase-x7.2.1.md) | 0 |
-| [bbugyi200.athena.sase-x7.3](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-x7.3.md) | [sase-x7.3](sase-x7.3.md) | 0 |
+| [bbugyi200.athena.sase-x7.2.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-x7.2.1.land.md) | [sase-x7.2.1](sase-x7.2.1.md) | 0 |
+| [bbugyi200.athena.sase-x7.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-x7.3.md) | [sase-x7.3](sase-x7.3.md) | 0 |
 | [bbugyi200.athena.sase-x7.3.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-x7.3.1.1/README.md) | [sase-x7.3.1.1](sase-x7.3.1.1.md) | 1 |
-| [bbugyi200.athena.sase-x7.3.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-x7.3.1.2/README.md) | [sase-x7.3.1.2](sase-x7.3.1.2.md) | 0 |
-| [bbugyi200.athena.sase-x7.3.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-x7.3.1.3/README.md) | [sase-x7.3.1.3](sase-x7.3.1.3.md) | 0 |
-| [bbugyi200.athena.sase-x7.3.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-x7.3.1.4/README.md) | [sase-x7.3.1.4](sase-x7.3.1.4.md) | 0 |
-| [bbugyi200.athena.sase-x7.3.1.5](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-x7.3.1.5.md) | [sase-x7.3.1.5](sase-x7.3.1.5.md) | 0 |
-| [bbugyi200.athena.sase-x7.3.1.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-x7.3.1.land.md) | [sase-x7.3.1](sase-x7.3.1.md) | 0 |
 | [bbugyi200.athena.sase-x7.4](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-x7.4.md) | [sase-x7.4](sase-x7.4.md) | 1 |
-| [bbugyi200.athena.sase-x7.5](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-x7.5.md) | [sase-x7.5](sase-x7.5.md) | 0 |
-| [bbugyi200.athena.sase-x7.5.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-x7.5.1.1/README.md) | [sase-x7.5.1.1](sase-x7.5.1.1.md) | 0 |
+| [bbugyi200.athena.sase-x7.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-x7.5.md) | [sase-x7.5](sase-x7.5.md) | 0 |
 | [bbugyi200.athena.sase-x7.5.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-x7.5.1.2/README.md) | [sase-x7.5.1.2](sase-x7.5.1.2.md) | 1 |
-| [bbugyi200.athena.sase-x7.5.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-x7.5.1.3/README.md) | [sase-x7.5.1.3](sase-x7.5.1.3.md) | 0 |
 | [bbugyi200.athena.sase-x7.5.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-x7.5.1.4/README.md) | [sase-x7.5.1.4](sase-x7.5.1.4.md) | 0 |
 | [bbugyi200.athena.sase-x7.5.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-x7.5.1.5/README.md) | [sase-x7.5.1.5](sase-x7.5.1.5.md) | 0 |
-| [bbugyi200.athena.sase-x7.5.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-x7.5.1.6/README.md) | [sase-x7.5.1.6](sase-x7.5.1.6.md) | 0 |
-| [bbugyi200.athena.sase-x7.5.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-x7.5.1.7/README.md) | [sase-x7.5.1.7](sase-x7.5.1.7.md) | 0 |
 | [bbugyi200.athena.sase-x7.5.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-x7.5.1.land/README.md) | [sase-x7.5.1](sase-x7.5.1.md) | 0 |
-| [bbugyi200.athena.sase-x7.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-x7.6/README.md) | [sase-x7.6](sase-x7.6.md) | 0 |
 | [bbugyi200.athena.sase-x7.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-x7.7/README.md) | [sase-x7.7](sase-x7.7.md) | 0 |
 | [bbugyi200.athena.sase-x7.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-x7.8/README.md) | [sase-x7.8](sase-x7.8.md) | 0 |
 | [bbugyi200.athena.sase-x7.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-x7.9/README.md) | [sase-x7.9](sase-x7.9.md) | 0 |
@@ -257,3 +246,27 @@ flowchart TD
 | sase | [`e0c5755`](https://github.com/sase-org/sase/commit/e0c5755033ff0e17c5b306a6c703901ada67b1f4) | feat(notifications): expose Rust-backed shared pending-action transport API | [sase-x7.4](sase-x7.4.md) | 2026-09-07 16:50:21 EDT |
 | sase-core | [`sase-core@f7852f5`](https://github.com/sase-org/sase-core/commit/f7852f54f2b2962b71b7692f71d3ef699ddafd1d) | feat: Move Telegram to the shared pending-action API (sase-x7.4) | [sase-x7.4](sase-x7.4.md) | 2026-09-07 16:54:26 EDT |
 | sase-core | [`sase-core@02a1725`](https://github.com/sase-org/sase-core/commit/02a172567b30e697fedf517b29f58e4a9349a895) | feat(core): land native PatchWire parser and shared-format conversion contracts | [sase-x7.5.1.2](sase-x7.5.1.2.md) | 2026-09-10 07:07:08 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.2s.final][1] | Verify status of epic cited in Goals epic-split reports | 2 |
+| read-by | [agent:research.m.final][2] | Check whether the canonical-only epic covers republished imported agents under a second owner prefix | 1 |
+| read-by | [agent:research.q.cdx][3] | Check whether the prerequisite capacity, fleet, service, and refresh contracts for roadmap E7-E8 have settled | 1 |
+| read-by | [agent:research.q.cld][4] | Check prerequisite/status for E6-E8 re-evaluation | 1 |
+| read-by | [agent:research.q.grk][5] | E8 prerequisite: canonical-only cutover for fleet wire | 2 |
+| read-by | [agent:research.q.mus][6] | E8 fleet prerequisite status | 1 |
+| read-by | [agent:sase-1ou.5.1.land][7] | Check whether attachment project-key discovery is caused by the active canonical-path epic | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.2s.final/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.m.final/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.q.cdx/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.q.cld/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.q.grk/README.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.q.mus/README.md
+[7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ou.5.1.land/README.md
+
+<!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-xq](README.md) / sase-xq.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0h2](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0h2.md) · **Assignee:** `sase-xq.1` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0h2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0h2.md) · **Assignee:** `sase-xq.1` · **Size:** small
 **Created:** 2026-09-06 17:12:36 EDT · **Closed:** 2026-09-06 17:28:00 EDT
 **Plan:** [202609/beads\_projection\_determinism.md](https://github.com/sase-org/sase--plans/blob/main/202609/beads_projection_determinism.md)
 

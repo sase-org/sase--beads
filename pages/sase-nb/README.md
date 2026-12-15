@@ -3,9 +3,27 @@
 [Bead Pages](../README.md) / sase-nb
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.03v](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.03v.md) · **Assignee:** `sase-nb.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.03v](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.03v.md) · **Assignee:** `sase-nb.land`
 **Created:** 2026-08-16 12:23:47 EDT · **Closed:** 2026-08-16 22:21:31 EDT
 **Plan:** [202608/feature\_flags.md](https://github.com/sase-org/sase--plans/blob/main/202608/feature_flags.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/feature_flags.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:sase-o0][2] | in-progress feature-flag epic that added a Flags line to bead views; it may be the fix behind test_bead_cli_golden_contract[stats] in the audit list above. |
+| related | [bead:sase-o2][3] | the closed epic that shipped the registry, the SASE_FEATURE_FLAGS transport, and epic decision 7. Phase sase-nb.2 proposed this; the land agent verified it is dormant only because both shipped flags are scope:"global". |
+| related | [bead:sase-o3][4] | the closed epic that shipped the FlagTriage gate (phase sase-nb.6) and 'sase flag show''s call-site scan (phase sase-nb.7). The scan this task should reuse already exists; only the gate preview lacks it. |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/feature_flags.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-o0/README.md
+[3]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-o2/README.md
+[4]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-o3/README.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -76,7 +94,7 @@ the AGENTS.md Tier 2 listing, so eyeball the regenerated listing.
 REPRODUCTION (on master @ 497d383aa or later):
   $ uv run
 
-… and 24284 more characters
+… and 26397 more characters
 
 ## Phases
 
@@ -152,20 +170,19 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.sase-nb.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-nb.1/README.md) | [sase-nb.1](sase-nb.1.md) | 1 |
 | [bbugyi200.athena.sase-nb.10](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-nb.10/README.md) | [sase-nb.10](sase-nb.10.md) | 1 |
-| [bbugyi200.athena.sase-nb.11.1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-nb.11.1.md) | [sase-nb.11.1](sase-nb.11.1.md) | 1 |
+| [bbugyi200.athena.sase-nb.11.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-nb.11.1.md) | [sase-nb.11.1](sase-nb.11.1.md) | 1 |
 | [bbugyi200.athena.sase-nb.11.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-nb.11.2/README.md) | [sase-nb.11.2](sase-nb.11.2.md) | 1 |
 | [bbugyi200.athena.sase-nb.11.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-nb.11.3/README.md) | [sase-nb.11.3](sase-nb.11.3.md) | 1 |
 | [bbugyi200.athena.sase-nb.11.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-nb.11.4/README.md) | [sase-nb.11.4](sase-nb.11.4.md) | 1 |
 | [bbugyi200.athena.sase-nb.11.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-nb.11.5/README.md) | [sase-nb.11.5](sase-nb.11.5.md) | 1 |
-| [bbugyi200.athena.sase-nb.11.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-nb.11.land/README.md) | [sase-nb.11](sase-nb.11.md) | 1 |
-| [bbugyi200.athena.sase-nb.2](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-nb.2.md) | [sase-nb.2](sase-nb.2.md) | 1 |
+| [bbugyi200.athena.sase-nb.11.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-nb.11.land.md) | [sase-nb.11](sase-nb.11.md) | 1 |
+| [bbugyi200.athena.sase-nb.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-nb.2.md) | [sase-nb.2](sase-nb.2.md) | 1 |
 | [bbugyi200.athena.sase-nb.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-nb.3/README.md) | [sase-nb.3](sase-nb.3.md) | 1 |
 | [bbugyi200.athena.sase-nb.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-nb.5/README.md) | [sase-nb.5](sase-nb.5.md) | 1 |
-| [bbugyi200.athena.sase-nb.6](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-nb.6.md) | [sase-nb.6](sase-nb.6.md) | 1 |
+| [bbugyi200.athena.sase-nb.6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-nb.6.md) | [sase-nb.6](sase-nb.6.md) | 1 |
 | [bbugyi200.athena.sase-nb.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-nb.7/README.md) | [sase-nb.7](sase-nb.7.md) | 1 |
-| [bbugyi200.athena.sase-nb.8](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-nb.8.md) | [sase-nb.8](sase-nb.8.md) | 3 |
+| [bbugyi200.athena.sase-nb.8](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-nb.8.md) | [sase-nb.8](sase-nb.8.md) | 3 |
 | [bbugyi200.athena.sase-nb.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-nb.9/README.md) | [sase-nb.9](sase-nb.9.md) | 1 |
-| [bbugyi200.athena.sase-nb.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-nb.land.md) | [sase-nb](README.md) | 0 |
 
 ## Commits
 

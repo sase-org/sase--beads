@@ -31,8 +31,8 @@ cli-pages: fix `sase task`, `sase repo log`, `sase memory log`, `sase skills log
 
 ## Dependencies
 
-- **Depends on:** [sase-em.1](sase-em.1.md) ✓
-- **Blocks:** [sase-em.6](sase-em.6.md) ✓
+- **Depends on:** [sase-em.1](sase-em.1.md) ✓ · ⧖ 2026-08-03
+- **Blocks:** [sase-em.6](sase-em.6.md) ✓ · ⧖ 2026-08-03
 
 ## Agents
 

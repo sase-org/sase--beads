@@ -56,8 +56,10 @@ PROPOSED FOLLOW-UP: pre-existing check reds unrelated to this phase — symvisio
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1bd.5.land][1] | Need the phase that added the cross-module private import | 1 |
+| read-by | [agent:sase-1b1.8.4.land][1] | Need the child scope and notes | 1 |
+| read-by | [agent:sase-1bd.5.land][2] | Need the phase that added the cross-module private import | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1bd.5.land/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1b1.8.4.land/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1bd.5.land/README.md
 
 <!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-18d](README.md) / sase-18d.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0ra](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0ra.md) · **Assignee:** `sase-18d.5` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0ra](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0ra.md) · **Assignee:** `sase-18d.5` · **Size:** medium
 **Created:** 2026-09-24 16:28:35 EDT · **Closed:** 2026-09-24 21:24:58 EDT
 **Plan:** [202609/x\_kill\_removal\_reliability.md](https://github.com/sase-org/sase--plans/blob/main/202609/x_kill_removal_reliability.md)
 
@@ -44,7 +44,9 @@ additive-dismissals: switch the cleanup transactions and every other dismissed-a
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-18d.5][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-18d.7.land][2] | Resumed sase-18d land audit: need phase notes and PROPOSED FOLLOW-UPs | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-18d.5/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-18d.7.land/README.md
 
 <!-- sase:referenced-by:end -->

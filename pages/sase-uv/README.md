@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-uv
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0ex](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0ex.md) · **Assignee:** `sase-uv.land`
-**Created:** 2026-08-27 12:26:43 EDT
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0ex](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0ex.md) · **Assignee:** `sase-uv.land`
+**Created:** 2026-08-27 12:26:43 EDT · **Closed:** 2026-08-27 20:11:23 EDT
 **Plan:** [202608/ace\_tui\_responsiveness.md](https://github.com/sase-org/sase--plans/blob/main/202608/ace_tui_responsiveness.md)
 
 <!-- sase:links:start -->
@@ -76,7 +76,7 @@ Still open, file with /sase_new_task at close time:
 From the plan's own "Out of scope", which it says the land agent should raise:
 - tui_perf.md rule 1 GIL corollary: to_thread moves CPU-bound Python and PyO3 marshalling off the loop but only partially off the GIL, and each additional concurrent load makes the worst UI stall worse (100ms -> 426ms at 1 -> 8 threads). The measurements support it. Editing SASE memory needs the user's explicit approval,
 
-… and 4012 more characters
+… and 4330 more characters
 
 ## Phases
 
@@ -96,7 +96,7 @@ From the plan's own "Out of scope", which it says the land agent should raise:
 
 ```mermaid
 flowchart TD
-    n0["sase-uv: Restore ACE TUI responsiveness [in_progress]"]
+    n0["sase-uv: Restore ACE TUI responsiveness [closed]"]
     n1["sase-uv.1: Fresh perf baseline and durable budget benches [closed]"]
     n2["sase-uv.2: Take provider discovery off the keystroke path [closed]"]
     n3["sase-uv.3: Collapse the redundant link-subject resolutions per keystroke [closed]"]
@@ -134,8 +134,8 @@ flowchart TD
 | [bbugyi200.athena.sase-uv.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-uv.3/README.md) | [sase-uv.3](sase-uv.3.md) | 1 |
 | [bbugyi200.athena.sase-uv.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-uv.5/README.md) | [sase-uv.5](sase-uv.5.md) | 1 |
 | [bbugyi200.athena.sase-uv.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-uv.6/README.md) | [sase-uv.6](sase-uv.6.md) | 1 |
-| [bbugyi200.athena.sase-uv.7](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-uv.7.md) | [sase-uv.7](sase-uv.7.md) | 2 |
-| [bbugyi200.athena.sase-uv.8](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-uv.8.md) | [sase-uv.8](sase-uv.8.md) | 2 |
+| [bbugyi200.athena.sase-uv.7](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-uv.7.md) | [sase-uv.7](sase-uv.7.md) | 2 |
+| [bbugyi200.athena.sase-uv.8](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-uv.8.md) | [sase-uv.8](sase-uv.8.md) | 2 |
 | [bbugyi200.athena.sase-uv.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-uv.9/README.md) | [sase-uv.9](sase-uv.9.md) | 2 |
 | [bbugyi200.athena.sase-uv.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-uv.land.md) | [sase-uv](README.md) | 1 |
 

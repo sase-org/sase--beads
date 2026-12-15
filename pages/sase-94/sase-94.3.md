@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-94](README.md) / sase-94.3
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-94.3` · **Size:** medium
-**Created:** 2026-07-25 11:37:01 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-94.3` · **Size:** medium
+**Created:** 2026-07-25 07:37:01 EDT
 **Plan:** [202607/claimed\_bead\_publication\_race.md](https://github.com/sase-org/sase--plans/blob/main/202607/claimed_bead_publication_race.md)
 
 ## Description
@@ -13,13 +13,15 @@
 
 ## Notes
 
-COMMIT: eeae5b383
+[2026-07-25T13:39:41Z · bryanbugyi34@gmail.com] COMMIT: eeae5b383
+
+[2026-07-30T22:16:01Z · bryanbugyi34@gmail.com] [2026-07-25T13:38:23Z · bryanbugyi34@gmail.com] (restored 2026-07-30) Implemented marker-aware bidirectional bead_claim_checks reconciliation: live unpromoted unmarked agents acquire and persist claims, dead-agent release ordering is preserved, zero-candidate ticks avoid bead-store reads, config text updated, and acquire/release lifecycle tests added. Verification: targeted 50-test suite passed; just check passed.
 
 ## Dependencies
 
-- **Depends on:** [sase-94.1](sase-94.1.md) ✓
-- **Depends on:** [sase-94.2](sase-94.2.md) ✓
-- **Blocks:** [sase-94.4](sase-94.4.md) ✓
+- **Depends on:** [sase-94.1](sase-94.1.md) ✓ · ⧖ 2026-07-25
+- **Depends on:** [sase-94.2](sase-94.2.md) ✓ · ⧖ 2026-07-25
+- **Blocks:** [sase-94.4](sase-94.4.md) ✓ · ⧖ 2026-07-25
 
 ## Agents
 
@@ -29,6 +31,6 @@ COMMIT: eeae5b383
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`2b7b71b`](https://github.com/sase-org/sase/commit/2b7b71b608e7a943d3aa6dd3115d48b829e23130) | fix: reconcile missing pre-launch bead claims (sase-94.3) | [sase-94.3](sase-94.3.md) | 2026-07-25 13:39:47 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`2b7b71b`](https://github.com/sase-org/sase/commit/2b7b71b608e7a943d3aa6dd3115d48b829e23130) | fix: reconcile missing pre-launch bead claims (sase-94.3) | [sase-94.3](sase-94.3.md) | 2026-07-25 09:39:47 EDT |

@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-ab](README.md) / sase-ab.1
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ab.1` · **Size:** medium
-**Created:** 2026-07-28 11:36:12 UTC · **Closed:** 2026-07-28 11:57:44 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ab.1` · **Size:** medium
+**Created:** 2026-07-28 07:36:12 EDT · **Closed:** 2026-07-28 07:57:44 EDT
 **Plan:** [202607/land\_beads\_sidecar\_epic.md](https://github.com/sase-org/sase--plans/blob/main/202607/land_beads_sidecar_epic.md)
 
 ## Description
@@ -17,7 +17,7 @@ prepare: teach the workspace-preparation preflight that a repository can itself 
 
 ## Dependencies
 
-- **Blocks:** [sase-ab.5](sase-ab.5.md) ✓
+- **Blocks:** [sase-ab.5](sase-ab.5.md) ✓ · ⧖ 2026-07-28
 
 ## Agents
 
@@ -27,6 +27,6 @@ prepare: teach the workspace-preparation preflight that a repository can itself 
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`0ee67b1`](https://github.com/sase-org/sase/commit/0ee67b10a5e36519ffa93998a4b2969c8eca86a1) | fix(bead): protect root-layout stores during workspace prep (sase-ab.1) | [sase-ab.1](sase-ab.1.md) | 2026-07-28 12:00:20 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`0ee67b1`](https://github.com/sase-org/sase/commit/0ee67b10a5e36519ffa93998a4b2969c8eca86a1) | fix(bead): protect root-layout stores during workspace prep (sase-ab.1) | [sase-ab.1](sase-ab.1.md) | 2026-07-28 08:00:20 EDT |

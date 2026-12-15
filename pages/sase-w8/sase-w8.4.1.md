@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-w8.4](sase-w8.4.md) / sase-w8.4.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.sase-w8.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.apollo.sase-w8.land.md) · **Assignee:** `sase-w8.4.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.sase-w8.land` · **Assignee:** `sase-w8.4.1` · **Size:** medium
 **Created:** 2026-09-04 12:28:38 EDT · **Closed:** 2026-09-04 17:34:04 EDT
 **Plan:** [202609/kill\_and\_edit\_last\_landing\_gaps.md](https://github.com/sase-org/sase--plans/blob/main/202609/kill_and_edit_last_landing_gaps.md)
 

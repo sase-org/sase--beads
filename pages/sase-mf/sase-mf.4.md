@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-mf](README.md) / sase-mf.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.02n](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.02n.md) · **Assignee:** `sase-mf.4` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.02n](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.02n.md) · **Assignee:** `sase-mf.4` · **Size:** medium
 **Created:** 2026-08-15 14:31:14 EDT · **Closed:** 2026-08-16 00:49:21 EDT
 **Plan:** [202608/simplify\_models.md](https://github.com/sase-org/sase--plans/blob/main/202608/simplify_models.md)
 

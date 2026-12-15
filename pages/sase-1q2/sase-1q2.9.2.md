@@ -15,12 +15,20 @@ core-pin: wait for the sase-core daily cut (v0.43.3, PR #342) to publish a compl
 
 [2026-10-31T09:39:34Z · sase-1q2.9.2] CORE_LAG confirmed 2026-10-31 ~13:30 UTC: pin 80f5af40, PyPI newest complete 0.43.2, no tag contains pin, sase-core PR #342 still OPEN; handing 36h poll to monitor.
 
+[2026-11-03T16:23:33Z · sase-1r2.5] TAKEN OVER by sase-1r2.5: no live agent or monitor; core phase takes over core-pin work per epic plan
+
 ## Dependencies
 
 - **Blocks:** [sase-1q2.9.3](sase-1q2.9.3.md) ◐ · ⧖ 2026-10-31
 
-## Agents
+<!-- sase:referenced-by:start -->
 
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1q2.9.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1q2.9.2.md) | [sase-1q2.9.2](sase-1q2.9.2.md) | 0 |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:17s][1] | Research: determine whether beads stranded by the Nov 1 reboot were ever recovered | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.17s/README.md
+
+<!-- sase:referenced-by:end -->

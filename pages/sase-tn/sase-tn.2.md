@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-tn](README.md) / sase-tn.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0dk](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0dk.md) · **Assignee:** `sase-tn.2` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0dk](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0dk.md) · **Assignee:** `sase-tn.2` · **Size:** small
 **Created:** 2026-08-25 12:36:22 EDT · **Closed:** 2026-08-25 12:59:43 EDT
 **Plan:** [202608/feature\_task\_type\_default.md](https://github.com/sase-org/sase--plans/blob/main/202608/feature_task_type_default.md)
 

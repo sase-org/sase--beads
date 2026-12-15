@@ -2,9 +2,23 @@
 
 [Bead Pages](../README.md) / sase-g6
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.u1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.u1.md) · **Assignee:** `sase-g6` · **Size:** xsmall
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** · untyped
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.u1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.u1.md) · **Assignee:** `sase-g6` · **Size:** xsmall
 **Created:** 2026-08-06 10:28:42 EDT · **Closed:** 2026-08-06 16:06:26 EDT
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:sase-1yt][1] | Same false-positive class: fixed by allowlisting chezmoi-deploy-locks in FOREIGN_ENTRY_PATTERNS |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1yt/README.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -36,3 +50,15 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`48bd000`](https://github.com/sase-org/sase/commit/48bd0009ebdcf7ae883abfd548e1a02967c3e318) | fix(tests): allow chezmoi-deploy-locks in tmp-leak-guard allowlist | [sase-g6](README.md) | 2026-08-06 16:07:06 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:1ms--code][1] | Possible duplicate: tmp-leak guard false positive from concurrent host processes | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.1ms.md
+
+<!-- sase:referenced-by:end -->

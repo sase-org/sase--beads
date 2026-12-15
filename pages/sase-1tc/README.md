@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202611/backlog_epic_cmdsub_retries_launches.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 6 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202611/backlog_epic_cmdsub_retries_launches.md
 
@@ -37,15 +37,23 @@ The five most important unowned task beads are fixed and closed: model output ca
 
 [2026-11-19T20:43:20Z · sase-1tc.land] BACKLOG CHAIN PREP (sase-1tc.land, for whoever finishes this landing). Open task beads: 428 (154 bug, 12 ci, 123 feature, 105 flake, 31 memory). The 2026-11-17 full sweep is two days old, and no open task ID is referenced by any origin/master commit since 2026-11-15, so re-triage was targeted. Closed as epic-caused and already fixed: sase-1th, sase-1tl. Exclusions still hold: sase-1ra is IN_PROGRESS (.8-.12 open), so sase-1r4, sase-1qj, sase-12u, and sase-1jd stay with it, and sase-1sh, sase-1si, and sase-1sk stay deferred. RANKED SHORTLIST for the next epic (no in-progress plan or phase bead names any of them; re-verify reproduction at HEAD before committing to each): 1 sase-1sj (cat 1, lost work: verified land-ready local commit with submission_required=false fails the commit finalizer with unpublished_local_commits; the raise_if_unpublished_local_commits call sites in finalizers/commit_execution.py still exist). 2 sase-11d (cat 1, data loss: stale comment snapshot erases concurrent suffix update; deterministic repro in bead). 3 sase-1el (cat 1, stranded: bead-assigned phase agents cannot hand off via gate-turn/monitor; missing_gate_turn_row is still in notification_gates/validation.py:66, but handoff paths changed after the handoffs-end-through-host-completion decision, so it may be obsolete; verify first). 4 sase-1g1 (cat 1, lost work: uncommitted agent work in apollo's primary sase-core checkout wedges dev updates; partly mitigated by the sase-1tj unscanned-writes guard). 5 sase-v6 (cat 2, +5: rust-lsp-install still chains cp/chmod/mv with ';' at Justfile:1466-1470, so it prints installed and exits 0 after failures; small). Alternates: sase-1ot (cat 1 security, 27 historical secret hits in public sase--agents history; needs an owner-decision gate for rotation and force-push purge), sase-yn (+7, sase-core LockTimeout under load), sase-175 (+6; the test was fixed in bf3aa6c8a3 but re-reproduced on apollo 2026-11-05; reclassify as an xdist/cold-catalog issue), sase-1cg (prompt draft lost when stash write fails), sase-11g (continuation launches drop %auto/%queue).
 
+[2026-11-26T17:39:35Z · sase-1vb.land] DISCOVERED ISSUE: tests/test_bead/test_beads_db_single_owner.py::test_coordinated_writers_keep_unique_child_ids (added by sase-1tc.4, commits 5b79f0f5e3/c4cb77b3b8) turned Master Gate 45843695662 red on master e251ae713d (job test (4) 139991960239): _queue.Empty at line 332 'ready = {ready_queue.get(timeout=_PROCESS_TIMEOUT_SECONDS) for _ in procs}' after 120.67s, i.e. not all 4 spawn-context _child_creator processes reported ready within 120s on the hosted runner. The commit under test only split publication-step test modules, so it is unrelated; the next two Master Gates (1e017d0def, f1eaded87c) passed. Found by the sase-1vb land agent; no existing task bead matches.
+
+[2026-11-26T21:40:15Z · 1gt.w0--code] Points note #6 (Master Gate 45843695662 _queue.Empty in test_coordinated_writers_keep_unique_child_ids) at this fix: the test now uses plain subprocess workers with a ready/go barrier and a 90s faulthandler stall dump instead of multiprocessing spawn queues, so a recurrence fails with per-worker stacks and returncodes, not a bare _queue.Empty. Implemented from approved plan 202611/master_gate_shard4_flakes.md.
+
+[2026-11-28T07:38:07Z · sase-1vn.land] DISCOVERED ISSUE: (sase-1vn land agent, 2026-11-28) tests/test_bead/test_beads_db_single_owner.py::test_coordinated_writers_keep_unique_child_ids (added by sase-1tc.4; rewritten by e93ea1a0b9 per note #7) now fails in two consecutive scheduled CI Telemetry coverage-contexts runs after that rewrite: 45971108412 @6b58ad0fe2 (2026-11-27T11:10Z) and 46071761552 @1b461588eb (2026-11-27T23:40Z, py3.12). The same node passes in each run's test-cost lane, so it is coverage-instrumented-lane specific. Shape: a worker Popen ends returncode -9 (killed at the ~120s process timeout), and the cleanup path's Popen.communicate() then raises 'ValueError: flush of closed file' from subprocess._communicate's self.stdin.flush(), because the test already closed the worker's stdin after the go barrier. The cleanup bug masks the real stall evidence the note #7 faulthandler dump was meant to surface. Needed: guard comm
+
+… and 1164 more characters
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [sase-1tc.1](sase-1tc.1.md) | Model output never reaches host $(cmd) (sase-1sn) | ✓ closed | large | 2026-11-17 | 1 | 0 |
+| [sase-1tc.1](sase-1tc.1.md) | Model output never reaches host $(cmd) (sase-1sn) | ✓ closed | large | 2026-11-17 | 0 | 0 |
 | [sase-1tc.2](sase-1tc.2.md) | Provider retry never re-runs an agent for a host finalizer failure (sase-1he) | ✓ closed | medium | 2026-11-17 | 1 | 1 |
-| [sase-1tc.3](sase-1tc.3.md) | A scheduler stop never silently drops a chop's launch batch (sase-1c2) | ✓ closed | large | 2026-11-17 | 1 | 0 |
+| [sase-1tc.3](sase-1tc.3.md) | A scheduler stop never silently drops a chop's launch batch (sase-1c2) | ✓ closed | large | 2026-11-17 | 0 | 0 |
 | [sase-1tc.4](sase-1tc.4.md) | beads.db has one SQLite library owner per process (sase-1kp) | ✓ closed | large | 2026-11-17 | 1 | 2 |
-| [sase-1tc.5](sase-1tc.5.md) | Failure triage attaches the owning task bead (sase-1ha) | ✓ closed | large | 2026-11-17 | 1 | 0 |
+| [sase-1tc.5](sase-1tc.5.md) | Failure triage attaches the owning task bead (sase-1ha) | ✓ closed | large | 2026-11-17 | 0 | 0 |
 
 ## Lineage
 
@@ -118,13 +126,11 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1tc.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1tc.1.md) | [sase-1tc.1](sase-1tc.1.md) | 0 |
 | [bbugyi200.athena.sase-1tc.1.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1tc.1.1.1/README.md) | [sase-1tc.1.1.1](sase-1tc.1.1.1.md) | 1 |
 | [bbugyi200.athena.sase-1tc.1.1.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1tc.1.1.2.md) | [sase-1tc.1.1.2](sase-1tc.1.1.2.md) | 1 |
 | [bbugyi200.athena.sase-1tc.1.1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1tc.1.1.3.md) | [sase-1tc.1.1.3](sase-1tc.1.1.3.md) | 1 |
 | [bbugyi200.athena.sase-1tc.1.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1tc.1.1.land.md) | [sase-1tc.1.1](sase-1tc.1.1.md) | 1 |
 | [bbugyi200.athena.sase-1tc.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1tc.2/README.md) | [sase-1tc.2](sase-1tc.2.md) | 1 |
-| [bbugyi200.athena.sase-1tc.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1tc.3.md) | [sase-1tc.3](sase-1tc.3.md) | 0 |
 | [bbugyi200.athena.sase-1tc.3.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1tc.3.1.1/README.md) | [sase-1tc.3.1.1](sase-1tc.3.1.1.md) | 2 |
 | [bbugyi200.athena.sase-1tc.3.1.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1tc.3.1.2.md) | [sase-1tc.3.1.2](sase-1tc.3.1.2.md) | 1 |
 | [bbugyi200.athena.sase-1tc.3.1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1tc.3.1.3.md) | [sase-1tc.3.1.3](sase-1tc.3.1.3.md) | 1 |
@@ -135,9 +141,7 @@ flowchart TD
 | [bbugyi200.athena.sase-1tc.3.1.6.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1tc.3.1.6.3/README.md) | [sase-1tc.3.1.6.3](sase-1tc.3.1.6.3.md) | 1 |
 | [bbugyi200.athena.sase-1tc.3.1.6.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1tc.3.1.6.4/README.md) | [sase-1tc.3.1.6.4](sase-1tc.3.1.6.4.md) | 1 |
 | [bbugyi200.athena.sase-1tc.3.1.6.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1tc.3.1.6.land.md) | [sase-1tc.3.1.6](sase-1tc.3.1.6.md) | 3 |
-| [bbugyi200.athena.sase-1tc.3.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1tc.3.1.land.md) | [sase-1tc.3.1](sase-1tc.3.1.md) | 0 |
 | [bbugyi200.athena.sase-1tc.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1tc.4.md) | [sase-1tc.4](sase-1tc.4.md) | 2 |
-| [bbugyi200.athena.sase-1tc.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1tc.5.md) | [sase-1tc.5](sase-1tc.5.md) | 0 |
 | [bbugyi200.athena.sase-1tc.5.1.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1tc.5.1.1.md) | [sase-1tc.5.1.1](sase-1tc.5.1.1.md) | 2 |
 | [bbugyi200.athena.sase-1tc.5.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1tc.5.1.2/README.md) | [sase-1tc.5.1.2](sase-1tc.5.1.2.md) | 2 |
 | [bbugyi200.athena.sase-1tc.5.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1tc.5.1.land/README.md) | [sase-1tc.5.1](sase-1tc.5.1.md) | 1 |
@@ -182,9 +186,17 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:ex.f0][1] | Need the epic scope: in-progress backlog epic whose cmdsub phase caused the regression | 1 |
-| read-by | [agent:sase-1tc.1.1.2--1][2] | Check top epic | 1 |
+| read-by | [agent:research.6j.cdx][2] | Avoid recommending fixes that are already assigned to unfinished epics | 1 |
+| read-by | [agent:research.6j.grk][3] | Need existing top-ten and backlog epic scopes before ranking bugs for a new sequential epic | 1 |
+| read-by | [agent:sase-1tc.1.1.2--1][4] | Check top epic | 1 |
+| read-by | [agent:sase-1vb.land][5] | Check whether the single-owner beads.db epic causally owns the coordinated-writers flake | 1 |
+| read-by | [agent:sase-1vy.land][6] | Check whether the pre-existing Master Gate test_coordinated_writers_keep_unique_child_ids failure is already owned | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.ex.f0/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1tc.1.1.2.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.6j.cdx/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.6j.grk/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1tc.1.1.2.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1vb.land/README.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1vy.land/README.md
 
 <!-- sase:referenced-by:end -->

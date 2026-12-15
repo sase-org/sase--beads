@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-a1](README.md) / sase-a1.6
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-a1.6` · **Size:** small
-**Created:** 2026-07-27 16:34:50 UTC · **Closed:** 2026-07-27 21:13:29 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-a1.6` · **Size:** small
+**Created:** 2026-07-27 12:34:50 EDT · **Closed:** 2026-07-27 17:13:29 EDT
 **Plan:** [202607/bead\_history\_truthful\_close.md](https://github.com/sase-org/sase--plans/blob/main/202607/bead_history_truthful_close.md)
 
 ## Description
@@ -17,8 +17,8 @@ integrate: reconcile the two halves into one documented contract — bead docs, 
 
 ## Dependencies
 
-- **Depends on:** [sase-a1.4](sase-a1.4.md) ✓
-- **Depends on:** [sase-a1.5](sase-a1.5.md) ✓
+- **Depends on:** [sase-a1.4](sase-a1.4.md) ✓ · ⧖ 2026-07-27
+- **Depends on:** [sase-a1.5](sase-a1.5.md) ✓ · ⧖ 2026-07-27
 
 ## Agents
 
@@ -28,6 +28,6 @@ integrate: reconcile the two halves into one documented contract — bead docs, 
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`6ad452e`](https://github.com/sase-org/sase/commit/6ad452e1e84d47bafc39eb3a2850a954a1891768) | docs(beads): document truthful completion contract (sase-a1.6) | [sase-a1.6](sase-a1.6.md) | 2026-07-27 21:17:33 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`6ad452e`](https://github.com/sase-org/sase/commit/6ad452e1e84d47bafc39eb3a2850a954a1891768) | docs(beads): document truthful completion contract (sase-a1.6) | [sase-a1.6](sase-a1.6.md) | 2026-07-27 17:17:33 EDT |

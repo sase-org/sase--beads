@@ -2,9 +2,25 @@
 
 [Bead Pages](../README.md) / sase-me
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **+1 reports:** +2
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-m9.2.1.6.land--2](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-m9.2.1.6.land.md) · **Assignee:** `sase-me` · **Size:** large
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** · untyped · **+1 reports:** +2
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-m9.2.1.6.land--2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-m9.2.1.6.land.md) · **Assignee:** `sase-me` · **Size:** large
 **Created:** 2026-08-15 13:44:49 EDT · **Closed:** 2026-08-15 18:22:06 EDT
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:sase-d7][1] | older notification snooze core-floor issue. Not a duplicate: that task was canceled/then effectively handled by raising the 0.17.x floor, while this node is current flake-baseline debt for tests/notification_store/test_mute_snooze.py::Te... |
+| related | [bead:sase-i5][2] | closed bead-snooze expired-date fixture fix. Not a duplicate: sase-i5 covers tests/test_bead snooze nodes and wall-clock fixture constants, while this task is the notification-store mute/snooze round-trip node under the flake-baseline gate. |
+| related | [bead:sase-j7][3] | active flake-retirement epic with prior notification-store pass-isolation evidence and baseline-shrink ownership. This task remains node-specific because the current evidence does not prove the same process-global state leak root cause;... |
+
+[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-d7/README.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-i5/README.md
+[3]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-j7/README.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -23,6 +39,12 @@ SCOPE: reproduce under full parallel/check-full conditions, determine whether th
 [2026-08-15T17:46:02Z · sase-m9.2.1.6.land--2] RELATED: sase-j7 — active flake-retirement epic with prior notification-store pass-isolation evidence and baseline-shrink ownership. This task remains node-specific because the current evidence does not prove the same process-global state leak root cause; coordinate with sase-j7 if the fix changes selection-health classification or the flake baseline.
 
 [2026-08-15T22:22:06Z · sase-me] Implemented deterministic mark_snoozed round-trip coverage and moved the reproducible-flake cutoff to 2026-08-15T17:22:27Z. Verified repeated target-node runs, tests/notification_store/test_mute_snooze.py, reproducible-flake baseline/report checks, and just check passed; just check-full was left unrun after monitor startup failed.
+
+[2026-08-25T22:00:36Z · bryanbugyi34@gmail.com] MIGRATED: linked as related/sase-d7
+
+[2026-08-25T22:00:38Z · bryanbugyi34@gmail.com] MIGRATED: linked as related/sase-i5
+
+[2026-08-25T22:00:39Z · bryanbugyi34@gmail.com] MIGRATED: linked as related/sase-j7
 
 ## +1 Evidence
 
@@ -47,7 +69,7 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-me](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-me.md) | [sase-me](README.md) | 1 |
+| [bbugyi200.athena.sase-me](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-me.md) | [sase-me](README.md) | 1 |
 
 ## Commits
 

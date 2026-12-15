@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-u6.5](sase-u6.5.md) / sase-u6.5.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-u6.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-u6.land.md) · **Assignee:** `sase-u6.5.1` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-u6.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-u6.land.md) · **Assignee:** `sase-u6.5.1` · **Size:** small
 **Created:** 2026-08-26 13:09:05 EDT · **Closed:** 2026-08-26 13:24:51 EDT
 **Plan:** [202608/artifacts\_description\_visual\_residue.md](https://github.com/sase-org/sase--plans/blob/main/202608/artifacts_description_visual_residue.md)
 
@@ -17,7 +17,7 @@ stitches: regenerate the eleven artifacts_stitches_* PNG snapshots through their
 
 ## Dependencies
 
-- **Blocks:** [sase-u6.5.2](sase-u6.5.2.md) ◐ · ⧖ 2026-08-26
+- **Blocks:** [sase-u6.5.2](sase-u6.5.2.md) ✓ · ⧖ 2026-08-26
 
 ## Agents
 

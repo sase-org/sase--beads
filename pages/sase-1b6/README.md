@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / sase-1b6
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.2a](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.2a.md) · **Assignee:** `sase-1b6.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.2a` · **Assignee:** `sase-1b6.land`
 **Created:** 2026-09-27 08:18:51 EDT · **Closed:** 2026-09-27 10:33:42 EDT
 **Plan:** [202609/snippet\_project\_variable.md](https://github.com/sase-org/sase--plans/blob/main/202609/snippet_project_variable.md)
 
@@ -14,6 +14,8 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202609/snippet_project_variable.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202609/snippet_project_variable.md
 
@@ -33,7 +35,7 @@ Snippet templates can write #{project}, and it expands to the display name of th
 |---|---|---|---|---|---:|---:|
 | [sase-1b6.1](sase-1b6.1.md) | Core substitution helper and LSP support | ✓ closed | medium | 2026-09-27 | 1 | 1 |
 | [sase-1b6.2](sase-1b6.2.md) | TUI resolution, CI pin, and docs | ✓ closed | medium | 2026-09-27 | 1 | 1 |
-| [sase-1b6.3](sase-1b6.3.md) | Switch the chezmoi epic and bd snippets | ✓ closed | xsmall | 2026-09-27 | 1 | 1 |
+| [sase-1b6.3](sase-1b6.3.md) | Switch the chezmoi epic and bd snippets | ✓ closed | xsmall | 2026-09-27 | 0 | 0 |
 
 ## Lineage
 
@@ -56,7 +58,6 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.apollo.sase-1b6.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1b6.1/README.md) | [sase-1b6.1](sase-1b6.1.md) | 1 |
 | [bbugyi200.apollo.sase-1b6.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1b6.2.md) | [sase-1b6.2](sase-1b6.2.md) | 1 |
-| [bbugyi200.apollo.sase-1b6.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1b6.3/README.md) | [sase-1b6.3](sase-1b6.3.md) | 1 |
 | [bbugyi200.apollo.sase-1b6.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1b6.land/README.md) | [sase-1b6](README.md) | 1 |
 
 ## Commits
@@ -65,5 +66,16 @@ flowchart TD
 |---|---|---|---|---|
 | sase-core | [`sase-core@73f1044`](https://github.com/sase-org/sase-core/commit/73f104486e9827fe7d83295ce5c80bf13d8b6dc3) | feat(snippets): add #{project} substitution helper, Plan variables, and LSP resolution | [sase-1b6.1](sase-1b6.1.md) | 2026-09-27 08:44:39 EDT |
 | sase | [`9071818`](https://github.com/sase-org/sase/commit/9071818bcdfbb0fcfde9e860ded2719203caafa7) | feat(snippets): resolve #{project} on TUI Tab expansion (sase-1b6.2) | [sase-1b6.2](sase-1b6.2.md) | 2026-09-27 10:16:42 EDT |
-| chezmoi | [`chezmoi@9b98c5c`](https://github.com/bbugyi200/dotfiles/commit/9b98c5c099843d350f0816fe4229cdb1d03b23a8) | feat(snippets): use #{project} prefix in epic and bd snippets | [sase-1b6.3](sase-1b6.3.md) | 2026-09-27 10:25:21 EDT |
 | sase--plans | [`sase--plans@3269934`](https://github.com/sase-org/sase--plans/commit/3269934c5c9c52292091b6547e2d52cbf78861f9) | chore(plans): mark #{project} snippet variable plan done (sase-1b6) | [sase-1b6](README.md) | 2026-09-27 10:38:38 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1b6.land][1] | Need the parent link | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1b6.land/README.md
+
+<!-- sase:referenced-by:end -->

@@ -15,12 +15,6 @@ heading-predicate: apply the recovered bob-cli-d7.land--code patch to bob-cli sr
 
 [2026-10-29T00:19:10Z · sase-1ph.4] Applied the recovered has_manual_number predicate and Pandoc-backed regressions to src/native/highlights_ref/create.rs on current bob-cli master. Verified with sase tool run check ToolRun f544eca67bbc89bca1a9a06e237ede21 (pass; 3,874 tests), including all three section_numbering regressions with Pandoc 3.1.11.1 installed; git diff --check clean. epic-symbol scan returned no entries.
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1ph.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ph.4/README.md) | [sase-1ph.4](sase-1ph.4.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

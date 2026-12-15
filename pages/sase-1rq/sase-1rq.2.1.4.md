@@ -29,12 +29,6 @@ contention: CI Telemetry's contention-test job (SASE_CONTENTION_REPEAT=1 just te
 
 - **Blocks:** [sase-1rq.2.1.7](sase-1rq.2.1.7.md) ◐ · ⧖ 2026-11-07
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1rq.2.1.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1rq.2.1.4.md) | [sase-1rq.2.1.4](sase-1rq.2.1.4.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

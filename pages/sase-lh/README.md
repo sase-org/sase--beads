@@ -3,9 +3,23 @@
 [Bead Pages](../README.md) / sase-lh
 
 **Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.000](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.000.md) · **Assignee:** `sase-lh.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.000](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.000.md) · **Assignee:** `sase-lh.land`
 **Created:** 2026-08-13 17:18:18 EDT
 **Plan:** [202608/background\_tasks\_to\_procs.md](https://github.com/sase-org/sase--plans/blob/main/202608/background_tasks_to_procs.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/background_tasks_to_procs.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/background_tasks_to_procs.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -26,7 +40,7 @@ SASE's durable background-execution feature is named **Proc** end to end — Rus
 | [sase-lh.5](sase-lh.5.md) | Rename the ACE Tasks pane and Admin Center tab identifier to procs | ✓ closed | medium | 2026-08-13 | 1 | 1 |
 | [sase-lh.6](sase-lh.6.md) | Flip user-visible Task text to Proc and refresh snapshots | ✓ closed | medium | 2026-08-13 | 1 | 1 |
 | [sase-lh.7](sase-lh.7.md) | Rewrite documentation, memory, skills, and the glossary | ✓ closed | medium | 2026-08-13 | 1 | 1 |
-| [sase-lh.8](sase-lh.8.md) | Verify the migration and land the epic | ✓ closed | small | 2026-08-13 | 2 | 1 |
+| [sase-lh.8](sase-lh.8.md) | Verify the migration and land the epic | ✓ closed | small | 2026-08-13 | 1 | 1 |
 
 ## Lineage
 
@@ -71,8 +85,6 @@ flowchart TD
 | [bbugyi200.athena.sase-lh.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-lh.5/README.md) | [sase-lh.5](sase-lh.5.md) | 1 |
 | [bbugyi200.athena.sase-lh.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-lh.6/README.md) | [sase-lh.6](sase-lh.6.md) | 1 |
 | [bbugyi200.athena.sase-lh.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-lh.7/README.md) | [sase-lh.7](sase-lh.7.md) | 1 |
-| [bbugyi200.athena.sase-lh.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-lh.8/README.md) | [sase-lh.8](sase-lh.8.md) | 0 |
-| [bbugyi200.athena.sase-lh.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-lh.land.md) | [sase-lh](README.md) | 0 |
 | [bbugyi200.athena.sase-lh.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-lh.land.md) | [sase-lh.8](sase-lh.8.md) | 1 |
 
 ## Commits
@@ -87,3 +99,15 @@ flowchart TD
 | sase | [`eca7753`](https://github.com/sase-org/sase/commit/eca7753b556946c758223cade217d09a5d9b3bcb) | feat(tui): label durable background work as procs | [sase-lh.6](sase-lh.6.md) | 2026-08-13 22:27:34 EDT |
 | sase | [`e9941fd`](https://github.com/sase-org/sase/commit/e9941fd9c2898aaf823303e925b49d31bc29829e) | docs: document durable procs terminology | [sase-lh.7](sase-lh.7.md) | 2026-08-13 22:53:09 EDT |
 | sase | [`2b64c55`](https://github.com/sase-org/sase/commit/2b64c5582926243545bfa4187c0ed10f1885285f) | fix(procs): merge legacy logs into an existing procs/logs directory | [sase-lh.8](sase-lh.8.md) | 2026-08-14 00:06:26 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.2f.final][1] | Check background tasks→procs rename status re: leftover 'task' alias on sase proc | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.2f.final/README.md
+
+<!-- sase:referenced-by:end -->

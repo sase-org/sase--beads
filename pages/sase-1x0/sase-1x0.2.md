@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1x0](README.md) / sase-1x0.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.8v.plan](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.research.8v.plan.md) · **Assignee:** `sase-1x0.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.8v.plan` · **Assignee:** `sase-1x0.2` · **Size:** medium
 **Created:** 2026-12-09 16:54:23 EST · **Closed:** 2026-12-09 17:12:17 EST
 **Plan:** [202612/sase\_blog\_conclusion\_cue\_cards.md](https://github.com/sase-org/sase--plans/blob/main/202612/sase_blog_conclusion_cue_cards.md)
 
@@ -27,8 +27,14 @@ ACCEPTANCE PROVEN: 1 visible root per record, 0 visible children; hidden Monorep
 
 - **Depends on:** [sase-1x0.1](sase-1x0.1.md) ✓ · ⧖ 2026-12-09
 
-## Agents
+<!-- sase:referenced-by:start -->
 
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.sase-1x0.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1x0.2/README.md) | [sase-1x0.2](sase-1x0.2.md) | 0 |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1x0.land][1] | Need the child scope and notes | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1x0.land/README.md
+
+<!-- sase:referenced-by:end -->

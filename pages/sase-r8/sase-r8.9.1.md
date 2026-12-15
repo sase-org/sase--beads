@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-r8.9](sase-r8.9.md) / sase-r8.9.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-r8.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-r8.land.md) · **Assignee:** `sase-r8.9.1` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-r8.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-r8.land.md) · **Assignee:** `sase-r8.9.1` · **Size:** small
 **Created:** 2026-08-20 09:42:21 EDT · **Closed:** 2026-08-20 10:36:28 EDT
 **Plan:** [202608/artifact\_link\_core\_release.md](https://github.com/sase-org/sase--plans/blob/main/202608/artifact_link_core_release.md)
 
@@ -25,7 +25,7 @@ core_release: release the linked sase-core commit containing bead_add_link and b
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-r8.9.1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-r8.9.1.md) | [sase-r8.9.1](sase-r8.9.1.md) | 1 |
+| [bbugyi200.athena.sase-r8.9.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-r8.9.1/README.md) | [sase-r8.9.1](sase-r8.9.1.md) | 1 |
 
 ## Commits
 

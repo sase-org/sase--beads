@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / sase-1ko
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.13.linker.w0](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.research.13.linker.w0.md) · **Assignee:** `sase-1ko.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.13.linker.w0` · **Assignee:** `sase-1ko.land`
 **Created:** 2026-10-13 18:10:34 EDT · **Closed:** 2026-10-14 11:27:01 EDT
 **Plan:** [202610/e3\_explicit\_delivery\_cutover.md](https://github.com/sase-org/sase--plans/blob/main/202610/e3_explicit_delivery_cutover.md)
 
@@ -19,7 +19,7 @@
 | related | file:explicit:777e0f69d8eed315766656b3 | attached via sase artifact create --bead |
 | related | file:explicit:cbf7c8bf99bcd81ce4eba5d3 | attached via sase artifact create --bead |
 
-_Plus 9 automatic references — see [Referenced By](#referenced-by)._
+_Plus 10 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202610/e3_explicit_delivery_cutover.md
 [2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1l2/README.md
@@ -102,7 +102,7 @@ Declined as already resolved: notify-once patch target (epic #7, .7 #4, .9 #1; f
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [sase-1ko.1](sase-1ko.1.md) | Provider channel and suppression spikes, with outcomes recorded on the epic | ✓ closed | small | 2026-10-13 | 1 | 0 |
+| [sase-1ko.1](sase-1ko.1.md) | Provider channel and suppression spikes, with outcomes recorded on the epic | ✓ closed | small | 2026-10-13 | 0 | 0 |
 | [sase-1ko.10](sase-1ko.10.md) | Live acceptance probes, decision record, docs, and acceptance record | ✓ closed | medium | 2026-10-13 | 1 | 1 |
 | [sase-1ko.2](sase-1ko.2.md) | Instruction manifest wire v2 in sase-core (delivery slots and fallback), binding, adapter, pin move | ✓ closed | medium | 2026-10-13 | 1 | 2 |
 | [sase-1ko.3](sase-1ko.3.md) | Scoreboard sees dismissed agents, and the new sase instructions show command | ✓ closed | medium | 2026-10-13 | 1 | 1 |
@@ -161,7 +161,6 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.sase-1ko.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1ko.1/README.md) | [sase-1ko.1](sase-1ko.1.md) | 0 |
 | [bbugyi200.apollo.sase-1ko.10](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1ko.10.md) | [sase-1ko.10](sase-1ko.10.md) | 1 |
 | [bbugyi200.apollo.sase-1ko.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1ko.2/README.md) | [sase-1ko.2](sase-1ko.2.md) | 2 |
 | [bbugyi200.apollo.sase-1ko.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1ko.3/README.md) | [sase-1ko.3](sase-1ko.3.md) | 1 |
@@ -200,20 +199,22 @@ flowchart TD
 | read-by | [agent:research.1a.cld][2] | Research whether to proceed with or revert the instruction-bundle migration epic | 1 |
 | read-by | [agent:research.1a.final][3] | Check E3 epic status, notes, and E4 handoff for instruction bundle transparency research | 1 |
 | read-by | [agent:research.1a.grk][4] | Need the E3 instruction-migration epic scope, notes, and acceptance criteria | 1 |
-| read-by | [agent:sase-1kl.4--1][5] | Check whether instructions epic owns the Master Gate reds | 1 |
-| read-by | [agent:sase-1ko.6][6] | Need the spike-recorded auto-memory fingerprint for channel-counting | 1 |
-| read-by | [agent:sase-1ko.7][7] | Resolve prior implementation notes and current integration state | 1 |
-| read-by | [agent:sase-1ko.8][8] | Read E3 spike outcomes required by the Codex phase | 1 |
-| read-by | [agent:toobig-7y.verify.0][9] | Need the active instruction-delivery epic scope before recording the repeated conformance test failure | 1 |
+| read-by | [agent:research.2a.final][5] | Check overlap/name collision with PyPI E3 trustworthy-signal epic | 1 |
+| read-by | [agent:sase-1kl.4--1][6] | Check whether instructions epic owns the Master Gate reds | 1 |
+| read-by | [agent:sase-1ko.6][7] | Need the spike-recorded auto-memory fingerprint for channel-counting | 1 |
+| read-by | [agent:sase-1ko.7][8] | Resolve prior implementation notes and current integration state | 1 |
+| read-by | [agent:sase-1ko.8][9] | Read E3 spike outcomes required by the Codex phase | 1 |
+| read-by | [agent:toobig-7y.verify.0][10] | Need the active instruction-delivery epic scope before recording the repeated conformance test failure | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.research.1a.cdx/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.research.1a.cld/README.md
-[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.research.1a.final/README.md
-[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.research.1a.grk/README.md
-[5]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1kl.4.md
-[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1ko.6/README.md
-[7]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1ko.7.md
-[8]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1ko.8/README.md
-[9]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.toobig-7y.verify.0/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.1a.cdx/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.1a.cld/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.1a.final/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.1a.grk/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.2a.final/README.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1kl.4.md
+[7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ko.6/README.md
+[8]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ko.7/README.md
+[9]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ko.8/README.md
+[10]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.toobig-7y.verify.0/README.md
 
 <!-- sase:referenced-by:end -->

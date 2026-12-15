@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-tk](README.md) / sase-tk.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0dd](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0dd.md) · **Assignee:** `sase-tk.2` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0dd](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0dd.md) · **Assignee:** `sase-tk.2` · **Size:** small
 **Created:** 2026-08-25 08:40:52 EDT · **Closed:** 2026-08-25 10:41:37 EDT
 **Plan:** [202608/claimed\_workspace\_if.md](https://github.com/sase-org/sase--plans/blob/main/202608/claimed_workspace_if.md)
 

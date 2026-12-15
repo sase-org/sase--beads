@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-ng.1](sase-ng.1.md) / sase-ng.1.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-ng](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-ng.md) · **Assignee:** `sase-ng.1.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-ng](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-ng.md) · **Assignee:** `sase-ng.1.3` · **Size:** medium
 **Created:** 2026-08-17 15:16:51 EDT · **Closed:** 2026-08-17 16:04:18 EDT
 **Plan:** [202608/retire\_dead\_ace\_launch\_cleanup\_bodies.md](https://github.com/sase-org/sase--plans/blob/main/202608/retire_dead_ace_launch_cleanup_bodies.md)
 

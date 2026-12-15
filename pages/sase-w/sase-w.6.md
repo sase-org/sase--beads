@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-w](README.md) / sase-w.6
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-w.6`
-**Created:** 2026-04-27 16:17:23 UTC · **Closed:** 2026-04-27 18:17:38 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-w.6`
+**Created:** 2026-04-27 12:17:23 EDT · **Closed:** 2026-04-27 14:17:38 EDT
 **Plan:** [202604/tui\_perf\_overhaul\_1.md](https://github.com/sase-org/sase--plans/blob/main/202604/tui_perf_overhaul_1.md)
 
 ## Description
@@ -13,15 +13,15 @@ Add AgentArtifactCache in src/sase/agent/agent_artifacts_cache.py keyed by (agen
 
 ## Notes
 
-COMMIT: c56c53ea
+[2026-04-27T16:17:23Z · bryanbugyi34@gmail.com] COMMIT: c56c53ea
 
 ## Dependencies
 
-- **Depends on:** [sase-w.5](sase-w.5.md) ✓
-- **Blocks:** [sase-w.7](sase-w.7.md) ✓
+- **Depends on:** [sase-w.5](sase-w.5.md) ✓ · ⧖ 2026-04-27
+- **Blocks:** [sase-w.7](sase-w.7.md) ✓ · ⧖ 2026-04-27
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`a4f97a7`](https://github.com/sase-org/sase/commit/a4f97a7fb1d564f28cc856a6f787f12688ec1db8) | feat(ace/tui/perf): artifact + render caching (sase-w.6) | [sase-w.6](sase-w.6.md) | 2026-04-27 18:17:42 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`a4f97a7`](https://github.com/sase-org/sase/commit/a4f97a7fb1d564f28cc856a6f787f12688ec1db8) | feat(ace/tui/perf): artifact + render caching (sase-w.6) | [sase-w.6](sase-w.6.md) | 2026-04-27 14:17:42 EDT |

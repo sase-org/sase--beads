@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202610/new_project_wizard_final_repairs.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202610/new_project_wizard_final_repairs.md
 
@@ -69,10 +69,12 @@ Verification: focused facade/pane/apply/rendering/prefs 72 passed; source/creati
 | read-by | [agent:sase-1jx.13.6.2][2] | Need the parent epic decisions and phase context | 1 |
 | read-by | [agent:sase-1jx.13.6.3][3] | Need parent epic DECISIONS and phase list | 1 |
 | read-by | [agent:sase-1jx.13.6.4][4] | epic decisions | 1 |
+| read-by | [agent:toobig-7v.new_project_apply.0][5] | Check the child change that removed the revive-agent modal path referenced by the failing exemption. | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1jx.13.6.1/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1jx.13.6.2/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1jx.13.6.3/README.md
 [4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1jx.13.6.4/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.toobig-7v.new_project_apply.0/README.md
 
 <!-- sase:referenced-by:end -->

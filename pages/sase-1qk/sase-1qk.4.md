@@ -41,8 +41,10 @@ gate-entry-atomic: turn termination signals into compensation during gate entry;
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1pj.6.1.land--1][1] | Check existing ownership of check failures that reproduce only under parallel scoped tests and pass in isolation | 1 |
 | read-by | [agent:sase-1qk.4--1][2] | check phase notes and remaining work | 3 |
+| read-by | [agent:sase-1tc.3.1.6.3][3] | Check whether this existing task tracks the scoped pytest failures | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1pj.6.1.land.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1qk.4.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1tc.3.1.6.3/README.md
 
 <!-- sase:referenced-by:end -->

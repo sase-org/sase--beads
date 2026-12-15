@@ -7,6 +7,20 @@
 **Created:** 2026-08-05 14:26:21 EDT · **Closed:** 2026-08-05 18:29:15 EDT
 **Plan:** [202608/revert\_async\_sidecar\_publication.md](https://github.com/sase-org/sase--plans/blob/main/202608/revert_async_sidecar_publication.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/revert_async_sidecar_publication.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/revert_async_sidecar_publication.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 `sase commit` once again publishes to every appropriate sidecar repo (agents, beads, plans) before it returns, so the `SASE_AGENT` footer URL resolves as soon as the commit lands. The `sidecar_publication` chop and the `publications` lumberjack are removed, the durable outbox is narrowed back to agent-hood retries, the agents sidecar corruption that is currently blocking all publication is repaired, and this project's agents repo is fully synced.
@@ -81,3 +95,15 @@ flowchart TD
 | sase | [`ccf4d77`](https://github.com/sase-org/sase/commit/ccf4d77a9b1ffe83936e81c082040d61d2b8af60) | feat!: narrow the durable publication outbox back to agent-hood retries | [sase-fa.3](sase-fa.3.md) | 2026-08-05 17:10:00 EDT |
 | sase | [`02dcea6`](https://github.com/sase-org/sase/commit/02dcea68b016131e31f6d79bde7d9511a51385c2) | docs: describe restored inline sidecar publication | [sase-fa.5](sase-fa.5.md) | 2026-08-05 17:59:47 EDT |
 | sase--plans | [`sase--plans@15bb224`](https://github.com/sase-org/sase--plans/commit/15bb22427ae089ef9944ab0cf9622895daac0bcb) | docs(plans): mark the async sidecar publication revert plan done | [sase-fa](README.md) | 2026-08-05 18:32:01 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.39.grk][1] | Need August revert rationale, prove-phase findings, and stuck-row cleanup status | 3 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.39.grk/README.md
+
+<!-- sase:referenced-by:end -->

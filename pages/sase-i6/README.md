@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / sase-i6
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.wi](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.wi.md) · **Assignee:** `sase-i6` · **Size:** small
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** · untyped
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.wi](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.wi.md) · **Assignee:** `sase-i6` · **Size:** small
 **Created:** 2026-08-09 09:30:55 EDT · **Closed:** 2026-08-10 09:42:45 EDT
 
 ## Description

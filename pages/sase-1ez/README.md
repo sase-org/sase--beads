@@ -7,6 +7,22 @@
 **Created:** 2026-10-02 16:44:54 EDT · **Closed:** 2026-10-02 23:55:51 EDT
 **Plan:** [202610/tui\_freeze\_gc\_heap.md](https://github.com/sase-org/sase--plans/blob/main/202610/tui_freeze_gc_heap.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202610/tui_freeze_gc_heap.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:sase-1nc][2] | Post-close measured GC pauses in the policy introduced by this epic |
+
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202610/tui_freeze_gc_heap.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1nc/README.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 The long-lived ACE TUI stops spending 10-17% of wall time frozen. Full (gen-2) garbage collections no longer start while the user is interacting. The heap stops growing about 100 MB/min from superseded snapshot copies. The per-second UI-thread residue is gone. Telemetry measures GC pauses, RSS/swap, and the true frozen share directly, so the acceptance check is data, not inference.
@@ -28,7 +44,7 @@ The long-lived ACE TUI stops spending 10-17% of wall time frozen. Full (gen-2) g
 | [sase-1ez.5](sase-1ez.5.md) | Share immutable cached snapshots instead of copying them on every hit | ✓ closed | medium | 2026-10-02 | 1 | 1 |
 | [sase-1ez.6](sase-1ez.6.md) | Compare-then-skip on the per-second Agents tick and explicit prompt-active state | ✓ closed | medium | 2026-10-02 | 1 | 1 |
 | [sase-1ez.7](sase-1ez.7.md) | Move fleet projection, digest building, and config-token refresh off the hot path | ✓ closed | medium | 2026-10-02 | 1 | 1 |
-| [sase-1ez.8](sase-1ez.8.md) | Live before/after measurement on athena and follow-up capture | ✓ closed | small | 2026-10-02 | 1 | 0 |
+| [sase-1ez.8](sase-1ez.8.md) | Live before/after measurement on athena and follow-up capture | ✓ closed | small | 2026-10-02 | 0 | 0 |
 
 ## Lineage
 
@@ -71,10 +87,9 @@ flowchart TD
 | [bbugyi200.athena.sase-1ez.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ez.2.md) | [sase-1ez.2](sase-1ez.2.md) | 1 |
 | [bbugyi200.athena.sase-1ez.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ez.3/README.md) | [sase-1ez.3](sase-1ez.3.md) | 1 |
 | [bbugyi200.athena.sase-1ez.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ez.4.md) | [sase-1ez.4](sase-1ez.4.md) | 1 |
-| [bbugyi200.athena.sase-1ez.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ez.5.md) | [sase-1ez.5](sase-1ez.5.md) | 1 |
+| [bbugyi200.athena.sase-1ez.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ez.5/README.md) | [sase-1ez.5](sase-1ez.5.md) | 1 |
 | [bbugyi200.athena.sase-1ez.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ez.6/README.md) | [sase-1ez.6](sase-1ez.6.md) | 1 |
 | [bbugyi200.athena.sase-1ez.7](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ez.7.md) | [sase-1ez.7](sase-1ez.7.md) | 1 |
-| [bbugyi200.athena.sase-1ez.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ez.8/README.md) | [sase-1ez.8](sase-1ez.8.md) | 0 |
 | [bbugyi200.athena.sase-1ez.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ez.land.md) | [sase-1ez](README.md) | 2 |
 
 ## Commits
@@ -97,8 +112,12 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1ez.land--6][1] | Need epic status before closing sase-1ez closeout | 1 |
+| read-by | [agent:12g][1] | Identify the GC policy owner and acceptance requirements for fresh 32-second collection evidence | 1 |
+| read-by | [agent:9b][2] | Determine whether audit issues are already being addressed by existing epics/phases | 1 |
+| read-by | [agent:sase-1ez.land--6][3] | Need epic status before closing sase-1ez closeout | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ez.land.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.12g/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.9b/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ez.land.md
 
 <!-- sase:referenced-by:end -->

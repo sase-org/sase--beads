@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-2i](README.md) / sase-2i.2
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com`
-**Created:** 2026-05-09 18:59:23 UTC · **Closed:** 2026-05-09 19:51:22 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com`
+**Created:** 2026-05-09 14:59:23 EDT · **Closed:** 2026-05-09 15:51:22 EDT
 **Plan:** [202605/docs\_markdown\_accuracy\_and\_clarity.md](https://github.com/sase-org/sase--plans/blob/main/202605/docs_markdown_accuracy_and_clarity.md)
 
 ## Description
@@ -17,14 +17,14 @@ If this is a docs/images prompt sidecar, verify the prompt, intended alt text, t
 
 ## Notes
 
-COMMIT: cdcb0e17
+[2026-05-09T18:59:23Z · bryanbugyi34@gmail.com] COMMIT: cdcb0e17
 
 ## Dependencies
 
-- **Blocks:** [sase-2i.5](sase-2i.5.md) ✓
+- **Blocks:** [sase-2i.5](sase-2i.5.md) ✓ · ⧖ 2026-05-09
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`72611a2`](https://github.com/sase-org/sase/commit/72611a28d9c21f49814bc3cee06fd6973534c976) | chore: audit agent attachment docs (sase-2i.2) | [sase-2i.2](sase-2i.2.md) | 2026-05-09 19:51:41 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`72611a2`](https://github.com/sase-org/sase/commit/72611a28d9c21f49814bc3cee06fd6973534c976) | chore: audit agent attachment docs (sase-2i.2) | [sase-2i.2](sase-2i.2.md) | 2026-05-09 15:51:41 EDT |

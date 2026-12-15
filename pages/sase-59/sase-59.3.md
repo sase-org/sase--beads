@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-59](README.md) / sase-59.3
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-59.3`
-**Created:** 2026-06-26 13:39:56 UTC · **Closed:** 2026-06-26 14:52:15 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-59.3`
+**Created:** 2026-06-26 09:39:56 EDT · **Closed:** 2026-06-26 10:50:19 EDT
 **Plan:** [202606/plugins\_tab.md](https://github.com/sase-org/sase--plans/blob/main/202606/plugins_tab.md)
 
 ## Description
@@ -13,12 +13,12 @@ Render the show-equivalent detail panel from promoted Rich renderables, driven b
 
 ## Notes
 
-COMMIT: a88789f0e
+[2026-06-26T14:52:52Z · bryanbugyi34@gmail.com] COMMIT: a88789f0e
 
 ## Dependencies
 
-- **Depends on:** [sase-59.2](sase-59.2.md) ✓
-- **Blocks:** [sase-59.4](sase-59.4.md) ✓
+- **Depends on:** [sase-59.2](sase-59.2.md) ✓ · ⧖ 2026-06-26
+- **Blocks:** [sase-59.4](sase-59.4.md) ✓ · ⧖ 2026-06-26
 
 ## Agents
 
@@ -28,6 +28,6 @@ COMMIT: a88789f0e
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`d0a020f`](https://github.com/sase-org/sase/commit/d0a020fe67ba14c01850f7dbfa1533771afb2338) | feat(tui): add Plugins detail panel, refresh, offline and verbose toggles (sase-59.3) | [sase-59.3](sase-59.3.md) | 2026-06-26 14:53:04 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`d0a020f`](https://github.com/sase-org/sase/commit/d0a020fe67ba14c01850f7dbfa1533771afb2338) | feat(tui): add Plugins detail panel, refresh, offline and verbose toggles (sase-59.3) | [sase-59.3](sase-59.3.md) | 2026-06-26 10:53:04 EDT |

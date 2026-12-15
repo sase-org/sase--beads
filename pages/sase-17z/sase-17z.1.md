@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-17z](README.md) / sase-17z.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0qx](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0qx.md) · **Assignee:** `sase-17z.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0qx](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0qx.md) · **Assignee:** `sase-17z.1` · **Size:** medium
 **Created:** 2026-09-24 12:07:26 EDT · **Closed:** 2026-09-24 13:14:35 EDT
 **Plan:** [202609/plan\_approve\_names.md](https://github.com/sase-org/sase--plans/blob/main/202609/plan_approve_names.md)
 
@@ -44,8 +44,10 @@ resolver: make pending-plan visibility gate-shell aware, add the lightweight pla
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-17z.1--1][1] | Need the phase scope and design file | 1 |
 | read-by | [agent:sase-17z.3][2] | check resolver phase done | 1 |
+| read-by | [agent:sase-17z.land][3] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-17z.1.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-17z.1.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-17z.3/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-17z.land/README.md
 
 <!-- sase:referenced-by:end -->

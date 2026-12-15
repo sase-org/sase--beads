@@ -7,6 +7,20 @@
 **Created:** 2026-09-23 22:54:49 EDT · **Closed:** 2026-09-24 02:48:23 EDT
 **Plan:** [202609/agent\_session\_core\_expand.md](https://github.com/sase-org/sase--plans/blob/main/202609/agent_session_core_expand.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/agent_session_core_expand.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/agent_session_core_expand.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 sase-core names the former agent-family concept "agent session" in every Rust module, type, function, constant, enum variant, test, comment, and message, and exposes the new pyo3 binding names next to the legacy ones. Every input accepts both spellings. Serialized output, schema versions, SQLite columns, and goldens stay byte-identical, so a sase tree pinned to the previous core, and every sase workspace that rebuilds against the new core, keeps passing `sase tool run check`.

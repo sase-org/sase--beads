@@ -3,8 +3,8 @@
 [Bead Pages](../README.md) / sase-rr
 
 **Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.096](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.096.md) · **Assignee:** `sase-rr.land`
-**Created:** 2026-08-21 13:05:41 UTC
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.096](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.096.md) · **Assignee:** `sase-rr.land`
+**Created:** 2026-08-21 09:05:41 EDT
 **Plan:** [202608/retire\_pluggable\_finalizers.md](https://github.com/sase-org/sase--plans/blob/main/202608/retire_pluggable_finalizers.md)
 
 <!-- sase:links:start -->
@@ -13,9 +13,16 @@
 
 | Relation | Artifact | Why |
 | --- | --- | --- |
-| related | [bead:sase-rz][1] | The retiring-finalizers plan surfaced this protected-memory follow-up and defines the now-unconditional contract to document. |
+| implemented-by | [plan:202608/retire_pluggable_finalizers.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:sase-rz][2] | The retiring-finalizers plan surfaced this protected-memory follow-up and defines the now-unconditional contract to document. |
+| related | research:202608/finalizer_completion_contracts/finalizer_completion_contracts.md | Accounts for the ongoing unconditional finalizer epic |
+| related | research:202608/finalizer_completion_contracts/finalizer_completion_contracts__b.md | in-progress epic retiring the beta and completing the payload bridge |
+| related | research:202608/finalizer_integrity_and_capabilities/finalizer_integrity_and_capabilities__b.md | Accounts for unconditional retirement and leftover protocol holes |
 
-[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-rz/README.md
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/retire_pluggable_finalizers.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-rz/README.md
 
 <!-- sase:links:end -->
 
@@ -38,6 +45,12 @@ Make host-owned pluggable finalization unconditional, remove the deprecated Off 
 [2026-08-21T22:25:05Z · sase-s0.land] DISCOVERED ISSUE corroboration from epic sase-s0 phases sase-s0.2 and sase-s0.3: both independently hit tools/check_feature_flags rule 8 because live flag bead sase-ro names pluggable_finalizers after its registry definition/Off branch were removed. No standalone task created: this is explicitly owned by active epic sase-rr and is already recorded in its notes; close sase-ro as part of that epic's combined green-tree landing.
 
 [2026-08-21T23:16:27Z · sase-rr.5.land] DISCOVERED ISSUE corroboration from child phases sase-rr.5.3, sase-rr.5.4, and sase-rr.5.5: tools/check_feature_flags rule 8 fails because live flag bead sase-ro names pluggable_finalizers after the registry definition was removed. This is explicitly owned by sase-rr closeout; no standalone task created, and the parent landing must close sase-ro once combined acceptance is green.
+
+[2026-08-22T16:44:20Z · sase-rz] DISCOVERED ISSUE: While documenting %final for closed sase-rz, docs/commit_workflows.md still mixes the retired provider-neutral path with the shipped host-owned protocol. The Overview diagram (lines 17-30) and How It Works section (lines 40-67) still say the commit finalizer asks the model to use /sase_git_commit or /sase_hg_commit and runs bounded follow-up passes; the later Commit Finalizer section (from line 609) already describes host-owned /sase_final, sase stitch create, and declaration recovery. Reproduced by reading those two regions of the same file on this tree. Impact: agents and humans following the top of the commit-workflow doc will use the retired skill-wrapper path. This is leftover from sase-rr.3's docs-sync scope rather than a standalone task. No standalone task created from sase-rz.
+
+[2026-08-22T20:34:59Z · 0bc--1] DISCOVERED ISSUE: sase-s5 landing just check-full (monitor pzxzwq76e9gb, HEAD 50534e4f8) passed the full pytest cost lane with tests/telemetry/test_metrics.py::test_metric_def_count green (len(METRIC_DEFS)==34), then the flake-baseline gate named that node as a new reproducible flake. Eligible hits are only two dirty-tree full runs: 20260816T154928Z-3201e7fdb793 (sase_16) and 20260821T091644Z-7c52152832fb (sase_19). This exact-count ratchet moved 28→34 in sase-rr.1 (980bedfea), 34→35 in sase-ru.5 (f4fde13df), and 35→34 in sase-rr.2 (2f9c4ae29). Gate dirty-tree exclusion covers source-audit breakage, not catalog-count edits, so in-progress METRIC_DEFS changes keep charging this node after the assertion is updated. Not a live failure on clean 50534e4f8. No standalone task created.
+
+[2026-09-13T12:21:03Z · sase-zs.land--1] DISCOVERED ISSUE: tests/test_finalizers_execution_ledger.py::test_timeout_kills_descendant_processes (introduced by phase sase-rr.5.3, commit 6639a28016) flaked under just check-full's full parallel lane on clean master f3a39fa835 (gw9, monitor x1yfvchyqwrj, sase_10, 2026-09-13): after run_bounded_subprocess timed out and killed the process group, the forked grandchild was still alive at the pid probe — os.kill(child_pid, 0) DID NOT RAISE ProcessLookupError at tests/test_finalizers_execution_ledger.py:566. The test's 0.2s reap window ('sase-test-wait: reap killed descendant before pid probe') has no headroom under a saturated 29-min suite run. Passes in isolation on the same tree (1 passed in 3.15s). Not in tests/reproducible_flake_baseline.txt. Reported by sase-zs.land, whose check-full landing gate this single failure red-flagged (1 failed, 41218 passed). Same family as sase-or (os.fork test sites) but distinct mechanism from sase-qk.
 
 ## References
 
@@ -100,22 +113,41 @@ flowchart TD
 | [bbugyi200.athena.sase-rr.5.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-rr.5.3/README.md) | [sase-rr.5.3](sase-rr.5.3.md) | 2 |
 | [bbugyi200.athena.sase-rr.5.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-rr.5.4/README.md) | [sase-rr.5.4](sase-rr.5.4.md) | 1 |
 | [bbugyi200.athena.sase-rr.5.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-rr.5.5/README.md) | [sase-rr.5.5](sase-rr.5.5.md) | 2 |
-| [bbugyi200.athena.sase-rr.5.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-rr.5.land.md) | [sase-rr.5](sase-rr.5.md) | 0 |
-| [bbugyi200.athena.sase-rr.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-rr.land.md) | [sase-rr](README.md) | 0 |
+| [bbugyi200.athena.sase-rr.5.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-rr.5.land.md) | [sase-rr.5](sase-rr.5.md) | 0 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`980bedf`](https://github.com/sase-org/sase/commit/980bedfea8c30d6d6202b7b31d2254dbe679f2ef) | feat(finalizers): complete generic controller protocol and conflict resume | [sase-rr.1](sase-rr.1.md) | 2026-08-21 15:08:09 UTC |
-| sase | [`2f9c4ae`](https://github.com/sase-org/sase/commit/2f9c4ae2955e680f5da2249e20cccca15e0b972c) | feat(finalizers)!: make pluggable finalizers the only completion path | [sase-rr.2](sase-rr.2.md) | 2026-08-21 16:19:53 UTC |
-| sase | [`2f244b7`](https://github.com/sase-org/sase/commit/2f244b7c40336ec4d242d2180d96a43907af2728) | docs(finalizers): sync unconditional finalizer contracts | [sase-rr.3](sase-rr.3.md) | 2026-08-21 18:46:44 UTC |
-| sase | [`2800900`](https://github.com/sase-org/sase/commit/28009002d5da032104d57805a6df293ffeca6b3e) | fix(finalizers): prove live e2e acceptance and validate external payloads | [sase-rr.4](sase-rr.4.md) | 2026-08-21 19:28:17 UTC |
-| sase | [`3d66071`](https://github.com/sase-org/sase/commit/3d66071d37ce85b736bbf9561f1be0a3dd872478) | fix(finalizers): canonicalize provider identity and dispatch | [sase-rr.5.2](sase-rr.5.2.md) | 2026-08-21 21:07:40 UTC |
-| sase | [`9af9e1c`](https://github.com/sase-org/sase/commit/9af9e1c3fc6e85abd2b361f121721e35f9676160) | feat(finalizers): seal and authenticate the host-owned execution plan | [sase-rr.5.1](sase-rr.5.1.md) | 2026-08-21 21:21:24 UTC |
-| sase-core | [`sase-core@10d3bbd`](https://github.com/sase-org/sase-core/commit/10d3bbd66d04f6440b413d58b6eebc63fcc791af) | feat(finalizer): validate and authenticate resolved plan digests | [sase-rr.5.1](sase-rr.5.1.md) | 2026-08-21 21:24:26 UTC |
-| sase | [`c2f46e8`](https://github.com/sase-org/sase/commit/c2f46e84e87edcd9994b4b8bde494099652b1941) | fix(finalizers): serialize declaration accept and host-order commits | [sase-rr.5.4](sase-rr.5.4.md) | 2026-08-21 22:15:21 UTC |
-| sase | [`6639a28`](https://github.com/sase-org/sase/commit/6639a28016163be274ace52c293bd7aeebfb8470) | feat(finalizers): enforce bounded attempts and immutable evidence | [sase-rr.5.3](sase-rr.5.3.md) | 2026-08-21 22:22:29 UTC |
-| sase-core | [`sase-core@fee049e`](https://github.com/sase-org/sase-core/commit/fee049e54580fe256070c400f693a4a4d67129e3) | feat(finalizer): validate unique increasing attempt ledgers | [sase-rr.5.3](sase-rr.5.3.md) | 2026-08-21 22:23:27 UTC |
-| sase | [`47830f9`](https://github.com/sase-org/sase/commit/47830f9dedcf9e44601499d6e901a979970213e9) | test(finalizer): align final directive completion expectation | [sase-rr.5.5](sase-rr.5.5.md) | 2026-08-21 23:07:31 UTC |
-| sase-core | [`sase-core@f7e8247`](https://github.com/sase-org/sase-core/commit/f7e8247d95a5dc63e244a1fb0ca3a97d61871503) | fix(finalizer): hide final directive name completion | [sase-rr.5.5](sase-rr.5.5.md) | 2026-08-21 23:09:27 UTC |
+| sase | [`980bedf`](https://github.com/sase-org/sase/commit/980bedfea8c30d6d6202b7b31d2254dbe679f2ef) | feat(finalizers): complete generic controller protocol and conflict resume | [sase-rr.1](sase-rr.1.md) | 2026-08-21 11:08:09 EDT |
+| sase | [`2f9c4ae`](https://github.com/sase-org/sase/commit/2f9c4ae2955e680f5da2249e20cccca15e0b972c) | feat(finalizers)!: make pluggable finalizers the only completion path | [sase-rr.2](sase-rr.2.md) | 2026-08-21 12:19:53 EDT |
+| sase | [`2f244b7`](https://github.com/sase-org/sase/commit/2f244b7c40336ec4d242d2180d96a43907af2728) | docs(finalizers): sync unconditional finalizer contracts | [sase-rr.3](sase-rr.3.md) | 2026-08-21 14:46:44 EDT |
+| sase | [`2800900`](https://github.com/sase-org/sase/commit/28009002d5da032104d57805a6df293ffeca6b3e) | fix(finalizers): prove live e2e acceptance and validate external payloads | [sase-rr.4](sase-rr.4.md) | 2026-08-21 15:28:17 EDT |
+| sase | [`3d66071`](https://github.com/sase-org/sase/commit/3d66071d37ce85b736bbf9561f1be0a3dd872478) | fix(finalizers): canonicalize provider identity and dispatch | [sase-rr.5.2](sase-rr.5.2.md) | 2026-08-21 17:07:40 EDT |
+| sase | [`9af9e1c`](https://github.com/sase-org/sase/commit/9af9e1c3fc6e85abd2b361f121721e35f9676160) | feat(finalizers): seal and authenticate the host-owned execution plan | [sase-rr.5.1](sase-rr.5.1.md) | 2026-08-21 17:21:24 EDT |
+| sase-core | [`sase-core@10d3bbd`](https://github.com/sase-org/sase-core/commit/10d3bbd66d04f6440b413d58b6eebc63fcc791af) | feat(finalizer): validate and authenticate resolved plan digests | [sase-rr.5.1](sase-rr.5.1.md) | 2026-08-21 17:24:26 EDT |
+| sase | [`c2f46e8`](https://github.com/sase-org/sase/commit/c2f46e84e87edcd9994b4b8bde494099652b1941) | fix(finalizers): serialize declaration accept and host-order commits | [sase-rr.5.4](sase-rr.5.4.md) | 2026-08-21 18:15:21 EDT |
+| sase | [`6639a28`](https://github.com/sase-org/sase/commit/6639a28016163be274ace52c293bd7aeebfb8470) | feat(finalizers): enforce bounded attempts and immutable evidence | [sase-rr.5.3](sase-rr.5.3.md) | 2026-08-21 18:22:29 EDT |
+| sase-core | [`sase-core@fee049e`](https://github.com/sase-org/sase-core/commit/fee049e54580fe256070c400f693a4a4d67129e3) | feat(finalizer): validate unique increasing attempt ledgers | [sase-rr.5.3](sase-rr.5.3.md) | 2026-08-21 18:23:27 EDT |
+| sase | [`47830f9`](https://github.com/sase-org/sase/commit/47830f9dedcf9e44601499d6e901a979970213e9) | test(finalizer): align final directive completion expectation | [sase-rr.5.5](sase-rr.5.5.md) | 2026-08-21 19:07:31 EDT |
+| sase-core | [`sase-core@f7e8247`](https://github.com/sase-org/sase-core/commit/f7e8247d95a5dc63e244a1fb0ca3a97d61871503) | fix(finalizer): hide final directive name completion | [sase-rr.5.5](sase-rr.5.5.md) | 2026-08-21 19:09:27 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:au--code][1] | Check whether the active finalizers epic owns the unrelated Symvision finding | 1 |
+| read-by | [agent:research.2s.cld][2] | Check whether this in-flight epic overlaps Goals seams (finalizers, notifications, FINAL deck, tabs/grouping) | 1 |
+| read-by | [agent:research.2s.final][3] | Verify status of epics cited as precedents/coordination points in Goals epic-split reports | 2 |
+| read-by | [agent:sase-1t2.8.1.land][4] | Need child phase statuses | 2 |
+| read-by | [agent:toobig-8r.test_snapshot.0][5] | Check whether an active finalizer epic caused the _RecoveryAssessment lint failure | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.au.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.2s.cld/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.2s.final/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1t2.8.1.land/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.toobig-8r.test_snapshot.0/README.md
+
+<!-- sase:referenced-by:end -->

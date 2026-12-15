@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-2i](README.md) / sase-2i.28
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com`
-**Created:** 2026-05-09 19:01:13 UTC · **Closed:** 2026-05-09 20:56:14 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com`
+**Created:** 2026-05-09 15:01:13 EDT · **Closed:** 2026-05-09 16:56:14 EDT
 **Plan:** [202605/docs\_markdown\_accuracy\_and\_clarity.md](https://github.com/sase-org/sase--plans/blob/main/202605/docs_markdown_accuracy_and_clarity.md)
 
 ## Description
@@ -17,15 +17,15 @@ If this is a docs/images prompt sidecar, verify the prompt, intended alt text, t
 
 ## Notes
 
-COMMIT: bccff7fd
+[2026-05-09T19:01:13Z · bryanbugyi34@gmail.com] COMMIT: bccff7fd
 
 ## Dependencies
 
-- **Depends on:** [sase-2i.25](sase-2i.25.md) ✓
-- **Blocks:** [sase-2i.31](sase-2i.31.md) ✓
+- **Depends on:** [sase-2i.25](sase-2i.25.md) ✓ · ⧖ 2026-05-09
+- **Blocks:** [sase-2i.31](sase-2i.31.md) ✓ · ⧖ 2026-05-09
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`0050527`](https://github.com/sase-org/sase/commit/00505271636e37639a674ca8020a979b431e9720) | chore: clarify SDD documentation (sase-2i.28) | [sase-2i.28](sase-2i.28.md) | 2026-05-09 20:56:26 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`0050527`](https://github.com/sase-org/sase/commit/00505271636e37639a674ca8020a979b431e9720) | chore: clarify SDD documentation (sase-2i.28) | [sase-2i.28](sase-2i.28.md) | 2026-05-09 16:56:26 EDT |

@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202610/gate_panel_decision_cards.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202610/gate_panel_decision_cards.md
 
@@ -90,10 +90,12 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1ka.1][1] | epic context for phase | 1 |
-| read-by | [agent:sase-1ka.3][2] | Need parent epic context, decisions, and phase structure | 1 |
+| read-by | [agent:sase-1jx.12.1.3--2][1] | Need revival-preview follow-up citation from sase-1ka land notes | 1 |
+| read-by | [agent:sase-1ka.1][2] | epic context for phase | 1 |
+| read-by | [agent:sase-1ka.3][3] | Need parent epic context, decisions, and phase structure | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ka.1/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ka.3/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1jx.12.1.3.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ka.1/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ka.3/README.md
 
 <!-- sase:referenced-by:end -->

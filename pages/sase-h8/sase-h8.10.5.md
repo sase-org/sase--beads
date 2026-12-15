@@ -7,6 +7,18 @@
 **Created:** 2026-08-08 13:27:08 EDT · **Closed:** 2026-08-08 20:08:06 EDT
 **Plan:** [202608/h8\_10\_remaining\_landing.md](https://github.com/sase-org/sase--plans/blob/main/202608/h8_10_remaining_landing.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/h8_10_remaining_landing.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/h8_10_remaining_landing.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Epic sase-h8.10 closes only after its contract-budget target is deterministic under contention, post-start commits adopt the shared load-tolerant wait convention, the linked plan's dangling provenance is repaired, every proposed follow-up has a recorded outcome, and the combined tree passes proportionate landing verification.
@@ -29,11 +41,13 @@ Follow-up disposition remains durable: the fixed historical XPrompt flake-baseli
 
 [2026-08-09T00:36:53Z · sase-h8.10.5.land] Finalizer verification before commit: final head 44bad7776 was validated with focused XPrompt integration pytest, tools/check_test_wait_helpers, six-repeat contract contention evidence, just check-full, just test-visual, post-close symvision, final just check, and plan validation before committing the remaining PNG golden and plan status updates.
 
+[2026-08-09T12:17:27Z · wd] DISCOVERED ISSUE: During schema enum duplicate fix verification on 2026-08-09, just check-full passed the full pytest lane but failed only the post-test flake-baseline gate on three reproducible flakes: tests/ace/tui/test_prompt_bar_xprompt_selector_requests.py::test_vcs_tag_directory_key_spelling_also_resolves, tests/ace/tui/test_prompt_bar_xprompt_selector_requests.py::test_vcs_tag_offers_project_local_xprompts_by_canonical_name, and tests/test_plan_approval_actions.py::test_headless_epic_approval_submits_while_inflight_launch_holds_anchor. Corroborated duplicate on in-progress task sase-ct; no new task bead created.
+
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-h8.10.5.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-h8.10.5.land.md) | [sase-h8.10.5](sase-h8.10.5.md) | 2 |
+| [bbugyi200.athena.sase-h8.10.5.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-h8.10.5.land.md) | [sase-h8.10.5](sase-h8.10.5.md) | 2 |
 
 ## Commits
 

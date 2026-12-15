@@ -7,6 +7,18 @@
 **Created:** 2026-08-08 08:49:49 EDT · **Closed:** 2026-08-08 09:18:14 EDT
 **Plan:** [202608/xprompt\_memories.md](https://github.com/sase-org/sase--plans/blob/main/202608/xprompt_memories.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:sase-jk][1] | closed phase that added is_memory_note_path to the same two LSP predicates for memory roots; it is the direct template for this fix. |
+
+[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-jk/README.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 shared-memory-contract: define memory source precedence, reference naming, type metadata, and native editor/catalog behavior in the Rust core.

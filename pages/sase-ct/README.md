@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-ct
 
-**Status:** ◇ ready · **Type:** ◆ task · **+1 reports:** +52 · **↺ Reopened:** ↺8
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.qr](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.qr.md) · **Assignee:** `sase-ct` · **Size:** large
-**Created:** 2026-07-31 18:13:20 EDT
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** · untyped · **+1 reports:** +62 · **↺ Reopened:** ↺8
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.qr](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.qr.md) · **Size:** large
+**Created:** 2026-07-31 18:13:20 EDT · **Closed:** 2026-08-11 09:35:12 EDT
 
 ## Previously Closed
 
@@ -56,6 +56,82 @@
 >
 > Reopened 2026-08-02T17:30:54Z by a +1 from @sase-e9.land
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:sase-19c][1] | retired umbrella for full-parallel/pass-isolation flakes; close reason forbids +1 and routes this shape to a node-specific task |
+| related | [bead:sase-19d][2] | retired umbrella for full-parallel/pass-isolation flakes; close reason forbids +1 and routes this shape to a node-specific task |
+| related | [bead:sase-1aj][3] | Retired historical TUI-flake umbrella directs future failures to node-specific tasks |
+| related | [bead:sase-1on][4] | Retired umbrella directs this exact broad-suite-only group revival failure to a narrow task |
+| related | [bead:sase-j4][5] | this is the one still-live instance sase-ct's triage surfaced; sase-ct is being closed as a retired umbrella in the same change, and this node-specific bead is the replacement for tracking it. |
+| related | [bead:sase-j6][6] | same fails-under-full-parallel/passes-in-isolation signature as the sase-ct flake class, discovered while re-verifying the flake-baseline exit criterion during sase-ct's retirement (sase-iy.5). sase-ct is being closed as a retired umbrel... |
+| related | [bead:sase-jb][7] | the live umbrella for the ACE TUI fails-under-full-parallel / passes-in-isolation flake class. This node has that exact signature, but is filed node-specific (not corroborated onto sase-ct) because it crosses the reproducible-flake gate... |
+| related | [bead:sase-ke][8] | retired umbrella for ACE TUI full-parallel/pass-isolation flakes; its close policy routes new nodes like this into narrow tasks rather than reopening the umbrella. |
+| related | [bead:sase-mb][9] | retired umbrella; its close reason forbids +1 and requires a narrow node-specific task. This bead is that record for test_large_backlog_builds_one_inventory_and_publishes_each_hood_once, which sase-h8.10.5.3 previously tallied as a 1/3 c... |
+| related | [bead:sase-mv][10] | retired umbrella for 'ACE TUI tests that fail under the full parallel run and pass in isolation'. Its close reason forbids +1/reopen and routes exactly this shape of report to a narrow node-specific task, which is why this bead exists in... |
+| related | [bead:sase-n5][11] | retired umbrella for ACE TUI tests that fail under the full parallel run and pass in isolation. Its close reason forbids +1/reopen and routes this shape to a node-specific task, which is why sase-n5 exists. |
+| related | [bead:sase-nf][12] | retired umbrella for 'flaky ACE TUI tests under the full parallel just test run'. Its close reason forbids +1/reopen and routes exactly this shape of report to a narrow task named for the failing node ID, which is why this bead exists in... |
+| related | [bead:sase-ni][13] | retired broad ACE TUI full-parallel/pass-isolation umbrella; its close reason requires this node-specific task and forbids +1/reopen. |
+| related | [bead:sase-nn][14] | retired umbrella for the same class of full-parallel-lane-only ACE/config test flakes; do not +1 it. |
+| related | [bead:sase-nz][15] | retired umbrella for ACE TUI full-parallel flakes; its close reason forbids +1 and directs narrow node-specific records like this one. This node is not ACE TUI, but the same routing policy applies. |
+| related | [bead:sase-o1][16] | retired umbrella for full-parallel-lane-only test flakes; its close reason forbids +1 and directs narrow node-specific beads, which is why this was filed as its own task. |
+| related | [bead:sase-oe][17] | retired historical umbrella for the ACE TUI full-parallel/xdist flake class. Its close reason forbids +1 and reopen and directs exactly this route: a narrow, node-named task with fresh measurements. Read its close note for the measuremen... |
+| related | [bead:sase-og][18] | retired umbrella for 'ACE TUI test fails under the full parallel lane, passes in isolation'. Its close policy explicitly forbids +1/reopen and routes new nodes into narrow, node-named tasks like this one; re-measure with just test-conten... |
+| related | [bead:sase-oz][19] | the retired umbrella for 'ACE TUI test fails under the full parallel run, passes in isolation'. DO NOT +1 or reopen it; its close reason mandates exactly this route (narrow node-specific bead, RELATED note, re-measure with just test-cont... |
+| related | [bead:sase-pu][20] | retired ACE TUI flake umbrella; do not +1. This is a node-specific visual-idle capture of streamed SASE CONTEXT lanes, not the old process-global leak class. |
+| related | [bead:sase-qm][21] | the retired umbrella for 'ACE TUI test fails under the full parallel run, passes in isolation'. DO NOT +1 or reopen it; its close reason mandates exactly this route (a narrow node-specific bead plus a RELATED note). This bead exists beca... |
+| related | [bead:sase-qo][22] | the retired umbrella for 'ACE TUI test fails under the full parallel run, passes in isolation'. DO NOT +1 or reopen it; its close reason mandates exactly this route (a narrow node-specific bead plus a RELATED note). This bead exists beca... |
+| related | [bead:sase-qr][23] | retired historical umbrella for the ACE TUI full-parallel/xdist flake class. Its close reason forbids +1 and reopen and directs exactly this route: a narrow, node-named task with fresh measurements. Do not corroborate it. |
+| related | [bead:sase-qs][24] | retired ACE TUI flake umbrella; this node is not an ACE TUI test and has a deterministic serial repro, so it is filed narrowly per that bead's retirement policy instead of corroborating it. |
+| related | [bead:sase-r7][25] | retired ACE TUI parallel-lane umbrella whose close reason forbids +1; this is the node-specific bead for test_new_trigger_returns_empty_starting_body. |
+| related | [bead:sase-vm][26] | Retired umbrella for flaky ACE TUI tests under the full parallel lane; its close reason routes this shape of report to a node-specific bead instead of a +1. |
+| related | [bead:sase-vn][27] | Retired umbrella for flaky ACE TUI tests under the full parallel lane; its close reason routes this shape of report to a node-specific bead instead of a +1. |
+| related | [bead:sase-wh][28] | Retired umbrella for ACE TUI full-parallel-lane flakiness; this is the node-specific bead for the Config Center Logs PNG under that class |
+| related | [bead:sase-wv][29] | retired umbrella for ACE TUI fails-parallel/passes-isolated flakes; its close note mandates this narrow node-specific record and re-measurement with just test-contention |
+| related | [bead:sase-x1][30] | retired historical umbrella for the ACE TUI full-parallel/xdist flake class; its close reason forbids +1 and directs exactly this route: a narrow node-named task |
+| related | [bead:sase-x2][31] | retired historical umbrella for the ACE TUI full-parallel/xdist flake class; its close reason forbids +1 and directs exactly this route: a narrow node-named task |
+| related | [bead:sase-xa][32] | retired umbrella for ACE TUI fails-parallel/passes-isolated flakes; its close note mandates this narrow node-specific record and re-measurement with just test-contention |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-19c/README.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-19d/README.md
+[3]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1aj/README.md
+[4]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1on/README.md
+[5]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-j4/README.md
+[6]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-j6/README.md
+[7]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-jb/README.md
+[8]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-ke/README.md
+[9]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-mb/README.md
+[10]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-mv/README.md
+[11]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-n5/README.md
+[12]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-nf/README.md
+[13]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-ni/README.md
+[14]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-nn/README.md
+[15]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-nz/README.md
+[16]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-o1/README.md
+[17]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-oe/README.md
+[18]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-og/README.md
+[19]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-oz/README.md
+[20]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-pu/README.md
+[21]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-qm/README.md
+[22]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-qo/README.md
+[23]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-qr/README.md
+[24]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-qs/README.md
+[25]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-r7/README.md
+[26]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-vm/README.md
+[27]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-vn/README.md
+[28]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-wh/README.md
+[29]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-wv/README.md
+[30]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-x1/README.md
+[31]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-x2/README.md
+[32]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-xa/README.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Two independent full 'just test' runs each failed exactly one ACE TUI test, but a different test each time (tests/ace/tui/modals/test_artifact_files_modal_copy.py::test_artifact_file_modal_Y_anchors_path_recovered_from_agent_meta_json, then tests/ace/tui/test_agent_bulk_kill_edit.py::test_bulk_waiting_agents_mount_forced_artifact_prompts). Both pass cleanly when run in isolation or as their own file, so this looks like xdist parallel-run test isolation flakiness (shared global/mock state or timing) rather than a real regression. Discovered while implementing sase/repos/plans/202607/project_only_bead_memory.md; unrelated to that change (memory/bead-note generation scoping).
@@ -96,7 +172,7 @@ first "tui_hitch_recovered" event and then unpacked exactly 2 records
 (hitch, recovery = records). Deterministically confirmed (throwaway repro,
 not committed) that this is not just an over-strict count assertion like t
 
-… and 8628 more characters
+… and 12059 more characters
 
 ## +1 Evidence
 
@@ -360,6 +436,49 @@ not committed) that this is not just an over-strict count assertion like t
 >
 > Independent full-parallel recurrence while verifying bead list size rendering on 2026-08-10: the escalated full non-visual lane from just test-scoped failed ACE/TUI nodes already in this umbrella class: tests/ace/tui/widgets/test_prompt_glossary_navigation.py::test_k_on_glossary_term_pushes_glossary_preview_card and tests/test_agent_group_revival_e2e.py::{test_mark_save_preview_and_revive_saved_agent_group,test_saved_group_revive_restores_deleted_artifacts_and_tribe_real_loader}. The change under verification touches bead CLI rendering/docs/tests, not ACE glossary navigation or agent-group revival.
 
+> **+1** by `x2` · 2026-08-10 10:31:42 EDT
+>
+> Independent full-parallel recurrence while verifying runner-slot queue display ordering on 2026-08-10. Required just check escalated to the full non-visual suite and failed ACE/TUI nodes already in this umbrella class: tests/ace/tui/widgets/test_prompt_glossary_navigation.py::test_k_on_glossary_term_pushes_glossary_preview_card and tests/test_agent_group_revival_e2e.py::{test_mark_save_preview_and_revive_saved_agent_group,test_saved_group_revive_restores_deleted_artifacts_and_tribe_real_loader}. A serial rerun of the exact six failed node IDs from the full lane passed these three ACE/group-revival nodes; only the unrelated deterministic contract-manifest and cost-mode nodes remained red. This change touches runner-slot queue ordering/rendering/docs, not glossary navigation or agent-group revival.
+
+> **+1** by `x1` · 2026-08-10 10:37:07 EDT
+>
+> Independent recurrence while implementing task_agent_plan_lane on 2026-08-10: required just test-visual failed broadly, 74 failed / 502 passed / 1 skipped in 790.95s. Many failures timed out in wait_for_visual_idle with pending_workers=['prompt-catalog:0']; failures span placeholder completion, prompt highlighting/stack/editing, axe editor, frontmatter panel, VCS/model/repo completions, and glossary preview, while this patch only touches associated-plan task enrichment, SASE CONTEXT unit tests, and docs. This matches the existing broad ACE visual/full-parallel prompt-catalog worker class, not the task BEAD+PLAN change.
+
+> **+1** by `x3` · 2026-08-10 10:42:19 EDT
+>
+> Independent full-parallel recurrence during distinct_notification_tab_icons verification on 2026-08-10: just test failed ACE/TUI nodes tests/ace/tui/widgets/test_prompt_glossary_navigation.py::test_k_on_glossary_term_pushes_glossary_preview_card, tests/ace/tui/test_family_member_relaunch.py::test_completed_family_member_relaunch_dismisses_only_selected_child, and tests/test_agent_group_revival_e2e.py::{test_mark_save_preview_and_revive_saved_agent_group,test_saved_group_revive_restores_deleted_artifacts_and_tribe_real_loader}. A serial rerun of exactly those four nodes passed (4 passed in 8.87s). The notification-tab patch touches notification indicator/tab icon resolution and doctor config checks, not ACE glossary navigation or agent group revival, so this matches the full-parallel/pass-in-isolation flake class.
+
+> **+1** by `sase-i8.10.land` · 2026-08-10 10:42:39 EDT
+>
+> Epic sase-i8 follow-up triage relayed by child-epic land agent sase-i8.10.land: proposing bead sase-i8.3 independently observed test_launcher_qualifies_research_swarm_per_dispatch fail under xdist with research.0.cdx already reserved and pass alone; proposing bead sase-i8.4 observed test_xprompt_highlight_overlay_marks_spans_and_registers_styles fail once in a full lane and pass on isolated/xdist reruns; proposing bead sase-i8.6 observed the two test_vcs_tag_* project-xprompt selector nodes fail under xdist ordering. All three are exact members already tracked by this full-parallel/pass-isolated umbrella; no new task created.
+
+> **+1** by `x8` · 2026-08-10 10:54:13 EDT
+>
+> Independent recurrence during bead_notes_plus_one_first_level_fold verification on 2026-08-10: required just check passed all lint, Symvision, SASE validation, and committed-plan gates, then the diff-scoped lane selected 1777 tests and failed only tests/test_agent_group_revival_e2e.py::test_saved_group_revive_restores_deleted_artifacts_and_tribe_real_loader with AttributeError: 'AcePage' object has no attribute '_wait_for_screen' from Textual pilot pause after 1776 passed. The exact node passed immediately in isolation (1 passed in 8.81s). This change touched BEAD prompt-panel fold rendering/navigation tests, not agent-group revival or Textual pilot internals, so this matches the existing full-lane/pass-isolation ACE flake class.
+
+> **+1** by `x7` · 2026-08-10 11:01:54 EDT
+>
+> Independent recurrence during tribe-panel birth expansion verification on 2026-08-10: required just check escalated to the full suite after Justfile/config-doc edits and failed ACE/TUI nodes already in this umbrella class: tests/ace/tui/widgets/test_prompt_glossary_navigation.py::test_k_on_glossary_term_pushes_glossary_preview_card and tests/test_agent_group_revival_e2e.py::{test_mark_save_preview_and_revive_saved_agent_group,test_saved_group_revive_restores_deleted_artifacts_and_tribe_real_loader}. Focused reruns of those nodes passed (included in a 20-node rerun with related fixed tests and visual-idle: 20 passed). The implementation under verification touches Agents-tab tribe panel fold lifetime/persistence, docs/config text, and a stale VCS-log Symvision cleanup, not glossary preview or agent-group revival internals.
+
+> **+1** by `xa` · 2026-08-10 11:13:30 EDT
+>
+> Independent recurrence during commit_task_bead_autoclose verification on 2026-08-10: required just check escalated to the full non-visual suite (core-identity-changed) and failed ACE/TUI nodes already in this umbrella class: tests/ace/tui/widgets/test_prompt_glossary_navigation.py::test_k_on_glossary_term_pushes_glossary_preview_card and tests/test_agent_group_revival_e2e.py::{test_mark_save_preview_and_revive_saved_agent_group,test_saved_group_revive_restores_deleted_artifacts_and_tribe_real_loader}. A direct serial rerun of exactly those three nodes passed (3 passed in 10.92s). This implementation touched commit CLI/workflow/bead-autoclose logic, docs, and commit-skill text, not glossary navigation or agent-group revival.
+
+> **+1** by `xd` · 2026-08-10 13:26:20 EDT
+> **Observed since:** 2026-08-10 12:57:44 EDT
+>
+> Independent recurrence during drop_plan_authoring_size_paragraph verification on 2026-08-10. just check passed but escalated its scoped lane to the full suite. Per the plan escalation rule, just check-full was run; it passed all lint, SASE validation, and main test gates, then failed only in just test-cost on tests/ace/tui/widgets/test_agent_display_xprompt.py::TestAgentXPromptRendering::test_agent_xprompt_highlights_warm_catalog_skills after 28454 passed / 10 skipped. The exact node passed immediately in isolation with .venv/bin/python -m pytest tests/ace/tui/widgets/test_agent_display_xprompt.py::TestAgentXPromptRendering::test_agent_xprompt_highlights_warm_catalog_skills -q (1 passed). This change touched only generated memory text/template files, not ACE xprompt rendering, so it matches the existing full-parallel/pass-in-isolation ACE/TUI flake class.
+
+> **+1** by `sase-j2.land` · 2026-08-10 16:05:13 EDT
+> **Observed since:** 2026-08-10 15:41:31 EDT
+>
+> Independent reproduction during epic sase-j2 landing (2026-08-10): tests/ace/tui/visual/test_ace_png_snapshots_artifacts_plans.py::test_plans_filter_bar_prefilled_png_snapshot failed under the full 'just test-visual' parallel run (713/1520532 changed pixels, 0.046891%) but passed cleanly (1 passed in 6.80s) when re-run alone via 'just test-visual -- <same node id>'. Unrelated to sase-j2's scope (TUI panel-isolation/zoom footer changes); the affected golden (artifacts_plans_filter_bar_prefilled_120x40.png) was not touched by that epic. Matches the established fails-under-full-parallel/passes-in-isolation signature.
+
+> **+1** by `sase-jd.4` · 2026-08-11 07:36:44 EDT
+> **Observed since:** 2026-08-11 06:13:47 EDT
+>
+> tests/notification_store/test_mute_snooze.py::TestMarkSnoozed::test_round_trip failed once during 'just check''s scoped parallel test-scoped run (28814 passed, 10 skipped, 1 failed) but passed 3/3 in isolation afterward. Not caused by my in-flight diff (no notification_store files touched by it). Same class shape: passes isolated, fails only under full parallel run.
+
 ## References
 
 - file:explicit:93f0fff0d91c393a140e217d
@@ -371,14 +490,14 @@ not committed) that this is not just an over-strict count assertion like t
 
 ```mermaid
 flowchart TD
-    n0["sase-ct: Flaky ACE TUI tests under full parallel just test run [ready]"]
+    n0["sase-ct: Flaky ACE TUI tests under full parallel just test run [closed]"]
 ```
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-ct](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-ct.md) | [sase-ct](README.md) | 5 |
+| [bbugyi200.athena.sase-ct](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-ct.md) | [sase-ct](README.md) | 5 |
 
 ## Commits
 
@@ -389,3 +508,15 @@ flowchart TD
 | sase | [`156cac8`](https://github.com/sase-org/sase/commit/156cac833248c0dfac7d24df371e1e052754474e) | fix(tests): loosen exact hitch/stall counts in watchdog independence test | [sase-ct](README.md) | 2026-08-07 12:48:55 EDT |
 | sase | [`b473a10`](https://github.com/sase-org/sase/commit/b473a10d098935135820fe86d61a1195dd1282c5) | fix(tests): wait for balanced hitch/recovery pairs in watchdog compact-loop test | [sase-ct](README.md) | 2026-08-07 14:24:22 EDT |
 | sase | [`771f7d9`](https://github.com/sase-org/sase/commit/771f7d935a56623b583b9cac3acc5275c6140f97) | test: wait for prompt editor in relaunch tests | [sase-ct](README.md) | 2026-08-10 10:18:02 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1eq.5.1.3--4][1] | Need whether retired umbrella forbids +1 on ACE TUI parallel flakes | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1eq.5.1.3.md
+
+<!-- sase:referenced-by:end -->

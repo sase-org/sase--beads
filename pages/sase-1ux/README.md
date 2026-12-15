@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202611/failed_clan_visibility.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202611/failed_clan_visibility.md
 
@@ -95,6 +95,7 @@ flowchart TD
 | read-by | [agent:sase-1ux.1][1] | Need epic scope and plan context | 1 |
 | read-by | [agent:sase-1ux.5][2] | Need epic scope and plan | 1 |
 | read-by | [agent:sase-1ux.land][3] | Need the parent link | 2 |
+| read-by | [agent:sase-1ux.land--1][3] | Verify epic state before closing after landing tale | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ux.1/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ux.5/README.md

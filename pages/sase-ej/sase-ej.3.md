@@ -17,9 +17,9 @@ chop: add the new axe lumberjack plus the builtin chop that drains the queue for
 
 ## Dependencies
 
-- **Depends on:** [sase-ej.2](sase-ej.2.md) ✓
-- **Blocks:** [sase-ej.4](sase-ej.4.md) ✓
-- **Blocks:** [sase-ej.6](sase-ej.6.md) ◐
+- **Depends on:** [sase-ej.2](sase-ej.2.md) ✓ · ⧖ 2026-08-03
+- **Blocks:** [sase-ej.4](sase-ej.4.md) ✓ · ⧖ 2026-08-03
+- **Blocks:** [sase-ej.6](sase-ej.6.md) ✓ · ⧖ 2026-08-03
 
 ## Agents
 

@@ -3,9 +3,23 @@
 [Bead Pages](../README.md) / [sase-16z](README.md) / sase-16z.9
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-16z.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-16z.land.md) · **Assignee:** `sase-16z.9.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-16z.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-16z.land.md) · **Assignee:** `sase-16z.9.land`
 **Created:** 2026-09-23 16:32:18 EDT · **Closed:** 2026-09-23 17:59:05 EDT
 **Plan:** [202609/usage\_collection\_landing\_fixes.md](https://github.com/sase-org/sase--plans/blob/main/202609/usage_collection_landing_fixes.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/usage_collection_landing_fixes.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/usage_collection_landing_fixes.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -26,3 +40,15 @@ The usage-window collection work from epic sase-16z is actually complete. Its ep
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase--plans | [`sase--plans@17dd2fb`](https://github.com/sase-org/sase--plans/commit/17dd2fbfeabaca456a2cf2d6b7c1945f16ac0652) | chore(plans): mark sase-16z and sase-16z.9 usage-collection plans done | [sase-16z.9](sase-16z.9.md) | 2026-09-23 18:02:12 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-16z.9.land][1] | Need the epic scope, children, and linked plan file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-16z.9.land/README.md
+
+<!-- sase:referenced-by:end -->

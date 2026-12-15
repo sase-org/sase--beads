@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-5l](README.md) / sase-5l.4
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-5l.4`
-**Created:** 2026-07-08 05:11:00 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-5l.4`
+**Created:** 2026-07-08 01:11:00 EDT
 **Plan:** [sdd/plans/202607/sase\_doctor\_diagnostics.md](https://github.com/sase-org/sase--plans/blob/main/sdd/plans/202607/sase_doctor_diagnostics.md)
 
 ## Description
@@ -13,12 +13,12 @@ Create one shared editor resolver and reuse it from doctor and the editor call s
 
 ## Notes
 
-COMMIT: ea7a8898e
+[2026-07-08T06:38:14Z · bryanbugyi34@gmail.com] COMMIT: ea7a8898e
 
 ## Dependencies
 
-- **Depends on:** [sase-5l.3](sase-5l.3.md) ✓
-- **Blocks:** [sase-5l.5](sase-5l.5.md) ✓
+- **Depends on:** [sase-5l.3](sase-5l.3.md) ✓ · ⧖ 2026-07-08
+- **Blocks:** [sase-5l.5](sase-5l.5.md) ✓ · ⧖ 2026-07-08
 
 ## Agents
 
@@ -28,6 +28,6 @@ COMMIT: ea7a8898e
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`a788d8c`](https://github.com/sase-org/sase/commit/a788d8cbe44da8be000748943a1914e4c320942b) | feat(doctor): add editor command diagnostic (sase-5l.4) | [sase-5l.4](sase-5l.4.md) | 2026-07-08 06:38:26 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`a788d8c`](https://github.com/sase-org/sase/commit/a788d8cbe44da8be000748943a1914e4c320942b) | feat(doctor): add editor command diagnostic (sase-5l.4) | [sase-5l.4](sase-5l.4.md) | 2026-07-08 02:38:26 EDT |

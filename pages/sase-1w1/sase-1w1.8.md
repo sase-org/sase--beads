@@ -23,18 +23,6 @@ print(sum(1 for n in rows if n.get(\"dedup_key\")==\"telegram-degraded:receiver:
 
 [2026-11-29T20:52:33Z · sase-1w1.8] Verified: DegradedTracker defers network_degraded notices for 120s; 35s flaps log and recover without paging; a 3-minute outage raises one notice and settles it; credential_unavailable still pages immediately; legacy notice_id records stay already-raised. tests/test_degraded.py, test_receiver_degraded.py, and test_outbound.py pass; sase tool run check succeeded in sase-telegram. Docs (inbound/outbound/architecture) and AGENTS.md updated. No leftover --epic-symbol rows.
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1w1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.8/README.md) | [sase-1w1.8](sase-1w1.8.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| sase-telegram | [`sase-telegram@171ce24`](https://github.com/sase-org/sase-telegram/commit/171ce24cb8566f436d940ffac35fa94fc0726e4e) | fix(telegram): grace network\_degraded notices for 120s | [sase-1w1.8](sase-1w1.8.md) | 2026-11-29 15:53:48 EST |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -42,7 +30,9 @@ print(sum(1 for n in rows if n.get(\"dedup_key\")==\"telegram-degraded:receiver:
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1w1.8][1] | Need issue notes and remaining work | 4 |
+| read-by | [agent:sase-1w1.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.8/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w1.land/README.md
 
 <!-- sase:referenced-by:end -->

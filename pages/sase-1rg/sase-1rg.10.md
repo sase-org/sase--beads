@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | related | [bead:sase-1ri][1] | Template: sase-1rg.10 threaded the acting opener through run_open; this task applies the same fix to the remaining mutations |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1ri/README.md
 
@@ -57,7 +57,9 @@ open-actor: thread the mutating actor through the core reopen mutation instead o
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1rg.10--1][1] | Need phase scope and design file for verify/next gate | 1 |
+| read-by | [agent:sase-1rg.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1rg.10.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rg.land/README.md
 
 <!-- sase:referenced-by:end -->

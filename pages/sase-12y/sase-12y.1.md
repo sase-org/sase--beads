@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-12y](README.md) / sase-12y.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.0k](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.apollo.0k.md) · **Assignee:** `sase-12y.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.0k` · **Assignee:** `sase-12y.1` · **Size:** medium
 **Created:** 2026-09-18 09:47:59 EDT · **Closed:** 2026-09-18 10:26:53 EDT
 **Plan:** [202609/artifact\_link\_projection\_timeout.md](https://github.com/sase-org/sase--plans/blob/main/202609/artifact_link_projection_timeout.md)
 

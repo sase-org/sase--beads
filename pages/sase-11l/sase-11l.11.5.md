@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-11l.11](sase-11l.11.md) / sase-11l.11.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-11l.11.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-11l.11.land.md) · **Assignee:** `sase-11l.11.5.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-11l.11.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-11l.11.land.md) · **Assignee:** `sase-11l.11.5.land`
 **Created:** 2026-09-19 04:37:23 EDT · **Closed:** 2026-09-19 06:19:39 EDT
 **Plan:** [202609/hold\_deadlock\_core\_pin.md](https://github.com/sase-org/sase--plans/blob/main/202609/hold_deadlock_core_pin.md)
 

@@ -17,9 +17,9 @@ sase-revert: revert the three sase-ei commits in the sase repo, keep the unrelat
 
 ## Dependencies
 
-- **Blocks:** [sase-ez.2](sase-ez.2.md) ✓
-- **Blocks:** [sase-ez.3](sase-ez.3.md) ✓
-- **Blocks:** [sase-ez.4](sase-ez.4.md) ✓
+- **Blocks:** [sase-ez.2](sase-ez.2.md) ✓ · ⧖ 2026-08-03
+- **Blocks:** [sase-ez.3](sase-ez.3.md) ✓ · ⧖ 2026-08-03
+- **Blocks:** [sase-ez.4](sase-ez.4.md) ✓ · ⧖ 2026-08-03
 
 ## Agents
 

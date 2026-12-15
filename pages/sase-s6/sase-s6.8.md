@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-s6](README.md) / sase-s6.8
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0b8](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0b8.md) · **Assignee:** `sase-s6.8` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0b8](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0b8.md) · **Assignee:** `sase-s6.8` · **Size:** medium
 **Created:** 2026-08-22 14:15:01 EDT · **Closed:** 2026-08-23 07:10:49 EDT
 **Plan:** [202608/typed\_launch\_units.md](https://github.com/sase-org/sase--plans/blob/main/202608/typed_launch_units.md)
 
@@ -25,12 +25,6 @@ mixed-launch-verification: exercise the complete mixed-unit matrix, both feature
 - **Depends on:** [sase-s6.5](sase-s6.5.md) ✓ · ⧖ 2026-08-22
 - **Depends on:** [sase-s6.6](sase-s6.6.md) ✓ · ⧖ 2026-08-22
 - **Depends on:** [sase-s6.7](sase-s6.7.md) ✓ · ⧖ 2026-08-22
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-s6.8](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-s6.8.md) | [sase-s6.8](sase-s6.8.md) | 0 |
 
 ## Commits
 

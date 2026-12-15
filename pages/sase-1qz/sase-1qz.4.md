@@ -46,9 +46,11 @@ stop: create the agent_hijack beta flag. Implement the ordered stop orchestrator
 | read-by | [agent:research.3a.final][1] | Check active epic phase scopes for conflict screening of task bead recommendations | 1 |
 | read-by | [agent:sase-1qz.4--2][2] | Need the phase scope and design file | 3 |
 | read-by | [agent:sase-1qz.6.1.2][3] | Check this epic's prior notes about the same baseline failures | 1 |
+| read-by | [agent:sase-1qz.land][4] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.3a.final/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1qz.4.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1qz.6.1.2/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1qz.land/README.md
 
 <!-- sase:referenced-by:end -->

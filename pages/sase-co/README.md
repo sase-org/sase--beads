@@ -2,9 +2,21 @@
 
 [Bead Pages](../README.md) / sase-co
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** · untyped
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-cn](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-cn/README.md) · **Assignee:** `sase-co` · **Size:** small
-**Created:** 2026-07-31 18:57:02 UTC · **Closed:** 2026-07-31 19:16:09 UTC
+**Created:** 2026-07-31 14:57:02 EDT · **Closed:** 2026-07-31 15:16:09 EDT
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:sase-nq][1] | closed two-node visual-drift investigation; useful precedent for distinguishing a real UI change from workspace-dependent rendering. |
+
+[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-nq/README.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -35,6 +47,6 @@ flowchart TD
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`7404e4a`](https://github.com/sase-org/sase/commit/7404e4ab1bb2c1e8f147651a0ae3bce9ade859c2) | test(visual): fix two stale ACE PNG snapshot goldens | [sase-co](README.md) | 2026-07-31 19:17:10 |
+| sase | [`7404e4a`](https://github.com/sase-org/sase/commit/7404e4ab1bb2c1e8f147651a0ae3bce9ade859c2) | test(visual): fix two stale ACE PNG snapshot goldens | [sase-co](README.md) | 2026-07-31 15:17:10 EDT |

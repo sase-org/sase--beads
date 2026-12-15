@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-vk](README.md) / sase-vk.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0g6.w0](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0g6.w0.md) · **Assignee:** `sase-vk.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0g6.w0](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0g6.w0.md) · **Assignee:** `sase-vk.2` · **Size:** medium
 **Created:** 2026-08-29 11:29:35 EDT · **Closed:** 2026-08-29 13:29:38 EDT
 **Plan:** [202608/memory\_webs\_agents\_section.md](https://github.com/sase-org/sase--plans/blob/main/202608/memory_webs_agents_section.md)
 

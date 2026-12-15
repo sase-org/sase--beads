@@ -3,9 +3,23 @@
 [Bead Pages](../README.md) / sase-191
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0rz](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0rz.md) · **Assignee:** `sase-191.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0rz](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0rz.md) · **Assignee:** `sase-191.land`
 **Created:** 2026-09-25 07:43:28 EDT · **Closed:** 2026-09-25 11:24:56 EDT
 **Plan:** [202609/e3\_precision\_gate.md](https://github.com/sase-org/sase--plans/blob/main/202609/e3_precision_gate.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/e3_precision_gate.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/e3_precision_gate.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -21,7 +35,7 @@ Phase sase-18j.5 closes on a DoD-5 precision backtest that was measured correctl
 |---|---|---|---|---|---:|---:|
 | [sase-191.1](sase-191.1.md) | Fix the backtest's metrics, witness evidence, and workspace attribution | ✓ closed | medium | 2026-09-25 | 1 | 1 |
 | [sase-191.2](sase-191.2.md) | Show continued stage failures as failures | ✓ closed | small | 2026-09-25 | 1 | 1 |
-| [sase-191.3](sase-191.3.md) | Run and hand-audit the DoD-5 backtest, then close sase-18j.5 | ✓ closed | medium | 2026-09-25 | 1 | 0 |
+| [sase-191.3](sase-191.3.md) | Run and hand-audit the DoD-5 backtest, then close sase-18j.5 | ✓ closed | medium | 2026-09-25 | 0 | 0 |
 
 ## Lineage
 
@@ -44,7 +58,6 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.sase-191.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-191.1/README.md) | [sase-191.1](sase-191.1.md) | 1 |
 | [bbugyi200.athena.sase-191.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-191.2/README.md) | [sase-191.2](sase-191.2.md) | 1 |
-| [bbugyi200.athena.sase-191.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-191.3/README.md) | [sase-191.3](sase-191.3.md) | 0 |
 | [bbugyi200.athena.sase-191.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-191.land/README.md) | [sase-191](README.md) | 2 |
 
 ## Commits

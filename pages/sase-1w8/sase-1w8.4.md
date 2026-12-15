@@ -40,7 +40,9 @@ panel-apply: give composer-origin launches a write-back target. Apply rewrites o
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1w8.4][1] | Verify this phase was closed after its implementation and checks | 2 |
+| read-by | [agent:sase-1w8.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w8.4/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1w8.land/README.md
 
 <!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-yy](README.md) / sase-yy.8
 
 **Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-yy.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-yy.land.md) · **Assignee:** `sase-yy.8.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-yy.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-yy.land.md) · **Assignee:** `sase-yy.8.land`
 **Created:** 2026-09-10 14:27:22 EDT
 **Plan:** [202609/artifact\_link\_landing\_repairs.md](https://github.com/sase-org/sase--plans/blob/main/202609/artifact_link_landing_repairs.md)
 
@@ -14,6 +14,8 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202609/artifact_link_landing_repairs.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202609/artifact_link_landing_repairs.md
 
@@ -49,10 +51,18 @@ FOLLOW-UP DISPOSITIONS (carry every item into eventual close note): .8.1 #1, .8.
 
 Both sase bead epic-symbols sase-yy.8 and sase bead epic-symbols sase-yy are empty. Submitting a six-phase remaining-work epic with parent_bead: sase-yy.8, validated with --explain and again without it: pinned binding baseline; canonical bead-owned history; projection convergence; reader c
 
-… and 1398 more characters
+… and 5942 more characters
 
-## Agents
+<!-- sase:referenced-by:start -->
 
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-yy.8.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-yy.8.land.md) | [sase-yy.8](sase-yy.8.md) | 0 |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.5h.final][1] | Check prior discovered-issue notes about the fenced referenced-by write-back | 2 |
+| read-by | [agent:research.a.final][2] | Check whether referenced-by write-back fenced error is in child epic scope | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.5h.final/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.a.final/README.md
+
+<!-- sase:referenced-by:end -->

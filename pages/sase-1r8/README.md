@@ -16,7 +16,7 @@
 | implemented-by | [plan:202611/agent_publication_errors.md][1] | derived from the plan's `bead_id:` frontmatter field |
 | related | [bead:sase-1rb][2] | Epic that introduced rules-versioned stale blocks and chose revalidation=automatic; its plan and decisions bound the remedy |
 
-_Plus 7 automatic references — see [Referenced By](#referenced-by)._
+_Plus 10 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202611/agent_publication_errors.md
 [2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1rb/README.md
@@ -83,7 +83,7 @@ FOLLOW-UPS:
 | [sase-1r8.3](sase-1r8.3.md) | Recognize a session member's prompt archive for .land coder rows | ✓ closed | small | 2026-11-04 | 1 | 1 |
 | [sase-1r8.4](sase-1r8.4.md) | Consume the rules-versioned protection policy in sase | ✓ closed | medium | 2026-11-04 | 1 | 1 |
 | [sase-1r8.5](sase-1r8.5.md) | Park protection-withheld requests instead of retrying them every pass | ✓ closed | medium | 2026-11-04 | 1 | 1 |
-| [sase-1r8.6](sase-1r8.6.md) | Install, verify live on athena, and hand off follow-ups | ✓ closed | small | 2026-11-04 | 1 | 0 |
+| [sase-1r8.6](sase-1r8.6.md) | Install, verify live on athena, and hand off follow-ups | ✓ closed | small | 2026-11-04 | 0 | 0 |
 
 ## Lineage
 
@@ -118,7 +118,6 @@ flowchart TD
 | [bbugyi200.athena.sase-1r8.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1r8.3.md) | [sase-1r8.3](sase-1r8.3.md) | 1 |
 | [bbugyi200.athena.sase-1r8.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1r8.4.md) | [sase-1r8.4](sase-1r8.4.md) | 1 |
 | [bbugyi200.athena.sase-1r8.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1r8.5/README.md) | [sase-1r8.5](sase-1r8.5.md) | 1 |
-| [bbugyi200.athena.sase-1r8.6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1r8.6.md) | [sase-1r8.6](sase-1r8.6.md) | 0 |
 | [bbugyi200.athena.sase-1r8.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1r8.land/README.md) | [sase-1r8](README.md) | 2 |
 
 ## Commits
@@ -146,6 +145,9 @@ flowchart TD
 | read-by | [agent:research.3a.final][5] | Check active epic phase scopes for conflict screening of task bead recommendations | 1 |
 | read-by | [agent:research.3a.gem][6] | Inspect scope and conflicts for research recommendation | 2 |
 | read-by | [agent:research.3a.grk][7] | Need live epic scopes and high-impact candidate task details to rank work without colliding with in-flight epics | 1 |
+| read-by | [agent:research.4a.grk][8] | Need hijack/publication/TUI epic status and remaining small-CI candidate details | 1 |
+| read-by | [agent:research.4a.mus][9] | research next-7 ranking: check publication epic state | 1 |
+| read-by | [agent:sase-1r8.land][10] | Confirm the close note text landed and check for a parent bead | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.18b.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.ce.md
@@ -154,5 +156,8 @@ flowchart TD
 [5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.3a.final/README.md
 [6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.3a.gem/README.md
 [7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.3a.grk/README.md
+[8]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.4a.grk/README.md
+[9]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.4a.mus/README.md
+[10]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1r8.land/README.md
 
 <!-- sase:referenced-by:end -->

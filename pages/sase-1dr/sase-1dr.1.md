@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1dr](README.md) / sase-1dr.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.3o](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.3o.md) · **Assignee:** `sase-1dr.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.3o` · **Assignee:** `sase-1dr.1` · **Size:** medium
 **Created:** 2026-09-30 19:09:15 EDT · **Closed:** 2026-09-30 22:42:13 EDT
 **Plan:** [202609/memory\_history.md](https://github.com/sase-org/sase--plans/blob/main/202609/memory_history.md)
 
@@ -19,7 +19,7 @@ capture: make untracked or ignored managed memory and instruction files a `sase 
 
 ## Dependencies
 
-- **Blocks:** [sase-1dr.12](sase-1dr.12.md) ◐ · ⧖ 2026-09-30
+- **Blocks:** [sase-1dr.12](sase-1dr.12.md) ✓ · ⧖ 2026-09-30
 
 ## Agents
 
@@ -42,7 +42,7 @@ capture: make untracked or ignored managed memory and instruction files a `sase 
 | read-by | [agent:sase-1dq.land][1] | Check phase notes for memory test failures | 1 |
 | read-by | [agent:sase-1dr.1--3][2] | Need the phase scope and design file to verify close readiness | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1dq.land/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1dr.1.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1dq.land/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1dr.1.md
 
 <!-- sase:referenced-by:end -->

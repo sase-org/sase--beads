@@ -3,9 +3,21 @@
 [Bead Pages](../README.md) / sase-t2
 
 **Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0ct](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0ct.md) · **Assignee:** `sase-t2.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0ct](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0ct.md) · **Assignee:** `sase-t2.land`
 **Created:** 2026-08-24 14:37:54 EDT
 **Plan:** [202608/timestamped\_bead\_notes.md](https://github.com/sase-org/sase--plans/blob/main/202608/timestamped_bead_notes.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/timestamped_bead_notes.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/timestamped_bead_notes.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -38,7 +50,7 @@ INTEGRATION. Reviewed every commit from b74bfa37a (this epic's first) to HEAD. N
 REMAINING EPIC WORK — proposing child epic plan sase_plan_legacy_note_bytes_in_conflict_resolution.md with this bead as parent, so its land agent resumes this landing.
 (1) src/sase/bead/conflict_resolver.py round-trips every CONFLICTED stream through the bead_merge_event_streams_with_relocation binding, and since IssueWire.notes became Vec<BeadNoteWire> that round-trip rewrites historical bytes. Confirmed empirically against the live binding: an issue_created payload with "notes":"" loses the field entirely, and a non-empty legacy string becomes a structured record array. That is the exact corruption _stream_integrity.py refuses to publish
 
-… and 5193 more characters
+… and 6289 more characters
 
 ## Phases
 
@@ -93,9 +105,7 @@ flowchart TD
 | [bbugyi200.athena.sase-t2.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-t2.5/README.md) | [sase-t2.5](sase-t2.5.md) | 2 |
 | [bbugyi200.athena.sase-t2.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-t2.6/README.md) | [sase-t2.6](sase-t2.6.md) | 1 |
 | [bbugyi200.athena.sase-t2.7.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-t2.7.1/README.md) | [sase-t2.7.1](sase-t2.7.1.md) | 1 |
-| [bbugyi200.athena.sase-t2.7.2](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-t2.7.2.md) | [sase-t2.7.2](sase-t2.7.2.md) | 1 |
-| [bbugyi200.athena.sase-t2.7.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-t2.7.land/README.md) | [sase-t2.7](sase-t2.7.md) | 0 |
-| [bbugyi200.athena.sase-t2.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-t2.land.md) | [sase-t2](README.md) | 0 |
+| [bbugyi200.athena.sase-t2.7.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-t2.7.2.md) | [sase-t2.7.2](sase-t2.7.2.md) | 1 |
 
 ## Commits
 

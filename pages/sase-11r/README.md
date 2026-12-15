@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / sase-11r
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0lx](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0lx.md) · **Assignee:** `sase-11r.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0lx](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0lx.md) · **Assignee:** `sase-11r.land`
 **Created:** 2026-09-16 10:07:18 EDT · **Closed:** 2026-09-16 17:36:46 EDT
 **Plan:** [202609/monitor\_verify\_handoff\_hardening.md](https://github.com/sase-org/sase--plans/blob/main/202609/monitor_verify_handoff_hardening.md)
 

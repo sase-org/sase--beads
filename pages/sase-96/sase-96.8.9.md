@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-96.8](sase-96.8.md) / sase-96.8.9
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-96.8.9` · **Size:** small
-**Created:** 2026-07-25 18:16:35 UTC · **Closed:** 2026-07-26 10:57:36 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-96.8.9` · **Size:** small
+**Created:** 2026-07-25 14:16:35 EDT · **Closed:** 2026-07-26 06:57:36 EDT
 **Plan:** [202607/managed\_tmp\_reaping.md](https://github.com/sase-org/sase--plans/blob/main/202607/managed_tmp_reaping.md)
 
 ## Description
@@ -13,11 +13,11 @@
 
 ## Dependencies
 
-- **Depends on:** [sase-96.8.1](sase-96.8.1.md) ✓
-- **Depends on:** [sase-96.8.4](sase-96.8.4.md) ✓
-- **Depends on:** [sase-96.8.5](sase-96.8.5.md) ✓
-- **Depends on:** [sase-96.8.6](sase-96.8.6.md) ✓
-- **Depends on:** [sase-96.8.8](sase-96.8.8.md) ✓
+- **Depends on:** [sase-96.8.1](sase-96.8.1.md) ✓ · ⧖ 2026-07-25
+- **Depends on:** [sase-96.8.4](sase-96.8.4.md) ✓ · ⧖ 2026-07-25
+- **Depends on:** [sase-96.8.5](sase-96.8.5.md) ✓ · ⧖ 2026-07-25
+- **Depends on:** [sase-96.8.6](sase-96.8.6.md) ✓ · ⧖ 2026-07-25
+- **Depends on:** [sase-96.8.8](sase-96.8.8.md) ✓ · ⧖ 2026-07-25
 
 ## Agents
 
@@ -27,6 +27,6 @@
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`sase--plans@07b527a`](https://github.com/sase-org/sase--plans/commit/07b527a9da87832a706b01b235c504cee76648d1) | chore(plans): close sase-96 and mark its plans done (sase-96.8.9) | [sase-96.8.9](sase-96.8.9.md) | 2026-07-26 11:04:29 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase--plans | [`sase--plans@07b527a`](https://github.com/sase-org/sase--plans/commit/07b527a9da87832a706b01b235c504cee76648d1) | chore(plans): close sase-96 and mark its plans done (sase-96.8.9) | [sase-96.8.9](sase-96.8.9.md) | 2026-07-26 07:04:29 EDT |

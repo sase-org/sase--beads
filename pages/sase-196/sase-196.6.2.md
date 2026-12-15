@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-196.6](sase-196.6.md) / sase-196.6.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-196.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-196.land.md) · **Assignee:** `sase-196.6.2` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-196.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-196.land.md) · **Assignee:** `sase-196.6.2` · **Size:** small
 **Created:** 2026-09-25 12:06:29 EDT · **Closed:** 2026-09-25 12:13:22 EDT
 **Plan:** [202609/restore\_prompt\_archive\_objects.md](https://github.com/sase-org/sase--plans/blob/main/202609/restore_prompt_archive_objects.md)
 
@@ -17,8 +17,14 @@ bob-cli-objects: publish the two hash-valid pending bob-cli agents-sidecar objec
 
 [2026-09-25T16:13:22Z · sase-196.6.2] Published bob-cli pending objects ce18b4b461f3 and d8bdfd28cc44 via checkout sase agent sync -p bob-cli (agents commit 47ac0f47). Sidecar clean and tracking origin/main. SHA-256 matched filenames before publish. prompts validate still reports one unrelated artifact-missing on kellys_mbp.8 (8adbb12dd7ec); noted as PROPOSED FOLLOW-UP. No --epic-symbol leftovers.
 
-## Agents
+<!-- sase:referenced-by:start -->
 
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-196.6.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-196.6.2/README.md) | [sase-196.6.2](sase-196.6.2.md) | 0 |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-196.6.land--1][1] | Need child scope and all notes for landing | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-196.6.land.md
+
+<!-- sase:referenced-by:end -->

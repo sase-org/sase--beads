@@ -32,24 +32,20 @@ reads: ship the dashboard, playlists, podcasts, search, and doctor commands with
 - **Depends on:** [sase-1rs.4](sase-1rs.4.md) ✓ · ⧖ 2026-11-07
 - **Blocks:** [sase-1rs.9](sase-1rs.9.md) ✓ · ⧖ 2026-11-07
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1rs.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rs.5/README.md) | [sase-1rs.5](sase-1rs.5.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1rs.4][1] | Check parallel phases' notes for API assumptions on the api phase | 1 |
-| read-by | [agent:sase-1rs.5][2] | Need the phase scope and design file | 1 |
-| read-by | [agent:sase-1rs.6][3] | Check parallel phases' assumptions about the changesets API (frozen doc, store, render) | 1 |
+| read-by | [agent:sase-1rs.10][1] | Check sibling phase notes for skill-docs inputs (probe results, follow-ups) | 2 |
+| read-by | [agent:sase-1rs.4][2] | Check parallel phases' notes for API assumptions on the api phase | 1 |
+| read-by | [agent:sase-1rs.5][3] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-1rs.6][4] | Check parallel phases' assumptions about the changesets API (frozen doc, store, render) | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rs.4/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rs.5/README.md
-[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rs.6/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rs.10/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rs.4/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rs.5/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1rs.6/README.md
 
 <!-- sase:referenced-by:end -->

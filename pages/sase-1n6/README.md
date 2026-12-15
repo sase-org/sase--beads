@@ -14,8 +14,9 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202610/e2_release_train_steward.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | file:explicit:5b064b807a3d02762c818a17 | attached via sase artifact create --bead |
 
-_Plus 18 automatic references — see [Referenced By](#referenced-by)._
+_Plus 20 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202610/e2_release_train_steward.md
 
@@ -53,20 +54,20 @@ The pending deployed-proof phase also found its separate release identity repair
 
 [2026-10-26T12:03:29Z · 14g] DISCOVERED ISSUE (2026-10-26, research agent): the release steward is stuck on a
 
-… and 6340 more characters
+… and 8592 more characters
 
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [sase-1n6.1](sase-1n6.1.md) | Core-cut resilience and the in-flight retention source | ✓ closed | medium | 2026-10-19 | 1 | 1 |
-| [sase-1n6.10](sase-1n6.10.md) | First steward release, acceptance evidence, and the decision record | ✓ closed | medium | 2026-10-19 | 1 | 0 |
+| [sase-1n6.10](sase-1n6.10.md) | First steward release, acceptance evidence, and the decision record | ✓ closed | medium | 2026-10-19 | 0 | 0 |
 | [sase-1n6.2](sase-1n6.2.md) | release.yml builds once at the tag and seals the candidate manifest | ✓ closed | medium | 2026-10-19 | 1 | 1 |
 | [sase-1n6.3](sase-1n6.3.md) | Exact core pin and the shared core-ensure rule | ✓ closed | medium | 2026-10-19 | 1 | 1 |
 | [sase-1n6.4](sase-1n6.4.md) | Exercise the exact files on Linux and macOS | ✓ closed | medium | 2026-10-19 | 1 | 1 |
-| [sase-1n6.5](sase-1n6.5.md) | Qualify the candidate against the published core | ✓ closed | large | 2026-10-19 | 1 | 0 |
+| [sase-1n6.5](sase-1n6.5.md) | Qualify the candidate against the published core | ✓ closed | large | 2026-10-19 | 0 | 0 |
 | [sase-1n6.6](sase-1n6.6.md) | Digest-checked publish, PyPI confirmation, and un-draft | ✓ closed | medium | 2026-10-19 | 1 | 1 |
-| [sase-1n6.7](sase-1n6.7.md) | Stateless release steward in observe mode | ✓ closed | large | 2026-10-19 | 1 | 0 |
+| [sase-1n6.7](sase-1n6.7.md) | Stateless release steward in observe mode | ✓ closed | large | 2026-10-19 | 0 | 0 |
 | [sase-1n6.8](sase-1n6.8.md) | Release-green record and release metrics | ✓ closed | medium | 2026-10-19 | 1 | 1 |
 | [sase-1n6.9](sase-1n6.9.md) | Cut releases over to release.yml and hand merges to the steward | ✓ closed | medium | 2026-10-19 | 1 | 1 |
 
@@ -184,16 +185,13 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-1n6.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1n6.1/README.md) | [sase-1n6.1](sase-1n6.1.md) | 1 |
-| [bbugyi200.athena.sase-1n6.10](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1n6.10.md) | [sase-1n6.10](sase-1n6.10.md) | 0 |
 | [bbugyi200.athena.sase-1n6.11.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1n6.11.1.md) | [sase-1n6.11.1](sase-1n6.11.1.md) | 2 |
 | [bbugyi200.athena.sase-1n6.11.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1n6.11.2/README.md) | [sase-1n6.11.2](sase-1n6.11.2.md) | 1 |
 | [bbugyi200.athena.sase-1n6.11.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1n6.11.3.md) | [sase-1n6.11.3](sase-1n6.11.3.md) | 2 |
-| [bbugyi200.athena.sase-1n6.11.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1n6.11.4/README.md) | [sase-1n6.11.4](sase-1n6.11.4.md) | 0 |
 | [bbugyi200.athena.sase-1n6.11.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1n6.11.land/README.md) | [sase-1n6.11](sase-1n6.11.md) | 0 |
 | [bbugyi200.athena.sase-1n6.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1n6.2/README.md) | [sase-1n6.2](sase-1n6.2.md) | 1 |
 | [bbugyi200.athena.sase-1n6.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1n6.3/README.md) | [sase-1n6.3](sase-1n6.3.md) | 1 |
 | [bbugyi200.athena.sase-1n6.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1n6.4.md) | [sase-1n6.4](sase-1n6.4.md) | 1 |
-| [bbugyi200.athena.sase-1n6.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1n6.5.md) | [sase-1n6.5](sase-1n6.5.md) | 0 |
 | [bbugyi200.athena.sase-1n6.5.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1n6.5.1.1/README.md) | [sase-1n6.5.1.1](sase-1n6.5.1.1.md) | 1 |
 | [bbugyi200.athena.sase-1n6.5.1.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1n6.5.1.2.md) | [sase-1n6.5.1.2](sase-1n6.5.1.2.md) | 1 |
 | [bbugyi200.athena.sase-1n6.5.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1n6.5.1.3/README.md) | [sase-1n6.5.1.3](sase-1n6.5.1.3.md) | 1 |
@@ -206,7 +204,6 @@ flowchart TD
 | [bbugyi200.athena.sase-1n6.5.1.5.2.1.3.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1n6.5.1.5.2.1.3.land/README.md) | [sase-1n6.5.1.5.2.1.3](sase-1n6.5.1.5.2.1.3.md) | 1 |
 | [bbugyi200.athena.sase-1n6.5.1.5.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1n6.5.1.5.land.md) | [sase-1n6.5.1.5](sase-1n6.5.1.5.md) | 2 |
 | [bbugyi200.athena.sase-1n6.6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1n6.6.md) | [sase-1n6.6](sase-1n6.6.md) | 1 |
-| [bbugyi200.athena.sase-1n6.7](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1n6.7.md) | [sase-1n6.7](sase-1n6.7.md) | 0 |
 | [bbugyi200.athena.sase-1n6.7.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1n6.7.1.1/README.md) | [sase-1n6.7.1.1](sase-1n6.7.1.1.md) | 2 |
 | [bbugyi200.athena.sase-1n6.7.1.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1n6.7.1.2.md) | [sase-1n6.7.1.2](sase-1n6.7.1.2.md) | 1 |
 | [bbugyi200.athena.sase-1n6.7.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1n6.7.1.3/README.md) | [sase-1n6.7.1.3](sase-1n6.7.1.3.md) | 1 |
@@ -215,7 +212,6 @@ flowchart TD
 | [bbugyi200.athena.sase-1n6.7.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1n6.7.1.land.md) | [sase-1n6.7.1](sase-1n6.7.1.md) | 0 |
 | [bbugyi200.athena.sase-1n6.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1n6.8/README.md) | [sase-1n6.8](sase-1n6.8.md) | 1 |
 | [bbugyi200.athena.sase-1n6.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1n6.9/README.md) | [sase-1n6.9](sase-1n6.9.md) | 1 |
-| [bbugyi200.athena.sase-1n6.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1n6.land.md) | [sase-1n6](README.md) | 0 |
 
 ## Commits
 
@@ -262,38 +258,42 @@ flowchart TD
 | read-by | [agent:13d][1] | Research which agents stalled this epic | 2 |
 | read-by | [agent:141][2] | Investigate which agents stalled the sase-1n6 epic | 2 |
 | read-by | [agent:14g][3] | Confirm my DISCOVERED ISSUE note number for the report | 3 |
-| read-by | [agent:research.2a.cdx][4] | Verify E1 delivery and remaining E2 dependencies for E3 | 1 |
-| read-by | [agent:research.2a.cld][5] | Understand E2 epic state for E3 readiness research | 2 |
-| read-by | [agent:research.2a.final][6] | Verify E2 phase states and open discovered issues for E3 readiness | 1 |
-| read-by | [agent:research.2a.gem][7] | Check E2 status and what has been done | 1 |
-| read-by | [agent:research.2a.grk][8] | Need E2 epic status, remaining phases, and notes to assess E3 readiness | 1 |
-| read-by | [agent:research.2a.mus][9] | E3 readiness: need E2 scope and status | 1 |
-| read-by | [agent:sase-1n6.11.1--1][10] | Review land-agent verification required by the completion plan | 1 |
-| read-by | [agent:sase-1n6.11.2][11] | Need parent DISCOVERED ISSUE #1 and land-agent verification notes for containment | 1 |
-| read-by | [agent:sase-1n6.5.1.4][12] | Need epic DECISIONS and land context | 1 |
-| read-by | [agent:sase-1n6.5.1.5.2][13] | Need outer epic DISCOVERED ISSUE about core-source-pin gap before interpreting live core-lag refusal | 1 |
-| read-by | [agent:sase-1n6.5.1.5.2.1.2--1][14] | Need inherited proof acceptance, repairs, and outer issue ownership | 1 |
-| read-by | [agent:sase-1n6.5.1.5.2.1.2--3][14] | Update the existing DISCOVERED ISSUE #1 with refreshed core pin containment status | 1 |
-| read-by | [agent:sase-1n6.5.1.5.2.1.3.land][15] | Verify inherited release decisions and separate outer obligations | 1 |
-| read-by | [agent:sase-1n6.5.1.5.land--1][16] | Verify outer epic left open | 1 |
-| read-by | [agent:sase-1pi.1][17] | Need related E2 and cutover bead state for macOS-core work | 1 |
+| read-by | [agent:1cc][4] | Read newest E2 epic notes, including the fresh-tag identity defect blocking the first steward release | 1 |
+| read-by | [agent:research.2a.cdx][5] | Verify E1 delivery and remaining E2 dependencies for E3 | 1 |
+| read-by | [agent:research.2a.cld][6] | Understand E2 epic state for E3 readiness research | 2 |
+| read-by | [agent:research.2a.final][7] | Verify E2 phase states and open discovered issues for E3 readiness | 1 |
+| read-by | [agent:research.2a.gem][8] | Check E2 status and what has been done | 1 |
+| read-by | [agent:research.2a.grk][9] | Need E2 epic status, remaining phases, and notes to assess E3 readiness | 1 |
+| read-by | [agent:research.2a.mus][10] | E3 readiness: need E2 scope and status | 1 |
+| read-by | [agent:research.3a.gem][11] | Audit check for ongoing epics to avoid conflict | 1 |
+| read-by | [agent:sase-1n6.11.1--1][12] | Review land-agent verification required by the completion plan | 1 |
+| read-by | [agent:sase-1n6.11.2][13] | Need parent DISCOVERED ISSUE #1 and land-agent verification notes for containment | 1 |
+| read-by | [agent:sase-1n6.5.1.4][14] | Need epic DECISIONS and land context | 1 |
+| read-by | [agent:sase-1n6.5.1.5.2][15] | Need outer epic DISCOVERED ISSUE about core-source-pin gap before interpreting live core-lag refusal | 1 |
+| read-by | [agent:sase-1n6.5.1.5.2.1.2--1][16] | Need inherited proof acceptance, repairs, and outer issue ownership | 1 |
+| read-by | [agent:sase-1n6.5.1.5.2.1.2--3][16] | Update the existing DISCOVERED ISSUE #1 with refreshed core pin containment status | 1 |
+| read-by | [agent:sase-1n6.5.1.5.2.1.3.land][17] | Verify inherited release decisions and separate outer obligations | 1 |
+| read-by | [agent:sase-1n6.5.1.5.land--1][18] | Verify outer epic left open | 1 |
+| read-by | [agent:sase-1pi.1][19] | Need related E2 and cutover bead state for macOS-core work | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.13d/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.141/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.14g/README.md
-[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.2a.cdx/README.md
-[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.2a.cld/README.md
-[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.2a.final/README.md
-[7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.2a.gem/README.md
-[8]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.2a.grk/README.md
-[9]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.2a.mus/README.md
-[10]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1n6.11.1.md
-[11]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1n6.11.2/README.md
-[12]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1n6.5.1.4/README.md
-[13]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1n6.5.1.5.2/README.md
-[14]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1n6.5.1.5.2.1.2.md
-[15]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1n6.5.1.5.2.1.3.land/README.md
-[16]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1n6.5.1.5.land.md
-[17]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1pi.1.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1cc/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.2a.cdx/README.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.2a.cld/README.md
+[7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.2a.final/README.md
+[8]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.2a.gem/README.md
+[9]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.2a.grk/README.md
+[10]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.2a.mus/README.md
+[11]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.3a.gem/README.md
+[12]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1n6.11.1.md
+[13]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1n6.11.2/README.md
+[14]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1n6.5.1.4/README.md
+[15]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1n6.5.1.5.2/README.md
+[16]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1n6.5.1.5.2.1.2.md
+[17]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1n6.5.1.5.2.1.3.land/README.md
+[18]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1n6.5.1.5.land.md
+[19]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1pi.1.md
 
 <!-- sase:referenced-by:end -->

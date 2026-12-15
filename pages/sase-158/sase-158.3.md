@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-158](README.md) / sase-158.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.1d](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.apollo.1d.md) · **Assignee:** `sase-158.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.1d` · **Assignee:** `sase-158.3` · **Size:** medium
 **Created:** 2026-09-21 07:49:29 EDT · **Closed:** 2026-09-21 10:32:54 EDT
 **Plan:** [202609/sase\_update\_live\_progress.md](https://github.com/sase-org/sase--plans/blob/main/202609/sase_update_live_progress.md)
 

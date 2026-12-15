@@ -13,11 +13,13 @@
 
 | Relation | Artifact | Why |
 | --- | --- | --- |
-| related | [bead:sase-1ds][1] | Epic whose ack pipeline (_unread_ack_writer, ack_agent_completions) this dismiss path should reuse |
+| implemented-by | [plan:202609/unread_ack_reliability_and_tui_responsiveness.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:sase-1ds][2] | Epic whose ack pipeline (_unread_ack_writer, ack_agent_completions) this dismiss path should reuse |
 
 _Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
-[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1ds/README.md
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/unread_ack_reliability_and_tui_responsiveness.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1ds/README.md
 
 <!-- sase:links:end -->
 

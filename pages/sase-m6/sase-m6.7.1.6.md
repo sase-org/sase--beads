@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-m6.7.1](sase-m6.7.1.md) / sase-m6.7.1.6
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase · **↺ Reopened:** ↺1
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-m6.7](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-m6.7.md) · **Assignee:** `sase-m6.7.1.6` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-m6.7](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-m6.7.md) · **Assignee:** `sase-m6.7.1.6` · **Size:** medium
 **Created:** 2026-08-16 02:53:57 EDT · **Closed:** 2026-08-16 11:02:11 EDT
 **Plan:** [202608/artifacts\_relations\_and\_grouping.md](https://github.com/sase-org/sase--plans/blob/main/202608/artifacts_relations_and_grouping.md)
 
@@ -65,9 +65,3 @@ conform: extend the conformance harness and the synthetic third-party fixture wi
 
 - **Depends on:** [sase-m6.7.1.4](sase-m6.7.1.4.md) ✓ · ⧖ 2026-08-16
 - **Depends on:** [sase-m6.7.1.5](sase-m6.7.1.5.md) ✓ · ⧖ 2026-08-16
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-m6.7.1.6](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-m6.7.1.6.md) | [sase-m6.7.1.6](sase-m6.7.1.6.md) | 0 |

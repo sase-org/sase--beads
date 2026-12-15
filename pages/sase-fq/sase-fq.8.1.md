@@ -25,4 +25,4 @@ scratch-probe: land a diagnostic that makes the next master CI run report the ac
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-fq.8.1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-fq.8.1.md) | [sase-fq.8.1](sase-fq.8.1.md) | 0 |
+| [bbugyi200.athena.sase-fq.8.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-fq.8.1.md) | [sase-fq.8.1](sase-fq.8.1.md) | 0 |

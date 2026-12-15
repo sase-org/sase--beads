@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-1wr
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.1ku](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.1ku.md) · **Assignee:** `sase-1wr.land`
-**Created:** 2026-12-06 21:19:29 EST
+**Created:** 2026-12-06 21:19:29 EST · **Closed:** 2026-12-07 02:05:03 EST
 **Plan:** [202612/bare\_wait\_target\_visibility.md](https://github.com/sase-org/sase--plans/blob/main/202612/bare_wait_target_visibility.md)
 
 <!-- sase:links:start -->
@@ -29,6 +29,8 @@ A WAITING agent always shows which agent it waits on: in its row, its Wait lane,
 
 [2026-12-07T06:41:35Z · sase-1wr.land] Land review: all five phases verified against plan and code (pin 2192f04d28; wire c8885f42eb + sase-core e721d9d9 pinned in sase-core-revision.txt, no CHANGELOG edit per release-plz; lanes 91865a9da9; inlay 2874fe9f34; roster 4653a6811f incl. reverse_roster=yes WAITED ON BY and the authorized glossary:agent-relation-jump-target edit only). Integration: only unrelated blog commits (8eedb975b7, 085c0827ba) landed since the epic started; nothing to integrate. Follow-up triage: no child recorded a PROPOSED FOLLOW-UP: entry, so no /sase_new_task filings. The plan's Out-of-scope list (composer preview, latest_named candidate rules, sase agent list/mobile labels, w-modal prefill, retry re-resolution) was deliberately not filed: those are planner scoping exclusions, not proposals or discovered defects, and filing them would make a wish list. Remaining epic work, planned as a tale: (1) raw-prompt inlay spans are computed on raw_prompt but inserted into humanized text, so a #gh:<key> ref before %w misplaces the inlay (reproduced: '#gh:widgets %w Can you  → 1kshelp me'); (2) the inlay and detached memo keys use agent_wait_target_views(agent, None), so the name-less 1kt case shows a time-only label instead of the live '1ks'; (3) the identity-target resolver and normalizers are duplicated between _agent_completion_wait_maps.py and agent_wait_targets.py. Epic symbols: none. Parent bead: none.
 
+[2026-12-07T07:05:03Z · sase-1wr.land--1] All five phases verified against plan and code (pin 2192f04d28; wire c8885f42eb with sase-core e721d9d9 pinned in sase-core-revision.txt; lanes 91865a9da9; inlay 2874fe9f34; roster 4653a6811f including the reverse_roster=yes WAITED ON BY roster and the authorized glossary:agent-relation-jump-target strand). No conflicting commits landed since the epic started (only unrelated blog commits 8eedb975b7, 085c0827ba). No child recorded a PROPOSED FOLLOW-UP. This tale fixed the inlay humanized-offset bug, switched inlay labels and detached memo keys to live wait maps, and unified the identity-target resolver (c1205dd801). Focused suites green (raw prompt highlight, wait targets, wait roster, wait section, list wait dependency status, bare wait pin) and sase tool run check ad05130936728993e92ef89ede76a118 green; just symvision clean; epic-symbols empty; plan status done.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -43,7 +45,7 @@ A WAITING agent always shows which agent it waits on: in its row, its Wait lane,
 
 ```mermaid
 flowchart TD
-    n0["sase-1wr: Make the target of a bare %w obvious [in_progress]"]
+    n0["sase-1wr: Make the target of a bare %w obvious [closed]"]
     n1["sase-1wr.1: Project wait identity targets and bare-wait provenance [closed]"]
     n2["sase-1wr.2: Record and pin bare %wait resolution in the runner [closed]"]
     n3["sase-1wr.3: Wait-target projection, row label, and Wait lane provenance [closed]"]

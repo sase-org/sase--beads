@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-15p](README.md) / sase-15p.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0os](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0os.md) · **Assignee:** `sase-15p.3` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0os](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0os.md) · **Assignee:** `sase-15p.3` · **Size:** small
 **Created:** 2026-09-21 15:31:55 EDT · **Closed:** 2026-09-21 17:53:58 EDT
 **Plan:** [202609/agy\_usage\_windows.md](https://github.com/sase-org/sase--plans/blob/main/202609/agy_usage_windows.md)
 
@@ -34,3 +34,15 @@ header-default: render model_family scopes as the bare family in compact header 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`80c0f54`](https://github.com/sase-org/sase/commit/80c0f549e4dba7467756f2827c05940b82f9b3e5) | feat(agy): header naming polish, default config, and snapshots | [sase-15p.3](sase-15p.3.md) | 2026-09-21 17:56:08 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-15p.3][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-15p.3/README.md
+
+<!-- sase:referenced-by:end -->

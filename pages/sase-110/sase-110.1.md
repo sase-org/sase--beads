@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-110](README.md) / sase-110.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0kl](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0kl.md) · **Assignee:** `sase-110.1` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0kl](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0kl.md) · **Assignee:** `sase-110.1` · **Size:** large
 **Created:** 2026-09-14 11:33:14 EDT · **Closed:** 2026-09-14 12:45:29 EDT
 **Plan:** [202609/agent\_sudo\_requests.md](https://github.com/sase-org/sase--plans/blob/main/202609/agent_sudo_requests.md)
 
@@ -23,7 +23,7 @@ core-runner: add the sudo manifest/ledger/risk-badge wire contracts to sase_core
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-110.1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-110.1.md) | [sase-110.1](sase-110.1.md) | 1 |
+| [bbugyi200.athena.sase-110.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-110.1.md) | [sase-110.1](sase-110.1.md) | 1 |
 
 ## Commits
 

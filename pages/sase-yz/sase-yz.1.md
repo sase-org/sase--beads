@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-yz](README.md) / sase-yz.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0hd.f1](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0hd.f1.md) · **Assignee:** `sase-yz.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0hd.f1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0hd.f1.md) · **Assignee:** `sase-yz.1` · **Size:** medium
 **Created:** 2026-09-09 12:39:15 EDT · **Closed:** 2026-09-09 14:21:35 EDT
 **Plan:** [202609/usage\_collector\_health\_and\_drift\_resilience.md](https://github.com/sase-org/sase--plans/blob/main/202609/usage_collector_health_and_drift_resilience.md)
 

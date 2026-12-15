@@ -47,12 +47,6 @@ User asked: "Try to get this epic closed without any more waiting." No further m
 - **Depends on:** [sase-1nf.14.1.6](sase-1nf.14.1.6.md) ✓ · ⧖ 2026-10-24
 - **Blocks:** [sase-1nf.14.1.8](sase-1nf.14.1.8.md) ✓ · ⧖ 2026-10-24
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1nf.14.1.7](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1nf.14.1.7.md) | [sase-1nf.14.1.7](sase-1nf.14.1.7.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

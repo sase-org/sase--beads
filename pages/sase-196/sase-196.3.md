@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-196](README.md) / sase-196.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0ry.f0](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0ry.f0.md) · **Assignee:** `sase-196.3` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0ry.f0](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0ry.f0.md) · **Assignee:** `sase-196.3` · **Size:** medium
 **Created:** 2026-09-25 09:05:36 EDT · **Closed:** 2026-09-25 10:28:59 EDT
 **Plan:** [202609/agents\_sidecar\_orphan\_objects.md](https://github.com/sase-org/sase--plans/blob/main/202609/agents_sidecar_orphan_objects.md)
 
@@ -40,7 +40,9 @@ seal-scope-core: in the sase-core continuation seal and evaluator, apply the pro
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-196.3--1][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-196.6.land--1][2] | Recheck parent descendant scope and notes after child epic | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-196.3.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-196.3.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-196.6.land.md
 
 <!-- sase:referenced-by:end -->

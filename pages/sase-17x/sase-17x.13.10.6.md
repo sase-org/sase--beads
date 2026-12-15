@@ -27,3 +27,15 @@ goldens-walkthrough: fix the doc-peek visual setup and tighten the never-awaits 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`9518b31`](https://github.com/sase-org/sase/commit/9518b31df9b7e235170018fdc0dd6d53702275e1) | feat: Regenerate epic goldens and take the live walkthrough (sase-17x.13.10.6) | [sase-17x.13.10.6](sase-17x.13.10.6.md) | 2026-09-25 18:54:39 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-17x.13.10.land][1] | Need the child scope and notes | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-17x.13.10.land/README.md
+
+<!-- sase:referenced-by:end -->

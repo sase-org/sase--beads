@@ -26,12 +26,6 @@ ace-cutover: rename ACE modules, row kinds, the grouping mode, and visible copy 
 - **Depends on:** [sase-17m.4](sase-17m.4.md) ✓ · ⧖ 2026-09-23
 - **Blocks:** [sase-17m.8](sase-17m.8.md) ✓ · ⧖ 2026-09-23
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-17m.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-17m.5.md) | [sase-17m.5](sase-17m.5.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

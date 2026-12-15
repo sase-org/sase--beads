@@ -82,8 +82,14 @@ plus /tmp/deckjk_probe.log (final SINGLE R1).
 - **Depends on:** [sase-17d.12.1](sase-17d.12.1.md) ✓ · ⧖ 2026-09-25
 - **Depends on:** [sase-17d.12.2](sase-17d.12.2.md) ✓ · ⧖ 2026-09-25
 
-## Agents
+<!-- sase:referenced-by:start -->
 
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-17d.12.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-17d.12.3/README.md) | [sase-17d.12.3](sase-17d.12.3.md) | 0 |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-17d.12.land][1] | Need the child scope and notes | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-17d.12.land/README.md
+
+<!-- sase:referenced-by:end -->

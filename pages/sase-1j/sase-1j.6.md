@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-1j](README.md) / sase-1j.6
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-1j.6`
-**Created:** 2026-04-30 08:24:43 UTC · **Closed:** 2026-04-30 09:05:03 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-1j.6`
+**Created:** 2026-04-30 04:24:43 EDT · **Closed:** 2026-04-30 05:05:03 EDT
 **Plan:** [202604/markdown\_pdf\_attachments.md](https://github.com/sase-org/sase--plans/blob/main/202604/markdown_pdf_attachments.md)
 
 ## Description
@@ -13,6 +13,6 @@ Repos: sase-telegram, retired chat plugin, possibly sase. Delegate plugin Markdo
 
 ## Dependencies
 
-- **Depends on:** [sase-1j.4](sase-1j.4.md) ✓
-- **Depends on:** [sase-1j.5](sase-1j.5.md) ✓
-- **Blocks:** [sase-1j.7](sase-1j.7.md) ✓
+- **Depends on:** [sase-1j.4](sase-1j.4.md) ✓ · ⧖ 2026-04-30
+- **Depends on:** [sase-1j.5](sase-1j.5.md) ✓ · ⧖ 2026-04-30
+- **Blocks:** [sase-1j.7](sase-1j.7.md) ✓ · ⧖ 2026-04-30

@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202609/agents_tab_final_deck.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 11 automatic references — see [Referenced By](#referenced-by)._
+_Plus 12 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202609/agents_tab_final_deck.md
 
@@ -232,23 +232,25 @@ flowchart TD
 | read-by | [agent:research.2s.final][3] | Verify status of epic cited in Goals epic-split reports | 2 |
 | read-by | [agent:research.2t.final][4] | Check status of epics that gate or overlap sase tool TUI surfaces (E5) for the consolidated research sequencing | 1 |
 | read-by | [agent:sase-1ah.8.4.land][5] | Check whether the epic is active for routing a symvision failure | 1 |
-| read-by | [agent:sase-1b2.10][6] | epic notes for shared rules | 1 |
-| read-by | [agent:sase-1b2.16][7] | parent epic scope for phase sase-1b2.16 | 1 |
-| read-by | [agent:sase-1b2.19][8] | Need shared rules in epic notes for cutover | 2 |
-| read-by | [agent:sase-1b2.9][9] | Need parent epic context for deck-spec-registry phase | 1 |
-| read-by | [agent:sase-1b2.land][10] | Need the epic scope, children, and linked plan file | 2 |
-| read-by | [agent:sase-1b6.land][11] | Check whether the finalizer epic is active and causally tied to new clippy denies in finalizer/run_view/decode | 1 |
+| read-by | [agent:sase-1b1.8.4.land][6] | Need whether sase-1b2 already closed so the R1 follow-up owner is settled | 2 |
+| read-by | [agent:sase-1b2.10][7] | epic notes for shared rules | 1 |
+| read-by | [agent:sase-1b2.16][8] | parent epic scope for phase sase-1b2.16 | 1 |
+| read-by | [agent:sase-1b2.19][9] | Need shared rules in epic notes for cutover | 2 |
+| read-by | [agent:sase-1b2.9][10] | Need parent epic context for deck-spec-registry phase | 1 |
+| read-by | [agent:sase-1b2.land][11] | Need the epic scope, children, and linked plan file | 2 |
+| read-by | [agent:sase-1b6.land][12] | Check whether the finalizer epic is active and causally tied to new clippy denies in finalizer/run_view/decode | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1c/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.2s.cld/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.2s.final/README.md
 [4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.2t.final/README.md
 [5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ah.8.4.land/README.md
-[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1b2.10/README.md
-[7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1b2.16/README.md
-[8]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1b2.19/README.md
-[9]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1b2.9/README.md
-[10]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1b2.land/README.md
-[11]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1b6.land/README.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1b1.8.4.land/README.md
+[7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1b2.10/README.md
+[8]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1b2.16/README.md
+[9]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1b2.19/README.md
+[10]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1b2.9/README.md
+[11]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1b2.land/README.md
+[12]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1b6.land/README.md
 
 <!-- sase:referenced-by:end -->

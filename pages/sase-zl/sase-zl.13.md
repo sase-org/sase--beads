@@ -3,9 +3,21 @@
 [Bead Pages](../README.md) / [sase-zl](README.md) / sase-zl.13
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-zl.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-zl.land.md) · **Assignee:** `sase-zl.13.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-zl.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-zl.land.md) · **Assignee:** `sase-zl.13.land`
 **Created:** 2026-09-11 23:43:25 EDT · **Closed:** 2026-09-13 18:31:45 EDT
 **Plan:** [202609/monitor\_continuation\_landing\_repairs.md](https://github.com/sase-org/sase--plans/blob/main/202609/monitor_continuation_landing_repairs.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/monitor_continuation_landing_repairs.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/monitor_continuation_landing_repairs.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -31,4 +43,4 @@ Validated six-phase remaining-work epic draft sase_plan_monitor_continuation_rem
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-zl.13.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-zl.13.land.md) | [sase-zl.13](sase-zl.13.md) | 0 |
+| [bbugyi200.athena.sase-zl.13.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-zl.13.land.md) | [sase-zl.13](sase-zl.13.md) | 0 |

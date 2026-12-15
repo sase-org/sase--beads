@@ -4,7 +4,7 @@
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.r5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.r5/README.md) · **Assignee:** `sase-da.2` · **Size:** medium
-**Created:** 2026-08-01 13:04:04 UTC · **Closed:** 2026-08-01 13:38:04 UTC
+**Created:** 2026-08-01 09:04:04 EDT · **Closed:** 2026-08-01 09:38:04 EDT
 **Plan:** [202608/bead\_store\_lock\_contention.md](https://github.com/sase-org/sase--plans/blob/main/202608/bead_store_lock_contention.md)
 
 ## Description
@@ -21,7 +21,7 @@ work_timing: promote the bead-work launch timer to a durable telemetry sink, ins
 
 ## Dependencies
 
-- **Blocks:** [sase-da.3](sase-da.3.md) ✓
+- **Blocks:** [sase-da.3](sase-da.3.md) ✓ · ⧖ 2026-08-01
 
 ## Agents
 
@@ -31,6 +31,6 @@ work_timing: promote the bead-work launch timer to a durable telemetry sink, ins
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`cb6efd7`](https://github.com/sase-org/sase/commit/cb6efd7de3380634387b10c30d08ffdfe7bd288c) | feat(bead): persist bead work launch timing | [sase-da.2](sase-da.2.md) | 2026-08-01 13:40:30 |
+| sase | [`cb6efd7`](https://github.com/sase-org/sase/commit/cb6efd7de3380634387b10c30d08ffdfe7bd288c) | feat(bead): persist bead work launch timing | [sase-da.2](sase-da.2.md) | 2026-08-01 09:40:30 EDT |

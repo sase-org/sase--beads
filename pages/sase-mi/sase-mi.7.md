@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-mi](README.md) / sase-mi.7
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.02y](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.02y.md) · **Assignee:** `sase-mi.7` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.02y](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.02y.md) · **Assignee:** `sase-mi.7` · **Size:** medium
 **Created:** 2026-08-15 20:03:05 EDT · **Closed:** 2026-08-15 23:52:39 EDT
 **Plan:** [202608/high\_impact\_task\_bead\_sweep.md](https://github.com/sase-org/sase--plans/blob/main/202608/high_impact_task_bead_sweep.md)
 

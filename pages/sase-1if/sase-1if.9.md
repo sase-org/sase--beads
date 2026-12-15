@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1if](README.md) / sase-1if.9
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.0n.linker.w0](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.research.0n.linker.w0.md) · **Assignee:** `sase-1if.9` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.0n.linker.w0` · **Assignee:** `sase-1if.9` · **Size:** small
 **Created:** 2026-10-08 15:26:27 EDT · **Closed:** 2026-10-08 16:30:57 EDT
 **Plan:** [202610/plugin\_commands.md](https://github.com/sase-org/sase--plans/blob/main/202610/plugin_commands.md)
 
@@ -22,18 +22,6 @@ research-macros: in the sase-research-artifacts repo, make the audio macros sele
 - **Blocks:** [sase-1if.10](sase-1if.10.md) ✓ · ⧖ 2026-10-08
 - **Depends on:** [sase-1if.2](sase-1if.2.md) ✓ · ⧖ 2026-10-08
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.apollo.sase-1if.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1if.9/README.md) | [sase-1if.9](sase-1if.9.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| sase-research-artifacts | [`sase-research-artifacts@91e353c`](https://github.com/sase-org/sase-research-artifacts/commit/91e353c8d898b235f665382e5262f5d6cdba50df) | feat(research-artifacts): prefer sase listen CLI in audio and swarm prompts | [sase-1if.9](sase-1if.9.md) | 2026-10-08 16:32:18 EDT |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
@@ -41,7 +29,9 @@ research-macros: in the sase-research-artifacts repo, make the audio macros sele
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1if.9][1] | phase scope | 2 |
+| read-by | [agent:sase-1if.land][2] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1if.9/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1if.9/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1if.land/README.md
 
 <!-- sase:referenced-by:end -->

@@ -46,8 +46,12 @@ capture_privacy: gate pooled prompt captures on source provenance and the verifi
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1xe.2][1] | Match the note format the earlier phase used | 1 |
+| read-by | [agent:research.98.final][1] | Resolve report discrepancy over which bead fixed the @file capture privacy bug | 1 |
+| read-by | [agent:research.98.gem][2] | Verify if @file privacy hedge on files_not_tracked_by_a_vcs is now resolved | 1 |
+| read-by | [agent:sase-1xe.2][3] | Match the note format the earlier phase used | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xe.2/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.98.final/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.98.gem/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1xe.2/README.md
 
 <!-- sase:referenced-by:end -->

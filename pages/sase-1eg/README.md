@@ -13,11 +13,15 @@
 
 | Relation | Artifact | Why |
 | --- | --- | --- |
-| related | [bead:sase-1ep][1] | Proposing epic: sase-1eg's landing taught the band label handler the ctrl+w other-pane arm; this task extends the same handler to the copy/edit arms |
+| implemented-by | [plan:202610/pager_split_panes.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:sase-1ep][2] | Proposing epic: sase-1eg's landing taught the band label handler the ctrl+w other-pane arm; this task extends the same handler to the copy/edit arms |
+| related | [bead:sase-1er][3] | Independent reproduction on the landed two-pane pager code; repair survivor teardown before three-pane extension |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 9 automatic references — see [Referenced By](#referenced-by)._
 
-[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1ep/README.md
+[1]: https://github.com/sase-org/sase--plans/blob/main/202610/pager_split_panes.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1ep/README.md
+[3]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1er/README.md
 
 <!-- sase:links:end -->
 
@@ -39,7 +43,7 @@ The SASE pager can show two independent reading panes, split below with `\` or b
 | [sase-1eg.2](sase-1eg.2.md) | Keep the reading line fixed across width changes | ✓ closed | small | 2026-10-01 | 1 | 1 |
 | [sase-1eg.3](sase-1eg.3.md) | Split panes with framed chrome and focus-scoped labels | ✓ closed | medium | 2026-10-01 | 1 | 1 |
 | [sase-1eg.4](sase-1eg.4.md) | Follow a link into the other pane with ctrl+w | ✓ closed | small | 2026-10-01 | 1 | 1 |
-| [sase-1eg.5](sase-1eg.5.md) | Split-view goldens, visual polish, and docs | ✓ closed | small | 2026-10-01 | 1 | 0 |
+| [sase-1eg.5](sase-1eg.5.md) | Split-view goldens, visual polish, and docs | ✓ closed | small | 2026-10-01 | 0 | 0 |
 
 ## Lineage
 
@@ -70,7 +74,6 @@ flowchart TD
 | [bbugyi200.athena.sase-1eg.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1eg.2/README.md) | [sase-1eg.2](sase-1eg.2.md) | 1 |
 | [bbugyi200.athena.sase-1eg.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1eg.3/README.md) | [sase-1eg.3](sase-1eg.3.md) | 1 |
 | [bbugyi200.athena.sase-1eg.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1eg.4/README.md) | [sase-1eg.4](sase-1eg.4.md) | 1 |
-| [bbugyi200.athena.sase-1eg.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1eg.5.md) | [sase-1eg.5](sase-1eg.5.md) | 0 |
 | [bbugyi200.athena.sase-1eg.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1eg.land/README.md) | [sase-1eg](README.md) | 2 |
 
 ## Commits
@@ -90,10 +93,24 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1eg.3][1] | parent epic status | 1 |
-| read-by | [agent:sase-1eg.land][2] | Check DISCOVERED ISSUE note left by sase-1ef.land | 4 |
+| read-by | [agent:research.3b.cdx][1] | Understand pager split epic scope and decisions for independent three-pane research | 2 |
+| read-by | [agent:research.3b.cld][2] | Research context for 3-pane split view design in pager and Agents deck panel | 1 |
+| read-by | [agent:research.3b.final][3] | Context for pager split epic that 3-pane research extends | 1 |
+| read-by | [agent:research.3b.gem][4] | Research context on pager split view and agents deck panel split view | 1 |
+| read-by | [agent:research.3b.grk][5] | Need the sase-1eg epic scope for pager split-view research | 1 |
+| read-by | [agent:research.3b.mus][6] | researching pager split view design for Agents deck panel 3-pane feature | 1 |
+| read-by | [agent:research.3c.cld][7] | Research for TUI memory history design: follow-up context | 1 |
+| read-by | [agent:sase-1eg.3][8] | parent epic status | 1 |
+| read-by | [agent:sase-1eg.land][9] | Check DISCOVERED ISSUE note left by sase-1ef.land | 4 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1eg.3/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1eg.land/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.3b.cdx/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.3b.cld/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.3b.final/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.3b.gem/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.3b.grk/README.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.3b.mus/README.md
+[7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.3c.cld/README.md
+[8]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1eg.3/README.md
+[9]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1eg.land/README.md
 
 <!-- sase:referenced-by:end -->

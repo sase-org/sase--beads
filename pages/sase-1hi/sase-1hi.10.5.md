@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1hi.10](sase-1hi.10.md) / sase-1hi.10.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.sase-1hi.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1hi.land.md) · **Assignee:** `sase-1hi.10.5` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.sase-1hi.land` · **Assignee:** `sase-1hi.10.5` · **Size:** medium
 **Created:** 2026-10-08 05:26:46 EDT · **Closed:** 2026-10-08 11:39:17 EDT
 **Plan:** [202610/plan\_decisions\_landing\_repairs.md](https://github.com/sase-org/sase--plans/blob/main/202610/plan_decisions_landing_repairs.md)
 
@@ -43,6 +43,6 @@ goldens: add the nine Plan Decisions PNG goldens with real gate data and refresh
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1hi.10.5--1][1] | Need the phase scope and design file | 3 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1hi.10.5.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1hi.10.5.md
 
 <!-- sase:referenced-by:end -->

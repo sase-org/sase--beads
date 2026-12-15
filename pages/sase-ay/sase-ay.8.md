@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-ay](README.md) / sase-ay.8
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ay.8` · **Size:** small
-**Created:** 2026-07-29 22:25:25 UTC · **Closed:** 2026-07-30 00:25:37 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ay.8` · **Size:** small
+**Created:** 2026-07-29 18:25:25 EDT · **Closed:** 2026-07-29 20:25:37 EDT
 **Plan:** [202607/at\_reference\_completion\_menu.md](https://github.com/sase-org/sase--plans/blob/main/202607/at_reference_completion_menu.md)
 
 ## Description
@@ -17,8 +17,8 @@ docs: update the ACE completion docs, configuration reference, editor reference,
 
 ## Dependencies
 
-- **Depends on:** [sase-ay.3](sase-ay.3.md) ✓
-- **Depends on:** [sase-ay.7](sase-ay.7.md) ✓
+- **Depends on:** [sase-ay.3](sase-ay.3.md) ✓ · ⧖ 2026-07-29
+- **Depends on:** [sase-ay.7](sase-ay.7.md) ✓ · ⧖ 2026-07-29
 
 ## Agents
 
@@ -28,6 +28,6 @@ docs: update the ACE completion docs, configuration reference, editor reference,
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`9d8a700`](https://github.com/sase-org/sase/commit/9d8a70048e5aabeb5c594d1d50e28ba7f36fb84e) | docs: document grouped at-reference completion | [sase-ay.8](sase-ay.8.md) | 2026-07-30 00:27:14 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`9d8a700`](https://github.com/sase-org/sase/commit/9d8a70048e5aabeb5c594d1d50e28ba7f36fb84e) | docs: document grouped at-reference completion | [sase-ay.8](sase-ay.8.md) | 2026-07-29 20:27:14 EDT |

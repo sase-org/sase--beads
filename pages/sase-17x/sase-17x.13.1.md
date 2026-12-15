@@ -33,8 +33,10 @@ core-pin: ratchet `sase-core-revision.txt` to sase-core's remote HEAD so CI buil
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-17x.13.1][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:research.4n.final][1] | Verify closing note timing vs close timestamp | 2 |
+| read-by | [agent:sase-17x.13.1][2] | Need the phase scope and design file | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-17x.13.1/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.4n.final/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-17x.13.1/README.md
 
 <!-- sase:referenced-by:end -->

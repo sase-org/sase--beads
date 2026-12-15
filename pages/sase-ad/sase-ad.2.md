@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-ad](README.md) / sase-ad.2
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ad.2` · **Size:** small
-**Created:** 2026-07-28 11:43:39 UTC · **Closed:** 2026-07-28 12:17:21 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-ad.2` · **Size:** small
+**Created:** 2026-07-28 07:43:39 EDT · **Closed:** 2026-07-28 08:17:21 EDT
 **Plan:** [202607/fix\_family\_agent\_publication.md](https://github.com/sase-org/sase--plans/blob/main/202607/fix_family_agent_publication.md)
 
 ## Description
@@ -17,8 +17,8 @@ publish: resolve an outbox request that names a pure family/clan container to a 
 
 ## Dependencies
 
-- **Blocks:** [sase-ad.4](sase-ad.4.md) ✓
-- **Blocks:** [sase-ad.5](sase-ad.5.md) ✓
+- **Blocks:** [sase-ad.4](sase-ad.4.md) ✓ · ⧖ 2026-07-28
+- **Blocks:** [sase-ad.5](sase-ad.5.md) ✓ · ⧖ 2026-07-28
 
 ## Agents
 
@@ -28,6 +28,6 @@ publish: resolve an outbox request that names a pure family/clan container to a 
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`53e94ca`](https://github.com/sase-org/sase/commit/53e94ca4a5e8456316a32ffbb5af8222a0d0c385) | fix(agents-sync): allow container-named hood publication (sase-ad.2) | [sase-ad.2](sase-ad.2.md) | 2026-07-28 12:19:41 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`53e94ca`](https://github.com/sase-org/sase/commit/53e94ca4a5e8456316a32ffbb5af8222a0d0c385) | fix(agents-sync): allow container-named hood publication (sase-ad.2) | [sase-ad.2](sase-ad.2.md) | 2026-07-28 08:19:41 EDT |

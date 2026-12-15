@@ -36,3 +36,17 @@ engine-run: create the monitor family member, run and stream the monitored comma
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`b32167c`](https://github.com/sase-org/sase/commit/b32167c31bca2e28d6dfbd6e8cd5dd86a07a883f) | feat(monitor): add monitor member lifecycle and supervisor process | [sase-kp.3](sase-kp.3.md) | 2026-08-12 19:21:48 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:13o--4][1] | Check whether the active monitor epic owns the timeout behavior behind the confirmed test flake | 1 |
+| read-by | [agent:159--1][2] | Assess whether monitor supervisor startup and acknowledgment failures are causally owned by this phase | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.13o.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.159.md
+
+<!-- sase:referenced-by:end -->

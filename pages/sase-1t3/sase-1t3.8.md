@@ -54,10 +54,12 @@ Focused tests passed (83). epic-symbols: none. Did not install globally or resta
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1t3.6.1.land--1][1] | Check the active lazy-import phase for ownership of the import-budget overage | 1 |
 | read-by | [agent:sase-1t3.8--3][2] | Inspect assigned phase bead before re-preparing host completion | 1 |
-| read-by | [agent:toobig-9v.local_trust_management.0][3] | Check whether the lazy-action phase owns the unrelated state-init mypy errors | 1 |
+| read-by | [agent:sase-1t3.land][3] | Need the child scope and notes | 1 |
+| read-by | [agent:toobig-9v.local_trust_management.0][4] | Check whether the lazy-action phase owns the unrelated state-init mypy errors | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1t3.6.1.land.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1t3.8.md
-[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.toobig-9v.local_trust_management.0/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1t3.land/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.toobig-9v.local_trust_management.0/README.md
 
 <!-- sase:referenced-by:end -->

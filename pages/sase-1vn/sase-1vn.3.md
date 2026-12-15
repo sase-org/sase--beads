@@ -25,9 +25,3 @@ sase tool run check 3b04501a99aa2f3dbd52fb4330c74021 succeeded; 36 inactive-host
 
 - **Depends on:** [sase-1vn.2](sase-1vn.2.md) ✓ · ⧖ 2026-11-27
 - **Blocks:** [sase-1vn.4](sase-1vn.4.md) ✓ · ⧖ 2026-11-27
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1vn.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1vn.3.md) | [sase-1vn.3](sase-1vn.3.md) | 0 |

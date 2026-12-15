@@ -3,9 +3,23 @@
 [Bead Pages](../README.md) / sase-170
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0pw.w0](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0pw.w0.md) · **Assignee:** `sase-170.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0pw.w0](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0pw.w0.md) · **Assignee:** `sase-170.land`
 **Created:** 2026-09-23 11:39:52 EDT · **Closed:** 2026-09-23 15:51:08 EDT
 **Plan:** [202609/tribe\_clan\_summaries\_and\_clan\_records.md](https://github.com/sase-org/sase--plans/blob/main/202609/tribe_clan_summaries_and_clan_records.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/tribe_clan_summaries_and_clan_records.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 6 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/tribe_clan_summaries_and_clan_records.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -129,12 +143,16 @@ flowchart TD
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-16t.land][1] | Check whether the ClanSummaryDigest symvision flag belongs to an active epic | 1 |
 | read-by | [agent:sase-16y.land][2] | Check whether stale sase-170.5 epic-symbol belongs to an in-progress landing | 2 |
-| read-by | [agent:sase-170.5][3] | x | 1 |
-| read-by | [agent:sase-170.land][4] | Final submit could not read assigned bead status; confirm it is closed | 3 |
+| read-by | [agent:sase-170.3][3] | Need parent epic scope | 1 |
+| read-by | [agent:sase-170.5][4] | x | 1 |
+| read-by | [agent:sase-170.land][5] | Final submit could not read assigned bead status; confirm it is closed | 3 |
+| read-by | [agent:sase-171.land][6] | Need the epic scope | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-16t.land/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-16y.land/README.md
-[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-170.5/README.md
-[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-170.land/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-170.3/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-170.5/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-170.land/README.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-171.land/README.md
 
 <!-- sase:referenced-by:end -->

@@ -4,8 +4,20 @@
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.r5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.r5/README.md) · **Assignee:** `sase-da.land`
-**Created:** 2026-08-01 13:03:43 UTC · **Closed:** 2026-08-01 14:58:02 UTC
+**Created:** 2026-08-01 09:03:43 EDT · **Closed:** 2026-08-01 10:58:02 EDT
 **Plan:** [202608/bead\_store\_lock\_contention.md](https://github.com/sase-org/sase--plans/blob/main/202608/bead_store_lock_contention.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/bead_store_lock_contention.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/bead_store_lock_contention.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -17,13 +29,13 @@ Task-bead worker launches succeed while an epic launch (or any other bead writer
 
 ## Phases
 
-| Bead | Title | Status | Size | Agents | Commits |
-|---|---|---|---|---:|---:|
-| [sase-da.1](sase-da.1.md) | Fair, configurable store-lock waits in sase-core | ✓ closed | medium | 1 | 2 |
-| [sase-da.2](sase-da.2.md) | Durable stage timing for sase bead work | ✓ closed | medium | 1 | 1 |
-| [sase-da.3](sase-da.3.md) | Bounded and instrumented plan-launch and store-write locks | ✓ closed | medium | 1 | 1 |
-| [sase-da.4](sase-da.4.md) | Contention-resilient task and epic bead launches | ✓ closed | small | 1 | 1 |
-| [sase-da.5](sase-da.5.md) | Concurrency regression coverage for bead launches | ✓ closed | small | 1 | 1 |
+| Bead | Title | Status | Size | Created | Agents | Commits |
+|---|---|---|---|---|---:|---:|
+| [sase-da.1](sase-da.1.md) | Fair, configurable store-lock waits in sase-core | ✓ closed | medium | 2026-08-01 | 1 | 2 |
+| [sase-da.2](sase-da.2.md) | Durable stage timing for sase bead work | ✓ closed | medium | 2026-08-01 | 1 | 1 |
+| [sase-da.3](sase-da.3.md) | Bounded and instrumented plan-launch and store-write locks | ✓ closed | medium | 2026-08-01 | 1 | 1 |
+| [sase-da.4](sase-da.4.md) | Contention-resilient task and epic bead launches | ✓ closed | small | 2026-08-01 | 1 | 1 |
+| [sase-da.5](sase-da.5.md) | Concurrency regression coverage for bead launches | ✓ closed | small | 2026-08-01 | 1 | 1 |
 
 ## Lineage
 
@@ -60,12 +72,12 @@ flowchart TD
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`cb6efd7`](https://github.com/sase-org/sase/commit/cb6efd7de3380634387b10c30d08ffdfe7bd288c) | feat(bead): persist bead work launch timing | [sase-da.2](sase-da.2.md) | 2026-08-01 13:40:30 |
-| sase-core | [`sase-core@f8105c4`](https://github.com/sase-org/sase-core/commit/f8105c473f22054dc916c48cf9b8c499bece9432) | fix(core): make store lock waits contention resilient | [sase-da.1](sase-da.1.md) | 2026-08-01 13:59:55 |
-| sase | [`ecc1e90`](https://github.com/sase-org/sase/commit/ecc1e901bd49142fcf91a80fa50dcff789752d7c) | fix: ignore bead mutation holder metadata | [sase-da.1](sase-da.1.md) | 2026-08-01 14:00:41 |
-| sase | [`70c85e0`](https://github.com/sase-org/sase/commit/70c85e0125f2c3023588568ddc873cc5aa6ed877) | feat: bound and instrument bead store locks | [sase-da.3](sase-da.3.md) | 2026-08-01 14:06:17 |
-| sase | [`09c1d0d`](https://github.com/sase-org/sase/commit/09c1d0d6b793cc278a644bdbde4aa05c08c58148) | feat(bead): retry bead-work preclaims on store-lock contention | [sase-da.4](sase-da.4.md) | 2026-08-01 14:25:33 |
-| sase | [`11e7396`](https://github.com/sase-org/sase/commit/11e7396d42a45cd7b040cab1891cded814083c0c) | test: cover contended bead work launches | [sase-da.5](sase-da.5.md) | 2026-08-01 14:40:36 |
-| sase--plans | [`sase--plans@5c14c3d`](https://github.com/sase-org/sase--plans/commit/5c14c3d2a18fc76c35fe0919c0b8f21dfc0487d7) | docs: mark bead-store lock epic plan done | [sase-da](README.md) | 2026-08-01 15:00:26 |
+| sase | [`cb6efd7`](https://github.com/sase-org/sase/commit/cb6efd7de3380634387b10c30d08ffdfe7bd288c) | feat(bead): persist bead work launch timing | [sase-da.2](sase-da.2.md) | 2026-08-01 09:40:30 EDT |
+| sase-core | [`sase-core@f8105c4`](https://github.com/sase-org/sase-core/commit/f8105c473f22054dc916c48cf9b8c499bece9432) | fix(core): make store lock waits contention resilient | [sase-da.1](sase-da.1.md) | 2026-08-01 09:59:55 EDT |
+| sase | [`ecc1e90`](https://github.com/sase-org/sase/commit/ecc1e901bd49142fcf91a80fa50dcff789752d7c) | fix: ignore bead mutation holder metadata | [sase-da.1](sase-da.1.md) | 2026-08-01 10:00:41 EDT |
+| sase | [`70c85e0`](https://github.com/sase-org/sase/commit/70c85e0125f2c3023588568ddc873cc5aa6ed877) | feat: bound and instrument bead store locks | [sase-da.3](sase-da.3.md) | 2026-08-01 10:06:17 EDT |
+| sase | [`09c1d0d`](https://github.com/sase-org/sase/commit/09c1d0d6b793cc278a644bdbde4aa05c08c58148) | feat(bead): retry bead-work preclaims on store-lock contention | [sase-da.4](sase-da.4.md) | 2026-08-01 10:25:33 EDT |
+| sase | [`11e7396`](https://github.com/sase-org/sase/commit/11e7396d42a45cd7b040cab1891cded814083c0c) | test: cover contended bead work launches | [sase-da.5](sase-da.5.md) | 2026-08-01 10:40:36 EDT |
+| sase--plans | [`sase--plans@5c14c3d`](https://github.com/sase-org/sase--plans/commit/5c14c3d2a18fc76c35fe0919c0b8f21dfc0487d7) | docs: mark bead-store lock epic plan done | [sase-da](README.md) | 2026-08-01 11:00:26 EDT |

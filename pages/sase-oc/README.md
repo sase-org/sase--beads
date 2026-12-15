@@ -3,9 +3,23 @@
 [Bead Pages](../README.md) / sase-oc
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.04p](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.04p.md) · **Assignee:** `sase-oc.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.04p](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.04p.md) · **Assignee:** `sase-oc.land`
 **Created:** 2026-08-17 08:54:22 EDT · **Closed:** 2026-08-17 16:25:27 EDT
 **Plan:** [202608/cli\_completion.md](https://github.com/sase-org/sase--plans/blob/main/202608/cli_completion.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/cli_completion.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:sase-pr][2] | closed epic that hit and understood the same cli_spec.json drift mechanism for a different instance (the epic-symbols node from fa1948437 vs phase sase-oc.1's stale snapshot). |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/cli_completion.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-pr/README.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -71,7 +85,7 @@ DISCOVERED BY: land agent for epic sase-op on 2026-08-17, triaging sase-op.6's P
 
 [2026-08-17T20:25:27Z · sase-oc.land] LANDED. VERIFIED (step 1): all 8 phases closed done; read every child note and confirmed each was addressed. The epic's own two DISCOVERED ISSUEs are resolved on master — the stale tests/completion/snapshots/cli_spec.json (missing bead epic-symbols) regenerates clean (tools/sync_completion_spec --check exits 0), and live flag bead sase-om now has its registry definition (src/sase/feature_flags/registry.py, key completion_refresh_on_update), so the feature-flags lint gate is green. Read the source behind the phase claims rather than trusting them: entry.py's pre-argparse guard matches the plan's snippet exactly; build/model/shorten/kinds produce the spec all three emitters consume; emit_zsh writes _arguments -C -s -S with exclusion lists, mutex groups, remainders and :kind:{__sase_candidates ...} actions; emit_bash and emit_fish carry the same alias policy and kind markers; install.py resolves a target, writes atomically, zcompiles, probes _comps[sase] and stamps; checks_completion.py registers completion.install and completion.registration; update_handler.py calls maybe_refresh_ins
 
-… and 5350 more characters
+… and 6081 more characters
 
 ## Phases
 

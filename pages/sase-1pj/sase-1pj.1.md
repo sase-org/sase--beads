@@ -29,12 +29,6 @@ plan-staging: create the staged_handoffs beta flag, the staged-handoff record an
 - **Blocks:** [sase-1pj.5](sase-1pj.5.md) ✓ · ⧖ 2026-10-28
 - **Blocks:** [sase-1pj.6](sase-1pj.6.md) ✓ · ⧖ 2026-10-28
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1pj.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1pj.1.md) | [sase-1pj.1](sase-1pj.1.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

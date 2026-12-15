@@ -2,7 +2,7 @@
 
 [Bead Pages](../README.md) / sase-cj
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **+1 reports:** +1 · **↺ Reopened:** ↺2
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** · untyped · **+1 reports:** +1 · **↺ Reopened:** ↺2
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-ci.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-ci.land/README.md) · **Assignee:** `sase-cj` · **Size:** large
 **Created:** 2026-07-31 13:00:21 EDT · **Closed:** 2026-08-10 09:51:49 EDT
 
@@ -47,10 +47,4 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-cj](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-cj.md) | [sase-cj](README.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| sase-telegram | [`sase-telegram@d29f358`](https://github.com/sase-org/sase-telegram/commit/d29f3580b58b13fe7f0cfef9a861c79482e2eb17) | build: install local sase checkouts in development | [sase-cj](README.md) | 2026-08-10 09:52:32 EDT |
+| [bbugyi200.athena.sase-cj](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-cj.md) | [sase-cj](README.md) | 0 |

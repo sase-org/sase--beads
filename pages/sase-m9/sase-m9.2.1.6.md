@@ -3,9 +3,21 @@
 [Bead Pages](../README.md) / [sase-m9.2.1](sase-m9.2.1.md) / sase-m9.2.1.6
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-m9.2.1.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-m9.2.1.land.md) · **Assignee:** `sase-m9.2.1.6.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-m9.2.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-m9.2.1.land.md) · **Assignee:** `sase-m9.2.1.6.land`
 **Created:** 2026-08-15 10:20:41 EDT · **Closed:** 2026-08-15 13:47:40 EDT
 **Plan:** [202608/finish\_unified\_proc\_shell\_platform.md](https://github.com/sase-org/sase--plans/blob/main/202608/finish_unified_proc_shell_platform.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/finish_unified_proc_shell_platform.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/finish_unified_proc_shell_platform.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -29,7 +41,7 @@ Settlement proposal disposition: the phase .6.2 full-suite settlement PROPOSED F
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-m9.2.1.6.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-m9.2.1.6.land.md) | [sase-m9.2.1.6](sase-m9.2.1.6.md) | 2 |
+| [bbugyi200.athena.sase-m9.2.1.6.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-m9.2.1.6.land.md) | [sase-m9.2.1.6](sase-m9.2.1.6.md) | 2 |
 
 ## Commits
 

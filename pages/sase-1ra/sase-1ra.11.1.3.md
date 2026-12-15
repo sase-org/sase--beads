@@ -15,9 +15,3 @@ recovery_worker: implement the locked per-boot ledger and durable worker, fresh 
 
 - **Depends on:** [sase-1ra.11.1.2](sase-1ra.11.1.2.md) ◐ · ⧖ 2026-11-04
 - **Blocks:** [sase-1ra.11.1.4](sase-1ra.11.1.4.md) ◐ · ⧖ 2026-11-04
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1ra.11.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ra.11.1.3/README.md) | [sase-1ra.11.1.3](sase-1ra.11.1.3.md) | 0 |

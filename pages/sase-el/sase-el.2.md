@@ -19,8 +19,8 @@ plumbing: read a bounded tail of the journal inside the existing off-thread Upda
 
 ## Dependencies
 
-- **Depends on:** [sase-el.1](sase-el.1.md) ✓
-- **Blocks:** [sase-el.3](sase-el.3.md) ✓
+- **Depends on:** [sase-el.1](sase-el.1.md) ✓ · ⧖ 2026-08-03
+- **Blocks:** [sase-el.3](sase-el.3.md) ✓ · ⧖ 2026-08-03
 
 ## Agents
 

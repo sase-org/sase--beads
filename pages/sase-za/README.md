@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-za
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0ih](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0ih.md) · **Assignee:** `sase-za.land`
-**Created:** 2026-09-10 11:44:15 EDT
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0ih](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0ih.md) · **Assignee:** `sase-za.land`
+**Created:** 2026-09-10 11:44:15 EDT · **Closed:** 2026-09-10 15:44:50 EDT
 **Plan:** [202609/host\_resource\_diet.md](https://github.com/sase-org/sase--plans/blob/main/202609/host_resource_diet.md)
 
 <!-- sase:links:start -->
@@ -37,6 +37,8 @@ ACE TUI py-spy (15s @10Hz sample, PID of live `sase ace --restart-axe`): read_cu
 
 Host load average now 21-26 (vs 31-46 before) and swap ~33GB in use (similar to the ~31+GB before) - but the current swap pressure traces to dozens of genuinely RUNNING agents (real LLM-invoking work, several at 900MB-2.7GB RSS each) rather than idle parked runners or notification-store overhead; no parked run_agent_runner processes were observable on this host at measurement time to directly re-sample the original "20 parked runners holding ~16.6GB RSS" scenario, so slot-poll-diet's steady-state cheapness rests on its Phase 2 unit tests plus this phase's synthetic capacity-scan floor rather than a fresh live parked-process ps snapshot.
 
+[2026-09-10T19:44:50Z · sase-za.land] Auto-closed by `sase stitch create` after create_commit landed 1bfd9f0a1 ("fix(logs): read archived notifications when packing logs"). No verification is implied by this note. Reopen with `sase bead open sase-za`, or pass `-B|--do-not-close-bead` on mid-flight commits.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -50,7 +52,7 @@ Host load average now 21-26 (vs 31-46 before) and swap ~33GB in use (similar to 
 
 ```mermaid
 flowchart TD
-    n0["sase-za: Host resource diet for parked runners and the notification store [in_progress]"]
+    n0["sase-za: Host resource diet for parked runners and the notification store [closed]"]
     n1["sase-za.1: Capacity-only artifact scan in the Rust core [closed]"]
     n2["sase-za.2: Make parked runners cheap [closed]"]
     n3["sase-za.3: Keep notifications.jsonl O(live) [closed]"]

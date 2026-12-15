@@ -54,7 +54,9 @@ mounted-fixture: rewrite gated_muse_script so stdout carries no mid-run deltas a
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1oi.2][1] | Confirm final close note and bead status | 8 |
+| read-by | [agent:sase-1oi.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1oi.2/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1oi.land/README.md
 
 <!-- sase:referenced-by:end -->

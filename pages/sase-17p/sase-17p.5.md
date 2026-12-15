@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-17p](README.md) / sase-17p.5
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0qj](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0qj.md) · **Assignee:** `sase-17p.5` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0qj](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0qj.md) · **Assignee:** `sase-17p.5` · **Size:** large
 **Created:** 2026-09-24 08:40:24 EDT · **Closed:** 2026-09-24 14:01:26 EDT
 **Plan:** [202609/tool\_e2\_durable\_handoff.md](https://github.com/sase-org/sase--plans/blob/main/202609/tool_e2_durable_handoff.md)
 
@@ -50,7 +50,7 @@ settlement: feed owner facts into reconcile, record stop and timeout causes from
 | read-by | [agent:0qz--code][1] | check open before noting symvision renames | 1 |
 | read-by | [agent:sase-17p.land][2] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0qz.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0qz.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-17p.land/README.md
 
 <!-- sase:referenced-by:end -->

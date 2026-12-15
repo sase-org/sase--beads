@@ -3,8 +3,8 @@
 [Bead Pages](../README.md) / [sase-rr](README.md) / sase-rr.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.096](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.096.md) · **Assignee:** `sase-rr.2` · **Size:** medium
-**Created:** 2026-08-21 13:05:42 UTC · **Closed:** 2026-08-21 16:15:07 UTC
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.096](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.096.md) · **Assignee:** `sase-rr.2` · **Size:** medium
+**Created:** 2026-08-21 09:05:42 EDT · **Closed:** 2026-08-21 12:15:07 EDT
 **Plan:** [202608/retire\_pluggable\_finalizers.md](https://github.com/sase-org/sase--plans/blob/main/202608/retire_pluggable_finalizers.md)
 
 ## Description
@@ -38,4 +38,4 @@ retire-legacy: delete the pluggable_finalizers flag and Off branch, extract any 
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`2f9c4ae`](https://github.com/sase-org/sase/commit/2f9c4ae2955e680f5da2249e20cccca15e0b972c) | feat(finalizers)!: make pluggable finalizers the only completion path | [sase-rr.2](sase-rr.2.md) | 2026-08-21 16:19:53 UTC |
+| sase | [`2f9c4ae`](https://github.com/sase-org/sase/commit/2f9c4ae2955e680f5da2249e20cccca15e0b972c) | feat(finalizers)!: make pluggable finalizers the only completion path | [sase-rr.2](sase-rr.2.md) | 2026-08-21 12:19:53 EDT |

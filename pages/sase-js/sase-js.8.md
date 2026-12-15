@@ -28,4 +28,4 @@ research: build `sase-org/sase-research` as an installable plugin owning the `re
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-js.8](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-js.8.md) | [sase-js.8](sase-js.8.md) | 0 |
+| [bbugyi200.athena.sase-js.8](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-js.8.md) | [sase-js.8](sase-js.8.md) | 0 |

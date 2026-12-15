@@ -26,7 +26,7 @@ tui-config-surface: present Patches and stitches throughout ACE and normalize le
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-hn.4](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-hn.4.md) | [sase-hn.4](sase-hn.4.md) | 2 |
+| [bbugyi200.athena.sase-hn.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-hn.4.md) | [sase-hn.4](sase-hn.4.md) | 2 |
 
 ## Commits
 

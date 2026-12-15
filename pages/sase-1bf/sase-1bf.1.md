@@ -46,6 +46,6 @@ root-registry: every root `get_sase_managed_tmpdir()` writes into is recorded in
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1bf.1--a][1] | Need the phase scope and design file | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-1bf.1.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1bf.1.md
 
 <!-- sase:referenced-by:end -->

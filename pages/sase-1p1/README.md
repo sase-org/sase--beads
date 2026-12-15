@@ -16,7 +16,7 @@
 | implemented-by | [plan:202610/footprint_usage_census.md][1] | derived from the plan's `bead_id:` frontmatter field |
 | related | file:explicit:e8362613147409c299a8d713 | attached via sase artifact create --bead |
 
-_Plus 8 automatic references — see [Referenced By](#referenced-by)._
+_Plus 9 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202610/footprint_usage_census.md
 
@@ -184,21 +184,23 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1ou.2.1.land--1][1] | Identify the owning active epic for the post-close Symvision stale footprint exemption | 1 |
-| read-by | [agent:sase-1p1.10][2] | epic context | 1 |
-| read-by | [agent:sase-1p1.3--2][3] | Determine which footprint epic phase owns the two overlapping Symvision allowlist symbols | 1 |
-| read-by | [agent:sase-1p1.4--2][4] | Need epic DECISIONS and symbol scope for phase close | 1 |
-| read-by | [agent:sase-1p1.5][5] | Find an open phase for symbols still planned after 1p1.6 | 1 |
-| read-by | [agent:sase-1p1.8][6] | epic context | 1 |
-| read-by | [agent:sase-1p1.land--2][7] | Need epic state before closing footprint landing | 1 |
-| read-by | [agent:toobig-8o.panel_spread.0][8] | Determine whether this active footprint epic owns the closed-phase Symvision entries found by the requested check | 2 |
+| read-by | [agent:sase-1ou.6.land--3][2] | Check whether Footprint performance failure has a still-active causal epic | 1 |
+| read-by | [agent:sase-1p1.10][3] | epic context | 1 |
+| read-by | [agent:sase-1p1.3--2][4] | Determine which footprint epic phase owns the two overlapping Symvision allowlist symbols | 1 |
+| read-by | [agent:sase-1p1.4--2][5] | Need epic DECISIONS and symbol scope for phase close | 1 |
+| read-by | [agent:sase-1p1.5][6] | Find an open phase for symbols still planned after 1p1.6 | 1 |
+| read-by | [agent:sase-1p1.8][7] | epic context | 1 |
+| read-by | [agent:sase-1p1.land--2][8] | Need epic state before closing footprint landing | 1 |
+| read-by | [agent:toobig-8o.panel_spread.0][9] | Determine whether this active footprint epic owns the closed-phase Symvision entries found by the requested check | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ou.2.1.land.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1p1.10/README.md
-[3]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1p1.3.md
-[4]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1p1.4.md
-[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1p1.5/README.md
-[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1p1.8/README.md
-[7]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1p1.land.md
-[8]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.toobig-8o.panel_spread.0/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1ou.6.land.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1p1.10/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1p1.3.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1p1.4.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1p1.5/README.md
+[7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1p1.8/README.md
+[8]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1p1.land.md
+[9]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.toobig-8o.panel_spread.0/README.md
 
 <!-- sase:referenced-by:end -->

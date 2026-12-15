@@ -3,9 +3,21 @@
 [Bead Pages](../README.md) / [sase-zn](README.md) / sase-zn.9
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-zn.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-zn.land.md) · **Assignee:** `sase-zn.9.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-zn.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-zn.land.md) · **Assignee:** `sase-zn.9.land`
 **Created:** 2026-09-12 17:29:01 EDT · **Closed:** 2026-09-14 08:22:09 EDT
 **Plan:** [202609/finish\_ace\_typing\_lag.md](https://github.com/sase-org/sase--plans/blob/main/202609/finish_ace_typing_lag.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/finish_ace_typing_lag.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/finish_ace_typing_lag.md
+
+<!-- sase:links:end -->
 
 ## Description
 

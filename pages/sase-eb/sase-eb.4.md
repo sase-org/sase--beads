@@ -3,8 +3,8 @@
 [Bead Pages](../README.md) / [sase-eb](README.md) / sase-eb.4
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.athena.s3` · **Assignee:** `sase-eb.4` · **Size:** small
-**Created:** 2026-08-02 15:50:26 UTC · **Closed:** 2026-08-02 18:05:33 UTC
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.s3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.s3/README.md) · **Assignee:** `sase-eb.4` · **Size:** small
+**Created:** 2026-08-02 11:50:26 EDT · **Closed:** 2026-08-02 14:05:33 EDT
 **Plan:** [202608/xprompt\_show.md](https://github.com/sase-org/sase--plans/blob/main/202608/xprompt_show.md)
 
 ## Description
@@ -17,7 +17,7 @@ cli: register the `show` subparser with its flags and examples, dispatch it from
 
 ## Dependencies
 
-- **Depends on:** [sase-eb.3](sase-eb.3.md) ✓
+- **Depends on:** [sase-eb.3](sase-eb.3.md) ✓ · ⧖ 2026-08-02
 
 ## Agents
 
@@ -27,6 +27,6 @@ cli: register the `show` subparser with its flags and examples, dispatch it from
 
 ## Commits
 
-| Repo | Commit | Subject | Bead | Committed (UTC) |
+| Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| gh\_sase-org\_\_sase | [`c8211ae`](https://github.com/sase-org/sase/commit/c8211ae5cf3e08f0c3d4402ee5b6bdfe6617a0e0) | feat(xprompt): add show CLI command | [sase-eb.4](sase-eb.4.md) | 2026-08-02 18:07:24 |
+| sase | [`c8211ae`](https://github.com/sase-org/sase/commit/c8211ae5cf3e08f0c3d4402ee5b6bdfe6617a0e0) | feat(xprompt): add show CLI command | [sase-eb.4](sase-eb.4.md) | 2026-08-02 14:07:24 EDT |

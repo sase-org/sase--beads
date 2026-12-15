@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-158.6](sase-158.6.md) / sase-158.6.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.sase-158.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.apollo.sase-158.land.md) · **Assignee:** `sase-158.6.1` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.sase-158.land` · **Assignee:** `sase-158.6.1` · **Size:** small
 **Created:** 2026-09-21 16:18:57 EDT · **Closed:** 2026-09-21 17:38:35 EDT
 **Plan:** [202609/sase\_update\_live\_progress\_fixes.md](https://github.com/sase-org/sase--plans/blob/main/202609/sase_update_live_progress_fixes.md)
 
@@ -28,3 +28,15 @@ stream-and-backend-fixes: always group-kill and bound the pump joins in run_stre
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`e0ffcfd`](https://github.com/sase-org/sase/commit/e0ffcfde81bc681f3942d00cee34e9b9fdec6c35) | fix(dev-update): bound streaming waits, CRLF lines, and backend step details | [sase-158.6.1](sase-158.6.1.md) | 2026-09-21 17:40:36 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-158.6.1][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-158.6.1/README.md
+
+<!-- sase:referenced-by:end -->

@@ -15,8 +15,14 @@ watch: after prerequisite and preflight checks, start a no-follow-up monitor who
 
 - **Depends on:** [sase-1q2.9.3](sase-1q2.9.3.md) ◐ · ⧖ 2026-10-31
 
-## Agents
+<!-- sase:referenced-by:start -->
 
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1q2.9.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1q2.9.4/README.md) | [sase-1q2.9.4](sase-1q2.9.4.md) | 0 |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:1cc][1] | Check prerequisite/cutover ownership blocking a restart of sase-1n6.11.4 | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1cc/README.md
+
+<!-- sase:referenced-by:end -->

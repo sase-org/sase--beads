@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-b0](README.md) / sase-b0.3
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b0.3` · **Size:** medium
-**Created:** 2026-07-29 23:13:57 UTC · **Closed:** 2026-07-30 00:52:27 UTC
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-b0.3` · **Size:** medium
+**Created:** 2026-07-29 19:13:57 EDT · **Closed:** 2026-07-29 20:52:27 EDT
 **Plan:** [202607/artifacts\_files\_subtab.md](https://github.com/sase-org/sase--plans/blob/main/202607/artifacts_files_subtab.md)
 
 ## Description
@@ -19,8 +19,8 @@ detail: build the debounced, worker-backed detail panel — reference line with 
 
 ## Dependencies
 
-- **Depends on:** [sase-b0.2](sase-b0.2.md) ✓
-- **Blocks:** [sase-b0.7](sase-b0.7.md) ✓
+- **Depends on:** [sase-b0.2](sase-b0.2.md) ✓ · ⧖ 2026-07-29
+- **Blocks:** [sase-b0.7](sase-b0.7.md) ✓ · ⧖ 2026-07-29
 
 ## Agents
 
@@ -30,6 +30,6 @@ detail: build the debounced, worker-backed detail panel — reference line with 
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`f0c803a`](https://github.com/sase-org/sase/commit/f0c803af859c627c92f2e52e02f7e1628d71c4b4) | feat(ace): add artifact file detail panel | [sase-b0.3](sase-b0.3.md) | 2026-07-30 00:54:05 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`f0c803a`](https://github.com/sase-org/sase/commit/f0c803af859c627c92f2e52e02f7e1628d71c4b4) | feat(ace): add artifact file detail panel | [sase-b0.3](sase-b0.3.md) | 2026-07-29 20:54:05 EDT |

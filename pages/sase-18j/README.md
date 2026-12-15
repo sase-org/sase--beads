@@ -13,13 +13,15 @@
 
 | Relation | Artifact | Why |
 | --- | --- | --- |
-| related | [bead:sase-19s][1] | E3 failure-triage epic whose v1 extractor registry this extends; phase sase-18j.2 proposed it |
-| related | [bead:sase-1a9][2] | sase-18j.4/.6/.7/.9 grew executor.py past the 1000-line toobig limit before sase-18j.10 |
+| implemented-by | [plan:202609/tool_e3_failure_triage.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:sase-19s][2] | E3 failure-triage epic whose v1 extractor registry this extends; phase sase-18j.2 proposed it |
+| related | [bead:sase-1a9][3] | sase-18j.4/.6/.7/.9 grew executor.py past the 1000-line toobig limit before sase-18j.10 |
 
-_Plus 6 automatic references — see [Referenced By](#referenced-by)._
+_Plus 13 automatic references — see [Referenced By](#referenced-by)._
 
-[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-19s/README.md
-[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1a9/README.md
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/tool_e3_failure_triage.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-19s/README.md
+[3]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1a9/README.md
 
 <!-- sase:links:end -->
 
@@ -156,7 +158,6 @@ flowchart TD
 | [bbugyi200.athena.sase-18j.10.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-18j.10.1.md) | [sase-18j.10.1](sase-18j.10.1.md) | 1 |
 | [bbugyi200.athena.sase-18j.10.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-18j.10.2/README.md) | [sase-18j.10.2](sase-18j.10.2.md) | 1 |
 | [bbugyi200.athena.sase-18j.10.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-18j.10.3/README.md) | [sase-18j.10.3](sase-18j.10.3.md) | 1 |
-| [bbugyi200.athena.sase-18j.10.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-18j.10.4.md) | [sase-18j.10.4](sase-18j.10.4.md) | 0 |
 | [bbugyi200.athena.sase-18j.10.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-18j.10.land/README.md) | [sase-18j.10](sase-18j.10.md) | 1 |
 | [bbugyi200.athena.sase-18j.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-18j.2.md) | [sase-18j.2](sase-18j.2.md) | 1 |
 | [bbugyi200.athena.sase-18j.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-18j.3.md) | [sase-18j.3](sase-18j.3.md) | 1 |
@@ -166,7 +167,6 @@ flowchart TD
 | [bbugyi200.athena.sase-18j.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-18j.7/README.md) | [sase-18j.7](sase-18j.7.md) | 1 |
 | [bbugyi200.athena.sase-18j.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-18j.8/README.md) | [sase-18j.8](sase-18j.8.md) | 1 |
 | [bbugyi200.athena.sase-18j.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-18j.9/README.md) | [sase-18j.9](sase-18j.9.md) | 1 |
-| [bbugyi200.athena.sase-18j.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-18j.land.md) | [sase-18j](README.md) | 0 |
 
 ## Commits
 
@@ -192,18 +192,32 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-17x.13.10.land][1] | Avoid duplicating DISCOVERED ISSUE notes | 2 |
-| read-by | [agent:sase-18f.land][2] | Check whether sase-18j is active and owns the smoke mypy straggler | 1 |
-| read-by | [agent:sase-18g.land][3] | Check whether sase-18j owns tool-run stage continuation display | 1 |
-| read-by | [agent:sase-18j.10.2][4] | Need note #5 owner-matching over-match details | 1 |
-| read-by | [agent:sase-18j.7][5] | epic status check | 1 |
-| read-by | [agent:sase-191.land][6] | Landing check: phase 2/3 notes on the E3 epic | 1 |
+| read-by | [agent:research.2a.final][1] | Check overlap/name collision with PyPI E3 trustworthy-signal epic | 1 |
+| read-by | [agent:research.9.cld][2] | E3 verdict fields a %tool unit could surface in %if context | 1 |
+| read-by | [agent:research.9.final][3] | Confirm E3 failure-triage status as a sequencing constraint | 1 |
+| read-by | [agent:research.q.cdx][4] | Verify current E1-E5 completion, shipped functionality, acceptance evidence, and remaining gaps before valuing E6-E8 | 1 |
+| read-by | [agent:research.q.cld][5] | Check prerequisite/status for E6-E8 re-evaluation | 1 |
+| read-by | [agent:research.q.grk][6] | Confirm E2 E3 E4 and E1.5 completion status and remaining gaps vs original E6-E8 prerequisites | 2 |
+| read-by | [agent:sase-17x.13.10.land][7] | Avoid duplicating DISCOVERED ISSUE notes | 2 |
+| read-by | [agent:sase-18f.land][8] | Check whether sase-18j is active and owns the smoke mypy straggler | 1 |
+| read-by | [agent:sase-18g.land][9] | Check whether sase-18j owns tool-run stage continuation display | 1 |
+| read-by | [agent:sase-18j.10.2][10] | Need note #5 owner-matching over-match details | 1 |
+| read-by | [agent:sase-18j.10.land][11] | Need the parent link and landing notes | 2 |
+| read-by | [agent:sase-18j.7][12] | epic status check | 1 |
+| read-by | [agent:sase-191.land][13] | Landing check: phase 2/3 notes on the E3 epic | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-17x.13.10.land/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-18f.land/README.md
-[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-18g.land/README.md
-[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-18j.10.2/README.md
-[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-18j.7/README.md
-[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-191.land/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.2a.final/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.9.cld/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.9.final/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.q.cdx/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.q.cld/README.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.q.grk/README.md
+[7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-17x.13.10.land/README.md
+[8]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-18f.land/README.md
+[9]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-18g.land/README.md
+[10]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-18j.10.2/README.md
+[11]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-18j.10.land/README.md
+[12]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-18j.7/README.md
+[13]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-191.land/README.md
 
 <!-- sase:referenced-by:end -->

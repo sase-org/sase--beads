@@ -14,9 +14,3 @@ tribe-titles-headers: ⚒N/⚒⚠M on tribe border, collapsed and rail titles wi
 ## Dependencies
 
 - **Depends on:** [sase-1ih.4](sase-1ih.4.md) ◐ · ⧖ 2026-10-08
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1ih.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1ih.5/README.md) | [sase-1ih.5](sase-1ih.5.md) | 0 |

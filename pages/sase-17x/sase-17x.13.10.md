@@ -7,6 +7,20 @@
 **Created:** 2026-09-25 08:41:39 EDT · **Closed:** 2026-09-25 21:09:18 EDT
 **Plan:** [202609/command\_line\_landing\_gaps.md](https://github.com/sase-org/sase--plans/blob/main/202609/command_line_landing_gaps.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/command_line_landing_gaps.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/command_line_landing_gaps.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 The `:` Command Line from epics sase-17x and sase-17x.13 hides, hops, and reopens without wedging the app. Every configurable key routes through `ace.keymaps.command_line`. Completion sources return fresh, complete candidates. No state mutation or disk write runs on the wrong thread. `just lint` passes the line-count gate. Every golden this epic changed is regenerated and inspected, and a live walkthrough succeeds end to end, including a screenshot export after hide and reopen.
@@ -58,3 +72,15 @@ FOLLOW-UP DISPOSITION:
 |---|---|---|---|---|
 | sase | [`31ba8e4`](https://github.com/sase-org/sase/commit/31ba8e4ddba4f34996c0cde4228435f0b8acb57a) | fix(command-line): land sase-17x.13.10 gaps: history reset, wall-clock elapsed, deterministic goldens | [sase-17x.13.10](sase-17x.13.10.md) | 2026-09-25 21:20:48 EDT |
 | sase--plans | [`sase--plans@eb71749`](https://github.com/sase-org/sase--plans/commit/eb717490cd243aa95511c6fadecafc17c6e09596) | docs(plans): mark the Command Line epic plans done | [sase-17x.13.10](sase-17x.13.10.md) | 2026-09-25 21:24:12 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-17x.13.10.land][1] | Confirm epic close and get parent link | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-17x.13.10.land/README.md
+
+<!-- sase:referenced-by:end -->

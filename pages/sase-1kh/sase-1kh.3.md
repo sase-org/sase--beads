@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1kh](README.md) / sase-1kh.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.7c.f0](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.7c.f0.md) · **Assignee:** `sase-1kh.3` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.7c.f0` · **Assignee:** `sase-1kh.3` · **Size:** small
 **Created:** 2026-10-13 08:22:38 EDT · **Closed:** 2026-10-13 10:41:22 EDT
 **Plan:** [202610/protect\_linked\_repo\_work.md](https://github.com/sase-org/sase--plans/blob/main/202610/protect_linked_repo_work.md)
 
@@ -36,7 +36,9 @@ monitor-linked-cwd: default sase monitor start cwd to the caller's directory ins
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1kh.3][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-1nn.8.4.3.2][2] | Need the existing owner of the one-off settlement retention failure | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1kh.3/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1kh.3/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1nn.8.4.3.2/README.md
 
 <!-- sase:referenced-by:end -->

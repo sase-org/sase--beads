@@ -2,10 +2,22 @@
 
 [Bead Pages](../README.md) / sase-7s
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com`
-**Created:** 2026-07-19 23:42:44 UTC · **Closed:** 2026-07-20 02:36:25 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com`
+**Created:** 2026-07-19 19:42:44 EDT · **Closed:** 2026-07-19 22:36:25 EDT
 **Plan:** [202607/agent\_cli\_updates.md](https://github.com/sase-org/sase--plans/blob/main/202607/agent_cli_updates.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202607/agent_cli_updates.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202607/agent_cli_updates.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -13,16 +25,16 @@ SASE can check and update every installed supported agent CLI (Claude Code, Code
 
 ## Notes
 
-COMMIT: d3020da
+[2026-07-20T02:50:47Z · bryanbugyi34@gmail.com] COMMIT: d3020da
 
 ## Phases
 
-| Bead | Title | Status | Size | Agents | Commits |
-|---|---|---|---|---:|---:|
-| [sase-7s.1](sase-7s.1.md) | Agent CLI update service layer and provider metadata | ✓ closed | small | 1 | 1 |
-| [sase-7s.2](sase-7s.2.md) | sase agent-cli command group | ✓ closed | small | 1 | 1 |
-| [sase-7s.3](sase-7s.3.md) | Updates tab split and Agent CLIs sub-tab | ✓ closed | small | 1 | 1 |
-| [sase-7s.4](sase-7s.4.md) | End-to-end agent CLI update exercises | ✓ closed | small | 0 | 0 |
+| Bead | Title | Status | Size | Created | Agents | Commits |
+|---|---|---|---|---|---:|---:|
+| [sase-7s.1](sase-7s.1.md) | Agent CLI update service layer and provider metadata | ✓ closed | small | 2026-07-19 | 1 | 1 |
+| [sase-7s.2](sase-7s.2.md) | sase agent-cli command group | ✓ closed | small | 2026-07-19 | 1 | 1 |
+| [sase-7s.3](sase-7s.3.md) | Updates tab split and Agent CLIs sub-tab | ✓ closed | small | 2026-07-19 | 1 | 1 |
+| [sase-7s.4](sase-7s.4.md) | End-to-end agent CLI update exercises | ✓ closed | small | 2026-07-19 | 0 | 0 |
 
 ## Lineage
 
@@ -54,9 +66,9 @@ flowchart TD
 
 ## Commits
 
-| Commit | Subject | Bead | Committed (UTC) |
-|---|---|---|---|
-| [`fec5fa6`](https://github.com/sase-org/sase/commit/fec5fa69e2d054ab787e21e4dc52940de319ae04) | feat: add agent CLI update service layer (sase-7s.1) | [sase-7s.1](sase-7s.1.md) | 2026-07-20 00:54:27 |
-| [`a3ae3df`](https://github.com/sase-org/sase/commit/a3ae3dfdcdc8c884abf79385c9037198c31301bf) | feat(cli): add agent CLI management commands (sase-7s.2) | [sase-7s.2](sase-7s.2.md) | 2026-07-20 01:18:18 |
-| [`1afba63`](https://github.com/sase-org/sase/commit/1afba633d9bfe27bdfbb3fe7598b2d577d51b16f) | feat(tui): add agent CLI update browser (sase-7s.3) | [sase-7s.3](sase-7s.3.md) | 2026-07-20 01:51:22 |
-| [`sase--plans@d3020da`](https://github.com/sase-org/sase--plans/commit/d3020da7ee14074d6b82befafbf48d3f61995970) | docs: finalize agent CLI updates epic plan (sase-7s) | [sase-7s](README.md) | 2026-07-20 02:50:46 |
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`fec5fa6`](https://github.com/sase-org/sase/commit/fec5fa69e2d054ab787e21e4dc52940de319ae04) | feat: add agent CLI update service layer (sase-7s.1) | [sase-7s.1](sase-7s.1.md) | 2026-07-19 20:54:27 EDT |
+| sase | [`a3ae3df`](https://github.com/sase-org/sase/commit/a3ae3dfdcdc8c884abf79385c9037198c31301bf) | feat(cli): add agent CLI management commands (sase-7s.2) | [sase-7s.2](sase-7s.2.md) | 2026-07-19 21:18:18 EDT |
+| sase | [`1afba63`](https://github.com/sase-org/sase/commit/1afba633d9bfe27bdfbb3fe7598b2d577d51b16f) | feat(tui): add agent CLI update browser (sase-7s.3) | [sase-7s.3](sase-7s.3.md) | 2026-07-19 21:51:22 EDT |
+| sase--plans | [`sase--plans@d3020da`](https://github.com/sase-org/sase--plans/commit/d3020da7ee14074d6b82befafbf48d3f61995970) | docs: finalize agent CLI updates epic plan (sase-7s) | [sase-7s](README.md) | 2026-07-19 22:50:46 EDT |

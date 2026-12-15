@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202610/close_top_ten_impact_task_beads.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 5 automatic references — see [Referenced By](#referenced-by)._
+_Plus 8 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202610/close_top_ten_impact_task_beads.md
 
@@ -24,6 +24,14 @@ _Plus 5 automatic references — see [Referenced By](#referenced-by)._
 ## Description
 
 All ten beads ranked in the 48-hour task-bead impact report are fixed on master and closed with resolution done and recorded evidence: sase-1h6, sase-1h2, sase-10d, sase-13p, sase-1gx, sase-14o, sase-1h1, sase-1f0, sase-1br and sase-18v. The epic does not land while any of them is open or unverified.
+
+## Notes
+
+[2026-10-17T04:16:58Z · sase-1lh.7.5.4.land] DISCOVERED ISSUE: phase .7 shared deck-settle repair is still incomplete for the sibling sase-1a7 node it changed and explicitly left open. Full CI 38996026102 Python 3.12 at 3e950ebdbd times out in wait_for_anchor_scroll(settled_on_live_target) after 5s; local node passes at 28ced2a125 in 2.45s with unchanged test/helper source. Corroborated sase-1a7. This is the remaining sibling coverage already acknowledged in phase .7 note #3, not a new task.
+
+## References
+
+- file:explicit:6d3a807ff2e9a66d5bd8e3cb
 
 ## Phases
 
@@ -37,7 +45,7 @@ All ten beads ranked in the 48-hour task-bead impact report are fixed on master 
 | [sase-1i5.6](sase-1i5.6.md) | Guarantee a nonzero peak RSS for every recorded run (sase-1f0) | ✓ closed | medium | 2026-10-08 | 1 | 1 |
 | [sase-1i5.7](sase-1i5.7.md) | Deterministic deck anchor-scroll settling (sase-1br) | ✓ closed | medium | 2026-10-08 | 1 | 1 |
 | [sase-1i5.8](sase-1i5.8.md) | Get under the TUI import budget and make it a ratchet (sase-13p) | ✓ closed | medium | 2026-10-08 | 1 | 1 |
-| [sase-1i5.9](sase-1i5.9.md) | Release sase-core and sase, then move plugin floors (sase-10d) | ◐ in_progress | large | 2026-10-08 | 1 | 0 |
+| [sase-1i5.9](sase-1i5.9.md) | Release sase-core and sase, then move plugin floors (sase-10d) | ◐ in_progress | large | 2026-10-08 | 0 | 0 |
 
 ## Lineage
 
@@ -126,21 +134,14 @@ flowchart TD
 | [bbugyi200.athena.sase-1i5.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1i5.6/README.md) | [sase-1i5.6](sase-1i5.6.md) | 1 |
 | [bbugyi200.athena.sase-1i5.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1i5.7/README.md) | [sase-1i5.7](sase-1i5.7.md) | 1 |
 | [bbugyi200.athena.sase-1i5.8](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1i5.8.md) | [sase-1i5.8](sase-1i5.8.md) | 1 |
-| [bbugyi200.athena.sase-1i5.9](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1i5.9.md) | [sase-1i5.9](sase-1i5.9.md) | 0 |
 | [bbugyi200.athena.sase-1i5.9.1.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1i5.9.1.1.md) | [sase-1i5.9.1.1](sase-1i5.9.1.1.md) | 1 |
-| [bbugyi200.athena.sase-1i5.9.1.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1i5.9.1.2.md) | [sase-1i5.9.1.2](sase-1i5.9.1.2.md) | 0 |
 | [bbugyi200.athena.sase-1i5.9.1.2.1.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1i5.9.1.2.1.1.md) | [sase-1i5.9.1.2.1.1](sase-1i5.9.1.2.1.1.md) | 1 |
 | [bbugyi200.athena.sase-1i5.9.1.2.1.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1i5.9.1.2.1.2.md) | [sase-1i5.9.1.2.1.2](sase-1i5.9.1.2.1.2.md) | 1 |
 | [bbugyi200.athena.sase-1i5.9.1.2.1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1i5.9.1.2.1.3.md) | [sase-1i5.9.1.2.1.3](sase-1i5.9.1.2.1.3.md) | 1 |
 | [bbugyi200.athena.sase-1i5.9.1.2.1.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1i5.9.1.2.1.4.md) | [sase-1i5.9.1.2.1.4](sase-1i5.9.1.2.1.4.md) | 1 |
 | [bbugyi200.athena.sase-1i5.9.1.2.1.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1i5.9.1.2.1.5.md) | [sase-1i5.9.1.2.1.5](sase-1i5.9.1.2.1.5.md) | 1 |
-| [bbugyi200.athena.sase-1i5.9.1.2.1.6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1i5.9.1.2.1.6.md) | [sase-1i5.9.1.2.1.6](sase-1i5.9.1.2.1.6.md) | 0 |
-| [bbugyi200.athena.sase-1i5.9.1.2.1.7](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1i5.9.1.2.1.7.md) | [sase-1i5.9.1.2.1.7](sase-1i5.9.1.2.1.7.md) | 1 |
-| [bbugyi200.athena.sase-1i5.9.1.2.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1i5.9.1.2.1.land/README.md) | [sase-1i5.9.1.2.1](sase-1i5.9.1.2.1.md) | 0 |
 | [bbugyi200.athena.sase-1i5.9.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1i5.9.1.3/README.md) | [sase-1i5.9.1.3](sase-1i5.9.1.3.md) | 0 |
 | [bbugyi200.athena.sase-1i5.9.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1i5.9.1.4/README.md) | [sase-1i5.9.1.4](sase-1i5.9.1.4.md) | 0 |
-| [bbugyi200.athena.sase-1i5.9.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1i5.9.1.land/README.md) | [sase-1i5.9.1](sase-1i5.9.1.md) | 0 |
-| [bbugyi200.athena.sase-1i5.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1i5.land/README.md) | [sase-1i5](README.md) | 0 |
 
 ## Commits
 
@@ -161,7 +162,6 @@ flowchart TD
 | sase | [`a7b908b`](https://github.com/sase-org/sase/commit/a7b908b4a8141c60a4d7bbd1a8aec13b2028b50b) | test(cli-beads): repair CLI contracts, completion drift, terminology, and bead test doubles | [sase-1i5.9.1.2.1.1](sase-1i5.9.1.2.1.1.md) | 2026-10-08 16:21:53 EDT |
 | sase | [`34829c0`](https://github.com/sase-org/sase/commit/34829c03609a0c577cb4bd4ada0b362f65f89f75) | test(ace-tui): fix timezone handling in agent wait epic follow test | [sase-1i5.9.1.2.1.4](sase-1i5.9.1.2.1.4.md) | 2026-10-08 16:40:17 EDT |
 | sase | [`1fedb63`](https://github.com/sase-org/sase/commit/1fedb63427b8fc64b872ceed0ad5254d64b2d213) | feat(symvision): privatize in-file-only symbols and remove dead definitions | [sase-1i5.9.1.2.1.5](sase-1i5.9.1.2.1.5.md) | 2026-10-08 19:23:53 EDT |
-| sase | [`ab55fcb`](https://github.com/sase-org/sase/commit/ab55fcb5f3a6baaa98a356a4b61ff8f76dbadcb9) | test(ci-proof): repair completion, terminology, and tab-walk assertions for release tip | [sase-1i5.9.1.2.1.7](sase-1i5.9.1.2.1.7.md) | 2026-10-08 22:46:36 EDT |
 
 <!-- sase:referenced-by:start -->
 
@@ -169,16 +169,22 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1i5.1--1][1] | epic decisions check | 1 |
-| read-by | [agent:sase-1i5.2][2] | Need epic DECISIONS and scope for phase sase-1i5.2 | 1 |
-| read-by | [agent:sase-1i5.4][3] | epic decisions | 1 |
-| read-by | [agent:sase-1i5.6][4] | Need epic DECISIONS | 1 |
-| read-by | [agent:sase-1i5.7][5] | Need epic DECISIONS for phase sase-1i5.7 worker | 1 |
+| read-by | [agent:research.3a.cdx][1] | Check dependencies, active epic coverage, and alternatives to the leading task candidates | 1 |
+| read-by | [agent:research.3a.grk][2] | Need phase children of prior top-ten epic, live CI-green epic, and flake-class epic to exclude overlapping task beads | 2 |
+| read-by | [agent:research.6j.grk][3] | Need existing top-ten and backlog epic scopes before ranking bugs for a new sequential epic | 1 |
+| read-by | [agent:sase-1i5.1--1][4] | epic decisions check | 1 |
+| read-by | [agent:sase-1i5.2][5] | Need epic DECISIONS and scope for phase sase-1i5.2 | 1 |
+| read-by | [agent:sase-1i5.4][6] | epic decisions | 1 |
+| read-by | [agent:sase-1i5.6][7] | Need epic DECISIONS | 1 |
+| read-by | [agent:sase-1i5.7][8] | Need epic DECISIONS for phase sase-1i5.7 worker | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1i5.1.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1i5.2/README.md
-[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1i5.4/README.md
-[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1i5.6/README.md
-[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1i5.7/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.3a.cdx/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.3a.grk/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.6j.grk/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1i5.1.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1i5.2/README.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1i5.4/README.md
+[7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1i5.6/README.md
+[8]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1i5.7/README.md
 
 <!-- sase:referenced-by:end -->

@@ -37,8 +37,12 @@ exact-selection: add an optional exact logical key to bounded drain selection, p
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1nv.5.1.1][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:17s][1] | Research: find which stranded beads block the WAITING sase-1nv/sase-1nf landers since Nov 1 | 1 |
+| read-by | [agent:sase-1nv.5.1.1][2] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-1nv.5.1.2][3] | Need exact-selection landing details to wire into CLI | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1nv.5.1.1/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.17s/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1nv.5.1.1/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1nv.5.1.2/README.md
 
 <!-- sase:referenced-by:end -->

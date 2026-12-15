@@ -42,7 +42,9 @@ integrate: move four keymap tests that remap actions onto the now-owned P key to
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1b1.8.1--1][1] | Need phase scope and design | 1 |
+| read-by | [agent:sase-1b1.8.4.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1b1.8.1.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1b1.8.4.land/README.md
 
 <!-- sase:referenced-by:end -->

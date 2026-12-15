@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-3a](README.md) / sase-3a.50
 
-**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** phase
-**Owner:** `bryanbugyi34@gmail.com`
-**Created:** 2026-05-13 02:14:34 UTC
+**Status:** ✓ closed · **Resolution:** (unrecorded) · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com`
+**Created:** 2026-05-12 22:14:34 EDT
 **Plan:** [sdd/plans/202605/pyvision\_test\_only\_public\_symbols\_cleanup.md](https://github.com/sase-org/sase--plans/blob/main/sdd/plans/202605/pyvision_test_only_public_symbols_cleanup.md)
 
 ## Description
@@ -15,5 +15,5 @@ IMPORTANT: Make sure to run the `just pyvision` command after you have removed t
 
 ## Dependencies
 
-- **Depends on:** [sase-3a.47](sase-3a.47.md) ✓
-- **Blocks:** [sase-3a.53](sase-3a.53.md) ✓
+- **Depends on:** [sase-3a.47](sase-3a.47.md) ✓ · ⧖ 2026-05-12
+- **Blocks:** [sase-3a.53](sase-3a.53.md) ✓ · ⧖ 2026-05-12

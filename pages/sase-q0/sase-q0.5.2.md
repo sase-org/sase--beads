@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-q0.5](sase-q0.5.md) / sase-q0.5.2
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-q0.land](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-q0.land.md) · **Assignee:** `sase-q0.5.2` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-q0.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-q0.land.md) · **Assignee:** `sase-q0.5.2` · **Size:** medium
 **Created:** 2026-08-18 17:40:17 EDT · **Closed:** 2026-08-18 18:22:51 EDT
 **Plan:** [202608/gh\_plugin\_workspace\_exclusivity.md](https://github.com/sase-org/sase--plans/blob/main/202608/gh_plugin_workspace_exclusivity.md)
 
@@ -18,15 +18,3 @@ gh_guard: write the per-checkout occupant record when gh__setup takes a workspac
 ## Dependencies
 
 - **Depends on:** [sase-q0.5.1](sase-q0.5.1.md) ✓ · ⧖ 2026-08-18
-
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-q0.5.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-q0.5.2/README.md) | [sase-q0.5.2](sase-q0.5.2.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| sase-github | [`sase-github@51347d4`](https://github.com/sase-org/sase-github/commit/51347d4f0a256c80785e7e2633fa589259073481) | feat(workspace): guard gh workflow steps against occupied checkouts | [sase-q0.5.2](sase-q0.5.2.md) | 2026-08-18 18:23:27 EDT |

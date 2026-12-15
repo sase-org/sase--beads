@@ -3,9 +3,23 @@
 [Bead Pages](../README.md) / sase-l1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.zo](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.zo.md) · **Assignee:** `sase-l1.land`
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.zo](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.zo.md) · **Assignee:** `sase-l1.land`
 **Created:** 2026-08-13 13:37:24 EDT · **Closed:** 2026-08-13 19:08:50 EDT
 **Plan:** [202608/monitor\_supervisor\_survival.md](https://github.com/sase-org/sase--plans/blob/main/202608/monitor_supervisor_survival.md)
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202608/monitor_supervisor_survival.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:sase-lj][2] | epic 'A monitor an agent starts must actually run' owns the agent-started monitor start path and its plan (monitor_supervisor_survival.md) explicitly listed 'a monitor started BY a monitor member' as out of scope, noting its 'claim' phas... |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202608/monitor_supervisor_survival.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-lj/README.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -53,7 +67,7 @@ DEFERRED: 31 provider skill files remain out of sync with their rendered sources
 | [sase-l1.3](sase-l1.3.md) | A monitor's workspace claim cannot be harvested behind its back | ✓ closed | small | 2026-08-13 | 1 | 1 |
 | [sase-l1.4](sase-l1.4.md) | The --next action survives a failed claim transfer | ✓ closed | medium | 2026-08-13 | 1 | 1 |
 | [sase-l1.5](sase-l1.5.md) | A stalled monitor lane is visible without reading done.json | ✓ closed | small | 2026-08-13 | 1 | 2 |
-| [sase-l1.6](sase-l1.6.md) | End-to-end exercises for the agent-started monitor path | ✓ closed | xsmall | 2026-08-13 | 1 | 0 |
+| [sase-l1.6](sase-l1.6.md) | End-to-end exercises for the agent-started monitor path | ✓ closed | xsmall | 2026-08-13 | 0 | 0 |
 
 ## Lineage
 
@@ -91,7 +105,6 @@ flowchart TD
 | [bbugyi200.athena.sase-l1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-l1.3/README.md) | [sase-l1.3](sase-l1.3.md) | 1 |
 | [bbugyi200.athena.sase-l1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-l1.4/README.md) | [sase-l1.4](sase-l1.4.md) | 1 |
 | [bbugyi200.athena.sase-l1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-l1.5/README.md) | [sase-l1.5](sase-l1.5.md) | 2 |
-| [bbugyi200.athena.sase-l1.6](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-l1.6.md) | [sase-l1.6](sase-l1.6.md) | 0 |
 | [bbugyi200.athena.sase-l1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-l1.land/README.md) | [sase-l1](README.md) | 2 |
 
 ## Commits

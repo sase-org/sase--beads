@@ -35,8 +35,14 @@ ci-proof: wait for Master Gate, dispatch and monitor Full CI and an observe-only
 - **Depends on:** [sase-1vb.4](sase-1vb.4.md) ✓ · ⧖ 2026-11-26
 - **Depends on:** [sase-1vb.5](sase-1vb.5.md) ✓ · ⧖ 2026-11-26
 
-## Agents
+<!-- sase:referenced-by:start -->
 
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1vb.6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1vb.6.md) | [sase-1vb.6](sase-1vb.6.md) | 0 |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1vb.land][1] | Need the child scope and notes | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1vb.land/README.md
+
+<!-- sase:referenced-by:end -->

@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-17y](README.md) / sase-17y.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0qv](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.0qv.md) · **Assignee:** `sase-17y.1` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.0qv](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.0qv.md) · **Assignee:** `sase-17y.1` · **Size:** small
 **Created:** 2026-09-24 11:57:12 EDT · **Closed:** 2026-09-24 12:16:42 EDT
 **Plan:** [202609/bead\_relocation\_safe\_epic\_launch.md](https://github.com/sase-org/sase--plans/blob/main/202609/bead_relocation_safe_epic_launch.md)
 

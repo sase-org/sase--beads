@@ -2,11 +2,17 @@
 
 [Bead Pages](../README.md) / sase-iu
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** · untyped · **+1 reports:** +21 · **↺ Reopened:** ↺4
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-il.5](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.sase-il.5.md) · **Assignee:** `sase-iu` · **Size:** medium
-**Created:** 2026-08-10 10:17:49 EDT · **Closed:** 2026-09-20 09:19:02 EDT
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** · untyped · **+1 reports:** +22 · **↺ Reopened:** ↺5
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-il.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-il.5.md) · **Size:** medium
+**Created:** 2026-08-10 10:17:49 EDT · **Closed:** 2026-10-26 14:00:01 EDT
 
 ## Previously Closed
+
+> ↺ Closed 2026-09-20T13:19:02Z · done
+>
+> (none)
+>
+> Reopened 2026-10-19T16:04:21Z by a +1 from @11w
 
 > ↺ Closed 2026-08-24T17:30:33Z · done
 >
@@ -40,6 +46,8 @@
 | --- | --- | --- |
 | related | [bead:sase-j0][1] | the contract-manifest and contract-set budget failures that make the same full lane red today. Distinct root cause (stale committed manifest and an entry budget of 36 against 38 committed entries), but a worker running check-full to veri... |
 | related | [bead:sase-jq][2] | root cause of the test_contract_manifest.py node in this same flag list (stale tests/contract_manifest.txt); already open, no separate tracking needed here. |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-j0/README.md
 [2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-jq/README.md
@@ -115,6 +123,8 @@ tests/test_validate_test_environment_tool.py -p no:randomly --durations=0 -q -> 
 [2026-08-22T20:34:08Z · 0bc--1] SUPPLEMENTARY: sase-s5 landing just check-full (monitor pzxzwq76e9gb, HEAD 50534e4f8) passed `just test-cost` then failed only the flake-baseline gate, which named tests/test_contract_manifest.py::test_contract_set_manifest_entry_budget_has_no_hidden_headroom (11 eligible hits after 2026-08-15T17:22:27Z). The live node passed in this cost lane, so this is host-store bookkeeping rather than a current manifest/marker mismatch on 50534e4f8. Per the 2026-08-12 close reason, not +1'd (gate naming the node is not a live mismatch on a properly installed tree).
 
 [2026-09-20T13:19:02Z · sase-iu] Reproduced the 0nv--code +1 on clean master 86ff62c08 (sase_33, after a fresh 'just install'): test_contract_manifest_matches_marker_selection failed because the contract marker selects 67 files but tests/contract_manifest.txt listed 66; the missing entry is tests/test_tool_adoption_report_tool.py, which 9cfb06a54 marked 'contract' without a manifest refresh. Fix: ran tools/refresh_contract_manifest (66 -> 67 entries) and raised _MANIFEST_ENTRY_BUDGET 66 -> 67 with a 2026-09-20 re-curation comment and _MEASURED_SERIAL_COST updated. Rationale: the script is not an import-graph node, so RULE_CONTRACT_SET_ONLY makes the contract set its only scoped coverage; the file costs 2.62 s standalone. The estimated set cost (39.43 s) is the prior 36.81 s plus the new file; two direct full-set runs measured 43.27 s and 48.38 s at load average ~21, recorded as inflated. Verified: '.venv/bin/python -m pytest tests/test_contract_manifest.py -q' -> 3 passed; 'pytest -m contract <all 67 manifest files>' -> 703 passed; just fmt clean; ruff, keep-sorted, flags, pyscripts, test-waits, changelog, patch/stitch terminology and toobig gates pass; mypy on the changed test file passes. NOT green, all pre-existing on clean master and unrelated to this 2-file diff: 'just check' aborts at lint (mypy) on 20 no-untyped-def errors in ace_tmux*.py (sase-13k); symvision fails on 27 unused symbols plus a stale --epic-symbol (sase-13s); the scoped lane escalated to the full suite and 43649 passed with 4 failures that also fail with my diff stashed (test_app_import_budget 3292<3290 -> sase-13r; test_lazy_tier2_reconcile_apply -> sase-13n; two test_capacity_gate_to_admission nodes -> sase-13q). Each of those existing beads received a +1 from this run; no new beads were needed. The changes are left uncommitted for the host finalizer.
+
+[2026-10-26T18:00:01Z · 14m] Backlog triage 2026-10-26 (sase 60832648be, sase-core 4121de03): verified FIXED. d1a04e6250 (2026-10-25) refreshed tests/contract_manifest.txt to 88 entries with _MANIFEST_ENTRY_BUDGET=88; running tools/refresh_contract_manifest at HEAD rewrites the manifest with zero diff, and every store failure of both nodes (last 2026-10-25T20:28 at ba59799ce) predates d1a04e6250. Recurs whenever a contract-marked test lands without a refresh (closed 5x); cross-slice sase-1ng is the same failure.
 
 ## +1 Evidence
 
@@ -222,6 +232,11 @@ tests/test_validate_test_environment_tool.py -p no:randomly --durations=0 -q -> 
 >
 > Live failure reproduced 2026-09-20, after this bead's 2026-08-24 close, in workspace sase_31 at clean master 244442ee8: tests/test_contract_manifest.py::test_contract_manifest_matches_marker_selection fails with 'tests/contract_manifest.txt is stale; run just refresh-contract-manifest'. The marker-selected set now contains tests/test_tool_adoption_report_tool.py, added by 9cfb06a54 ('docs(tool): teach the named-tool workflow and add adoption report'), which the committed manifest lacks. Deterministic, reproduces with the test run alone, so it is a stale manifest and not gate bookkeeping or a flake. Remedy is 'just refresh-contract-manifest' plus a check of _MANIFEST_ENTRY_BUDGET.
 
+> **+1** by `11w` · 2026-10-19 12:04:21 EDT
+> **Observed since:** 2026-10-19 12:04:21 EDT
+>
+> Reproduced on 2026-10-19 after the 2026-09-20 close during the approved Main deck implementation check.  escalated into the scoped/full lane and tests/test_contract_manifest.py::test_contract_manifest_matches_marker_selection failed deterministically; a focused .venv/bin/pytest rerun on the unchanged tree failed identically. Marker selection includes tests/test_github_actions_install_smoke.py, but tests/contract_manifest.txt omits it. This deck change does not alter the contract markers or manifest.
+
 ## Lineage
 
 ```mermaid
@@ -241,3 +256,15 @@ flowchart TD
 |---|---|---|---|---|
 | sase | [`8c1acbf`](https://github.com/sase-org/sase/commit/8c1acbfa505626d3e83414018db37349914c885c) | fix(tests): recurate contract manifest budget | [sase-iu](README.md) | 2026-08-22 07:16:23 EDT |
 | sase | [`5023214`](https://github.com/sase-org/sase/commit/5023214dbfa2d5c07fc5018ea861ea0d0d005b6a) | test(contract): admit tool\_adoption\_report guard to the contract manifest | [sase-iu](README.md) | 2026-09-20 09:20:45 EDT |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1n6.8][1] | Find an existing task bead for the clean-base contract manifest mismatch found by check | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1n6.8/README.md
+
+<!-- sase:referenced-by:end -->

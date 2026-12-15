@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-10h](README.md) / sase-10h.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.fa](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.fa.md) · **Assignee:** `sase-10h.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.fa](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.fa.md) · **Assignee:** `sase-10h.1` · **Size:** medium
 **Created:** 2026-09-13 19:13:25 EDT · **Closed:** 2026-09-13 19:47:42 EDT
 **Plan:** [202609/gate\_admission\_never\_blocks\_approval.md](https://github.com/sase-org/sase--plans/blob/main/202609/gate_admission_never_blocks_approval.md)
 

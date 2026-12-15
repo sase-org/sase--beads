@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-mq](README.md) / sase-mq.1
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.035](https://github.com/sase-org/sase--agents/blob/main/families/bbugyi200.athena.035.md) · **Assignee:** `sase-mq.1` · **Size:** medium
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.035](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.035.md) · **Assignee:** `sase-mq.1` · **Size:** medium
 **Created:** 2026-08-15 23:38:27 EDT · **Closed:** 2026-08-16 00:44:21 EDT
 **Plan:** [202608/primary\_workspace\_ownership.md](https://github.com/sase-org/sase--plans/blob/main/202608/primary_workspace_ownership.md)
 

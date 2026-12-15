@@ -3,7 +3,7 @@
 [Bead Pages](../README.md) / [sase-1if](README.md) / sase-1if.3
 
 **Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.0n.linker.w0](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.research.0n.linker.w0.md) · **Assignee:** `sase-1if.3` · **Size:** small
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bbugyi200.apollo.research.0n.linker.w0` · **Assignee:** `sase-1if.3` · **Size:** small
 **Created:** 2026-10-08 15:26:24 EDT · **Closed:** 2026-10-08 18:00:35 EDT
 **Plan:** [202610/plugin\_commands.md](https://github.com/sase-org/sase--plans/blob/main/202610/plugin_commands.md)
 
@@ -42,8 +42,10 @@ help-doctor: list plugin commands in sase -H (and sase -h per decision) with pro
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1if.1][1] | Check phase is open before keying epic-symbol rows to it | 1 |
 | read-by | [agent:sase-1if.3][2] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-1if.land][3] | Need the child scope and notes | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1if.1/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1if.3/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1if.1/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1if.3/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1if.land/README.md
 
 <!-- sase:referenced-by:end -->

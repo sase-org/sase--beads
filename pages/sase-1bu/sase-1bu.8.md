@@ -7,6 +7,20 @@
 **Created:** 2026-09-28 11:36:41 EDT · **Closed:** 2026-09-28 14:21:30 EDT
 **Plan:** [202609/goal\_ledger\_landing\_fixes.md](https://github.com/sase-org/sase--plans/blob/main/202609/goal_ledger_landing_fixes.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202609/goal_ledger_landing_fixes.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202609/goal_ledger_landing_fixes.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Every goal-ledger defect found while landing G1 (sase-1bu) is fixed and tested before the frozen contract ships. Actions on unknown ids refuse instead of minting phantom goals, criteria keep stable ids, one corrupt file never takes down the whole ledger, and the I/O probe proves what it claims. The `sase goal` CLI does what its help says, and sase's core pin covers the fixes.
@@ -35,8 +49,10 @@ Every goal-ledger defect found while landing G1 (sase-1bu) is fixed and tested b
 | --- | --- | --- | ---: |
 | read-by | [agent:research.k.cdx][1] | Verify the current scope and status of the G1 landing-fix child before recommending where to pause | 3 |
 | read-by | [agent:research.k.final][2] | Confirm G1 landing-fix scope and status for goals go/no-go consolidation | 1 |
+| read-by | [agent:sase-1bu.8.land][3] | Need the parent link after child close | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.k.cdx/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.k.final/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1bu.8.land/README.md
 
 <!-- sase:referenced-by:end -->
