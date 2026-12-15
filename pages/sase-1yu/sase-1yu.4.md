@@ -11,6 +11,14 @@
 
 tui-chip: render an amber or dim Agents-row chip and a prompt-panel detail line from the persisted status record.
 
+## Notes
+
+[2026-12-15T21:34:21Z · sase-1yu.4] PROPOSED FOLLOW-UP: tests/ace/tui/util/test_stall_watchdog_pump.py::test_watchdog_records_pump_stall_stack_and_recovery flakes under full-suite load — _stall_watchdog_support._read_records json-parses a tui_stalls.jsonl line the watchdog is still writing (JSONDecodeError: Unterminated string at char 4020); passes in isolation; reader should skip a trailing partial line (seen in tool run 2270017923b8a40451de0af13af57513).
+
+[2026-12-15T21:34:28Z · sase-1yu.4] PROPOSED FOLLOW-UP: +1 sase-1v2 — test_auto_refresh_merge_live_hints_and_warmup_release_obsolete_payloads leaked one FinalizerInventoryWorkerResult again in the escalated full check (tool run 2270017923b8a40451de0af13af57513); passes in isolation; unrelated to the commit-expectation chip.
+
+[2026-12-15T21:34:34Z · sase-1yu.4] PROPOSED FOLLOW-UP: clan container rows do not aggregate the ⊘ no-commit chip — members show it only once the clan is expanded; consider a clan-level loud count if collapsed clans hide unexplained coders in practice.
+
 ## Dependencies
 
 - **Depends on:** [sase-1yu.3](sase-1yu.3.md) ✓ · ⧖ 2026-12-15
@@ -20,7 +28,13 @@ tui-chip: render an amber or dim Agents-row chip and a prompt-panel detail line 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1yu.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.4/README.md) | [sase-1yu.4](sase-1yu.4.md) | 0 |
+| [bbugyi200.athena.sase-1yu.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.4/README.md) | [sase-1yu.4](sase-1yu.4.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`3ab60d6`](https://github.com/sase-org/sase/commit/3ab60d60864c7da227134fe911a7e2d1191817b7) | feat(ace): render commit-expectation chip and detail line on Agents rows | [sase-1yu.4](sase-1yu.4.md) | 2026-12-15 17:08:32 EST |
 
 <!-- sase:referenced-by:start -->
 

@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-1yu](README.md) / sase-1yu.6
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.6w.plan](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.research.6w.plan.md) · **Assignee:** `sase-1yu.6` · **Size:** medium
-**Created:** 2026-12-15 13:01:32 EST
+**Created:** 2026-12-15 13:01:32 EST · **Closed:** 2026-12-15 16:30:46 EST
 **Plan:** [202612/expected\_commit\_policy.md](https://github.com/sase-org/sase--plans/blob/main/202612/expected_commit_policy.md)
 
 ## Description
@@ -20,6 +20,8 @@ agent-guidance: publish a commit_expectation advisory with the fix-or-gate ladde
 [2026-12-15T21:27:22Z · sase-1yu.6] PROPOSED FOLLOW-UP: corroborate flake sase-1vm — test_run_host_registers_for_its_lifetime_and_removes_on_exit failed once in the escalated full test lane of sase tool run check 753449b4f229c586b08b860f3cc8c1ba (66244 passed) and passed 3/3 in isolation; unrelated to this phase.
 
 [2026-12-15T21:27:49Z · sase-1yu.6] VERIFIED: the live commit_expectation advisory is in sase final context (commit_expectation_advisory.py, wired in _declaration_context.py, pretty-rendered in declaration_format.py). It sits outside the context wire and submission_required, and appears only with expected_commit_policy on, a required-mode stamp, a clean non-SDD tree, no staged handoff, and a live core projection that is not met. Unexplained blocks carry the A7 ladder ending in sase var set NO_COMMIT_REASON; explained ones report satisfied with the parse_no_commit_reason check. NO_COMMIT_REASON is documented in the sase_var skill, output-variables.md, and finalizers.md. Added the sase_final line and the bd/land_epic audit sentence (land_epic_audit=yes). Removed both sase-1yu.6 epic-symbol rows. tests/test_commit_expectation_advisory.py (20) and test_bead_macro_tags pass. sase tool run check: every lint stage green; full lane 66244 passed, 1 known flake (sase-1vm, passes 3/3 alone). Closing through bead_action close because the CLI close refuses until the Justfile change reaches origin/master.
+
+[2026-12-15T21:30:46Z · sase-1yu.6] Closed by explicit `sase stitch create -B close` after create_commit landed 8e5c96d5c6 ("feat(finalizers): publish the commit_expectation advisory in sase final context"). The commit author requested bead completion after verifying the bead scope. Reopen with `sase bead open sase-1yu.6` if more work remains.
 
 ## Dependencies
 
@@ -45,7 +47,9 @@ agent-guidance: publish a commit_expectation advisory with the fix-or-gate ladde
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1yu.3][1] | Check whether dependent phases are running concurrently and what record shape they expect | 1 |
+| read-by | [agent:sase-1yu.6][2] | Need the phase scope and design file | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.3/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.6/README.md
 
 <!-- sase:referenced-by:end -->

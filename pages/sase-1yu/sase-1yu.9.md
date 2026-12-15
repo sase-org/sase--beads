@@ -15,7 +15,7 @@ acceptance-and-flag: add cross-phase regression tests for the acceptance anchors
 
 - **Depends on:** [sase-1yu.4](sase-1yu.4.md) ◐ · ⧖ 2026-12-15
 - **Depends on:** [sase-1yu.5](sase-1yu.5.md) ◐ · ⧖ 2026-12-15
-- **Depends on:** [sase-1yu.6](sase-1yu.6.md) ◐ · ⧖ 2026-12-15
+- **Depends on:** [sase-1yu.6](sase-1yu.6.md) ✓ · ⧖ 2026-12-15
 - **Depends on:** [sase-1yu.8](sase-1yu.8.md) ◐ · ⧖ 2026-12-15
 
 ## Agents

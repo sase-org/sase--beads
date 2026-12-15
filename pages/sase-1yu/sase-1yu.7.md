@@ -26,12 +26,13 @@ optout-core: add the optional expect_commit boolean to sase-core plan validation
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1yu.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.7/README.md) | [sase-1yu.7](sase-1yu.7.md) | 1 |
+| [bbugyi200.athena.sase-1yu.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.7/README.md) | [sase-1yu.7](sase-1yu.7.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
+| sase-core | [`sase-core@9743069`](https://github.com/sase-org/sase-core/commit/97430698cdd4f7f95ba34483a3297ccd1b865c93) | feat(plan): add expect\_commit opt-out to phases, tales, bead wire, and work plans | [sase-1yu.7](sase-1yu.7.md) | 2026-12-15 16:14:04 EST |
 | sase | [`7786fb1`](https://github.com/sase-org/sase/commit/7786fb17880ab305d792caac5a48a972601d1407) | feat(plan): round-trip the expect\_commit opt-out on plans, phase beads, and work plans | [sase-1yu.7](sase-1yu.7.md) | 2026-12-15 16:16:41 EST |
 
 <!-- sase:referenced-by:start -->
