@@ -34,3 +34,15 @@ optout-launch: carry expect_commit from approved plans to the launch stamp as mo
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`d918356`](https://github.com/sase-org/sase/commit/d918356a4c4605ea5318a3113c47faeac64d97bd) | feat(plan): carry the expect\_commit opt-out from approved plans to the launch stamp | [sase-1yu.8](sase-1yu.8.md) | 2026-12-15 17:59:12 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1yu.8][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.8/README.md
+
+<!-- sase:referenced-by:end -->

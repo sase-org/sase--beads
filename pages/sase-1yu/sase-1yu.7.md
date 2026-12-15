@@ -42,7 +42,9 @@ optout-core: add the optional expect_commit boolean to sase-core plan validation
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1yu.7][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-1yu.8][2] | Check what optout-core landed | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.7/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.8/README.md
 
 <!-- sase:referenced-by:end -->
