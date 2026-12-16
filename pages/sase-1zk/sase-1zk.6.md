@@ -13,7 +13,7 @@ worker-sigterm: fix sase-1vm so _stopper only signals an armed host and a timeou
 
 ## Dependencies
 
-- **Depends on:** [sase-1zk.5](sase-1zk.5.md) ◐ · ⧖ 2026-12-16
+- **Depends on:** [sase-1zk.5](sase-1zk.5.md) ✓ · ⧖ 2026-12-16
 - **Blocks:** [sase-1zk.7](sase-1zk.7.md) ◐ · ⧖ 2026-12-16
 
 ## Agents

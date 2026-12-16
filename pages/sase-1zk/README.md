@@ -33,7 +33,7 @@ Master Gate passes on push again, the Codex catalog survives the 2026-12-23 mode
 | [sase-1zk.2](sase-1zk.2.md) | Stop the sase\_subdir monkeypatch leaking into typed launches | ✓ closed | medium | 2026-12-16 | 1 | 1 |
 | [sase-1zk.3](sase-1zk.3.md) | Reconcile the Codex catalog before the 2026-12-23 retirement | ✓ closed | medium | 2026-12-16 | 1 | 1 |
 | [sase-1zk.4](sase-1zk.4.md) | Triage names the owning bead under load | ✓ closed | medium | 2026-12-16 | 1 | 1 |
-| [sase-1zk.5](sase-1zk.5.md) | Break the Textual worker pin behind the TUI GC flakes | ◐ in_progress | large | 2026-12-16 | 1 | 1 |
+| [sase-1zk.5](sase-1zk.5.md) | Break the Textual worker pin behind the TUI GC flakes | ✓ closed | large | 2026-12-16 | 1 | 2 |
 | [sase-1zk.6](sase-1zk.6.md) | Service-host registry test never kills its xdist worker | ◐ in_progress | small | 2026-12-16 | 1 | 0 |
 | [sase-1zk.7](sase-1zk.7.md) | No silently lost human decisions | ◐ in_progress | medium | 2026-12-16 | 1 | 0 |
 | [sase-1zk.8](sase-1zk.8.md) | Unique temp names for the four colliding atomic writers | ◐ in_progress | large | 2026-12-16 | 1 | 0 |
@@ -48,7 +48,7 @@ flowchart TD
     n2["sase-1zk.2: Stop the sase_subdir monkeypatch leaking into typed launches [closed]"]
     n3["sase-1zk.3: Reconcile the Codex catalog before the 2026-12-23 retirement [closed]"]
     n4["sase-1zk.4: Triage names the owning bead under load [closed]"]
-    n5["sase-1zk.5: Break the Textual worker pin behind the TUI GC flakes [in_progress]"]
+    n5["sase-1zk.5: Break the Textual worker pin behind the TUI GC flakes [closed]"]
     n6["sase-1zk.6: Service-host registry test never kills its xdist worker [in_progress]"]
     n7["sase-1zk.7: No silently lost human decisions [in_progress]"]
     n8["sase-1zk.8: Unique temp names for the four colliding atomic writers [in_progress]"]
@@ -80,7 +80,7 @@ flowchart TD
 | [bbugyi200.athena.sase-1zk.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zk.2/README.md) | [sase-1zk.2](sase-1zk.2.md) | 1 |
 | [bbugyi200.athena.sase-1zk.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zk.3/README.md) | [sase-1zk.3](sase-1zk.3.md) | 1 |
 | [bbugyi200.athena.sase-1zk.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1zk.4.md) | [sase-1zk.4](sase-1zk.4.md) | 1 |
-| [bbugyi200.athena.sase-1zk.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1zk.5.md) | [sase-1zk.5](sase-1zk.5.md) | 1 |
+| [bbugyi200.athena.sase-1zk.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1zk.5.md) | [sase-1zk.5](sase-1zk.5.md) | 2 |
 | [bbugyi200.athena.sase-1zk.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zk.6/README.md) | [sase-1zk.6](sase-1zk.6.md) | 0 |
 | [bbugyi200.athena.sase-1zk.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zk.7/README.md) | [sase-1zk.7](sase-1zk.7.md) | 0 |
 | [bbugyi200.athena.sase-1zk.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zk.8/README.md) | [sase-1zk.8](sase-1zk.8.md) | 0 |
@@ -96,6 +96,7 @@ flowchart TD
 | sase | [`a2bf0a6`](https://github.com/sase-org/sase/commit/a2bf0a67d0cacb565904d07dcba59d94ad8715f9) | feat(llm-provider): reconcile Codex model catalog | [sase-1zk.3](sase-1zk.3.md) | 2026-12-16 14:04:50 EST |
 | sase | [`68dbe1a`](https://github.com/sase-org/sase/commit/68dbe1a9b2b01d71673097dddd97cc6668f27f4c) | fix(tool): keep owner-candidate triage from starving under load | [sase-1zk.4](sase-1zk.4.md) | 2026-12-16 15:00:56 EST |
 | sase | [`e5950cc`](https://github.com/sase-org/sase/commit/e5950cc8bd9a404a09aa1eda6f0a02826e0b5d83) | fix(tui): release prompt-finalizers worker from the pool thread | [sase-1zk.5](sase-1zk.5.md) | 2026-12-16 15:21:01 EST |
+| sase | [`772d8ec`](https://github.com/sase-org/sase/commit/772d8ec85240f7dfa24b36c3baf19994232a3e2a) | fix(tui): type prompt-finalizers async worker for Textual stubs | [sase-1zk.5](sase-1zk.5.md) | 2026-12-16 16:49:27 EST |
 
 <!-- sase:referenced-by:start -->
 

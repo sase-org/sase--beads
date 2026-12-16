@@ -30,7 +30,7 @@ Task beads sase-1zd and sase-1yt left ready for the lander. No `--epic-symbol` l
 ## Dependencies
 
 - **Depends on:** [sase-1zk.3](sase-1zk.3.md) ✓ · ⧖ 2026-12-16
-- **Blocks:** [sase-1zk.5](sase-1zk.5.md) ◐ · ⧖ 2026-12-16
+- **Blocks:** [sase-1zk.5](sase-1zk.5.md) ✓ · ⧖ 2026-12-16
 
 ## Agents
 
