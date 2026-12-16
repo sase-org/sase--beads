@@ -25,3 +25,15 @@ card-actions: add keyboard-first Accept & close, Request changes (feedback modal
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-1yx.6.1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.8/README.md) | [sase-1yx.6.1.8](sase-1yx.6.1.8.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1yx.6.1.8][1] | Need the phase scope, design file, and prior notes before completing assigned work | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.8/README.md
+
+<!-- sase:referenced-by:end -->

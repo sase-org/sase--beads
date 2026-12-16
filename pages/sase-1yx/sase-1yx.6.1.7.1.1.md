@@ -2,14 +2,18 @@
 
 [Bead Pages](../README.md) / [sase-1yx.6.1.7.1](sase-1yx.6.1.7.1.md) / sase-1yx.6.1.7.1.1
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-1yx.6.1.7](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.6.1.7.md) · **Assignee:** `sase-1yx.6.1.7.1.1` · **Size:** medium
-**Created:** 2026-12-16 12:20:44 EST
+**Created:** 2026-12-16 12:20:44 EST · **Closed:** 2026-12-16 13:29:05 EST
 **Plan:** [202612/bead\_return\_enforcement.md](https://github.com/sase-org/sase--plans/blob/main/202612/bead_return_enforcement.md)
 
 ## Description
 
 core-update: guard every transition to a done close in the locked Rust update mutation, verify evidence syntax on new returns and test atomic refusal and exemptions.
+
+## Notes
+
+[2026-12-16T18:29:05Z · sase-1yx.6.1.7.1.1--1] Verified core-update: notes_update done-close guard with is_new_done_close, mutate_commands usage_error mapping for fast updates/closes, strict evidence-kind checks on new return records; new dual-mode mutation, CLI, and binding tests. Evidence: sase-core commit 75538db2, sase tool run check exit 0 (run 4368e97f398e3ac49b00aeab794f0cfe), focused sase_core bead::mutation suite 282 passed, epic-symbols clean.
 
 ## Dependencies
 
@@ -19,4 +23,10 @@ core-update: guard every transition to a done close in the locked Rust update mu
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1yx.6.1.7.1.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.6.1.7.1.1.md) | [sase-1yx.6.1.7.1.1](sase-1yx.6.1.7.1.1.md) | 0 |
+| [bbugyi200.athena.sase-1yx.6.1.7.1.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.6.1.7.1.1.md) | [sase-1yx.6.1.7.1.1](sase-1yx.6.1.7.1.1.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@75538db`](https://github.com/sase-org/sase-core/commit/75538db216ff686db0538f48d03eba134c07ac79) | feat(beads): enforce return contract on status updates and evidence kinds | [sase-1yx.6.1.7.1.1](sase-1yx.6.1.7.1.1.md) | 2026-12-16 13:12:28 EST |
