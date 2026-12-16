@@ -17,7 +17,7 @@ install-gate: record the ROLLOUT MANIFEST on sase-1yx.2, close this phase, then 
 - **Depends on:** [sase-1yx.2.1.2](sase-1yx.2.1.2.md) ◐ · ⧖ 2026-12-15
 - **Depends on:** [sase-1yx.2.1.3](sase-1yx.2.1.3.md) ✓ · ⧖ 2026-12-15
 - **Depends on:** [sase-1yx.2.1.4](sase-1yx.2.1.4.md) ◐ · ⧖ 2026-12-15
-- **Depends on:** [sase-1yx.2.1.5](sase-1yx.2.1.5.md) ◐ · ⧖ 2026-12-15
+- **Depends on:** [sase-1yx.2.1.5](sase-1yx.2.1.5.md) ✓ · ⧖ 2026-12-15
 - **Depends on:** [sase-1yx.2.1.6](sase-1yx.2.1.6.md) ✓ · ⧖ 2026-12-15
 - **Depends on:** [sase-1yx.2.1.7](sase-1yx.2.1.7.md) ✓ · ⧖ 2026-12-15
 
