@@ -26,7 +26,7 @@ chip-states: render Queued, Needs you, Held · reason, Failed · reason and Chec
 ## Dependencies
 
 - **Depends on:** [sase-1yx.4.1.4](sase-1yx.4.1.4.md) ✓ · ⧖ 2026-12-15
-- **Blocks:** [sase-1yx.4.1.9](sase-1yx.4.1.9.md) ◐ · ⧖ 2026-12-15
+- **Blocks:** [sase-1yx.4.1.9](sase-1yx.4.1.9.md) ✓ · ⧖ 2026-12-15
 
 ## Agents
 
