@@ -179,7 +179,7 @@ flowchart TD
 | [bbugyi200.athena.sase-1yx.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.2.md) | [sase-1yx.2](sase-1yx.2.md) | 0 |
 | [bbugyi200.athena.sase-1yx.2.1.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.2.1.1.md) | [sase-1yx.2.1.1](sase-1yx.2.1.1.md) | 0 |
 | [bbugyi200.athena.sase-1yx.2.1.1.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.1.1.1/README.md) | [sase-1yx.2.1.1.1.1](sase-1yx.2.1.1.1.1.md) | 2 |
-| [bbugyi200.athena.sase-1yx.2.1.1.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.1.1.2/README.md) | [sase-1yx.2.1.1.1.2](sase-1yx.2.1.1.1.2.md) | 0 |
+| [bbugyi200.athena.sase-1yx.2.1.1.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.1.1.2/README.md) | [sase-1yx.2.1.1.1.2](sase-1yx.2.1.1.1.2.md) | 1 |
 | [bbugyi200.athena.sase-1yx.2.1.1.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.1.1.3/README.md) | [sase-1yx.2.1.1.1.3](sase-1yx.2.1.1.1.3.md) | 0 |
 | [bbugyi200.athena.sase-1yx.2.1.1.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.1.1.4/README.md) | [sase-1yx.2.1.1.1.4](sase-1yx.2.1.1.1.4.md) | 0 |
 | [bbugyi200.athena.sase-1yx.2.1.1.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.1.1.land/README.md) | [sase-1yx.2.1.1.1](sase-1yx.2.1.1.1.md) | 0 |
@@ -226,3 +226,4 @@ flowchart TD
 | sase | [`d579004`](https://github.com/sase-org/sase/commit/d579004b2c7f5ac5d2c91a8078773d9311c215cd) | docs(wait): describe cross-project routing for bead= waits | [sase-1yx.2.1.7](sase-1yx.2.1.7.md) | 2026-12-15 19:38:44 EST |
 | sase-core | [`sase-core@b2b07fc`](https://github.com/sase-org/sase-core/commit/b2b07fc402b765cb66fa85690080f8b89ca467a0) | feat(bead): add the epic re-arm reducer and epic\_rearm\_evaluate binding | [sase-1yx.2.1.1.1.1](sase-1yx.2.1.1.1.1.md) | 2026-12-15 20:34:26 EST |
 | sase | [`93b59ce`](https://github.com/sase-org/sase/commit/93b59ce8771d14149e33395492e680f30d15f931) | feat(core): add the epic re-arm facade over the sase-core reducer | [sase-1yx.2.1.1.1.1](sase-1yx.2.1.1.1.1.md) | 2026-12-15 20:36:18 EST |
+| sase | [`62abb2c`](https://github.com/sase-org/sase/commit/62abb2c00a1a9175584232a2310f59cda8e9ee0d) | feat(bead): re-arm reboot-killed epic waiters through a durable guarded proc | [sase-1yx.2.1.1.1.2](sase-1yx.2.1.1.1.2.md) | 2026-12-15 21:56:11 EST |

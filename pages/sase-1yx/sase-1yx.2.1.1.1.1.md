@@ -39,3 +39,15 @@ core-reducer: a pure sase-core reducer classifies each open epic's waiter facts 
 |---|---|---|---|---|
 | sase-core | [`sase-core@b2b07fc`](https://github.com/sase-org/sase-core/commit/b2b07fc402b765cb66fa85690080f8b89ca467a0) | feat(bead): add the epic re-arm reducer and epic\_rearm\_evaluate binding | [sase-1yx.2.1.1.1.1](sase-1yx.2.1.1.1.1.md) | 2026-12-15 20:34:26 EST |
 | sase | [`93b59ce`](https://github.com/sase-org/sase/commit/93b59ce8771d14149e33395492e680f30d15f931) | feat(core): add the epic re-arm facade over the sase-core reducer | [sase-1yx.2.1.1.1.1](sase-1yx.2.1.1.1.1.md) | 2026-12-15 20:36:18 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1yx.2.1.1.1.1][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.1.1.1/README.md
+
+<!-- sase:referenced-by:end -->

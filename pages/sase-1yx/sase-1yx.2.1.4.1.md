@@ -7,6 +7,18 @@
 **Created:** 2026-12-15 20:09:27 EST
 **Plan:** [202612/gate\_kill\_guard.md](https://github.com/sase-org/sase--plans/blob/main/202612/gate_kill_guard.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/gate_kill_guard.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202612/gate_kill_guard.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 No kill of an agent, session, clan, group, panel, or marked set signals a gate turn's decision run, its option command, or the follow-up it launched; a running gate decision stops only through its own gate row

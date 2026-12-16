@@ -35,8 +35,10 @@ bob-guard: route every remaining vault writer that can add an #agent family tag 
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1yx.4.1.2][1] | Check for prior notes on this phase | 2 |
+| read-by | [agent:sase-1yx.4.1.1][1] | check sibling phase status to avoid conflicts | 1 |
+| read-by | [agent:sase-1yx.4.1.2][2] | Check for prior notes on this phase | 2 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.2/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.1/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.2/README.md
 
 <!-- sase:referenced-by:end -->
