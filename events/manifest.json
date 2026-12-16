@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "stream_count": 2861,
+  "stream_count": 2862,
   "generated_from": "issues.jsonl",
   "migration_tool": "sase-core bead events"
 }

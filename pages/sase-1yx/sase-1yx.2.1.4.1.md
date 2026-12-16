@@ -1,0 +1,12 @@
+# Bead: sase-1yx.2.1.4.1 — Gate kill guard · killing an agent row never kills a live gate turn
+
+[Bead Pages](../README.md) / [sase-1yx.2.1.4](sase-1yx.2.1.4.md) / sase-1yx.2.1.4.1
+
+**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-1yx.2.1.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.2.1.4.md) · **Assignee:** `sase-1yx.2.1.4.1.land`
+**Created:** 2026-12-15 20:09:27 EST
+**Plan:** [202612/gate\_kill\_guard.md](https://github.com/sase-org/sase--plans/blob/main/202612/gate_kill_guard.md)
+
+## Description
+
+No kill of an agent, session, clan, group, panel, or marked set signals a gate turn's decision run, its option command, or the follow-up it launched; a running gate decision stops only through its own gate row
