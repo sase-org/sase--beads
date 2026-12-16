@@ -26,7 +26,7 @@ settlement: gather session-span facts, call the core projection once per settled
 - **Depends on:** [sase-1yu.1](sase-1yu.1.md) ✓ · ⧖ 2026-12-15
 - **Depends on:** [sase-1yu.2](sase-1yu.2.md) ✓ · ⧖ 2026-12-15
 - **Blocks:** [sase-1yu.4](sase-1yu.4.md) ✓ · ⧖ 2026-12-15
-- **Blocks:** [sase-1yu.5](sase-1yu.5.md) ◐ · ⧖ 2026-12-15
+- **Blocks:** [sase-1yu.5](sase-1yu.5.md) ✓ · ⧖ 2026-12-15
 - **Blocks:** [sase-1yu.6](sase-1yu.6.md) ✓ · ⧖ 2026-12-15
 
 ## Agents
@@ -48,7 +48,9 @@ settlement: gather session-span facts, call the core projection once per settled
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1yu.3][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-1yu.5][2] | Check settlement record shape and sibling phase progress for coordination | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.3/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.5/README.md
 
 <!-- sase:referenced-by:end -->

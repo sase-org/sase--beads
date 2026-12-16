@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-1yu](README.md) / sase-1yu.5
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.6w.plan](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.research.6w.plan.md) · **Assignee:** `sase-1yu.5` · **Size:** medium
-**Created:** 2026-12-15 13:01:32 EST
+**Created:** 2026-12-15 13:01:32 EST · **Closed:** 2026-12-15 18:11:02 EST
 **Plan:** [202612/expected\_commit\_policy.md](https://github.com/sase-org/sase--plans/blob/main/202612/expected_commit_policy.md)
 
 ## Description
@@ -23,10 +23,12 @@ notify-and-records: notify on loud statuses, note the assigned bead, and add a c
 
 [2026-12-15T23:07:19Z · sase-1yu.5] VERIFIED (notify-and-records): behind expected_commit_policy, settlement now publishes each non-pending outcome once per assignment — loud statuses (blocked/incomplete/unexplained) send one "commit-expectation" notification (JumpToAgent); explained/unexplained outcomes append one "NO COMMIT (<kind>): <detail> (agent <name>)" note to the assigned bead through the machine bead-store lane (new commit_commit_expectation_note); claims live in the assignment ledger "published" block, so replays, retries, and re-settled turns never repeat. Surfaces: ⊛ FINAL receipt line (amber ⚠ loud, dim ○ neutral, nothing for met/pending/unstamped; read via the stat-keyed artifact-file cache), "Commit expectation:" line in sase agent show, COMMIT EXPECTATION line plus top-level commit_expectation JSON block in sase final status (newest settlement via the ledger). Docs: new reference/agents/commit-expectation.md (incl. sase var list --key NO_COMMIT_REASON), receipt sentence in agent-statuses.md (kept at the 6,000-word cap), sase final status help. Tests: tests/test_commit_expectation_publish.py, tests/test_commit_expectation_surfaces.py, tests/ace/tui/widgets/test_commit_expectation_receipt.py (both flag states). sase tool run check 6e3bca65: every lint/docs/validation stage green; 66287 tests passed, 1 failure = known full-lane flake sase-1vx (passes isolated). Close routed through the host commit (bead_action close).
 
+[2026-12-15T23:11:02Z · sase-1yu.5] Closed by explicit `sase stitch create -B close` after create_commit landed 752223b858 ("feat(finalizers): surface settled commit expectations on every surface"). The commit author requested bead completion after verifying the bead scope. Reopen with `sase bead open sase-1yu.5` if more work remains.
+
 ## Dependencies
 
 - **Depends on:** [sase-1yu.3](sase-1yu.3.md) ✓ · ⧖ 2026-12-15
-- **Blocks:** [sase-1yu.9](sase-1yu.9.md) ◐ · ⧖ 2026-12-15
+- **Blocks:** [sase-1yu.9](sase-1yu.9.md) ✓ · ⧖ 2026-12-15
 
 ## Agents
 
@@ -47,7 +49,9 @@ notify-and-records: notify on loud statuses, note the assigned bead, and add a c
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1yu.3][1] | Check whether dependent phases are running concurrently and what record shape they expect | 1 |
+| read-by | [agent:sase-1yu.5][2] | Need the phase scope and design file | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.3/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.5/README.md
 
 <!-- sase:referenced-by:end -->

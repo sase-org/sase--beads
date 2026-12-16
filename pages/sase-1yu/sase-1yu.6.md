@@ -26,7 +26,7 @@ agent-guidance: publish a commit_expectation advisory with the fix-or-gate ladde
 ## Dependencies
 
 - **Depends on:** [sase-1yu.3](sase-1yu.3.md) ✓ · ⧖ 2026-12-15
-- **Blocks:** [sase-1yu.9](sase-1yu.9.md) ◐ · ⧖ 2026-12-15
+- **Blocks:** [sase-1yu.9](sase-1yu.9.md) ✓ · ⧖ 2026-12-15
 
 ## Agents
 
@@ -47,9 +47,11 @@ agent-guidance: publish a commit_expectation advisory with the fix-or-gate ladde
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1yu.3][1] | Check whether dependent phases are running concurrently and what record shape they expect | 1 |
-| read-by | [agent:sase-1yu.6][2] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-1yu.5][2] | Check settlement record shape and sibling phase progress for coordination | 1 |
+| read-by | [agent:sase-1yu.6][3] | Need the phase scope and design file | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.3/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.6/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.5/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.6/README.md
 
 <!-- sase:referenced-by:end -->

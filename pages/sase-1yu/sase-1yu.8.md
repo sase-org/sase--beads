@@ -21,7 +21,7 @@ optout-launch: carry expect_commit from approved plans to the launch stamp as mo
 
 - **Depends on:** [sase-1yu.2](sase-1yu.2.md) ✓ · ⧖ 2026-12-15
 - **Depends on:** [sase-1yu.7](sase-1yu.7.md) ✓ · ⧖ 2026-12-15
-- **Blocks:** [sase-1yu.9](sase-1yu.9.md) ◐ · ⧖ 2026-12-15
+- **Blocks:** [sase-1yu.9](sase-1yu.9.md) ✓ · ⧖ 2026-12-15
 
 ## Agents
 
