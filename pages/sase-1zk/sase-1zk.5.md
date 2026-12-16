@@ -15,3 +15,9 @@ tui-gc-flake: fix sase-1v2 at the active_worker ContextVar pin, fix sase-1vx too
 
 - **Depends on:** [sase-1zk.4](sase-1zk.4.md) ◐ · ⧖ 2026-12-16
 - **Blocks:** [sase-1zk.6](sase-1zk.6.md) ◐ · ⧖ 2026-12-16
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1zk.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zk.5/README.md) | [sase-1zk.5](sase-1zk.5.md) | 0 |

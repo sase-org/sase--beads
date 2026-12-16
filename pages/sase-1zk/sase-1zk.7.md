@@ -15,3 +15,9 @@ gate-decisions: sase-1z6 omitted-timeout semantics for turn-backed gates, and sa
 
 - **Depends on:** [sase-1zk.6](sase-1zk.6.md) ◐ · ⧖ 2026-12-16
 - **Blocks:** [sase-1zk.8](sase-1zk.8.md) ◐ · ⧖ 2026-12-16
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1zk.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zk.7/README.md) | [sase-1zk.7](sase-1zk.7.md) | 0 |

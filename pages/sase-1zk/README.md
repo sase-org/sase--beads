@@ -7,6 +7,18 @@
 **Created:** 2026-12-16 10:37:02 EST
 **Plan:** [202612/master\_gate\_green\_codex\_cliff\_round.md](https://github.com/sase-org/sase--plans/blob/main/202612/master_gate_green_codex_cliff_round.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/master_gate_green_codex_cliff_round.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202612/master_gate_green_codex_cliff_round.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Master Gate passes on push again, the Codex catalog survives the 2026-12-23 model retirement, the two top check-lane flakes and triage starvation stop burning agent time, human decisions and concurrent writes are no longer silently lost, and Full CI visual-test is green. The epic lander verifies every fix and closes 15 task beads, plus up to 6 already-fixed hygiene beads.
@@ -15,15 +27,15 @@ Master Gate passes on push again, the Codex catalog survives the 2026-12-23 mode
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [sase-1zk.1](sase-1zk.1.md) | Remove every deterministic Master Gate red | ◐ in_progress | small | 2026-12-16 | 0 | 0 |
-| [sase-1zk.2](sase-1zk.2.md) | Stop the sase\_subdir monkeypatch leaking into typed launches | ◐ in_progress | medium | 2026-12-16 | 0 | 0 |
-| [sase-1zk.3](sase-1zk.3.md) | Reconcile the Codex catalog before the 2026-12-23 retirement | ◐ in_progress | medium | 2026-12-16 | 0 | 0 |
-| [sase-1zk.4](sase-1zk.4.md) | Triage names the owning bead under load | ◐ in_progress | medium | 2026-12-16 | 0 | 0 |
-| [sase-1zk.5](sase-1zk.5.md) | Break the Textual worker pin behind the TUI GC flakes | ◐ in_progress | large | 2026-12-16 | 0 | 0 |
-| [sase-1zk.6](sase-1zk.6.md) | Service-host registry test never kills its xdist worker | ◐ in_progress | small | 2026-12-16 | 0 | 0 |
-| [sase-1zk.7](sase-1zk.7.md) | No silently lost human decisions | ◐ in_progress | medium | 2026-12-16 | 0 | 0 |
-| [sase-1zk.8](sase-1zk.8.md) | Unique temp names for the four colliding atomic writers | ◐ in_progress | large | 2026-12-16 | 0 | 0 |
-| [sase-1zk.9](sase-1zk.9.md) | Restore the MONITOR TURN heading in the Full CI visual test | ◐ in_progress | large | 2026-12-16 | 0 | 0 |
+| [sase-1zk.1](sase-1zk.1.md) | Remove every deterministic Master Gate red | ◐ in_progress | small | 2026-12-16 | 1 | 1 |
+| [sase-1zk.2](sase-1zk.2.md) | Stop the sase\_subdir monkeypatch leaking into typed launches | ◐ in_progress | medium | 2026-12-16 | 1 | 0 |
+| [sase-1zk.3](sase-1zk.3.md) | Reconcile the Codex catalog before the 2026-12-23 retirement | ◐ in_progress | medium | 2026-12-16 | 1 | 0 |
+| [sase-1zk.4](sase-1zk.4.md) | Triage names the owning bead under load | ◐ in_progress | medium | 2026-12-16 | 1 | 0 |
+| [sase-1zk.5](sase-1zk.5.md) | Break the Textual worker pin behind the TUI GC flakes | ◐ in_progress | large | 2026-12-16 | 1 | 0 |
+| [sase-1zk.6](sase-1zk.6.md) | Service-host registry test never kills its xdist worker | ◐ in_progress | small | 2026-12-16 | 1 | 0 |
+| [sase-1zk.7](sase-1zk.7.md) | No silently lost human decisions | ◐ in_progress | medium | 2026-12-16 | 1 | 0 |
+| [sase-1zk.8](sase-1zk.8.md) | Unique temp names for the four colliding atomic writers | ◐ in_progress | large | 2026-12-16 | 1 | 0 |
+| [sase-1zk.9](sase-1zk.9.md) | Restore the MONITOR TURN heading in the Full CI visual test | ◐ in_progress | large | 2026-12-16 | 1 | 0 |
 
 ## Lineage
 
@@ -57,3 +69,24 @@ flowchart TD
     n7 -.-> n8
     n8 -.-> n9
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1zk.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1zk.1.md) | [sase-1zk.1](sase-1zk.1.md) | 1 |
+| [bbugyi200.athena.sase-1zk.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zk.2/README.md) | [sase-1zk.2](sase-1zk.2.md) | 0 |
+| [bbugyi200.athena.sase-1zk.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zk.3/README.md) | [sase-1zk.3](sase-1zk.3.md) | 0 |
+| [bbugyi200.athena.sase-1zk.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zk.4/README.md) | [sase-1zk.4](sase-1zk.4.md) | 0 |
+| [bbugyi200.athena.sase-1zk.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zk.5/README.md) | [sase-1zk.5](sase-1zk.5.md) | 0 |
+| [bbugyi200.athena.sase-1zk.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zk.6/README.md) | [sase-1zk.6](sase-1zk.6.md) | 0 |
+| [bbugyi200.athena.sase-1zk.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zk.7/README.md) | [sase-1zk.7](sase-1zk.7.md) | 0 |
+| [bbugyi200.athena.sase-1zk.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zk.8/README.md) | [sase-1zk.8](sase-1zk.8.md) | 0 |
+| [bbugyi200.athena.sase-1zk.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zk.9/README.md) | [sase-1zk.9](sase-1zk.9.md) | 0 |
+| [bbugyi200.athena.sase-1zk.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zk.land/README.md) | [sase-1zk](README.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`03884bc`](https://github.com/sase-org/sase/commit/03884bc754568722ea199f3be2d4e379abab5153) | test(ci-reds): fix deterministic Master Gate reds for xdist, argparse, stdin, socket path | [sase-1zk.1](sase-1zk.1.md) | 2026-12-16 11:17:03 EST |

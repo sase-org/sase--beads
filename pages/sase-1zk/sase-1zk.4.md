@@ -15,3 +15,9 @@ triage-owners: sase-1zd gives owner-candidate lookup its own budget or runs gath
 
 - **Depends on:** [sase-1zk.3](sase-1zk.3.md) ◐ · ⧖ 2026-12-16
 - **Blocks:** [sase-1zk.5](sase-1zk.5.md) ◐ · ⧖ 2026-12-16
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1zk.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zk.4/README.md) | [sase-1zk.4](sase-1zk.4.md) | 0 |

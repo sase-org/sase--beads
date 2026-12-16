@@ -15,3 +15,9 @@ codex-catalog: sase-1yr and sase-1l0 — add the live gpt-6.x models, drop the r
 
 - **Depends on:** [sase-1zk.2](sase-1zk.2.md) ◐ · ⧖ 2026-12-16
 - **Blocks:** [sase-1zk.4](sase-1zk.4.md) ◐ · ⧖ 2026-12-16
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1zk.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zk.3/README.md) | [sase-1zk.3](sase-1zk.3.md) | 0 |

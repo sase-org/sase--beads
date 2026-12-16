@@ -14,3 +14,9 @@ visual-monitor-turn: sase-1yf — bisect to the first bad commit, fix a real reg
 ## Dependencies
 
 - **Depends on:** [sase-1zk.8](sase-1zk.8.md) ◐ · ⧖ 2026-12-16
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1zk.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zk.9/README.md) | [sase-1zk.9](sase-1zk.9.md) | 0 |

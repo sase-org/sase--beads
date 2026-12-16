@@ -15,3 +15,9 @@ atomic-writers: sase-1yj moves the four fixed- or PID-named writers onto the sha
 
 - **Depends on:** [sase-1zk.7](sase-1zk.7.md) ◐ · ⧖ 2026-12-16
 - **Blocks:** [sase-1zk.9](sase-1zk.9.md) ◐ · ⧖ 2026-12-16
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1zk.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zk.8/README.md) | [sase-1zk.8](sase-1zk.8.md) | 0 |

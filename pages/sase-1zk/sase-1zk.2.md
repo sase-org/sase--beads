@@ -15,3 +15,9 @@ order-leak: fix sase-1vj, where the hijack-recover Flow patch of paths.sase_subd
 
 - **Depends on:** [sase-1zk.1](sase-1zk.1.md) ◐ · ⧖ 2026-12-16
 - **Blocks:** [sase-1zk.3](sase-1zk.3.md) ◐ · ⧖ 2026-12-16
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1zk.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zk.2/README.md) | [sase-1zk.2](sase-1zk.2.md) | 0 |
