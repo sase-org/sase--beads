@@ -20,4 +20,10 @@ return-command: advance the core pin, expose return and stamp on reads, add the 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1yx.6.1.7.1.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.6.1.7.1.2.md) | [sase-1yx.6.1.7.1.2](sase-1yx.6.1.7.1.2.md) | 0 |
+| [bbugyi200.athena.sase-1yx.6.1.7.1.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.6.1.7.1.2.md) | [sase-1yx.6.1.7.1.2](sase-1yx.6.1.7.1.2.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`fa10cef`](https://github.com/sase-org/sase/commit/fa10cef62cfb4db3b29f5d44a38391ddea77d38d) | feat(bead): record and display returns through the CLI | [sase-1yx.6.1.7.1.2](sase-1yx.6.1.7.1.2.md) | 2026-12-16 17:56:51 EST |

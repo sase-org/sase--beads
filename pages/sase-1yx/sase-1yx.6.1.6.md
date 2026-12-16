@@ -34,3 +34,15 @@ sase-admission: create the approved_launch beta flag, run admission on the TaskT
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`3b07b83`](https://github.com/sase-org/sase/commit/3b07b83a02fbaf535f3986465293a04ebf4cb12d) | feat(bead): add approved-launch admission phase with flag, tick, and CLI | [sase-1yx.6.1.6](sase-1yx.6.1.6.md) | 2026-12-16 16:47:46 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1yx.6.1.6][1] | Need full bead JSON including notes and design | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.6/README.md
+
+<!-- sase:referenced-by:end -->

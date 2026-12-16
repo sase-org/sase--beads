@@ -126,3 +126,4 @@
 | sase-core | [`sase-core@45f8d41`](https://github.com/sase-org/sase-core/commit/45f8d41f349968c5659db114627906a1f5cfd12e) | feat(agent-scan): add host completion verdict API | [sase-1yx.6.1.4](sase-1yx.6.1.4.md) | 2026-12-16 14:08:37 EST |
 | sase | [`b3d4a03`](https://github.com/sase-org/sase/commit/b3d4a0349c47c5fb587c0ab481277a207dcd21b6) | feat(agent): add host completion lookup and settlement | [sase-1yx.6.1.4](sase-1yx.6.1.4.md) | 2026-12-16 14:10:59 EST |
 | sase | [`3b07b83`](https://github.com/sase-org/sase/commit/3b07b83a02fbaf535f3986465293a04ebf4cb12d) | feat(bead): add approved-launch admission phase with flag, tick, and CLI | [sase-1yx.6.1.6](sase-1yx.6.1.6.md) | 2026-12-16 16:47:46 EST |
+| sase | [`fa10cef`](https://github.com/sase-org/sase/commit/fa10cef62cfb4db3b29f5d44a38391ddea77d38d) | feat(bead): record and display returns through the CLI | [sase-1yx.6.1.7.1.2](sase-1yx.6.1.7.1.2.md) | 2026-12-16 17:56:51 EST |

@@ -38,7 +38,9 @@ core-admission: add the approved-launch domain in sase-core: grant and source-re
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1yx.6.1.2][1] | Need the phase scope, design file, recorded notes, and epic decisions | 2 |
+| read-by | [agent:sase-1yx.6.1.6][2] | check core-admission dependency deliverables | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.2/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.6/README.md
 
 <!-- sase:referenced-by:end -->
