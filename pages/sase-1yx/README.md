@@ -82,13 +82,13 @@
 | [bbugyi200.athena.sase-1yx.4.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.land/README.md) | [sase-1yx.4.1](sase-1yx.4.1.md) | 1 |
 | [bbugyi200.athena.sase-1yx.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.5.md) | [sase-1yx.5](sase-1yx.5.md) | 0 |
 | [bbugyi200.athena.sase-1yx.6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.6.md) | [sase-1yx.6](sase-1yx.6.md) | 0 |
-| [bbugyi200.athena.sase-1yx.6.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.1/README.md) | [sase-1yx.6.1.1](sase-1yx.6.1.1.md) | 1 |
+| [bbugyi200.athena.sase-1yx.6.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.1/README.md) | [sase-1yx.6.1.1](sase-1yx.6.1.1.md) | 2 |
 | [bbugyi200.athena.sase-1yx.6.1.10](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.10/README.md) | [sase-1yx.6.1.10](sase-1yx.6.1.10.md) | 0 |
 | [bbugyi200.athena.sase-1yx.6.1.11](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.11/README.md) | [sase-1yx.6.1.11](sase-1yx.6.1.11.md) | 0 |
 | [bbugyi200.athena.sase-1yx.6.1.12](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.12/README.md) | [sase-1yx.6.1.12](sase-1yx.6.1.12.md) | 0 |
 | [bbugyi200.athena.sase-1yx.6.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.2/README.md) | [sase-1yx.6.1.2](sase-1yx.6.1.2.md) | 1 |
 | [bbugyi200.athena.sase-1yx.6.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.3/README.md) | [sase-1yx.6.1.3](sase-1yx.6.1.3.md) | 1 |
-| [bbugyi200.athena.sase-1yx.6.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.4/README.md) | [sase-1yx.6.1.4](sase-1yx.6.1.4.md) | 1 |
+| [bbugyi200.athena.sase-1yx.6.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.4/README.md) | [sase-1yx.6.1.4](sase-1yx.6.1.4.md) | 2 |
 | [bbugyi200.athena.sase-1yx.6.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.5/README.md) | [sase-1yx.6.1.5](sase-1yx.6.1.5.md) | 0 |
 | [bbugyi200.athena.sase-1yx.6.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.6/README.md) | [sase-1yx.6.1.6](sase-1yx.6.1.6.md) | 0 |
 | [bbugyi200.athena.sase-1yx.6.1.7](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.6.1.7.md) | [sase-1yx.6.1.7](sase-1yx.6.1.7.md) | 0 |
@@ -122,4 +122,6 @@
 | sase-core | [`sase-core@6b72724`](https://github.com/sase-org/sase-core/commit/6b7272465d9d1eeae2c3fdec117ce8334ba10281) | feat(beads): add bead return record and close.require\_evidence | [sase-1yx.6.1.3](sase-1yx.6.1.3.md) | 2026-12-16 12:08:13 EST |
 | sase-core | [`sase-core@75538db`](https://github.com/sase-org/sase-core/commit/75538db216ff686db0538f48d03eba134c07ac79) | feat(beads): enforce return contract on status updates and evidence kinds | [sase-1yx.6.1.7.1.1](sase-1yx.6.1.7.1.1.md) | 2026-12-16 13:12:28 EST |
 | sase-core | [`sase-core@3fb4d4f`](https://github.com/sase-org/sase-core/commit/3fb4d4f70585db4e48c58cd3379982e5261e9ffd) | feat(bead): expose active\_blocker\_ids through PyO3 | [sase-1yx.6.1.1](sase-1yx.6.1.1.md) | 2026-12-16 13:41:52 EST |
+| sase | [`36b700c`](https://github.com/sase-org/sase/commit/36b700c4bb5febee8ef841c81af951ed0cc26687) | feat(bead): refuse task launch when a bead has active blockers | [sase-1yx.6.1.1](sase-1yx.6.1.1.md) | 2026-12-16 13:47:50 EST |
 | sase-core | [`sase-core@45f8d41`](https://github.com/sase-org/sase-core/commit/45f8d41f349968c5659db114627906a1f5cfd12e) | feat(agent-scan): add host completion verdict API | [sase-1yx.6.1.4](sase-1yx.6.1.4.md) | 2026-12-16 14:08:37 EST |
+| sase | [`b3d4a03`](https://github.com/sase-org/sase/commit/b3d4a0349c47c5fb587c0ab481277a207dcd21b6) | feat(agent): add host completion lookup and settlement | [sase-1yx.6.1.4](sase-1yx.6.1.4.md) | 2026-12-16 14:10:59 EST |
