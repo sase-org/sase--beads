@@ -34,7 +34,7 @@ Check: monitor's inner `sase tool run check` f413f4ef43a9c71d1a86f2ccc8149754 fa
 ## Dependencies
 
 - **Depends on:** [sase-1zk.4](sase-1zk.4.md) ✓ · ⧖ 2026-12-16
-- **Blocks:** [sase-1zk.6](sase-1zk.6.md) ◐ · ⧖ 2026-12-16
+- **Blocks:** [sase-1zk.6](sase-1zk.6.md) ✓ · ⧖ 2026-12-16
 
 ## Agents
 
@@ -48,3 +48,15 @@ Check: monitor's inner `sase tool run check` f413f4ef43a9c71d1a86f2ccc8149754 fa
 |---|---|---|---|---|
 | sase | [`e5950cc`](https://github.com/sase-org/sase/commit/e5950cc8bd9a404a09aa1eda6f0a02826e0b5d83) | fix(tui): release prompt-finalizers worker from the pool thread | [sase-1zk.5](sase-1zk.5.md) | 2026-12-16 15:21:01 EST |
 | sase | [`772d8ec`](https://github.com/sase-org/sase/commit/772d8ec85240f7dfa24b36c3baf19994232a3e2a) | fix(tui): type prompt-finalizers async worker for Textual stubs | [sase-1zk.5](sase-1zk.5.md) | 2026-12-16 16:49:27 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1zk.5--1][1] | Finish sase-1zk.5 verification; need current status, notes, and epic-symbol leftovers | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1zk.5.md
+
+<!-- sase:referenced-by:end -->
