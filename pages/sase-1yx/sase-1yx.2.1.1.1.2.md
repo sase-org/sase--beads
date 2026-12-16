@@ -7,6 +7,20 @@
 **Created:** 2026-12-15 17:47:07 EST · **Closed:** 2026-12-15 21:57:43 EST
 **Plan:** [202612/rearm\_dead\_epic\_waiters.md](https://github.com/sase-org/sase--plans/blob/main/202612/rearm_dead_epic_waiters.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:sase-1z9][1] | Proposing phase recorded the one loaded-lane failure and the later passes |
+
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1z9/README.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 rearm-submit: sase collects one epic's slot facts, submits one durable `sase bead work <epic> --yes-to-all` proc per (epic, boot) through the shared recovery claim, and bead work re-checks the re-arm verdict before any cleanup or launch.

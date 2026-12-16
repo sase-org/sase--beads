@@ -11,6 +11,14 @@
 
 exit-proof: one real-process test kills the creator by every path while a fixture decision run, its option command, and a parented follow-up are live, and all three survive; then record DEV-CLOSE: dev-f on sase-1yx.2.
 
+## Notes
+
+[2026-12-16T12:33:25Z · sase-1yx.2.1.4.1.3] PROPOSED FOLLOW-UP: gate cancel never interrupts an executing decision — the log.py docstring says sase gate can interrupt a runaway command, but cancel_gate_turn refuses once an accepted receipt exists
+
+[2026-12-16T12:33:32Z · sase-1yx.2.1.4.1.3] PROPOSED FOLLOW-UP: move bulk-cleanup gate and named-proc exclusion into the sase-core cleanup planner wire (rust-core-required litmus) — TUI partition_live_decision_gates and partition_named_procs still sit in Python, so a non-TUI frontend would reimplement them
+
+[2026-12-16T12:33:38Z · sase-1yx.2.1.4.1.3] PROPOSED FOLLOW-UP: monitor members inherit the creator launch_scratch_key — already recorded on sase-1yx.2.1.4.1.1; create_agent_session_turn_member still copies it for every non-gate role
+
 ## Dependencies
 
 - **Depends on:** [sase-1yx.2.1.4.1.1](sase-1yx.2.1.4.1.1.md) ✓ · ⧖ 2026-12-15

@@ -13,7 +13,7 @@ lost-monitors: every monitor lost to a reboot posts one notice naming its recove
 
 ## Dependencies
 
-- **Depends on:** [sase-1yx.2.1.1](sase-1yx.2.1.1.md) ◐ · ⧖ 2026-12-15
+- **Depends on:** [sase-1yx.2.1.1](sase-1yx.2.1.1.md) ✓ · ⧖ 2026-12-15
 - **Blocks:** [sase-1yx.2.1.8](sase-1yx.2.1.8.md) ◐ · ⧖ 2026-12-15
 
 ## Agents

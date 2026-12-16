@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/bob_loop_epic2_dispatch.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/bob_loop_epic2_dispatch.md
 
@@ -37,14 +37,16 @@ _Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1yx.4.1.4][1] | Check sibling phase status and bob-anchor notes to build on | 1 |
-| read-by | [agent:sase-1yx.4.1.7][2] | Need parent epic decisions and phase status | 1 |
-| read-by | [agent:sase-1yx.4.1.8][3] | Check sibling phase statuses and notes for bridge-draft context | 1 |
-| read-by | [agent:sase-1yx.4.1.9][4] | Need epic decisions and sibling phase status | 1 |
+| read-by | [agent:sase-1yx.4.1.10][1] | Check sibling phase statuses and notes for the launch-gate phase | 1 |
+| read-by | [agent:sase-1yx.4.1.4][2] | Check sibling phase status and bob-anchor notes to build on | 1 |
+| read-by | [agent:sase-1yx.4.1.7][3] | Need parent epic decisions and phase status | 1 |
+| read-by | [agent:sase-1yx.4.1.8][4] | Check sibling phase statuses and notes for bridge-draft context | 1 |
+| read-by | [agent:sase-1yx.4.1.9][5] | Need epic decisions and sibling phase status | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.4/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.7/README.md
-[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.8/README.md
-[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.9/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.10/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.4/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.7/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.8/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.9/README.md
 
 <!-- sase:referenced-by:end -->

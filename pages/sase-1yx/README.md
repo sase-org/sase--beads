@@ -49,12 +49,12 @@ flowchart TD
     n3["sase-1yx.11: Go live · epic 5 delight [in_progress]"]
     n4["sase-1yx.2: Rails · survive reboots and failed gates for a multi-week run [in_progress]"]
     n5["sase-1yx.2.1: Rails · survive reboots and failed gates for a multi-week run [in_progress]"]
-    n6["sase-1yx.2.1.1: Re-arm dead epic waiters after a reboot [in_progress]"]
-    n7["sase-1yx.2.1.1.1: Rearm · relaunch epic waiters a reboot killed [in_progress]"]
+    n6["sase-1yx.2.1.1: Re-arm dead epic waiters after a reboot [closed]"]
+    n7["sase-1yx.2.1.1.1: Rearm · relaunch epic waiters a reboot killed [closed]"]
     n8["sase-1yx.2.1.1.1.1: sase-core epic re-arm reducer and its Python facade [closed]"]
     n9["sase-1yx.2.1.1.1.2: Re-arm fact collection, durable submission, and launch guard [closed]"]
     n10["sase-1yx.2.1.1.1.3: The epic_rearm scheduler job, notices, report mode, and docs [closed]"]
-    n11["sase-1yx.2.1.1.1.4: Same-boot crash notices and the land-agent jump [in_progress]"]
+    n11["sase-1yx.2.1.1.1.4: Same-boot crash notices and the land-agent jump [closed]"]
     n12["sase-1yx.2.1.2: Reboot-lost monitors notify, and pure sleep monitors re-arm [in_progress]"]
     n13["sase-1yx.2.1.3: An accepted_failed gate takes its declared failed branch [closed]"]
     n14["sase-1yx.2.1.4: Killing an agent row never kills a live gate turn [in_progress]"]
@@ -182,7 +182,7 @@ flowchart TD
 | [bbugyi200.athena.sase-1yx.2.1.1.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.1.1.2/README.md) | [sase-1yx.2.1.1.1.2](sase-1yx.2.1.1.1.2.md) | 1 |
 | [bbugyi200.athena.sase-1yx.2.1.1.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.1.1.3/README.md) | [sase-1yx.2.1.1.1.3](sase-1yx.2.1.1.1.3.md) | 1 |
 | [bbugyi200.athena.sase-1yx.2.1.1.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.1.1.4/README.md) | [sase-1yx.2.1.1.1.4](sase-1yx.2.1.1.1.4.md) | 1 |
-| [bbugyi200.athena.sase-1yx.2.1.1.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.1.1.land/README.md) | [sase-1yx.2.1.1.1](sase-1yx.2.1.1.1.md) | 0 |
+| [bbugyi200.athena.sase-1yx.2.1.1.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.1.1.land/README.md) | [sase-1yx.2.1.1.1](sase-1yx.2.1.1.1.md) | 1 |
 | [bbugyi200.athena.sase-1yx.2.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.2/README.md) | [sase-1yx.2.1.2](sase-1yx.2.1.2.md) | 0 |
 | [bbugyi200.athena.sase-1yx.2.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.3/README.md) | [sase-1yx.2.1.3](sase-1yx.2.1.3.md) | 1 |
 | [bbugyi200.athena.sase-1yx.2.1.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.2.1.4.md) | [sase-1yx.2.1.4](sase-1yx.2.1.4.md) | 0 |
@@ -232,3 +232,4 @@ flowchart TD
 | sase | [`0263557`](https://github.com/sase-org/sase/commit/0263557d84395178f03df0084b007047236b9919) | feat(agent): guard gate-owned processes from non-gate kills | [sase-1yx.2.1.4.1.1](sase-1yx.2.1.4.1.1.md) | 2026-12-15 23:32:10 EST |
 | sase | [`fa5ebf8`](https://github.com/sase-org/sase/commit/fa5ebf84b5cb5ada8dd894ddaa77003bf2496378) | feat(axe): re-arm epic waiters a reboot killed with the epic\_rearm job | [sase-1yx.2.1.1.1.3](sase-1yx.2.1.1.1.3.md) | 2026-12-15 23:33:06 EST |
 | sase | [`3d92f8a`](https://github.com/sase-org/sase/commit/3d92f8a70f15ac6ec603a5c570af81eea26158fa) | feat(axe): post same-boot crash notices and jump re-arm notices to the land agent | [sase-1yx.2.1.1.1.4](sase-1yx.2.1.1.1.4.md) | 2026-12-16 00:44:43 EST |
+| sase--plans | [`sase--plans@b951a5c`](https://github.com/sase-org/sase--plans/commit/b951a5c6371e86a2e99d6cf72ab897f71fe5a613) | chore(plans): mark rearm\_dead\_epic\_waiters epic plan done | [sase-1yx.2.1.1.1](sase-1yx.2.1.1.1.md) | 2026-12-16 07:46:18 EST |
