@@ -14,3 +14,9 @@ row-guard: a live ace-gate claim no longer becomes a hidden killable STARTING ro
 ## Dependencies
 
 - **Blocks:** [sase-1yx.2.1.4.1.3](sase-1yx.2.1.4.1.3.md) ◐ · ⧖ 2026-12-15
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1yx.2.1.4.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.4.1.2/README.md) | [sase-1yx.2.1.4.1.2](sase-1yx.2.1.4.1.2.md) | 0 |

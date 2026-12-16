@@ -10,3 +10,9 @@
 ## Description
 
 No kill of an agent, session, clan, group, panel, or marked set signals a gate turn's decision run, its option command, or the follow-up it launched; a running gate decision stops only through its own gate row
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1yx.2.1.4.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.4.1.land/README.md) | [sase-1yx.2.1.4.1](sase-1yx.2.1.4.1.md) | 0 |

@@ -13,7 +13,7 @@ rearm-submit: sase collects one epic's slot facts, submits one durable `sase bea
 
 ## Dependencies
 
-- **Depends on:** [sase-1yx.2.1.1.1.1](sase-1yx.2.1.1.1.1.md) ◐ · ⧖ 2026-12-15
+- **Depends on:** [sase-1yx.2.1.1.1.1](sase-1yx.2.1.1.1.1.md) ✓ · ⧖ 2026-12-15
 - **Blocks:** [sase-1yx.2.1.1.1.3](sase-1yx.2.1.1.1.3.md) ◐ · ⧖ 2026-12-15
 
 ## Agents
