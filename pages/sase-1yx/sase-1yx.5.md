@@ -50,7 +50,7 @@ rollout-2: one gate installs epic 2, enables the athena routine, and sets dispat
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1yx.5--1][1] | Need the phase scope, epic decisions, design file, and remaining work before carrying out the approved gate | 2 |
-| read-by | [agent:sase-1yx.5--3][1] | Need the exact rollout manifest and accumulated phase notes before verifying or closing | 2 |
+| read-by | [agent:sase-1yx.5--3][1] | Verify the rollout failure and rollback are recorded while the phase remains open | 3 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.5.md
 
