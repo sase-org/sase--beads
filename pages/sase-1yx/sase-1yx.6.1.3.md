@@ -23,7 +23,13 @@ core-return: add the bead return record, the task-type close.require_evidence po
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1yx.6.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.3/README.md) | [sase-1yx.6.1.3](sase-1yx.6.1.3.md) | 0 |
+| [bbugyi200.athena.sase-1yx.6.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.3/README.md) | [sase-1yx.6.1.3](sase-1yx.6.1.3.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@6b72724`](https://github.com/sase-org/sase-core/commit/6b7272465d9d1eeae2c3fdec117ce8334ba10281) | feat(beads): add bead return record and close.require\_evidence | [sase-1yx.6.1.3](sase-1yx.6.1.3.md) | 2026-12-16 12:08:13 EST |
 
 <!-- sase:referenced-by:start -->
 

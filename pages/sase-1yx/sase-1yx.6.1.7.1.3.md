@@ -15,3 +15,9 @@ task-close: stamp the resolved close policy on every typed create, propagate dir
 
 - **Depends on:** [sase-1yx.6.1.7.1.2](sase-1yx.6.1.7.1.2.md) ◐ · ⧖ 2026-12-16
 - **Blocks:** [sase-1yx.6.1.7.1.4](sase-1yx.6.1.7.1.4.md) ◐ · ⧖ 2026-12-16
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1yx.6.1.7.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.7.1.3/README.md) | [sase-1yx.6.1.7.1.3](sase-1yx.6.1.7.1.3.md) | 0 |

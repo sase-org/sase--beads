@@ -7,6 +7,24 @@
 **Created:** 2026-12-16 12:20:43 EST
 **Plan:** [202612/bead\_return\_enforcement.md](https://github.com/sase-org/sase--plans/blob/main/202612/bead_return_enforcement.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/bead_return_enforcement.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202612/bead_return_enforcement.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Workers can record a return and fix a missing one before a done close or a staged completion is accepted.
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1yx.6.1.7.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.7.1.land/README.md) | [sase-1yx.6.1.7.1](sase-1yx.6.1.7.1.md) | 0 |

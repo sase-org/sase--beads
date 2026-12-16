@@ -27,3 +27,15 @@ bob-verbs: add bob agents accept (settles the task through the task-complete eng
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-1yx.6.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.5/README.md) | [sase-1yx.6.1.5](sase-1yx.6.1.5.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1yx.6.1.5][1] | Need the phase scope, design file, notes, and DECISIONS before implementing bob-verbs | 12 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.5/README.md
+
+<!-- sase:referenced-by:end -->

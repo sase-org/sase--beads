@@ -32,7 +32,7 @@ pilot: verify epic 1 is installed on athena, apollo, and the Mac, settle the stu
 
 ## Dependencies
 
-- **Blocks:** [sase-1yx.5](sase-1yx.5.md) ◐ · ⧖ 2026-12-15
+- **Blocks:** [sase-1yx.5](sase-1yx.5.md) ✓ · ⧖ 2026-12-15
 
 ## Agents
 

@@ -15,3 +15,9 @@ preaccept: share a trusted read of bead status and return facts, feed Rust at su
 
 - **Depends on:** [sase-1yx.6.1.7.1.3](sase-1yx.6.1.7.1.3.md) ◐ · ⧖ 2026-12-16
 - **Blocks:** [sase-1yx.6.1.7.1.5](sase-1yx.6.1.7.1.5.md) ◐ · ⧖ 2026-12-16
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1yx.6.1.7.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.7.1.4/README.md) | [sase-1yx.6.1.7.1.4](sase-1yx.6.1.7.1.4.md) | 0 |

@@ -23,7 +23,13 @@ core-admission: add the approved-launch domain in sase-core: grant and source-re
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1yx.6.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.2/README.md) | [sase-1yx.6.1.2](sase-1yx.6.1.2.md) | 0 |
+| [bbugyi200.athena.sase-1yx.6.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.2/README.md) | [sase-1yx.6.1.2](sase-1yx.6.1.2.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@920041f`](https://github.com/sase-org/sase-core/commit/920041f87c40d2b70093615f19ce1212c825f3a5) | feat(bead): add approved-launch journal and evaluator | [sase-1yx.6.1.2](sase-1yx.6.1.2.md) | 2026-12-16 12:07:02 EST |
 
 <!-- sase:referenced-by:start -->
 

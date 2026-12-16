@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-1yx](README.md) / sase-1yx.5
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.1n5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.1n5.md) · **Assignee:** `sase-1yx.5` · **Size:** medium
-**Created:** 2026-12-15 15:40:22 EST
+**Created:** 2026-12-15 15:40:22 EST · **Closed:** 2026-12-16 12:42:02 EST
 **Plan:** [202612/bob\_loop\_umbrella.md](https://github.com/sase-org/sase--plans/blob/main/202612/bob_loop_umbrella.md)
 
 ## Description
@@ -25,6 +25,12 @@ rollout-2: one gate installs epic 2, enables the athena routine, and sets dispat
 
 [2026-12-16T17:27:41Z · sase-1yx.5--1] PROPOSED FOLLOW-UP: Make manual refresh tolerate unnamed STARTING rows — an unrelated row without a name in sase agent list -j -a causes SaseClient.agents() to raise SaseError before any targeted sase bob refresh can run. Keep exact-run safeguards and treat ambiguous rows as unknown.
 
+[2026-12-16T17:29:13Z · sase-1yx.5--1] APPROVED REPAIR · Gate custom-52570522-85ed-4a7b-b79c-8755bae3a874. Published chezmoi 49a5183f after a passing just check (3b851ee733cace2879bd53e9b2197d76). Verified both applied files on Athena. All three hosts pin agents.writer to athena, run sase-bob 23fc15d with the task type and tick entry, meet the Bob revision floor and have 12 matching plugins each. No reinstall or plugin overwrite. Athena alone enables dispatch and the 60 s job, public_ok 6, dispatch_ok 5, all visibility checks passed. Apollo and Mac remain off with empty dispatch_ok and no tick. Restarted Athena scheduler and observed harvest while paused. Two confirmed inactive manual notes refreshed to unknown by exact run, zero other state changes and zero inactive running notes. One live umbrella rearm has different run keys and a pending gate and was deliberately untouched. Rechecked and cleared only the Dec 16 16:21:11 UTC pause. One valid baseline marker, zero baseline tags, current tags, requests, launch attempts, failures or new incidents. Intake on and all 13 doctor checks ok. Three new scheduled ticks still require verification.
+
+[2026-12-16T17:41:42Z · sase-1yx.5--2] ROLLOUT-2 LIVE · Approved repair 49a5183f. Monitor 7h19sbnzx4e1 exited 0. Samples 2, 9 and 15 observed three distinct new scheduled ticks with intake on, harvest, intake and gates present, all quiet. Zero writer refusals, launches, failures or trips. Live recheck passed all 13 doctor checks. Read-only ledger showed one valid meta.baseline_taken_at before monitoring, zero baseline tags, current tags, requests, cumulative launch attempts, failures or ungated launches. Only the cleared Dec 16 16:21:11 UTC pause remains. No new dispatch incident. Zero harvested is expected with no requests. Effective config confirmed the 60 s job and intake enabled only on Athena, 6 public_ok and exactly bob-cli, sase, sase-spotify, tailnet and dev in dispatch_ok. All three writer pins select Athena. Apollo and Mac both have the job disabled, empty dispatch_ok, intake off and no tick. Two old manual notes were refreshed to unknown during repair. The single remaining running note has a live umbrella rearm with a different run key and pending gate. Full lookup passed after one transient unnamed STARTING row cleared. Zero stale running notes, no rearm edit or cross-run credit, and no task settled. No prior confirmation. Sent and verified one success notification with zero duplicates.
+
+[2026-12-16T17:42:02Z · sase-1yx.5--2] Verified Epic 2 live on Athena only. Three distinct quiet scheduled ticks, all 13 doctor checks passed, durable baseline valid, and zero tagged requests, launches, failures, new trips, incidents or stale running notes. The live rearm was preserved. Apollo and Mac remain disabled. Exactly one confirmation verified. No epic symbols remain.
+
 ## Dependencies
 
 - **Depends on:** [sase-1yx.3](sase-1yx.3.md) ✓ · ⧖ 2026-12-15
@@ -43,7 +49,7 @@ rollout-2: one gate installs epic 2, enables the athena routine, and sets dispat
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1yx.5--1][1] | Need the phase scope, epic decisions, design file, and remaining work before carrying out the approved gate | 1 |
+| read-by | [agent:sase-1yx.5--1][1] | Need the phase scope, epic decisions, design file, and remaining work before carrying out the approved gate | 2 |
 | read-by | [agent:sase-1yx.5--3][1] | Need the exact rollout manifest and accumulated phase notes before verifying or closing | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.5.md
