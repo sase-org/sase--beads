@@ -23,7 +23,7 @@ row-guard: a live ace-gate claim no longer becomes a hidden killable STARTING ro
 
 ## Dependencies
 
-- **Blocks:** [sase-1yx.2.1.4.1.3](sase-1yx.2.1.4.1.3.md) ◐ · ⧖ 2026-12-15
+- **Blocks:** [sase-1yx.2.1.4.1.3](sase-1yx.2.1.4.1.3.md) ✓ · ⧖ 2026-12-15
 
 ## Agents
 

@@ -25,7 +25,7 @@ process-guard: gate members stop inheriting the creator's scratch key, decision 
 
 ## Dependencies
 
-- **Blocks:** [sase-1yx.2.1.4.1.3](sase-1yx.2.1.4.1.3.md) ◐ · ⧖ 2026-12-15
+- **Blocks:** [sase-1yx.2.1.4.1.3](sase-1yx.2.1.4.1.3.md) ✓ · ⧖ 2026-12-15
 
 ## Agents
 
