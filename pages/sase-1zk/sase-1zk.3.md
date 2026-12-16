@@ -37,3 +37,15 @@ codex-catalog: sase-1yr and sase-1l0 — add the live gpt-6.x models, drop the r
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`a2bf0a6`](https://github.com/sase-org/sase/commit/a2bf0a67d0cacb565904d07dcba59d94ad8715f9) | feat(llm-provider): reconcile Codex model catalog | [sase-1zk.3](sase-1zk.3.md) | 2026-12-16 14:04:50 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1zk.3][1] | Need the phase scope, design file, and prior phase notes before implementing assigned work | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zk.3/README.md
+
+<!-- sase:referenced-by:end -->

@@ -32,7 +32,7 @@ Master Gate passes on push again, the Codex catalog survives the 2026-12-23 mode
 | [sase-1zk.1](sase-1zk.1.md) | Remove every deterministic Master Gate red | ✓ closed | small | 2026-12-16 | 1 | 1 |
 | [sase-1zk.2](sase-1zk.2.md) | Stop the sase\_subdir monkeypatch leaking into typed launches | ✓ closed | medium | 2026-12-16 | 1 | 1 |
 | [sase-1zk.3](sase-1zk.3.md) | Reconcile the Codex catalog before the 2026-12-23 retirement | ✓ closed | medium | 2026-12-16 | 1 | 1 |
-| [sase-1zk.4](sase-1zk.4.md) | Triage names the owning bead under load | ◐ in_progress | medium | 2026-12-16 | 1 | 0 |
+| [sase-1zk.4](sase-1zk.4.md) | Triage names the owning bead under load | ◐ in_progress | medium | 2026-12-16 | 1 | 1 |
 | [sase-1zk.5](sase-1zk.5.md) | Break the Textual worker pin behind the TUI GC flakes | ◐ in_progress | large | 2026-12-16 | 1 | 0 |
 | [sase-1zk.6](sase-1zk.6.md) | Service-host registry test never kills its xdist worker | ◐ in_progress | small | 2026-12-16 | 1 | 0 |
 | [sase-1zk.7](sase-1zk.7.md) | No silently lost human decisions | ◐ in_progress | medium | 2026-12-16 | 1 | 0 |
@@ -79,7 +79,7 @@ flowchart TD
 | [bbugyi200.athena.sase-1zk.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1zk.1.md) | [sase-1zk.1](sase-1zk.1.md) | 1 |
 | [bbugyi200.athena.sase-1zk.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zk.2/README.md) | [sase-1zk.2](sase-1zk.2.md) | 1 |
 | [bbugyi200.athena.sase-1zk.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zk.3/README.md) | [sase-1zk.3](sase-1zk.3.md) | 1 |
-| [bbugyi200.athena.sase-1zk.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zk.4/README.md) | [sase-1zk.4](sase-1zk.4.md) | 0 |
+| [bbugyi200.athena.sase-1zk.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1zk.4.md) | [sase-1zk.4](sase-1zk.4.md) | 1 |
 | [bbugyi200.athena.sase-1zk.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zk.5/README.md) | [sase-1zk.5](sase-1zk.5.md) | 0 |
 | [bbugyi200.athena.sase-1zk.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zk.6/README.md) | [sase-1zk.6](sase-1zk.6.md) | 0 |
 | [bbugyi200.athena.sase-1zk.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zk.7/README.md) | [sase-1zk.7](sase-1zk.7.md) | 0 |
@@ -94,6 +94,7 @@ flowchart TD
 | sase | [`03884bc`](https://github.com/sase-org/sase/commit/03884bc754568722ea199f3be2d4e379abab5153) | test(ci-reds): fix deterministic Master Gate reds for xdist, argparse, stdin, socket path | [sase-1zk.1](sase-1zk.1.md) | 2026-12-16 11:17:03 EST |
 | sase | [`ee07496`](https://github.com/sase-org/sase/commit/ee0749687403c09894b9908b5a3d5943e12130bc) | fix(agent-hijack): isolate hijack recovery admission state per fixture | [sase-1zk.2](sase-1zk.2.md) | 2026-12-16 12:04:58 EST |
 | sase | [`a2bf0a6`](https://github.com/sase-org/sase/commit/a2bf0a67d0cacb565904d07dcba59d94ad8715f9) | feat(llm-provider): reconcile Codex model catalog | [sase-1zk.3](sase-1zk.3.md) | 2026-12-16 14:04:50 EST |
+| sase | [`68dbe1a`](https://github.com/sase-org/sase/commit/68dbe1a9b2b01d71673097dddd97cc6668f27f4c) | fix(tool): keep owner-candidate triage from starving under load | [sase-1zk.4](sase-1zk.4.md) | 2026-12-16 15:00:56 EST |
 
 <!-- sase:referenced-by:start -->
 
