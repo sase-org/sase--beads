@@ -70,7 +70,7 @@ flowchart TD
     n24["sase-1yx.4: Epic 2 · #agent dispatch: one tag becomes one named, gated worker [in_progress]"]
     n25["sase-1yx.4.1: Bob loop epic 2 · #agent dispatch: one tag becomes one named, gated worker [in_progress]"]
     n26["sase-1yx.4.1.1: bob-cli · agents.writer pin, intent digest, twin-safe anchor verb, fault points [closed]"]
-    n27["sase-1yx.4.1.10: sase-bob · one \"Launch &lt;bead&gt;?\" gate per request, drift re-check, Drop, revoke [in_progress]"]
+    n27["sase-1yx.4.1.10: sase-bob · one \"Launch &lt;bead&gt;?\" gate per request, drift re-check, Drop, revoke [closed]"]
     n28["sase-1yx.4.1.11: sase-bob · harvest, closed-task reconciliation, notifications, auto intake trip [in_progress]"]
     n29["sase-1yx.4.1.12: sase-bob · crash-boundary, privacy-sentinel and timing suite against a real bob [in_progress]"]
     n30["sase-1yx.4.1.2: bob-cli · refuse #agent family adds from every remaining direct writer (dev-a) [closed]"]
