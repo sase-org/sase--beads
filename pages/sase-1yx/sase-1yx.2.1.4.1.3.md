@@ -30,7 +30,13 @@ exit-proof: one real-process test kills the creator by every path while a fixtur
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1yx.2.1.4.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.4.1.3/README.md) | [sase-1yx.2.1.4.1.3](sase-1yx.2.1.4.1.3.md) | 0 |
+| [bbugyi200.athena.sase-1yx.2.1.4.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.4.1.3/README.md) | [sase-1yx.2.1.4.1.3](sase-1yx.2.1.4.1.3.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`a7bc52c`](https://github.com/sase-org/sase/commit/a7bc52cf64b2c12c3c78817da236750d54fda5c3) | test(gate): prove creator kills leave live gate trees intact | [sase-1yx.2.1.4.1.3](sase-1yx.2.1.4.1.3.md) | 2026-12-16 07:49:24 EST |
 
 <!-- sase:referenced-by:start -->
 

@@ -42,7 +42,7 @@ No NO COMMIT notes on any child. No integration edit: the four non-epic commits 
 
 ## Dependencies
 
-- **Blocks:** [sase-1yx.2.1.2](sase-1yx.2.1.2.md) ◐ · ⧖ 2026-12-15
+- **Blocks:** [sase-1yx.2.1.2](sase-1yx.2.1.2.md) ✓ · ⧖ 2026-12-15
 - **Blocks:** [sase-1yx.2.1.8](sase-1yx.2.1.8.md) ◐ · ⧖ 2026-12-15
 
 ## Agents

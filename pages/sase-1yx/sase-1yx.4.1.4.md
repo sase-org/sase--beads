@@ -38,13 +38,15 @@ bob-claim: extend bind with --state claimed --origin dispatch --request --bead a
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1yx.4.1.1][1] | check sibling phase status to avoid conflicts | 1 |
-| read-by | [agent:sase-1yx.4.1.4][2] | Need the phase scope and design file | 2 |
-| read-by | [agent:sase-1yx.4.1.6][3] | Check what bob-claim landed (frontmatter keys) to build chip facts on | 1 |
-| read-by | [agent:sase-1yx.4.1.8][4] | Need notes from bridge-intake, bob-claim and bridge-ledger phases that bridge-draft builds on | 1 |
+| read-by | [agent:sase-1yx.4.1.11][2] | Check whether bob-claim already recorded DEV-CLOSE for dev-c | 1 |
+| read-by | [agent:sase-1yx.4.1.4][3] | Need the phase scope and design file | 2 |
+| read-by | [agent:sase-1yx.4.1.6][4] | Check what bob-claim landed (frontmatter keys) to build chip facts on | 1 |
+| read-by | [agent:sase-1yx.4.1.8][5] | Need notes from bridge-intake, bob-claim and bridge-ledger phases that bridge-draft builds on | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.1/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.4/README.md
-[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.6/README.md
-[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.8/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.11/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.4/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.6/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.8/README.md
 
 <!-- sase:referenced-by:end -->
