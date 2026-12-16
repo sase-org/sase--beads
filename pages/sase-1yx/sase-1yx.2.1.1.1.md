@@ -7,6 +7,24 @@
 **Created:** 2026-12-15 17:47:03 EST
 **Plan:** [202612/rearm\_dead\_epic\_waiters.md](https://github.com/sase-org/sase--plans/blob/main/202612/rearm_dead_epic_waiters.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/rearm_dead_epic_waiters.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202612/rearm_dead_epic_waiters.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 After a reboot, every open epic whose waiters died with the old boot runs again within a few scheduler ticks, with no human, under its original agent names, with exactly one notice per re-arm
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1yx.2.1.1.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.1.1.land/README.md) | [sase-1yx.2.1.1.1](sase-1yx.2.1.1.1.md) | 0 |

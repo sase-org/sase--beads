@@ -15,3 +15,9 @@ chip-states: render Queued, Needs you, Held · reason, Failed · reason and Chec
 
 - **Depends on:** [sase-1yx.4.1.4](sase-1yx.4.1.4.md) ◐ · ⧖ 2026-12-15
 - **Blocks:** [sase-1yx.4.1.9](sase-1yx.4.1.9.md) ◐ · ⧖ 2026-12-15
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1yx.4.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.6/README.md) | [sase-1yx.4.1.6](sase-1yx.4.1.6.md) | 0 |

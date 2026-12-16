@@ -16,3 +16,9 @@ rollout-3: one gate installs epic 3, drains pending launch gates, then hands lau
 - **Depends on:** [sase-1yx.5](sase-1yx.5.md) ◐ · ⧖ 2026-12-15
 - **Depends on:** [sase-1yx.6](sase-1yx.6.md) ◐ · ⧖ 2026-12-15
 - **Blocks:** [sase-1yx.9](sase-1yx.9.md) ◐ · ⧖ 2026-12-15
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1yx.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.7/README.md) | [sase-1yx.7](sase-1yx.7.md) | 0 |

@@ -15,3 +15,9 @@ launch-gate: stage one custom gate per claimed request (or one batch gate), whos
 
 - **Blocks:** [sase-1yx.4.1.11](sase-1yx.4.1.11.md) ◐ · ⧖ 2026-12-15
 - **Depends on:** [sase-1yx.4.1.8](sase-1yx.4.1.8.md) ◐ · ⧖ 2026-12-15
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1yx.4.1.10](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.10/README.md) | [sase-1yx.4.1.10](sase-1yx.4.1.10.md) | 0 |

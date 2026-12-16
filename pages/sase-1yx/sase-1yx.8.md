@@ -16,3 +16,9 @@ real-mix: plan and land loop epic 4; #agent_plan through epic land, #agent_resea
 - **Blocks:** [sase-1yx.10](sase-1yx.10.md) ◐ · ⧖ 2026-12-15
 - **Depends on:** [sase-1yx.6](sase-1yx.6.md) ◐ · ⧖ 2026-12-15
 - **Blocks:** [sase-1yx.9](sase-1yx.9.md) ◐ · ⧖ 2026-12-15
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1yx.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.8/README.md) | [sase-1yx.8](sase-1yx.8.md) | 0 |

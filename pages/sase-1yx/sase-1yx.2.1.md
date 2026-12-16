@@ -7,6 +7,24 @@
 **Created:** 2026-12-15 16:01:34 EST
 **Plan:** [202612/rails\_reboot\_and\_gate\_fixes.md](https://github.com/sase-org/sase--plans/blob/main/202612/rails_reboot_and_gate_fixes.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/rails_reboot_and_gate_fixes.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202612/rails_reboot_and_gate_fixes.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 A reboot or a failed gate can no longer stall a multi-week unattended epic run silently, and the fixes reach the live host only through one install gate
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1yx.2.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.land/README.md) | [sase-1yx.2.1](sase-1yx.2.1.md) | 0 |

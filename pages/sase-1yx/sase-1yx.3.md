@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-1yx](README.md) / sase-1yx.3
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.1n5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.1n5.md) · **Assignee:** `sase-1yx.3` · **Size:** medium
-**Created:** 2026-12-15 15:40:21 EST
+**Created:** 2026-12-15 15:40:21 EST · **Closed:** 2026-12-15 15:58:14 EST
 **Plan:** [202612/bob\_loop\_umbrella.md](https://github.com/sase-org/sase--plans/blob/main/202612/bob_loop_umbrella.md)
 
 ## Description
@@ -22,6 +22,20 @@ pilot: verify epic 1 is installed on athena, apollo, and the Mac, settle the stu
 - Scan (`sase bob scan --dry-run`): 0 tagged, 0 launchable, 0 refused; no route, mode, or refusal-reason buckets.
 - dev-h: apollo and the Mac still need the sase-bob rename follow-through (checkout move + reinstall). Staged gate "Finish identity installs on apollo and the Mac" from this phase; its follow-up re-verifies and records IDENTITY INSTALLS (+ DEV-CLOSE: dev-h on success). If still pending or rejected at rollout-2, rollout-2 carries the apollo/Mac sase-bob reinstall.
 
+[2026-12-15T20:57:40Z · sase-1yx.3] PROPOSED FOLLOW-UP: [bug] `just install-dev` cannot follow a plugin distribution rename — on the Mac the uv receipt still lists `bob-sase` (editable), and its dry run keeps bob-sase and resolves `--with sase-bob` to PyPI (where it does not exist) instead of refusing; once the old checkout path is gone it would also look up `bob-sase` on PyPI. Workaround used by the pilot gate: `sase plugin uninstall bob-sase` before install-dev. Fix idea: install-dev refuses up front with a clear message when a plugin it would resolve from PyPI has no PyPI distribution, and names the uninstall step for a renamed dist (tools/_sase_install_plan.py `_resolve_dev_plugin`).
+
+[2026-12-15T20:58:14Z · sase-1yx.3] Pilot verified read-only on all three hosts. athena and apollo: sase bob doctor clean (8 ok, 0 warn, 0 error); bob 0.9.1+34, all five bob agents contracts at v1; sase-bob bf9585d registered. Mac (best-effort, reachable): doctor 7 ok, 1 warn, 0 error, on the old bob-sase dist @ 97180b4. Agent chips are deployed on all hosts. sase bob refresh on athena: 9 running notes became 2, and both are live agents. 7 updated, 0 errors. Scan dry run: 0 tagged, 0 launchable, 0 refused. dev-h (apollo/Mac checkout move + reinstall) is staged as the non-blocking gate 'Finish identity installs on apollo and the Mac'. Its follow-up re-verifies and records IDENTITY INSTALLS / DEV-CLOSE: dev-h. See the IDENTITY LIVE note. No commits (intentional).
+
+[2026-12-15T22:03:07Z · sase-1yx.3--1] IDENTITY INSTALLS: gate "Finish identity installs on apollo and the Mac" applied (status ok); re-verified read-only over ssh after the gate. apollo: ok — sase-bob 0.1.0+untagged.gbf9585d37 @ bf9585d37 (clean, editable), git root/import path ~/projects/github/bobs-org/sase-bob (uv receipt path ~/projects/github/sase-org/sase-bob is a symlink to ../bobs-org/sase-bob); only bob dist in the sase tool env is sase-bob 0.1.0, no bob-sase left; old bobs-org/bob-sase and sase-org/bob-sase paths gone; sase bob doctor 8 ok, 0 warn, 0 error (exit 0). Mac (reachable): ok — same: sase-bob 0.1.0+untagged.gbf9585d37 @ bf9585d37 from ~/projects/github/bobs-org/sase-bob, no bob-sase dist, old paths gone; doctor 8 ok, 0 warn, 0 error (exit 0; the earlier bob.version warn is cleared). athena untouched. No commits (intentional).
+
+[2026-12-15T22:03:29Z · sase-1yx.3--1] DEV-CLOSE: dev-h · sase-bob rename follow-through done on apollo and the Mac. Evidence: on both hosts sase version -j lists sase-bob 0.1.0+untagged.gbf9585d37 (bf9585d37, clean editable) with git root ~/projects/github/bobs-org/sase-bob; the sase tool env holds no bob-sase distribution; bobs-org/bob-sase and the stale sase-org/bob-sase link are gone; sase bob doctor reports 8 ok, 0 warn, 0 error on both (exit 0).
+
 ## Dependencies
 
 - **Blocks:** [sase-1yx.5](sase-1yx.5.md) ◐ · ⧖ 2026-12-15
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1yx.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.3.md) | [sase-1yx.3](sase-1yx.3.md) | 0 |

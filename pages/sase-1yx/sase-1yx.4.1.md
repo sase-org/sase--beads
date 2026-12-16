@@ -7,6 +7,24 @@
 **Created:** 2026-12-15 16:20:16 EST
 **Plan:** [202612/bob\_loop\_epic2\_dispatch.md](https://github.com/sase-org/sase--plans/blob/main/202612/bob_loop_epic2_dispatch.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/bob_loop_epic2_dispatch.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202612/bob_loop_epic2_dispatch.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 #agent on an open Bob task in a dispatchable project becomes one anchored request, one draft bead, one claimed agent note and one "Launch <bead>?" gate; the chip tracks it truthfully; everything lands inert until rollout-2
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1yx.4.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.land/README.md) | [sase-1yx.4.1](sase-1yx.4.1.md) | 0 |

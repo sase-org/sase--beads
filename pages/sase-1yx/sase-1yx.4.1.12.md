@@ -14,3 +14,9 @@ crash-suite: prove every crash boundary converges to one bead and one worker wit
 ## Dependencies
 
 - **Depends on:** [sase-1yx.4.1.11](sase-1yx.4.1.11.md) ◐ · ⧖ 2026-12-15
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1yx.4.1.12](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.12/README.md) | [sase-1yx.4.1.12](sase-1yx.4.1.12.md) | 0 |

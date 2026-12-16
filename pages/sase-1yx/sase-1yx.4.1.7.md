@@ -14,6 +14,12 @@ bridge-intake: ship the default-off axe routine and single-instance tick runner,
 ## Dependencies
 
 - **Depends on:** [sase-1yx.4.1.1](sase-1yx.4.1.1.md) ◐ · ⧖ 2026-12-15
-- **Depends on:** [sase-1yx.4.1.3](sase-1yx.4.1.3.md) ◐ · ⧖ 2026-12-15
+- **Depends on:** [sase-1yx.4.1.3](sase-1yx.4.1.3.md) ✓ · ⧖ 2026-12-15
 - **Depends on:** [sase-1yx.4.1.5](sase-1yx.4.1.5.md) ◐ · ⧖ 2026-12-15
 - **Blocks:** [sase-1yx.4.1.8](sase-1yx.4.1.8.md) ◐ · ⧖ 2026-12-15
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1yx.4.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.7/README.md) | [sase-1yx.4.1.7](sase-1yx.4.1.7.md) | 0 |

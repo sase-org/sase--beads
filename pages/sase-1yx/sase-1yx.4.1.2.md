@@ -10,3 +10,9 @@
 ## Description
 
 bob-guard: route every remaining vault writer that can add an #agent family tag under an agent signature through the existing refusal, including task restore --reopen; record DEV-CLOSE for dev-a.
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1yx.4.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.2/README.md) | [sase-1yx.4.1.2](sase-1yx.4.1.2.md) | 0 |

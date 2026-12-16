@@ -20,3 +20,9 @@ install-gate: record the ROLLOUT MANIFEST on sase-1yx.2, close this phase, then 
 - **Depends on:** [sase-1yx.2.1.5](sase-1yx.2.1.5.md) ◐ · ⧖ 2026-12-15
 - **Depends on:** [sase-1yx.2.1.6](sase-1yx.2.1.6.md) ◐ · ⧖ 2026-12-15
 - **Depends on:** [sase-1yx.2.1.7](sase-1yx.2.1.7.md) ◐ · ⧖ 2026-12-15
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1yx.2.1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.8/README.md) | [sase-1yx.2.1.8](sase-1yx.2.1.8.md) | 0 |

@@ -14,3 +14,9 @@ crash-notices: a waiter of an open epic that died in the current boot without a 
 ## Dependencies
 
 - **Depends on:** [sase-1yx.2.1.1.1.3](sase-1yx.2.1.1.1.3.md) ◐ · ⧖ 2026-12-15
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1yx.2.1.1.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.1.1.4/README.md) | [sase-1yx.2.1.1.1.4](sase-1yx.2.1.1.1.4.md) | 0 |

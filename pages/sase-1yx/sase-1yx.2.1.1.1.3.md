@@ -15,3 +15,9 @@ rearm-job: a host-owned epic_rearm job arms a cutoff on its first pass, then re-
 
 - **Depends on:** [sase-1yx.2.1.1.1.2](sase-1yx.2.1.1.1.2.md) ◐ · ⧖ 2026-12-15
 - **Blocks:** [sase-1yx.2.1.1.1.4](sase-1yx.2.1.1.1.4.md) ◐ · ⧖ 2026-12-15
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1yx.2.1.1.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.1.1.3/README.md) | [sase-1yx.2.1.1.1.3](sase-1yx.2.1.1.1.3.md) | 0 |

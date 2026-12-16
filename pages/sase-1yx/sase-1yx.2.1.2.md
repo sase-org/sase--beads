@@ -15,3 +15,9 @@ lost-monitors: every monitor lost to a reboot posts one notice naming its recove
 
 - **Depends on:** [sase-1yx.2.1.1](sase-1yx.2.1.1.md) ◐ · ⧖ 2026-12-15
 - **Blocks:** [sase-1yx.2.1.8](sase-1yx.2.1.8.md) ◐ · ⧖ 2026-12-15
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1yx.2.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.2/README.md) | [sase-1yx.2.1.2](sase-1yx.2.1.2.md) | 0 |

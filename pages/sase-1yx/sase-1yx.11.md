@@ -15,3 +15,9 @@ rollout-5: one gate installs epic 5; closes as a no-op if delight was deferred.
 
 - **Depends on:** [sase-1yx.10](sase-1yx.10.md) ◐ · ⧖ 2026-12-15
 - **Depends on:** [sase-1yx.9](sase-1yx.9.md) ◐ · ⧖ 2026-12-15
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1yx.11](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.11/README.md) | [sase-1yx.11](sase-1yx.11.md) | 0 |

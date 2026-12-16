@@ -15,3 +15,9 @@ gate-kill-guard: dev-f half a; no kill of an agent, session, clan, group, or mar
 
 - **Depends on:** [sase-1yx.2.1.3](sase-1yx.2.1.3.md) ◐ · ⧖ 2026-12-15
 - **Blocks:** [sase-1yx.2.1.8](sase-1yx.2.1.8.md) ◐ · ⧖ 2026-12-15
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1yx.2.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.4/README.md) | [sase-1yx.2.1.4](sase-1yx.2.1.4.md) | 0 |

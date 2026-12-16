@@ -18,3 +18,9 @@ prep: stop tailnet-34.4's +dev epic-2 planner request (note, or cancel its pendi
 ## Dependencies
 
 - **Blocks:** [sase-1yx.4](sase-1yx.4.md) ◐ · ⧖ 2026-12-15
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1yx.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.1/README.md) | [sase-1yx.1](sase-1yx.1.md) | 0 |

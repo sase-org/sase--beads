@@ -16,3 +16,9 @@ bridge-draft: create the `bob` task bead through the Python API with the bob:req
 - **Blocks:** [sase-1yx.4.1.10](sase-1yx.4.1.10.md) ◐ · ⧖ 2026-12-15
 - **Depends on:** [sase-1yx.4.1.4](sase-1yx.4.1.4.md) ◐ · ⧖ 2026-12-15
 - **Depends on:** [sase-1yx.4.1.7](sase-1yx.4.1.7.md) ◐ · ⧖ 2026-12-15
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1yx.4.1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.8/README.md) | [sase-1yx.4.1.8](sase-1yx.4.1.8.md) | 0 |

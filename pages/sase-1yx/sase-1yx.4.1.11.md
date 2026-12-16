@@ -15,3 +15,9 @@ harvest: map named-agent records to note states every tick (manual binds include
 
 - **Depends on:** [sase-1yx.4.1.10](sase-1yx.4.1.10.md) ◐ · ⧖ 2026-12-15
 - **Blocks:** [sase-1yx.4.1.12](sase-1yx.4.1.12.md) ◐ · ⧖ 2026-12-15
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1yx.4.1.11](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.11/README.md) | [sase-1yx.4.1.11](sase-1yx.4.1.11.md) | 0 |
