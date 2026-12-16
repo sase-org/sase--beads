@@ -13,7 +13,7 @@ sase-admission: create the approved_launch beta flag, run admission on the TaskT
 
 ## Dependencies
 
-- **Depends on:** [sase-1yx.6.1.1](sase-1yx.6.1.1.md) ◐ · ⧖ 2026-12-16
+- **Depends on:** [sase-1yx.6.1.1](sase-1yx.6.1.1.md) ✓ · ⧖ 2026-12-16
 - **Blocks:** [sase-1yx.6.1.10](sase-1yx.6.1.10.md) ◐ · ⧖ 2026-12-16
 - **Depends on:** [sase-1yx.6.1.2](sase-1yx.6.1.2.md) ✓ · ⧖ 2026-12-16
 

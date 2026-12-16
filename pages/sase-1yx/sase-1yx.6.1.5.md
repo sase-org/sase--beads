@@ -20,7 +20,7 @@ bob-verbs: add bob agents accept (settles the task through the task-complete eng
 ## Dependencies
 
 - **Blocks:** [sase-1yx.6.1.11](sase-1yx.6.1.11.md) ◐ · ⧖ 2026-12-16
-- **Blocks:** [sase-1yx.6.1.8](sase-1yx.6.1.8.md) ◐ · ⧖ 2026-12-16
+- **Blocks:** [sase-1yx.6.1.8](sase-1yx.6.1.8.md) ✓ · ⧖ 2026-12-16
 
 ## Agents
 
