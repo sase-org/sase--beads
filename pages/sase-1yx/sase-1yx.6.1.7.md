@@ -11,6 +11,10 @@
 
 sase-return: add sase bead return, validate the return before sase final submit and prepare accept a close, and prove the commit, no-code, staged-handoff, delegated-land and recovery paths refuse a done-close without a return.
 
+## Notes
+
+[2026-12-16T17:20:41Z · bryanbugyi34@gmail.com] NO COMMIT (unexplained): no qualifying commit and no NO_COMMIT_REASON (agent sase-1yx.6.1.7--plan)
+
 ## Dependencies
 
 - **Depends on:** [sase-1yx.6.1.3](sase-1yx.6.1.3.md) ✓ · ⧖ 2026-12-16
@@ -20,4 +24,4 @@ sase-return: add sase bead return, validate the return before sase final submit 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1yx.6.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.7/README.md) | [sase-1yx.6.1.7](sase-1yx.6.1.7.md) | 0 |
+| [bbugyi200.athena.sase-1yx.6.1.7](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.6.1.7.md) | [sase-1yx.6.1.7](sase-1yx.6.1.7.md) | 0 |

@@ -21,6 +21,10 @@ rollout-2: one gate installs epic 2, enables the athena routine, and sets dispat
 
 [2026-12-16T17:05:29Z · sase-1yx.5] REPAIR PREFLIGHT · Mac has already advanced. All three hosts report clean editable sase 03884bc75, sase-core-rs 0.46.7 and sase-bob 23fc15d with the bob task type. Athena and Apollo have bob f029624 and Mac ba1d325, both past a2921b64. All 12 plugin deployments on each host match a build containing 3322fc54 (Athena compared with opened origin debfa1a2). No reinstall needed. Athena has one valid durable baseline marker, 0 baseline rows, 0 tagged tasks, 0 requests, 0 launch attempts and only the expected paused-trip doctor warning. Apollo and Mac are off with no tick. tailnet-34 closed, dev verified public. The earlier 2e1378e8 change omitted dev from public_ok. Dry-run of the reverse of 14912563 plus public_ok: [dev] in the Athena overlay confirms 6 public_ok, 5 dispatch_ok, job enabled at 60 s on Athena only and empty dispatch_ok on the other two hosts. No symbols. Earlier alert already delivered. The required Repair and retry decision is outstanding.
 
+[2026-12-16T17:07:52Z · sase-1yx.5] PROPOSED FOLLOW-UP: Align indefinite rollout gates with SASE timeouts — the umbrella plan calls for omitting gate_timeout_seconds to wait indefinitely, but GateSpec.from_mapping assigns GATE_TURN_DEFAULT_TIMEOUT_SECONDS (86400) for a turn, verified on the installed SASE. Provide a supported indefinite option or document the required timeout continuation.
+
+[2026-12-16T17:27:41Z · sase-1yx.5--1] PROPOSED FOLLOW-UP: Make manual refresh tolerate unnamed STARTING rows — an unrelated row without a name in sase agent list -j -a causes SaseClient.agents() to raise SaseError before any targeted sase bob refresh can run. Keep exact-run safeguards and treat ambiguous rows as unknown.
+
 ## Dependencies
 
 - **Depends on:** [sase-1yx.3](sase-1yx.3.md) ✓ · ⧖ 2026-12-15
