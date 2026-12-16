@@ -1,0 +1,16 @@
+# Bead: sase-1yx.6.1.3 — sase-core · the bead return record and close.require\_evidence
+
+[Bead Pages](../README.md) / [sase-1yx.6.1](sase-1yx.6.1.md) / sase-1yx.6.1.3
+
+**Status:** ◐ in_progress · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-1yx.6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.6.md) · **Assignee:** `sase-1yx.6.1.3` · **Size:** medium
+**Created:** 2026-12-16 10:48:46 EST
+**Plan:** [202612/bob\_loop\_epic3\_enforcement.md](https://github.com/sase-org/sase--plans/blob/main/202612/bob_loop_epic3_enforcement.md)
+
+## Description
+
+core-return: add the bead return record, the task-type close.require_evidence policy stamped on the bead at create, done-close refusal without a return on every close path including the cascade, and return facts in the finalizer bead decision.
+
+## Dependencies
+
+- **Blocks:** [sase-1yx.6.1.7](sase-1yx.6.1.7.md) ◐ · ⧖ 2026-12-16

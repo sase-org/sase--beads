@@ -1,0 +1,12 @@
+# Bead: sase-1yx.6.1 — Bob loop epic 3 · enforcement: approved launch, the return contract, honest Review, Agent Card actions
+
+[Bead Pages](../README.md) / [sase-1yx.6](sase-1yx.6.md) / sase-1yx.6.1
+
+**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-1yx.6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.6.md) · **Assignee:** `sase-1yx.6.1.land`
+**Created:** 2026-12-16 10:48:44 EST
+**Plan:** [202612/bob\_loop\_epic3\_enforcement.md](https://github.com/sase-org/sase--plans/blob/main/202612/bob_loop_epic3_enforcement.md)
+
+## Description
+
+#agent launches with no per-launch gate under caps Bryan controls, a close without a return is refused while the worker is alive, Review appears only after host completion, and the Agent Card can accept, request changes and drop; everything lands inert until rollout-3
