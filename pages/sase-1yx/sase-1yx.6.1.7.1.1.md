@@ -17,7 +17,7 @@ core-update: guard every transition to a done close in the locked Rust update mu
 
 ## Dependencies
 
-- **Blocks:** [sase-1yx.6.1.7.1.2](sase-1yx.6.1.7.1.2.md) ◐ · ⧖ 2026-12-16
+- **Blocks:** [sase-1yx.6.1.7.1.2](sase-1yx.6.1.7.1.2.md) ✓ · ⧖ 2026-12-16
 
 ## Agents
 

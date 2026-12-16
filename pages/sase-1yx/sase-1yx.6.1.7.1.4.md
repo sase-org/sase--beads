@@ -13,7 +13,7 @@ preaccept: share a trusted read of bead status and return facts, feed Rust at su
 
 ## Dependencies
 
-- **Depends on:** [sase-1yx.6.1.7.1.3](sase-1yx.6.1.7.1.3.md) ◐ · ⧖ 2026-12-16
+- **Depends on:** [sase-1yx.6.1.7.1.3](sase-1yx.6.1.7.1.3.md) ✓ · ⧖ 2026-12-16
 - **Blocks:** [sase-1yx.6.1.7.1.5](sase-1yx.6.1.7.1.5.md) ◐ · ⧖ 2026-12-16
 
 ## Agents
