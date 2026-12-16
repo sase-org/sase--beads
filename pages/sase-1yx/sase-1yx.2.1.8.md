@@ -16,7 +16,7 @@ install-gate: record the ROLLOUT MANIFEST on sase-1yx.2, close this phase, then 
 - **Depends on:** [sase-1yx.2.1.1](sase-1yx.2.1.1.md) ✓ · ⧖ 2026-12-15
 - **Depends on:** [sase-1yx.2.1.2](sase-1yx.2.1.2.md) ✓ · ⧖ 2026-12-15
 - **Depends on:** [sase-1yx.2.1.3](sase-1yx.2.1.3.md) ✓ · ⧖ 2026-12-15
-- **Depends on:** [sase-1yx.2.1.4](sase-1yx.2.1.4.md) ◐ · ⧖ 2026-12-15
+- **Depends on:** [sase-1yx.2.1.4](sase-1yx.2.1.4.md) ✓ · ⧖ 2026-12-15
 - **Depends on:** [sase-1yx.2.1.5](sase-1yx.2.1.5.md) ✓ · ⧖ 2026-12-15
 - **Depends on:** [sase-1yx.2.1.6](sase-1yx.2.1.6.md) ✓ · ⧖ 2026-12-15
 - **Depends on:** [sase-1yx.2.1.7](sase-1yx.2.1.7.md) ✓ · ⧖ 2026-12-15
@@ -33,8 +33,10 @@ install-gate: record the ROLLOUT MANIFEST on sase-1yx.2, close this phase, then 
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1yx.2.1.5][1] | See sibling phase statuses | 1 |
+| read-by | [agent:research.6y.cdx][1] | Recheck recurring master-gate failures, recently completed launch and data-protection scopes, and active recovery phase coverage | 1 |
+| read-by | [agent:sase-1yx.2.1.5][2] | See sibling phase statuses | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.5/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.6y.cdx/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.5/README.md
 
 <!-- sase:referenced-by:end -->

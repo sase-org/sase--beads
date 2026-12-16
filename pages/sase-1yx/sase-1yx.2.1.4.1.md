@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-1yx.2.1.4](sase-1yx.2.1.4.md) / sase-1yx.2.1.4.1
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-1yx.2.1.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.2.1.4.md) · **Assignee:** `sase-1yx.2.1.4.1.land`
-**Created:** 2026-12-15 20:09:27 EST
+**Created:** 2026-12-15 20:09:27 EST · **Closed:** 2026-12-16 09:53:28 EST
 **Plan:** [202612/gate\_kill\_guard.md](https://github.com/sase-org/sase--plans/blob/main/202612/gate_kill_guard.md)
 
 <!-- sase:links:start -->
@@ -16,7 +16,7 @@
 | implemented-by | [plan:202612/gate_kill_guard.md][1] | derived from the plan's `bead_id:` frontmatter field |
 | related | [bead:sase-1zc][2] | The ACE selection guard provides the current live-gate behavior the shared planner needs to preserve. |
 
-_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/gate_kill_guard.md
 [2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1zc/README.md
@@ -42,11 +42,19 @@ DISCOVERED ISSUE: keep open. Isolated fixture probes show immediate wait=False r
 • .3 #1 cancel intentionally refuses accepted, executing decisions (test_cancel_an_accepted_unfinished_gate_is_refused_without_settlement and test_cancel_is_refused_once_a_decision_is_accepted pass). Declined adding interruption to cancel because it would overturn that contract. Fix the conflicting log.py docstring and agent-sessions.md wording here. Explicit gate-member kill remains the stop path.
 • .3 #2 general Rust gate/named-proc eligibility is a pre-existing missing wire capability. Filed feature sase-1zc, large and ready. Keep the immediate ACE candidate and preview corrections in this landing. No other duplicate matched the searches or recent-task sweep.
 
+[2026-12-16T14:53:28Z · sase-1yx.2.1.4.1.land] Implemented approved gate-kill guard repair. Verified with focused 162-test regression set and required sase tool run check (ToolRun eed0c89f938a14afe1bd4e5a6f0b83da, pass). Epic symbols were clear; all three child phases are already closed. Follow-up beads recorded in triage remain open.
+
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1yx.2.1.4.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.2.1.4.1.land.md) | [sase-1yx.2.1.4.1](sase-1yx.2.1.4.1.md) | 0 |
+| [bbugyi200.athena.sase-1yx.2.1.4.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.2.1.4.1.land.md) | [sase-1yx.2.1.4.1](sase-1yx.2.1.4.1.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`b55fc94`](https://github.com/sase-org/sase/commit/b55fc94ea8463207a263183d7eb91c99e04a1ea3) | fix(agent-kill): guard live gate decisions during row kills | [sase-1yx.2.1.4.1](sase-1yx.2.1.4.1.md) | 2026-12-16 09:56:28 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -54,12 +62,14 @@ DISCOVERED ISSUE: keep open. Isolated fixture probes show immediate wait=False r
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1yx.2.1.4.1.1][1] | Need the parent epic decisions and phase list | 1 |
-| read-by | [agent:sase-1yx.2.1.4.1.2][2] | Need epic decisions and sibling phases | 1 |
-| read-by | [agent:sase-1yx.2.1.4.1.3][3] | Need parent epic DECISIONS and phase design | 1 |
+| read-by | [agent:research.6y.cdx][1] | Check other high-impact alternatives and existing epic ownership to avoid duplicate work | 1 |
+| read-by | [agent:sase-1yx.2.1.4.1.1][2] | Need the parent epic decisions and phase list | 1 |
+| read-by | [agent:sase-1yx.2.1.4.1.2][3] | Need epic decisions and sibling phases | 1 |
+| read-by | [agent:sase-1yx.2.1.4.1.3][4] | Need parent epic DECISIONS and phase design | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.4.1.1/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.4.1.2/README.md
-[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.4.1.3/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.6y.cdx/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.4.1.1/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.4.1.2/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.4.1.3/README.md
 
 <!-- sase:referenced-by:end -->
