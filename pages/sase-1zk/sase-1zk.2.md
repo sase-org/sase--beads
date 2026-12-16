@@ -22,7 +22,7 @@ order-leak: fix sase-1vj, where the hijack-recover Flow patch of paths.sase_subd
 ## Dependencies
 
 - **Depends on:** [sase-1zk.1](sase-1zk.1.md) ✓ · ⧖ 2026-12-16
-- **Blocks:** [sase-1zk.3](sase-1zk.3.md) ◐ · ⧖ 2026-12-16
+- **Blocks:** [sase-1zk.3](sase-1zk.3.md) ✓ · ⧖ 2026-12-16
 
 ## Agents
 
@@ -35,3 +35,15 @@ order-leak: fix sase-1vj, where the hijack-recover Flow patch of paths.sase_subd
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`ee07496`](https://github.com/sase-org/sase/commit/ee0749687403c09894b9908b5a3d5943e12130bc) | fix(agent-hijack): isolate hijack recovery admission state per fixture | [sase-1zk.2](sase-1zk.2.md) | 2026-12-16 12:04:58 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1zk.2][1] | Need phase notes and remaining work | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zk.2/README.md
+
+<!-- sase:referenced-by:end -->

@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/master_gate_green_codex_cliff_round.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/master_gate_green_codex_cliff_round.md
 
 <!-- sase:links:end -->
@@ -29,7 +31,7 @@ Master Gate passes on push again, the Codex catalog survives the 2026-12-23 mode
 |---|---|---|---|---|---:|---:|
 | [sase-1zk.1](sase-1zk.1.md) | Remove every deterministic Master Gate red | ✓ closed | small | 2026-12-16 | 1 | 1 |
 | [sase-1zk.2](sase-1zk.2.md) | Stop the sase\_subdir monkeypatch leaking into typed launches | ✓ closed | medium | 2026-12-16 | 1 | 1 |
-| [sase-1zk.3](sase-1zk.3.md) | Reconcile the Codex catalog before the 2026-12-23 retirement | ◐ in_progress | medium | 2026-12-16 | 1 | 0 |
+| [sase-1zk.3](sase-1zk.3.md) | Reconcile the Codex catalog before the 2026-12-23 retirement | ✓ closed | medium | 2026-12-16 | 1 | 1 |
 | [sase-1zk.4](sase-1zk.4.md) | Triage names the owning bead under load | ◐ in_progress | medium | 2026-12-16 | 1 | 0 |
 | [sase-1zk.5](sase-1zk.5.md) | Break the Textual worker pin behind the TUI GC flakes | ◐ in_progress | large | 2026-12-16 | 1 | 0 |
 | [sase-1zk.6](sase-1zk.6.md) | Service-host registry test never kills its xdist worker | ◐ in_progress | small | 2026-12-16 | 1 | 0 |
@@ -44,7 +46,7 @@ flowchart TD
     n0["sase-1zk: High-impact task bead round: Master Gate green, Codex cliff, and silent-loss fixes [in_progress]"]
     n1["sase-1zk.1: Remove every deterministic Master Gate red [closed]"]
     n2["sase-1zk.2: Stop the sase_subdir monkeypatch leaking into typed launches [closed]"]
-    n3["sase-1zk.3: Reconcile the Codex catalog before the 2026-12-23 retirement [in_progress]"]
+    n3["sase-1zk.3: Reconcile the Codex catalog before the 2026-12-23 retirement [closed]"]
     n4["sase-1zk.4: Triage names the owning bead under load [in_progress]"]
     n5["sase-1zk.5: Break the Textual worker pin behind the TUI GC flakes [in_progress]"]
     n6["sase-1zk.6: Service-host registry test never kills its xdist worker [in_progress]"]
@@ -76,7 +78,7 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.sase-1zk.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1zk.1.md) | [sase-1zk.1](sase-1zk.1.md) | 1 |
 | [bbugyi200.athena.sase-1zk.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zk.2/README.md) | [sase-1zk.2](sase-1zk.2.md) | 1 |
-| [bbugyi200.athena.sase-1zk.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zk.3/README.md) | [sase-1zk.3](sase-1zk.3.md) | 0 |
+| [bbugyi200.athena.sase-1zk.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zk.3/README.md) | [sase-1zk.3](sase-1zk.3.md) | 1 |
 | [bbugyi200.athena.sase-1zk.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zk.4/README.md) | [sase-1zk.4](sase-1zk.4.md) | 0 |
 | [bbugyi200.athena.sase-1zk.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zk.5/README.md) | [sase-1zk.5](sase-1zk.5.md) | 0 |
 | [bbugyi200.athena.sase-1zk.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zk.6/README.md) | [sase-1zk.6](sase-1zk.6.md) | 0 |
@@ -91,3 +93,16 @@ flowchart TD
 |---|---|---|---|---|
 | sase | [`03884bc`](https://github.com/sase-org/sase/commit/03884bc754568722ea199f3be2d4e379abab5153) | test(ci-reds): fix deterministic Master Gate reds for xdist, argparse, stdin, socket path | [sase-1zk.1](sase-1zk.1.md) | 2026-12-16 11:17:03 EST |
 | sase | [`ee07496`](https://github.com/sase-org/sase/commit/ee0749687403c09894b9908b5a3d5943e12130bc) | fix(agent-hijack): isolate hijack recovery admission state per fixture | [sase-1zk.2](sase-1zk.2.md) | 2026-12-16 12:04:58 EST |
+| sase | [`a2bf0a6`](https://github.com/sase-org/sase/commit/a2bf0a67d0cacb565904d07dcba59d94ad8715f9) | feat(llm-provider): reconcile Codex model catalog | [sase-1zk.3](sase-1zk.3.md) | 2026-12-16 14:04:50 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1zk.2][1] | Need epic scope | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zk.2/README.md
+
+<!-- sase:referenced-by:end -->
