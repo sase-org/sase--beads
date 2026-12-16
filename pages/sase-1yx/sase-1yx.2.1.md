@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/rails_reboot_and_gate_fixes.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 5 automatic references — see [Referenced By](#referenced-by)._
+_Plus 6 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/rails_reboot_and_gate_fixes.md
 
@@ -52,11 +52,13 @@ A reboot or a failed gate can no longer stall a multi-week unattended epic run s
 | read-by | [agent:sase-1yx.2.1.1.1.land][3] | Confirm the containing epic stayed open after the phase cascade | 1 |
 | read-by | [agent:sase-1yx.2.1.2][4] | Need epic scope decisions and plan | 1 |
 | read-by | [agent:sase-1yx.2.1.5][5] | See sibling phase statuses | 1 |
+| read-by | [agent:sase-1yx.2.1.land][6] | Need the epic scope, children, and linked plan file | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.6x.cld/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.6y.cdx/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.1.1.land/README.md
 [4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.2/README.md
 [5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.5/README.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.land/README.md
 
 <!-- sase:referenced-by:end -->

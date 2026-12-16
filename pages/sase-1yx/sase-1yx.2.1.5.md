@@ -45,8 +45,10 @@ core-freshness: dev-6; install-venv in an agent-opened sase checkout builds sase
 | --- | --- | --- | ---: |
 | read-by | [agent:research.6y.cdx][1] | Recheck recurring master-gate failures, recently completed launch and data-protection scopes, and active recovery phase coverage | 1 |
 | read-by | [agent:sase-1yx.2.1.5][2] | Need the phase scope and design file | 2 |
+| read-by | [agent:sase-1yx.2.1.land][3] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.6y.cdx/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.5/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.land/README.md
 
 <!-- sase:referenced-by:end -->

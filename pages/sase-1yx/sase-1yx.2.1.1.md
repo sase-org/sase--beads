@@ -60,9 +60,11 @@ No NO COMMIT notes on any child. No integration edit: the four non-epic commits 
 | read-by | [agent:research.6y.cdx][1] | Recheck recurring master-gate failures, recently completed launch and data-protection scopes, and active recovery phase coverage | 1 |
 | read-by | [agent:sase-1yx.2.1.1.1.land][2] | Need the parent phase scope, children, and whether this epic completes it | 2 |
 | read-by | [agent:sase-1yx.2.1.5][3] | See sibling phase statuses | 1 |
+| read-by | [agent:sase-1yx.2.1.land][4] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.6y.cdx/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.1.1.land/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.5/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.land/README.md
 
 <!-- sase:referenced-by:end -->

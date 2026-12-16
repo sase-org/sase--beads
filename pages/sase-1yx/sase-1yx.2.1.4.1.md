@@ -16,7 +16,7 @@
 | implemented-by | [plan:202612/gate_kill_guard.md][1] | derived from the plan's `bead_id:` frontmatter field |
 | related | [bead:sase-1zc][2] | The ACE selection guard provides the current live-gate behavior the shared planner needs to preserve. |
 
-_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/gate_kill_guard.md
 [2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1zc/README.md
@@ -67,10 +67,12 @@ DISCOVERED ISSUE: keep open. Isolated fixture probes show immediate wait=False r
 | read-by | [agent:sase-1yx.2.1.4.1.1][2] | Need the parent epic decisions and phase list | 1 |
 | read-by | [agent:sase-1yx.2.1.4.1.2][3] | Need epic decisions and sibling phases | 1 |
 | read-by | [agent:sase-1yx.2.1.4.1.3][4] | Need parent epic DECISIONS and phase design | 1 |
+| read-by | [agent:sase-1yx.2.1.land][5] | Need the nested child epic scope and landing notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.6y.cdx/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.4.1.1/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.4.1.2/README.md
 [4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.4.1.3/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.land/README.md
 
 <!-- sase:referenced-by:end -->

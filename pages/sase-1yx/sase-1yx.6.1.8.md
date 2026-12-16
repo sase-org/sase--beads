@@ -15,3 +15,9 @@ card-actions: add keyboard-first Accept & close, Request changes (feedback modal
 
 - **Blocks:** [sase-1yx.6.1.12](sase-1yx.6.1.12.md) ◐ · ⧖ 2026-12-16
 - **Depends on:** [sase-1yx.6.1.5](sase-1yx.6.1.5.md) ◐ · ⧖ 2026-12-16
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1yx.6.1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.8/README.md) | [sase-1yx.6.1.8](sase-1yx.6.1.8.md) | 0 |

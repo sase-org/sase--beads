@@ -39,136 +39,6 @@
 | [sase-1yx.8](sase-1yx.8.md) | Epic 4 · real mix, plan and research delegation, Delegate, Agents dash | ◐ in_progress | xlarge | 2026-12-15 | 1 | 0 |
 | [sase-1yx.9](sase-1yx.9.md) | Go live · epic 4 plan and research modes | ◐ in_progress | small | 2026-12-15 | 1 | 0 |
 
-## Lineage
-
-```mermaid
-flowchart TD
-    n0["sase-1yx: Bob → SASE agent loop · epics 2–5 [in_progress]"]
-    n1["sase-1yx.1: Prep · supersede the dev hop-3 planner and give this epic one Bob chip [closed]"]
-    n2["sase-1yx.10: Epic 5 · delight, answer from the card, status counts, goals [in_progress]"]
-    n3["sase-1yx.11: Go live · epic 5 delight [in_progress]"]
-    n4["sase-1yx.2: Rails · survive reboots and failed gates for a multi-week run [closed]"]
-    n5["sase-1yx.2.1: Rails · survive reboots and failed gates for a multi-week run [closed]"]
-    n6["sase-1yx.2.1.1: Re-arm dead epic waiters after a reboot [closed]"]
-    n7["sase-1yx.2.1.1.1: Rearm · relaunch epic waiters a reboot killed [closed]"]
-    n8["sase-1yx.2.1.1.1.1: sase-core epic re-arm reducer and its Python facade [closed]"]
-    n9["sase-1yx.2.1.1.1.2: Re-arm fact collection, durable submission, and launch guard [closed]"]
-    n10["sase-1yx.2.1.1.1.3: The epic_rearm scheduler job, notices, report mode, and docs [closed]"]
-    n11["sase-1yx.2.1.1.1.4: Same-boot crash notices and the land-agent jump [closed]"]
-    n12["sase-1yx.2.1.2: Reboot-lost monitors notify, and pure sleep monitors re-arm [closed]"]
-    n13["sase-1yx.2.1.3: An accepted_failed gate takes its declared failed branch [closed]"]
-    n14["sase-1yx.2.1.4: Killing an agent row never kills a live gate turn [closed]"]
-    n15["sase-1yx.2.1.4.1: Gate kill guard · killing an agent row never kills a live gate turn [closed]"]
-    n16["sase-1yx.2.1.4.1.1: Gate-owned processes are immune to non-gate kills [closed]"]
-    n17["sase-1yx.2.1.4.1.2: TUI kill selection never targets a live gate decision [closed]"]
-    n18["sase-1yx.2.1.4.1.3: End-to-end proof, docs sweep, and DEV-CLOSE for dev-f [closed]"]
-    n19["sase-1yx.2.1.5: Agent-opened sase checkouts build a current sase_core_rs [closed]"]
-    n20["sase-1yx.2.1.6: install-dev keeps git, URL, and path plugin sources [closed]"]
-    n21["sase-1yx.2.1.7: Bead-wait docs describe cross-project routing [closed]"]
-    n22["sase-1yx.2.1.8: Rollout manifest and the install gate [closed]"]
-    n23["sase-1yx.3: Pilot · identity live on every host, stuck agent notes settled [closed]"]
-    n24["sase-1yx.4: Epic 2 · #agent dispatch: one tag becomes one named, gated worker [closed]"]
-    n25["sase-1yx.4.1: Bob loop epic 2 · #agent dispatch: one tag becomes one named, gated worker [closed]"]
-    n26["sase-1yx.4.1.1: bob-cli · agents.writer pin, intent digest, twin-safe anchor verb, fault points [closed]"]
-    n27["sase-1yx.4.1.10: sase-bob · one \"Launch &lt;bead&gt;?\" gate per request, drift re-check, Drop, revoke [closed]"]
-    n28["sase-1yx.4.1.11: sase-bob · harvest, closed-task reconciliation, notifications, auto intake trip [closed]"]
-    n29["sase-1yx.4.1.12: sase-bob · crash-boundary, privacy-sentinel and timing suite against a real bob [closed]"]
-    n30["sase-1yx.4.1.2: bob-cli · refuse #agent family adds from every remaining direct writer (dev-a) [closed]"]
-    n31["sase-1yx.4.1.3: sase-bob · dispatch config, athena ledger, bob task type, strict routing and exposure [closed]"]
-    n32["sase-1yx.4.1.4: bob-cli · claim mode, request adoption, reserved states, true run facts (dev-c) [closed]"]
-    n33["sase-1yx.4.1.5: bob-cli · bob agents refuse and the marker-parameterized warning row [closed]"]
-    n34["sase-1yx.4.1.6: bob-plugins · reserved-state chip words, Checking, reasons; dev-d and dev-g [closed]"]
-    n35["sase-1yx.4.1.7: sase-bob · default-off routine tick: observe, settle, qualify, anchor, reserve, refuse [closed]"]
-    n36["sase-1yx.4.1.8: sase-bob · draft the bob bead and claim the task [closed]"]
-    n37["sase-1yx.4.1.9: bob-plugins · the view-only Agent Card [closed]"]
-    n38["sase-1yx.5: Go live · epic 2 dispatch on athena [in_progress]"]
-    n39["sase-1yx.6: Epic 3 · enforcement, approved launch, honest review, Agent Card actions [in_progress]"]
-    n40["sase-1yx.7: Go live · epic 3 approved launch and the Agent Card [in_progress]"]
-    n41["sase-1yx.8: Epic 4 · real mix, plan and research delegation, Delegate, Agents dash [in_progress]"]
-    n42["sase-1yx.9: Go live · epic 4 plan and research modes [in_progress]"]
-    n0 --> n1
-    n0 --> n2
-    n0 --> n3
-    n0 --> n4
-    n4 --> n5
-    n5 --> n6
-    n6 --> n7
-    n7 --> n8
-    n7 --> n9
-    n7 --> n10
-    n7 --> n11
-    n5 --> n12
-    n5 --> n13
-    n5 --> n14
-    n14 --> n15
-    n15 --> n16
-    n15 --> n17
-    n15 --> n18
-    n5 --> n19
-    n5 --> n20
-    n5 --> n21
-    n5 --> n22
-    n0 --> n23
-    n0 --> n24
-    n24 --> n25
-    n25 --> n26
-    n25 --> n27
-    n25 --> n28
-    n25 --> n29
-    n25 --> n30
-    n25 --> n31
-    n25 --> n32
-    n25 --> n33
-    n25 --> n34
-    n25 --> n35
-    n25 --> n36
-    n25 --> n37
-    n0 --> n38
-    n0 --> n39
-    n0 --> n40
-    n0 --> n41
-    n0 --> n42
-    n1 -.-> n24
-    n2 -.-> n3
-    n4 -.-> n39
-    n6 -.-> n12
-    n6 -.-> n22
-    n8 -.-> n9
-    n9 -.-> n10
-    n10 -.-> n11
-    n12 -.-> n22
-    n13 -.-> n14
-    n13 -.-> n22
-    n14 -.-> n22
-    n16 -.-> n18
-    n17 -.-> n18
-    n19 -.-> n22
-    n20 -.-> n22
-    n21 -.-> n22
-    n23 -.-> n38
-    n24 -.-> n38
-    n24 -.-> n39
-    n26 -.-> n32
-    n26 -.-> n33
-    n26 -.-> n35
-    n27 -.-> n28
-    n28 -.-> n29
-    n31 -.-> n35
-    n32 -.-> n34
-    n32 -.-> n36
-    n33 -.-> n35
-    n34 -.-> n37
-    n35 -.-> n36
-    n36 -.-> n27
-    n38 -.-> n40
-    n39 -.-> n40
-    n39 -.-> n41
-    n40 -.-> n42
-    n41 -.-> n2
-    n41 -.-> n42
-    n42 -.-> n3
-```
-
 ## Agents
 
 | Agent | Bead | Commits |
@@ -210,12 +80,21 @@ flowchart TD
 | [bbugyi200.athena.sase-1yx.4.1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.8/README.md) | [sase-1yx.4.1.8](sase-1yx.4.1.8.md) | 0 |
 | [bbugyi200.athena.sase-1yx.4.1.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.9/README.md) | [sase-1yx.4.1.9](sase-1yx.4.1.9.md) | 0 |
 | [bbugyi200.athena.sase-1yx.4.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.land/README.md) | [sase-1yx.4.1](sase-1yx.4.1.md) | 1 |
-| [bbugyi200.athena.sase-1yx.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.5/README.md) | [sase-1yx.5](sase-1yx.5.md) | 0 |
-| [bbugyi200.athena.sase-1yx.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6/README.md) | [sase-1yx.6](sase-1yx.6.md) | 0 |
-| [bbugyi200.athena.sase-1yx.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.7/README.md) | [sase-1yx.7](sase-1yx.7.md) | 0 |
-| [bbugyi200.athena.sase-1yx.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.8/README.md) | [sase-1yx.8](sase-1yx.8.md) | 0 |
-| [bbugyi200.athena.sase-1yx.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.9/README.md) | [sase-1yx.9](sase-1yx.9.md) | 0 |
-| [bbugyi200.athena.sase-1yx.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.land/README.md) | [sase-1yx](README.md) | 0 |
+| [bbugyi200.athena.sase-1yx.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.5.md) | [sase-1yx.5](sase-1yx.5.md) | 0 |
+| [bbugyi200.athena.sase-1yx.6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.6.md) | [sase-1yx.6](sase-1yx.6.md) | 0 |
+| [bbugyi200.athena.sase-1yx.6.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.1/README.md) | [sase-1yx.6.1.1](sase-1yx.6.1.1.md) | 0 |
+| [bbugyi200.athena.sase-1yx.6.1.10](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.10/README.md) | [sase-1yx.6.1.10](sase-1yx.6.1.10.md) | 0 |
+| [bbugyi200.athena.sase-1yx.6.1.11](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.11/README.md) | [sase-1yx.6.1.11](sase-1yx.6.1.11.md) | 0 |
+| [bbugyi200.athena.sase-1yx.6.1.12](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.12/README.md) | [sase-1yx.6.1.12](sase-1yx.6.1.12.md) | 0 |
+| [bbugyi200.athena.sase-1yx.6.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.2/README.md) | [sase-1yx.6.1.2](sase-1yx.6.1.2.md) | 1 |
+| [bbugyi200.athena.sase-1yx.6.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.3/README.md) | [sase-1yx.6.1.3](sase-1yx.6.1.3.md) | 0 |
+| [bbugyi200.athena.sase-1yx.6.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.4/README.md) | [sase-1yx.6.1.4](sase-1yx.6.1.4.md) | 0 |
+| [bbugyi200.athena.sase-1yx.6.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.5/README.md) | [sase-1yx.6.1.5](sase-1yx.6.1.5.md) | 0 |
+| [bbugyi200.athena.sase-1yx.6.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.6/README.md) | [sase-1yx.6.1.6](sase-1yx.6.1.6.md) | 0 |
+| [bbugyi200.athena.sase-1yx.6.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.7/README.md) | [sase-1yx.6.1.7](sase-1yx.6.1.7.md) | 0 |
+| [bbugyi200.athena.sase-1yx.6.1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.8/README.md) | [sase-1yx.6.1.8](sase-1yx.6.1.8.md) | 0 |
+
+… and 6 more agents
 
 ## Commits
 
@@ -239,3 +118,4 @@ flowchart TD
 | sase--plans | [`sase--plans@6eef040`](https://github.com/sase-org/sase--plans/commit/6eef040d9cfb2f236de11e215080f46f01ef898e) | docs(plan): mark gate kill guard plan complete | [sase-1yx.2.1.4.1](sase-1yx.2.1.4.1.md) | 2026-12-16 09:58:35 EST |
 | sase--plans | [`sase--plans@8ad9312`](https://github.com/sase-org/sase--plans/commit/8ad9312e6ed128729a55c2a0d3646b13387a180e) | chore(plans): mark the Bob loop epic 2 dispatch plan done | [sase-1yx.4.1](sase-1yx.4.1.md) | 2026-12-16 10:15:06 EST |
 | sase--plans | [`sase--plans@ba02d6e`](https://github.com/sase-org/sase--plans/commit/ba02d6eeaa98155f84cf8043824b71dc7e676c66) | docs(plan): mark rails reboot and gate fixes plan complete | [sase-1yx.2.1](sase-1yx.2.1.md) | 2026-12-16 10:27:27 EST |
+| sase-core | [`sase-core@920041f`](https://github.com/sase-org/sase-core/commit/920041f87c40d2b70093615f19ce1212c825f3a5) | feat(bead): add approved-launch journal and evaluator | [sase-1yx.6.1.2](sase-1yx.6.1.2.md) | 2026-12-16 12:07:02 EST |

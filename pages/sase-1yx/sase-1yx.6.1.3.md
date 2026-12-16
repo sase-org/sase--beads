@@ -14,3 +14,9 @@ core-return: add the bead return record, the task-type close.require_evidence po
 ## Dependencies
 
 - **Blocks:** [sase-1yx.6.1.7](sase-1yx.6.1.7.md) ◐ · ⧖ 2026-12-16
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1yx.6.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.3/README.md) | [sase-1yx.6.1.3](sase-1yx.6.1.3.md) | 0 |

@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/rearm_dead_epic_waiters.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/rearm_dead_epic_waiters.md
 
@@ -57,8 +57,10 @@ Follow-ups: filed ready flake sase-1z9 (cmdsub disabled-region load flake from .
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1yx.2.1.1.1.1][1] | Need sibling phase IDs and epic status | 1 |
 | read-by | [agent:sase-1yx.2.1.1.1.land][2] | Need the epic scope, children, and linked plan file | 1 |
+| read-by | [agent:sase-1yx.2.1.land][3] | Need nested rearm child epic scope and landing notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.1.1.1/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.1.1.land/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.land/README.md
 
 <!-- sase:referenced-by:end -->

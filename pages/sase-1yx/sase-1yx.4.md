@@ -66,7 +66,10 @@ dispatch: plan and land loop epic 2 as a child epic in bob-cli, sase-bob, bob-pl
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1yx.4.1.land][1] | Verify the manifest note text landed verbatim | 2 |
+| read-by | [agent:sase-1yx.5--1][2] | Need the exact landed rollout manifest text for host installs and gate checks | 2 |
+| read-by | [agent:sase-1yx.5--3][2] | Need dispatch rollout manifest and pre-enable settings before reverting the approved config diff | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.land/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.5.md
 
 <!-- sase:referenced-by:end -->

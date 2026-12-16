@@ -7,6 +7,24 @@
 **Created:** 2026-12-16 10:48:44 EST
 **Plan:** [202612/bob\_loop\_epic3\_enforcement.md](https://github.com/sase-org/sase--plans/blob/main/202612/bob_loop_epic3_enforcement.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/bob_loop_epic3_enforcement.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202612/bob_loop_epic3_enforcement.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 #agent launches with no per-launch gate under caps Bryan controls, a close without a return is refused while the worker is alive, Review appears only after host completion, and the Agent Card can accept, request changes and drop; everything lands inert until rollout-3
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1yx.6.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.land/README.md) | [sase-1yx.6.1](sase-1yx.6.1.md) | 0 |

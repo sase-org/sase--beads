@@ -16,3 +16,9 @@ bridge-returns: behind a default-off bob_sase.enforcement.enabled key, declare c
 - **Blocks:** [sase-1yx.6.1.10](sase-1yx.6.1.10.md) ◐ · ⧖ 2026-12-16
 - **Depends on:** [sase-1yx.6.1.4](sase-1yx.6.1.4.md) ◐ · ⧖ 2026-12-16
 - **Depends on:** [sase-1yx.6.1.7](sase-1yx.6.1.7.md) ◐ · ⧖ 2026-12-16
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1yx.6.1.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.9/README.md) | [sase-1yx.6.1.9](sase-1yx.6.1.9.md) | 0 |

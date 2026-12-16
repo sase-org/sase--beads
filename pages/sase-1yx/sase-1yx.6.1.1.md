@@ -14,3 +14,9 @@ launch-blockers: expose the core active-blocker computation through sase_core_rs
 ## Dependencies
 
 - **Blocks:** [sase-1yx.6.1.6](sase-1yx.6.1.6.md) ◐ · ⧖ 2026-12-16
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1yx.6.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.1/README.md) | [sase-1yx.6.1.1](sase-1yx.6.1.1.md) | 0 |
