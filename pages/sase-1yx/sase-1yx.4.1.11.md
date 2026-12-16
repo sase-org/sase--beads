@@ -20,7 +20,7 @@ harvest: map named-agent records to note states every tick (manual binds include
 ## Dependencies
 
 - **Depends on:** [sase-1yx.4.1.10](sase-1yx.4.1.10.md) ✓ · ⧖ 2026-12-15
-- **Blocks:** [sase-1yx.4.1.12](sase-1yx.4.1.12.md) ◐ · ⧖ 2026-12-15
+- **Blocks:** [sase-1yx.4.1.12](sase-1yx.4.1.12.md) ✓ · ⧖ 2026-12-15
 
 ## Agents
 
