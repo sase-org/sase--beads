@@ -26,3 +26,15 @@ bridge-ledger: add default-off dispatch config keys, the sqlite request ledger w
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-1yx.4.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.3/README.md) | [sase-1yx.4.1.3](sase-1yx.4.1.3.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1yx.4.1.3][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.3/README.md
+
+<!-- sase:referenced-by:end -->

@@ -56,7 +56,7 @@ flowchart TD
     n10["sase-1yx.2.1.1.1.3: The epic_rearm scheduler job, notices, report mode, and docs [in_progress]"]
     n11["sase-1yx.2.1.1.1.4: Same-boot crash notices and the land-agent jump [in_progress]"]
     n12["sase-1yx.2.1.2: Reboot-lost monitors notify, and pure sleep monitors re-arm [in_progress]"]
-    n13["sase-1yx.2.1.3: An accepted_failed gate takes its declared failed branch [in_progress]"]
+    n13["sase-1yx.2.1.3: An accepted_failed gate takes its declared failed branch [closed]"]
     n14["sase-1yx.2.1.4: Killing an agent row never kills a live gate turn [in_progress]"]
     n15["sase-1yx.2.1.5: Agent-opened sase checkouts build a current sase_core_rs [in_progress]"]
     n16["sase-1yx.2.1.6: install-dev keeps git, URL, and path plugin sources [in_progress]"]
@@ -174,7 +174,7 @@ flowchart TD
 | [bbugyi200.athena.sase-1yx.2.1.1.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.1.1.4/README.md) | [sase-1yx.2.1.1.1.4](sase-1yx.2.1.1.1.4.md) | 0 |
 | [bbugyi200.athena.sase-1yx.2.1.1.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.1.1.land/README.md) | [sase-1yx.2.1.1.1](sase-1yx.2.1.1.1.md) | 0 |
 | [bbugyi200.athena.sase-1yx.2.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.2/README.md) | [sase-1yx.2.1.2](sase-1yx.2.1.2.md) | 0 |
-| [bbugyi200.athena.sase-1yx.2.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.3/README.md) | [sase-1yx.2.1.3](sase-1yx.2.1.3.md) | 0 |
+| [bbugyi200.athena.sase-1yx.2.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.3/README.md) | [sase-1yx.2.1.3](sase-1yx.2.1.3.md) | 1 |
 | [bbugyi200.athena.sase-1yx.2.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.4/README.md) | [sase-1yx.2.1.4](sase-1yx.2.1.4.md) | 0 |
 | [bbugyi200.athena.sase-1yx.2.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.5/README.md) | [sase-1yx.2.1.5](sase-1yx.2.1.5.md) | 0 |
 | [bbugyi200.athena.sase-1yx.2.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.6/README.md) | [sase-1yx.2.1.6](sase-1yx.2.1.6.md) | 0 |
@@ -202,3 +202,9 @@ flowchart TD
 | [bbugyi200.athena.sase-1yx.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.8/README.md) | [sase-1yx.8](sase-1yx.8.md) | 0 |
 | [bbugyi200.athena.sase-1yx.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.9/README.md) | [sase-1yx.9](sase-1yx.9.md) | 0 |
 | [bbugyi200.athena.sase-1yx.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.land/README.md) | [sase-1yx](README.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`5d35c39`](https://github.com/sase-org/sase/commit/5d35c390322f2984fa7b00c50c17362d01457c0a) | fix(gate-turn): take a declared failed branch when an accepted gate command fails | [sase-1yx.2.1.3](sase-1yx.2.1.3.md) | 2026-12-15 19:24:46 EST |
