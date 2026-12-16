@@ -13,7 +13,7 @@ codex-catalog: sase-1yr and sase-1l0 — add the live gpt-6.x models, drop the r
 
 ## Dependencies
 
-- **Depends on:** [sase-1zk.2](sase-1zk.2.md) ◐ · ⧖ 2026-12-16
+- **Depends on:** [sase-1zk.2](sase-1zk.2.md) ✓ · ⧖ 2026-12-16
 - **Blocks:** [sase-1zk.4](sase-1zk.4.md) ◐ · ⧖ 2026-12-16
 
 ## Agents
