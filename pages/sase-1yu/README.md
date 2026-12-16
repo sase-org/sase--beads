@@ -95,7 +95,7 @@ flowchart TD
 | [bbugyi200.athena.sase-1yu.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.7/README.md) | [sase-1yu.7](sase-1yu.7.md) | 2 |
 | [bbugyi200.athena.sase-1yu.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.8/README.md) | [sase-1yu.8](sase-1yu.8.md) | 1 |
 | [bbugyi200.athena.sase-1yu.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.9/README.md) | [sase-1yu.9](sase-1yu.9.md) | 1 |
-| [bbugyi200.athena.sase-1yu.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yu.land.md) | [sase-1yu](README.md) | 1 |
+| [bbugyi200.athena.sase-1yu.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yu.land.md) | [sase-1yu](README.md) | 2 |
 
 ## Commits
 
@@ -113,6 +113,7 @@ flowchart TD
 | sase | [`752223b`](https://github.com/sase-org/sase/commit/752223b858b505cebd93f3d171fd2536a86e51d8) | feat(finalizers): surface settled commit expectations on every surface | [sase-1yu.5](sase-1yu.5.md) | 2026-12-15 18:09:45 EST |
 | sase | [`7de14e3`](https://github.com/sase-org/sase/commit/7de14e31af663832ae754a76ed77bc0dfe099084) | feat(finalizers): retire expected\_commit\_policy flag and add cross-phase acceptance tests | [sase-1yu.9](sase-1yu.9.md) | 2026-12-15 20:04:58 EST |
 | sase | [`38fca46`](https://github.com/sase-org/sase/commit/38fca4606faddd3507f6690690c8854e2bf5e1ef) | feat(commit-expectation): settle chains that end at a gate and warn on dead-end monitors | [sase-1yu](README.md) | 2026-12-15 21:26:27 EST |
+| sase--plans | [`sase--plans@1ba03c6`](https://github.com/sase-org/sase--plans/commit/1ba03c6f594f5803983f79c23426588572ce09a6) | chore(plans): mark expected\_commit\_policy epic plan done | [sase-1yu](README.md) | 2026-12-15 21:29:23 EST |
 
 <!-- sase:referenced-by:start -->
 
