@@ -26,7 +26,7 @@ bob-anchor: add the fail-closed agents.writer pin through one shared check_write
 ## Dependencies
 
 - **Blocks:** [sase-1yx.4.1.4](sase-1yx.4.1.4.md) ✓ · ⧖ 2026-12-15
-- **Blocks:** [sase-1yx.4.1.5](sase-1yx.4.1.5.md) ◐ · ⧖ 2026-12-15
+- **Blocks:** [sase-1yx.4.1.5](sase-1yx.4.1.5.md) ✓ · ⧖ 2026-12-15
 - **Blocks:** [sase-1yx.4.1.7](sase-1yx.4.1.7.md) ◐ · ⧖ 2026-12-15
 
 ## Agents
@@ -42,7 +42,9 @@ bob-anchor: add the fail-closed agents.writer pin through one shared check_write
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1yx.4.1.1][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-1yx.4.1.4][2] | Check sibling phase status and bob-anchor notes to build on | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.1/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.4/README.md
 
 <!-- sase:referenced-by:end -->

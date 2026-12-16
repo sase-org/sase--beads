@@ -29,7 +29,13 @@ row-guard: a live ace-gate claim no longer becomes a hidden killable STARTING ro
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1yx.2.1.4.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.4.1.2/README.md) | [sase-1yx.2.1.4.1.2](sase-1yx.2.1.4.1.2.md) | 0 |
+| [bbugyi200.athena.sase-1yx.2.1.4.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.4.1.2/README.md) | [sase-1yx.2.1.4.1.2](sase-1yx.2.1.4.1.2.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`157dfd2`](https://github.com/sase-org/sase/commit/157dfd2a5283975360f0323f1675ac621e794c96) | fix(tui-kill): never target a gate with a running decision from any kill selection | [sase-1yx.2.1.4.1.2](sase-1yx.2.1.4.1.2.md) | 2026-12-15 21:59:10 EST |
 
 <!-- sase:referenced-by:start -->
 

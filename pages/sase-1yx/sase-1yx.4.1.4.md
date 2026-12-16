@@ -22,7 +22,7 @@ bob-claim: extend bind with --state claimed --origin dispatch --request --bead a
 ## Dependencies
 
 - **Depends on:** [sase-1yx.4.1.1](sase-1yx.4.1.1.md) ✓ · ⧖ 2026-12-15
-- **Blocks:** [sase-1yx.4.1.6](sase-1yx.4.1.6.md) ◐ · ⧖ 2026-12-15
+- **Blocks:** [sase-1yx.4.1.6](sase-1yx.4.1.6.md) ✓ · ⧖ 2026-12-15
 - **Blocks:** [sase-1yx.4.1.8](sase-1yx.4.1.8.md) ◐ · ⧖ 2026-12-15
 
 ## Agents
@@ -38,7 +38,9 @@ bob-claim: extend bind with --state claimed --origin dispatch --request --bead a
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1yx.4.1.1][1] | check sibling phase status to avoid conflicts | 1 |
+| read-by | [agent:sase-1yx.4.1.4][2] | Need the phase scope and design file | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.1/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.4/README.md
 
 <!-- sase:referenced-by:end -->

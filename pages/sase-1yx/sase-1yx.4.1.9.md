@@ -13,10 +13,22 @@ agent-card: open a keyboard-first, view-only Agent Card from the chip that reads
 
 ## Dependencies
 
-- **Depends on:** [sase-1yx.4.1.6](sase-1yx.4.1.6.md) ◐ · ⧖ 2026-12-15
+- **Depends on:** [sase-1yx.4.1.6](sase-1yx.4.1.6.md) ✓ · ⧖ 2026-12-15
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-1yx.4.1.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.9/README.md) | [sase-1yx.4.1.9](sase-1yx.4.1.9.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1yx.4.1.4][1] | Check sibling phase status and bob-anchor notes to build on | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.4/README.md
+
+<!-- sase:referenced-by:end -->
