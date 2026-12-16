@@ -59,10 +59,10 @@ flowchart TD
     n13["sase-1yx.2.1.3: An accepted_failed gate takes its declared failed branch [closed]"]
     n14["sase-1yx.2.1.4: Killing an agent row never kills a live gate turn [in_progress]"]
     n15["sase-1yx.2.1.4.1: Gate kill guard · killing an agent row never kills a live gate turn [in_progress]"]
-    n16["sase-1yx.2.1.4.1.1: Gate-owned processes are immune to non-gate kills [in_progress]"]
+    n16["sase-1yx.2.1.4.1.1: Gate-owned processes are immune to non-gate kills [closed]"]
     n17["sase-1yx.2.1.4.1.2: TUI kill selection never targets a live gate decision [closed]"]
     n18["sase-1yx.2.1.4.1.3: End-to-end proof, docs sweep, and DEV-CLOSE for dev-f [in_progress]"]
-    n19["sase-1yx.2.1.5: Agent-opened sase checkouts build a current sase_core_rs [in_progress]"]
+    n19["sase-1yx.2.1.5: Agent-opened sase checkouts build a current sase_core_rs [closed]"]
     n20["sase-1yx.2.1.6: install-dev keeps git, URL, and path plugin sources [closed]"]
     n21["sase-1yx.2.1.7: Bead-wait docs describe cross-project routing [closed]"]
     n22["sase-1yx.2.1.8: Rollout manifest and the install gate [in_progress]"]
@@ -186,11 +186,11 @@ flowchart TD
 | [bbugyi200.athena.sase-1yx.2.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.2/README.md) | [sase-1yx.2.1.2](sase-1yx.2.1.2.md) | 0 |
 | [bbugyi200.athena.sase-1yx.2.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.3/README.md) | [sase-1yx.2.1.3](sase-1yx.2.1.3.md) | 1 |
 | [bbugyi200.athena.sase-1yx.2.1.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.2.1.4.md) | [sase-1yx.2.1.4](sase-1yx.2.1.4.md) | 0 |
-| [bbugyi200.athena.sase-1yx.2.1.4.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.4.1.1/README.md) | [sase-1yx.2.1.4.1.1](sase-1yx.2.1.4.1.1.md) | 0 |
+| [bbugyi200.athena.sase-1yx.2.1.4.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.4.1.1/README.md) | [sase-1yx.2.1.4.1.1](sase-1yx.2.1.4.1.1.md) | 1 |
 | [bbugyi200.athena.sase-1yx.2.1.4.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.4.1.2/README.md) | [sase-1yx.2.1.4.1.2](sase-1yx.2.1.4.1.2.md) | 1 |
 | [bbugyi200.athena.sase-1yx.2.1.4.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.4.1.3/README.md) | [sase-1yx.2.1.4.1.3](sase-1yx.2.1.4.1.3.md) | 0 |
 | [bbugyi200.athena.sase-1yx.2.1.4.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.4.1.land/README.md) | [sase-1yx.2.1.4.1](sase-1yx.2.1.4.1.md) | 0 |
-| [bbugyi200.athena.sase-1yx.2.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.5/README.md) | [sase-1yx.2.1.5](sase-1yx.2.1.5.md) | 0 |
+| [bbugyi200.athena.sase-1yx.2.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.5/README.md) | [sase-1yx.2.1.5](sase-1yx.2.1.5.md) | 1 |
 | [bbugyi200.athena.sase-1yx.2.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.6/README.md) | [sase-1yx.2.1.6](sase-1yx.2.1.6.md) | 1 |
 | [bbugyi200.athena.sase-1yx.2.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.7/README.md) | [sase-1yx.2.1.7](sase-1yx.2.1.7.md) | 1 |
 | [bbugyi200.athena.sase-1yx.2.1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.8/README.md) | [sase-1yx.2.1.8](sase-1yx.2.1.8.md) | 0 |
@@ -228,3 +228,5 @@ flowchart TD
 | sase | [`93b59ce`](https://github.com/sase-org/sase/commit/93b59ce8771d14149e33395492e680f30d15f931) | feat(core): add the epic re-arm facade over the sase-core reducer | [sase-1yx.2.1.1.1.1](sase-1yx.2.1.1.1.1.md) | 2026-12-15 20:36:18 EST |
 | sase | [`62abb2c`](https://github.com/sase-org/sase/commit/62abb2c00a1a9175584232a2310f59cda8e9ee0d) | feat(bead): re-arm reboot-killed epic waiters through a durable guarded proc | [sase-1yx.2.1.1.1.2](sase-1yx.2.1.1.1.2.md) | 2026-12-15 21:56:11 EST |
 | sase | [`157dfd2`](https://github.com/sase-org/sase/commit/157dfd2a5283975360f0323f1675ac621e794c96) | fix(tui-kill): never target a gate with a running decision from any kill selection | [sase-1yx.2.1.4.1.2](sase-1yx.2.1.4.1.2.md) | 2026-12-15 21:59:10 EST |
+| sase | [`d98be1f`](https://github.com/sase-org/sase/commit/d98be1fec150afda421672431226ae2df99a1d3d) | fix(install-venv): build sase\_core\_rs from a core at or past sase-core-revision.txt | [sase-1yx.2.1.5](sase-1yx.2.1.5.md) | 2026-12-15 23:02:27 EST |
+| sase | [`0263557`](https://github.com/sase-org/sase/commit/0263557d84395178f03df0084b007047236b9919) | feat(agent): guard gate-owned processes from non-gate kills | [sase-1yx.2.1.4.1.1](sase-1yx.2.1.4.1.1.md) | 2026-12-15 23:32:10 EST |

@@ -36,3 +36,15 @@ core-freshness: dev-6; install-venv in an agent-opened sase checkout builds sase
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`d98be1f`](https://github.com/sase-org/sase/commit/d98be1fec150afda421672431226ae2df99a1d3d) | fix(install-venv): build sase\_core\_rs from a core at or past sase-core-revision.txt | [sase-1yx.2.1.5](sase-1yx.2.1.5.md) | 2026-12-15 23:02:27 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1yx.2.1.5][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.5/README.md
+
+<!-- sase:referenced-by:end -->

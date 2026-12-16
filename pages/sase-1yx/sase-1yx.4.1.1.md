@@ -43,8 +43,10 @@ bob-anchor: add the fail-closed agents.writer pin through one shared check_write
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1yx.4.1.1][1] | Need the phase scope and design file | 1 |
 | read-by | [agent:sase-1yx.4.1.4][2] | Check sibling phase status and bob-anchor notes to build on | 2 |
+| read-by | [agent:sase-1yx.4.1.5][3] | Check bob-anchor notes for marker constant and commit | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.1/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.4/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.5/README.md
 
 <!-- sase:referenced-by:end -->
