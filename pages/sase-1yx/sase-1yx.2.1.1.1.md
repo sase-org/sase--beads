@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/rearm_dead_epic_waiters.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/rearm_dead_epic_waiters.md
 
@@ -41,13 +41,7 @@ Follow-ups: filed ready flake sase-1z9 (cmdsub disabled-region load flake from .
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1yx.2.1.1.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.1.1.land/README.md) | [sase-1yx.2.1.1.1](sase-1yx.2.1.1.1.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| sase--plans | [`sase--plans@b951a5c`](https://github.com/sase-org/sase--plans/commit/b951a5c6371e86a2e99d6cf72ab897f71fe5a613) | chore(plans): mark rearm\_dead\_epic\_waiters epic plan done | [sase-1yx.2.1.1.1](sase-1yx.2.1.1.1.md) | 2026-12-16 07:46:18 EST |
+| [bbugyi200.athena.sase-1yx.2.1.1.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.1.1.land/README.md) | [sase-1yx.2.1.1.1](sase-1yx.2.1.1.1.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 
@@ -56,7 +50,9 @@ Follow-ups: filed ready flake sase-1z9 (cmdsub disabled-region load flake from .
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1yx.2.1.1.1.1][1] | Need sibling phase IDs and epic status | 1 |
+| read-by | [agent:sase-1yx.2.1.1.1.land][2] | Need the epic scope, children, and linked plan file | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.1.1.1/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.1.1.land/README.md
 
 <!-- sase:referenced-by:end -->

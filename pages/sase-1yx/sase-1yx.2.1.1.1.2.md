@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | related | [bead:sase-1z9][1] | Proposing phase recorded the one loaded-lane failure and the later passes |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1z9/README.md
 
@@ -62,8 +62,10 @@ rearm-submit: sase collects one epic's slot facts, submits one durable `sase bea
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1yx.2.1.1.1.2][1] | Need the phase scope and design file | 2 |
 | read-by | [agent:sase-1yx.2.1.1.1.3][2] | Check sibling phase notes for landed work and epic symbols keyed to this phase | 1 |
+| read-by | [agent:sase-1yx.2.1.1.1.land][3] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.1.1.2/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.1.1.3/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.1.1.land/README.md
 
 <!-- sase:referenced-by:end -->

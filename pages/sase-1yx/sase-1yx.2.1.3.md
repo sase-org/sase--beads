@@ -45,9 +45,11 @@ gate-failed-branch: dev-f half b; when an accepted option's command fails and th
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1yx.2.1.3][1] | Need the phase scope and design file | 1 |
-| read-by | [agent:sase-1yx.2.1.5][2] | See sibling phase statuses | 1 |
+| read-by | [agent:sase-1yx.2.1.4.1.3][2] | Need dev-f half b evidence for DEV-CLOSE | 1 |
+| read-by | [agent:sase-1yx.2.1.5][3] | See sibling phase statuses | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.3/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.5/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.4.1.3/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.5/README.md
 
 <!-- sase:referenced-by:end -->

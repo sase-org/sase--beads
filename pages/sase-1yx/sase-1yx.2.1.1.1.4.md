@@ -45,8 +45,10 @@ crash-notices: a waiter of an open epic that died in the current boot without a 
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1yx.2.1.1.1.3][1] | Check sibling phase notes for landed work and epic symbols keyed to this phase | 1 |
 | read-by | [agent:sase-1yx.2.1.1.1.4][2] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-1yx.2.1.1.1.land][3] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.1.1.3/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.1.1.4/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.1.1.land/README.md
 
 <!-- sase:referenced-by:end -->

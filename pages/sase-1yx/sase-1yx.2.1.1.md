@@ -57,8 +57,10 @@ No NO COMMIT notes on any child. No integration edit: the four non-epic commits 
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1yx.2.1.5][1] | See sibling phase statuses | 1 |
+| read-by | [agent:sase-1yx.2.1.1.1.land][1] | Need the parent phase scope, children, and whether this epic completes it | 2 |
+| read-by | [agent:sase-1yx.2.1.5][2] | See sibling phase statuses | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.5/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.1.1.land/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.5/README.md
 
 <!-- sase:referenced-by:end -->

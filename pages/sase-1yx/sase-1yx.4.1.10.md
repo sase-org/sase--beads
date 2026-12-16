@@ -25,7 +25,7 @@ launch-gate: stage one custom gate per claimed request (or one batch gate), whos
 
 ## Dependencies
 
-- **Blocks:** [sase-1yx.4.1.11](sase-1yx.4.1.11.md) ◐ · ⧖ 2026-12-15
+- **Blocks:** [sase-1yx.4.1.11](sase-1yx.4.1.11.md) ✓ · ⧖ 2026-12-15
 - **Depends on:** [sase-1yx.4.1.8](sase-1yx.4.1.8.md) ✓ · ⧖ 2026-12-15
 
 ## Agents

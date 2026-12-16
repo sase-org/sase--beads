@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | related | [bead:sase-1za][1] | Proposing phase measured the full owner-view load inside epic_rearm and specified the scoped lookup |
 
-_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1za/README.md
 
@@ -67,9 +67,11 @@ rearm-job: a host-owned epic_rearm job arms a cutoff on its first pass, then re-
 | read-by | [agent:sase-1yx.2.1.1.1.2][1] | sibling phase status/notes | 1 |
 | read-by | [agent:sase-1yx.2.1.1.1.3][2] | Need the phase scope and design file | 1 |
 | read-by | [agent:sase-1yx.2.1.1.1.4][3] | Check sibling rearm-job phase notes for landed work and symbols keyed to crash-notices | 1 |
+| read-by | [agent:sase-1yx.2.1.1.1.land][4] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.1.1.2/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.1.1.3/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.1.1.4/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.1.1.land/README.md
 
 <!-- sase:referenced-by:end -->

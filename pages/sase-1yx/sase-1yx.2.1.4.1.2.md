@@ -44,7 +44,9 @@ row-guard: a live ace-gate claim no longer becomes a hidden killable STARTING ro
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1yx.2.1.4.1.2][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-1yx.2.1.4.1.3][2] | Need row-guard notes and landed evidence | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.4.1.2/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.4.1.3/README.md
 
 <!-- sase:referenced-by:end -->

@@ -13,7 +13,7 @@ crash-suite: prove every crash boundary converges to one bead and one worker wit
 
 ## Dependencies
 
-- **Depends on:** [sase-1yx.4.1.11](sase-1yx.4.1.11.md) ◐ · ⧖ 2026-12-15
+- **Depends on:** [sase-1yx.4.1.11](sase-1yx.4.1.11.md) ✓ · ⧖ 2026-12-15
 
 ## Agents
 
