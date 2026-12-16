@@ -13,7 +13,7 @@ bob-claim: extend bind with --state claimed --origin dispatch --request --bead a
 
 ## Dependencies
 
-- **Depends on:** [sase-1yx.4.1.1](sase-1yx.4.1.1.md) ◐ · ⧖ 2026-12-15
+- **Depends on:** [sase-1yx.4.1.1](sase-1yx.4.1.1.md) ✓ · ⧖ 2026-12-15
 - **Blocks:** [sase-1yx.4.1.6](sase-1yx.4.1.6.md) ◐ · ⧖ 2026-12-15
 - **Blocks:** [sase-1yx.4.1.8](sase-1yx.4.1.8.md) ◐ · ⧖ 2026-12-15
 

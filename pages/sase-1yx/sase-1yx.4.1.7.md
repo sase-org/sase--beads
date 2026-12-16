@@ -13,7 +13,7 @@ bridge-intake: ship the default-off axe routine and single-instance tick runner,
 
 ## Dependencies
 
-- **Depends on:** [sase-1yx.4.1.1](sase-1yx.4.1.1.md) ◐ · ⧖ 2026-12-15
+- **Depends on:** [sase-1yx.4.1.1](sase-1yx.4.1.1.md) ✓ · ⧖ 2026-12-15
 - **Depends on:** [sase-1yx.4.1.3](sase-1yx.4.1.3.md) ✓ · ⧖ 2026-12-15
 - **Depends on:** [sase-1yx.4.1.5](sase-1yx.4.1.5.md) ◐ · ⧖ 2026-12-15
 - **Blocks:** [sase-1yx.4.1.8](sase-1yx.4.1.8.md) ◐ · ⧖ 2026-12-15
