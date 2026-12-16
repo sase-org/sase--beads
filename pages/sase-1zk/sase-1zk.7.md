@@ -37,3 +37,15 @@ gate-decisions: sase-1z6 omitted-timeout semantics for turn-backed gates, and sa
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`a398a1f`](https://github.com/sase-org/sase/commit/a398a1fb056d10cf08a9088e45bafafc20680499) | feat(gates): omit timeout waits forever and add escalation retry with inbox fallback | [sase-1zk.7](sase-1zk.7.md) | 2026-12-16 18:05:23 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1zk.7][1] | phase notes evidence | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zk.7/README.md
+
+<!-- sase:referenced-by:end -->
