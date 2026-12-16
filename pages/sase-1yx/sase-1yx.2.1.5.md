@@ -23,7 +23,7 @@ core-freshness: dev-6; install-venv in an agent-opened sase checkout builds sase
 
 ## Dependencies
 
-- **Blocks:** [sase-1yx.2.1.8](sase-1yx.2.1.8.md) ◐ · ⧖ 2026-12-15
+- **Blocks:** [sase-1yx.2.1.8](sase-1yx.2.1.8.md) ✓ · ⧖ 2026-12-15
 
 ## Agents
 

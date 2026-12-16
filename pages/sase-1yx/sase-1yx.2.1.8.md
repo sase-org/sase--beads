@@ -2,14 +2,20 @@
 
 [Bead Pages](../README.md) / [sase-1yx.2.1](sase-1yx.2.1.md) / sase-1yx.2.1.8
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-1yx.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.2.md) · **Assignee:** `sase-1yx.2.1.8` · **Size:** small
-**Created:** 2026-12-15 16:01:37 EST
+**Created:** 2026-12-15 16:01:37 EST · **Closed:** 2026-12-16 09:59:30 EST
 **Plan:** [202612/rails\_reboot\_and\_gate\_fixes.md](https://github.com/sase-org/sase--plans/blob/main/202612/rails_reboot_and_gate_fixes.md)
 
 ## Description
 
 install-gate: record the ROLLOUT MANIFEST on sase-1yx.2, close this phase, then stage one non-blocking gate "Install sase with the rails fixes" whose follow-up verifies the installed build and posts one ✅.
+
+## Notes
+
+[2026-12-16T14:59:30Z · sase-1yx.2.1.8] install-gate done: ROLLOUT MANIFEST recorded on sase-1yx.2; staging the 'Install sase with the rails fixes' gate next. No sase commit (phase is manifest + gate only).
+
+[2026-12-16T15:10:20Z · bryanbugyi34@gmail.com] NO COMMIT (non_repository_work): verified rails install with read-only checks and one notification, no file changes (agent sase-1yx.2.1.8--1)
 
 ## Dependencies
 
@@ -25,7 +31,7 @@ install-gate: record the ROLLOUT MANIFEST on sase-1yx.2, close this phase, then 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1yx.2.1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.8/README.md) | [sase-1yx.2.1.8](sase-1yx.2.1.8.md) | 0 |
+| [bbugyi200.athena.sase-1yx.2.1.8](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.2.1.8.md) | [sase-1yx.2.1.8](sase-1yx.2.1.8.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 

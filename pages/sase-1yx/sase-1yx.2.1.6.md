@@ -23,7 +23,7 @@ plugin-sources: dev-e; dev-mode install planning keeps a plugin's explicit git, 
 
 ## Dependencies
 
-- **Blocks:** [sase-1yx.2.1.8](sase-1yx.2.1.8.md) ◐ · ⧖ 2026-12-15
+- **Blocks:** [sase-1yx.2.1.8](sase-1yx.2.1.8.md) ✓ · ⧖ 2026-12-15
 
 ## Agents
 

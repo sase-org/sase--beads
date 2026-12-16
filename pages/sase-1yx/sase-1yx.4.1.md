@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-1yx.4](sase-1yx.4.md) / sase-1yx.4.1
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-1yx.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.4.md) · **Assignee:** `sase-1yx.4.1.land`
-**Created:** 2026-12-15 16:20:16 EST
+**Created:** 2026-12-15 16:20:16 EST · **Closed:** 2026-12-16 10:10:27 EST
 **Plan:** [202612/bob\_loop\_epic2\_dispatch.md](https://github.com/sase-org/sase--plans/blob/main/202612/bob_loop_epic2_dispatch.md)
 
 <!-- sase:links:start -->
@@ -24,6 +24,10 @@ _Plus 5 automatic references — see [Referenced By](#referenced-by)._
 ## Description
 
 #agent on an open Bob task in a dispatchable project becomes one anchored request, one draft bead, one claimed agent note and one "Launch <bead>?" gate; the chip tracks it truthfully; everything lands inert until rollout-2
+
+## Notes
+
+[2026-12-16T15:10:27Z · sase-1yx.4.1.land] Landed epic 2 (#agent dispatch), inert. VERIFIED: all 12 phases closed; every phase note read and addressed (no NO COMMIT notes); the epic's commits are on origin: bob-cli 0425f506, 3626fcb8, a53c7b6e and a2921b64; sase-bob ff8aa0a, 2a34d1f, 04717bb, d00414a, cbbaa35 and 17aa3b6; bob-plugins 7b276b9b and 3322fc54. Spot-read source against the reports: the writer pin, debug-only fault points (cfg(debug_assertions)), anchor/claim/refuse, default-off config with routine job enabled:false, the tick stages INTAKE/DRAFT/CLAIM/GATES/HARVEST, dispatch status/pause/resume, and the chip labels. The plan's governing decisions held: no sase or sase-core diffs, nothing installed, synced or enabled, checks run through sase tool run, display names only. CHECKS on current heads: bob-cli sase tool run check green (93eeda0d); sase-bob check green against source sase (666 passed, 96.34%); bob-plugins npm test and docs:check green (b1814c0e); just e2e crash suite 19/19 against a fresh debug bob from bob-cli 93eeda0d. INTEGRATION since the epic started: bob-cli snapshot reading copies live under .bob/, which the requests scan skips; req birth-minute fields are already stripped from requests snapshot reqs; sase commits since the start pass sase-bob's contract tests on master 9e7f0e4305. FIXED IN THIS LANDING: (a) sase-bob: harvest's per-name refresh of manual binds could credit a newer run of the same agent name to an older note, breaking the documented name+run match. It now skips (new tests prove both directions). (b) sase-bob: SaseAgents.lookup degrades to unavailable on a sase without the indexed lookup. (c) bob-cli docs: the agents.md#agent-chip table now matches chip-states, and the contract summary names refuse and dispatch claims (just docs-check passes). FOLLOW-UPS: per the plan's land-agent step 2 (File no beads; the umbrella land agent triages through /sase_new_task), all 38 DEV-CLOSE and PROPOSED FOLLOW-UP notes were copied verbatim to sase-1yx.4, plus a LANDER STATUS note marking the 7 already resolved and 1 partly resolved; none were filed here, to avoid double-filing. ROLLOUT MANIFEST written on sase-1yx.4, with chezmoi diffs dry-run on athena and not committed. No epic-symbol entries.
 
 ## Agents
 

@@ -21,7 +21,7 @@ bead-wait-docs: correct every doc that says `bead=` waits read only the waiter's
 
 ## Dependencies
 
-- **Blocks:** [sase-1yx.2.1.8](sase-1yx.2.1.8.md) ◐ · ⧖ 2026-12-15
+- **Blocks:** [sase-1yx.2.1.8](sase-1yx.2.1.8.md) ✓ · ⧖ 2026-12-15
 
 ## Agents
 

@@ -24,7 +24,7 @@ gate-failed-branch: dev-f half b; when an accepted option's command fails and th
 ## Dependencies
 
 - **Blocks:** [sase-1yx.2.1.4](sase-1yx.2.1.4.md) ✓ · ⧖ 2026-12-15
-- **Blocks:** [sase-1yx.2.1.8](sase-1yx.2.1.8.md) ◐ · ⧖ 2026-12-15
+- **Blocks:** [sase-1yx.2.1.8](sase-1yx.2.1.8.md) ✓ · ⧖ 2026-12-15
 
 ## Agents
 

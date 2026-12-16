@@ -14,7 +14,7 @@ enforcement: plan and land loop epic 3; approved launch with core admission in s
 ## Dependencies
 
 - **Depends on:** [sase-1yx.2](sase-1yx.2.md) ◐ · ⧖ 2026-12-15
-- **Depends on:** [sase-1yx.4](sase-1yx.4.md) ◐ · ⧖ 2026-12-15
+- **Depends on:** [sase-1yx.4](sase-1yx.4.md) ✓ · ⧖ 2026-12-15
 - **Blocks:** [sase-1yx.7](sase-1yx.7.md) ◐ · ⧖ 2026-12-15
 - **Blocks:** [sase-1yx.8](sase-1yx.8.md) ◐ · ⧖ 2026-12-15
 

@@ -21,6 +21,29 @@ rails: re-arm dead WAITING epic runners after a reboot, fix dev-f (killed rows a
 
 [2026-12-16T14:53:13Z · sase-1yx.2.1.4.1.land] REPAIR CLOSE: dev-f half a (gate_kill_guard), completed under phase sase-1yx.2.1.4. Immediate and durable termination now protect same-PGID gate siblings and markerless decision identities with live identity revalidation; turn-backed sudo finalizers carry the guard marker. TUI protected skips preserve the row, claim, artifacts, and notifications; focused and bulk selection, kill-and-edit, last-launch, kill-all, and preview paths recheck live gate state. Updated cancellation and agent-session docs and added mixed kill-all screenshot coverage. Verification: focused kill, TUI, sudo, and all gate_kill_guard_exit tests: 162 passed. Required sase tool run check passed, ToolRun eed0c89f938a14afe1bd4e5a6f0b83da. Visual snapshot update passed, report 02325a7b4be0416dae0699d7c98b18ba. Prior DEV-CLOSE evidence remains intact.
 
+[2026-12-16T14:59:19Z · sase-1yx.2.1.8] install-gate recording the rails rollout manifest ROLLOUT MANIFEST · rails · sase with the rails fixes
+landed:    sase@9e7f0e43051d5b8e04fc088f0f87750e65650c68 (master HEAD; contains all seven phases below), sase-core pin b2b07fc402b765cb66fa85690080f8b89ca467a0 via in-tree sase-core-revision.txt (moved by 93b59ce877; no sase-core source change)
+  rearm sase-1yx.2.1.1:            fa5ebf84b5cb5ada8dd894ddaa77003bf2496378, 62abb2c00a1a9175584232a2310f59cda8e9ee0d, 93b59ce8771d14149e33395492e680f30d15f931 (+38fca4606f, 7de14e31af)
+  lost-monitors sase-1yx.2.1.2:    3d92f8a70f15ac6ec603a5c570af81eea26158fa, 9e7f0e43051d5b8e04fc088f0f87750e65650c68
+  gate-failed-branch sase-1yx.2.1.3: 5d35c390322f2984fa7b00c50c17362d01457c0a
+  gate-kill-guard sase-1yx.2.1.4:  0263557d84395178f03df0084b007047236b9919, 157dfd2a5283975360f0323f1675ac621e794c96, a7bc52cf64b2c12c3c78817da236750d54fda5c3
+  core-freshness sase-1yx.2.1.5:   d98be1fec150afda421672431226ae2df99a1d3d
+  plugin-sources sase-1yx.2.1.6:   04155e757dd2ede61f68caa4616bb5adfca3d4fb
+  bead-wait-docs sase-1yx.2.1.7:   d579004b2c7f5ac5d2c91a8078773d9311c215cd
+install:   athena first; apollo; Mac best-effort: the canonical dev global update
+           (`sase update -y` with SASE_GLOBAL_INSTALL_BYPASS, from the host's primary
+           sase checkout at or past the landed SHA — never a sase_N workspace), then
+           `sase service restart` so the scheduler loads the new job
+enable:    none beyond the install: the re-arm job ships enabled; off switch
+           axe.routines.waits.jobs.epic_rearm.enabled: false
+exposure:  none
+live test: the re-arm report `sase axe job run epic_rearm -n` prints counts with
+           would_submit=0 on a quiet host; `sase axe job list` shows epic_rearm;
+           the installed checkout contains the landed SHAs
+           (`git merge-base --is-ancestor`); no agent row was killed during install
+rollback:  turn the re-arm job off with its config switch, then reinstall the
+           previous SHA; harvest and running agents are untouched -r
+
 ## Dependencies
 
 - **Blocks:** [sase-1yx.6](sase-1yx.6.md) ◐ · ⧖ 2026-12-15

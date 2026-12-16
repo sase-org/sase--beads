@@ -14,7 +14,7 @@ rollout-2: one gate installs epic 2, enables the athena routine, and sets dispat
 ## Dependencies
 
 - **Depends on:** [sase-1yx.3](sase-1yx.3.md) ✓ · ⧖ 2026-12-15
-- **Depends on:** [sase-1yx.4](sase-1yx.4.md) ◐ · ⧖ 2026-12-15
+- **Depends on:** [sase-1yx.4](sase-1yx.4.md) ✓ · ⧖ 2026-12-15
 - **Blocks:** [sase-1yx.7](sase-1yx.7.md) ◐ · ⧖ 2026-12-15
 
 ## Agents

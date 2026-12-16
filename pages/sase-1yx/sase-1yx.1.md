@@ -17,7 +17,7 @@ prep: stop tailnet-34.4's +dev epic-2 planner request (note, or cancel its pendi
 
 ## Dependencies
 
-- **Blocks:** [sase-1yx.4](sase-1yx.4.md) ◐ · ⧖ 2026-12-15
+- **Blocks:** [sase-1yx.4](sase-1yx.4.md) ✓ · ⧖ 2026-12-15
 
 ## Agents
 

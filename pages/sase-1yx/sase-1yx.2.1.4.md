@@ -14,7 +14,7 @@ gate-kill-guard: dev-f half a; no kill of an agent, session, clan, group, or mar
 ## Dependencies
 
 - **Depends on:** [sase-1yx.2.1.3](sase-1yx.2.1.3.md) ✓ · ⧖ 2026-12-15
-- **Blocks:** [sase-1yx.2.1.8](sase-1yx.2.1.8.md) ◐ · ⧖ 2026-12-15
+- **Blocks:** [sase-1yx.2.1.8](sase-1yx.2.1.8.md) ✓ · ⧖ 2026-12-15
 
 ## Agents
 
