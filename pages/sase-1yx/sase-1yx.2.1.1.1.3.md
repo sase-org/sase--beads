@@ -13,7 +13,7 @@ rearm-job: a host-owned epic_rearm job arms a cutoff on its first pass, then re-
 
 ## Dependencies
 
-- **Depends on:** [sase-1yx.2.1.1.1.2](sase-1yx.2.1.1.1.2.md) ◐ · ⧖ 2026-12-15
+- **Depends on:** [sase-1yx.2.1.1.1.2](sase-1yx.2.1.1.1.2.md) ✓ · ⧖ 2026-12-15
 - **Blocks:** [sase-1yx.2.1.1.1.4](sase-1yx.2.1.1.1.4.md) ◐ · ⧖ 2026-12-15
 
 ## Agents
@@ -21,3 +21,15 @@ rearm-job: a host-owned epic_rearm job arms a cutoff on its first pass, then re-
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-1yx.2.1.1.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.1.1.3/README.md) | [sase-1yx.2.1.1.1.3](sase-1yx.2.1.1.1.3.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1yx.2.1.1.1.2][1] | sibling phase status/notes | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.1.1.2/README.md
+
+<!-- sase:referenced-by:end -->

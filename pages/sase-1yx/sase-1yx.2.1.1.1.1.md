@@ -25,7 +25,7 @@ core-reducer: a pure sase-core reducer classifies each open epic's waiter facts 
 
 ## Dependencies
 
-- **Blocks:** [sase-1yx.2.1.1.1.2](sase-1yx.2.1.1.1.2.md) ◐ · ⧖ 2026-12-15
+- **Blocks:** [sase-1yx.2.1.1.1.2](sase-1yx.2.1.1.1.2.md) ✓ · ⧖ 2026-12-15
 
 ## Agents
 

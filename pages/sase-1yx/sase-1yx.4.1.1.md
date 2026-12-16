@@ -25,7 +25,7 @@ bob-anchor: add the fail-closed agents.writer pin through one shared check_write
 
 ## Dependencies
 
-- **Blocks:** [sase-1yx.4.1.4](sase-1yx.4.1.4.md) ◐ · ⧖ 2026-12-15
+- **Blocks:** [sase-1yx.4.1.4](sase-1yx.4.1.4.md) ✓ · ⧖ 2026-12-15
 - **Blocks:** [sase-1yx.4.1.5](sase-1yx.4.1.5.md) ◐ · ⧖ 2026-12-15
 - **Blocks:** [sase-1yx.4.1.7](sase-1yx.4.1.7.md) ◐ · ⧖ 2026-12-15
 

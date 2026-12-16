@@ -14,7 +14,7 @@ bridge-draft: create the `bob` task bead through the Python API with the bob:req
 ## Dependencies
 
 - **Blocks:** [sase-1yx.4.1.10](sase-1yx.4.1.10.md) ◐ · ⧖ 2026-12-15
-- **Depends on:** [sase-1yx.4.1.4](sase-1yx.4.1.4.md) ◐ · ⧖ 2026-12-15
+- **Depends on:** [sase-1yx.4.1.4](sase-1yx.4.1.4.md) ✓ · ⧖ 2026-12-15
 - **Depends on:** [sase-1yx.4.1.7](sase-1yx.4.1.7.md) ◐ · ⧖ 2026-12-15
 
 ## Agents

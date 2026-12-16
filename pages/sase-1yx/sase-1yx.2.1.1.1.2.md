@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-1yx.2.1.1.1](sase-1yx.2.1.1.1.md) / sase-1yx.2.1.1.1.2
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-1yx.2.1.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.2.1.1.md) · **Assignee:** `sase-1yx.2.1.1.1.2` · **Size:** medium
-**Created:** 2026-12-15 17:47:07 EST
+**Created:** 2026-12-15 17:47:07 EST · **Closed:** 2026-12-15 21:57:43 EST
 **Plan:** [202612/rearm\_dead\_epic\_waiters.md](https://github.com/sase-org/sase--plans/blob/main/202612/rearm_dead_epic_waiters.md)
 
 ## Description
@@ -21,6 +21,8 @@ rearm-submit: sase collects one epic's slot facts, submits one durable `sase bea
 
 [2026-12-16T02:54:22Z · sase-1yx.2.1.1.1.2] HAND-OFF to rearm-job (sase-1yx.2.1.1.1.3): public API is sase.bead.epic_rearm.{epic_slot_identity, collect_epic_rearm_facts, evaluate_rearm, check_rearm_guard} and sase.bead.recovery_submit.submit_rearm_launch(project, epic, *, boot_id, ...). collect/evaluate take project (projects-dir name == project key), epic_ids, current_boot_id, cutoff, observed_dirs (artifact dir strings, path-normalized), already_rearmed (epic IDs), include_zombie, guard, and an optional owner_view to reuse one load_agent_owner_view() per pass. Justfile --epic-symbol rows for collect_epic_rearm_facts, epic_slot_identity, evaluate_rearm, submit_rearm_launch are keyed to sase-1yx.2.1.1.1.3; that phase removes them. submit_rearm_launch returns aborted reason no_boot_id for an empty boot and guard_refused:<msg> on a guard refusal.
 
+[2026-12-16T02:57:43Z · sase-1yx.2.1.1.1.2] Closed by explicit `sase stitch create -B close` after create_commit landed 62abb2c00a ("feat(bead): re-arm reboot-killed epic waiters through a durable guarded proc"). The commit author requested bead completion after verifying the bead scope. Reopen with `sase bead open sase-1yx.2.1.1.1.2` if more work remains.
+
 ## Dependencies
 
 - **Depends on:** [sase-1yx.2.1.1.1.1](sase-1yx.2.1.1.1.1.md) ✓ · ⧖ 2026-12-15
@@ -30,10 +32,16 @@ rearm-submit: sase collects one epic's slot facts, submits one durable `sase bea
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1yx.2.1.1.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.1.1.2/README.md) | [sase-1yx.2.1.1.1.2](sase-1yx.2.1.1.1.2.md) | 1 |
+| [bbugyi200.athena.sase-1yx.2.1.1.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.1.1.2/README.md) | [sase-1yx.2.1.1.1.2](sase-1yx.2.1.1.1.2.md) | 0 |
 
-## Commits
+<!-- sase:referenced-by:start -->
 
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| sase | [`62abb2c`](https://github.com/sase-org/sase/commit/62abb2c00a1a9175584232a2310f59cda8e9ee0d) | feat(bead): re-arm reboot-killed epic waiters through a durable guarded proc | [sase-1yx.2.1.1.1.2](sase-1yx.2.1.1.1.2.md) | 2026-12-15 21:56:11 EST |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1yx.2.1.1.1.2][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.1.1.2/README.md
+
+<!-- sase:referenced-by:end -->

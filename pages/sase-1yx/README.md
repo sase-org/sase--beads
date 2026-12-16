@@ -52,7 +52,7 @@ flowchart TD
     n6["sase-1yx.2.1.1: Re-arm dead epic waiters after a reboot [in_progress]"]
     n7["sase-1yx.2.1.1.1: Rearm · relaunch epic waiters a reboot killed [in_progress]"]
     n8["sase-1yx.2.1.1.1.1: sase-core epic re-arm reducer and its Python facade [closed]"]
-    n9["sase-1yx.2.1.1.1.2: Re-arm fact collection, durable submission, and launch guard [in_progress]"]
+    n9["sase-1yx.2.1.1.1.2: Re-arm fact collection, durable submission, and launch guard [closed]"]
     n10["sase-1yx.2.1.1.1.3: The epic_rearm scheduler job, notices, report mode, and docs [in_progress]"]
     n11["sase-1yx.2.1.1.1.4: Same-boot crash notices and the land-agent jump [in_progress]"]
     n12["sase-1yx.2.1.2: Reboot-lost monitors notify, and pure sleep monitors re-arm [in_progress]"]
@@ -60,7 +60,7 @@ flowchart TD
     n14["sase-1yx.2.1.4: Killing an agent row never kills a live gate turn [in_progress]"]
     n15["sase-1yx.2.1.4.1: Gate kill guard · killing an agent row never kills a live gate turn [in_progress]"]
     n16["sase-1yx.2.1.4.1.1: Gate-owned processes are immune to non-gate kills [in_progress]"]
-    n17["sase-1yx.2.1.4.1.2: TUI kill selection never targets a live gate decision [in_progress]"]
+    n17["sase-1yx.2.1.4.1.2: TUI kill selection never targets a live gate decision [closed]"]
     n18["sase-1yx.2.1.4.1.3: End-to-end proof, docs sweep, and DEV-CLOSE for dev-f [in_progress]"]
     n19["sase-1yx.2.1.5: Agent-opened sase checkouts build a current sase_core_rs [in_progress]"]
     n20["sase-1yx.2.1.6: install-dev keeps git, URL, and path plugin sources [closed]"]
@@ -75,7 +75,7 @@ flowchart TD
     n29["sase-1yx.4.1.12: sase-bob · crash-boundary, privacy-sentinel and timing suite against a real bob [in_progress]"]
     n30["sase-1yx.4.1.2: bob-cli · refuse #agent family adds from every remaining direct writer (dev-a) [closed]"]
     n31["sase-1yx.4.1.3: sase-bob · dispatch config, athena ledger, bob task type, strict routing and exposure [closed]"]
-    n32["sase-1yx.4.1.4: bob-cli · claim mode, request adoption, reserved states, true run facts (dev-c) [in_progress]"]
+    n32["sase-1yx.4.1.4: bob-cli · claim mode, request adoption, reserved states, true run facts (dev-c) [closed]"]
     n33["sase-1yx.4.1.5: bob-cli · bob agents refuse and the marker-parameterized warning row [in_progress]"]
     n34["sase-1yx.4.1.6: bob-plugins · reserved-state chip words, Checking, reasons; dev-d and dev-g [in_progress]"]
     n35["sase-1yx.4.1.7: sase-bob · default-off routine tick: observe, settle, qualify, anchor, reserve, refuse [in_progress]"]
@@ -179,7 +179,7 @@ flowchart TD
 | [bbugyi200.athena.sase-1yx.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.2.md) | [sase-1yx.2](sase-1yx.2.md) | 0 |
 | [bbugyi200.athena.sase-1yx.2.1.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.2.1.1.md) | [sase-1yx.2.1.1](sase-1yx.2.1.1.md) | 0 |
 | [bbugyi200.athena.sase-1yx.2.1.1.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.1.1.1/README.md) | [sase-1yx.2.1.1.1.1](sase-1yx.2.1.1.1.1.md) | 2 |
-| [bbugyi200.athena.sase-1yx.2.1.1.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.1.1.2/README.md) | [sase-1yx.2.1.1.1.2](sase-1yx.2.1.1.1.2.md) | 1 |
+| [bbugyi200.athena.sase-1yx.2.1.1.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.1.1.2/README.md) | [sase-1yx.2.1.1.1.2](sase-1yx.2.1.1.1.2.md) | 0 |
 | [bbugyi200.athena.sase-1yx.2.1.1.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.1.1.3/README.md) | [sase-1yx.2.1.1.1.3](sase-1yx.2.1.1.1.3.md) | 0 |
 | [bbugyi200.athena.sase-1yx.2.1.1.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.1.1.4/README.md) | [sase-1yx.2.1.1.1.4](sase-1yx.2.1.1.1.4.md) | 0 |
 | [bbugyi200.athena.sase-1yx.2.1.1.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.1.1.land/README.md) | [sase-1yx.2.1.1.1](sase-1yx.2.1.1.1.md) | 0 |
@@ -226,4 +226,3 @@ flowchart TD
 | sase | [`d579004`](https://github.com/sase-org/sase/commit/d579004b2c7f5ac5d2c91a8078773d9311c215cd) | docs(wait): describe cross-project routing for bead= waits | [sase-1yx.2.1.7](sase-1yx.2.1.7.md) | 2026-12-15 19:38:44 EST |
 | sase-core | [`sase-core@b2b07fc`](https://github.com/sase-org/sase-core/commit/b2b07fc402b765cb66fa85690080f8b89ca467a0) | feat(bead): add the epic re-arm reducer and epic\_rearm\_evaluate binding | [sase-1yx.2.1.1.1.1](sase-1yx.2.1.1.1.1.md) | 2026-12-15 20:34:26 EST |
 | sase | [`93b59ce`](https://github.com/sase-org/sase/commit/93b59ce8771d14149e33395492e680f30d15f931) | feat(core): add the epic re-arm facade over the sase-core reducer | [sase-1yx.2.1.1.1.1](sase-1yx.2.1.1.1.1.md) | 2026-12-15 20:36:18 EST |
-| sase | [`62abb2c`](https://github.com/sase-org/sase/commit/62abb2c00a1a9175584232a2310f59cda8e9ee0d) | feat(bead): re-arm reboot-killed epic waiters through a durable guarded proc | [sase-1yx.2.1.1.1.2](sase-1yx.2.1.1.1.2.md) | 2026-12-15 21:56:11 EST |
