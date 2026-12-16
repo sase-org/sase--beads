@@ -34,7 +34,7 @@ bridge-intake: ship the default-off axe routine and single-instance tick runner,
 - **Depends on:** [sase-1yx.4.1.1](sase-1yx.4.1.1.md) ✓ · ⧖ 2026-12-15
 - **Depends on:** [sase-1yx.4.1.3](sase-1yx.4.1.3.md) ✓ · ⧖ 2026-12-15
 - **Depends on:** [sase-1yx.4.1.5](sase-1yx.4.1.5.md) ✓ · ⧖ 2026-12-15
-- **Blocks:** [sase-1yx.4.1.8](sase-1yx.4.1.8.md) ◐ · ⧖ 2026-12-15
+- **Blocks:** [sase-1yx.4.1.8](sase-1yx.4.1.8.md) ✓ · ⧖ 2026-12-15
 
 ## Agents
 
@@ -49,7 +49,9 @@ bridge-intake: ship the default-off axe routine and single-instance tick runner,
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1yx.4.1.4][1] | Check sibling phase status and bob-anchor notes to build on | 1 |
+| read-by | [agent:sase-1yx.4.1.7][2] | Need the phase scope and design file | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.4/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.7/README.md
 
 <!-- sase:referenced-by:end -->
