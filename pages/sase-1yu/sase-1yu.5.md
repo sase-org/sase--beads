@@ -50,8 +50,10 @@ notify-and-records: notify on loud statuses, note the assigned bead, and add a c
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1yu.3][1] | Check whether dependent phases are running concurrently and what record shape they expect | 1 |
 | read-by | [agent:sase-1yu.5][2] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-1yu.9][3] | Check sibling phase notes for acceptance-phase handoffs | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.3/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.5/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.9/README.md
 
 <!-- sase:referenced-by:end -->

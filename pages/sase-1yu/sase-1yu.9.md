@@ -41,7 +41,9 @@ acceptance-and-flag: add cross-phase regression tests for the acceptance anchors
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1yu.8][1] | Check whether the dependent acceptance phase relies on an opt-out source format | 1 |
+| read-by | [agent:sase-1yu.9][2] | Need the phase scope and design file | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.8/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.9/README.md
 
 <!-- sase:referenced-by:end -->

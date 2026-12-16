@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-1yu
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.6w.plan](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.research.6w.plan.md) · **Assignee:** `sase-1yu.land`
-**Created:** 2026-12-15 13:01:30 EST
+**Created:** 2026-12-15 13:01:30 EST · **Closed:** 2026-12-15 21:22:24 EST
 **Plan:** [202612/expected\_commit\_policy.md](https://github.com/sase-org/sase--plans/blob/main/202612/expected_commit_policy.md)
 
 <!-- sase:links:start -->
@@ -25,6 +25,12 @@ _Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 A commit-expected agent session that ends without a qualifying host-owned stitch settles as a visible, typed outcome (explained or unexplained) instead of a silent green DONE, with a plan-level opt-out for phases and tales that are not meant to commit.
 
+## Notes
+
+[2026-12-16T01:20:13Z · sase-1yu.land] LANDING (sase-1yu.land) — verification: all 9 phases closed and each note addressed; commits 85a468f0ac, 32e1110310, ff2a87393d, 7786fb1788, 8e5c96d5c6, 3ab60d6086, d918356a4c, 752223b858, 7de14e31af on master plus sase-core f224c954 and 97430698 (sase-core-revision.txt pins 97430698). The DECISIONS were honored: flag_lifecycle=scaffold (expected_commit_policy fully removed, flag bead sase-1yv closed); notify_loud, bead_note, and stamp_task_workers=yes all implemented; land_epic_audit sentence present in the bd/land_epic macro. sase bead epic-symbols sase-1yu is empty. No phase left a NO COMMIT note. Integration: of the 6 non-epic commits since start, only 5d35c39032 (gate-turn failed branch) touches the feature; it settles through settle_gate_turn. REMAINING EPIC WORK, planned as a landing tale that also closes this epic: (1) requirement A4's 'rejected gate' dead chain was never wired, so chains ending at a gate with no follow-up stay pending and silent (sase-1yu.3 #2); (2) the advisory is silent for a staged monitor with no --next, which then settles loud unexplained (sase-1yu.6 #1). FOLLOW-UP TRIAGE: sase-1yu.2 #3 -> sase-1yz; sase-1yu.4 #1 -> sase-1z0 (flake); sase-1yu.4 #2 and the sase-1yu.7 observation -> +1 sase-1v2; sase-1yu.4 #3 -> sase-1z1; sase-1yu.5 #2 -> sase-1z2; sase-1yu.5 #3 -> sase-1z3 (it needs a product decision against the plan's at-most-once note rule, so it is not epic work); sase-1yu.5 #4 -> +1 sase-1vx; sase-1yu.6 #3 and the sase-1yu.8 observation -> +1 sase-1vm; sase-1yu.7 #1 -> sase-1z4; sase-1yu.8 #1 -> sase-1z5. sase-1yu.6 #2 (deploy skills) declined, no task: sase init skills --check reports 168 provider skill targets stale globally (last chezmoi deploy 2026-11-30), so a deploy would commit and push the shared dotfiles repo and chezmoi-apply weeks of other landed skill changes. That is the owner's normal sase init flow, not this landing; the epic's sase_var, sase_final, and sase_plan guidance goes live at the next sase init skills.
+
+[2026-12-16T02:22:24Z · sase-1yu.land] Landed. Verified all 9 phases (sase-1yu.1-.9) against their notes and the plan: core projection/reason parser/binding in sase-core f224c954 and expect_commit wire 97430698 (pinned by sase-core-revision.txt); launch stamp, settlement, chip, receipt/notification/bead note/CLI surfaces, final-context advisory, plan opt-out, acceptance tests; flag expected_commit_policy retired (flag bead sase-1yv closed, no Off branches left). Integration: gate failed-branch commit 5d35c39032 settles through settle_gate_turn and is covered by the new gate settlement hook; no other post-start commit touched the feature. Landing tale finished A4: chains ending at a gate with no follow-up now settle unexplained, and the advisory warns a clean agent that stages a monitor with no --next. The tale also normalized the dashed role_suffix metadata (--mon, --gate) so dead-chain causes read '--mon stopped' rather than '----mon stopped'. Verified by sase tool run check 1efe3cf9dec5325f678cf76d01709a21 (all lint stages + scoped tests green). Follow-up triage is recorded in the epic's landing note.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -43,7 +49,7 @@ A commit-expected agent session that ends without a qualifying host-owned stitch
 
 ```mermaid
 flowchart TD
-    n0["sase-1yu: Expected-commit policy — coders must stitch or explain [in_progress]"]
+    n0["sase-1yu: Expected-commit policy — coders must stitch or explain [closed]"]
     n1["sase-1yu.1: sase-core commit-expectation projection, reason validator, and binding [closed]"]
     n2["sase-1yu.2: Beta flag plus host-stamped commit_expectation launch fact and inheritance [closed]"]
     n3["sase-1yu.3: Settle commit expectation in both completion paths [closed]"]
@@ -89,7 +95,7 @@ flowchart TD
 | [bbugyi200.athena.sase-1yu.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.7/README.md) | [sase-1yu.7](sase-1yu.7.md) | 2 |
 | [bbugyi200.athena.sase-1yu.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.8/README.md) | [sase-1yu.8](sase-1yu.8.md) | 1 |
 | [bbugyi200.athena.sase-1yu.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.9/README.md) | [sase-1yu.9](sase-1yu.9.md) | 1 |
-| [bbugyi200.athena.sase-1yu.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.land/README.md) | [sase-1yu](README.md) | 0 |
+| [bbugyi200.athena.sase-1yu.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yu.land.md) | [sase-1yu](README.md) | 1 |
 
 ## Commits
 
@@ -106,6 +112,7 @@ flowchart TD
 | sase | [`d918356`](https://github.com/sase-org/sase/commit/d918356a4c4605ea5318a3113c47faeac64d97bd) | feat(plan): carry the expect\_commit opt-out from approved plans to the launch stamp | [sase-1yu.8](sase-1yu.8.md) | 2026-12-15 17:59:12 EST |
 | sase | [`752223b`](https://github.com/sase-org/sase/commit/752223b858b505cebd93f3d171fd2536a86e51d8) | feat(finalizers): surface settled commit expectations on every surface | [sase-1yu.5](sase-1yu.5.md) | 2026-12-15 18:09:45 EST |
 | sase | [`7de14e3`](https://github.com/sase-org/sase/commit/7de14e31af663832ae754a76ed77bc0dfe099084) | feat(finalizers): retire expected\_commit\_policy flag and add cross-phase acceptance tests | [sase-1yu.9](sase-1yu.9.md) | 2026-12-15 20:04:58 EST |
+| sase | [`38fca46`](https://github.com/sase-org/sase/commit/38fca4606faddd3507f6690690c8854e2bf5e1ef) | feat(commit-expectation): settle chains that end at a gate and warn on dead-end monitors | [sase-1yu](README.md) | 2026-12-15 21:26:27 EST |
 
 <!-- sase:referenced-by:start -->
 

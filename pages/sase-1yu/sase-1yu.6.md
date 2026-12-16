@@ -49,9 +49,11 @@ agent-guidance: publish a commit_expectation advisory with the fix-or-gate ladde
 | read-by | [agent:sase-1yu.3][1] | Check whether dependent phases are running concurrently and what record shape they expect | 1 |
 | read-by | [agent:sase-1yu.5][2] | Check settlement record shape and sibling phase progress for coordination | 1 |
 | read-by | [agent:sase-1yu.6][3] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-1yu.9][4] | Check sibling phase notes for acceptance-phase handoffs | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.3/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.5/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.6/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.9/README.md
 
 <!-- sase:referenced-by:end -->

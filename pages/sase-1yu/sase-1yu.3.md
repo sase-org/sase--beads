@@ -49,8 +49,10 @@ settlement: gather session-span facts, call the core projection once per settled
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1yu.3][1] | Need the phase scope and design file | 1 |
 | read-by | [agent:sase-1yu.5][2] | Check settlement record shape and sibling phase progress for coordination | 1 |
+| read-by | [agent:sase-1yu.9][3] | Check sibling phase notes for acceptance-phase handoffs | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.3/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.5/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.9/README.md
 
 <!-- sase:referenced-by:end -->

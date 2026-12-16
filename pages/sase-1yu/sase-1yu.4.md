@@ -47,9 +47,11 @@ tui-chip: render an amber or dim Agents-row chip and a prompt-panel detail line 
 | read-by | [agent:sase-1yu.3][1] | Check whether dependent phases are running concurrently and what record shape they expect | 1 |
 | read-by | [agent:sase-1yu.4][2] | Need the phase scope and design file | 1 |
 | read-by | [agent:sase-1yu.5][3] | Check settlement record shape and sibling phase progress for coordination | 1 |
+| read-by | [agent:sase-1yu.9][4] | Check sibling phase notes for acceptance-phase handoffs | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.3/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.4/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.5/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yu.9/README.md
 
 <!-- sase:referenced-by:end -->
