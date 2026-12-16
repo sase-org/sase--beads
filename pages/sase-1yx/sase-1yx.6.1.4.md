@@ -33,3 +33,15 @@ host-completion: compute one verdict per named agent session in sase-core (runni
 |---|---|---|---|---|
 | sase-core | [`sase-core@45f8d41`](https://github.com/sase-org/sase-core/commit/45f8d41f349968c5659db114627906a1f5cfd12e) | feat(agent-scan): add host completion verdict API | [sase-1yx.6.1.4](sase-1yx.6.1.4.md) | 2026-12-16 14:08:37 EST |
 | sase | [`b3d4a03`](https://github.com/sase-org/sase/commit/b3d4a0349c47c5fb587c0ab481277a207dcd21b6) | feat(agent): add host completion lookup and settlement | [sase-1yx.6.1.4](sase-1yx.6.1.4.md) | 2026-12-16 14:10:59 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1yx.6.1.4][1] | Check phase notes and recorded remaining work before redoing anything | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.4/README.md
+
+<!-- sase:referenced-by:end -->

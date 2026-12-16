@@ -19,7 +19,7 @@ launch-blockers: expose the core active-blocker computation through sase_core_rs
 
 ## Dependencies
 
-- **Blocks:** [sase-1yx.6.1.6](sase-1yx.6.1.6.md) ◐ · ⧖ 2026-12-16
+- **Blocks:** [sase-1yx.6.1.6](sase-1yx.6.1.6.md) ✓ · ⧖ 2026-12-16
 
 ## Agents
 

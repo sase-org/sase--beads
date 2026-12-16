@@ -90,7 +90,7 @@
 | [bbugyi200.athena.sase-1yx.6.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.3/README.md) | [sase-1yx.6.1.3](sase-1yx.6.1.3.md) | 1 |
 | [bbugyi200.athena.sase-1yx.6.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.4/README.md) | [sase-1yx.6.1.4](sase-1yx.6.1.4.md) | 2 |
 | [bbugyi200.athena.sase-1yx.6.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.5/README.md) | [sase-1yx.6.1.5](sase-1yx.6.1.5.md) | 0 |
-| [bbugyi200.athena.sase-1yx.6.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.6/README.md) | [sase-1yx.6.1.6](sase-1yx.6.1.6.md) | 0 |
+| [bbugyi200.athena.sase-1yx.6.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.6/README.md) | [sase-1yx.6.1.6](sase-1yx.6.1.6.md) | 1 |
 | [bbugyi200.athena.sase-1yx.6.1.7](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.6.1.7.md) | [sase-1yx.6.1.7](sase-1yx.6.1.7.md) | 0 |
 | [bbugyi200.athena.sase-1yx.6.1.7.1.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.6.1.7.1.1.md) | [sase-1yx.6.1.7.1.1](sase-1yx.6.1.7.1.1.md) | 1 |
 
@@ -125,3 +125,4 @@
 | sase | [`36b700c`](https://github.com/sase-org/sase/commit/36b700c4bb5febee8ef841c81af951ed0cc26687) | feat(bead): refuse task launch when a bead has active blockers | [sase-1yx.6.1.1](sase-1yx.6.1.1.md) | 2026-12-16 13:47:50 EST |
 | sase-core | [`sase-core@45f8d41`](https://github.com/sase-org/sase-core/commit/45f8d41f349968c5659db114627906a1f5cfd12e) | feat(agent-scan): add host completion verdict API | [sase-1yx.6.1.4](sase-1yx.6.1.4.md) | 2026-12-16 14:08:37 EST |
 | sase | [`b3d4a03`](https://github.com/sase-org/sase/commit/b3d4a0349c47c5fb587c0ab481277a207dcd21b6) | feat(agent): add host completion lookup and settlement | [sase-1yx.6.1.4](sase-1yx.6.1.4.md) | 2026-12-16 14:10:59 EST |
+| sase | [`3b07b83`](https://github.com/sase-org/sase/commit/3b07b83a02fbaf535f3986465293a04ebf4cb12d) | feat(bead): add approved-launch admission phase with flag, tick, and CLI | [sase-1yx.6.1.6](sase-1yx.6.1.6.md) | 2026-12-16 16:47:46 EST |

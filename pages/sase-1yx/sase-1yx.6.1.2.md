@@ -17,7 +17,7 @@ core-admission: add the approved-launch domain in sase-core: grant and source-re
 
 ## Dependencies
 
-- **Blocks:** [sase-1yx.6.1.6](sase-1yx.6.1.6.md) ◐ · ⧖ 2026-12-16
+- **Blocks:** [sase-1yx.6.1.6](sase-1yx.6.1.6.md) ✓ · ⧖ 2026-12-16
 
 ## Agents
 

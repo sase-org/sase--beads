@@ -20,4 +20,4 @@ return-command: advance the core pin, expose return and stamp on reads, add the 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1yx.6.1.7.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.7.1.2/README.md) | [sase-1yx.6.1.7.1.2](sase-1yx.6.1.7.1.2.md) | 0 |
+| [bbugyi200.athena.sase-1yx.6.1.7.1.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.6.1.7.1.2.md) | [sase-1yx.6.1.7.1.2](sase-1yx.6.1.7.1.2.md) | 0 |
