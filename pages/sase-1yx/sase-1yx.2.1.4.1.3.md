@@ -14,7 +14,7 @@ exit-proof: one real-process test kills the creator by every path while a fixtur
 ## Dependencies
 
 - **Depends on:** [sase-1yx.2.1.4.1.1](sase-1yx.2.1.4.1.1.md) ◐ · ⧖ 2026-12-15
-- **Depends on:** [sase-1yx.2.1.4.1.2](sase-1yx.2.1.4.1.2.md) ◐ · ⧖ 2026-12-15
+- **Depends on:** [sase-1yx.2.1.4.1.2](sase-1yx.2.1.4.1.2.md) ✓ · ⧖ 2026-12-15
 
 ## Agents
 
