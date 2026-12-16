@@ -25,4 +25,10 @@ launch-blockers: expose the core active-blocker computation through sase_core_rs
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1yx.6.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.1/README.md) | [sase-1yx.6.1.1](sase-1yx.6.1.1.md) | 0 |
+| [bbugyi200.athena.sase-1yx.6.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.1/README.md) | [sase-1yx.6.1.1](sase-1yx.6.1.1.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@3fb4d4f`](https://github.com/sase-org/sase-core/commit/3fb4d4f70585db4e48c58cd3379982e5261e9ffd) | feat(bead): expose active\_blocker\_ids through PyO3 | [sase-1yx.6.1.1](sase-1yx.6.1.1.md) | 2026-12-16 13:41:52 EST |
