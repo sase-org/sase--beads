@@ -26,7 +26,7 @@ rearm-submit: sase collects one epic's slot facts, submits one durable `sase bea
 ## Dependencies
 
 - **Depends on:** [sase-1yx.2.1.1.1.1](sase-1yx.2.1.1.1.1.md) ✓ · ⧖ 2026-12-15
-- **Blocks:** [sase-1yx.2.1.1.1.3](sase-1yx.2.1.1.1.3.md) ◐ · ⧖ 2026-12-15
+- **Blocks:** [sase-1yx.2.1.1.1.3](sase-1yx.2.1.1.1.3.md) ✓ · ⧖ 2026-12-15
 
 ## Agents
 
@@ -47,7 +47,9 @@ rearm-submit: sase collects one epic's slot facts, submits one durable `sase bea
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1yx.2.1.1.1.2][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:sase-1yx.2.1.1.1.3][2] | Check sibling phase notes for landed work and epic symbols keyed to this phase | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.1.1.2/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.1.1.3/README.md
 
 <!-- sase:referenced-by:end -->

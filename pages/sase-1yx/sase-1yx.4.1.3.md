@@ -19,7 +19,7 @@ bridge-ledger: add default-off dispatch config keys, the sqlite request ledger w
 
 ## Dependencies
 
-- **Blocks:** [sase-1yx.4.1.7](sase-1yx.4.1.7.md) ◐ · ⧖ 2026-12-15
+- **Blocks:** [sase-1yx.4.1.7](sase-1yx.4.1.7.md) ✓ · ⧖ 2026-12-15
 
 ## Agents
 

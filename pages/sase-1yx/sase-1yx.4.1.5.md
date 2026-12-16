@@ -26,7 +26,7 @@ bob-refuse: parameterize the Gmail route warning helper by marker and add writer
 ## Dependencies
 
 - **Depends on:** [sase-1yx.4.1.1](sase-1yx.4.1.1.md) ✓ · ⧖ 2026-12-15
-- **Blocks:** [sase-1yx.4.1.7](sase-1yx.4.1.7.md) ◐ · ⧖ 2026-12-15
+- **Blocks:** [sase-1yx.4.1.7](sase-1yx.4.1.7.md) ✓ · ⧖ 2026-12-15
 
 ## Agents
 

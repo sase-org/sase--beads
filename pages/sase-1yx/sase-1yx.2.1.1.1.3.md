@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-1yx.2.1.1.1](sase-1yx.2.1.1.1.md) / sase-1yx.2.1.1.1.3
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-1yx.2.1.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.2.1.1.md) · **Assignee:** `sase-1yx.2.1.1.1.3` · **Size:** medium
-**Created:** 2026-12-15 17:47:08 EST
+**Created:** 2026-12-15 17:47:08 EST · **Closed:** 2026-12-15 23:34:27 EST
 **Plan:** [202612/rearm\_dead\_epic\_waiters.md](https://github.com/sase-org/sase--plans/blob/main/202612/rearm_dead_epic_waiters.md)
 
 ## Description
@@ -25,6 +25,8 @@ rearm-job: a host-owned epic_rearm job arms a cutoff on its first pass, then re-
 
 [2026-12-16T04:31:16Z · sase-1yx.2.1.1.1.3] PROPOSED FOLLOW-UP: [feature] epic re-arm fact collection reads the full agent owner view (sase.bead.cli_work_cleanup_targets.load_agent_owner_view: ~28.7K records, ~24s of a 33s report pass at host load ~40). The job now loads it lazily (only for open epics), persists after every project, and rotates a next_project cursor so a budget-cut pass resumes fairly, but the first pass after a reboot on a busy host can still approach the 30s budget / 40s job timeout. Give sase.bead.epic_rearm a name-scoped or artifact-index-backed owner lookup so a pass costs O(candidate epics), not O(all agent artifacts).
 
+[2026-12-16T04:34:27Z · sase-1yx.2.1.1.1.3] Closed by explicit `sase stitch create -B close` after create_commit landed fa5ebf84b5 ("feat(axe): re-arm epic waiters a reboot killed with the epic_rearm job"). The commit author requested bead completion after verifying the bead scope. Reopen with `sase bead open sase-1yx.2.1.1.1.3` if more work remains.
+
 ## Dependencies
 
 - **Depends on:** [sase-1yx.2.1.1.1.2](sase-1yx.2.1.1.1.2.md) ✓ · ⧖ 2026-12-15
@@ -34,13 +36,7 @@ rearm-job: a host-owned epic_rearm job arms a cutoff on its first pass, then re-
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1yx.2.1.1.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.1.1.3/README.md) | [sase-1yx.2.1.1.1.3](sase-1yx.2.1.1.1.3.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| sase | [`fa5ebf8`](https://github.com/sase-org/sase/commit/fa5ebf84b5cb5ada8dd894ddaa77003bf2496378) | feat(axe): re-arm epic waiters a reboot killed with the epic\_rearm job | [sase-1yx.2.1.1.1.3](sase-1yx.2.1.1.1.3.md) | 2026-12-15 23:33:06 EST |
+| [bbugyi200.athena.sase-1yx.2.1.1.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.1.1.3/README.md) | [sase-1yx.2.1.1.1.3](sase-1yx.2.1.1.1.3.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 
@@ -49,7 +45,9 @@ rearm-job: a host-owned epic_rearm job arms a cutoff on its first pass, then re-
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1yx.2.1.1.1.2][1] | sibling phase status/notes | 1 |
+| read-by | [agent:sase-1yx.2.1.1.1.3][2] | Need the phase scope and design file | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.1.1.2/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.1.1.3/README.md
 
 <!-- sase:referenced-by:end -->
