@@ -20,7 +20,7 @@ worker-sigterm: fix sase-1vm so _stopper only signals an armed host and a timeou
 ## Dependencies
 
 - **Depends on:** [sase-1zk.5](sase-1zk.5.md) ✓ · ⧖ 2026-12-16
-- **Blocks:** [sase-1zk.7](sase-1zk.7.md) ◐ · ⧖ 2026-12-16
+- **Blocks:** [sase-1zk.7](sase-1zk.7.md) ✓ · ⧖ 2026-12-16
 
 ## Agents
 
@@ -33,3 +33,15 @@ worker-sigterm: fix sase-1vm so _stopper only signals an armed host and a timeou
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`94c3dad`](https://github.com/sase-org/sase/commit/94c3dad407773cc585fcc033d3d5c851e77d2b49) | test(service): guard host registry SIGTERM | [sase-1zk.6](sase-1zk.6.md) | 2026-12-16 17:11:01 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1zk.6][1] | Need the phase scope, design file, and prior work notes before completing this phase | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zk.6/README.md
+
+<!-- sase:referenced-by:end -->
