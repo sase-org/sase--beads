@@ -30,7 +30,7 @@
 | [sase-1yx.1](sase-1yx.1.md) | Prep · supersede the dev hop-3 planner and give this epic one Bob chip | ✓ closed | small | 2026-12-15 | 1 | 0 |
 | [sase-1yx.10](sase-1yx.10.md) | Epic 5 · delight, answer from the card, status counts, goals | ◐ in_progress | xlarge | 2026-12-15 | 1 | 0 |
 | [sase-1yx.11](sase-1yx.11.md) | Go live · epic 5 delight | ◐ in_progress | small | 2026-12-15 | 1 | 0 |
-| [sase-1yx.2](sase-1yx.2.md) | Rails · survive reboots and failed gates for a multi-week run | ◐ in_progress | large | 2026-12-15 | 1 | 0 |
+| [sase-1yx.2](sase-1yx.2.md) | Rails · survive reboots and failed gates for a multi-week run | ✓ closed | large | 2026-12-15 | 1 | 0 |
 | [sase-1yx.3](sase-1yx.3.md) | Pilot · identity live on every host, stuck agent notes settled | ✓ closed | medium | 2026-12-15 | 1 | 0 |
 | [sase-1yx.4](sase-1yx.4.md) | Epic 2 · #agent dispatch: one tag becomes one named, gated worker | ✓ closed | xlarge | 2026-12-15 | 1 | 0 |
 | [sase-1yx.5](sase-1yx.5.md) | Go live · epic 2 dispatch on athena | ◐ in_progress | medium | 2026-12-15 | 1 | 0 |
@@ -47,8 +47,8 @@ flowchart TD
     n1["sase-1yx.1: Prep · supersede the dev hop-3 planner and give this epic one Bob chip [closed]"]
     n2["sase-1yx.10: Epic 5 · delight, answer from the card, status counts, goals [in_progress]"]
     n3["sase-1yx.11: Go live · epic 5 delight [in_progress]"]
-    n4["sase-1yx.2: Rails · survive reboots and failed gates for a multi-week run [in_progress]"]
-    n5["sase-1yx.2.1: Rails · survive reboots and failed gates for a multi-week run [in_progress]"]
+    n4["sase-1yx.2: Rails · survive reboots and failed gates for a multi-week run [closed]"]
+    n5["sase-1yx.2.1: Rails · survive reboots and failed gates for a multi-week run [closed]"]
     n6["sase-1yx.2.1.1: Re-arm dead epic waiters after a reboot [closed]"]
     n7["sase-1yx.2.1.1.1: Rearm · relaunch epic waiters a reboot killed [closed]"]
     n8["sase-1yx.2.1.1.1.1: sase-core epic re-arm reducer and its Python facade [closed]"]
@@ -189,12 +189,12 @@ flowchart TD
 | [bbugyi200.athena.sase-1yx.2.1.4.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.4.1.1/README.md) | [sase-1yx.2.1.4.1.1](sase-1yx.2.1.4.1.1.md) | 1 |
 | [bbugyi200.athena.sase-1yx.2.1.4.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.4.1.2/README.md) | [sase-1yx.2.1.4.1.2](sase-1yx.2.1.4.1.2.md) | 1 |
 | [bbugyi200.athena.sase-1yx.2.1.4.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.4.1.3/README.md) | [sase-1yx.2.1.4.1.3](sase-1yx.2.1.4.1.3.md) | 1 |
-| [bbugyi200.athena.sase-1yx.2.1.4.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.2.1.4.1.land.md) | [sase-1yx.2.1.4.1](sase-1yx.2.1.4.1.md) | 1 |
+| [bbugyi200.athena.sase-1yx.2.1.4.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.2.1.4.1.land.md) | [sase-1yx.2.1.4.1](sase-1yx.2.1.4.1.md) | 2 |
 | [bbugyi200.athena.sase-1yx.2.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.5/README.md) | [sase-1yx.2.1.5](sase-1yx.2.1.5.md) | 1 |
 | [bbugyi200.athena.sase-1yx.2.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.6/README.md) | [sase-1yx.2.1.6](sase-1yx.2.1.6.md) | 1 |
 | [bbugyi200.athena.sase-1yx.2.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.7/README.md) | [sase-1yx.2.1.7](sase-1yx.2.1.7.md) | 1 |
 | [bbugyi200.athena.sase-1yx.2.1.8](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.2.1.8.md) | [sase-1yx.2.1.8](sase-1yx.2.1.8.md) | 0 |
-| [bbugyi200.athena.sase-1yx.2.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.land/README.md) | [sase-1yx.2.1](sase-1yx.2.1.md) | 0 |
+| [bbugyi200.athena.sase-1yx.2.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.land/README.md) | [sase-1yx.2.1](sase-1yx.2.1.md) | 1 |
 | [bbugyi200.athena.sase-1yx.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.3.md) | [sase-1yx.3](sase-1yx.3.md) | 0 |
 | [bbugyi200.athena.sase-1yx.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.4.md) | [sase-1yx.4](sase-1yx.4.md) | 0 |
 | [bbugyi200.athena.sase-1yx.4.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.1/README.md) | [sase-1yx.4.1.1](sase-1yx.4.1.1.md) | 0 |
@@ -235,5 +235,7 @@ flowchart TD
 | sase--plans | [`sase--plans@b951a5c`](https://github.com/sase-org/sase--plans/commit/b951a5c6371e86a2e99d6cf72ab897f71fe5a613) | chore(plans): mark rearm\_dead\_epic\_waiters epic plan done | [sase-1yx.2.1.1.1](sase-1yx.2.1.1.1.md) | 2026-12-16 07:46:18 EST |
 | sase | [`a7bc52c`](https://github.com/sase-org/sase/commit/a7bc52cf64b2c12c3c78817da236750d54fda5c3) | test(gate): prove creator kills leave live gate trees intact | [sase-1yx.2.1.4.1.3](sase-1yx.2.1.4.1.3.md) | 2026-12-16 07:49:24 EST |
 | sase | [`9e7f0e4`](https://github.com/sase-org/sase/commit/9e7f0e43051d5b8e04fc088f0f87750e65650c68) | feat(monitor): notify reboot-lost monitors and re-arm pure sleep waits | [sase-1yx.2.1.2](sase-1yx.2.1.2.md) | 2026-12-16 08:27:04 EST |
+| sase | [`b55fc94`](https://github.com/sase-org/sase/commit/b55fc94ea8463207a263183d7eb91c99e04a1ea3) | fix(agent-kill): guard live gate decisions during row kills | [sase-1yx.2.1.4.1](sase-1yx.2.1.4.1.md) | 2026-12-16 09:56:28 EST |
 | sase--plans | [`sase--plans@6eef040`](https://github.com/sase-org/sase--plans/commit/6eef040d9cfb2f236de11e215080f46f01ef898e) | docs(plan): mark gate kill guard plan complete | [sase-1yx.2.1.4.1](sase-1yx.2.1.4.1.md) | 2026-12-16 09:58:35 EST |
 | sase--plans | [`sase--plans@8ad9312`](https://github.com/sase-org/sase--plans/commit/8ad9312e6ed128729a55c2a0d3646b13387a180e) | chore(plans): mark the Bob loop epic 2 dispatch plan done | [sase-1yx.4.1](sase-1yx.4.1.md) | 2026-12-16 10:15:06 EST |
+| sase--plans | [`sase--plans@ba02d6e`](https://github.com/sase-org/sase--plans/commit/ba02d6eeaa98155f84cf8043824b71dc7e676c66) | docs(plan): mark rails reboot and gate fixes plan complete | [sase-1yx.2.1](sase-1yx.2.1.md) | 2026-12-16 10:27:27 EST |

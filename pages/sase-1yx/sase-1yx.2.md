@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-1yx](README.md) / sase-1yx.2
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.1n5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.1n5.md) · **Assignee:** `sase-1yx.2` · **Size:** large
-**Created:** 2026-12-15 15:40:20 EST
+**Created:** 2026-12-15 15:40:20 EST · **Closed:** 2026-12-16 10:25:08 EST
 **Plan:** [202612/bob\_loop\_umbrella.md](https://github.com/sase-org/sase--plans/blob/main/202612/bob_loop_umbrella.md)
 
 ## Description
@@ -43,6 +43,10 @@ live test: the re-arm report `sase axe job run epic_rearm -n` prints counts with
            (`git merge-base --is-ancestor`); no agent row was killed during install
 rollback:  turn the re-arm job off with its config switch, then reinstall the
            previous SHA; harvest and running agents are untouched -r
+
+[2026-12-16T15:24:46Z · sase-1yx.2.1.land] ROLLOUT MANIFEST ADDENDUM · rails (sase-1yx.2.1 land agent): the manifest above names sase@9e7f0e4305 as the landed HEAD. The gate-kill-guard repair sase@b55fc94ea8463207a263183d7eb91c99e04a1ea3 (plan 202612/gate_kill_guard_finish.md, sase-1yx.2.1.4.1) landed at 09:56, before the manifest was written, and belongs to this rollout. The install gate already covered it: 'sase version' on athena reports sase 0.19.0+600.gb55fc94ea with sase-core-rs 0.46.7 (editable from the primary checkout). 'sase axe job list' shows epic_rearm. Report mode 'sase axe job run epic_rearm -n' prints counts with would_submit=0. apollo and Mac are still best-effort per the manifest; this lander did not verify them. Landed set: 5d35c39032 04155e757d d579004b2c 93b59ce877 62abb2c00a 157dfd2a52 d98be1fec1 0263557d84 fa5ebf84b5 3d92f8a70f a7bc52cf64 9e7f0e4305 b55fc94ea8.
+
+[2026-12-16T15:26:40Z · sase-1yx.2.1.land] PHASE VERIFIED by the sase-1yx.2.1 land agent (the cascade closed this phase when sase-1yx.2.1 closed). Every item in this phase's description is done and evidenced: (1) the epic_rearm job re-arms prior-boot-dead epic waiters (sase-1yx.2.1.1, installed, report mode would_submit=0); (2) dev-f is fixed in both halves, with accepted_failed gates taking branches.failed (sase-1yx.2.1.3) and the gate kill guard plus repair (sase-1yx.2.1.4, b55fc94ea8); (3) dev-6 core freshness (sase-1yx.2.1.5); (4) dev-e plugin sources (sase-1yx.2.1.6); (5) cross-project bead-wait docs (sase-1yx.2.1.7). Reboot-lost monitor notices and pure-sleep re-arm also landed (sase-1yx.2.1.2). DEV-CLOSE notes for dev-6, dev-e and dev-f, the ROLLOUT MANIFEST, and its b55fc94ea8 addendum are above. Exit tests: ToolRun c2af164c83ec38b727abca8b497447f3 (1596 passed). The containing epic sase-1yx is left to its own land agent; sase-1yx.6 (enforcement) is unblocked.
 
 ## Dependencies
 

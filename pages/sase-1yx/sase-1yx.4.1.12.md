@@ -40,7 +40,9 @@ Unset BOB_E2E_BIN: 19 e2e skipped. just test: 661 passed, 2 failed identically o
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1yx.4.1.4][1] | Check sibling phase status and bob-anchor notes to build on | 1 |
+| read-by | [agent:sase-1yx.4.1.land][2] | Need the child scope and notes | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.4/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.land/README.md
 
 <!-- sase:referenced-by:end -->
