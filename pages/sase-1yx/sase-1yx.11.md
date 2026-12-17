@@ -21,3 +21,15 @@ rollout-5: one gate installs epic 5; closes as a no-op if delight was deferred.
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-1yx.11](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.11/README.md) | [sase-1yx.11](sase-1yx.11.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:1nn][1] | Inspect Epic 5 go-live phase bead details | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1nn/README.md
+
+<!-- sase:referenced-by:end -->

@@ -30,7 +30,11 @@ real-mix: plan and land loop epic 4; #agent_plan through epic land, #agent_resea
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:1nh][1] | Determine current status and dependency chain for the blocker of sase-1yx.10 | 1 |
+| read-by | [agent:1nm][2] | Inspect Epic 4 bead | 1 |
+| read-by | [agent:1nn][3] | Inspect Epic 4 phase bead to understand Agents dash and modes baseline before Epic 5 | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1nh/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1nm/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1nn/README.md
 
 <!-- sase:referenced-by:end -->

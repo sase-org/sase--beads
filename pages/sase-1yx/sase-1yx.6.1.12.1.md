@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/bob_enforcement_exit_proofs.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/bob_enforcement_exit_proofs.md
 
@@ -32,6 +32,8 @@ Exercise the installed bridge against source SASE and a real debug Bob. Show tha
 [2026-12-17T12:26:50Z · sase-1yx.6.1.12.1.land] Landing verification before repair: reviewed all six phase descriptions, notes and all 12 changes. SASE 0eee8fb87b to a83f10217f and core 744ecb78 to 4d19cad6 contain only the paired host wire fixes with matching pin. Bridge b77e738 to f15230d contains nine proof and repair commits only. Bob CLI 39a923f3 to 8fa4f09c changed capture/highlights, and bob-plugins 35742376 to ff0edb9b also changed URI handling in 334b6dde. No overlapping change to integrate. Source-backed just e2e 36 passed on current locked debug Bob. 11 host lookup tests and 22 Agent Card tests passed, npm test and docs:check passed. Verified close refusals and acceptance after return, terminal Failed vs Review and legacy behavior, one submit each in two interrupted applies, two redo generations with lineage and one task link. Verified pending drain 1 to 0, unsubmitted 0, rollback one consumed and one revoked, unresolved reservation fenced. Remaining blockers: no real failure notice despite a ledger claim, inadequate transient-state checks, no actual same-request grant replay, comparison before admission, privacy reservation table empty and broad marker allowances. One tale will finish and close.
 
 [2026-12-17T13:43:02Z · sase-1yx.6.1.12.1.land--1] Proofs land green. sase-bob 689f612 plus e2e proof-correction stitch (privacy note-field allowance, interrupt first-bead pin, grant-matching plus released-terminal assertions, post-admit reservation surfaced). SASE a83f10217f, core 4d19cad6, bob-cli 8fa4f09c: no drift. Checks: ruff check/format and mypy clean; 782 passed 36 skipped; full just e2e 36 passed on locked debug bob with source SASE paths; sase tool run check green except documented pre-existing coverage 89.32% (baseline f15230d identical, owned by sase-1yx.6.1, no new regression). Evidence: failure delivery asserted by sender bob-dispatch and exact launch_failed key after two ticks with store-read failures fatal; failed instances built from persisted plan entries with real commit; no Review for failing bead with exact return summary/verify/evidence; legacy switch reopens in fresh driver with both stamps, fresh close refused, real admission before pickup. Authority: check/apply/revert JSON and exit codes, one pending gate blocks apply, zero pending/unsubmitted after answer, ok after flag enable, single submission across repeated apply and stale gate; exact ordered submits mapped to request IDs in both continuations; real grant replay for gate-launched request with worker proof, nonempty dry-run decision, proc ack plus submitted reservation, launched proof with no extra submits, lost-ack replay, consumed launch survives rollback; post-admit nonzero New York daily count agreement. Redo lineage preserved with Review intact. Privacy: nonempty grant/report/decision/reservation/worker-read/notification evidence across both generations and CLI, real failure notice scanned, stderr scanned on Bob input reads, exact negative tests for note/error.message/closed-fence/CLI-title leaks plus valid destinations as controls. Triage: tick.py reports fixed by 9c7c999, coverage reports routed to sase-1yx.6.1, Bob CLI build report fixed by 8fa4f09c; notifier dedup_key refusal resolved by safe plus_one_note in SaseNotifier.notify against finding on sase-1yx. No duplicate tasks.
+
+[2026-12-17T14:03:02Z · sase-1yx.6.1.12.1.land--2] Closeout verification 2026-12-17: monitor sthjaeedrjka exit 0, just e2e 36 passed with source SASE paths and locked debug bob. sase-bob e46f9dd on 689f612, SASE a83f10217f, core 4d19cad6, bob-cli 8fa4f09c, no drift. sase tool run check 6c5f0bf0: 782 passed 36 skipped, coverage 89.32% pre-existing owned by sase-1yx.6.1. epic-symbols empty for this bead, just symvision clean. Six children rechecked CLOSED.
 
 ## Agents
 
@@ -57,10 +59,12 @@ Exercise the installed bridge against source SASE and a real debug Bob. Show tha
 | read-by | [agent:sase-1yx.6.1.12.1.3][2] | Need parent epic DECISIONS, design file, and which phases already landed | 2 |
 | read-by | [agent:sase-1yx.6.1.12.1.4--1][3] | Need governing decisions for completion phase | 1 |
 | read-by | [agent:sase-1yx.6.1.12.1.6][4] | Need parent DECISIONS and prior phase notes | 1 |
+| read-by | [agent:sase-1yx.6.1.12.1.land--1][5] | Verify tale bead state before landing verification | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.12.1.1/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.12.1.3/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.6.1.12.1.4.md
 [4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.12.1.6/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.6.1.12.1.land.md
 
 <!-- sase:referenced-by:end -->

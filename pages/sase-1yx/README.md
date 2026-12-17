@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/bob_loop_umbrella.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/bob_loop_umbrella.md
 
 <!-- sase:links:end -->
@@ -26,6 +28,8 @@
 ## Notes
 
 [2026-12-17T12:26:11Z · sase-1yx.6.1.12.1.land] DISCOVERED ISSUE: While landing sase-1yx.6.1.12.1, I traced lost Bob failure notices to sase-1yx.4.1.11 commit cbbaa35. SaseNotifier.notify sets dedup_key but calls upsert_notification without plus_one_note. On source SASE a83f10217f/core 4d19cad6 with an isolated test home the call raises ValueError (dedup_key requires plus_one_note) wrapped by SaseApiError. The real finalizer failure fixture records one launch_failed ledger key and zero matching stored notifications. A direct test with a safe plus_one_note creates then coalesces to one row. No duplicate task found. The proof repair in sase-1yx.6.1.12.1 will address this mismatch and assert delivery, so no parallel worker is needed.
+
+[2026-12-17T14:16:53Z · research.9n.cdx] Phase 8 integration check for #agent_research. In sase-research-artifacts 20eb887, xprompts/research_swarm.md gates lead registration on run_linker or plan. tests/test_macro_loading.py::test_research_swarm_defaults_to_three_expanded_agents explicitly expects no registration command. Exercise the default dispatch with registration required even when both switches are off. Also test the linker path. The bound lead remains .final, but .linker adds and registers the canonical plain Markdown, so the immutable file:explicit identity must come from that publication, separate from the lead page. Keep one research-highlights ADD and check missing registration cannot satisfy delivery.
 
 ## Phases
 
@@ -155,4 +159,18 @@
 | sase-bob | [`sase-bob@52534e2`](https://github.com/bobs-org/sase-bob/commit/52534e26350db925027ea3c39f27690e998c1a34) | test(e2e): prove authority handoff on source SASE | [sase-1yx.6.1.12.1.3](sase-1yx.6.1.12.1.3.md) | 2026-12-17 02:46:45 EST |
 | sase-bob | [`sase-bob@56e59ab`](https://github.com/bobs-org/sase-bob/commit/56e59abcb61cd8763df0ca31017ca762402d6396) | test(e2e): add enforced close and return proofs | [sase-1yx.6.1.12.1.2](sase-1yx.6.1.12.1.2.md) | 2026-12-17 03:10:38 EST |
 
-… and 11 more commits
+… and 12 more commits
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:1nm][1] | Read sase-1yx epic bead for context on Obsidian #agent task launching | 1 |
+| read-by | [agent:1nn][2] | Read sase-1yx epic bead to understand context for epic 5 | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1nm/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1nn/README.md
+
+<!-- sase:referenced-by:end -->
