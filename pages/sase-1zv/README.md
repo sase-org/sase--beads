@@ -27,8 +27,8 @@ Replace the crowded Statistics strip with a searchable picker that keeps familia
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [sase-1zv.1](sase-1zv.1.md) | Prevent stale results when switching Statistics views | ◐ in_progress | medium | 2026-12-17 | 1 | 1 |
-| [sase-1zv.2](sase-1zv.2.md) | Build and test the searchable Statistics picker | ◐ in_progress | medium | 2026-12-17 | 1 | 0 |
+| [sase-1zv.1](sase-1zv.1.md) | Prevent stale results when switching Statistics views | ✓ closed | medium | 2026-12-17 | 1 | 1 |
+| [sase-1zv.2](sase-1zv.2.md) | Build and test the searchable Statistics picker | ✓ closed | medium | 2026-12-17 | 1 | 1 |
 | [sase-1zv.3](sase-1zv.3.md) | Connect the picker, header, history, shortcuts and help | ◐ in_progress | medium | 2026-12-17 | 1 | 0 |
 | [sase-1zv.4](sase-1zv.4.md) | Verify fast input and responsive layouts and document the controls | ◐ in_progress | medium | 2026-12-17 | 1 | 0 |
 
@@ -37,8 +37,8 @@ Replace the crowded Statistics strip with a searchable picker that keeps familia
 ```mermaid
 flowchart TD
     n0["sase-1zv: Switch Statistics views by name, metric, or shortcut [in_progress]"]
-    n1["sase-1zv.1: Prevent stale results when switching Statistics views [in_progress]"]
-    n2["sase-1zv.2: Build and test the searchable Statistics picker [in_progress]"]
+    n1["sase-1zv.1: Prevent stale results when switching Statistics views [closed]"]
+    n2["sase-1zv.2: Build and test the searchable Statistics picker [closed]"]
     n3["sase-1zv.3: Connect the picker, header, history, shortcuts and help [in_progress]"]
     n4["sase-1zv.4: Verify fast input and responsive layouts and document the controls [in_progress]"]
     n0 --> n1
@@ -55,7 +55,7 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-1zv.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1zv.1.md) | [sase-1zv.1](sase-1zv.1.md) | 1 |
-| [bbugyi200.athena.sase-1zv.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zv.2/README.md) | [sase-1zv.2](sase-1zv.2.md) | 0 |
+| [bbugyi200.athena.sase-1zv.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zv.2/README.md) | [sase-1zv.2](sase-1zv.2.md) | 1 |
 | [bbugyi200.athena.sase-1zv.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zv.3/README.md) | [sase-1zv.3](sase-1zv.3.md) | 0 |
 | [bbugyi200.athena.sase-1zv.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zv.4/README.md) | [sase-1zv.4](sase-1zv.4.md) | 0 |
 | [bbugyi200.athena.sase-1zv.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zv.land/README.md) | [sase-1zv](README.md) | 0 |
@@ -65,3 +65,4 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`f874800`](https://github.com/sase-org/sase/commit/f874800ce8413bf11a2b81fcb562c6c5378d7709) | fix(tui): prevent stale Statistics results when switching views | [sase-1zv.1](sase-1zv.1.md) | 2026-12-17 12:33:44 EST |
+| sase | [`e98a9fe`](https://github.com/sase-org/sase/commit/e98a9feb1e14850500009ff12675ea3ff67b8d55) | feat(stats): add searchable statistics picker | [sase-1zv.2](sase-1zv.2.md) | 2026-12-17 14:05:54 EST |

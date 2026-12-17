@@ -13,8 +13,8 @@ navigation: Replace the strip in one change, connect the selection path and refr
 
 ## Dependencies
 
-- **Depends on:** [sase-1zv.1](sase-1zv.1.md) ◐ · ⧖ 2026-12-17
-- **Depends on:** [sase-1zv.2](sase-1zv.2.md) ◐ · ⧖ 2026-12-17
+- **Depends on:** [sase-1zv.1](sase-1zv.1.md) ✓ · ⧖ 2026-12-17
+- **Depends on:** [sase-1zv.2](sase-1zv.2.md) ✓ · ⧖ 2026-12-17
 - **Blocks:** [sase-1zv.4](sase-1zv.4.md) ◐ · ⧖ 2026-12-17
 
 ## Agents
