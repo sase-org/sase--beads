@@ -42,7 +42,9 @@ sase-admission: create the approved_launch beta flag, run admission on the TaskT
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1yx.6.1.6][1] | Need full bead JSON including notes and design | 2 |
+| read-by | [agent:sase-1yx.6.1.land][2] | Confirm exact forwarded proposals, planning-only notes and phase statuses before proposing the repair tale | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.6/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.6.1.land.md
 
 <!-- sase:referenced-by:end -->

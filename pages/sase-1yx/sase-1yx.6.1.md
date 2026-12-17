@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/bob_loop_epic3_enforcement.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 11 automatic references — see [Referenced By](#referenced-by)._
+_Plus 13 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/bob_loop_epic3_enforcement.md
 
@@ -72,7 +72,7 @@ _Plus 11 automatic references — see [Referenced By](#referenced-by)._
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1yx.6.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.land/README.md) | [sase-1yx.6.1](sase-1yx.6.1.md) | 2 |
+| [bbugyi200.athena.sase-1yx.6.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.6.1.land.md) | [sase-1yx.6.1](sase-1yx.6.1.md) | 3 |
 
 ## Commits
 
@@ -80,6 +80,7 @@ _Plus 11 automatic references — see [Referenced By](#referenced-by)._
 |---|---|---|---|---|
 | sase | [`8d754cc`](https://github.com/sase-org/sase/commit/8d754ccabb322522d101ff26a5cd720eab291bef) | chore(symvision): replace host completion exemptions with the Bob consumer | [sase-1yx.6.1](sase-1yx.6.1.md) | 2026-12-17 09:32:46 EST |
 | sase-bob | [`sase-bob@add85a7`](https://github.com/bobs-org/sase-bob/commit/add85a7b57d8c72d0a834968f96f8e877d7f6e2f) | fix(dispatch): require typed host completion before trusting Review | [sase-1yx.6.1](sase-1yx.6.1.md) | 2026-12-17 09:34:46 EST |
+| sase | [`fe97466`](https://github.com/sase-org/sase/commit/fe9746667ffac273d4a48a30cdab1068f0d90bc8) | fix(approved-launch): use New York daily admission counts | [sase-1yx.6.1](sase-1yx.6.1.md) | 2026-12-17 11:26:34 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -89,26 +90,30 @@ _Plus 11 automatic references — see [Referenced By](#referenced-by)._
 | --- | --- | --- | ---: |
 | read-by | [agent:1nm][1] | Check child epic of Epic 3 (enforcement / approved launch) | 1 |
 | read-by | [agent:1nn][2] | Check live progress of Epic 3 child epic to see how close Epic 5 is | 1 |
-| read-by | [agent:sase-1yx.6.1.1][3] | Need parent epic DECISIONS, plan, and child phase list before implementing launch-blockers | 2 |
-| read-by | [agent:sase-1yx.6.1.11][4] | Need epic plan scope for bridge-actions phase | 1 |
-| read-by | [agent:sase-1yx.6.1.2][5] | Need the governing epic decisions and design context for phase core-admission | 1 |
-| read-by | [agent:sase-1yx.6.1.3][6] | Need parent epic scope and decisions | 1 |
-| read-by | [agent:sase-1yx.6.1.4][7] | Need later-phase bead IDs for Symvision forward references | 1 |
-| read-by | [agent:sase-1yx.6.1.5][8] | Need parent epic DECISIONS and design | 5 |
-| read-by | [agent:sase-1yx.6.1.6][9] | Need parent epic scope and plan | 1 |
-| read-by | [agent:sase-1yx.6.1.7.1.land][10] | Check existing notes on active epic for memory follow-up | 2 |
-| read-by | [agent:sase-1yx.6.1.9][11] | Need epic DECISIONS governing this phase | 3 |
+| read-by | [agent:1no][3] | Verify live status of Epic 3 child epic before Epic 4 starts | 1 |
+| read-by | [agent:sase-1yx.6.1.1][4] | Need parent epic DECISIONS, plan, and child phase list before implementing launch-blockers | 2 |
+| read-by | [agent:sase-1yx.6.1.11][5] | Need epic plan scope for bridge-actions phase | 1 |
+| read-by | [agent:sase-1yx.6.1.2][6] | Need the governing epic decisions and design context for phase core-admission | 1 |
+| read-by | [agent:sase-1yx.6.1.3][7] | Need parent epic scope and decisions | 1 |
+| read-by | [agent:sase-1yx.6.1.4][8] | Need later-phase bead IDs for Symvision forward references | 1 |
+| read-by | [agent:sase-1yx.6.1.5][9] | Need parent epic DECISIONS and design | 5 |
+| read-by | [agent:sase-1yx.6.1.6][10] | Need parent epic scope and plan | 1 |
+| read-by | [agent:sase-1yx.6.1.7.1.land][11] | Check existing notes on active epic for memory follow-up | 2 |
+| read-by | [agent:sase-1yx.6.1.9][12] | Need epic DECISIONS governing this phase | 3 |
+| read-by | [agent:sase-1yx.6.1.land][13] | Confirm exact forwarded proposals, planning-only notes and phase statuses before proposing the repair tale | 4 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1nm/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1nn/README.md
-[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.1/README.md
-[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.11/README.md
-[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.2/README.md
-[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.3/README.md
-[7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.4/README.md
-[8]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.5/README.md
-[9]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.6/README.md
-[10]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.7.1.land/README.md
-[11]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.9/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1no/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.1/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.11/README.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.2/README.md
+[7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.3/README.md
+[8]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.4/README.md
+[9]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.5/README.md
+[10]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.6/README.md
+[11]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.7.1.land/README.md
+[12]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.9/README.md
+[13]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.6.1.land.md
 
 <!-- sase:referenced-by:end -->

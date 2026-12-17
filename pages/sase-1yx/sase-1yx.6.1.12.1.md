@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/bob_enforcement_exit_proofs.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 5 automatic references — see [Referenced By](#referenced-by)._
+_Plus 6 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/bob_enforcement_exit_proofs.md
 
@@ -60,11 +60,13 @@ Exercise the installed bridge against source SASE and a real debug Bob. Show tha
 | read-by | [agent:sase-1yx.6.1.12.1.4--1][3] | Need governing decisions for completion phase | 1 |
 | read-by | [agent:sase-1yx.6.1.12.1.6][4] | Need parent DECISIONS and prior phase notes | 1 |
 | read-by | [agent:sase-1yx.6.1.12.1.land--1][5] | Verify tale bead state before landing verification | 2 |
+| read-by | [agent:sase-1yx.6.1.land][6] | Verify nested planning-only turns, rollout status and parent obligations for enforcement landing | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.12.1.1/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.12.1.3/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.6.1.12.1.4.md
 [4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.12.1.6/README.md
 [5]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.6.1.12.1.land.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.6.1.land.md
 
 <!-- sase:referenced-by:end -->

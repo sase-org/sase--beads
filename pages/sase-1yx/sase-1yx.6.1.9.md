@@ -45,7 +45,9 @@ bridge-returns: behind a default-off bob_sase.enforcement.enabled key, declare c
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1yx.6.1.9][1] | Need the phase scope, design file, and notes before finishing remaining work | 8 |
+| read-by | [agent:sase-1yx.6.1.land][2] | Need the child scope and notes | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.9/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.6.1.land.md
 
 <!-- sase:referenced-by:end -->

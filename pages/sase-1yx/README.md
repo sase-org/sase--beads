@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/bob_loop_umbrella.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/bob_loop_umbrella.md
 
@@ -159,7 +159,7 @@ _Plus 2 automatic references — see [Referenced By](#referenced-by)._
 | sase-bob | [`sase-bob@52534e2`](https://github.com/bobs-org/sase-bob/commit/52534e26350db925027ea3c39f27690e998c1a34) | test(e2e): prove authority handoff on source SASE | [sase-1yx.6.1.12.1.3](sase-1yx.6.1.12.1.3.md) | 2026-12-17 02:46:45 EST |
 | sase-bob | [`sase-bob@56e59ab`](https://github.com/bobs-org/sase-bob/commit/56e59abcb61cd8763df0ca31017ca762402d6396) | test(e2e): add enforced close and return proofs | [sase-1yx.6.1.12.1.2](sase-1yx.6.1.12.1.2.md) | 2026-12-17 03:10:38 EST |
 
-… and 13 more commits
+… and 14 more commits
 
 <!-- sase:referenced-by:start -->
 
@@ -169,8 +169,12 @@ _Plus 2 automatic references — see [Referenced By](#referenced-by)._
 | --- | --- | --- | ---: |
 | read-by | [agent:1nm][1] | Read sase-1yx epic bead for context on Obsidian #agent task launching | 1 |
 | read-by | [agent:1nn][2] | Read sase-1yx epic bead to understand context for epic 5 | 1 |
+| read-by | [agent:1no][3] | Read sase-1yx umbrella epic status and children | 1 |
+| read-by | [agent:sase-1yx.6.1.land][4] | Check ownership, independent evidence and resolution for enforcement phase follow-up triage | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1nm/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1nn/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1no/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.6.1.land.md
 
 <!-- sase:referenced-by:end -->

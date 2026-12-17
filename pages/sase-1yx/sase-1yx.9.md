@@ -30,7 +30,9 @@ rollout-4: one gate installs epic 4 and offers private life areas as explicit op
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:1nn][1] | Check current status of rollout phases leading into Epic 5 | 1 |
+| read-by | [agent:1no][2] | Check Epic 3 landing status and Epic 4 rollout gate details | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1nn/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1no/README.md
 
 <!-- sase:referenced-by:end -->

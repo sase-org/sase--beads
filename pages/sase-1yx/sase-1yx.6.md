@@ -53,11 +53,15 @@ enforcement: plan and land loop epic 3; approved launch with core admission in s
 | read-by | [agent:1nh][1] | Verify nested epic progress feeding the Claude drain wait chain | 2 |
 | read-by | [agent:1nm][2] | Inspect Epic 3 (approved launch) bead | 1 |
 | read-by | [agent:1nn][3] | Inspect Epic 3 phase bead to understand Agent Card baseline that Epic 5 extends | 1 |
-| read-by | [agent:sase-1yx.6.1.2][4] | Need umbrella phase constraints and governing decisions for epic 3 enforcement | 1 |
+| read-by | [agent:1no][4] | Check Epic 3 landing status and Epic 4 rollout gate details | 1 |
+| read-by | [agent:sase-1yx.6.1.2][5] | Need umbrella phase constraints and governing decisions for epic 3 enforcement | 1 |
+| read-by | [agent:sase-1yx.6.1.land][6] | Verify nested planning-only turns, rollout status and parent obligations for enforcement landing | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1nh/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1nm/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1nn/README.md
-[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.2/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1no/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.2/README.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.6.1.land.md
 
 <!-- sase:referenced-by:end -->

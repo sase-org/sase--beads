@@ -53,9 +53,11 @@ rollout-2: one gate installs epic 2, enables the athena routine, and sets dispat
 | read-by | [agent:1nn][2] | Check current status of rollout phases leading into Epic 5 | 1 |
 | read-by | [agent:sase-1yx.5--1][3] | Need the phase scope, epic decisions, design file, and remaining work before carrying out the approved gate | 2 |
 | read-by | [agent:sase-1yx.5--3][3] | Verify the rollout failure and rollback are recorded while the phase remains open | 3 |
+| read-by | [agent:sase-1yx.6.1.land][4] | Verify nested planning-only turns, rollout status and parent obligations for enforcement landing | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1nm/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1nn/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.5.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.6.1.land.md
 
 <!-- sase:referenced-by:end -->
