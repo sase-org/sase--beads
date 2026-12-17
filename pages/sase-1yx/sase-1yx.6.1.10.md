@@ -15,7 +15,7 @@ bridge-authority: add a ledger-held launch authority (gate by default), grant in
 
 - **Blocks:** [sase-1yx.6.1.11](sase-1yx.6.1.11.md) ◐ · ⧖ 2026-12-16
 - **Depends on:** [sase-1yx.6.1.6](sase-1yx.6.1.6.md) ✓ · ⧖ 2026-12-16
-- **Depends on:** [sase-1yx.6.1.9](sase-1yx.6.1.9.md) ◐ · ⧖ 2026-12-16
+- **Depends on:** [sase-1yx.6.1.9](sase-1yx.6.1.9.md) ✓ · ⧖ 2026-12-16
 
 ## Agents
 

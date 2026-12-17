@@ -19,7 +19,7 @@ host-completion: compute one verdict per named agent session in sase-core (runni
 
 ## Dependencies
 
-- **Blocks:** [sase-1yx.6.1.9](sase-1yx.6.1.9.md) ◐ · ⧖ 2026-12-16
+- **Blocks:** [sase-1yx.6.1.9](sase-1yx.6.1.9.md) ✓ · ⧖ 2026-12-16
 
 ## Agents
 

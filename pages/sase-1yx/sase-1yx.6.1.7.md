@@ -22,7 +22,7 @@ sase-return: add sase bead return, validate the return before sase final submit 
 ## Dependencies
 
 - **Depends on:** [sase-1yx.6.1.3](sase-1yx.6.1.3.md) ✓ · ⧖ 2026-12-16
-- **Blocks:** [sase-1yx.6.1.9](sase-1yx.6.1.9.md) ◐ · ⧖ 2026-12-16
+- **Blocks:** [sase-1yx.6.1.9](sase-1yx.6.1.9.md) ✓ · ⧖ 2026-12-16
 
 ## Agents
 
