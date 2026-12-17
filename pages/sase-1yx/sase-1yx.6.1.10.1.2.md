@@ -19,7 +19,7 @@ grant-harvest: route approved claims through core, refuse legacy gate commands, 
 
 - **Depends on:** [sase-1yx.6.1.10.1.1](sase-1yx.6.1.10.1.1.md) ✓ · ⧖ 2026-12-16
 - **Blocks:** [sase-1yx.6.1.10.1.3](sase-1yx.6.1.10.1.3.md) ◐ · ⧖ 2026-12-16
-- **Blocks:** [sase-1yx.6.1.10.1.4](sase-1yx.6.1.10.1.4.md) ◐ · ⧖ 2026-12-16
+- **Blocks:** [sase-1yx.6.1.10.1.4](sase-1yx.6.1.10.1.4.md) ✓ · ⧖ 2026-12-16
 
 ## Agents
 
@@ -32,3 +32,15 @@ grant-harvest: route approved claims through core, refuse legacy gate commands, 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-bob | [`sase-bob@32ebd0f`](https://github.com/bobs-org/sase-bob/commit/32ebd0f3494bf4ab36b27b3d0e1c80db142380b9) | feat(dispatch): grant claimed requests and harvest launch proof | [sase-1yx.6.1.10.1.2](sase-1yx.6.1.10.1.2.md) | 2026-12-16 23:03:04 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1yx.6.1.10.1.2][1] | Need current status and notes before closing grant-harvest | 4 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.10.1.2/README.md
+
+<!-- sase:referenced-by:end -->

@@ -38,7 +38,9 @@ ledger-report: append ledger v4 in sase-bob, add the injectable admission adapte
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1yx.6.1.10.1.1--1][1] | Need remaining work and design details | 4 |
+| read-by | [agent:sase-1yx.6.1.10.1.2][2] | Need ledger-report close note and what landed | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.6.1.10.1.1.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.10.1.2/README.md
 
 <!-- sase:referenced-by:end -->
