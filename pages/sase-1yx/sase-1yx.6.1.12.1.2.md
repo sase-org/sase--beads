@@ -11,6 +11,10 @@
 
 close: prove the real bead close and final submit CLIs reject a stamped Bob task until bead return succeeds. Provide reusable return and close helpers.
 
+## Notes
+
+[2026-12-17T07:23:16Z · sase-1yx.6.1.12.1.2] Investigated close scope: 1.1 fixture landed as a269c44 in sase-bob; RealSaseWorld uses enforcement.enabled=False by default, close proofs need enforcement True. Need to implement test_real_sase_close.py with enforced draft, close_requires_return stamp, worker pickup via store API, real CLI close/final-submit refusals (exit 2), return then close success, plus reusable finish helper. Staged monitor 3zkd04 runs SASE venv reinstall; follow-up must cd to sase-bob for install-venv and cargo build bob in bob-cli checkout, then implement and run e2e.
+
 ## Dependencies
 
 - **Depends on:** [sase-1yx.6.1.12.1.1](sase-1yx.6.1.12.1.1.md) ✓ · ⧖ 2026-12-17
@@ -20,4 +24,4 @@ close: prove the real bead close and final submit CLIs reject a stamped Bob task
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1yx.6.1.12.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.12.1.2/README.md) | [sase-1yx.6.1.12.1.2](sase-1yx.6.1.12.1.2.md) | 0 |
+| [bbugyi200.athena.sase-1yx.6.1.12.1.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.6.1.12.1.2.md) | [sase-1yx.6.1.12.1.2](sase-1yx.6.1.12.1.2.md) | 0 |

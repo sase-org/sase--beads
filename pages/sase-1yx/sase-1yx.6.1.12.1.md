@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/bob_enforcement_exit_proofs.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/bob_enforcement_exit_proofs.md
 
 <!-- sase:links:end -->
@@ -28,3 +30,15 @@ Exercise the installed bridge against source SASE and a real debug Bob. Show tha
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-1yx.6.1.12.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.12.1.land/README.md) | [sase-1yx.6.1.12.1](sase-1yx.6.1.12.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1yx.6.1.12.1.1][1] | Need the governing epic decisions and design context | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.12.1.1/README.md
+
+<!-- sase:referenced-by:end -->

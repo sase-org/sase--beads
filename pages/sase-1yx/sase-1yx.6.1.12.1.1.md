@@ -20,7 +20,7 @@ fixture: extend sase-bob e2e with an isolated source SASE project, debug Bob, pe
 ## Dependencies
 
 - **Blocks:** [sase-1yx.6.1.12.1.2](sase-1yx.6.1.12.1.2.md) ◐ · ⧖ 2026-12-17
-- **Blocks:** [sase-1yx.6.1.12.1.3](sase-1yx.6.1.12.1.3.md) ◐ · ⧖ 2026-12-17
+- **Blocks:** [sase-1yx.6.1.12.1.3](sase-1yx.6.1.12.1.3.md) ✓ · ⧖ 2026-12-17
 
 ## Agents
 
@@ -33,3 +33,15 @@ fixture: extend sase-bob e2e with an isolated source SASE project, debug Bob, pe
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-bob | [`sase-bob@a269c44`](https://github.com/bobs-org/sase-bob/commit/a269c44dbac15dee5674d83e4e3882bf9a706fdf) | test(e2e): add source SASE dispatch fixture | [sase-1yx.6.1.12.1.1](sase-1yx.6.1.12.1.1.md) | 2026-12-17 02:11:32 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1yx.6.1.12.1.1][1] | Confirm phase requirements, work notes, and recorded verification before closure | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.12.1.1/README.md
+
+<!-- sase:referenced-by:end -->
