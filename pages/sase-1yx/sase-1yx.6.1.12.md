@@ -11,6 +11,10 @@
 
 prove: prove no close without a return, no false Review on finalizer failure, one launch authority under replay, and redo history on fixture vaults with a real bob and source sase, and extend the privacy sentinels.
 
+## Notes
+
+[2026-12-17T06:03:43Z · bryanbugyi34@gmail.com] NO COMMIT (unexplained): no qualifying commit and no NO_COMMIT_REASON (agent sase-1yx.6.1.12--plan)
+
 ## Dependencies
 
 - **Depends on:** [sase-1yx.6.1.11](sase-1yx.6.1.11.md) ✓ · ⧖ 2026-12-16
@@ -20,4 +24,4 @@ prove: prove no close without a return, no false Review on finalizer failure, on
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1yx.6.1.12](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.12/README.md) | [sase-1yx.6.1.12](sase-1yx.6.1.12.md) | 0 |
+| [bbugyi200.athena.sase-1yx.6.1.12](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.6.1.12.md) | [sase-1yx.6.1.12](sase-1yx.6.1.12.md) | 0 |

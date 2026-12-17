@@ -90,11 +90,11 @@
 | [bbugyi200.athena.sase-1yx.6.1.10.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.10.1.4/README.md) | [sase-1yx.6.1.10.1.4](sase-1yx.6.1.10.1.4.md) | 1 |
 | [bbugyi200.athena.sase-1yx.6.1.10.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.6.1.10.1.land.md) | [sase-1yx.6.1.10.1](sase-1yx.6.1.10.1.md) | 2 |
 | [bbugyi200.athena.sase-1yx.6.1.11](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.11/README.md) | [sase-1yx.6.1.11](sase-1yx.6.1.11.md) | 1 |
-| [bbugyi200.athena.sase-1yx.6.1.12](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.12/README.md) | [sase-1yx.6.1.12](sase-1yx.6.1.12.md) | 0 |
-| [bbugyi200.athena.sase-1yx.6.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.2/README.md) | [sase-1yx.6.1.2](sase-1yx.6.1.2.md) | 1 |
-| [bbugyi200.athena.sase-1yx.6.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.3/README.md) | [sase-1yx.6.1.3](sase-1yx.6.1.3.md) | 1 |
+| [bbugyi200.athena.sase-1yx.6.1.12](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.6.1.12.md) | [sase-1yx.6.1.12](sase-1yx.6.1.12.md) | 0 |
+| [bbugyi200.athena.sase-1yx.6.1.12.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.12.1.1/README.md) | [sase-1yx.6.1.12.1.1](sase-1yx.6.1.12.1.1.md) | 1 |
+| [bbugyi200.athena.sase-1yx.6.1.12.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.12.1.2/README.md) | [sase-1yx.6.1.12.1.2](sase-1yx.6.1.12.1.2.md) | 0 |
 
-… and 17 more agents
+… and 24 more agents
 
 ## Commits
 
@@ -147,3 +147,4 @@
 | sase-bob | [`sase-bob@c6887e6`](https://github.com/bobs-org/sase-bob/commit/c6887e6d4620941004a1533b11e9f81033040d74) | fix(dispatch): recover owned grants and make handoff replayable | [sase-1yx.6.1.10.1](sase-1yx.6.1.10.1.md) | 2026-12-17 00:29:09 EST |
 | sase--plans | [`sase--plans@17c6026`](https://github.com/sase-org/sase--plans/commit/17c6026a73fa377c78bc9657170a38880a6ce0b0) | docs(plans): mark bob dispatch authority plan done | [sase-1yx.6.1.10.1](sase-1yx.6.1.10.1.md) | 2026-12-17 00:30:53 EST |
 | sase-bob | [`sase-bob@b77e738`](https://github.com/bobs-org/sase-bob/commit/b77e738a814e0cb41bcf201510df4d8065d2625c) | feat(dispatch): react to accept, drop and redo, mint derives-from generations | [sase-1yx.6.1.11](sase-1yx.6.1.11.md) | 2026-12-17 00:52:34 EST |
+| sase-bob | [`sase-bob@a269c44`](https://github.com/bobs-org/sase-bob/commit/a269c44dbac15dee5674d83e4e3882bf9a706fdf) | test(e2e): add source SASE dispatch fixture | [sase-1yx.6.1.12.1.1](sase-1yx.6.1.12.1.1.md) | 2026-12-17 02:11:32 EST |

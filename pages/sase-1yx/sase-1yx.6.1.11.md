@@ -34,3 +34,15 @@ bridge-actions: settle the ledger from accepted and dropped notes, mint generati
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-bob | [`sase-bob@b77e738`](https://github.com/bobs-org/sase-bob/commit/b77e738a814e0cb41bcf201510df4d8065d2625c) | feat(dispatch): react to accept, drop and redo, mint derives-from generations | [sase-1yx.6.1.11](sase-1yx.6.1.11.md) | 2026-12-17 00:52:34 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1yx.6.1.11][1] | Need full phase scope notes design | 3 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.11/README.md
+
+<!-- sase:referenced-by:end -->

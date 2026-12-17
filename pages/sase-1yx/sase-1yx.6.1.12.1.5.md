@@ -15,3 +15,9 @@ redo: request changes with debug Bob, repair the bridge's real bead link write, 
 
 - **Depends on:** [sase-1yx.6.1.12.1.4](sase-1yx.6.1.12.1.4.md) ◐ · ⧖ 2026-12-17
 - **Blocks:** [sase-1yx.6.1.12.1.6](sase-1yx.6.1.12.1.6.md) ◐ · ⧖ 2026-12-17
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1yx.6.1.12.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.12.1.5/README.md) | [sase-1yx.6.1.12.1.5](sase-1yx.6.1.12.1.5.md) | 0 |

@@ -7,6 +7,24 @@
 **Created:** 2026-12-17 01:03:42 EST
 **Plan:** [202612/bob\_enforcement\_exit\_proofs.md](https://github.com/sase-org/sase--plans/blob/main/202612/bob_enforcement_exit_proofs.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/bob_enforcement_exit_proofs.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202612/bob_enforcement_exit_proofs.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Exercise the installed bridge against source SASE and a real debug Bob. Show that close requires a return, failed finalizers never produce Review, replay launches each request once, and redo preserves history without leaking text.
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1yx.6.1.12.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.12.1.land/README.md) | [sase-1yx.6.1.12.1](sase-1yx.6.1.12.1.md) | 0 |

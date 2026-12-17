@@ -14,3 +14,9 @@ privacy: extend the sase-bob sentinel suite through return, redo, grants, journa
 ## Dependencies
 
 - **Depends on:** [sase-1yx.6.1.12.1.5](sase-1yx.6.1.12.1.5.md) ◐ · ⧖ 2026-12-17
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1yx.6.1.12.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.12.1.6/README.md) | [sase-1yx.6.1.12.1.6](sase-1yx.6.1.12.1.6.md) | 0 |
