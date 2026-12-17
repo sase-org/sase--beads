@@ -88,7 +88,7 @@
 | [bbugyi200.athena.sase-1yx.6.1.10.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.10.1.2/README.md) | [sase-1yx.6.1.10.1.2](sase-1yx.6.1.10.1.2.md) | 1 |
 | [bbugyi200.athena.sase-1yx.6.1.10.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.10.1.3/README.md) | [sase-1yx.6.1.10.1.3](sase-1yx.6.1.10.1.3.md) | 1 |
 | [bbugyi200.athena.sase-1yx.6.1.10.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.10.1.4/README.md) | [sase-1yx.6.1.10.1.4](sase-1yx.6.1.10.1.4.md) | 1 |
-| [bbugyi200.athena.sase-1yx.6.1.10.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.6.1.10.1.land.md) | [sase-1yx.6.1.10.1](sase-1yx.6.1.10.1.md) | 1 |
+| [bbugyi200.athena.sase-1yx.6.1.10.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.6.1.10.1.land.md) | [sase-1yx.6.1.10.1](sase-1yx.6.1.10.1.md) | 2 |
 | [bbugyi200.athena.sase-1yx.6.1.11](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.11/README.md) | [sase-1yx.6.1.11](sase-1yx.6.1.11.md) | 0 |
 | [bbugyi200.athena.sase-1yx.6.1.12](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.12/README.md) | [sase-1yx.6.1.12](sase-1yx.6.1.12.md) | 0 |
 | [bbugyi200.athena.sase-1yx.6.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.2/README.md) | [sase-1yx.6.1.2](sase-1yx.6.1.2.md) | 1 |
@@ -145,3 +145,4 @@
 | sase | [`e515f0c`](https://github.com/sase-org/sase/commit/e515f0cfcc898efc706695fa099262d916282cdb) | fix(symvision): track Bob approved launch consumers | [sase-1yx.6.1.10.1.4](sase-1yx.6.1.10.1.4.md) | 2026-12-16 23:31:23 EST |
 | sase-bob | [`sase-bob@3186296`](https://github.com/bobs-org/sase-bob/commit/3186296befca216e597a6d22d02fd6fd4f8b72b2) | feat(dispatch): add writer-locked authority handoff | [sase-1yx.6.1.10.1.3](sase-1yx.6.1.10.1.3.md) | 2026-12-16 23:53:11 EST |
 | sase-bob | [`sase-bob@c6887e6`](https://github.com/bobs-org/sase-bob/commit/c6887e6d4620941004a1533b11e9f81033040d74) | fix(dispatch): recover owned grants and make handoff replayable | [sase-1yx.6.1.10.1](sase-1yx.6.1.10.1.md) | 2026-12-17 00:29:09 EST |
+| sase--plans | [`sase--plans@17c6026`](https://github.com/sase-org/sase--plans/commit/17c6026a73fa377c78bc9657170a38880a6ce0b0) | docs(plans): mark bob dispatch authority plan done | [sase-1yx.6.1.10.1](sase-1yx.6.1.10.1.md) | 2026-12-17 00:30:53 EST |
