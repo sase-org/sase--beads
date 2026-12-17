@@ -71,7 +71,7 @@ flowchart TD
 | [bbugyi200.athena.sase-1zt.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zt.2/README.md) | [sase-1zt.2](sase-1zt.2.md) | 1 |
 | [bbugyi200.athena.sase-1zt.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zt.3/README.md) | [sase-1zt.3](sase-1zt.3.md) | 1 |
 | [bbugyi200.athena.sase-1zt.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zt.4/README.md) | [sase-1zt.4](sase-1zt.4.md) | 1 |
-| [bbugyi200.athena.sase-1zt.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1zt.land.md) | [sase-1zt](README.md) | 1 |
+| [bbugyi200.athena.sase-1zt.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1zt.land.md) | [sase-1zt](README.md) | 2 |
 
 ## Commits
 
@@ -83,6 +83,7 @@ flowchart TD
 | sase-research-artifacts | [`sase-research-artifacts@b9aecfc`](https://github.com/sase-org/sase-research-artifacts/commit/b9aecfc0f998a765005288385bf9bcb768efc0fb) | feat(research-artifacts): add balanced @xxl lead pool and rework @image routing | [sase-1zt.3](sase-1zt.3.md) | 2026-12-17 12:14:32 EST |
 | chezmoi | [`chezmoi@48a5a91`](https://github.com/bbugyi200/dotfiles/commit/48a5a91a6f5a9db03063f9455857fb6bef07af85) | feat(config): enable rsa Gemini research trial | [sase-1zt.4](sase-1zt.4.md) | 2026-12-17 12:19:15 EST |
 | sase | [`205c40c`](https://github.com/sase-org/sase/commit/205c40cfd7fd9f5168e0e70a9a18a535687ac32d) | fix(visual): repair Gemini picker snapshot and correct routing docs | [sase-1zt](README.md) | 2026-12-17 13:06:25 EST |
+| sase--plans | [`sase--plans@9d94d9a`](https://github.com/sase-org/sase--plans/commit/9d94d9a102a4a6b2e48d4dbae4c86566e5b93b20) | chore(plans): mark Gemini routing epic done | [sase-1zt](README.md) | 2026-12-17 13:07:38 EST |
 
 <!-- sase:referenced-by:start -->
 
