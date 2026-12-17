@@ -24,7 +24,7 @@ gate-decisions: sase-1z6 omitted-timeout semantics for turn-backed gates, and sa
 ## Dependencies
 
 - **Depends on:** [sase-1zk.6](sase-1zk.6.md) ✓ · ⧖ 2026-12-16
-- **Blocks:** [sase-1zk.8](sase-1zk.8.md) ◐ · ⧖ 2026-12-16
+- **Blocks:** [sase-1zk.8](sase-1zk.8.md) ✓ · ⧖ 2026-12-16
 
 ## Agents
 

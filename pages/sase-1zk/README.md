@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/master_gate_green_codex_cliff_round.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/master_gate_green_codex_cliff_round.md
 
@@ -36,7 +36,7 @@ Master Gate passes on push again, the Codex catalog survives the 2026-12-23 mode
 | [sase-1zk.5](sase-1zk.5.md) | Break the Textual worker pin behind the TUI GC flakes | ✓ closed | large | 2026-12-16 | 1 | 2 |
 | [sase-1zk.6](sase-1zk.6.md) | Service-host registry test never kills its xdist worker | ✓ closed | small | 2026-12-16 | 1 | 1 |
 | [sase-1zk.7](sase-1zk.7.md) | No silently lost human decisions | ✓ closed | medium | 2026-12-16 | 1 | 1 |
-| [sase-1zk.8](sase-1zk.8.md) | Unique temp names for the four colliding atomic writers | ◐ in_progress | large | 2026-12-16 | 1 | 1 |
+| [sase-1zk.8](sase-1zk.8.md) | Unique temp names for the four colliding atomic writers | ✓ closed | large | 2026-12-16 | 1 | 2 |
 | [sase-1zk.9](sase-1zk.9.md) | Restore the MONITOR TURN heading in the Full CI visual test | ◐ in_progress | large | 2026-12-16 | 1 | 0 |
 
 ## Lineage
@@ -51,7 +51,7 @@ flowchart TD
     n5["sase-1zk.5: Break the Textual worker pin behind the TUI GC flakes [closed]"]
     n6["sase-1zk.6: Service-host registry test never kills its xdist worker [closed]"]
     n7["sase-1zk.7: No silently lost human decisions [closed]"]
-    n8["sase-1zk.8: Unique temp names for the four colliding atomic writers [in_progress]"]
+    n8["sase-1zk.8: Unique temp names for the four colliding atomic writers [closed]"]
     n9["sase-1zk.9: Restore the MONITOR TURN heading in the Full CI visual test [in_progress]"]
     n0 --> n1
     n0 --> n2
@@ -83,7 +83,7 @@ flowchart TD
 | [bbugyi200.athena.sase-1zk.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1zk.5.md) | [sase-1zk.5](sase-1zk.5.md) | 2 |
 | [bbugyi200.athena.sase-1zk.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zk.6/README.md) | [sase-1zk.6](sase-1zk.6.md) | 1 |
 | [bbugyi200.athena.sase-1zk.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zk.7/README.md) | [sase-1zk.7](sase-1zk.7.md) | 1 |
-| [bbugyi200.athena.sase-1zk.8](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1zk.8.md) | [sase-1zk.8](sase-1zk.8.md) | 1 |
+| [bbugyi200.athena.sase-1zk.8](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1zk.8.md) | [sase-1zk.8](sase-1zk.8.md) | 2 |
 | [bbugyi200.athena.sase-1zk.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zk.9/README.md) | [sase-1zk.9](sase-1zk.9.md) | 0 |
 | [bbugyi200.athena.sase-1zk.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zk.land/README.md) | [sase-1zk](README.md) | 0 |
 
@@ -100,6 +100,7 @@ flowchart TD
 | sase | [`94c3dad`](https://github.com/sase-org/sase/commit/94c3dad407773cc585fcc033d3d5c851e77d2b49) | test(service): guard host registry SIGTERM | [sase-1zk.6](sase-1zk.6.md) | 2026-12-16 17:11:01 EST |
 | sase | [`a398a1f`](https://github.com/sase-org/sase/commit/a398a1fb056d10cf08a9088e45bafafc20680499) | feat(gates): omit timeout waits forever and add escalation retry with inbox fallback | [sase-1zk.7](sase-1zk.7.md) | 2026-12-16 18:05:23 EST |
 | sase | [`e70e3e9`](https://github.com/sase-org/sase/commit/e70e3e933547e4eecaf2ec50ba43072dc8e1e37a) | feat(atomic): give each concurrent writer its own temp file | [sase-1zk.8](sase-1zk.8.md) | 2026-12-16 18:50:05 EST |
+| sase | [`e56a25d`](https://github.com/sase-org/sase/commit/e56a25d632e16726814d3892d333d2d9708b3b9b) | fix(atomic): finish writer cleanup verification | [sase-1zk.8](sase-1zk.8.md) | 2026-12-16 20:20:39 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -107,8 +108,10 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1zk.2][1] | Need epic scope | 1 |
+| read-by | [agent:1nc][1] | Check whether any active phase changed the selection of the last turn for escalation | 1 |
+| read-by | [agent:sase-1zk.2][2] | Need epic scope | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zk.2/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1nc/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zk.2/README.md
 
 <!-- sase:referenced-by:end -->
