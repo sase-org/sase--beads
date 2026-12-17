@@ -33,12 +33,13 @@ _Plus 6 automatic references — see [Referenced By](#referenced-by)._
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1yx.4.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.land/README.md) | [sase-1yx.4.1](sase-1yx.4.1.md) | 1 |
+| [bbugyi200.athena.sase-1yx.4.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.land/README.md) | [sase-1yx.4.1](sase-1yx.4.1.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
+| sase-bob | [`sase-bob@23fc15d`](https://github.com/bobs-org/sase-bob/commit/23fc15d58256698be84aee3f1b4c6ceaf54b8052) | fix(harvest): never credit another run of the same name to a manual-bind note | [sase-1yx.4.1](sase-1yx.4.1.md) | 2026-12-16 10:13:49 EST |
 | sase--plans | [`sase--plans@8ad9312`](https://github.com/sase-org/sase--plans/commit/8ad9312e6ed128729a55c2a0d3646b13387a180e) | chore(plans): mark the Bob loop epic 2 dispatch plan done | [sase-1yx.4.1](sase-1yx.4.1.md) | 2026-12-16 10:15:06 EST |
 
 <!-- sase:referenced-by:start -->

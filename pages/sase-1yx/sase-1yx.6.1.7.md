@@ -29,3 +29,15 @@ sase-return: add sase bead return, validate the return before sase final submit 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-1yx.6.1.7](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.6.1.7.md) | [sase-1yx.6.1.7](sase-1yx.6.1.7.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1yx.6.1.7.1.land][1] | Confirm the cascade close and its notes | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.7.1.land/README.md
+
+<!-- sase:referenced-by:end -->

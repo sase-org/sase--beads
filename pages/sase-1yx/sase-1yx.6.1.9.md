@@ -11,6 +11,12 @@
 
 bridge-returns: behind a default-off bob_sase.enforcement.enabled key, declare close.require_evidence on the bob type, tell workers to run sase bead return, and map notes from the host-completion verdict and the bead return.
 
+## Notes
+
+[2026-12-17T02:09:33Z · sase-1yx.6.1.9] Re-keyed Justfile HostCompletion/lookup --epic-symbol rows to parent epic sase-1yx.6.1. sase bead close refused while origin/master still lists sase-1yx.6.1.9 keys; local leftovers are gone. sase-bob sase tool run check 703 passed, 19 skipped.
+
+[2026-12-17T02:34:00Z · sase-1yx.6.1.9] PROPOSED FOLLOW-UP: After sase-bob main consumes HostCompletion/lookup, replace Justfile --epic-symbol sase-1yx.6.1(HostCompletion) and (lookup) with URI pragmas on those symbols in src/sase/agent/host_completion.py — CI cannot take the pragmas until the consumer is on sase-bob main.
+
 ## Dependencies
 
 - **Blocks:** [sase-1yx.6.1.10](sase-1yx.6.1.10.md) ◐ · ⧖ 2026-12-16
@@ -21,4 +27,10 @@ bridge-returns: behind a default-off bob_sase.enforcement.enabled key, declare c
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1yx.6.1.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.9/README.md) | [sase-1yx.6.1.9](sase-1yx.6.1.9.md) | 0 |
+| [bbugyi200.athena.sase-1yx.6.1.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.9/README.md) | [sase-1yx.6.1.9](sase-1yx.6.1.9.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`a7c1daa`](https://github.com/sase-org/sase/commit/a7c1daa680810d94a3b89361c39b4d4680bffd2b) | chore(symvision): re-key HostCompletion lookup whitelist onto sase-1yx.6.1 | [sase-1yx.6.1.9](sase-1yx.6.1.9.md) | 2026-12-16 21:35:56 EST |

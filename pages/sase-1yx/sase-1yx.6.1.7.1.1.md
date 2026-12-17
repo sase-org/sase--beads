@@ -30,3 +30,15 @@ core-update: guard every transition to a done close in the locked Rust update mu
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@75538db`](https://github.com/sase-org/sase-core/commit/75538db216ff686db0538f48d03eba134c07ac79) | feat(beads): enforce return contract on status updates and evidence kinds | [sase-1yx.6.1.7.1.1](sase-1yx.6.1.7.1.1.md) | 2026-12-16 13:12:28 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1yx.6.1.7.1.land][1] | Need the child scope and notes | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.7.1.land/README.md
+
+<!-- sase:referenced-by:end -->

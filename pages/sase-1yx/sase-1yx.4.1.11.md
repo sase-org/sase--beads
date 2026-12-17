@@ -26,7 +26,13 @@ harvest: map named-agent records to note states every tick (manual binds include
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1yx.4.1.11](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.11/README.md) | [sase-1yx.4.1.11](sase-1yx.4.1.11.md) | 0 |
+| [bbugyi200.athena.sase-1yx.4.1.11](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.11/README.md) | [sase-1yx.4.1.11](sase-1yx.4.1.11.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-bob | [`sase-bob@cbbaa35`](https://github.com/bobs-org/sase-bob/commit/cbbaa356635615f4a6c7cd2873e5c54e401b44ed) | feat(dispatch): harvest named agents onto notes every tick | [sase-1yx.4.1.11](sase-1yx.4.1.11.md) | 2026-12-16 08:21:06 EST |
 
 <!-- sase:referenced-by:start -->
 
