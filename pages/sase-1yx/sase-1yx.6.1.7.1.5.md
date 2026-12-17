@@ -30,3 +30,15 @@ recovery: use the same facts for stitch actions and prove a checkpoint-resumed c
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`4df43b5`](https://github.com/sase-org/sase/commit/4df43b5d33666637c15d237b130e86adb21289d1) | test(finalizer): prove checkpoint-resume close refuses missing returns | [sase-1yx.6.1.7.1.5](sase-1yx.6.1.7.1.5.md) | 2026-12-16 20:19:20 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1yx.6.1.7.1.5][1] | Need the phase scope, design file, notes, and DECISIONS | 3 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.7.1.5/README.md
+
+<!-- sase:referenced-by:end -->

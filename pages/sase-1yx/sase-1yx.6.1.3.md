@@ -17,7 +17,7 @@ core-return: add the bead return record, the task-type close.require_evidence po
 
 ## Dependencies
 
-- **Blocks:** [sase-1yx.6.1.7](sase-1yx.6.1.7.md) ◐ · ⧖ 2026-12-16
+- **Blocks:** [sase-1yx.6.1.7](sase-1yx.6.1.7.md) ✓ · ⧖ 2026-12-16
 
 ## Agents
 
