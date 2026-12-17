@@ -22,7 +22,7 @@ pools: enforce slug-based descent in the manifest check, change the real default
 ## Dependencies
 
 - **Depends on:** [sase-1zt.1](sase-1zt.1.md) ✓ · ⧖ 2026-12-17
-- **Blocks:** [sase-1zt.3](sase-1zt.3.md) ◐ · ⧖ 2026-12-17
+- **Blocks:** [sase-1zt.3](sase-1zt.3.md) ✓ · ⧖ 2026-12-17
 
 ## Agents
 
@@ -35,3 +35,15 @@ pools: enforce slug-based descent in the manifest check, change the real default
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`b679078`](https://github.com/sase-org/sase/commit/b6790783a917830f2a9a538ae4176ac839dd3891) | feat(models): route size aliases through Gemini Hydrogen and Neon | [sase-1zt.2](sase-1zt.2.md) | 2026-12-17 11:45:36 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1zt.2][1] | Need the phase scope, notes, design file, and DECISIONS before implementing | 4 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zt.2/README.md
+
+<!-- sase:referenced-by:end -->

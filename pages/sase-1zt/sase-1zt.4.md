@@ -13,7 +13,7 @@ personal: migrate the chezmoi source after checking callers and verify the merge
 
 ## Dependencies
 
-- **Depends on:** [sase-1zt.3](sase-1zt.3.md) ◐ · ⧖ 2026-12-17
+- **Depends on:** [sase-1zt.3](sase-1zt.3.md) ✓ · ⧖ 2026-12-17
 
 ## Agents
 
