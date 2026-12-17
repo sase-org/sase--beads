@@ -18,16 +18,10 @@ swarm: add the researchers bucket alias, update image and optional researcher se
 ## Dependencies
 
 - **Depends on:** [sase-1zt.2](sase-1zt.2.md) ✓ · ⧖ 2026-12-17
-- **Blocks:** [sase-1zt.4](sase-1zt.4.md) ◐ · ⧖ 2026-12-17
+- **Blocks:** [sase-1zt.4](sase-1zt.4.md) ✓ · ⧖ 2026-12-17
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1zt.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zt.3/README.md) | [sase-1zt.3](sase-1zt.3.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| sase-research-artifacts | [`sase-research-artifacts@b9aecfc`](https://github.com/sase-org/sase-research-artifacts/commit/b9aecfc0f998a765005288385bf9bcb768efc0fb) | feat(research-artifacts): add balanced @xxl lead pool and rework @image routing | [sase-1zt.3](sase-1zt.3.md) | 2026-12-17 12:14:32 EST |
+| [bbugyi200.athena.sase-1zt.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zt.3/README.md) | [sase-1zt.3](sase-1zt.3.md) | 0 |
