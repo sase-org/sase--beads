@@ -14,3 +14,9 @@ picker: Extend the catalog and implement ranking, rendering and ordered input in
 ## Dependencies
 
 - **Blocks:** [sase-1zv.3](sase-1zv.3.md) ◐ · ⧖ 2026-12-17
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1zv.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zv.2/README.md) | [sase-1zv.2](sase-1zv.2.md) | 0 |

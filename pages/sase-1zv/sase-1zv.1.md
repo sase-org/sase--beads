@@ -14,3 +14,15 @@ scope: Repair selection and paint checks on the existing pane and test overlappi
 ## Dependencies
 
 - **Blocks:** [sase-1zv.3](sase-1zv.3.md) ◐ · ⧖ 2026-12-17
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1zv.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1zv.1.md) | [sase-1zv.1](sase-1zv.1.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`f874800`](https://github.com/sase-org/sase/commit/f874800ce8413bf11a2b81fcb562c6c5378d7709) | fix(tui): prevent stale Statistics results when switching views | [sase-1zv.1](sase-1zv.1.md) | 2026-12-17 12:33:44 EST |

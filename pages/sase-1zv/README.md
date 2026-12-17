@@ -7,6 +7,18 @@
 **Created:** 2026-12-17 11:36:44 EST
 **Plan:** [202612/statistics\_view\_picker.md](https://github.com/sase-org/sase--plans/blob/main/202612/statistics_view_picker.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/statistics_view_picker.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202612/statistics_view_picker.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Replace the crowded Statistics strip with a searchable picker that keeps familiar jumps fast and always shows data for the selected scope.
@@ -15,10 +27,10 @@ Replace the crowded Statistics strip with a searchable picker that keeps familia
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [sase-1zv.1](sase-1zv.1.md) | Prevent stale results when switching Statistics views | ◐ in_progress | medium | 2026-12-17 | 0 | 0 |
-| [sase-1zv.2](sase-1zv.2.md) | Build and test the searchable Statistics picker | ◐ in_progress | medium | 2026-12-17 | 0 | 0 |
-| [sase-1zv.3](sase-1zv.3.md) | Connect the picker, header, history, shortcuts and help | ◐ in_progress | medium | 2026-12-17 | 0 | 0 |
-| [sase-1zv.4](sase-1zv.4.md) | Verify fast input and responsive layouts and document the controls | ◐ in_progress | medium | 2026-12-17 | 0 | 0 |
+| [sase-1zv.1](sase-1zv.1.md) | Prevent stale results when switching Statistics views | ◐ in_progress | medium | 2026-12-17 | 1 | 1 |
+| [sase-1zv.2](sase-1zv.2.md) | Build and test the searchable Statistics picker | ◐ in_progress | medium | 2026-12-17 | 1 | 0 |
+| [sase-1zv.3](sase-1zv.3.md) | Connect the picker, header, history, shortcuts and help | ◐ in_progress | medium | 2026-12-17 | 1 | 0 |
+| [sase-1zv.4](sase-1zv.4.md) | Verify fast input and responsive layouts and document the controls | ◐ in_progress | medium | 2026-12-17 | 1 | 0 |
 
 ## Lineage
 
@@ -37,3 +49,19 @@ flowchart TD
     n2 -.-> n3
     n3 -.-> n4
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1zv.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1zv.1.md) | [sase-1zv.1](sase-1zv.1.md) | 1 |
+| [bbugyi200.athena.sase-1zv.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zv.2/README.md) | [sase-1zv.2](sase-1zv.2.md) | 0 |
+| [bbugyi200.athena.sase-1zv.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zv.3/README.md) | [sase-1zv.3](sase-1zv.3.md) | 0 |
+| [bbugyi200.athena.sase-1zv.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zv.4/README.md) | [sase-1zv.4](sase-1zv.4.md) | 0 |
+| [bbugyi200.athena.sase-1zv.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zv.land/README.md) | [sase-1zv](README.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`f874800`](https://github.com/sase-org/sase/commit/f874800ce8413bf11a2b81fcb562c6c5378d7709) | fix(tui): prevent stale Statistics results when switching views | [sase-1zv.1](sase-1zv.1.md) | 2026-12-17 12:33:44 EST |
