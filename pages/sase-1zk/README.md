@@ -93,7 +93,7 @@ flowchart TD
 | [bbugyi200.athena.sase-1zk.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zk.7/README.md) | [sase-1zk.7](sase-1zk.7.md) | 1 |
 | [bbugyi200.athena.sase-1zk.8](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1zk.8.md) | [sase-1zk.8](sase-1zk.8.md) | 2 |
 | [bbugyi200.athena.sase-1zk.9](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1zk.9.md) | [sase-1zk.9](sase-1zk.9.md) | 1 |
-| [bbugyi200.athena.sase-1zk.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1zk.land.md) | [sase-1zk](README.md) | 2 |
+| [bbugyi200.athena.sase-1zk.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1zk.land.md) | [sase-1zk](README.md) | 3 |
 
 ## Commits
 
@@ -112,6 +112,7 @@ flowchart TD
 | sase | [`3899e5b`](https://github.com/sase-org/sase/commit/3899e5b3f1d4b56d6982e8e9f4e451934030d34a) | test(tui): reveal monitor turn heading in visual snapshot | [sase-1zk.9](sase-1zk.9.md) | 2026-12-16 20:49:08 EST |
 | sase | [`66bb977`](https://github.com/sase-org/sase/commit/66bb977208c3a2f7c5505ddb82b9a41c3382b50a) | test(bead): accept 3.12 argparse help in sase bead return test | [sase-1zk](README.md) | 2026-12-16 22:12:29 EST |
 | sase | [`659e947`](https://github.com/sase-org/sase/commit/659e947a5e8e761673868e2a559418f8c504e208) | test(service): stop run\_host tests only after SIGTERM is armed | [sase-1zk](README.md) | 2026-12-16 22:34:38 EST |
+| sase--plans | [`sase--plans@c26f916`](https://github.com/sase-org/sase--plans/commit/c26f916b889bafe34792dffcea232accac31d7ed) | docs(plans): mark sase-1zk epic plan done after landing closeout | [sase-1zk](README.md) | 2026-12-16 22:35:43 EST |
 
 <!-- sase:referenced-by:start -->
 
