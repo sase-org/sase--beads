@@ -20,7 +20,7 @@ close: prove the real bead close and final submit CLIs reject a stamped Bob task
 ## Dependencies
 
 - **Depends on:** [sase-1yx.6.1.12.1.1](sase-1yx.6.1.12.1.1.md) ✓ · ⧖ 2026-12-17
-- **Blocks:** [sase-1yx.6.1.12.1.4](sase-1yx.6.1.12.1.4.md) ◐ · ⧖ 2026-12-17
+- **Blocks:** [sase-1yx.6.1.12.1.4](sase-1yx.6.1.12.1.4.md) ✓ · ⧖ 2026-12-17
 
 ## Agents
 

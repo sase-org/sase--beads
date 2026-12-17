@@ -22,7 +22,7 @@ authority: exercise the gate answer, handoff CLI, real grant journal and TaskTri
 ## Dependencies
 
 - **Depends on:** [sase-1yx.6.1.12.1.1](sase-1yx.6.1.12.1.1.md) ✓ · ⧖ 2026-12-17
-- **Blocks:** [sase-1yx.6.1.12.1.4](sase-1yx.6.1.12.1.4.md) ◐ · ⧖ 2026-12-17
+- **Blocks:** [sase-1yx.6.1.12.1.4](sase-1yx.6.1.12.1.4.md) ✓ · ⧖ 2026-12-17
 
 ## Agents
 
