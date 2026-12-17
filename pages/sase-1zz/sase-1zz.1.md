@@ -17,7 +17,7 @@ steward-core-fix: update sase-core's release_steward::policy::handle_active_trai
 
 ## Dependencies
 
-- **Blocks:** [sase-1zz.3](sase-1zz.3.md) ◐ · ⧖ 2026-12-17
+- **Blocks:** [sase-1zz.3](sase-1zz.3.md) ✓ · ⧖ 2026-12-17
 
 ## Agents
 
@@ -30,3 +30,15 @@ steward-core-fix: update sase-core's release_steward::policy::handle_active_trai
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@fbd166f`](https://github.com/sase-org/sase-core/commit/fbd166f6f026cc2d5e2ccbe6294ec00949457ec6) | fix(release-steward): abandon unrecoverable sealed candidates instead of wedging in Waiting | [sase-1zz.1](sase-1zz.1.md) | 2026-12-17 17:12:41 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1zz.1][1] | Need full details including notes | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zz.1/README.md
+
+<!-- sase:referenced-by:end -->
