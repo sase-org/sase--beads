@@ -25,10 +25,16 @@ core-delegated-close: add TaskTypeCloseWire.delegated_parent_close, immutable Is
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1yx.8.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.8.1.1/README.md) | [sase-1yx.8.1.1](sase-1yx.8.1.1.md) | 1 |
+| [bbugyi200.athena.sase-1yx.8.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.8.1.1/README.md) | [sase-1yx.8.1.1](sase-1yx.8.1.1.md) | 0 |
 
-## Commits
+<!-- sase:referenced-by:start -->
 
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| sase-core | [`sase-core@5ad7af5`](https://github.com/sase-org/sase-core/commit/5ad7af5a1101d9b92553cc52cccf20b9df4527d8) | feat(core): support delegated parent close verdicts | [sase-1yx.8.1.1](sase-1yx.8.1.1.md) | 2026-12-17 16:26:36 EST |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1yx.8.1.1][1] | Need the phase scope, design file, decisions, and prior work notes | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.8.1.1/README.md
+
+<!-- sase:referenced-by:end -->

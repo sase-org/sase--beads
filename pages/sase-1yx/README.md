@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/bob_loop_umbrella.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 5 automatic references — see [Referenced By](#referenced-by)._
+_Plus 6 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/bob_loop_umbrella.md
 
@@ -148,7 +148,6 @@ _Plus 5 automatic references — see [Referenced By](#referenced-by)._
 | sase | [`8d754cc`](https://github.com/sase-org/sase/commit/8d754ccabb322522d101ff26a5cd720eab291bef) | chore(symvision): replace host completion exemptions with the Bob consumer | [sase-1yx.6.1](sase-1yx.6.1.md) | 2026-12-17 09:32:46 EST |
 | sase | [`fe97466`](https://github.com/sase-org/sase/commit/fe9746667ffac273d4a48a30cdab1068f0d90bc8) | fix(approved-launch): use New York daily admission counts | [sase-1yx.6.1](sase-1yx.6.1.md) | 2026-12-17 11:26:34 EST |
 | sase--plans | [`sase--plans@2d9f79f`](https://github.com/sase-org/sase--plans/commit/2d9f79ff2c1b1fdafc56ecfd80e564d6a1c3cb38) | chore(plans): mark Bob enforcement epic plan done | [sase-1yx.6.1](sase-1yx.6.1.md) | 2026-12-17 15:12:29 EST |
-| sase-core | [`sase-core@5ad7af5`](https://github.com/sase-org/sase-core/commit/5ad7af5a1101d9b92553cc52cccf20b9df4527d8) | feat(core): support delegated parent close verdicts | [sase-1yx.8.1.1](sase-1yx.8.1.1.md) | 2026-12-17 16:26:36 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -159,13 +158,15 @@ _Plus 5 automatic references — see [Referenced By](#referenced-by)._
 | read-by | [agent:1nm][1] | Read sase-1yx epic bead for context on Obsidian #agent task launching | 1 |
 | read-by | [agent:1nn][2] | Read sase-1yx epic bead to understand context for epic 5 | 1 |
 | read-by | [agent:1no][3] | Read sase-1yx umbrella epic status and children | 1 |
-| read-by | [agent:sase-1yx.6.1.land][4] | Check umbrella epic notes and context for rollout manifest shape | 3 |
-| read-by | [agent:sase-1yx.7][5] | Check parent epic notes for any rollout-3 updates or constraints | 2 |
+| read-by | [agent:1o0--code][4] | Check whether the recent related flake observation belongs to an active causal epic | 1 |
+| read-by | [agent:sase-1yx.6.1.land][5] | Check umbrella epic notes and context for rollout manifest shape | 3 |
+| read-by | [agent:sase-1yx.7][6] | Check parent epic notes for any rollout-3 updates or constraints | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1nm/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1nn/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1no/README.md
-[4]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.6.1.land.md
-[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.7/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.1o0.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.6.1.land.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.7/README.md
 
 <!-- sase:referenced-by:end -->

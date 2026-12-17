@@ -13,7 +13,7 @@ plugins-delegate: render sparse progress (Epic · k/n with honest Checking degra
 
 ## Dependencies
 
-- **Depends on:** [sase-1yx.8.1.2](sase-1yx.8.1.2.md) ◐ · ⧖ 2026-12-17
+- **Depends on:** [sase-1yx.8.1.2](sase-1yx.8.1.2.md) ✓ · ⧖ 2026-12-17
 - **Depends on:** [sase-1yx.8.1.5](sase-1yx.8.1.5.md) ◐ · ⧖ 2026-12-17
 - **Blocks:** [sase-1yx.8.1.7](sase-1yx.8.1.7.md) ◐ · ⧖ 2026-12-17
 
