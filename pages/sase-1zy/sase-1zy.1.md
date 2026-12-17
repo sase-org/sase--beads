@@ -30,3 +30,15 @@ core-policy: in sase-core's continuation/policy.rs, ensure apply_model_and_effor
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@8e9f9de`](https://github.com/sase-org/sase-core/commit/8e9f9de4e11635bb45a62ae951d03b99daad44ad) | fix(continuation): avoid leaking inherited effort onto overridden models | [sase-1zy.1](sase-1zy.1.md) | 2026-12-17 14:29:18 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1zy.1][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zy.1/README.md
+
+<!-- sase:referenced-by:end -->

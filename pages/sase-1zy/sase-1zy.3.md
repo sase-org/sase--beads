@@ -14,7 +14,7 @@ followup-and-recovery-readers: ratchet sase-core-revision.txt if needed, filter 
 ## Dependencies
 
 - **Depends on:** [sase-1zy.1](sase-1zy.1.md) ✓ · ⧖ 2026-12-17
-- **Depends on:** [sase-1zy.2](sase-1zy.2.md) ◐ · ⧖ 2026-12-17
+- **Depends on:** [sase-1zy.2](sase-1zy.2.md) ✓ · ⧖ 2026-12-17
 
 ## Agents
 
