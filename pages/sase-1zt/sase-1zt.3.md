@@ -24,4 +24,22 @@ swarm: add the researchers bucket alias, update image and optional researcher se
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1zt.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zt.3/README.md) | [sase-1zt.3](sase-1zt.3.md) | 0 |
+| [bbugyi200.athena.sase-1zt.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zt.3/README.md) | [sase-1zt.3](sase-1zt.3.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-research-artifacts | [`sase-research-artifacts@b9aecfc`](https://github.com/sase-org/sase-research-artifacts/commit/b9aecfc0f998a765005288385bf9bcb768efc0fb) | feat(research-artifacts): add balanced @xxl lead pool and rework @image routing | [sase-1zt.3](sase-1zt.3.md) | 2026-12-17 12:14:32 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1zt.3][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zt.3/README.md
+
+<!-- sase:referenced-by:end -->

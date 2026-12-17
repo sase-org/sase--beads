@@ -32,3 +32,15 @@ personal: migrate the chezmoi source after checking callers and verify the merge
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | chezmoi | [`chezmoi@48a5a91`](https://github.com/bbugyi200/dotfiles/commit/48a5a91a6f5a9db03063f9455857fb6bef07af85) | feat(config): enable rsa Gemini research trial | [sase-1zt.4](sase-1zt.4.md) | 2026-12-17 12:19:15 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1zt.4][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zt.4/README.md
+
+<!-- sase:referenced-by:end -->
