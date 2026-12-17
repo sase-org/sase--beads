@@ -7,6 +7,18 @@
 **Created:** 2026-12-17 09:33:50 EST
 **Plan:** [202612/gem\_over\_grok.md](https://github.com/sase-org/sase--plans/blob/main/202612/gem_over_grok.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/gem_over_grok.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202612/gem_over_grok.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Replace automatic Grok and Flash routes on the five existing sizes, keep Grok selectable, and opt rsa into a Fable and Carbon pool.
@@ -15,10 +27,10 @@ Replace automatic Grok and Flash routes on the five existing sizes, keep Grok se
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [sase-1zt.1](sase-1zt.1.md) | Add Carbon and make Hydrogen the Antigravity tier default | ◐ in_progress | medium | 2026-12-17 | 0 | 0 |
-| [sase-1zt.2](sase-1zt.2.md) | Switch the five shipped pools and check Gemini effort | ◐ in_progress | medium | 2026-12-17 | 0 | 0 |
-| [sase-1zt.3](sase-1zt.3.md) | Add the optional research lead pool and remove automatic Grok | ◐ in_progress | small | 2026-12-17 | 0 | 0 |
-| [sase-1zt.4](sase-1zt.4.md) | Enable the trial through the managed rsa snippet | ◐ in_progress | small | 2026-12-17 | 0 | 0 |
+| [sase-1zt.1](sase-1zt.1.md) | Add Carbon and make Hydrogen the Antigravity tier default | ◐ in_progress | medium | 2026-12-17 | 1 | 1 |
+| [sase-1zt.2](sase-1zt.2.md) | Switch the five shipped pools and check Gemini effort | ◐ in_progress | medium | 2026-12-17 | 1 | 0 |
+| [sase-1zt.3](sase-1zt.3.md) | Add the optional research lead pool and remove automatic Grok | ◐ in_progress | small | 2026-12-17 | 1 | 0 |
+| [sase-1zt.4](sase-1zt.4.md) | Enable the trial through the managed rsa snippet | ◐ in_progress | small | 2026-12-17 | 1 | 0 |
 
 ## Lineage
 
@@ -37,3 +49,19 @@ flowchart TD
     n2 -.-> n3
     n3 -.-> n4
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1zt.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1zt.1.md) | [sase-1zt.1](sase-1zt.1.md) | 1 |
+| [bbugyi200.athena.sase-1zt.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zt.2/README.md) | [sase-1zt.2](sase-1zt.2.md) | 0 |
+| [bbugyi200.athena.sase-1zt.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zt.3/README.md) | [sase-1zt.3](sase-1zt.3.md) | 0 |
+| [bbugyi200.athena.sase-1zt.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zt.4/README.md) | [sase-1zt.4](sase-1zt.4.md) | 0 |
+| [bbugyi200.athena.sase-1zt.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zt.land/README.md) | [sase-1zt](README.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`52d2b9b`](https://github.com/sase-org/sase/commit/52d2b9b3ad301c83629546bdae0e5fe7f8b057d3) | feat(models): add Carbon tiers and make Hydrogen the Antigravity default | [sase-1zt.1](sase-1zt.1.md) | 2026-12-17 10:13:21 EST |

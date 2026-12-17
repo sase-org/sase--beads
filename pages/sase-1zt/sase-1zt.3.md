@@ -15,3 +15,9 @@ swarm: add the researchers bucket alias, update image and optional researcher se
 
 - **Depends on:** [sase-1zt.2](sase-1zt.2.md) ◐ · ⧖ 2026-12-17
 - **Blocks:** [sase-1zt.4](sase-1zt.4.md) ◐ · ⧖ 2026-12-17
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1zt.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zt.3/README.md) | [sase-1zt.3](sase-1zt.3.md) | 0 |

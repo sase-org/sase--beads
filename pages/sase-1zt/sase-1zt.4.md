@@ -14,3 +14,9 @@ personal: migrate the chezmoi source after checking callers and verify the merge
 ## Dependencies
 
 - **Depends on:** [sase-1zt.3](sase-1zt.3.md) ◐ · ⧖ 2026-12-17
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1zt.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zt.4/README.md) | [sase-1zt.4](sase-1zt.4.md) | 0 |

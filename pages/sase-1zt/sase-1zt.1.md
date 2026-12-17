@@ -14,3 +14,15 @@ catalog: synchronize models, access notices, escalation rank, usage coverage and
 ## Dependencies
 
 - **Blocks:** [sase-1zt.2](sase-1zt.2.md) ◐ · ⧖ 2026-12-17
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1zt.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1zt.1.md) | [sase-1zt.1](sase-1zt.1.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`52d2b9b`](https://github.com/sase-org/sase/commit/52d2b9b3ad301c83629546bdae0e5fe7f8b057d3) | feat(models): add Carbon tiers and make Hydrogen the Antigravity default | [sase-1zt.1](sase-1zt.1.md) | 2026-12-17 10:13:21 EST |
