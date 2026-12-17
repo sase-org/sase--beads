@@ -13,7 +13,7 @@ pools: enforce slug-based descent in the manifest check, change the real default
 
 ## Dependencies
 
-- **Depends on:** [sase-1zt.1](sase-1zt.1.md) ◐ · ⧖ 2026-12-17
+- **Depends on:** [sase-1zt.1](sase-1zt.1.md) ✓ · ⧖ 2026-12-17
 - **Blocks:** [sase-1zt.3](sase-1zt.3.md) ◐ · ⧖ 2026-12-17
 
 ## Agents
