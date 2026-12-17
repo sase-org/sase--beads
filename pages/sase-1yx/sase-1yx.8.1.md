@@ -1,0 +1,12 @@
+# Bead: sase-1yx.8.1 — Bob loop epic 4 · real mix: research and plan modes, Delegate, Agents dash, and life-area opt-in
+
+[Bead Pages](../README.md) / [sase-1yx.8](sase-1yx.8.md) / sase-1yx.8.1
+
+**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-1yx.8](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.8.md) · **Assignee:** `sase-1yx.8.1.land`
+**Created:** 2026-12-17 15:30:14 EST
+**Plan:** [202612/bob\_loop\_epic4\_real\_mix.md](https://github.com/sase-org/sase--plans/blob/main/202612/bob_loop_epic4_real_mix.md)
+
+## Description
+
+Land #agent_research (lead-only binding, canonical file:explicit registration into the research-highlights / #ref flow), #agent_plan (plan gate as Needs you, child epic as Epic · k/n, opt-in delegated parent close for bob tasks only), Task Card Delegate with route and visibility preview, the Agents dash grouped by delegation, and multi-store private life-area verification — all inert behind default-off switches until rollout-4.

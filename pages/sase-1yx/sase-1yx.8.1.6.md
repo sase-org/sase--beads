@@ -1,0 +1,18 @@
+# Bead: sase-1yx.8.1.6 — bob-plugins · chip/card progress and report\_artifact plus Task Card Delegate with route preview
+
+[Bead Pages](../README.md) / [sase-1yx.8.1](sase-1yx.8.1.md) / sase-1yx.8.1.6
+
+**Status:** ◐ in_progress · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-1yx.8](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.8.md) · **Assignee:** `sase-1yx.8.1.6` · **Size:** medium
+**Created:** 2026-12-17 15:30:17 EST
+**Plan:** [202612/bob\_loop\_epic4\_real\_mix.md](https://github.com/sase-org/sase--plans/blob/main/202612/bob_loop_epic4_real_mix.md)
+
+## Description
+
+plugins-delegate: render sparse progress (Epic · k/n with honest Checking degradation) and host-attested report_artifact on Agent Chips and Agent Card, and add the opt-in Task Card Delegate action (d) behind agent_card.delegate with async desktop sase bob preview before writing #agent, #agent_plan, or #agent_research.
+
+## Dependencies
+
+- **Depends on:** [sase-1yx.8.1.2](sase-1yx.8.1.2.md) ◐ · ⧖ 2026-12-17
+- **Depends on:** [sase-1yx.8.1.5](sase-1yx.8.1.5.md) ◐ · ⧖ 2026-12-17
+- **Blocks:** [sase-1yx.8.1.7](sase-1yx.8.1.7.md) ◐ · ⧖ 2026-12-17
