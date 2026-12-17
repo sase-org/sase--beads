@@ -59,7 +59,7 @@ PROPOSED FOLLOW-UP: the existing lander follow-up remains to consolidate deferre
 ## Dependencies
 
 - **Depends on:** [sase-1zk.7](sase-1zk.7.md) ✓ · ⧖ 2026-12-16
-- **Blocks:** [sase-1zk.9](sase-1zk.9.md) ◐ · ⧖ 2026-12-16
+- **Blocks:** [sase-1zk.9](sase-1zk.9.md) ✓ · ⧖ 2026-12-16
 
 ## Agents
 
