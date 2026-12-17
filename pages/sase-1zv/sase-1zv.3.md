@@ -21,10 +21,11 @@ navigation: Replace the strip in one change, connect the selection path and refr
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1zv.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1zv.3.md) | [sase-1zv.3](sase-1zv.3.md) | 1 |
+| [bbugyi200.athena.sase-1zv.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1zv.3.md) | [sase-1zv.3](sase-1zv.3.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`6628e7a`](https://github.com/sase-org/sase/commit/6628e7a1d750d8fe857b04973b0c3d46fa44d4f0) | feat(stats): connect picker, header, history, shortcuts and help | [sase-1zv.3](sase-1zv.3.md) | 2026-12-17 14:42:37 EST |
+| sase | [`1999765`](https://github.com/sase-org/sase/commit/19997650f11bf218150e9bc6fa3940b40b962c9f) | fix(statistics): use ancestors membership for focus guard | [sase-1zv.3](sase-1zv.3.md) | 2026-12-17 15:20:51 EST |
