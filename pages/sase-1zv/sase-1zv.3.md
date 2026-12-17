@@ -21,4 +21,10 @@ navigation: Replace the strip in one change, connect the selection path and refr
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1zv.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zv.3/README.md) | [sase-1zv.3](sase-1zv.3.md) | 0 |
+| [bbugyi200.athena.sase-1zv.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1zv.3.md) | [sase-1zv.3](sase-1zv.3.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`6628e7a`](https://github.com/sase-org/sase/commit/6628e7a1d750d8fe857b04973b0c3d46fa44d4f0) | feat(stats): connect picker, header, history, shortcuts and help | [sase-1zv.3](sase-1zv.3.md) | 2026-12-17 14:42:37 EST |

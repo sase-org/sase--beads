@@ -30,3 +30,15 @@ picker: Extend the catalog and implement ranking, rendering and ordered input in
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`e98a9fe`](https://github.com/sase-org/sase/commit/e98a9feb1e14850500009ff12675ea3ff67b8d55) | feat(stats): add searchable statistics picker | [sase-1zv.2](sase-1zv.2.md) | 2026-12-17 14:05:54 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1zv.2][1] | Verify the requested phase closed after the successful check | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zv.2/README.md
+
+<!-- sase:referenced-by:end -->
