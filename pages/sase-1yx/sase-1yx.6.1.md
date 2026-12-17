@@ -72,13 +72,14 @@ _Plus 11 automatic references — see [Referenced By](#referenced-by)._
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1yx.6.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.land/README.md) | [sase-1yx.6.1](sase-1yx.6.1.md) | 1 |
+| [bbugyi200.athena.sase-1yx.6.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.land/README.md) | [sase-1yx.6.1](sase-1yx.6.1.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`8d754cc`](https://github.com/sase-org/sase/commit/8d754ccabb322522d101ff26a5cd720eab291bef) | chore(symvision): replace host completion exemptions with the Bob consumer | [sase-1yx.6.1](sase-1yx.6.1.md) | 2026-12-17 09:32:46 EST |
+| sase-bob | [`sase-bob@add85a7`](https://github.com/bobs-org/sase-bob/commit/add85a7b57d8c72d0a834968f96f8e877d7f6e2f) | fix(dispatch): require typed host completion before trusting Review | [sase-1yx.6.1](sase-1yx.6.1.md) | 2026-12-17 09:34:46 EST |
 
 <!-- sase:referenced-by:start -->
 
