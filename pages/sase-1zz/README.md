@@ -7,6 +7,18 @@
 **Created:** 2026-12-17 16:41:34 EST
 **Plan:** [202612/publish\_next\_sase\_release.md](https://github.com/sase-org/sase--plans/blob/main/202612/publish_next_sase_release.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/publish_next_sase_release.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202612/publish_next_sase_release.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Every blocking Master Gate and Full CI / qualification failure is fixed, the five release-train and steward defects across sase and sase-core are repaired, the burned v0.19.0 draft is abandoned by the live steward, sase-core publishes a complete release covering sase's pinned revision, release PR #327 (0.19.1) passes a full release.yml rehearsal and merges, the live steward train publishes and confirms the release on PyPI, and the published artifacts are independently verified and archived.
@@ -15,18 +27,18 @@ Every blocking Master Gate and Full CI / qualification failure is fixed, the fiv
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [sase-1zz.1](sase-1zz.1.md) | Abandon unrecoverable sealed candidates in sase-core's release steward policy | ◐ in_progress | medium | 2026-12-17 | 0 | 0 |
-| [sase-1zz.2](sase-1zz.2.md) | Fix deterministic Master Gate and recurring Full CI / qualification failures | ◐ in_progress | medium | 2026-12-17 | 0 | 0 |
-| [sase-1zz.3](sase-1zz.3.md) | Repair release.yml, steward draft/merge-commit handling, and bump sase-core pin | ◐ in_progress | medium | 2026-12-17 | 0 | 0 |
-| [sase-1zz.4](sase-1zz.4.md) | Publish sase-core, abandon burned v0.19.0, refresh PR | ◐ in_progress | medium | 2026-12-17 | 0 | 0 |
-| [sase-1zz.5](sase-1zz.5.md) | Merge release PR, publish through the steward train, and verify sase on PyPI | ◐ in_progress | medium | 2026-12-17 | 0 | 0 |
+| [sase-1zz.1](sase-1zz.1.md) | Abandon unrecoverable sealed candidates in sase-core's release steward policy | ✓ closed | medium | 2026-12-17 | 1 | 1 |
+| [sase-1zz.2](sase-1zz.2.md) | Fix deterministic Master Gate and recurring Full CI / qualification failures | ◐ in_progress | medium | 2026-12-17 | 1 | 0 |
+| [sase-1zz.3](sase-1zz.3.md) | Repair release.yml, steward draft/merge-commit handling, and bump sase-core pin | ◐ in_progress | medium | 2026-12-17 | 1 | 0 |
+| [sase-1zz.4](sase-1zz.4.md) | Publish sase-core, abandon burned v0.19.0, refresh PR | ◐ in_progress | medium | 2026-12-17 | 1 | 0 |
+| [sase-1zz.5](sase-1zz.5.md) | Merge release PR, publish through the steward train, and verify sase on PyPI | ◐ in_progress | medium | 2026-12-17 | 1 | 0 |
 
 ## Lineage
 
 ```mermaid
 flowchart TD
     n0["sase-1zz: Fix release train, steward, and CI blockers and publish the next sase release to PyPI [in_progress]"]
-    n1["sase-1zz.1: Abandon unrecoverable sealed candidates in sase-core's release steward policy [in_progress]"]
+    n1["sase-1zz.1: Abandon unrecoverable sealed candidates in sase-core's release steward policy [closed]"]
     n2["sase-1zz.2: Fix deterministic Master Gate and recurring Full CI / qualification failures [in_progress]"]
     n3["sase-1zz.3: Repair release.yml, steward draft/merge-commit handling, and bump sase-core pin [in_progress]"]
     n4["sase-1zz.4: Publish sase-core, abandon burned v0.19.0, refresh PR [in_progress]"]
@@ -41,3 +53,20 @@ flowchart TD
     n3 -.-> n4
     n4 -.-> n5
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1zz.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zz.1/README.md) | [sase-1zz.1](sase-1zz.1.md) | 1 |
+| [bbugyi200.athena.sase-1zz.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zz.2/README.md) | [sase-1zz.2](sase-1zz.2.md) | 0 |
+| [bbugyi200.athena.sase-1zz.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zz.3/README.md) | [sase-1zz.3](sase-1zz.3.md) | 0 |
+| [bbugyi200.athena.sase-1zz.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zz.4/README.md) | [sase-1zz.4](sase-1zz.4.md) | 0 |
+| [bbugyi200.athena.sase-1zz.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zz.5/README.md) | [sase-1zz.5](sase-1zz.5.md) | 0 |
+| [bbugyi200.athena.sase-1zz.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zz.land/README.md) | [sase-1zz](README.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@fbd166f`](https://github.com/sase-org/sase-core/commit/fbd166f6f026cc2d5e2ccbe6294ec00949457ec6) | fix(release-steward): abandon unrecoverable sealed candidates instead of wedging in Waiting | [sase-1zz.1](sase-1zz.1.md) | 2026-12-17 17:12:41 EST |

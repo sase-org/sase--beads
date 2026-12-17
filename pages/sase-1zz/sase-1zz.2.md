@@ -14,3 +14,9 @@ ci-fixes: split tests/llm_provider/test_agy_completion_guard.py below the toobig
 ## Dependencies
 
 - **Blocks:** [sase-1zz.4](sase-1zz.4.md) ◐ · ⧖ 2026-12-17
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1zz.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zz.2/README.md) | [sase-1zz.2](sase-1zz.2.md) | 0 |

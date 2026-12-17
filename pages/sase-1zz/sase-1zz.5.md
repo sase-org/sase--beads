@@ -14,3 +14,9 @@ publish-and-verify: release execution, verification, and artifact registration o
 ## Dependencies
 
 - **Depends on:** [sase-1zz.4](sase-1zz.4.md) ◐ · ⧖ 2026-12-17
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1zz.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zz.5/README.md) | [sase-1zz.5](sase-1zz.5.md) | 0 |

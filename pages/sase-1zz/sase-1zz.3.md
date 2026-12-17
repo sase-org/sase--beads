@@ -13,5 +13,11 @@ train-and-steward-fixes: fix release.yml stash directory upload and missing cont
 
 ## Dependencies
 
-- **Depends on:** [sase-1zz.1](sase-1zz.1.md) ◐ · ⧖ 2026-12-17
+- **Depends on:** [sase-1zz.1](sase-1zz.1.md) ✓ · ⧖ 2026-12-17
 - **Blocks:** [sase-1zz.4](sase-1zz.4.md) ◐ · ⧖ 2026-12-17
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1zz.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zz.3/README.md) | [sase-1zz.3](sase-1zz.3.md) | 0 |
