@@ -23,7 +23,7 @@ honoured-effort-writers: add honoured_reasoning_effort in the provider registry 
 
 ## Dependencies
 
-- **Blocks:** [sase-1zy.3](sase-1zy.3.md) ◐ · ⧖ 2026-12-17
+- **Blocks:** [sase-1zy.3](sase-1zy.3.md) ✓ · ⧖ 2026-12-17
 
 ## Agents
 
@@ -36,3 +36,15 @@ honoured-effort-writers: add honoured_reasoning_effort in the provider registry 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`1c9d952`](https://github.com/sase-org/sase/commit/1c9d952040fe8a98ce207dd18594942728e49dfb) | feat(llm-provider): add honoured\_reasoning\_effort and drop unhonored defaults | [sase-1zy.2](sase-1zy.2.md) | 2026-12-17 18:17:54 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1zy.2][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1zy.2.md
+
+<!-- sase:referenced-by:end -->

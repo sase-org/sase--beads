@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/fix_antigravity_effort.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/fix_antigravity_effort.md
 
@@ -31,7 +31,7 @@ Unhonored non-explicit reasoning_effort is never persisted on no-effort or misma
 |---|---|---|---|---|---:|---:|
 | [sase-1zy.1](sase-1zy.1.md) | Stop continuation policy from leaking inherited effort onto overridden models | ✓ closed | small | 2026-12-17 | 1 | 1 |
 | [sase-1zy.2](sase-1zy.2.md) | Add honoured\_reasoning\_effort helper and stop persisting unhonored defaults | ✓ closed | medium | 2026-12-17 | 1 | 1 |
-| [sase-1zy.3](sase-1zy.3.md) | Guard continuation, hijack, escalation, and TUI readers against unhonored effort | ◐ in_progress | medium | 2026-12-17 | 1 | 0 |
+| [sase-1zy.3](sase-1zy.3.md) | Guard continuation, hijack, escalation, and TUI readers against unhonored effort | ✓ closed | medium | 2026-12-17 | 1 | 1 |
 
 ## Lineage
 
@@ -40,7 +40,7 @@ flowchart TD
     n0["sase-1zy: Fix Antigravity unhonored reasoning-effort persistence and follow-up re-emission [in_progress]"]
     n1["sase-1zy.1: Stop continuation policy from leaking inherited effort onto overridden models [closed]"]
     n2["sase-1zy.2: Add honoured_reasoning_effort helper and stop persisting unhonored defaults [closed]"]
-    n3["sase-1zy.3: Guard continuation, hijack, escalation, and TUI readers against unhonored effort [in_progress]"]
+    n3["sase-1zy.3: Guard continuation, hijack, escalation, and TUI readers against unhonored effort [closed]"]
     n0 --> n1
     n0 --> n2
     n0 --> n3
@@ -54,7 +54,7 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.sase-1zy.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zy.1/README.md) | [sase-1zy.1](sase-1zy.1.md) | 1 |
 | [bbugyi200.athena.sase-1zy.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zy.2/README.md) | [sase-1zy.2](sase-1zy.2.md) | 1 |
-| [bbugyi200.athena.sase-1zy.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zy.3/README.md) | [sase-1zy.3](sase-1zy.3.md) | 0 |
+| [bbugyi200.athena.sase-1zy.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zy.3/README.md) | [sase-1zy.3](sase-1zy.3.md) | 1 |
 | [bbugyi200.athena.sase-1zy.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zy.land/README.md) | [sase-1zy](README.md) | 0 |
 
 ## Commits
@@ -63,6 +63,7 @@ flowchart TD
 |---|---|---|---|---|
 | sase-core | [`sase-core@8e9f9de`](https://github.com/sase-org/sase-core/commit/8e9f9de4e11635bb45a62ae951d03b99daad44ad) | fix(continuation): avoid leaking inherited effort onto overridden models | [sase-1zy.1](sase-1zy.1.md) | 2026-12-17 14:29:18 EST |
 | sase | [`1c9d952`](https://github.com/sase-org/sase/commit/1c9d952040fe8a98ce207dd18594942728e49dfb) | feat(llm-provider): add honoured\_reasoning\_effort and drop unhonored defaults | [sase-1zy.2](sase-1zy.2.md) | 2026-12-17 18:17:54 EST |
+| sase | [`d9e3bec`](https://github.com/sase-org/sase/commit/d9e3bec5d21a2346bd9e2f03bf0397067303de16) | feat(llm-provider): guard follow-up readers against unhonored effort | [sase-1zy.3](sase-1zy.3.md) | 2026-12-17 18:57:39 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -71,7 +72,9 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1zy.1][1] | Need epic DECISIONS and full context | 1 |
+| read-by | [agent:sase-1zy.2][2] | Need parent epic status, decisions, and sibling phases | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zy.1/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1zy.2.md
 
 <!-- sase:referenced-by:end -->

@@ -17,7 +17,7 @@ core-policy: in sase-core's continuation/policy.rs, ensure apply_model_and_effor
 
 ## Dependencies
 
-- **Blocks:** [sase-1zy.3](sase-1zy.3.md) ◐ · ⧖ 2026-12-17
+- **Blocks:** [sase-1zy.3](sase-1zy.3.md) ✓ · ⧖ 2026-12-17
 
 ## Agents
 
@@ -38,7 +38,9 @@ core-policy: in sase-core's continuation/policy.rs, ensure apply_model_and_effor
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1zy.1][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-1zy.2][2] | Check phase 1 status and what landed | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zy.1/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1zy.2.md
 
 <!-- sase:referenced-by:end -->
