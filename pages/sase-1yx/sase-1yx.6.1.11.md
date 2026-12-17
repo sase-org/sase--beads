@@ -20,7 +20,7 @@ bridge-actions: settle the ledger from accepted and dropped notes, mint generati
 ## Dependencies
 
 - **Depends on:** [sase-1yx.6.1.10](sase-1yx.6.1.10.md) ✓ · ⧖ 2026-12-16
-- **Blocks:** [sase-1yx.6.1.12](sase-1yx.6.1.12.md) ◐ · ⧖ 2026-12-16
+- **Blocks:** [sase-1yx.6.1.12](sase-1yx.6.1.12.md) ✓ · ⧖ 2026-12-16
 - **Depends on:** [sase-1yx.6.1.5](sase-1yx.6.1.5.md) ✓ · ⧖ 2026-12-16
 
 ## Agents
