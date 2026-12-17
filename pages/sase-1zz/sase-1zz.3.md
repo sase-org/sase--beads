@@ -31,3 +31,15 @@ train-and-steward-fixes: fix release.yml stash directory upload and missing cont
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`a5e4b81`](https://github.com/sase-org/sase/commit/a5e4b812ca32dfc1d65b22c5d850603850d22fd2) | fix(release): repair release workflow and steward train facts | [sase-1zz.3](sase-1zz.3.md) | 2026-12-17 18:22:57 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1zz.3][1] | Need the phase scope, design file, prior notes, and governing decisions | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zz.3/README.md
+
+<!-- sase:referenced-by:end -->

@@ -13,7 +13,7 @@ core-release-and-rehearse: orchestration and verification only (no repo commits 
 
 ## Dependencies
 
-- **Depends on:** [sase-1zz.2](sase-1zz.2.md) ◐ · ⧖ 2026-12-17
+- **Depends on:** [sase-1zz.2](sase-1zz.2.md) ✓ · ⧖ 2026-12-17
 - **Depends on:** [sase-1zz.3](sase-1zz.3.md) ✓ · ⧖ 2026-12-17
 - **Blocks:** [sase-1zz.5](sase-1zz.5.md) ◐ · ⧖ 2026-12-17
 
