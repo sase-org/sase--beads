@@ -19,4 +19,10 @@ visual-monitor-turn: sase-1yf — bisect to the first bad commit, fix a real reg
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1zk.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zk.9/README.md) | [sase-1zk.9](sase-1zk.9.md) | 0 |
+| [bbugyi200.athena.sase-1zk.9](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1zk.9.md) | [sase-1zk.9](sase-1zk.9.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`3899e5b`](https://github.com/sase-org/sase/commit/3899e5b3f1d4b56d6982e8e9f4e451934030d34a) | test(tui): reveal monitor turn heading in visual snapshot | [sase-1zk.9](sase-1zk.9.md) | 2026-12-16 20:49:08 EST |
