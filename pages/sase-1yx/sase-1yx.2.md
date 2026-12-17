@@ -50,7 +50,7 @@ rollback:  turn the re-arm job off with its config switch, then reinstall the
 
 ## Dependencies
 
-- **Blocks:** [sase-1yx.6](sase-1yx.6.md) ◐ · ⧖ 2026-12-15
+- **Blocks:** [sase-1yx.6](sase-1yx.6.md) ✓ · ⧖ 2026-12-15
 
 ## Agents
 

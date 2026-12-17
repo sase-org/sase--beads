@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-1yx.6](sase-1yx.6.md) / sase-1yx.6.1
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-1yx.6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.6.md) · **Assignee:** `sase-1yx.6.1.land`
-**Created:** 2026-12-16 10:48:44 EST
+**Created:** 2026-12-16 10:48:44 EST · **Closed:** 2026-12-17 15:09:00 EST
 **Plan:** [202612/bob\_loop\_epic3\_enforcement.md](https://github.com/sase-org/sase--plans/blob/main/202612/bob_loop_epic3_enforcement.md)
 
 <!-- sase:links:start -->
@@ -68,11 +68,15 @@ _Plus 13 automatic references — see [Referenced By](#referenced-by)._
 
 [2026-12-17T14:31:18Z · sase-1yx.6.1.land] SASE just check passed via sase tool run check a74b228004a4ed80407f575246fcbf27, including Symvision with the opened bridge and the full test selection triggered by Justfile. The two --epic-symbol entries are gone locally. The last audit still listed both on origin/master before host finalization. Recheck both sources after adoption. Both integration diffs passed git diff --check. The approved-launch, reaction and coverage blockers in notes 1, 2 and 5 keep this epic open. Run the remaining SASE core and Bob CLI repository checks with the repaired landing as planned.
 
+[2026-12-17T20:09:00Z · sase-1yx.6.1.land] Verified all 12 phases (sase-1yx.6.1.1-12) and 3 delegated child epics (.7.1, .10.1, .12.1) CLOSED done; the 3 NO COMMIT (unexplained) planning-turn notes (.7--plan, .10--plan, .12--plan) are accounted for by those closed child epics. Honored all governing DECISIONS: core owns admission/returns/blockers/host-completion, all rollout-3 switches default off/inert, beta flag bead sase-1zl remains OPEN, sase-core-revision.txt (4d19cad6a719fb38593b529cf1419023824707b3) includes all 6 epic core commits, and no installs/syncs/config or memory edits occurred. All landing blockers (notes #1, #2, #5) repaired via tale 202612/bob_enforcement_landing.md (sase@fe9746667f, sase@8d754ccabb, sase-bob@add85a7, sase-bob@35c3eca). Intervening drift audited through sase@6628e7a1d7, sase-core@8e9f9de4, sase-bob@35c3eca, bob-cli@cf0d0b16 (v0.10.0 ships a6ede809), bob-plugins@92f3a5e8, and chezmoi@48a5a91a with zero conflicts. Checks green: sase@fe9746667f check d3c8b0060f2bad8c9f96fcb775c60f7c (21 stages) + 128 focused Epic 3 tests & just symvision on 6628e7a1d7; sase-core@4d19cad6 check 23a271840075bd60f463d0a7915befbd (8113 passed); sase-bob@35c3eca check ef14f7484a472019258b2726e694fc64 (812 passed, 36 skipped, 90.01% coverage against source sase@6628e7a1d7 + core@8e9f9de4) & just e2e 145727945acaaf3ef22c00776dc516f5 (36/36 passed); bob-cli@dc558537 check 591944ac61f89fc5f672f2940826898a (16469 passed); bob-plugins@3129831b npm test (12,769 unit + 53 perf) & docs:check (449 passed) + 22/22 agent-card tests on 92f3a5e8. Zero --epic-symbol entries remain. All 8 PROPOSED FOLLOW-UPs copied verbatim to sase-1yx.6 (#2-#9) and triaged via /sase_new_task (note #3): .1 flakes already +1 on sase-uz/sase-1rv (no duplicate vote); .4 warmup GC predates e5950cc8bd fix on closed sase-1v2 and passes here (declined); .5 bob-cli diagram TempDir fla
+
+… and 651 more characters
+
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1yx.6.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.6.1.land.md) | [sase-1yx.6.1](sase-1yx.6.1.md) | 4 |
+| [bbugyi200.athena.sase-1yx.6.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.land/README.md) | [sase-1yx.6.1](sase-1yx.6.1.md) | 5 |
 
 ## Commits
 
@@ -82,6 +86,7 @@ _Plus 13 automatic references — see [Referenced By](#referenced-by)._
 | sase-bob | [`sase-bob@add85a7`](https://github.com/bobs-org/sase-bob/commit/add85a7b57d8c72d0a834968f96f8e877d7f6e2f) | fix(dispatch): require typed host completion before trusting Review | [sase-1yx.6.1](sase-1yx.6.1.md) | 2026-12-17 09:34:46 EST |
 | sase | [`fe97466`](https://github.com/sase-org/sase/commit/fe9746667ffac273d4a48a30cdab1068f0d90bc8) | fix(approved-launch): use New York daily admission counts | [sase-1yx.6.1](sase-1yx.6.1.md) | 2026-12-17 11:26:34 EST |
 | sase-bob | [`sase-bob@35c3eca`](https://github.com/bobs-org/sase-bob/commit/35c3eca5143ff03609d8cea06a296ed80c7a53f5) | fix(dispatch): make Drop and redo retries safe | [sase-1yx.6.1](sase-1yx.6.1.md) | 2026-12-17 11:29:29 EST |
+| sase--plans | [`sase--plans@2d9f79f`](https://github.com/sase-org/sase--plans/commit/2d9f79ff2c1b1fdafc56ecfd80e564d6a1c3cb38) | chore(plans): mark Bob enforcement epic plan done | [sase-1yx.6.1](sase-1yx.6.1.md) | 2026-12-17 15:12:29 EST |
 
 <!-- sase:referenced-by:start -->
 

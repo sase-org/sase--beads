@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-1yx](README.md) / sase-1yx.6
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.1n5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.1n5.md) · **Assignee:** `sase-1yx.6` · **Size:** xlarge
-**Created:** 2026-12-15 15:40:23 EST
+**Created:** 2026-12-15 15:40:23 EST · **Closed:** 2026-12-17 15:09:00 EST
 **Plan:** [202612/bob\_loop\_umbrella.md](https://github.com/sase-org/sase--plans/blob/main/202612/bob_loop_umbrella.md)
 
 ## Description
@@ -30,6 +30,45 @@ enforcement: plan and land loop epic 3; approved launch with core admission in s
 [2026-12-17T13:53:26Z · sase-1yx.6.1.land] PROPOSED FOLLOW-UP: Preserve the New York daily count in approved-launch CLI dry-run — on sase a7c1daa680 an in-memory open fixture at 12/12 returned hold/daily_cap in approved_launch.evaluate and admit/approved through cli_approved_launch._dry_run with the same collected input. The handler rebuilds the snapshot with daily_counts=[] and text status sums every day. Use the collected count, test midnight rollover, and cross-check status --json during rollout. [from sase-1yx.6.1.10]
 
 [2026-12-17T13:53:33Z · sase-1yx.6.1.land] PROPOSED FOLLOW-UP: sase-bob mypy against workspace sase reports 3 pre-existing sase_api errors (AgentNamedLookupUnavailable, find_named_agent include_dead, FeatureFlag.approved_launch) — reproduce identically on clean base; sase checkout is behind sase-admission/host-completion. [from sase-1yx.6.1.11]
+
+[2026-12-17T20:08:24Z · sase-1yx.6.1.land] ROLLOUT MANIFEST · epic 3 · enforcement
+landed:    sase-core@4d19cad6 (origin/master 8e9f9de4), sase@fe9746667f (pin 4d19cad6a719fb38593b529cf1419023824707b3; includes Symvision cleanup 8d754ccabb and approved-launch repair fe9746667f from tale 202612/bob_enforcement_landing.md; origin/master 6628e7a1d7), sase-bob@35c3eca (includes typed host completion add85a7 and Drop/redo/coverage repair 35c3eca from tale 202612/bob_enforcement_landing.md), bob-cli@a6ede809 (first shipped Bob train tag: v0.10.0; checked at dc558537, origin/master cf0d0b16), bob-plugins@ff0edb9b (checked at 3129831b, card suite re-verified at origin/master 92f3a5e8)
+install:   athena: sase update from the primary checkout at or past sase@fe9746667f (builds sase_core_rs from pin 4d19cad6), sase-bob reinstall at or past sase-bob@35c3eca, sase service restart, bob v0.10.0+ (contains bob-cli@a6ede809), bob plugins sync (at or past bob-plugins@ff0edb9b);
+           apollo: same installs without enabling enforcement, approved_launch, or dispatch;
+           Mac (best-effort): bob v0.10.0+, bob plugins sync
+enable:    Verified read-only against chezmoi@48a5a91a (zero drift on sase_athena.yml and bob/config.yml). Preserve default caps (daily_cap 12, tick_cap 5, unreviewed_hold 8, report_max_age 10m), agents.writer: athena, and exposure lists (public_ok/dispatch_ok). Apply in exact order:
+           1) Enable enforcement on Athena (home/dot_config/sase/sase_athena.yml):
+           --- a/home/dot_config/sase/sase_athena.yml
+           +++ b/home/dot_config/sase/sase_athena.yml
+           @ -247,2 +247,4 @
+            bob_sase:
+           +  enforcement:
+           +    enabled: true
+              public_ok: [dev]
+           2) Enable Agent Card actions in shared Bob config (home/dot_config/bob/config.yml, no host override):
+           --- a/home/dot_config/bob/config.yml
+           +++ b/home/dot_config/bob/config.yml
+           @ -65,2 +65,5 @
+              writer: athena
+           +
+           +agent_card:
+           +  actions: true
+           3) Drain pending launch gates and approved-but-unsubmitted launching rows until `sase bob dispatch handoff --check` reports 0 pending gates and 0 unsubmitted launching rows.
+           4) Enable the approved_launch beta flag on Athena (home/dot_config/sase/sase_athena.yml) and refresh SASE process flag snapshot (sase service restart):
+           --- a/home/dot_config/sase/sase_athena.yml
+           +++ b/home/dot_config/sase/sase_athena.yml
+           @ -253 +253,4 @
+                enabled: true
+           +
+           +feature_flags:
+           +  approved_launch: true
+           5) Run `sase bob dispatch handoff --apply`.
+exposure:  none new (public_ok and dispatch_ok unchanged)
+live test: approved_launch flag on; `sase bob dispatch handoff --check` shows authority approved, 0 pending launch gates, and 0 unsubmitted launching rows; `sase bead approved-launch dry-run` reports clean predicates consistent with `sase bead approved-launch status --json`; `sase bob doctor` clean (counts only, no vault text)
+rollback:  `sase bob dispatch pause` (intake off, harvest keeps running), `sase bob dispatch handoff --revert` (revokes outstanding grants then returns authority to gate), disable feature_flags.approved_launch, disable bob_sase.enforcement.enabled, disable agent_card.actions; never delete the ledger, journal, or any note
+notes:     First Bob train tag containing bob-cli@a6ede809 is v0.10.0. bob-plugins changes go live at any `bob plugins sync` and remain inert (view-only card) until `agent_card.actions: true` is set in shared bob/config.yml. Rollout-2 (sase-1yx.5) is already live on Athena per sase-1yx.5 note 9. Beta flag bead sase-1zl (approved_launch) remains OPEN. No rollout, install, sync, or config mutation was performed during landing. Verified checks: sase@fe9746667f `sase tool run check` d3c8b0060f2bad8c9f96fcb775c60f7c (all 21 stages green; +128 focused Epic 3 tests & `just symvision` green on sase@6628e7a1d7), sase-core@4d19cad6 `sase tool run check` 23a271840075bd60f463d0a7915befbd (8113 passed, 0 failed, 7 ignored), sase-bob@35c3eca `sase tool run check` ef14f7484a472019258b2726e694fc64 (812 passed, 36 skipped, 90.01% coverage against source sase@6628e7a1d7 + core@8e9f9de4; also e60ee49ff399e6644733723c59f5cb31), sase-bob `just e2e` 145727945acaaf3ef22c00776dc516f5 (36/36 passed with fresh debug bob + source sase/core), bob-cli@dc558537 `sase tool run check` 591944ac61f89fc5f672f2940826898a (16469 passed, 0 failed, 6 ignored), bob-plugins@3129831b `npm test` (12,769 unit + 53 perf passed) & `npm run docs:check` (449 passed, 1 skipped) in 78992d022e49466442927b0a66fa97ba (+22/22 agent-card tests green on 92f3a5e8).
+
+[2026-12-17T20:09:59Z · sase-1yx.6.1.land] Phase verified by the sase-1yx.6.1 land agent (closed through the delegated child-epic cascade): epic 3 landed inert across sase-core@4d19cad6, sase@fe9746667f (pin 4d19cad6, clean on origin/master 6628e7a1d7), sase-bob@35c3eca, bob-cli@a6ede809 (v0.10.0), and bob-plugins@ff0edb9b, with chezmoi prepared read-only in the ROLLOUT MANIFEST above. Note #1 NO COMMIT (unexplained) belongs to the planning turn (sase-1yx.6--plan) that authored sase-1yx.6.1. Delivered: blocked-task launch refusal across all surfaces, core approved-launch journal/evaluator/TaskTriage admission behind beta flag approved_launch (sase-1zl open), BeadReturnWire and close.require_evidence enforced before finalizer submit/prepare and on all done-close paths, host-owned HostCompletion verdict and honest Review behind bob_sase.enforcement.enabled, human-only bob accept/drop/redo + bind --supersedes + sparse size/visibility keys, opt-in Agent Card actions behind agent_card.actions, bridge reactions and derives-from redo generations, one-time authority handoff CLI + runbook, and cross-repo exit proofs/privacy sentinels. All repo checks, 36/36 real-bob/source-SASE e2e tests, and post-close Symvision are green. Umbrella sase-1yx, rollout-3 sase-1yx.7, and beta flag sase-1zl remain open.
 
 ## Dependencies
 
