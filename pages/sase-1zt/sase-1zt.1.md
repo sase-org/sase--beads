@@ -17,7 +17,7 @@ catalog: synchronize models, access notices, escalation rank, usage coverage and
 
 ## Dependencies
 
-- **Blocks:** [sase-1zt.2](sase-1zt.2.md) ◐ · ⧖ 2026-12-17
+- **Blocks:** [sase-1zt.2](sase-1zt.2.md) ✓ · ⧖ 2026-12-17
 
 ## Agents
 
@@ -39,6 +39,7 @@ catalog: synchronize models, access notices, escalation rank, usage coverage and
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1zt.1--1][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:sase-1zt.1--2][1] | inspect catalog phase bead before closing | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1zt.1.md
 

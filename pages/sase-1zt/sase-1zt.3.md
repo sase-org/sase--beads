@@ -13,7 +13,7 @@ swarm: add the researchers bucket alias, update image and optional researcher se
 
 ## Dependencies
 
-- **Depends on:** [sase-1zt.2](sase-1zt.2.md) ◐ · ⧖ 2026-12-17
+- **Depends on:** [sase-1zt.2](sase-1zt.2.md) ✓ · ⧖ 2026-12-17
 - **Blocks:** [sase-1zt.4](sase-1zt.4.md) ◐ · ⧖ 2026-12-17
 
 ## Agents
