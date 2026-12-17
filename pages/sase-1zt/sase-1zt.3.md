@@ -1,0 +1,17 @@
+# Bead: sase-1zt.3 — Add the optional research lead pool and remove automatic Grok
+
+[Bead Pages](../README.md) / [sase-1zt](README.md) / sase-1zt.3
+
+**Status:** ◐ in_progress · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.71.plan](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.research.71.plan.md) · **Assignee:** `sase-1zt.3` · **Size:** small
+**Created:** 2026-12-17 09:33:51 EST
+**Plan:** [202612/gem\_over\_grok.md](https://github.com/sase-org/sase--plans/blob/main/202612/gem_over_grok.md)
+
+## Description
+
+swarm: add the researchers bucket alias, update image and optional researcher settings, and test expanded roles in sase-research-artifacts.
+
+## Dependencies
+
+- **Depends on:** [sase-1zt.2](sase-1zt.2.md) ◐ · ⧖ 2026-12-17
+- **Blocks:** [sase-1zt.4](sase-1zt.4.md) ◐ · ⧖ 2026-12-17
