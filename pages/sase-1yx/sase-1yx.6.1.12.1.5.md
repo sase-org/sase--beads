@@ -18,7 +18,7 @@ redo: request changes with debug Bob, repair the bridge's real bead link write, 
 ## Dependencies
 
 - **Depends on:** [sase-1yx.6.1.12.1.4](sase-1yx.6.1.12.1.4.md) ✓ · ⧖ 2026-12-17
-- **Blocks:** [sase-1yx.6.1.12.1.6](sase-1yx.6.1.12.1.6.md) ◐ · ⧖ 2026-12-17
+- **Blocks:** [sase-1yx.6.1.12.1.6](sase-1yx.6.1.12.1.6.md) ✓ · ⧖ 2026-12-17
 
 ## Agents
 
