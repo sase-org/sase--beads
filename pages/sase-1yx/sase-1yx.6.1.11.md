@@ -42,7 +42,9 @@ bridge-actions: settle the ledger from accepted and dropped notes, mint generati
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1yx.6.1.11][1] | Need full phase scope notes design | 3 |
+| read-by | [agent:sase-1yx.6.1.12.1.3][2] | Need whether the tick.py mypy unused-ignore is already tracked | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.11/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.12.1.3/README.md
 
 <!-- sase:referenced-by:end -->

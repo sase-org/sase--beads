@@ -13,7 +13,7 @@ completion: put current host records through named lookup, the Rust verdict and 
 
 ## Dependencies
 
-- **Depends on:** [sase-1yx.6.1.12.1.2](sase-1yx.6.1.12.1.2.md) ◐ · ⧖ 2026-12-17
+- **Depends on:** [sase-1yx.6.1.12.1.2](sase-1yx.6.1.12.1.2.md) ✓ · ⧖ 2026-12-17
 - **Depends on:** [sase-1yx.6.1.12.1.3](sase-1yx.6.1.12.1.3.md) ✓ · ⧖ 2026-12-17
 - **Blocks:** [sase-1yx.6.1.12.1.5](sase-1yx.6.1.12.1.5.md) ◐ · ⧖ 2026-12-17
 

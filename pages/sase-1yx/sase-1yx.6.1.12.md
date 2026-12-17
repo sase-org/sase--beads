@@ -33,7 +33,9 @@ prove: prove no close without a return, no false Review on finalizer failure, on
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1yx.6.1.12.1.1][1] | Need the governing epic decisions and design context | 1 |
+| read-by | [agent:sase-1yx.6.1.12.1.3][2] | Need parent epic notes including New York daily counts instruction | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.12.1.1/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.12.1.3/README.md
 
 <!-- sase:referenced-by:end -->

@@ -19,7 +19,7 @@ fixture: extend sase-bob e2e with an isolated source SASE project, debug Bob, pe
 
 ## Dependencies
 
-- **Blocks:** [sase-1yx.6.1.12.1.2](sase-1yx.6.1.12.1.2.md) ◐ · ⧖ 2026-12-17
+- **Blocks:** [sase-1yx.6.1.12.1.2](sase-1yx.6.1.12.1.2.md) ✓ · ⧖ 2026-12-17
 - **Blocks:** [sase-1yx.6.1.12.1.3](sase-1yx.6.1.12.1.3.md) ✓ · ⧖ 2026-12-17
 
 ## Agents
@@ -41,7 +41,9 @@ fixture: extend sase-bob e2e with an isolated source SASE project, debug Bob, pe
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1yx.6.1.12.1.1][1] | Confirm phase requirements, work notes, and recorded verification before closure | 2 |
+| read-by | [agent:sase-1yx.6.1.12.1.3][2] | Need fixture phase close notes and landed work | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.12.1.1/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.12.1.3/README.md
 
 <!-- sase:referenced-by:end -->
