@@ -13,7 +13,7 @@ privacy: extend the sase-bob sentinel suite through return, redo, grants, journa
 
 ## Dependencies
 
-- **Depends on:** [sase-1yx.6.1.12.1.5](sase-1yx.6.1.12.1.5.md) ◐ · ⧖ 2026-12-17
+- **Depends on:** [sase-1yx.6.1.12.1.5](sase-1yx.6.1.12.1.5.md) ✓ · ⧖ 2026-12-17
 
 ## Agents
 
