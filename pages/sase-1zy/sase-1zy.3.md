@@ -13,5 +13,11 @@ followup-and-recovery-readers: ratchet sase-core-revision.txt if needed, filter 
 
 ## Dependencies
 
-- **Depends on:** [sase-1zy.1](sase-1zy.1.md) ◐ · ⧖ 2026-12-17
+- **Depends on:** [sase-1zy.1](sase-1zy.1.md) ✓ · ⧖ 2026-12-17
 - **Depends on:** [sase-1zy.2](sase-1zy.2.md) ◐ · ⧖ 2026-12-17
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1zy.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zy.3/README.md) | [sase-1zy.3](sase-1zy.3.md) | 0 |

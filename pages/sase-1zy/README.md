@@ -15,16 +15,16 @@ Unhonored non-explicit reasoning_effort is never persisted on no-effort or misma
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [sase-1zy.1](sase-1zy.1.md) | Stop continuation policy from leaking inherited effort onto overridden models | ◐ in_progress | small | 2026-12-17 | 0 | 0 |
-| [sase-1zy.2](sase-1zy.2.md) | Add honoured\_reasoning\_effort helper and stop persisting unhonored defaults | ◐ in_progress | medium | 2026-12-17 | 0 | 0 |
-| [sase-1zy.3](sase-1zy.3.md) | Guard continuation, hijack, escalation, and TUI readers against unhonored effort | ◐ in_progress | medium | 2026-12-17 | 0 | 0 |
+| [sase-1zy.1](sase-1zy.1.md) | Stop continuation policy from leaking inherited effort onto overridden models | ✓ closed | small | 2026-12-17 | 1 | 1 |
+| [sase-1zy.2](sase-1zy.2.md) | Add honoured\_reasoning\_effort helper and stop persisting unhonored defaults | ◐ in_progress | medium | 2026-12-17 | 1 | 0 |
+| [sase-1zy.3](sase-1zy.3.md) | Guard continuation, hijack, escalation, and TUI readers against unhonored effort | ◐ in_progress | medium | 2026-12-17 | 1 | 0 |
 
 ## Lineage
 
 ```mermaid
 flowchart TD
     n0["sase-1zy: Fix Antigravity unhonored reasoning-effort persistence and follow-up re-emission [in_progress]"]
-    n1["sase-1zy.1: Stop continuation policy from leaking inherited effort onto overridden models [in_progress]"]
+    n1["sase-1zy.1: Stop continuation policy from leaking inherited effort onto overridden models [closed]"]
     n2["sase-1zy.2: Add honoured_reasoning_effort helper and stop persisting unhonored defaults [in_progress]"]
     n3["sase-1zy.3: Guard continuation, hijack, escalation, and TUI readers against unhonored effort [in_progress]"]
     n0 --> n1
@@ -33,3 +33,18 @@ flowchart TD
     n1 -.-> n3
     n2 -.-> n3
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1zy.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zy.1/README.md) | [sase-1zy.1](sase-1zy.1.md) | 1 |
+| [bbugyi200.athena.sase-1zy.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1zy.2.md) | [sase-1zy.2](sase-1zy.2.md) | 0 |
+| [bbugyi200.athena.sase-1zy.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zy.3/README.md) | [sase-1zy.3](sase-1zy.3.md) | 0 |
+| [bbugyi200.athena.sase-1zy.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zy.land/README.md) | [sase-1zy](README.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@8e9f9de`](https://github.com/sase-org/sase-core/commit/8e9f9de4e11635bb45a62ae951d03b99daad44ad) | fix(continuation): avoid leaking inherited effort onto overridden models | [sase-1zy.1](sase-1zy.1.md) | 2026-12-17 14:29:18 EST |
