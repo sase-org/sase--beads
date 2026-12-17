@@ -45,7 +45,9 @@ codex-catalog: sase-1yr and sase-1l0 — add the live gpt-6.x models, drop the r
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1zk.3][1] | Need the phase scope, design file, and prior phase notes before implementing assigned work | 1 |
+| read-by | [agent:sase-1zk.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zk.3/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1zk.land.md
 
 <!-- sase:referenced-by:end -->

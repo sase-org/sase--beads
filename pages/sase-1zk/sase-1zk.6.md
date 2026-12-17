@@ -41,7 +41,9 @@ worker-sigterm: fix sase-1vm so _stopper only signals an armed host and a timeou
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1zk.6][1] | Need the phase scope, design file, and prior work notes before completing this phase | 1 |
+| read-by | [agent:sase-1zk.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zk.6/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1zk.land.md
 
 <!-- sase:referenced-by:end -->

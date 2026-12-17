@@ -42,7 +42,9 @@ ci-reds: test-side fixes for sase-1xs (xdist 3.9 group_names), sase-1xt (3.12 ar
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1zk.1--1][1] | Need the phase scope and design file for close verification | 1 |
+| read-by | [agent:sase-1zk.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1zk.1.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1zk.land.md
 
 <!-- sase:referenced-by:end -->

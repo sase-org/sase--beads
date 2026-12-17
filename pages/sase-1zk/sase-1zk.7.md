@@ -45,7 +45,9 @@ gate-decisions: sase-1z6 omitted-timeout semantics for turn-backed gates, and sa
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1zk.7][1] | phase notes evidence | 2 |
+| read-by | [agent:sase-1zk.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zk.7/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1zk.land.md
 
 <!-- sase:referenced-by:end -->

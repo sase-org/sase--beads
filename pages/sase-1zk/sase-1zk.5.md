@@ -56,7 +56,9 @@ Check: monitor's inner `sase tool run check` f413f4ef43a9c71d1a86f2ccc8149754 fa
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1zk.5--1][1] | Finish sase-1zk.5 verification; need current status, notes, and epic-symbol leftovers | 1 |
+| read-by | [agent:sase-1zk.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1zk.5.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1zk.land.md
 
 <!-- sase:referenced-by:end -->
