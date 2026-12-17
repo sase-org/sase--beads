@@ -35,7 +35,7 @@ rollout-2: one gate installs epic 2, enables the athena routine, and sets dispat
 
 - **Depends on:** [sase-1yx.3](sase-1yx.3.md) ✓ · ⧖ 2026-12-15
 - **Depends on:** [sase-1yx.4](sase-1yx.4.md) ✓ · ⧖ 2026-12-15
-- **Blocks:** [sase-1yx.7](sase-1yx.7.md) ◐ · ⧖ 2026-12-15
+- **Blocks:** [sase-1yx.7](sase-1yx.7.md) ✓ · ⧖ 2026-12-15
 
 ## Agents
 
@@ -54,10 +54,12 @@ rollout-2: one gate installs epic 2, enables the athena routine, and sets dispat
 | read-by | [agent:sase-1yx.5--1][3] | Need the phase scope, epic decisions, design file, and remaining work before carrying out the approved gate | 2 |
 | read-by | [agent:sase-1yx.5--3][3] | Verify the rollout failure and rollback are recorded while the phase remains open | 3 |
 | read-by | [agent:sase-1yx.6.1.land][4] | Verify nested planning-only turns, rollout status and parent obligations for enforcement landing | 2 |
+| read-by | [agent:sase-1yx.7][5] | Check rollout-2 completion format and baseline | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1nm/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1nn/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.5.md
 [4]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.6.1.land.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.7/README.md
 
 <!-- sase:referenced-by:end -->

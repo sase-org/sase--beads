@@ -74,7 +74,7 @@ notes:     First Bob train tag containing bob-cli@a6ede809 is v0.10.0. bob-plugi
 
 - **Depends on:** [sase-1yx.2](sase-1yx.2.md) ✓ · ⧖ 2026-12-15
 - **Depends on:** [sase-1yx.4](sase-1yx.4.md) ✓ · ⧖ 2026-12-15
-- **Blocks:** [sase-1yx.7](sase-1yx.7.md) ◐ · ⧖ 2026-12-15
+- **Blocks:** [sase-1yx.7](sase-1yx.7.md) ✓ · ⧖ 2026-12-15
 - **Blocks:** [sase-1yx.8](sase-1yx.8.md) ◐ · ⧖ 2026-12-15
 
 ## Agents
@@ -95,6 +95,7 @@ notes:     First Bob train tag containing bob-cli@a6ede809 is v0.10.0. bob-plugi
 | read-by | [agent:1no][4] | Check Epic 3 landing status and Epic 4 rollout gate details | 1 |
 | read-by | [agent:sase-1yx.6.1.2][5] | Need umbrella phase constraints and governing decisions for epic 3 enforcement | 1 |
 | read-by | [agent:sase-1yx.6.1.land][6] | Need parent phase scope, notes, and whether rollout manifest was written | 5 |
+| read-by | [agent:sase-1yx.7][7] | Verify Epic 3 ROLLOUT MANIFEST | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1nh/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1nm/README.md
@@ -102,5 +103,6 @@ notes:     First Bob train tag containing bob-cli@a6ede809 is v0.10.0. bob-plugi
 [4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1no/README.md
 [5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.2/README.md
 [6]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.6.1.land.md
+[7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.7/README.md
 
 <!-- sase:referenced-by:end -->

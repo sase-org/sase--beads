@@ -14,7 +14,7 @@ rollout-4: one gate installs epic 4 and offers private life areas as explicit op
 ## Dependencies
 
 - **Blocks:** [sase-1yx.11](sase-1yx.11.md) ◐ · ⧖ 2026-12-15
-- **Depends on:** [sase-1yx.7](sase-1yx.7.md) ◐ · ⧖ 2026-12-15
+- **Depends on:** [sase-1yx.7](sase-1yx.7.md) ✓ · ⧖ 2026-12-15
 - **Depends on:** [sase-1yx.8](sase-1yx.8.md) ◐ · ⧖ 2026-12-15
 
 ## Agents

@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/bob_loop_umbrella.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/bob_loop_umbrella.md
 
@@ -43,7 +43,7 @@ _Plus 4 automatic references — see [Referenced By](#referenced-by)._
 | [sase-1yx.4](sase-1yx.4.md) | Epic 2 · #agent dispatch: one tag becomes one named, gated worker | ✓ closed | xlarge | 2026-12-15 | 1 | 0 |
 | [sase-1yx.5](sase-1yx.5.md) | Go live · epic 2 dispatch on athena | ✓ closed | medium | 2026-12-15 | 1 | 0 |
 | [sase-1yx.6](sase-1yx.6.md) | Epic 3 · enforcement, approved launch, honest review, Agent Card actions | ✓ closed | xlarge | 2026-12-15 | 1 | 0 |
-| [sase-1yx.7](sase-1yx.7.md) | Go live · epic 3 approved launch and the Agent Card | ◐ in_progress | medium | 2026-12-15 | 1 | 1 |
+| [sase-1yx.7](sase-1yx.7.md) | Go live · epic 3 approved launch and the Agent Card | ✓ closed | medium | 2026-12-15 | 1 | 2 |
 | [sase-1yx.8](sase-1yx.8.md) | Epic 4 · real mix, plan and research delegation, Delegate, Agents dash | ◐ in_progress | xlarge | 2026-12-15 | 1 | 0 |
 | [sase-1yx.9](sase-1yx.9.md) | Go live · epic 4 plan and research modes | ◐ in_progress | small | 2026-12-15 | 1 | 0 |
 
@@ -149,6 +149,7 @@ _Plus 4 automatic references — see [Referenced By](#referenced-by)._
 | sase | [`fe97466`](https://github.com/sase-org/sase/commit/fe9746667ffac273d4a48a30cdab1068f0d90bc8) | fix(approved-launch): use New York daily admission counts | [sase-1yx.6.1](sase-1yx.6.1.md) | 2026-12-17 11:26:34 EST |
 | sase--plans | [`sase--plans@2d9f79f`](https://github.com/sase-org/sase--plans/commit/2d9f79ff2c1b1fdafc56ecfd80e564d6a1c3cb38) | chore(plans): mark Bob enforcement epic plan done | [sase-1yx.6.1](sase-1yx.6.1.md) | 2026-12-17 15:12:29 EST |
 | chezmoi | [`chezmoi@b9fdbc6`](https://github.com/bbugyi200/dotfiles/commit/b9fdbc66a37179c51d52b8ea24a70e3aa6bece2c) | feat(dispatch): enable epic 3 enforcement, approved launch, and Agent Card actions | [sase-1yx.7](sase-1yx.7.md) | 2026-12-17 15:47:39 EST |
+| chezmoi | [`chezmoi@e2f08f5`](https://github.com/bbugyi200/dotfiles/commit/e2f08f55bf42bcc8d97e4cbd189fc25aaeb0781e) | chore(chezmoi): remove stray .bashunit/last-failed artifact | [sase-1yx.7](sase-1yx.7.md) | 2026-12-17 15:55:53 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -160,10 +161,12 @@ _Plus 4 automatic references — see [Referenced By](#referenced-by)._
 | read-by | [agent:1nn][2] | Read sase-1yx epic bead to understand context for epic 5 | 1 |
 | read-by | [agent:1no][3] | Read sase-1yx umbrella epic status and children | 1 |
 | read-by | [agent:sase-1yx.6.1.land][4] | Check umbrella epic notes and context for rollout manifest shape | 3 |
+| read-by | [agent:sase-1yx.7][5] | Check parent epic notes for any rollout-3 updates or constraints | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1nm/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1nn/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1no/README.md
 [4]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.6.1.land.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.7/README.md
 
 <!-- sase:referenced-by:end -->
