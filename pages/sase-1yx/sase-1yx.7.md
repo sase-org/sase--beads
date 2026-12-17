@@ -35,14 +35,7 @@ rollout-3: one gate installs epic 3, drains pending launch gates, then hands lau
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1yx.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.7/README.md) | [sase-1yx.7](sase-1yx.7.md) | 2 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| chezmoi | [`chezmoi@b9fdbc6`](https://github.com/bbugyi200/dotfiles/commit/b9fdbc66a37179c51d52b8ea24a70e3aa6bece2c) | feat(dispatch): enable epic 3 enforcement, approved launch, and Agent Card actions | [sase-1yx.7](sase-1yx.7.md) | 2026-12-17 15:47:39 EST |
-| chezmoi | [`chezmoi@e2f08f5`](https://github.com/bbugyi200/dotfiles/commit/e2f08f55bf42bcc8d97e4cbd189fc25aaeb0781e) | chore(chezmoi): remove stray .bashunit/last-failed artifact | [sase-1yx.7](sase-1yx.7.md) | 2026-12-17 15:55:53 EST |
+| [bbugyi200.athena.sase-1yx.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.7/README.md) | [sase-1yx.7](sase-1yx.7.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 
@@ -53,7 +46,7 @@ rollout-3: one gate installs epic 3, drains pending launch gates, then hands lau
 | read-by | [agent:1nm][1] | Check status of Epic 3 rollout gate | 1 |
 | read-by | [agent:1nn][2] | Check current status of rollout phases leading into Epic 5 | 1 |
 | read-by | [agent:sase-1yx.6.1.land][3] | Confirm bead remains open after closing sase-1yx.6.1 and sase-1yx.6 | 2 |
-| read-by | [agent:sase-1yx.7][4] | Need the phase scope and design file | 2 |
+| read-by | [agent:sase-1yx.7][4] | Need the phase scope and design file | 3 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1nm/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1nn/README.md

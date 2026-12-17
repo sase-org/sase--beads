@@ -13,7 +13,7 @@ sase-plan-research: ratchet sase-core-revision.txt, wire close.delegated_parent_
 
 ## Dependencies
 
-- **Depends on:** [sase-1yx.8.1.1](sase-1yx.8.1.1.md) ◐ · ⧖ 2026-12-17
+- **Depends on:** [sase-1yx.8.1.1](sase-1yx.8.1.1.md) ✓ · ⧖ 2026-12-17
 - **Blocks:** [sase-1yx.8.1.4](sase-1yx.8.1.4.md) ◐ · ⧖ 2026-12-17
 
 ## Agents
