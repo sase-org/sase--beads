@@ -128,3 +128,4 @@
 | sase | [`3b07b83`](https://github.com/sase-org/sase/commit/3b07b83a02fbaf535f3986465293a04ebf4cb12d) | feat(bead): add approved-launch admission phase with flag, tick, and CLI | [sase-1yx.6.1.6](sase-1yx.6.1.6.md) | 2026-12-16 16:47:46 EST |
 | sase | [`fa10cef`](https://github.com/sase-org/sase/commit/fa10cef62cfb4db3b29f5d44a38391ddea77d38d) | feat(bead): record and display returns through the CLI | [sase-1yx.6.1.7.1.2](sase-1yx.6.1.7.1.2.md) | 2026-12-16 17:56:51 EST |
 | sase | [`b1cbeb0`](https://github.com/sase-org/sase/commit/b1cbeb07d690eacf11f7157d83bf4813489591dd) | feat(bead): stamp return policy on typed create and refuse done-closes with exit 2 | [sase-1yx.6.1.7.1.3](sase-1yx.6.1.7.1.3.md) | 2026-12-16 18:41:13 EST |
+| sase | [`721287c`](https://github.com/sase-org/sase/commit/721287cb1cdf88f7ea1ab4db6b2ad349b9f6e903) | feat(finalizer): validate bead returns before close | [sase-1yx.6.1.7.1.4](sase-1yx.6.1.7.1.4.md) | 2026-12-16 19:58:48 EST |

@@ -13,7 +13,7 @@ recovery: use the same facts for stitch actions and prove a checkpoint-resumed c
 
 ## Dependencies
 
-- **Depends on:** [sase-1yx.6.1.7.1.4](sase-1yx.6.1.7.1.4.md) ◐ · ⧖ 2026-12-16
+- **Depends on:** [sase-1yx.6.1.7.1.4](sase-1yx.6.1.7.1.4.md) ✓ · ⧖ 2026-12-16
 
 ## Agents
 
