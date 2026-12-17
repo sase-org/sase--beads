@@ -1,0 +1,18 @@
+# Bead: sase-1zv.3 — Connect the picker, header, history, shortcuts and help
+
+[Bead Pages](../README.md) / [sase-1zv](README.md) / sase-1zv.3
+
+**Status:** ◐ in_progress · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.72.plan](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.research.72.plan.md) · **Assignee:** `sase-1zv.3` · **Size:** medium
+**Created:** 2026-12-17 11:36:46 EST
+**Plan:** [202612/statistics\_view\_picker.md](https://github.com/sase-org/sase--plans/blob/main/202612/statistics_view_picker.md)
+
+## Description
+
+navigation: Replace the strip in one change, connect the selection path and refresh affected tests and images.
+
+## Dependencies
+
+- **Depends on:** [sase-1zv.1](sase-1zv.1.md) ◐ · ⧖ 2026-12-17
+- **Depends on:** [sase-1zv.2](sase-1zv.2.md) ◐ · ⧖ 2026-12-17
+- **Blocks:** [sase-1zv.4](sase-1zv.4.md) ◐ · ⧖ 2026-12-17
