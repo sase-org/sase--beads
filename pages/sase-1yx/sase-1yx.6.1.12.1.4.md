@@ -21,10 +21,11 @@ completion: put current host records through named lookup, the Rust verdict and 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1yx.6.1.12.1.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.6.1.12.1.4.md) | [sase-1yx.6.1.12.1.4](sase-1yx.6.1.12.1.4.md) | 1 |
+| [bbugyi200.athena.sase-1yx.6.1.12.1.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.6.1.12.1.4.md) | [sase-1yx.6.1.12.1.4](sase-1yx.6.1.12.1.4.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@4d19cad`](https://github.com/sase-org/sase-core/commit/4d19cad6a719fb38593b529cf1419023824707b3) | fix(agent-scan): accept sealed finalizer plan envelope in host completion | [sase-1yx.6.1.12.1.4](sase-1yx.6.1.12.1.4.md) | 2026-12-17 04:08:08 EST |
+| sase | [`a83f102`](https://github.com/sase-org/sase/commit/a83f10217fbf3d2e024ca4e44f8995a9a121f21e) | fix(agent): strip Rust-alias duplicates before host completion verdict | [sase-1yx.6.1.12.1.4](sase-1yx.6.1.12.1.4.md) | 2026-12-17 04:10:14 EST |
