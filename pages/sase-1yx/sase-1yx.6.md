@@ -34,8 +34,10 @@ enforcement: plan and land loop epic 3; approved launch with core admission in s
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1yx.6.1.2][1] | Need umbrella phase constraints and governing decisions for epic 3 enforcement | 1 |
+| read-by | [agent:1nh][1] | Verify nested epic progress feeding the Claude drain wait chain | 2 |
+| read-by | [agent:sase-1yx.6.1.2][2] | Need umbrella phase constraints and governing decisions for epic 3 enforcement | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.2/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1nh/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.2/README.md
 
 <!-- sase:referenced-by:end -->

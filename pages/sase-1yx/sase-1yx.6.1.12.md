@@ -15,6 +15,8 @@ prove: prove no close without a return, no false Review on finalizer failure, on
 
 [2026-12-17T06:03:43Z · bryanbugyi34@gmail.com] NO COMMIT (unexplained): no qualifying commit and no NO_COMMIT_REASON (agent sase-1yx.6.1.12--plan)
 
+[2026-12-17T12:26:42Z · sase-1yx.6.1.12.1.land] Child landing audit of sase-1yx.6.1.12.1. The NO COMMIT note for the planning turn is accounted for by the approved child plan and six completed phases with 12 commits across sase-bob, SASE, core and bob-plugins. All five proposals triaged. Phases .1 and .3 tick.py was fixed by 9c7c999, phase .6 Bob build was fixed by 8fa4f09c. Phases .3 and .6 coverage reports refer to one regression introduced by sase-1yx.6.1.11 b77e738, routed to sase-1yx.6.1 with measured before/after results. All 36 current e2e tests passed but omitted the missing launch_failed notification (also recorded on sase-1yx), a repeated grant for a gate-launched request, and strict private-field checks. Await the proof repair before closing this phase.
+
 ## Dependencies
 
 - **Depends on:** [sase-1yx.6.1.11](sase-1yx.6.1.11.md) ✓ · ⧖ 2026-12-16

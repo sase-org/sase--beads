@@ -23,12 +23,16 @@
 
 #agent on an open Bob task yields one named SASE worker and a truthful 20-second review; each loop epic is built unattended and goes live only through its own rollout gate
 
+## Notes
+
+[2026-12-17T12:26:11Z · sase-1yx.6.1.12.1.land] DISCOVERED ISSUE: While landing sase-1yx.6.1.12.1, I traced lost Bob failure notices to sase-1yx.4.1.11 commit cbbaa35. SaseNotifier.notify sets dedup_key but calls upsert_notification without plus_one_note. On source SASE a83f10217f/core 4d19cad6 with an isolated test home the call raises ValueError (dedup_key requires plus_one_note) wrapped by SaseApiError. The real finalizer failure fixture records one launch_failed ledger key and zero matching stored notifications. A direct test with a safe plus_one_note creates then coalesces to one row. No duplicate task found. The proof repair in sase-1yx.6.1.12.1 will address this mismatch and assert delivery, so no parallel worker is needed.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [sase-1yx.1](sase-1yx.1.md) | Prep · supersede the dev hop-3 planner and give this epic one Bob chip | ✓ closed | small | 2026-12-15 | 1 | 0 |
-| [sase-1yx.10](sase-1yx.10.md) | Epic 5 · delight, answer from the card, status counts, goals | ◐ in_progress | xlarge | 2026-12-15 | 0 | 0 |
+| [sase-1yx.10](sase-1yx.10.md) | Epic 5 · delight, answer from the card, status counts, goals | ◐ in_progress | xlarge | 2026-12-15 | 1 | 0 |
 | [sase-1yx.11](sase-1yx.11.md) | Go live · epic 5 delight | ◐ in_progress | small | 2026-12-15 | 1 | 0 |
 | [sase-1yx.2](sase-1yx.2.md) | Rails · survive reboots and failed gates for a multi-week run | ✓ closed | large | 2026-12-15 | 1 | 0 |
 | [sase-1yx.3](sase-1yx.3.md) | Pilot · identity live on every host, stuck agent notes settled | ✓ closed | medium | 2026-12-15 | 1 | 0 |
@@ -44,6 +48,7 @@
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-1yx.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.1/README.md) | [sase-1yx.1](sase-1yx.1.md) | 0 |
+| [bbugyi200.athena.sase-1yx.10](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.10/README.md) | [sase-1yx.10](sase-1yx.10.md) | 0 |
 | [bbugyi200.athena.sase-1yx.11](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.11/README.md) | [sase-1yx.11](sase-1yx.11.md) | 0 |
 | [bbugyi200.athena.sase-1yx.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.2.md) | [sase-1yx.2](sase-1yx.2.md) | 0 |
 | [bbugyi200.athena.sase-1yx.2.1.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.2.1.1.md) | [sase-1yx.2.1.1](sase-1yx.2.1.1.md) | 0 |
@@ -92,9 +97,8 @@
 | [bbugyi200.athena.sase-1yx.6.1.12](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.6.1.12.md) | [sase-1yx.6.1.12](sase-1yx.6.1.12.md) | 0 |
 | [bbugyi200.athena.sase-1yx.6.1.12.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.12.1.1/README.md) | [sase-1yx.6.1.12.1.1](sase-1yx.6.1.12.1.1.md) | 1 |
 | [bbugyi200.athena.sase-1yx.6.1.12.1.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.6.1.12.1.2.md) | [sase-1yx.6.1.12.1.2](sase-1yx.6.1.12.1.2.md) | 1 |
-| [bbugyi200.athena.sase-1yx.6.1.12.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.12.1.3/README.md) | [sase-1yx.6.1.12.1.3](sase-1yx.6.1.12.1.3.md) | 1 |
 
-… and 23 more agents
+… and 24 more agents
 
 ## Commits
 
@@ -151,4 +155,4 @@
 | sase-bob | [`sase-bob@52534e2`](https://github.com/bobs-org/sase-bob/commit/52534e26350db925027ea3c39f27690e998c1a34) | test(e2e): prove authority handoff on source SASE | [sase-1yx.6.1.12.1.3](sase-1yx.6.1.12.1.3.md) | 2026-12-17 02:46:45 EST |
 | sase-bob | [`sase-bob@56e59ab`](https://github.com/bobs-org/sase-bob/commit/56e59abcb61cd8763df0ca31017ca762402d6396) | test(e2e): add enforced close and return proofs | [sase-1yx.6.1.12.1.2](sase-1yx.6.1.12.1.2.md) | 2026-12-17 03:10:38 EST |
 
-… and 8 more commits
+… and 9 more commits

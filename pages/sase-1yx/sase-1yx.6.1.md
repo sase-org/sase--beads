@@ -29,6 +29,8 @@ _Plus 9 automatic references — see [Referenced By](#referenced-by)._
 
 [2026-12-17T04:59:15Z · sase-1yx.6.1.10.1.land] DISCOVERED ISSUE: sase-1yx.6.1.10 note 1 reproduced on SASE e515f0cfcc, introduced by this epic’s phase sase-1yx.6.1.6 in 3b07b83a02. With a synthetic open unblocked grant, fresh on report and daily_admitted=12 of 12, approved_launch.evaluate returns hold/daily_cap, but passing the same collected input to cli_approved_launch._dry_run prints admit/approved because it rebuilds daily_counts as empty. Text status reports 15 today from 3 prior and 12 today. Preserve the collected input and count only today's New York day, with midnight tests. Rollout must cross-check status --json until fixed. No duplicate task found.
 
+[2026-12-17T12:24:05Z · sase-1yx.6.1.12.1.land] DISCOVERED ISSUE: sase-1yx.6.1.12.1.3 note 2 and sase-1yx.6.1.12.1.6 note 1 both report the same ordinary sase-bob coverage regression. I reproduced it across the single bridge-actions commit b77e738 (sase-1yx.6.1.11). On clean git archives with the same source SASE a83f10217f, core 4d19cad6, Python 3.14.7 and BOB_E2E_BIN unset, python -m pytest -q --cov --cov-report=term passed at c6887e6 (763 passed, 19 skipped, 90.76%) then exited 1 at b77e738 (777 passed, 19 skipped, 89.29%, new reactions.py at 63%). On f15230d guarded check 1d18775c7b62d24cd0aad0f47ff6f127 passes lint and all 782 ordinary tests, skips 36 e2e, exits 1 solely on 89.32% vs 90%. Restore the gate through ordinary tests of reaction failure paths, deferred retries and adoption. Keep fail_under=90. No duplicate task found. This belongs to the bridge-actions epic, predating the child proof epic.
+
 ## Agents
 
 | Agent | Bead | Commits |

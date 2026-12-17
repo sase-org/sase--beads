@@ -34,3 +34,15 @@ privacy: extend the sase-bob sentinel suite through return, redo, grants, journa
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-bob | [`sase-bob@f15230d`](https://github.com/bobs-org/sase-bob/commit/f15230d318c824b973a966de6be46b78d8425e8f) | test(e2e): prove privacy sentinels on return, redo, grants, and logs | [sase-1yx.6.1.12.1.6](sase-1yx.6.1.12.1.6.md) | 2026-12-17 07:12:02 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1yx.6.1.12.1.6][1] | Need full notes, design, remaining work, and DECISIONS | 6 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.12.1.6/README.md
+
+<!-- sase:referenced-by:end -->

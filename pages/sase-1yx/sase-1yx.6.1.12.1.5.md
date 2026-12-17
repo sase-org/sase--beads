@@ -41,7 +41,9 @@ redo: request changes with debug Bob, repair the bridge's real bead link write, 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1yx.6.1.12.1.5--1][1] | Need the phase scope, design file, prior notes, and governing decisions before completing verification | 1 |
+| read-by | [agent:sase-1yx.6.1.12.1.6][2] | Cite the existing coverage follow-up from the sibling phase | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.6.1.12.1.5.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.12.1.6/README.md
 
 <!-- sase:referenced-by:end -->
