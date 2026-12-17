@@ -13,7 +13,7 @@ handoff: ship the counts-only sase bob dispatch handoff command, verify drain an
 
 ## Dependencies
 
-- **Depends on:** [sase-1yx.6.1.10.1.2](sase-1yx.6.1.10.1.2.md) ◐ · ⧖ 2026-12-16
+- **Depends on:** [sase-1yx.6.1.10.1.2](sase-1yx.6.1.10.1.2.md) ✓ · ⧖ 2026-12-16
 
 ## Agents
 

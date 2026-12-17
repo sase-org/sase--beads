@@ -13,7 +13,7 @@ consumers: verify the real consumers on sase-bob main, replace the two temporary
 
 ## Dependencies
 
-- **Depends on:** [sase-1yx.6.1.10.1.2](sase-1yx.6.1.10.1.2.md) ◐ · ⧖ 2026-12-16
+- **Depends on:** [sase-1yx.6.1.10.1.2](sase-1yx.6.1.10.1.2.md) ✓ · ⧖ 2026-12-16
 
 ## Agents
 
