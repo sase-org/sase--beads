@@ -7,6 +7,24 @@
 **Created:** 2026-12-16 21:50:40 EST
 **Plan:** [202612/bob\_dispatch\_authority.md](https://github.com/sase-org/sase--plans/blob/main/202612/bob_dispatch_authority.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/bob_dispatch_authority.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202612/bob_dispatch_authority.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Give each request one launch authority across cutover, crashes and rollback while harvest keeps running.
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1yx.6.1.10.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.10.1.land/README.md) | [sase-1yx.6.1.10.1](sase-1yx.6.1.10.1.md) | 0 |

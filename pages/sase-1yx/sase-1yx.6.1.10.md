@@ -11,6 +11,12 @@
 
 bridge-authority: add a ledger-held launch authority (gate by default), grant instead of gating under approved, report intake and backlog to core each tick, and ship sase bob dispatch handoff with a runbook and replay tests.
 
+## Notes
+
+[2026-12-17T02:46:25Z · sase-1yx.6.1.10] PROPOSED FOLLOW-UP: Preserve the New York daily count in approved-launch CLI dry-run — on sase a7c1daa680 an in-memory open fixture at 12/12 returned hold/daily_cap in approved_launch.evaluate and admit/approved through cli_approved_launch._dry_run with the same collected input. The handler rebuilds the snapshot with daily_counts=[] and text status sums every day. Use the collected count, test midnight rollover, and cross-check status --json during rollout.
+
+[2026-12-17T02:50:42Z · bryanbugyi34@gmail.com] NO COMMIT (unexplained): no qualifying commit and no NO_COMMIT_REASON (agent sase-1yx.6.1.10--plan)
+
 ## Dependencies
 
 - **Blocks:** [sase-1yx.6.1.11](sase-1yx.6.1.11.md) ◐ · ⧖ 2026-12-16
@@ -21,7 +27,7 @@ bridge-authority: add a ledger-held launch authority (gate by default), grant in
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1yx.6.1.10](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.10/README.md) | [sase-1yx.6.1.10](sase-1yx.6.1.10.md) | 0 |
+| [bbugyi200.athena.sase-1yx.6.1.10](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.6.1.10.md) | [sase-1yx.6.1.10](sase-1yx.6.1.10.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 

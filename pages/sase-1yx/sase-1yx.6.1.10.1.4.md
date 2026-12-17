@@ -14,3 +14,9 @@ consumers: verify the real consumers on sase-bob main, replace the two temporary
 ## Dependencies
 
 - **Depends on:** [sase-1yx.6.1.10.1.2](sase-1yx.6.1.10.1.2.md) ◐ · ⧖ 2026-12-16
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1yx.6.1.10.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.10.1.4/README.md) | [sase-1yx.6.1.10.1.4](sase-1yx.6.1.10.1.4.md) | 0 |

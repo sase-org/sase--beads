@@ -14,3 +14,9 @@ handoff: ship the counts-only sase bob dispatch handoff command, verify drain an
 ## Dependencies
 
 - **Depends on:** [sase-1yx.6.1.10.1.2](sase-1yx.6.1.10.1.2.md) ◐ · ⧖ 2026-12-16
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1yx.6.1.10.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.10.1.3/README.md) | [sase-1yx.6.1.10.1.3](sase-1yx.6.1.10.1.3.md) | 0 |

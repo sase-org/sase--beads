@@ -37,3 +37,15 @@ bridge-returns: behind a default-off bob_sase.enforcement.enabled key, declare c
 |---|---|---|---|---|
 | sase | [`a7c1daa`](https://github.com/sase-org/sase/commit/a7c1daa680810d94a3b89361c39b4d4680bffd2b) | chore(symvision): re-key HostCompletion lookup whitelist onto sase-1yx.6.1 | [sase-1yx.6.1.9](sase-1yx.6.1.9.md) | 2026-12-16 21:35:56 EST |
 | sase-bob | [`sase-bob@03ae631`](https://github.com/bobs-org/sase-bob/commit/03ae631661e08c4a260715bb946f5ae027b23489) | feat(dispatch): map enforced harvest from host completion and bead returns | [sase-1yx.6.1.9](sase-1yx.6.1.9.md) | 2026-12-16 21:37:34 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1yx.6.1.9][1] | Need the phase scope, design file, and notes before finishing remaining work | 8 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.9/README.md
+
+<!-- sase:referenced-by:end -->

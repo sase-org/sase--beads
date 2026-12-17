@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/bob_loop_epic3_enforcement.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 7 automatic references — see [Referenced By](#referenced-by)._
+_Plus 8 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/bob_loop_epic3_enforcement.md
 
@@ -44,6 +44,7 @@ _Plus 7 automatic references — see [Referenced By](#referenced-by)._
 | read-by | [agent:sase-1yx.6.1.5][5] | Need parent epic DECISIONS and design | 5 |
 | read-by | [agent:sase-1yx.6.1.6][6] | Need parent epic scope and plan | 1 |
 | read-by | [agent:sase-1yx.6.1.7.1.land][7] | Check existing notes on active epic for memory follow-up | 2 |
+| read-by | [agent:sase-1yx.6.1.9][8] | Need epic DECISIONS governing this phase | 3 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.1/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.2/README.md
@@ -52,5 +53,6 @@ _Plus 7 automatic references — see [Referenced By](#referenced-by)._
 [5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.5/README.md
 [6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.6/README.md
 [7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.7.1.land/README.md
+[8]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.9/README.md
 
 <!-- sase:referenced-by:end -->
