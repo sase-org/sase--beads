@@ -1,0 +1,12 @@
+# Bead: sase-1yx.6.1.12.1 — Prove Bob enforcement with real SASE and a fixture vault
+
+[Bead Pages](../README.md) / [sase-1yx.6.1.12](sase-1yx.6.1.12.md) / sase-1yx.6.1.12.1
+
+**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-1yx.6.1.12](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.6.1.12.md) · **Assignee:** `sase-1yx.6.1.12.1.land`
+**Created:** 2026-12-17 01:03:42 EST
+**Plan:** [202612/bob\_enforcement\_exit\_proofs.md](https://github.com/sase-org/sase--plans/blob/main/202612/bob_enforcement_exit_proofs.md)
+
+## Description
+
+Exercise the installed bridge against source SASE and a real debug Bob. Show that close requires a return, failed finalizers never produce Review, replay launches each request once, and redo preserves history without leaking text.
