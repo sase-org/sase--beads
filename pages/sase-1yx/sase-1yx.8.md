@@ -15,6 +15,8 @@ real-mix: plan and land loop epic 4; #agent_plan through epic land, #agent_resea
 
 [2026-12-17T15:59:29Z · bob-cli-10k.2] bob-cli-10k.2 coordination — bob ref create uses -g/--agent NAME and -u/--agent-url URL. Name alone is valid. A URL without a name exits 2. File hooks receive SASE_FILE_HOOK_AGENT and, when locally resolvable, SASE_FILE_HOOK_AGENT_URL from the saved batch. The capture hook credits research.<id>.final for a linker with a sibling final report when sase agent url resolves that lead, retaining the linker pair on lookup failure. Direct final and solo runs keep their attribution. The derived agent and agent_url fields belong to the reference importer and are additive in schema 1. Task and delegation bindings stay unchanged. Agent Notes can reuse agent_url if they later need a hosted page. The local chip is deferred and this workflow retains ownership of report_artifact.
 
+[2026-12-17T20:30:18Z · bryanbugyi34@gmail.com] NO COMMIT (unexplained): no qualifying commit and no NO_COMMIT_REASON (agent sase-1yx.8--plan)
+
 ## Dependencies
 
 - **Blocks:** [sase-1yx.10](sase-1yx.10.md) ◐ · ⧖ 2026-12-15
@@ -25,7 +27,7 @@ real-mix: plan and land loop epic 4; #agent_plan through epic land, #agent_resea
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1yx.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.8/README.md) | [sase-1yx.8](sase-1yx.8.md) | 0 |
+| [bbugyi200.athena.sase-1yx.8](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.8.md) | [sase-1yx.8](sase-1yx.8.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 

@@ -42,7 +42,7 @@ prove: prove no close without a return, no false Review on finalizer failure, on
 | read-by | [agent:sase-1yx.6.1.12.1.1][2] | Need the governing epic decisions and design context | 1 |
 | read-by | [agent:sase-1yx.6.1.12.1.3][3] | Need parent epic notes including New York daily counts instruction | 1 |
 | read-by | [agent:sase-1yx.6.1.12.1.land--1][4] | Confirm parent phase closure state | 3 |
-| read-by | [agent:sase-1yx.6.1.land][5] | Need the child scope and notes | 2 |
+| read-by | [agent:sase-1yx.6.1.land][5] | Need the child scope and notes | 3 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1nm/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.12.1.1/README.md

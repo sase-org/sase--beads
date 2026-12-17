@@ -15,3 +15,9 @@ plugins-dash: add the opt-in bob-agents Markdown block and Open Agents Dash comm
 
 - **Depends on:** [sase-1yx.8.1.6](sase-1yx.8.1.6.md) ◐ · ⧖ 2026-12-17
 - **Blocks:** [sase-1yx.8.1.8](sase-1yx.8.1.8.md) ◐ · ⧖ 2026-12-17
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1yx.8.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.8.1.7/README.md) | [sase-1yx.8.1.7](sase-1yx.8.1.7.md) | 0 |

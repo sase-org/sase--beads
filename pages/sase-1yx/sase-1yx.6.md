@@ -94,7 +94,7 @@ notes:     First Bob train tag containing bob-cli@a6ede809 is v0.10.0. bob-plugi
 | read-by | [agent:1nn][3] | Inspect Epic 3 phase bead to understand Agent Card baseline that Epic 5 extends | 1 |
 | read-by | [agent:1no][4] | Check Epic 3 landing status and Epic 4 rollout gate details | 1 |
 | read-by | [agent:sase-1yx.6.1.2][5] | Need umbrella phase constraints and governing decisions for epic 3 enforcement | 1 |
-| read-by | [agent:sase-1yx.6.1.land][6] | Verify nested planning-only turns, rollout status and parent obligations for enforcement landing | 2 |
+| read-by | [agent:sase-1yx.6.1.land][6] | Need parent phase scope, notes, and whether rollout manifest was written | 5 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1nh/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1nm/README.md

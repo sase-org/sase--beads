@@ -7,6 +7,24 @@
 **Created:** 2026-12-17 15:30:14 EST
 **Plan:** [202612/bob\_loop\_epic4\_real\_mix.md](https://github.com/sase-org/sase--plans/blob/main/202612/bob_loop_epic4_real_mix.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/bob_loop_epic4_real_mix.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202612/bob_loop_epic4_real_mix.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Land #agent_research (lead-only binding, canonical file:explicit registration into the research-highlights / #ref flow), #agent_plan (plan gate as Needs you, child epic as Epic · k/n, opt-in delegated parent close for bob tasks only), Task Card Delegate with route and visibility preview, the Agents dash grouped by delegation, and multi-store private life-area verification — all inert behind default-off switches until rollout-4.
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1yx.8.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.8.1.land/README.md) | [sase-1yx.8.1](sase-1yx.8.1.md) | 0 |

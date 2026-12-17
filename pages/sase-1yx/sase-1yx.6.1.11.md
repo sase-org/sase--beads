@@ -27,13 +27,7 @@ bridge-actions: settle the ledger from accepted and dropped notes, mint generati
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1yx.6.1.11](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.11/README.md) | [sase-1yx.6.1.11](sase-1yx.6.1.11.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| sase-bob | [`sase-bob@b77e738`](https://github.com/bobs-org/sase-bob/commit/b77e738a814e0cb41bcf201510df4d8065d2625c) | feat(dispatch): react to accept, drop and redo, mint derives-from generations | [sase-1yx.6.1.11](sase-1yx.6.1.11.md) | 2026-12-17 00:52:34 EST |
+| [bbugyi200.athena.sase-1yx.6.1.11](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.11/README.md) | [sase-1yx.6.1.11](sase-1yx.6.1.11.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 
@@ -43,7 +37,7 @@ bridge-actions: settle the ledger from accepted and dropped notes, mint generati
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1yx.6.1.11][1] | Need full phase scope notes design | 3 |
 | read-by | [agent:sase-1yx.6.1.12.1.3][2] | Need whether the tick.py mypy unused-ignore is already tracked | 1 |
-| read-by | [agent:sase-1yx.6.1.land][3] | Need the child scope and notes | 2 |
+| read-by | [agent:sase-1yx.6.1.land][3] | Need the child scope and notes | 3 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.11/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.12.1.3/README.md

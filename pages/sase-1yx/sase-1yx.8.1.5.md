@@ -16,3 +16,9 @@ bridge-plan-preview: add #agent_plan intake, size=large drafting, and harvest (N
 - **Depends on:** [sase-1yx.8.1.4](sase-1yx.8.1.4.md) ◐ · ⧖ 2026-12-17
 - **Blocks:** [sase-1yx.8.1.6](sase-1yx.8.1.6.md) ◐ · ⧖ 2026-12-17
 - **Blocks:** [sase-1yx.8.1.8](sase-1yx.8.1.8.md) ◐ · ⧖ 2026-12-17
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1yx.8.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.8.1.5/README.md) | [sase-1yx.8.1.5](sase-1yx.8.1.5.md) | 0 |

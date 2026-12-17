@@ -16,3 +16,9 @@ bridge-research: build #agent_research first — add default-off bob_sase.modes 
 - **Depends on:** [sase-1yx.8.1.2](sase-1yx.8.1.2.md) ◐ · ⧖ 2026-12-17
 - **Depends on:** [sase-1yx.8.1.3](sase-1yx.8.1.3.md) ◐ · ⧖ 2026-12-17
 - **Blocks:** [sase-1yx.8.1.5](sase-1yx.8.1.5.md) ◐ · ⧖ 2026-12-17
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1yx.8.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.8.1.4/README.md) | [sase-1yx.8.1.4](sase-1yx.8.1.4.md) | 0 |

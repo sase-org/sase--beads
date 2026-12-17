@@ -32,13 +32,7 @@ launch-gate: stage one custom gate per claimed request (or one batch gate), whos
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1yx.4.1.10](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.10/README.md) | [sase-1yx.4.1.10](sase-1yx.4.1.10.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| sase-bob | [`sase-bob@d00414a`](https://github.com/bobs-org/sase-bob/commit/d00414a0a11206872d81ea817626dd8c1fbbda61) | feat(dispatch): gate every launch behind one Launch \<bead\>? gate with drift re-check, Drop, and revoke | [sase-1yx.4.1.10](sase-1yx.4.1.10.md) | 2026-12-16 00:47:19 EST |
+| [bbugyi200.athena.sase-1yx.4.1.10](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.10/README.md) | [sase-1yx.4.1.10](sase-1yx.4.1.10.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 
