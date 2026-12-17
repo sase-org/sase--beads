@@ -30,3 +30,15 @@ handoff: ship the counts-only sase bob dispatch handoff command, verify drain an
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-bob | [`sase-bob@3186296`](https://github.com/bobs-org/sase-bob/commit/3186296befca216e597a6d22d02fd6fd4f8b72b2) | feat(dispatch): add writer-locked authority handoff | [sase-1yx.6.1.10.1.3](sase-1yx.6.1.10.1.3.md) | 2026-12-16 23:53:11 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1yx.6.1.10.1.3][1] | Need the phase scope, design file, and prior work notes before deciding what remains | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.10.1.3/README.md
+
+<!-- sase:referenced-by:end -->

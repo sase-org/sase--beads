@@ -25,6 +25,10 @@ _Plus 8 automatic references — see [Referenced By](#referenced-by)._
 
 #agent launches with no per-launch gate under caps Bryan controls, a close without a return is refused while the worker is alive, Review appears only after host completion, and the Agent Card can accept, request changes and drop; everything lands inert until rollout-3
 
+## Notes
+
+[2026-12-17T04:59:15Z · sase-1yx.6.1.10.1.land] DISCOVERED ISSUE: sase-1yx.6.1.10 note 1 reproduced on SASE e515f0cfcc, introduced by this epic’s phase sase-1yx.6.1.6 in 3b07b83a02. With a synthetic open unblocked grant, fresh on report and daily_admitted=12 of 12, approved_launch.evaluate returns hold/daily_cap, but passing the same collected input to cli_approved_launch._dry_run prints admit/approved because it rebuilds daily_counts as empty. Text status reports 15 today from 3 prior and 12 today. Preserve the collected input and count only today's New York day, with midnight tests. Rollout must cross-check status --json until fixed. No duplicate task found.
+
 ## Agents
 
 | Agent | Bead | Commits |

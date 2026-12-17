@@ -21,7 +21,7 @@ bridge-returns: behind a default-off bob_sase.enforcement.enabled key, declare c
 
 ## Dependencies
 
-- **Blocks:** [sase-1yx.6.1.10](sase-1yx.6.1.10.md) ◐ · ⧖ 2026-12-16
+- **Blocks:** [sase-1yx.6.1.10](sase-1yx.6.1.10.md) ✓ · ⧖ 2026-12-16
 - **Depends on:** [sase-1yx.6.1.4](sase-1yx.6.1.4.md) ✓ · ⧖ 2026-12-16
 - **Depends on:** [sase-1yx.6.1.7](sase-1yx.6.1.7.md) ✓ · ⧖ 2026-12-16
 

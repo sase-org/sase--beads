@@ -23,7 +23,13 @@ consumers: verify the real consumers on sase-bob main, replace the two temporary
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1yx.6.1.10.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.10.1.4/README.md) | [sase-1yx.6.1.10.1.4](sase-1yx.6.1.10.1.4.md) | 0 |
+| [bbugyi200.athena.sase-1yx.6.1.10.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.10.1.4/README.md) | [sase-1yx.6.1.10.1.4](sase-1yx.6.1.10.1.4.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`e515f0c`](https://github.com/sase-org/sase/commit/e515f0cfcc898efc706695fa099262d916282cdb) | fix(symvision): track Bob approved launch consumers | [sase-1yx.6.1.10.1.4](sase-1yx.6.1.10.1.4.md) | 2026-12-16 23:31:23 EST |
 
 <!-- sase:referenced-by:start -->
 
