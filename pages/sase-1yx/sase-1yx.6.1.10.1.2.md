@@ -18,7 +18,7 @@ grant-harvest: route approved claims through core, refuse legacy gate commands, 
 ## Dependencies
 
 - **Depends on:** [sase-1yx.6.1.10.1.1](sase-1yx.6.1.10.1.1.md) ✓ · ⧖ 2026-12-16
-- **Blocks:** [sase-1yx.6.1.10.1.3](sase-1yx.6.1.10.1.3.md) ◐ · ⧖ 2026-12-16
+- **Blocks:** [sase-1yx.6.1.10.1.3](sase-1yx.6.1.10.1.3.md) ✓ · ⧖ 2026-12-16
 - **Blocks:** [sase-1yx.6.1.10.1.4](sase-1yx.6.1.10.1.4.md) ✓ · ⧖ 2026-12-16
 
 ## Agents
