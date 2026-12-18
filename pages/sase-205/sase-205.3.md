@@ -1,0 +1,12 @@
+# Bead: sase-205.3 — Finish safe research publication migration and replay
+
+[Bead Pages](../README.md) / [sase-205](README.md) / sase-205.3
+
+**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-205.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-205.land.md) · **Assignee:** `sase-205.3.land`
+**Created:** 2026-12-18 13:38:19 EST
+**Plan:** [202612/finish\_research\_publication\_recovery.md](https://github.com/sase-org/sase--plans/blob/main/202612/finish_research_publication_recovery.md)
+
+## Description
+
+Research publication preserves historical records across migration and replay, rolls back interrupted changes, and only settles the selected linked requests after a successful publication.
