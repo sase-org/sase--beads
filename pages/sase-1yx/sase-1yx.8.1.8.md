@@ -11,6 +11,10 @@
 
 prove: real debug bob + source sase/sase-core + sase-research-artifacts + bob_research_capture exit proofs covering #agent_research (default and linker paths, single research-highlights ADD, missing-registration refusal), #agent_plan (tale, epic Epic · k/n, opt-in parent cascade, non-bob untouched, rejected/canceled refusal), preview/area-check, and full-surface private life-area sentinel checks.
 
+## Notes
+
+[2026-12-18T02:58:13Z · bryanbugyi34@gmail.com] NO COMMIT (unexplained): no qualifying commit and no NO_COMMIT_REASON (agent sase-1yx.8.1.8--plan)
+
 ## Dependencies
 
 - **Depends on:** [sase-1yx.8.1.5](sase-1yx.8.1.5.md) ✓ · ⧖ 2026-12-17
@@ -20,4 +24,4 @@ prove: real debug bob + source sase/sase-core + sase-research-artifacts + bob_re
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1yx.8.1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.8.1.8/README.md) | [sase-1yx.8.1.8](sase-1yx.8.1.8.md) | 0 |
+| [bbugyi200.athena.sase-1yx.8.1.8](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.8.1.8.md) | [sase-1yx.8.1.8](sase-1yx.8.1.8.md) | 0 |

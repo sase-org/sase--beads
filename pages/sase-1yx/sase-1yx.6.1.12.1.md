@@ -39,12 +39,14 @@ Exercise the installed bridge against source SASE and a real debug Bob. Show tha
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1yx.6.1.12.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.6.1.12.1.land.md) | [sase-1yx.6.1.12.1](sase-1yx.6.1.12.1.md) | 1 |
+| [bbugyi200.athena.sase-1yx.6.1.12.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.6.1.12.1.land.md) | [sase-1yx.6.1.12.1](sase-1yx.6.1.12.1.md) | 3 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
+| sase-bob | [`sase-bob@689f612`](https://github.com/bobs-org/sase-bob/commit/689f612f3990a125332d7dc27d7868bf06207242) | test(e2e): harden Bob enforcement proofs for failure, replay and privacy | [sase-1yx.6.1.12.1](sase-1yx.6.1.12.1.md) | 2026-12-17 07:47:52 EST |
+| sase-bob | [`sase-bob@e46f9dd`](https://github.com/bobs-org/sase-bob/commit/e46f9dd7b08063dd13bac2a4dddba02e06e4dcc2) | test(e2e): correct proof assertions for grants, interrupts, and note feedback | [sase-1yx.6.1.12.1](sase-1yx.6.1.12.1.md) | 2026-12-17 08:44:50 EST |
 | sase--plans | [`sase--plans@801163a`](https://github.com/sase-org/sase--plans/commit/801163a51a72accc9db08edb9f30b282d09cd9ca) | docs(plans): mark bob\_enforcement\_exit\_proofs done | [sase-1yx.6.1.12.1](sase-1yx.6.1.12.1.md) | 2026-12-17 08:47:07 EST |
 
 <!-- sase:referenced-by:start -->

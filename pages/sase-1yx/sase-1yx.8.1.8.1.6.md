@@ -14,3 +14,9 @@ privacy: drive all three modes and redo through the mixed sandbox, scan all outp
 ## Dependencies
 
 - **Depends on:** [sase-1yx.8.1.8.1.5](sase-1yx.8.1.8.1.5.md) ◐ · ⧖ 2026-12-17
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1yx.8.1.8.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.8.1.8.1.6/README.md) | [sase-1yx.8.1.8.1.6](sase-1yx.8.1.8.1.6.md) | 0 |
