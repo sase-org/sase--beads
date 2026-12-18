@@ -38,7 +38,9 @@ core-history-store: Implement the dedicated WAL-mode SQLite allowance history st
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-203.1][1] | Confirm phase bead is closed after sase bead close | 3 |
+| read-by | [agent:sase-203.2][2] | Read completed dependency phase 1 | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-203.1/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-203.2/README.md
 
 <!-- sase:referenced-by:end -->

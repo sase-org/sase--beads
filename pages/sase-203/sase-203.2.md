@@ -18,7 +18,7 @@ core-stats-query-bindings: Implement the strict SQLITE_OPEN_READ_ONLY usage stat
 ## Dependencies
 
 - **Depends on:** [sase-203.1](sase-203.1.md) ✓ · ⧖ 2026-12-18
-- **Blocks:** [sase-203.3](sase-203.3.md) ◐ · ⧖ 2026-12-18
+- **Blocks:** [sase-203.3](sase-203.3.md) ✓ · ⧖ 2026-12-18
 
 ## Agents
 
@@ -31,3 +31,15 @@ core-stats-query-bindings: Implement the strict SQLITE_OPEN_READ_ONLY usage stat
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@e9aa65e`](https://github.com/sase-org/sase-core/commit/e9aa65e9126a4fa875851559ddd197c1ad8fa54d) | feat(provider\_usage): add read-only usage stats reducer, provider run filter, and PyO3 bindings | [sase-203.2](sase-203.2.md) | 2026-12-18 10:23:50 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-203.2][1] | Verify phase acceptance checklist before running sase tool run check | 3 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-203.2/README.md
+
+<!-- sase:referenced-by:end -->

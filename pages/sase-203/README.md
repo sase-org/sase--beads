@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/usage_stats_view.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/usage_stats_view.md
 
 <!-- sase:links:end -->
@@ -29,7 +31,7 @@ Add durable forward-only subscription-allowance history and query reduction in s
 |---|---|---|---|---|---:|---:|
 | [sase-203.1](sase-203.1.md) | Add sase-core allowance history SQLite store and write hook | ✓ closed | medium | 2026-12-18 | 1 | 1 |
 | [sase-203.2](sase-203.2.md) | Add sase-core read-only usage stats reducer, provider run filter, and PyO3 bindings | ✓ closed | medium | 2026-12-18 | 1 | 1 |
-| [sase-203.3](sase-203.3.md) | Ratchet sase-core pin and add usage history config, shared loader, and envelope | ◐ in_progress | medium | 2026-12-18 | 1 | 0 |
+| [sase-203.3](sase-203.3.md) | Ratchet sase-core pin and add usage history config, shared loader, and envelope | ✓ closed | medium | 2026-12-18 | 1 | 1 |
 | [sase-203.4](sase-203.4.md) | Add shared Rich/Markdown usage renderers and sase stats usage CLI | ◐ in_progress | medium | 2026-12-18 | 1 | 0 |
 | [sase-203.5](sase-203.5.md) | Integrate Usage into Admin Center StatisticsPane, visual snapshots, and docs | ◐ in_progress | medium | 2026-12-18 | 1 | 0 |
 
@@ -40,7 +42,7 @@ flowchart TD
     n0["sase-203: Usage Statistics view and sase stats usage [in_progress]"]
     n1["sase-203.1: Add sase-core allowance history SQLite store and write hook [closed]"]
     n2["sase-203.2: Add sase-core read-only usage stats reducer, provider run filter, and PyO3 bindings [closed]"]
-    n3["sase-203.3: Ratchet sase-core pin and add usage history config, shared loader, and envelope [in_progress]"]
+    n3["sase-203.3: Ratchet sase-core pin and add usage history config, shared loader, and envelope [closed]"]
     n4["sase-203.4: Add shared Rich/Markdown usage renderers and sase stats usage CLI [in_progress]"]
     n5["sase-203.5: Integrate Usage into Admin Center StatisticsPane, visual snapshots, and docs [in_progress]"]
     n0 --> n1
@@ -60,7 +62,7 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.sase-203.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-203.1/README.md) | [sase-203.1](sase-203.1.md) | 1 |
 | [bbugyi200.athena.sase-203.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-203.2/README.md) | [sase-203.2](sase-203.2.md) | 1 |
-| [bbugyi200.athena.sase-203.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-203.3/README.md) | [sase-203.3](sase-203.3.md) | 0 |
+| [bbugyi200.athena.sase-203.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-203.3/README.md) | [sase-203.3](sase-203.3.md) | 1 |
 | [bbugyi200.athena.sase-203.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-203.4/README.md) | [sase-203.4](sase-203.4.md) | 0 |
 | [bbugyi200.athena.sase-203.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-203.5/README.md) | [sase-203.5](sase-203.5.md) | 0 |
 | [bbugyi200.athena.sase-203.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-203.land/README.md) | [sase-203](README.md) | 0 |
@@ -71,3 +73,16 @@ flowchart TD
 |---|---|---|---|---|
 | sase-core | [`sase-core@1f0d869`](https://github.com/sase-org/sase-core/commit/1f0d869f521882b98a055d311ef3d0705149bd7d) | feat(provider\_usage): add WAL SQLite allowance history store | [sase-203.1](sase-203.1.md) | 2026-12-18 09:18:54 EST |
 | sase-core | [`sase-core@e9aa65e`](https://github.com/sase-org/sase-core/commit/e9aa65e9126a4fa875851559ddd197c1ad8fa54d) | feat(provider\_usage): add read-only usage stats reducer, provider run filter, and PyO3 bindings | [sase-203.2](sase-203.2.md) | 2026-12-18 10:23:50 EST |
+| sase | [`93822a2`](https://github.com/sase-org/sase/commit/93822a2202361c59ccf24a0762bb73712d297854) | feat(usage-stats): provider usage history query, retention, and stats view | [sase-203.3](sase-203.3.md) | 2026-12-18 12:33:48 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-203.2][1] | Double-check final phase deliverables and decisions before running check | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-203.2/README.md
+
+<!-- sase:referenced-by:end -->

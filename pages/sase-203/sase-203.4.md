@@ -13,7 +13,7 @@ usage-renderers-and-cli: Implement FiraCode-safe Rich Overview, Rich Drilldown, 
 
 ## Dependencies
 
-- **Depends on:** [sase-203.3](sase-203.3.md) ◐ · ⧖ 2026-12-18
+- **Depends on:** [sase-203.3](sase-203.3.md) ✓ · ⧖ 2026-12-18
 - **Blocks:** [sase-203.5](sase-203.5.md) ◐ · ⧖ 2026-12-18
 
 ## Agents
