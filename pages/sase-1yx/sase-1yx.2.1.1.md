@@ -45,12 +45,6 @@ No NO COMMIT notes on any child. No integration edit: the four non-epic commits 
 - **Blocks:** [sase-1yx.2.1.2](sase-1yx.2.1.2.md) ✓ · ⧖ 2026-12-15
 - **Blocks:** [sase-1yx.2.1.8](sase-1yx.2.1.8.md) ✓ · ⧖ 2026-12-15
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1yx.2.1.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.2.1.1.md) | [sase-1yx.2.1.1](sase-1yx.2.1.1.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

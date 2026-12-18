@@ -20,7 +20,7 @@ routes: test mounted preview and area-check with debug Bob, real SASE inventory,
 ## Dependencies
 
 - **Depends on:** [sase-1yx.8.1.8.1.4](sase-1yx.8.1.8.1.4.md) ✓ · ⧖ 2026-12-17
-- **Blocks:** [sase-1yx.8.1.8.1.6](sase-1yx.8.1.8.1.6.md) ◐ · ⧖ 2026-12-17
+- **Blocks:** [sase-1yx.8.1.8.1.6](sase-1yx.8.1.8.1.6.md) ✓ · ⧖ 2026-12-17
 
 ## Agents
 

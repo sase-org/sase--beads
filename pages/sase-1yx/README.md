@@ -55,7 +55,6 @@ _Plus 6 automatic references — see [Referenced By](#referenced-by)._
 | [bbugyi200.athena.sase-1yx.10](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.10/README.md) | [sase-1yx.10](sase-1yx.10.md) | 0 |
 | [bbugyi200.athena.sase-1yx.11](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.11/README.md) | [sase-1yx.11](sase-1yx.11.md) | 0 |
 | [bbugyi200.athena.sase-1yx.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.2.md) | [sase-1yx.2](sase-1yx.2.md) | 0 |
-| [bbugyi200.athena.sase-1yx.2.1.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.2.1.1.md) | [sase-1yx.2.1.1](sase-1yx.2.1.1.md) | 0 |
 | [bbugyi200.athena.sase-1yx.2.1.1.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.1.1.1/README.md) | [sase-1yx.2.1.1.1.1](sase-1yx.2.1.1.1.1.md) | 2 |
 | [bbugyi200.athena.sase-1yx.2.1.1.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.1.1.2/README.md) | [sase-1yx.2.1.1.1.2](sase-1yx.2.1.1.1.2.md) | 1 |
 | [bbugyi200.athena.sase-1yx.2.1.1.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.1.1.3/README.md) | [sase-1yx.2.1.1.1.3](sase-1yx.2.1.1.1.3.md) | 1 |
@@ -63,7 +62,6 @@ _Plus 6 automatic references — see [Referenced By](#referenced-by)._
 | [bbugyi200.athena.sase-1yx.2.1.1.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.1.1.land/README.md) | [sase-1yx.2.1.1.1](sase-1yx.2.1.1.1.md) | 1 |
 | [bbugyi200.athena.sase-1yx.2.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.2/README.md) | [sase-1yx.2.1.2](sase-1yx.2.1.2.md) | 1 |
 | [bbugyi200.athena.sase-1yx.2.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.3/README.md) | [sase-1yx.2.1.3](sase-1yx.2.1.3.md) | 1 |
-| [bbugyi200.athena.sase-1yx.2.1.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.2.1.4.md) | [sase-1yx.2.1.4](sase-1yx.2.1.4.md) | 0 |
 | [bbugyi200.athena.sase-1yx.2.1.4.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.4.1.1/README.md) | [sase-1yx.2.1.4.1.1](sase-1yx.2.1.4.1.1.md) | 1 |
 | [bbugyi200.athena.sase-1yx.2.1.4.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.4.1.2/README.md) | [sase-1yx.2.1.4.1.2](sase-1yx.2.1.4.1.2.md) | 1 |
 | [bbugyi200.athena.sase-1yx.2.1.4.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.4.1.3/README.md) | [sase-1yx.2.1.4.1.3](sase-1yx.2.1.4.1.3.md) | 1 |
@@ -71,22 +69,15 @@ _Plus 6 automatic references — see [Referenced By](#referenced-by)._
 | [bbugyi200.athena.sase-1yx.2.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.5/README.md) | [sase-1yx.2.1.5](sase-1yx.2.1.5.md) | 1 |
 | [bbugyi200.athena.sase-1yx.2.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.6/README.md) | [sase-1yx.2.1.6](sase-1yx.2.1.6.md) | 1 |
 | [bbugyi200.athena.sase-1yx.2.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.7/README.md) | [sase-1yx.2.1.7](sase-1yx.2.1.7.md) | 1 |
-| [bbugyi200.athena.sase-1yx.2.1.8](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.2.1.8.md) | [sase-1yx.2.1.8](sase-1yx.2.1.8.md) | 0 |
 | [bbugyi200.athena.sase-1yx.2.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.land/README.md) | [sase-1yx.2.1](sase-1yx.2.1.md) | 1 |
 | [bbugyi200.athena.sase-1yx.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.3.md) | [sase-1yx.3](sase-1yx.3.md) | 0 |
 | [bbugyi200.athena.sase-1yx.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.4.md) | [sase-1yx.4](sase-1yx.4.md) | 0 |
-| [bbugyi200.athena.sase-1yx.4.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.1/README.md) | [sase-1yx.4.1.1](sase-1yx.4.1.1.md) | 0 |
 | [bbugyi200.athena.sase-1yx.4.1.10](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.10/README.md) | [sase-1yx.4.1.10](sase-1yx.4.1.10.md) | 1 |
 | [bbugyi200.athena.sase-1yx.4.1.11](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.11/README.md) | [sase-1yx.4.1.11](sase-1yx.4.1.11.md) | 1 |
 | [bbugyi200.athena.sase-1yx.4.1.12](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.4.1.12.md) | [sase-1yx.4.1.12](sase-1yx.4.1.12.md) | 1 |
-| [bbugyi200.athena.sase-1yx.4.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.2/README.md) | [sase-1yx.4.1.2](sase-1yx.4.1.2.md) | 0 |
 | [bbugyi200.athena.sase-1yx.4.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.3/README.md) | [sase-1yx.4.1.3](sase-1yx.4.1.3.md) | 1 |
-| [bbugyi200.athena.sase-1yx.4.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.4/README.md) | [sase-1yx.4.1.4](sase-1yx.4.1.4.md) | 0 |
-| [bbugyi200.athena.sase-1yx.4.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.5/README.md) | [sase-1yx.4.1.5](sase-1yx.4.1.5.md) | 0 |
-| [bbugyi200.athena.sase-1yx.4.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.6/README.md) | [sase-1yx.4.1.6](sase-1yx.4.1.6.md) | 0 |
 | [bbugyi200.athena.sase-1yx.4.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.7/README.md) | [sase-1yx.4.1.7](sase-1yx.4.1.7.md) | 1 |
 | [bbugyi200.athena.sase-1yx.4.1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.8/README.md) | [sase-1yx.4.1.8](sase-1yx.4.1.8.md) | 1 |
-| [bbugyi200.athena.sase-1yx.4.1.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.9/README.md) | [sase-1yx.4.1.9](sase-1yx.4.1.9.md) | 0 |
 | [bbugyi200.athena.sase-1yx.4.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.land/README.md) | [sase-1yx.4.1](sase-1yx.4.1.md) | 2 |
 | [bbugyi200.athena.sase-1yx.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.5.md) | [sase-1yx.5](sase-1yx.5.md) | 0 |
 | [bbugyi200.athena.sase-1yx.6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.6.md) | [sase-1yx.6](sase-1yx.6.md) | 0 |
@@ -101,8 +92,17 @@ _Plus 6 automatic references — see [Referenced By](#referenced-by)._
 | [bbugyi200.athena.sase-1yx.6.1.12](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.6.1.12.md) | [sase-1yx.6.1.12](sase-1yx.6.1.12.md) | 0 |
 | [bbugyi200.athena.sase-1yx.6.1.12.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.12.1.1/README.md) | [sase-1yx.6.1.12.1.1](sase-1yx.6.1.12.1.1.md) | 1 |
 | [bbugyi200.athena.sase-1yx.6.1.12.1.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.6.1.12.1.2.md) | [sase-1yx.6.1.12.1.2](sase-1yx.6.1.12.1.2.md) | 1 |
+| [bbugyi200.athena.sase-1yx.6.1.12.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.12.1.3/README.md) | [sase-1yx.6.1.12.1.3](sase-1yx.6.1.12.1.3.md) | 1 |
+| [bbugyi200.athena.sase-1yx.6.1.12.1.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.6.1.12.1.4.md) | [sase-1yx.6.1.12.1.4](sase-1yx.6.1.12.1.4.md) | 4 |
+| [bbugyi200.athena.sase-1yx.6.1.12.1.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.6.1.12.1.5.md) | [sase-1yx.6.1.12.1.5](sase-1yx.6.1.12.1.5.md) | 3 |
+| [bbugyi200.athena.sase-1yx.6.1.12.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.12.1.6/README.md) | [sase-1yx.6.1.12.1.6](sase-1yx.6.1.12.1.6.md) | 1 |
+| [bbugyi200.athena.sase-1yx.6.1.12.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.6.1.12.1.land.md) | [sase-1yx.6.1.12.1](sase-1yx.6.1.12.1.md) | 3 |
+| [bbugyi200.athena.sase-1yx.6.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.2/README.md) | [sase-1yx.6.1.2](sase-1yx.6.1.2.md) | 1 |
+| [bbugyi200.athena.sase-1yx.6.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.3/README.md) | [sase-1yx.6.1.3](sase-1yx.6.1.3.md) | 1 |
+| [bbugyi200.athena.sase-1yx.6.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.4/README.md) | [sase-1yx.6.1.4](sase-1yx.6.1.4.md) | 2 |
+| [bbugyi200.athena.sase-1yx.6.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.5/README.md) | [sase-1yx.6.1.5](sase-1yx.6.1.5.md) | 0 |
 
-… and 40 more agents
+… and 31 more agents
 
 ## Commits
 
@@ -159,7 +159,7 @@ _Plus 6 automatic references — see [Referenced By](#referenced-by)._
 | sase-bob | [`sase-bob@52534e2`](https://github.com/bobs-org/sase-bob/commit/52534e26350db925027ea3c39f27690e998c1a34) | test(e2e): prove authority handoff on source SASE | [sase-1yx.6.1.12.1.3](sase-1yx.6.1.12.1.3.md) | 2026-12-17 02:46:45 EST |
 | sase-bob | [`sase-bob@56e59ab`](https://github.com/bobs-org/sase-bob/commit/56e59abcb61cd8763df0ca31017ca762402d6396) | test(e2e): add enforced close and return proofs | [sase-1yx.6.1.12.1.2](sase-1yx.6.1.12.1.2.md) | 2026-12-17 03:10:38 EST |
 
-… and 34 more commits
+… and 35 more commits
 
 <!-- sase:referenced-by:start -->
 

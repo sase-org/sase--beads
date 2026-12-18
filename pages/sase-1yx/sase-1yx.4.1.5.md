@@ -28,12 +28,6 @@ bob-refuse: parameterize the Gmail route warning helper by marker and add writer
 - **Depends on:** [sase-1yx.4.1.1](sase-1yx.4.1.1.md) ✓ · ⧖ 2026-12-15
 - **Blocks:** [sase-1yx.4.1.7](sase-1yx.4.1.7.md) ✓ · ⧖ 2026-12-15
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1yx.4.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.5/README.md) | [sase-1yx.4.1.5](sase-1yx.4.1.5.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

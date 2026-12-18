@@ -23,12 +23,6 @@ bob-guard: route every remaining vault writer that can add an #agent family tag 
 
 [2026-12-16T00:38:12Z · sase-1yx.4.1.2] Verified in bob-cli: sase tool run check (fmt, clippy gate, full cargo test --workspace) passed with 0 failures; just docs-check passed. New tests pass in both directions: agent_tags open-count/reopen units; vault_rewrite::run and host_catalog apply_and_commit refuse an added tag before any write/commit and allow move/removal; gaps note (dry+live refuse, Bryan writes, agent clears/writes untagged); task restore -r of a tagged closed task refuses (dry+live) while untagged reopen and closed restore pass; periods draft Review tag refuses (dry+live), untagged lands; periods update frontmatter text passes and body add refuses (unit); capture-pomodoro-name helper refuses adds, real naming passes; gcal escaped titles land inert and the sync helper refuses a reopen; gkeep pull refuses a tagged Keep note (dry+live, no archive) and pulls untagged. Docs: capture.md refusal passage and task-archive.md restore section updated.
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1yx.4.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.2/README.md) | [sase-1yx.4.1.2](sase-1yx.4.1.2.md) | 0 |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
