@@ -13,7 +13,7 @@ linked: make legacy lookup order independent, cover disjoint routing and full li
 
 ## Dependencies
 
-- **Depends on:** [sase-205.3.1](sase-205.3.1.md) ◐ · ⧖ 2026-12-18
+- **Depends on:** [sase-205.3.1](sase-205.3.1.md) ✓ · ⧖ 2026-12-18
 - **Depends on:** [sase-205.3.2](sase-205.3.2.md) ◐ · ⧖ 2026-12-18
 
 ## Agents
