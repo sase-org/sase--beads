@@ -23,7 +23,7 @@ guards: add a 16 MiB legacy snapshot read cap, enforce a 4 MiB pre-write guard a
 
 ## Dependencies
 
-- **Blocks:** [sase-205.2](sase-205.2.md) ◐ · ⧖ 2026-12-18
+- **Blocks:** [sase-205.2](sase-205.2.md) ✓ · ⧖ 2026-12-18
 
 ## Agents
 
@@ -36,3 +36,15 @@ guards: add a 16 MiB legacy snapshot read cap, enforce a 4 MiB pre-write guard a
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`a3d2274`](https://github.com/sase-org/sase/commit/a3d227422b0d58e09d20f7398ceba7f1797f4593) | fix(agents\_sync): add snapshot size guards, repo error scoping, and atomic deletions | [sase-205.1](sase-205.1.md) | 2026-12-18 10:22:21 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-205.1][1] | Verify phase acceptance criteria and notes before closing | 3 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-205.1/README.md
+
+<!-- sase:referenced-by:end -->
