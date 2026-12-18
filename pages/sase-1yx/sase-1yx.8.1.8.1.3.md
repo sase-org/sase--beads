@@ -22,7 +22,7 @@ capture: run the installed hook filter and real chezmoi capture script on the re
 ## Dependencies
 
 - **Depends on:** [sase-1yx.8.1.8.1.2](sase-1yx.8.1.8.1.2.md) ✓ · ⧖ 2026-12-17
-- **Blocks:** [sase-1yx.8.1.8.1.4](sase-1yx.8.1.8.1.4.md) ◐ · ⧖ 2026-12-17
+- **Blocks:** [sase-1yx.8.1.8.1.4](sase-1yx.8.1.8.1.4.md) ✓ · ⧖ 2026-12-17
 
 ## Agents
 

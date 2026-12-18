@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-1yx.8.1.8.1](sase-1yx.8.1.8.1.md) / sase-1yx.8.1.8.1.4
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-1yx.8.1.8](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.8.1.8.md) · **Assignee:** `sase-1yx.8.1.8.1.4` · **Size:** medium
-**Created:** 2026-12-17 21:58:13 EST
+**Created:** 2026-12-17 21:58:13 EST · **Closed:** 2026-12-18 03:42:56 EST
 **Plan:** [202612/bob\_real\_mix\_exit\_proofs.md](https://github.com/sase-org/sase--plans/blob/main/202612/bob_real_mix_exit_proofs.md)
 
 ## Description
@@ -17,6 +17,8 @@ plans: exercise #agent_plan gates, session settlement, two real child phases, op
 
 [2026-12-18T08:24:20Z · sase-1yx.8.1.8.1.4] Plans proof verification on sase c3379ac976 (with bare-git external SDD store init fix in src/sase/sdd/_commit_bare_git.py and unit test in tests/test_sdd_initialization.py), sase-bob 0058519 (with _normalized_host_outcome fix in src/bob_sase/harvest.py, harvest unit tests in tests/test_harvest.py, real-mix #agent_plan suite in tests/e2e/real_sase_plans.py and tests/e2e/test_real_sase_plans.py, driver update in tests/e2e/real_sase_driver.py, and tests/e2e/README.md), sase-core 8203e7cd (pin 1185cadcd98db09adf8b8440192869423dfce309), debug bob 0.10.0+unstamped, sase-research-artifacts b9aecfc, and chezmoi 33012325. Verified in sase-bob: full just e2e -v passed (59 passed in 755.97s, incl. all 7 test_real_sase_plans.py cases covering tale delivery, plan rejection, epic delivery progress 0/2..2/2 + needs_you + opt-in parent close, non-opted-in control, withheld parent return, canceled epic, and land finalizer failed); BOB_E2E_BIN= sase tool run check (58254204d9515d52616eb7b07262ad0c) passed ruff check/format (103 files), mypy (37 source files), and 863 tests / 59 skipped with only the 8 clean-base tests/test_harvest.py Request.size failures recorded as PROPOSED FOLLOW-UP (87.95% coverage). Verified in sase: just fix, all lint/fmt/mypy (6937 + 111 files)/symvision/docs/validate checks passed; targeted pytest passed across sdd/bare_git/workspace_handler (288), workspace_provider (497 passed after 1 contention flake under parallel load), plan_approval/gate_wait (162), plan_gate/work_plan/gate_turn (147), bead work (491), and finalizers/monitor prepare (101). No --epic-symbol entries on sase-1yx.8.1.8.1.4. Routing full just check through prepared host completion (-f).
 
+[2026-12-18T08:42:56Z · sase-1yx.8.1.8.1.4--mon] Closed by explicit `sase stitch create -B close` after create_commit landed 0e7365c36c ("fix(sdd): skip bare-git SDD init when external stores are configured"). The commit author requested bead completion after verifying the bead scope. Reopen with `sase bead open sase-1yx.8.1.8.1.4` if more work remains.
+
 ## Dependencies
 
 - **Depends on:** [sase-1yx.8.1.8.1.3](sase-1yx.8.1.8.1.3.md) ✓ · ⧖ 2026-12-17
@@ -26,10 +28,11 @@ plans: exercise #agent_plan gates, session settlement, two real child phases, op
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1yx.8.1.8.1.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.8.1.8.1.4.md) | [sase-1yx.8.1.8.1.4](sase-1yx.8.1.8.1.4.md) | 1 |
+| [bbugyi200.athena.sase-1yx.8.1.8.1.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.8.1.8.1.4.md) | [sase-1yx.8.1.8.1.4](sase-1yx.8.1.8.1.4.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`0e7365c`](https://github.com/sase-org/sase/commit/0e7365c36cb5557ae154212a2b3466a8ab5cdca0) | fix(sdd): skip bare-git SDD init when external stores are configured | [sase-1yx.8.1.8.1.4](sase-1yx.8.1.8.1.4.md) | 2026-12-18 03:41:04 EST |
+| sase-bob | [`sase-bob@2c41ee0`](https://github.com/bobs-org/sase-bob/commit/2c41ee0b23a289a9987f094086952072b2df6b74) | test(e2e): add #agent\_plan real-mix proofs and normalize host\_outcome | [sase-1yx.8.1.8.1.4](sase-1yx.8.1.8.1.4.md) | 2026-12-18 03:43:07 EST |
