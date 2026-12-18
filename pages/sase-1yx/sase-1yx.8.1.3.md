@@ -22,7 +22,7 @@ sase-plan-research: ratchet sase-core-revision.txt, wire close.delegated_parent_
 ## Dependencies
 
 - **Depends on:** [sase-1yx.8.1.1](sase-1yx.8.1.1.md) ✓ · ⧖ 2026-12-17
-- **Blocks:** [sase-1yx.8.1.4](sase-1yx.8.1.4.md) ◐ · ⧖ 2026-12-17
+- **Blocks:** [sase-1yx.8.1.4](sase-1yx.8.1.4.md) ✓ · ⧖ 2026-12-17
 
 ## Agents
 
@@ -35,3 +35,15 @@ sase-plan-research: ratchet sase-core-revision.txt, wire close.delegated_parent_
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`d8901c9`](https://github.com/sase-org/sase/commit/d8901c9dba982938bb30842d09be801f320f85c2) | feat(bead): add delegated task-parent adapters and research-swarm work launch | [sase-1yx.8.1.3](sase-1yx.8.1.3.md) | 2026-12-17 19:06:28 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1yx.8.1.3][1] | Review current notes before adding PROPOSED FOLLOW-UP and closing | 4 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.8.1.3/README.md
+
+<!-- sase:referenced-by:end -->

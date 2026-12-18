@@ -13,7 +13,7 @@ bridge-plan-preview: add #agent_plan intake, size=large drafting, and harvest (N
 
 ## Dependencies
 
-- **Depends on:** [sase-1yx.8.1.4](sase-1yx.8.1.4.md) ◐ · ⧖ 2026-12-17
+- **Depends on:** [sase-1yx.8.1.4](sase-1yx.8.1.4.md) ✓ · ⧖ 2026-12-17
 - **Blocks:** [sase-1yx.8.1.6](sase-1yx.8.1.6.md) ◐ · ⧖ 2026-12-17
 - **Blocks:** [sase-1yx.8.1.8](sase-1yx.8.1.8.md) ◐ · ⧖ 2026-12-17
 
