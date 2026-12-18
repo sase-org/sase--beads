@@ -31,3 +31,15 @@ linked: make legacy lookup order independent, cover disjoint routing and full li
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`b1080e1`](https://github.com/sase-org/sase/commit/b1080e1bd6ce44d2eadae7796c2ded378d630b9a) | fix(agents-sync): make legacy lookup order-independent and verify linked recovery | [sase-205.3.3](sase-205.3.3.md) | 2026-12-18 17:45:11 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-205.3.3][1] | Need the phase scope and design file | 3 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-205.3.3/README.md
+
+<!-- sase:referenced-by:end -->

@@ -32,3 +32,15 @@ history: preserve migrated links and session commits, refuse ambiguous replay la
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`7be3405`](https://github.com/sase-org/sase/commit/7be3405f29807b49bec49a0247b4c21699bfbac6) | fix(agents-sync): preserve relationships and session history through replay recovery | [sase-205.3.2](sase-205.3.2.md) | 2026-12-18 15:14:38 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-205.3.3][1] | Check prior phase sase-205.3.2 notes | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-205.3.3/README.md
+
+<!-- sase:referenced-by:end -->

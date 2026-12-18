@@ -38,7 +38,9 @@ transaction: repair rollback, manifest omission, cache and error attribution gap
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-205.3.1][1] | Confirm the phase checklist before closing after verification | 3 |
+| read-by | [agent:sase-205.3.3][2] | Check prior phase sase-205.3.1 notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-205.3.1/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-205.3.3/README.md
 
 <!-- sase:referenced-by:end -->
