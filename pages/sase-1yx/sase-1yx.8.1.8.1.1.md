@@ -19,7 +19,7 @@ sandbox: build the isolated mixed-mode driver, private body and public sase stor
 
 ## Dependencies
 
-- **Blocks:** [sase-1yx.8.1.8.1.2](sase-1yx.8.1.8.1.2.md) ◐ · ⧖ 2026-12-17
+- **Blocks:** [sase-1yx.8.1.8.1.2](sase-1yx.8.1.8.1.2.md) ✓ · ⧖ 2026-12-17
 
 ## Agents
 
@@ -32,3 +32,15 @@ sandbox: build the isolated mixed-mode driver, private body and public sase stor
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-bob | [`sase-bob@9fddcfb`](https://github.com/bobs-org/sase-bob/commit/9fddcfbbea1ac9a21a12e2a20a96ebd9ef468ef2) | feat(e2e): add mixed body/sase sandbox driver with launch boundary proofs | [sase-1yx.8.1.8.1.1](sase-1yx.8.1.8.1.1.md) | 2026-12-17 22:43:56 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1yx.8.1.8.1.1][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.8.1.8.1.1/README.md
+
+<!-- sase:referenced-by:end -->
