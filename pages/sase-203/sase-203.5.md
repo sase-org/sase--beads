@@ -14,3 +14,9 @@ tui-statistics-usage-and-docs: Append usage as the 10th view in STATISTICS_VIEW_
 ## Dependencies
 
 - **Depends on:** [sase-203.4](sase-203.4.md) ◐ · ⧖ 2026-12-18
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-203.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-203.5/README.md) | [sase-203.5](sase-203.5.md) | 0 |

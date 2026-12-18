@@ -15,3 +15,9 @@ usage-config-loader: Ratchet sase-core-revision.txt and update tools/validate_sa
 
 - **Depends on:** [sase-203.2](sase-203.2.md) ◐ · ⧖ 2026-12-18
 - **Blocks:** [sase-203.4](sase-203.4.md) ◐ · ⧖ 2026-12-18
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-203.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-203.3/README.md) | [sase-203.3](sase-203.3.md) | 0 |

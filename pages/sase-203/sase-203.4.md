@@ -15,3 +15,9 @@ usage-renderers-and-cli: Implement FiraCode-safe Rich Overview, Rich Drilldown, 
 
 - **Depends on:** [sase-203.3](sase-203.3.md) ◐ · ⧖ 2026-12-18
 - **Blocks:** [sase-203.5](sase-203.5.md) ◐ · ⧖ 2026-12-18
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-203.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-203.4/README.md) | [sase-203.4](sase-203.4.md) | 0 |
