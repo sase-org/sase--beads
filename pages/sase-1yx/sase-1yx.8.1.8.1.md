@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/bob_real_mix_exit_proofs.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/bob_real_mix_exit_proofs.md
 
@@ -38,7 +38,9 @@ Prove all five real-mix contracts with debug Bob and source SASE in isolated fix
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1yx.8.1.8.1.1][1] | Need parent epic scope and design | 1 |
+| read-by | [agent:sase-1yx.8.1.8.1.2][2] | Verify epic DECISIONS compliance before closing child phase | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.8.1.8.1.1/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.8.1.8.1.2/README.md
 
 <!-- sase:referenced-by:end -->
