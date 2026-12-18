@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/bob_loop_epic4_real_mix.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/bob_loop_epic4_real_mix.md
 
@@ -41,10 +41,12 @@ Land #agent_research (lead-only binding, canonical file:explicit registration in
 | read-by | [agent:sase-1yx.8.1.3][2] | Need parent epic details and decisions | 2 |
 | read-by | [agent:sase-1yx.8.1.4][3] | Check parent epic DECISIONS and notes | 1 |
 | read-by | [agent:sase-1yx.8.1.5][4] | Need parent epic decisions and acceptance context for this phase | 1 |
+| read-by | [agent:sase-1yx.8.1.6][5] | Need parent epic context and DECISIONS | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.8.1.2/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.8.1.3/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.8.1.4/README.md
 [4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.8.1.5/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.8.1.6/README.md
 
 <!-- sase:referenced-by:end -->

@@ -36,8 +36,10 @@ bob-cli-contracts: add read-only --note/--line targeting to bob agents requests 
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1yx.8.1.2][1] | Need full phase scope including notes and design pointers | 5 |
 | read-by | [agent:sase-1yx.8.1.4][2] | Check closed dependency notes and contracts | 1 |
+| read-by | [agent:sase-1yx.8.1.6][3] | Need dependency context for sparse progress and report_artifact | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.8.1.2/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.8.1.4/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.8.1.6/README.md
 
 <!-- sase:referenced-by:end -->

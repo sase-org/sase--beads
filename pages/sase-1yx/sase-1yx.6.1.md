@@ -76,16 +76,14 @@ _Plus 13 automatic references — see [Referenced By](#referenced-by)._
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1yx.6.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.land/README.md) | [sase-1yx.6.1](sase-1yx.6.1.md) | 5 |
+| [bbugyi200.athena.sase-1yx.6.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.land/README.md) | [sase-1yx.6.1](sase-1yx.6.1.md) | 3 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`8d754cc`](https://github.com/sase-org/sase/commit/8d754ccabb322522d101ff26a5cd720eab291bef) | chore(symvision): replace host completion exemptions with the Bob consumer | [sase-1yx.6.1](sase-1yx.6.1.md) | 2026-12-17 09:32:46 EST |
-| sase-bob | [`sase-bob@add85a7`](https://github.com/bobs-org/sase-bob/commit/add85a7b57d8c72d0a834968f96f8e877d7f6e2f) | fix(dispatch): require typed host completion before trusting Review | [sase-1yx.6.1](sase-1yx.6.1.md) | 2026-12-17 09:34:46 EST |
 | sase | [`fe97466`](https://github.com/sase-org/sase/commit/fe9746667ffac273d4a48a30cdab1068f0d90bc8) | fix(approved-launch): use New York daily admission counts | [sase-1yx.6.1](sase-1yx.6.1.md) | 2026-12-17 11:26:34 EST |
-| sase-bob | [`sase-bob@35c3eca`](https://github.com/bobs-org/sase-bob/commit/35c3eca5143ff03609d8cea06a296ed80c7a53f5) | fix(dispatch): make Drop and redo retries safe | [sase-1yx.6.1](sase-1yx.6.1.md) | 2026-12-17 11:29:29 EST |
 | sase--plans | [`sase--plans@2d9f79f`](https://github.com/sase-org/sase--plans/commit/2d9f79ff2c1b1fdafc56ecfd80e564d6a1c3cb38) | chore(plans): mark Bob enforcement epic plan done | [sase-1yx.6.1](sase-1yx.6.1.md) | 2026-12-17 15:12:29 EST |
 
 <!-- sase:referenced-by:start -->

@@ -19,10 +19,22 @@ plugins-delegate: render sparse progress (Epic · k/n with honest Checking degra
 
 - **Depends on:** [sase-1yx.8.1.2](sase-1yx.8.1.2.md) ✓ · ⧖ 2026-12-17
 - **Depends on:** [sase-1yx.8.1.5](sase-1yx.8.1.5.md) ✓ · ⧖ 2026-12-17
-- **Blocks:** [sase-1yx.8.1.7](sase-1yx.8.1.7.md) ◐ · ⧖ 2026-12-17
+- **Blocks:** [sase-1yx.8.1.7](sase-1yx.8.1.7.md) ✓ · ⧖ 2026-12-17
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-1yx.8.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.8.1.6/README.md) | [sase-1yx.8.1.6](sase-1yx.8.1.6.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1yx.8.1.6][1] | Verify phase criteria before closing | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.8.1.6/README.md
+
+<!-- sase:referenced-by:end -->

@@ -27,13 +27,7 @@ bridge-plan-preview: add #agent_plan intake, size=large drafting, and harvest (N
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1yx.8.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.8.1.5/README.md) | [sase-1yx.8.1.5](sase-1yx.8.1.5.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| sase-bob | [`sase-bob@85289a9`](https://github.com/bobs-org/sase-bob/commit/85289a91bc5a6a2420035301f9ec6e08049a3b85) | feat(bob-sase): add plan lifecycle and privacy preview commands | [sase-1yx.8.1.5](sase-1yx.8.1.5.md) | 2026-12-17 20:31:10 EST |
+| [bbugyi200.athena.sase-1yx.8.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.8.1.5/README.md) | [sase-1yx.8.1.5](sase-1yx.8.1.5.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 
@@ -42,7 +36,9 @@ bridge-plan-preview: add #agent_plan intake, size=large drafting, and harvest (N
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1yx.8.1.5][1] | Need the phase scope, notes, and design file before implementation | 2 |
+| read-by | [agent:sase-1yx.8.1.6][2] | Need dependency context for #agent_plan, sase bob preview, and sentinel check | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.8.1.5/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.8.1.6/README.md
 
 <!-- sase:referenced-by:end -->
