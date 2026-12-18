@@ -31,7 +31,7 @@ Bead-linked agents killed and relaunched with ,x (and ,X) never trigger false-po
 |---|---|---|---|---|---:|---:|
 | [sase-209.1](sase-209.1.md) | Add relaunch\_in\_flight ownership to sase-core | ✓ closed | small | 2026-12-18 | 1 | 1 |
 | [sase-209.2](sase-209.2.md) | Durable relaunch hold store, collectors, and cache invalidation | ✓ closed | medium | 2026-12-18 | 1 | 1 |
-| [sase-209.3](sase-209.3.md) | Wire TUI relaunch hold lifecycle and update docs | ◐ in_progress | medium | 2026-12-18 | 1 | 0 |
+| [sase-209.3](sase-209.3.md) | Wire TUI relaunch hold lifecycle and update docs | ◐ in_progress | medium | 2026-12-18 | 1 | 1 |
 
 ## Lineage
 
@@ -54,7 +54,7 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.sase-209.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-209.1/README.md) | [sase-209.1](sase-209.1.md) | 1 |
 | [bbugyi200.athena.sase-209.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-209.2.md) | [sase-209.2](sase-209.2.md) | 1 |
-| [bbugyi200.athena.sase-209.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-209.3/README.md) | [sase-209.3](sase-209.3.md) | 0 |
+| [bbugyi200.athena.sase-209.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-209.3/README.md) | [sase-209.3](sase-209.3.md) | 1 |
 | [bbugyi200.athena.sase-209.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-209.land/README.md) | [sase-209](README.md) | 0 |
 
 ## Commits
@@ -63,6 +63,7 @@ flowchart TD
 |---|---|---|---|---|
 | sase-core | [`sase-core@941b430`](https://github.com/sase-org/sase-core/commit/941b4303bfc8be9024dc718bb85fd62d9da17192) | feat(core): add relaunch\_in\_flight ownership to stranded-work and zombie-plan evaluators | [sase-209.1](sase-209.1.md) | 2026-12-18 12:03:36 EST |
 | sase | [`83cb978`](https://github.com/sase-org/sase/commit/83cb9780372e4b2ab1c01f131f3c71b7352cd003) | feat(bead): durable relaunch hold store, collectors, and cache invalidation (sase-209.2) | [sase-209.2](sase-209.2.md) | 2026-12-18 14:34:56 EST |
+| sase | [`65fd027`](https://github.com/sase-org/sase/commit/65fd0273c7942fed4a6b3dd4cc6eea0fbc043564) | feat(tui): wire relaunch bead hold lifecycle | [sase-209.3](sase-209.3.md) | 2026-12-18 17:32:41 EST |
 
 <!-- sase:referenced-by:start -->
 
