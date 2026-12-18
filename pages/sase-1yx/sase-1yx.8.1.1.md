@@ -19,13 +19,19 @@ core-delegated-close: add TaskTypeCloseWire.delegated_parent_close, immutable Is
 
 ## Dependencies
 
-- **Blocks:** [sase-1yx.8.1.3](sase-1yx.8.1.3.md) ◐ · ⧖ 2026-12-17
+- **Blocks:** [sase-1yx.8.1.3](sase-1yx.8.1.3.md) ✓ · ⧖ 2026-12-17
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1yx.8.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.8.1.1/README.md) | [sase-1yx.8.1.1](sase-1yx.8.1.1.md) | 0 |
+| [bbugyi200.athena.sase-1yx.8.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.8.1.1/README.md) | [sase-1yx.8.1.1](sase-1yx.8.1.1.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@5ad7af5`](https://github.com/sase-org/sase-core/commit/5ad7af5a1101d9b92553cc52cccf20b9df4527d8) | feat(core): support delegated parent close verdicts | [sase-1yx.8.1.1](sase-1yx.8.1.1.md) | 2026-12-17 16:26:36 EST |
 
 <!-- sase:referenced-by:start -->
 
