@@ -30,3 +30,15 @@ ci-fixes: split tests/llm_provider/test_agy_completion_guard.py below the toobig
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`d611a69`](https://github.com/sase-org/sase/commit/d611a69e163ab68b5d9cd416e215740e325870f9) | fix(ci): resolve master-gate, GC, timing, native swap, and visual CI failures | [sase-1zz.2](sase-1zz.2.md) | 2026-12-17 18:45:42 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1zz.2][1] | Check close_requires_return before finalizer | 4 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zz.2/README.md
+
+<!-- sase:referenced-by:end -->
