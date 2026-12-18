@@ -1,0 +1,58 @@
+# Bead: sase-208 — Legend Plan Tier (tier: legend)
+
+[Bead Pages](../README.md) / sase-208
+
+**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.78.plan](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.research.78.plan.md) · **Assignee:** `sase-208.land`
+**Created:** 2026-12-18 10:25:14 EST
+**Plan:** [202612/legend\_plan\_tier.md](https://github.com/sase-org/sase--plans/blob/main/202612/legend_plan_tier.md)
+
+## Description
+
+Ship a research-backed, human-gated tier: legend for multi-epic programs (2+ xlarge phases) layered cleanly over BeadTier.EPIC and EpicApproval across sase-core, sase host, TUI, CLI, stats, and /sase_plan.
+
+## Phases
+
+| Bead | Title | Status | Size | Created | Agents | Commits |
+|---|---|---|---|---|---:|---:|
+| [sase-208.1](sase-208.1.md) | Add PlanTier::Legend validation and plan discovery in sase-core | ◐ in_progress | medium | 2026-12-18 | 0 | 0 |
+| [sase-208.2](sase-208.2.md) | Add legend autonomy, @xlarge floor, phase Done-close guard, status buckets, and stats in sase-core | ◐ in_progress | medium | 2026-12-18 | 0 | 0 |
+| [sase-208.3](sase-208.3.md) | Ratchet sase-core pin and add Python legend tier, presentation, config, and display primitives | ◐ in_progress | medium | 2026-12-18 | 0 | 0 |
+| [sase-208.4](sase-208.4.md) | Wire host research guards, nesting ban, @xlarge escalation, and EpicApproval legend gate transport | ◐ in_progress | medium | 2026-12-18 | 0 | 0 |
+| [sase-208.5](sase-208.5.md) | Preserve legend tier through bead launch, derives-from research links, bead read, and clan summary | ◐ in_progress | medium | 2026-12-18 | 0 | 0 |
+| [sase-208.6](sase-208.6.md) | Implement Legend Review modal, R research preview, inbox badges, and Plans/Beads/Agents TUI surfaces | ◐ in_progress | medium | 2026-12-18 | 0 | 0 |
+| [sase-208.7](sase-208.7.md) | Add legend CLI support, stats rendering, /sase\_plan skill guidance, and opt-in memory updates | ◐ in_progress | small | 2026-12-18 | 0 | 0 |
+| [sase-208.8](sase-208.8.md) | Add sase-1yx-shaped end-to-end legend tests and verify TUI visual snapshots | ◐ in_progress | small | 2026-12-18 | 0 | 0 |
+
+## Lineage
+
+```mermaid
+flowchart TD
+    n0["sase-208: Legend Plan Tier (tier: legend) [in_progress]"]
+    n1["sase-208.1: Add PlanTier::Legend validation and plan discovery in sase-core [in_progress]"]
+    n2["sase-208.2: Add legend autonomy, @xlarge floor, phase Done-close guard, status buckets, and stats in sase-core [in_progress]"]
+    n3["sase-208.3: Ratchet sase-core pin and add Python legend tier, presentation, config, and display primitives [in_progress]"]
+    n4["sase-208.4: Wire host research guards, nesting ban, @xlarge escalation, and EpicApproval legend gate transport [in_progress]"]
+    n5["sase-208.5: Preserve legend tier through bead launch, derives-from research links, bead read, and clan summary [in_progress]"]
+    n6["sase-208.6: Implement Legend Review modal, R research preview, inbox badges, and Plans/Beads/Agents TUI surfaces [in_progress]"]
+    n7["sase-208.7: Add legend CLI support, stats rendering, /sase_plan skill guidance, and opt-in memory updates [in_progress]"]
+    n8["sase-208.8: Add sase-1yx-shaped end-to-end legend tests and verify TUI visual snapshots [in_progress]"]
+    n0 --> n1
+    n0 --> n2
+    n0 --> n3
+    n0 --> n4
+    n0 --> n5
+    n0 --> n6
+    n0 --> n7
+    n0 --> n8
+    n1 -.-> n3
+    n2 -.-> n3
+    n3 -.-> n4
+    n3 -.-> n5
+    n3 -.-> n6
+    n3 -.-> n7
+    n4 -.-> n8
+    n5 -.-> n8
+    n6 -.-> n8
+    n7 -.-> n8
+```
