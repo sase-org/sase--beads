@@ -7,6 +7,24 @@
 **Created:** 2026-12-18 13:38:19 EST
 **Plan:** [202612/finish\_research\_publication\_recovery.md](https://github.com/sase-org/sase--plans/blob/main/202612/finish_research_publication_recovery.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/finish_research_publication_recovery.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202612/finish_research_publication_recovery.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Research publication preserves historical records across migration and replay, rolls back interrupted changes, and only settles the selected linked requests after a successful publication.
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-205.3.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-205.3.land/README.md) | [sase-205.3](sase-205.3.md) | 0 |

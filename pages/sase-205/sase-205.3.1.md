@@ -14,3 +14,9 @@ transaction: repair rollback, manifest omission, cache and error attribution gap
 ## Dependencies
 
 - **Blocks:** [sase-205.3.3](sase-205.3.3.md) ◐ · ⧖ 2026-12-18
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-205.3.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-205.3.1/README.md) | [sase-205.3.1](sase-205.3.1.md) | 0 |

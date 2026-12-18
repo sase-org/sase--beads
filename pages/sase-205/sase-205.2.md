@@ -32,3 +32,15 @@ sharding: map research.* runs to per-swarm research.<slug> publication hoods, no
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`685afa3`](https://github.com/sase-org/sase/commit/685afa31c6dd0caceaf9a4099f31673dfdf197b3) | feat(agents-sync): shard research publications by swarm | [sase-205.2](sase-205.2.md) | 2026-12-18 13:07:33 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-205.2][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-205.2/README.md
+
+<!-- sase:referenced-by:end -->

@@ -14,3 +14,15 @@ history: preserve migrated links and session commits, refuse ambiguous replay la
 ## Dependencies
 
 - **Blocks:** [sase-205.3.3](sase-205.3.3.md) ◐ · ⧖ 2026-12-18
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-205.3.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-205.3.2.md) | [sase-205.3.2](sase-205.3.2.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`7be3405`](https://github.com/sase-org/sase/commit/7be3405f29807b49bec49a0247b4c21699bfbac6) | fix(agents-sync): preserve relationships and session history through replay recovery | [sase-205.3.2](sase-205.3.2.md) | 2026-12-18 15:14:38 EST |

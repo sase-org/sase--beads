@@ -15,3 +15,9 @@ linked: make legacy lookup order independent, cover disjoint routing and full li
 
 - **Depends on:** [sase-205.3.1](sase-205.3.1.md) ◐ · ⧖ 2026-12-18
 - **Depends on:** [sase-205.3.2](sase-205.3.2.md) ◐ · ⧖ 2026-12-18
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-205.3.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-205.3.3/README.md) | [sase-205.3.3](sase-205.3.3.md) | 0 |
