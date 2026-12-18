@@ -14,3 +14,9 @@ core-policy-runtime: add legend_plan privileged autonomy, EscalationTrigger::Leg
 ## Dependencies
 
 - **Blocks:** [sase-208.3](sase-208.3.md) ◐ · ⧖ 2026-12-18
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-208.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-208.2/README.md) | [sase-208.2](sase-208.2.md) | 0 |

@@ -17,3 +17,9 @@ e2e-integration-snapshots: add end-to-end integration tests across proposal, gat
 - **Depends on:** [sase-208.5](sase-208.5.md) ◐ · ⧖ 2026-12-18
 - **Depends on:** [sase-208.6](sase-208.6.md) ◐ · ⧖ 2026-12-18
 - **Depends on:** [sase-208.7](sase-208.7.md) ◐ · ⧖ 2026-12-18
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-208.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-208.8/README.md) | [sase-208.8](sase-208.8.md) | 0 |

@@ -15,3 +15,9 @@ beads-archive-links: preserve tier: legend during archive and bead launch, deriv
 
 - **Depends on:** [sase-208.3](sase-208.3.md) ◐ · ⧖ 2026-12-18
 - **Blocks:** [sase-208.8](sase-208.8.md) ◐ · ⧖ 2026-12-18
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-208.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-208.5/README.md) | [sase-208.5](sase-208.5.md) | 0 |
