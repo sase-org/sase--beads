@@ -19,4 +19,10 @@ privacy: drive all three modes and redo through the mixed sandbox, scan all outp
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1yx.8.1.8.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.8.1.8.1.6/README.md) | [sase-1yx.8.1.8.1.6](sase-1yx.8.1.8.1.6.md) | 0 |
+| [bbugyi200.athena.sase-1yx.8.1.8.1.6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.8.1.8.1.6.md) | [sase-1yx.8.1.8.1.6](sase-1yx.8.1.8.1.6.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`d730778`](https://github.com/sase-org/sase/commit/d730778bb82cbe3b34778e7df92c61e5c9f5f67f) | fix(bead): redact Bob task titles from launch output | [sase-1yx.8.1.8.1.6](sase-1yx.8.1.8.1.6.md) | 2026-12-18 05:57:20 EST |
