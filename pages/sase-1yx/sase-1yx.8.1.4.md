@@ -19,7 +19,7 @@ bridge-research: build #agent_research first — add default-off bob_sase.modes 
 
 - **Depends on:** [sase-1yx.8.1.2](sase-1yx.8.1.2.md) ✓ · ⧖ 2026-12-17
 - **Depends on:** [sase-1yx.8.1.3](sase-1yx.8.1.3.md) ✓ · ⧖ 2026-12-17
-- **Blocks:** [sase-1yx.8.1.5](sase-1yx.8.1.5.md) ◐ · ⧖ 2026-12-17
+- **Blocks:** [sase-1yx.8.1.5](sase-1yx.8.1.5.md) ✓ · ⧖ 2026-12-17
 
 ## Agents
 
@@ -32,3 +32,15 @@ bridge-research: build #agent_research first — add default-off bob_sase.modes 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-bob | [`sase-bob@1d29316`](https://github.com/bobs-org/sase-bob/commit/1d293163231ab6faf188b784c296998e80bba6a6) | feat(research): add multi-store visibility, ledger v6, and #agent\_research dispatch | [sase-1yx.8.1.4](sase-1yx.8.1.4.md) | 2026-12-17 19:48:04 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1yx.8.1.4][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.8.1.4/README.md
+
+<!-- sase:referenced-by:end -->

@@ -13,7 +13,7 @@ prove: real debug bob + source sase/sase-core + sase-research-artifacts + bob_re
 
 ## Dependencies
 
-- **Depends on:** [sase-1yx.8.1.5](sase-1yx.8.1.5.md) ◐ · ⧖ 2026-12-17
+- **Depends on:** [sase-1yx.8.1.5](sase-1yx.8.1.5.md) ✓ · ⧖ 2026-12-17
 - **Depends on:** [sase-1yx.8.1.7](sase-1yx.8.1.7.md) ◐ · ⧖ 2026-12-17
 
 ## Agents
