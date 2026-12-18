@@ -16,7 +16,7 @@ Ship a research-backed, human-gated tier: legend for multi-epic programs (2+ xla
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [sase-208.1](sase-208.1.md) | Add PlanTier::Legend validation and plan discovery in sase-core | ✓ closed | medium | 2026-12-18 | 1 | 1 |
-| [sase-208.2](sase-208.2.md) | Add legend autonomy, @xlarge floor, phase Done-close guard, status buckets, and stats in sase-core | ◐ in_progress | medium | 2026-12-18 | 1 | 0 |
+| [sase-208.2](sase-208.2.md) | Add legend autonomy, @xlarge floor, phase Done-close guard, status buckets, and stats in sase-core | ✓ closed | medium | 2026-12-18 | 1 | 1 |
 | [sase-208.3](sase-208.3.md) | Ratchet sase-core pin and add Python legend tier, presentation, config, and display primitives | ◐ in_progress | medium | 2026-12-18 | 1 | 0 |
 | [sase-208.4](sase-208.4.md) | Wire host research guards, nesting ban, @xlarge escalation, and EpicApproval legend gate transport | ◐ in_progress | medium | 2026-12-18 | 1 | 0 |
 | [sase-208.5](sase-208.5.md) | Preserve legend tier through bead launch, derives-from research links, bead read, and clan summary | ◐ in_progress | medium | 2026-12-18 | 1 | 0 |
@@ -30,7 +30,7 @@ Ship a research-backed, human-gated tier: legend for multi-epic programs (2+ xla
 flowchart TD
     n0["sase-208: Legend Plan Tier (tier: legend) [in_progress]"]
     n1["sase-208.1: Add PlanTier::Legend validation and plan discovery in sase-core [closed]"]
-    n2["sase-208.2: Add legend autonomy, @xlarge floor, phase Done-close guard, status buckets, and stats in sase-core [in_progress]"]
+    n2["sase-208.2: Add legend autonomy, @xlarge floor, phase Done-close guard, status buckets, and stats in sase-core [closed]"]
     n3["sase-208.3: Ratchet sase-core pin and add Python legend tier, presentation, config, and display primitives [in_progress]"]
     n4["sase-208.4: Wire host research guards, nesting ban, @xlarge escalation, and EpicApproval legend gate transport [in_progress]"]
     n5["sase-208.5: Preserve legend tier through bead launch, derives-from research links, bead read, and clan summary [in_progress]"]
@@ -62,7 +62,7 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-208.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-208.1/README.md) | [sase-208.1](sase-208.1.md) | 1 |
-| [bbugyi200.athena.sase-208.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-208.2/README.md) | [sase-208.2](sase-208.2.md) | 0 |
+| [bbugyi200.athena.sase-208.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-208.2/README.md) | [sase-208.2](sase-208.2.md) | 1 |
 | [bbugyi200.athena.sase-208.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-208.3/README.md) | [sase-208.3](sase-208.3.md) | 0 |
 | [bbugyi200.athena.sase-208.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-208.4/README.md) | [sase-208.4](sase-208.4.md) | 0 |
 | [bbugyi200.athena.sase-208.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-208.5/README.md) | [sase-208.5](sase-208.5.md) | 0 |
@@ -76,3 +76,16 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@d9d2a2f`](https://github.com/sase-org/sase-core/commit/d9d2a2f10f2182a470327bc91dba71a2db55f201) | feat(plan): add PlanTier::Legend validation and plan discovery | [sase-208.1](sase-208.1.md) | 2026-12-18 11:14:36 EST |
+| sase-core | [`sase-core@c16a27b`](https://github.com/sase-org/sase-core/commit/c16a27baa9e0896b9c38454c8a704d2e67738d64) | feat(core): add legend plan runtime policy and stats | [sase-208.2](sase-208.2.md) | 2026-12-18 11:26:56 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-208.1][1] | Confirm epic phases and ensure no epic-level notes affect sase-208.1 | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-208.1/README.md
+
+<!-- sase:referenced-by:end -->

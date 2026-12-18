@@ -14,7 +14,7 @@ host-tier-foundation: ratchet sase-core-revision.txt, add is_multi_phase_tier(),
 ## Dependencies
 
 - **Depends on:** [sase-208.1](sase-208.1.md) ✓ · ⧖ 2026-12-18
-- **Depends on:** [sase-208.2](sase-208.2.md) ◐ · ⧖ 2026-12-18
+- **Depends on:** [sase-208.2](sase-208.2.md) ✓ · ⧖ 2026-12-18
 - **Blocks:** [sase-208.4](sase-208.4.md) ◐ · ⧖ 2026-12-18
 - **Blocks:** [sase-208.5](sase-208.5.md) ◐ · ⧖ 2026-12-18
 - **Blocks:** [sase-208.6](sase-208.6.md) ◐ · ⧖ 2026-12-18
