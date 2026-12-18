@@ -13,7 +13,7 @@ surfaces: display top-level `model` in `PlanDisplay`, `sase plan show`, `PlanApp
 
 ## Dependencies
 
-- **Depends on:** [sase-204.1](sase-204.1.md) ◐ · ⧖ 2026-12-18
+- **Depends on:** [sase-204.1](sase-204.1.md) ✓ · ⧖ 2026-12-18
 - **Depends on:** [sase-204.2](sase-204.2.md) ◐ · ⧖ 2026-12-18
 
 ## Agents

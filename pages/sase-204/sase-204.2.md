@@ -11,9 +11,13 @@
 
 validation: validate `plan.model` and `phases[].model` via `classify_model_value` during `sase plan validate`, `sase plan propose`, live-gate preflight, and direct approval while leaving archived-mode committed-plan sweeps untouched.
 
+## Notes
+
+[2026-12-18T17:05:14Z · sase-204.2--1] --list
+
 ## Dependencies
 
-- **Depends on:** [sase-204.1](sase-204.1.md) ◐ · ⧖ 2026-12-18
+- **Depends on:** [sase-204.1](sase-204.1.md) ✓ · ⧖ 2026-12-18
 - **Blocks:** [sase-204.3](sase-204.3.md) ◐ · ⧖ 2026-12-18
 - **Blocks:** [sase-204.4](sase-204.4.md) ◐ · ⧖ 2026-12-18
 
@@ -21,4 +25,10 @@ validation: validate `plan.model` and `phases[].model` via `classify_model_value
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-204.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-204.2/README.md) | [sase-204.2](sase-204.2.md) | 0 |
+| [bbugyi200.athena.sase-204.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-204.2.md) | [sase-204.2](sase-204.2.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`a99006d`](https://github.com/sase-org/sase/commit/a99006db9e9e09a3f61eff91c70518765e24adfe) | feat(plan): validate plan frontmatter models at authoring and approval preflight | [sase-204.2](sase-204.2.md) | 2026-12-18 13:13:26 EST |

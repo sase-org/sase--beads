@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-204](README.md) / sase-204.1
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.77.plan](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.research.77.plan.md) · **Assignee:** `sase-204.1` · **Size:** medium
-**Created:** 2026-12-18 08:46:59 EST
+**Created:** 2026-12-18 08:46:59 EST · **Closed:** 2026-12-18 10:17:39 EST
 **Plan:** [202612/tale\_explicit\_model\_routing.md](https://github.com/sase-org/sase--plans/blob/main/202612/tale_explicit_model_routing.md)
 
 ## Description
@@ -16,6 +16,8 @@ routing: wire `plan.model` in tale follow-up routing, strip epic land `model` on
 [2026-12-18T14:01:40Z · sase-204.1] Phase 1 routing/guard/formatting implemented. just fix passed. No leftover --epic-symbol rows. just check handed to prepared host completion.
 
 [2026-12-18T14:17:25Z · sase-204.1--1] Recovery: replaced private _ValidatedPlan import with an in-file Protocol, then allowlisted TaleFollowupModelRoute and validated_tale_followup_model_route on sase-204.3 until the surfaces phase consumes them.
+
+[2026-12-18T15:17:39Z · sase-204.1--mon-0] Closed by explicit `sase stitch create -B close` after create_commit landed cb4234bd8e ("feat(plan): honor tale plan.model in follow-up routing"). The commit author requested bead completion after verifying the bead scope. Reopen with `sase bead open sase-204.1` if more work remains.
 
 ## Dependencies
 
