@@ -14,7 +14,7 @@ e2e-integration-snapshots: add end-to-end integration tests across proposal, gat
 ## Dependencies
 
 - **Depends on:** [sase-208.4](sase-208.4.md) ◐ · ⧖ 2026-12-18
-- **Depends on:** [sase-208.5](sase-208.5.md) ◐ · ⧖ 2026-12-18
+- **Depends on:** [sase-208.5](sase-208.5.md) ✓ · ⧖ 2026-12-18
 - **Depends on:** [sase-208.6](sase-208.6.md) ◐ · ⧖ 2026-12-18
 - **Depends on:** [sase-208.7](sase-208.7.md) ◐ · ⧖ 2026-12-18
 

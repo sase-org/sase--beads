@@ -20,4 +20,4 @@ cli-stats-skills-docs: update sase plan validate/list/show/search/approve CLI, r
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-208.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-208.7/README.md) | [sase-208.7](sase-208.7.md) | 0 |
+| [bbugyi200.athena.sase-208.7](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-208.7.md) | [sase-208.7](sase-208.7.md) | 0 |

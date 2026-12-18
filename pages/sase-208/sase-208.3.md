@@ -24,7 +24,7 @@ host-tier-foundation: ratchet sase-core-revision.txt, add is_multi_phase_tier(),
 - **Depends on:** [sase-208.1](sase-208.1.md) ✓ · ⧖ 2026-12-18
 - **Depends on:** [sase-208.2](sase-208.2.md) ✓ · ⧖ 2026-12-18
 - **Blocks:** [sase-208.4](sase-208.4.md) ◐ · ⧖ 2026-12-18
-- **Blocks:** [sase-208.5](sase-208.5.md) ◐ · ⧖ 2026-12-18
+- **Blocks:** [sase-208.5](sase-208.5.md) ✓ · ⧖ 2026-12-18
 - **Blocks:** [sase-208.6](sase-208.6.md) ◐ · ⧖ 2026-12-18
 - **Blocks:** [sase-208.7](sase-208.7.md) ◐ · ⧖ 2026-12-18
 
@@ -47,7 +47,9 @@ host-tier-foundation: ratchet sase-core-revision.txt, add is_multi_phase_tier(),
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-204.2--2][1] | Check if sase-208.3 has closed and landed on origin/master | 2 |
+| read-by | [agent:sase-208.3][2] | Need notes, design details, and remaining work | 6 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-204.2.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-208.3/README.md
 
 <!-- sase:referenced-by:end -->
