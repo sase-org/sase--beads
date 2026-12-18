@@ -32,7 +32,7 @@ Every blocking Master Gate and Full CI / qualification failure is fixed, the fiv
 | [sase-1zz.1](sase-1zz.1.md) | Abandon unrecoverable sealed candidates in sase-core's release steward policy | ✓ closed | medium | 2026-12-17 | 1 | 1 |
 | [sase-1zz.2](sase-1zz.2.md) | Fix deterministic Master Gate and recurring Full CI / qualification failures | ✓ closed | medium | 2026-12-17 | 1 | 1 |
 | [sase-1zz.3](sase-1zz.3.md) | Repair release.yml, steward draft/merge-commit handling, and bump sase-core pin | ✓ closed | medium | 2026-12-17 | 1 | 1 |
-| [sase-1zz.4](sase-1zz.4.md) | Publish sase-core, abandon burned v0.19.0, refresh PR | ◐ in_progress | medium | 2026-12-17 | 1 | 2 |
+| [sase-1zz.4](sase-1zz.4.md) | Publish sase-core, abandon burned v0.19.0, refresh PR | ◐ in_progress | medium | 2026-12-17 | 1 | 3 |
 | [sase-1zz.5](sase-1zz.5.md) | Merge release PR, publish through the steward train, and verify sase on PyPI | ◐ in_progress | medium | 2026-12-17 | 1 | 0 |
 
 ## Lineage
@@ -63,7 +63,7 @@ flowchart TD
 | [bbugyi200.athena.sase-1zz.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zz.1/README.md) | [sase-1zz.1](sase-1zz.1.md) | 1 |
 | [bbugyi200.athena.sase-1zz.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zz.2/README.md) | [sase-1zz.2](sase-1zz.2.md) | 1 |
 | [bbugyi200.athena.sase-1zz.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zz.3/README.md) | [sase-1zz.3](sase-1zz.3.md) | 1 |
-| [bbugyi200.athena.sase-1zz.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1zz.4.md) | [sase-1zz.4](sase-1zz.4.md) | 2 |
+| [bbugyi200.athena.sase-1zz.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1zz.4.md) | [sase-1zz.4](sase-1zz.4.md) | 3 |
 | [bbugyi200.athena.sase-1zz.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zz.5/README.md) | [sase-1zz.5](sase-1zz.5.md) | 0 |
 | [bbugyi200.athena.sase-1zz.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zz.land/README.md) | [sase-1zz](README.md) | 0 |
 
@@ -76,6 +76,7 @@ flowchart TD
 | sase | [`d611a69`](https://github.com/sase-org/sase/commit/d611a69e163ab68b5d9cd416e215740e325870f9) | fix(ci): resolve master-gate, GC, timing, native swap, and visual CI failures | [sase-1zz.2](sase-1zz.2.md) | 2026-12-17 18:45:42 EST |
 | sase | [`1b0e21d`](https://github.com/sase-org/sase/commit/1b0e21d8c842dde9b377d33490559a32451fcc69) | fix(tests): mock launch\_selection target availability in agy effort tests | [sase-1zz.4](sase-1zz.4.md) | 2026-12-17 19:36:07 EST |
 | sase | [`473691b`](https://github.com/sase-org/sase/commit/473691b10aba4234f62a323d787efb8f86cfcb00) | fix(release): accept refs/tags/ prefix in sealed manifest abandonment check | [sase-1zz.4](sase-1zz.4.md) | 2026-12-17 20:02:51 EST |
+| sase | [`27fb454`](https://github.com/sase-org/sase/commit/27fb4546e337836fad4257441ae5f3c32baf915f) | fix(release): skip release-run attempt check for abandoned and veto observations | [sase-1zz.4](sase-1zz.4.md) | 2026-12-17 21:14:27 EST |
 
 <!-- sase:referenced-by:start -->
 
