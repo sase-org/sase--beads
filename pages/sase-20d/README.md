@@ -1,0 +1,47 @@
+# Bead: sase-20d — Unify SASE-to-Bob task claiming across
+
+[Bead Pages](../README.md) / sase-20d
+
+**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.9p.plan](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.research.9p.plan.md) · **Assignee:** `sase-20d.land`
+**Created:** 2026-12-18 13:51:15 EST
+**Plan:** [202612/bob\_task\_bead\_claim.md](https://github.com/sase-org/sase--plans/blob/main/202612/bob_task_bead_claim.md)
+
+## Description
+
+Attach active SASE workers to Obsidian Bob tasks through one guarded sase bob claim engine so #bob(...) and /bob_task_bead deliver full origin: dispatch Agent Cards, enforced evidence, and truthful Review on the writer host without double-launching or mutating on refusal.
+
+## Phases
+
+| Bead | Title | Status | Size | Created | Agents | Commits |
+|---|---|---|---|---|---:|---:|
+| [sase-20d.1](sase-20d.1.md) | SASE assigned-bead fallback, atomic turn binding, and work\_research fix | ◐ in_progress | medium | 2026-12-18 | 0 | 0 |
+| [sase-20d.2](sase-20d.2.md) | Ledger v7 attached-worker schema and sase\_api adapters | ◐ in_progress | medium | 2026-12-18 | 0 | 0 |
+| [sase-20d.3](sase-20d.3.md) | Guarded sase bob claim engine and CLI | ◐ in_progress | medium | 2026-12-18 | 0 | 0 |
+| [sase-20d.4](sase-20d.4.md) | Harvest and reactions support for attached workers | ◐ in_progress | medium | 2026-12-18 | 0 | 0 |
+| [sase-20d.5](sase-20d.5.md) | Fallback plugin skill and upgraded | ◐ in_progress | medium | 2026-12-18 | 0 | 0 |
+| [sase-20d.6](sase-20d.6.md) | End-to-end and safety verification suite for sase bob claim | ◐ in_progress | medium | 2026-12-18 | 0 | 0 |
+
+## Lineage
+
+```mermaid
+flowchart TD
+    n0["sase-20d: Unify SASE-to-Bob task claiming across [in_progress]"]
+    n1["sase-20d.1: SASE assigned-bead fallback, atomic turn binding, and work_research fix [in_progress]"]
+    n2["sase-20d.2: Ledger v7 attached-worker schema and sase_api adapters [in_progress]"]
+    n3["sase-20d.3: Guarded sase bob claim engine and CLI [in_progress]"]
+    n4["sase-20d.4: Harvest and reactions support for attached workers [in_progress]"]
+    n5["sase-20d.5: Fallback plugin skill and upgraded [in_progress]"]
+    n6["sase-20d.6: End-to-end and safety verification suite for sase bob claim [in_progress]"]
+    n0 --> n1
+    n0 --> n2
+    n0 --> n3
+    n0 --> n4
+    n0 --> n5
+    n0 --> n6
+    n1 -.-> n2
+    n2 -.-> n3
+    n3 -.-> n4
+    n4 -.-> n5
+    n5 -.-> n6
+```
