@@ -13,4 +13,10 @@ sharding: map research.* runs to per-swarm research.<slug> publication hoods, no
 
 ## Dependencies
 
-- **Depends on:** [sase-205.1](sase-205.1.md) ◐ · ⧖ 2026-12-18
+- **Depends on:** [sase-205.1](sase-205.1.md) ✓ · ⧖ 2026-12-18
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-205.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-205.2/README.md) | [sase-205.2](sase-205.2.md) | 0 |
