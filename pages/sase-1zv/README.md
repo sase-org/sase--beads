@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-1zv
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.72.plan](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.research.72.plan.md) · **Assignee:** `sase-1zv.land`
-**Created:** 2026-12-17 11:36:44 EST
+**Created:** 2026-12-17 11:36:44 EST · **Closed:** 2026-12-18 00:49:03 EST
 **Plan:** [202612/statistics\_view\_picker.md](https://github.com/sase-org/sase--plans/blob/main/202612/statistics_view_picker.md)
 
 <!-- sase:links:start -->
@@ -14,14 +14,24 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202612/statistics_view_picker.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:sase-202][2] | Found by the lander reviewing sase-1zv.4. Both touch the Footprint reference, with the new picker cold example reserved for the landing. |
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/statistics_view_picker.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-202/README.md
 
 <!-- sase:links:end -->
 
 ## Description
 
 Replace the crowded Statistics strip with a searchable picker that keeps familiar jumps fast and always shows data for the selected scope.
+
+## Notes
+
+[2026-12-18T03:03:04Z · sase-1zv.land] Landing audit and triage at bfccc249e8. Read the approved Statistics picker plan, all four done phases and all their notes. No prior epic notes, PROPOSED FOLLOW-UP or NO COMMIT entries, declined proposals, or independent issues to file. Verified .1 f874800ce8, .2 e98a9feb1e, .3 6628e7a1d7/19997650f1/e684bf2608, .4 bfccc249e8 against both_jump, last_session, pager, palette later and strip_labels remove. Reviewed 15 other commits from the first epic commit through master plus the three between creation and that commit. d611a69e16 refreshed 29 Statistics goldens, 28 subsequently refreshed in e684bf2608 and help retained. d8901c9dba edits the landing prompt only in default_config.yml. No missed integration or competing picker. No parent link or epic symbols. All 278 focused tests passed. Further checks found epic acceptance gaps to finish by tale before normal close. Mixed-token searches like pj code raise ValueError, hiding before debounce loses the Perf load, queued Backspace then 4 can leave p in the filter, light-theme selection and clipped legends need repair, and the Footprint guide incorrectly promises cold selects a lens. These belong to the original scope.
+
+[2026-12-18T03:09:28Z · sase-1zv.land] Follow-up triage addendum after loading the documentation examples. No phase proposals or declines. The lander independently found pre-existing handwritten Statistics controls drift while reviewing sase-1zv.4. Both YAML examples assign Macro focus to Footprint Cut (x) and revert to m. Telemetry also rejects literal bracket key names. The same errors predate this epic at 108bd4a106. Filed small bug sase-202, ready with file:explicit:8261553c7d9e4394a33b2352 and related links. Closed sase-od fixed different Admin Center tab numbers. No duplicate or causal active epic. Keep the newly introduced cold picker instruction in the landing tale.
+
+[2026-12-18T05:49:03Z · sase-1zv.land] Verified all four phases, reviewer choices (both_jump, last_session, pager, palette later, strip_labels remove), mixed-token searches, ordered burst input, resumed interrupted/stale loads, visible selection marker/14% surface tint across light and dark themes, responsive layout/legend fitting, corrected Footprint example, targeted visual PNG updates (local TZ and TZ=UTC --check clean across 32 Statistics snapshots), live TUI captures, and full lint + sase tool run check pass. Reviewed master at bfccc249e8 (no new commits, no parent link, no epic symbols, no child proposals or missing commits). Independent pre-existing control docs drift tracked in sase-202.
 
 ## Phases
 
@@ -36,7 +46,7 @@ Replace the crowded Statistics strip with a searchable picker that keeps familia
 
 ```mermaid
 flowchart TD
-    n0["sase-1zv: Switch Statistics views by name, metric, or shortcut [in_progress]"]
+    n0["sase-1zv: Switch Statistics views by name, metric, or shortcut [closed]"]
     n1["sase-1zv.1: Prevent stale results when switching Statistics views [closed]"]
     n2["sase-1zv.2: Build and test the searchable Statistics picker [closed]"]
     n3["sase-1zv.3: Connect the picker, header, history, shortcuts and help [closed]"]
@@ -58,7 +68,7 @@ flowchart TD
 | [bbugyi200.athena.sase-1zv.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zv.2/README.md) | [sase-1zv.2](sase-1zv.2.md) | 1 |
 | [bbugyi200.athena.sase-1zv.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1zv.3.md) | [sase-1zv.3](sase-1zv.3.md) | 3 |
 | [bbugyi200.athena.sase-1zv.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1zv.4.md) | [sase-1zv.4](sase-1zv.4.md) | 1 |
-| [bbugyi200.athena.sase-1zv.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zv.land/README.md) | [sase-1zv](README.md) | 0 |
+| [bbugyi200.athena.sase-1zv.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1zv.land.md) | [sase-1zv](README.md) | 1 |
 
 ## Commits
 
@@ -70,3 +80,4 @@ flowchart TD
 | sase | [`1999765`](https://github.com/sase-org/sase/commit/19997650f11bf218150e9bc6fa3940b40b962c9f) | fix(statistics): use ancestors membership for focus guard | [sase-1zv.3](sase-1zv.3.md) | 2026-12-17 15:20:51 EST |
 | sase | [`e684bf2`](https://github.com/sase-org/sase/commit/e684bf2608003ba30a29e9f48839126ae023ea98) | fix(stats): finish picker navigation, responsive header, and session wiring | [sase-1zv.3](sase-1zv.3.md) | 2026-12-17 20:15:49 EST |
 | sase | [`bfccc24`](https://github.com/sase-org/sase/commit/bfccc249e8e85cc27993796d54a266087e9f9b9d) | feat(statistics): add picker coverage and docs | [sase-1zv.4](sase-1zv.4.md) | 2026-12-17 21:54:05 EST |
+| sase | [`aa98cad`](https://github.com/sase-org/sase/commit/aa98cadc0ab5e6e724a4d1a9e2a8775493bb16ad) | fix(statistics): finish view picker search, input, loading, contrast, and docs | [sase-1zv](README.md) | 2026-12-18 00:53:02 EST |

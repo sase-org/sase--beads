@@ -30,3 +30,15 @@ acceptance: Exercise terminal input, worker races and small screens, add picker 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`bfccc24`](https://github.com/sase-org/sase/commit/bfccc249e8e85cc27993796d54a266087e9f9b9d) | feat(statistics): add picker coverage and docs | [sase-1zv.4](sase-1zv.4.md) | 2026-12-17 21:54:05 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1zv.4--1][1] | Need current phase scope and notes before completing the screenshot refresh | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1zv.4.md
+
+<!-- sase:referenced-by:end -->
