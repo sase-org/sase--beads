@@ -20,7 +20,7 @@ bridge-plan-preview: add #agent_plan intake, size=large drafting, and harvest (N
 ## Dependencies
 
 - **Depends on:** [sase-1yx.8.1.4](sase-1yx.8.1.4.md) ✓ · ⧖ 2026-12-17
-- **Blocks:** [sase-1yx.8.1.6](sase-1yx.8.1.6.md) ◐ · ⧖ 2026-12-17
+- **Blocks:** [sase-1yx.8.1.6](sase-1yx.8.1.6.md) ✓ · ⧖ 2026-12-17
 - **Blocks:** [sase-1yx.8.1.8](sase-1yx.8.1.8.md) ◐ · ⧖ 2026-12-17
 
 ## Agents
@@ -34,3 +34,15 @@ bridge-plan-preview: add #agent_plan intake, size=large drafting, and harvest (N
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-bob | [`sase-bob@85289a9`](https://github.com/bobs-org/sase-bob/commit/85289a91bc5a6a2420035301f9ec6e08049a3b85) | feat(bob-sase): add plan lifecycle and privacy preview commands | [sase-1yx.8.1.5](sase-1yx.8.1.5.md) | 2026-12-17 20:31:10 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1yx.8.1.5][1] | Need the phase scope, notes, and design file before implementation | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.8.1.5/README.md
+
+<!-- sase:referenced-by:end -->
