@@ -33,3 +33,15 @@ followup-and-recovery-readers: ratchet sase-core-revision.txt if needed, filter 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`d9e3bec`](https://github.com/sase-org/sase/commit/d9e3bec5d21a2346bd9e2f03bf0397067303de16) | feat(llm-provider): guard follow-up readers against unhonored effort | [sase-1zy.3](sase-1zy.3.md) | 2026-12-17 18:57:39 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1zy.3][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zy.3/README.md
+
+<!-- sase:referenced-by:end -->

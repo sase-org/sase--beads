@@ -44,7 +44,9 @@ honoured-effort-writers: add honoured_reasoning_effort in the provider registry 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1zy.2][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-1zy.3][2] | Need phase 2 scope to avoid redo | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1zy.2.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zy.3/README.md
 
 <!-- sase:referenced-by:end -->
