@@ -20,7 +20,7 @@ research: drive #agent_research through both admission paths and the installed s
 ## Dependencies
 
 - **Depends on:** [sase-1yx.8.1.8.1.1](sase-1yx.8.1.8.1.1.md) ✓ · ⧖ 2026-12-17
-- **Blocks:** [sase-1yx.8.1.8.1.3](sase-1yx.8.1.8.1.3.md) ◐ · ⧖ 2026-12-17
+- **Blocks:** [sase-1yx.8.1.8.1.3](sase-1yx.8.1.8.1.3.md) ✓ · ⧖ 2026-12-17
 
 ## Agents
 
