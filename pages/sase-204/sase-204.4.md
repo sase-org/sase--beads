@@ -11,6 +11,10 @@
 
 docs: update `sase plan validate --explain` tale guidance and five reference docs, plus the decision-gated `/sase_plan` skill template and `sase_sizes.md` memory template updates.
 
+## Notes
+
+[2026-12-18T21:48:28Z · sase-204.4--2] PROPOSED FOLLOW-UP: test_failure_json_envelope_has_core_parity still expects expected_schema.fields[0].type == 'tale | epic', but the ahead sase-core 0.46.9 checkout emits 'tale | epic | legend'. Reproduced on this tree after the docs-phase just check (KNOWN, first seen before sase-204). Update the Python assertion to match the live core schema; out of scope for the docs phase.
+
 ## Dependencies
 
 - **Depends on:** [sase-204.2](sase-204.2.md) ✓ · ⧖ 2026-12-18
@@ -19,4 +23,22 @@ docs: update `sase plan validate --explain` tale guidance and five reference doc
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-204.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-204.4.md) | [sase-204.4](sase-204.4.md) | 0 |
+| [bbugyi200.athena.sase-204.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-204.4.md) | [sase-204.4](sase-204.4.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`6bc5963`](https://github.com/sase-org/sase/commit/6bc596313dc5eb99a38fee1b0d778a4c013dbd1b) | docs(plan): document tale model routing in explain, reference, skill, and sizes | [sase-204.4](sase-204.4.md) | 2026-12-18 16:52:05 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-204.3--1][1] | Need phase 4 scope to decide epic-symbol re-key target | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-204.3.md
+
+<!-- sase:referenced-by:end -->
