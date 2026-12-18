@@ -64,8 +64,10 @@ rollback:  turn the re-arm job off with its config switch, then reinstall the
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1yx.2.1.land][1] | Need the parent link and confirm the cascade closed the rails phase | 2 |
+| read-by | [agent:research.78.cdx][1] | Verify whether the large support phase produced a child epic and what closed it | 2 |
+| read-by | [agent:sase-1yx.2.1.land][2] | Need the parent link and confirm the cascade closed the rails phase | 2 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.land/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.78.cdx/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.land/README.md
 
 <!-- sase:referenced-by:end -->

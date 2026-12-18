@@ -39,12 +39,14 @@ real-mix: plan and land loop epic 4; #agent_plan through epic land, #agent_resea
 | read-by | [agent:1nm][2] | Inspect Epic 4 bead | 1 |
 | read-by | [agent:1nn][3] | Inspect Epic 4 phase bead to understand Agents dash and modes baseline before Epic 5 | 1 |
 | read-by | [agent:1no][4] | Read Epic 4 (Real mix) phase bead covering Agents dash | 1 |
-| read-by | [agent:sase-1yx.8.1.5][5] | Need inherited Bob-loop phase context and decisions | 1 |
+| read-by | [agent:research.78.cdx][5] | Check that the active mockup reflects the right nested IDs and dependency data | 2 |
+| read-by | [agent:sase-1yx.8.1.5][6] | Need inherited Bob-loop phase context and decisions | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1nh/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1nm/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1nn/README.md
 [4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1no/README.md
-[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.8.1.5/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.78.cdx/README.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.8.1.5/README.md
 
 <!-- sase:referenced-by:end -->

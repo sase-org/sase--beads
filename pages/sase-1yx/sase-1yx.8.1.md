@@ -25,6 +25,10 @@ _Plus 6 automatic references — see [Referenced By](#referenced-by)._
 
 Land #agent_research (lead-only binding, canonical file:explicit registration into the research-highlights / #ref flow), #agent_plan (plan gate as Needs you, child epic as Epic · k/n, opt-in delegated parent close for bob tasks only), Task Card Delegate with route and visibility preview, the Agents dash grouped by delegation, and multi-store private life-area verification — all inert behind default-off switches until rollout-4.
 
+## Notes
+
+[2026-12-18T13:34:11Z · sase-1yx.8.1.8.1.land--1] DISCOVERED ISSUE: Clean-base sase-bob guarded check (env -u BOB_E2E_BIN sase tool run check, tool run 1fee911dd3754a547dad2f01bd5576d4; also reproduced on clean base across child phases sase-1yx.8.1.8.1.1 through sase-1yx.8.1.8.1.6, e.g. 58d7efea5523e99e7addbf9775cbefd1 and 9790877d3d8b1a53a7e5f54488649ef1) fails 8 tests in sase-bob/tests/test_harvest.py and drops unit coverage to 87.94% (below the 90% gate; ruff check/format and mypy pass). Root cause: phase sase-1yx.8.1.5 commit 85289a9 added Harness.claim_plan asserting request.size == 'large' at tests/test_harvest.py:177, but bob_sase.ledger.rows.Request has no size attribute (size lives on the drafted bead/note). Phase sase-1yx.8.1.5 missed the failures because its pytest env had released SASE 0.18.1 lacking sase.bead.approved_launch. Proposed by sase-1yx.8.1.8.1.1-.6 and routed here via /sase_new_task because sase-1yx.8.1 directly introduced the defect and its land agent requires sase-bob check >= 90% coverage.
+
 ## Agents
 
 | Agent | Bead | Commits |

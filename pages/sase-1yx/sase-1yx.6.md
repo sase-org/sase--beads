@@ -93,16 +93,20 @@ notes:     First Bob train tag containing bob-cli@a6ede809 is v0.10.0. bob-plugi
 | read-by | [agent:1nm][2] | Inspect Epic 3 (approved launch) bead | 1 |
 | read-by | [agent:1nn][3] | Inspect Epic 3 phase bead to understand Agent Card baseline that Epic 5 extends | 1 |
 | read-by | [agent:1no][4] | Check Epic 3 landing status and Epic 4 rollout gate details | 1 |
-| read-by | [agent:sase-1yx.6.1.2][5] | Need umbrella phase constraints and governing decisions for epic 3 enforcement | 1 |
-| read-by | [agent:sase-1yx.6.1.land][6] | Need parent phase scope, notes, and whether rollout manifest was written | 5 |
-| read-by | [agent:sase-1yx.7][7] | Verify Epic 3 ROLLOUT MANIFEST | 1 |
+| read-by | [agent:research.78.cdx][5] | Check real child plan cardinality, sizes and closure in an umbrella example | 1 |
+| read-by | [agent:research.78.gem][6] | Inspect how xlarge phases spawn child epics under sase-1yx | 1 |
+| read-by | [agent:sase-1yx.6.1.2][7] | Need umbrella phase constraints and governing decisions for epic 3 enforcement | 1 |
+| read-by | [agent:sase-1yx.6.1.land][8] | Need parent phase scope, notes, and whether rollout manifest was written | 5 |
+| read-by | [agent:sase-1yx.7][9] | Verify Epic 3 ROLLOUT MANIFEST | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1nh/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1nm/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1nn/README.md
 [4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1no/README.md
-[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.2/README.md
-[6]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.6.1.land.md
-[7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.7/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.78.cdx/README.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.78.gem/README.md
+[7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.2/README.md
+[8]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.6.1.land.md
+[9]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.7/README.md
 
 <!-- sase:referenced-by:end -->
