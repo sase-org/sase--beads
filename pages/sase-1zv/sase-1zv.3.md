@@ -2,20 +2,24 @@
 
 [Bead Pages](../README.md) / [sase-1zv](README.md) / sase-1zv.3
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.72.plan](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.research.72.plan.md) · **Assignee:** `sase-1zv.3` · **Size:** medium
-**Created:** 2026-12-17 11:36:46 EST
+**Created:** 2026-12-17 11:36:46 EST · **Closed:** 2026-12-17 20:16:36 EST
 **Plan:** [202612/statistics\_view\_picker.md](https://github.com/sase-org/sase--plans/blob/main/202612/statistics_view_picker.md)
 
 ## Description
 
 navigation: Replace the strip in one change, connect the selection path and refresh affected tests and images.
 
+## Notes
+
+[2026-12-18T01:16:36Z · sase-1zv.3--mon] Closed by explicit `sase stitch create -B close` after create_commit landed e684bf2608 ("fix(stats): finish picker navigation, responsive header, and session wiring"). The commit author requested bead completion after verifying the bead scope. Reopen with `sase bead open sase-1zv.3` if more work remains.
+
 ## Dependencies
 
 - **Depends on:** [sase-1zv.1](sase-1zv.1.md) ✓ · ⧖ 2026-12-17
 - **Depends on:** [sase-1zv.2](sase-1zv.2.md) ✓ · ⧖ 2026-12-17
-- **Blocks:** [sase-1zv.4](sase-1zv.4.md) ◐ · ⧖ 2026-12-17
+- **Blocks:** [sase-1zv.4](sase-1zv.4.md) ✓ · ⧖ 2026-12-17
 
 ## Agents
 

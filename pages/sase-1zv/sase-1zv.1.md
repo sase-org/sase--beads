@@ -17,7 +17,7 @@ scope: Repair selection and paint checks on the existing pane and test overlappi
 
 ## Dependencies
 
-- **Blocks:** [sase-1zv.3](sase-1zv.3.md) ◐ · ⧖ 2026-12-17
+- **Blocks:** [sase-1zv.3](sase-1zv.3.md) ✓ · ⧖ 2026-12-17
 
 ## Agents
 
