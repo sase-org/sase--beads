@@ -73,7 +73,7 @@ flowchart TD
 | [bbugyi200.athena.sase-205.3.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-205.3.1/README.md) | [sase-205.3.1](sase-205.3.1.md) | 1 |
 | [bbugyi200.athena.sase-205.3.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-205.3.2.md) | [sase-205.3.2](sase-205.3.2.md) | 1 |
 | [bbugyi200.athena.sase-205.3.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-205.3.3/README.md) | [sase-205.3.3](sase-205.3.3.md) | 1 |
-| [bbugyi200.athena.sase-205.3.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-205.3.land.md) | [sase-205.3](sase-205.3.md) | 1 |
+| [bbugyi200.athena.sase-205.3.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-205.3.land.md) | [sase-205.3](sase-205.3.md) | 2 |
 | [bbugyi200.athena.sase-205.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-205.land.md) | [sase-205](README.md) | 0 |
 
 ## Commits
@@ -86,6 +86,7 @@ flowchart TD
 | sase | [`e81cb45`](https://github.com/sase-org/sase/commit/e81cb45c27f5723abb338a148e6eab6f3506bc88) | fix(agents-sync): harden research migration rollback and retries | [sase-205.3.1](sase-205.3.1.md) | 2026-12-18 16:18:26 EST |
 | sase | [`b1080e1`](https://github.com/sase-org/sase/commit/b1080e1bd6ce44d2eadae7796c2ded378d630b9a) | fix(agents-sync): make legacy lookup order-independent and verify linked recovery | [sase-205.3.3](sase-205.3.3.md) | 2026-12-18 17:45:11 EST |
 | sase | [`c485956`](https://github.com/sase-org/sase/commit/c48595640e3353ac2cae101f2aaf8bf54c97ddd0) | fix(agents-sync): fix research replay relationship retention and layout guards | [sase-205.3](sase-205.3.md) | 2026-12-18 18:36:48 EST |
+| sase--plans | [`sase--plans@4d4e804`](https://github.com/sase-org/sase--plans/commit/4d4e8047fdd7db37ebab333038400a18b8b0a7c8) | docs(plans): mark sase-205.3 and sase-205 plans done | [sase-205.3](sase-205.3.md) | 2026-12-18 18:38:17 EST |
 
 <!-- sase:referenced-by:start -->
 

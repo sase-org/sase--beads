@@ -37,13 +37,14 @@ Research publication preserves historical records across migration and replay, r
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-205.3.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-205.3.land.md) | [sase-205.3](sase-205.3.md) | 1 |
+| [bbugyi200.athena.sase-205.3.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-205.3.land.md) | [sase-205.3](sase-205.3.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`c485956`](https://github.com/sase-org/sase/commit/c48595640e3353ac2cae101f2aaf8bf54c97ddd0) | fix(agents-sync): fix research replay relationship retention and layout guards | [sase-205.3](sase-205.3.md) | 2026-12-18 18:36:48 EST |
+| sase--plans | [`sase--plans@4d4e804`](https://github.com/sase-org/sase--plans/commit/4d4e8047fdd7db37ebab333038400a18b8b0a7c8) | docs(plans): mark sase-205.3 and sase-205 plans done | [sase-205.3](sase-205.3.md) | 2026-12-18 18:38:17 EST |
 
 <!-- sase:referenced-by:start -->
 
