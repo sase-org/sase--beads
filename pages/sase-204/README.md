@@ -7,6 +7,18 @@
 **Created:** 2026-12-18 08:46:59 EST
 **Plan:** [202612/tale\_explicit\_model\_routing.md](https://github.com/sase-org/sase--plans/blob/main/202612/tale_explicit_model_routing.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/tale_explicit_model_routing.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202612/tale_explicit_model_routing.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Honor optional top-level `model` on approved tale plans across `%auto`, live approval gates, and direct `sase plan approve` while keeping tale `size` restricted to `xsmall | small | medium`, guarding cross-tier epic-to-tale conversions, validating authored `model` fields against the live catalog, and surfacing tale coder models across TUI and CLI review views.
@@ -15,10 +27,10 @@ Honor optional top-level `model` on approved tale plans across `%auto`, live app
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [sase-204.1](sase-204.1.md) | Tale model routing, cross-tier guard, and directive formatting | ◐ in_progress | medium | 2026-12-18 | 0 | 0 |
-| [sase-204.2](sase-204.2.md) | Host-side authoring and approval-preflight model validation | ◐ in_progress | small | 2026-12-18 | 0 | 0 |
-| [sase-204.3](sase-204.3.md) | TUI and CLI visibility for top-level plan models | ◐ in_progress | medium | 2026-12-18 | 0 | 0 |
-| [sase-204.4](sase-204.4.md) | Authoring guidance, reference docs, and optional skill/memory updates | ◐ in_progress | small | 2026-12-18 | 0 | 0 |
+| [sase-204.1](sase-204.1.md) | Tale model routing, cross-tier guard, and directive formatting | ◐ in_progress | medium | 2026-12-18 | 1 | 1 |
+| [sase-204.2](sase-204.2.md) | Host-side authoring and approval-preflight model validation | ◐ in_progress | small | 2026-12-18 | 1 | 0 |
+| [sase-204.3](sase-204.3.md) | TUI and CLI visibility for top-level plan models | ◐ in_progress | medium | 2026-12-18 | 1 | 0 |
+| [sase-204.4](sase-204.4.md) | Authoring guidance, reference docs, and optional skill/memory updates | ◐ in_progress | small | 2026-12-18 | 1 | 0 |
 
 ## Lineage
 
@@ -38,3 +50,19 @@ flowchart TD
     n2 -.-> n3
     n2 -.-> n4
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-204.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-204.1.md) | [sase-204.1](sase-204.1.md) | 1 |
+| [bbugyi200.athena.sase-204.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-204.2/README.md) | [sase-204.2](sase-204.2.md) | 0 |
+| [bbugyi200.athena.sase-204.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-204.3/README.md) | [sase-204.3](sase-204.3.md) | 0 |
+| [bbugyi200.athena.sase-204.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-204.4/README.md) | [sase-204.4](sase-204.4.md) | 0 |
+| [bbugyi200.athena.sase-204.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-204.land/README.md) | [sase-204](README.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`cb4234b`](https://github.com/sase-org/sase/commit/cb4234bd8e90dcfd94a5c15db3f68ba8142863e5) | feat(plan): honor tale plan.model in follow-up routing | [sase-204.1](sase-204.1.md) | 2026-12-18 10:17:03 EST |

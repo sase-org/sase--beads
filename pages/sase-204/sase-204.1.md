@@ -11,7 +11,25 @@
 
 routing: wire `plan.model` in tale follow-up routing, strip epic land `model` on epic-to-tale downgrade, remove the direct-approval `@medium` fallback swallow, extract shared `%model` directive formatting, and fix `@effort` handling in `format_model_directive_value`.
 
+## Notes
+
+[2026-12-18T14:01:40Z · sase-204.1] Phase 1 routing/guard/formatting implemented. just fix passed. No leftover --epic-symbol rows. just check handed to prepared host completion.
+
+[2026-12-18T14:17:25Z · sase-204.1--1] Recovery: replaced private _ValidatedPlan import with an in-file Protocol, then allowlisted TaleFollowupModelRoute and validated_tale_followup_model_route on sase-204.3 until the surfaces phase consumes them.
+
 ## Dependencies
 
 - **Blocks:** [sase-204.2](sase-204.2.md) ◐ · ⧖ 2026-12-18
 - **Blocks:** [sase-204.3](sase-204.3.md) ◐ · ⧖ 2026-12-18
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-204.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-204.1.md) | [sase-204.1](sase-204.1.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`cb4234b`](https://github.com/sase-org/sase/commit/cb4234bd8e90dcfd94a5c15db3f68ba8142863e5) | feat(plan): honor tale plan.model in follow-up routing | [sase-204.1](sase-204.1.md) | 2026-12-18 10:17:03 EST |

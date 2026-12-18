@@ -15,3 +15,9 @@ surfaces: display top-level `model` in `PlanDisplay`, `sase plan show`, `PlanApp
 
 - **Depends on:** [sase-204.1](sase-204.1.md) ◐ · ⧖ 2026-12-18
 - **Depends on:** [sase-204.2](sase-204.2.md) ◐ · ⧖ 2026-12-18
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-204.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-204.3/README.md) | [sase-204.3](sase-204.3.md) | 0 |
