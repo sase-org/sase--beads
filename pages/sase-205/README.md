@@ -49,8 +49,8 @@ flowchart TD
     n2["sase-205.2: Per-swarm research sharding, legacy split migration, and linked-scope sync [closed]"]
     n3["sase-205.3: Finish safe research publication migration and replay [in_progress]"]
     n4["sase-205.3.1: Protect the migration transaction and isolate shared failures [closed]"]
-    n5["sase-205.3.2: Preserve relationships and session history through refresh and stale replay [in_progress]"]
-    n6["sase-205.3.3: Fix per-request legacy lookup and prove linked recovery end to end [in_progress]"]
+    n5["sase-205.3.2: Preserve relationships and session history through refresh and stale replay [closed]"]
+    n6["sase-205.3.3: Fix per-request legacy lookup and prove linked recovery end to end [closed]"]
     n0 --> n1
     n0 --> n2
     n0 --> n3
@@ -70,7 +70,7 @@ flowchart TD
 | [bbugyi200.athena.sase-205.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-205.2/README.md) | [sase-205.2](sase-205.2.md) | 1 |
 | [bbugyi200.athena.sase-205.3.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-205.3.1/README.md) | [sase-205.3.1](sase-205.3.1.md) | 1 |
 | [bbugyi200.athena.sase-205.3.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-205.3.2.md) | [sase-205.3.2](sase-205.3.2.md) | 1 |
-| [bbugyi200.athena.sase-205.3.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-205.3.3/README.md) | [sase-205.3.3](sase-205.3.3.md) | 0 |
+| [bbugyi200.athena.sase-205.3.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-205.3.3/README.md) | [sase-205.3.3](sase-205.3.3.md) | 1 |
 | [bbugyi200.athena.sase-205.3.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-205.3.land/README.md) | [sase-205.3](sase-205.3.md) | 0 |
 | [bbugyi200.athena.sase-205.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-205.land.md) | [sase-205](README.md) | 0 |
 
@@ -82,6 +82,7 @@ flowchart TD
 | sase | [`685afa3`](https://github.com/sase-org/sase/commit/685afa31c6dd0caceaf9a4099f31673dfdf197b3) | feat(agents-sync): shard research publications by swarm | [sase-205.2](sase-205.2.md) | 2026-12-18 13:07:33 EST |
 | sase | [`7be3405`](https://github.com/sase-org/sase/commit/7be3405f29807b49bec49a0247b4c21699bfbac6) | fix(agents-sync): preserve relationships and session history through replay recovery | [sase-205.3.2](sase-205.3.2.md) | 2026-12-18 15:14:38 EST |
 | sase | [`e81cb45`](https://github.com/sase-org/sase/commit/e81cb45c27f5723abb338a148e6eab6f3506bc88) | fix(agents-sync): harden research migration rollback and retries | [sase-205.3.1](sase-205.3.1.md) | 2026-12-18 16:18:26 EST |
+| sase | [`b1080e1`](https://github.com/sase-org/sase/commit/b1080e1bd6ce44d2eadae7796c2ded378d630b9a) | fix(agents-sync): make legacy lookup order-independent and verify linked recovery | [sase-205.3.3](sase-205.3.3.md) | 2026-12-18 17:45:11 EST |
 
 <!-- sase:referenced-by:start -->
 

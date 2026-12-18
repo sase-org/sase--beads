@@ -17,7 +17,7 @@ transaction: repair rollback, manifest omission, cache and error attribution gap
 
 ## Dependencies
 
-- **Blocks:** [sase-205.3.3](sase-205.3.3.md) ◐ · ⧖ 2026-12-18
+- **Blocks:** [sase-205.3.3](sase-205.3.3.md) ✓ · ⧖ 2026-12-18
 
 ## Agents
 
@@ -30,3 +30,15 @@ transaction: repair rollback, manifest omission, cache and error attribution gap
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`e81cb45`](https://github.com/sase-org/sase/commit/e81cb45c27f5723abb338a148e6eab6f3506bc88) | fix(agents-sync): harden research migration rollback and retries | [sase-205.3.1](sase-205.3.1.md) | 2026-12-18 16:18:26 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-205.3.1][1] | Confirm the phase checklist before closing after verification | 3 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-205.3.1/README.md
+
+<!-- sase:referenced-by:end -->
