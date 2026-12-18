@@ -29,7 +29,7 @@ Replace the crowded Statistics strip with a searchable picker that keeps familia
 |---|---|---|---|---|---:|---:|
 | [sase-1zv.1](sase-1zv.1.md) | Prevent stale results when switching Statistics views | ✓ closed | medium | 2026-12-17 | 1 | 1 |
 | [sase-1zv.2](sase-1zv.2.md) | Build and test the searchable Statistics picker | ✓ closed | medium | 2026-12-17 | 1 | 1 |
-| [sase-1zv.3](sase-1zv.3.md) | Connect the picker, header, history, shortcuts and help | ◐ in_progress | medium | 2026-12-17 | 1 | 2 |
+| [sase-1zv.3](sase-1zv.3.md) | Connect the picker, header, history, shortcuts and help | ◐ in_progress | medium | 2026-12-17 | 1 | 3 |
 | [sase-1zv.4](sase-1zv.4.md) | Verify fast input and responsive layouts and document the controls | ◐ in_progress | medium | 2026-12-17 | 1 | 0 |
 
 ## Lineage
@@ -56,7 +56,7 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.sase-1zv.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1zv.1.md) | [sase-1zv.1](sase-1zv.1.md) | 1 |
 | [bbugyi200.athena.sase-1zv.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zv.2/README.md) | [sase-1zv.2](sase-1zv.2.md) | 1 |
-| [bbugyi200.athena.sase-1zv.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1zv.3.md) | [sase-1zv.3](sase-1zv.3.md) | 2 |
+| [bbugyi200.athena.sase-1zv.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1zv.3.md) | [sase-1zv.3](sase-1zv.3.md) | 3 |
 | [bbugyi200.athena.sase-1zv.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zv.4/README.md) | [sase-1zv.4](sase-1zv.4.md) | 0 |
 | [bbugyi200.athena.sase-1zv.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zv.land/README.md) | [sase-1zv](README.md) | 0 |
 
@@ -68,3 +68,4 @@ flowchart TD
 | sase | [`e98a9fe`](https://github.com/sase-org/sase/commit/e98a9feb1e14850500009ff12675ea3ff67b8d55) | feat(stats): add searchable statistics picker | [sase-1zv.2](sase-1zv.2.md) | 2026-12-17 14:05:54 EST |
 | sase | [`6628e7a`](https://github.com/sase-org/sase/commit/6628e7a1d750d8fe857b04973b0c3d46fa44d4f0) | feat(stats): connect picker, header, history, shortcuts and help | [sase-1zv.3](sase-1zv.3.md) | 2026-12-17 14:42:37 EST |
 | sase | [`1999765`](https://github.com/sase-org/sase/commit/19997650f11bf218150e9bc6fa3940b40b962c9f) | fix(statistics): use ancestors membership for focus guard | [sase-1zv.3](sase-1zv.3.md) | 2026-12-17 15:20:51 EST |
+| sase | [`e684bf2`](https://github.com/sase-org/sase/commit/e684bf2608003ba30a29e9f48839126ae023ea98) | fix(stats): finish picker navigation, responsive header, and session wiring | [sase-1zv.3](sase-1zv.3.md) | 2026-12-17 20:15:49 EST |
