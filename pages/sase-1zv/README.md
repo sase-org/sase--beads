@@ -68,7 +68,7 @@ flowchart TD
 | [bbugyi200.athena.sase-1zv.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zv.2/README.md) | [sase-1zv.2](sase-1zv.2.md) | 1 |
 | [bbugyi200.athena.sase-1zv.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1zv.3.md) | [sase-1zv.3](sase-1zv.3.md) | 3 |
 | [bbugyi200.athena.sase-1zv.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1zv.4.md) | [sase-1zv.4](sase-1zv.4.md) | 1 |
-| [bbugyi200.athena.sase-1zv.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1zv.land.md) | [sase-1zv](README.md) | 1 |
+| [bbugyi200.athena.sase-1zv.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1zv.land.md) | [sase-1zv](README.md) | 2 |
 
 ## Commits
 
@@ -81,3 +81,4 @@ flowchart TD
 | sase | [`e684bf2`](https://github.com/sase-org/sase/commit/e684bf2608003ba30a29e9f48839126ae023ea98) | fix(stats): finish picker navigation, responsive header, and session wiring | [sase-1zv.3](sase-1zv.3.md) | 2026-12-17 20:15:49 EST |
 | sase | [`bfccc24`](https://github.com/sase-org/sase/commit/bfccc249e8e85cc27993796d54a266087e9f9b9d) | feat(statistics): add picker coverage and docs | [sase-1zv.4](sase-1zv.4.md) | 2026-12-17 21:54:05 EST |
 | sase | [`aa98cad`](https://github.com/sase-org/sase/commit/aa98cadc0ab5e6e724a4d1a9e2a8775493bb16ad) | fix(statistics): finish view picker search, input, loading, contrast, and docs | [sase-1zv](README.md) | 2026-12-18 00:53:02 EST |
+| sase--plans | [`sase--plans@5cdac6b`](https://github.com/sase-org/sase--plans/commit/5cdac6bf5eef69877d9245d6e09bf8bfb3a86805) | chore(plans): mark statistics\_view\_picker plan done | [sase-1zv](README.md) | 2026-12-18 00:54:13 EST |
