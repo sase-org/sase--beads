@@ -21,7 +21,7 @@ routing: wire `plan.model` in tale follow-up routing, strip epic land `model` on
 
 ## Dependencies
 
-- **Blocks:** [sase-204.2](sase-204.2.md) ◐ · ⧖ 2026-12-18
+- **Blocks:** [sase-204.2](sase-204.2.md) ✓ · ⧖ 2026-12-18
 - **Blocks:** [sase-204.3](sase-204.3.md) ◐ · ⧖ 2026-12-18
 
 ## Agents

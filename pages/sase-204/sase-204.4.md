@@ -13,10 +13,10 @@ docs: update `sase plan validate --explain` tale guidance and five reference doc
 
 ## Dependencies
 
-- **Depends on:** [sase-204.2](sase-204.2.md) ◐ · ⧖ 2026-12-18
+- **Depends on:** [sase-204.2](sase-204.2.md) ✓ · ⧖ 2026-12-18
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-204.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-204.4/README.md) | [sase-204.4](sase-204.4.md) | 0 |
+| [bbugyi200.athena.sase-204.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-204.4.md) | [sase-204.4](sase-204.4.md) | 0 |

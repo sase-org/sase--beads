@@ -28,8 +28,8 @@ Honor optional top-level `model` on approved tale plans across `%auto`, live app
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [sase-204.1](sase-204.1.md) | Tale model routing, cross-tier guard, and directive formatting | ✓ closed | medium | 2026-12-18 | 1 | 1 |
-| [sase-204.2](sase-204.2.md) | Host-side authoring and approval-preflight model validation | ◐ in_progress | small | 2026-12-18 | 1 | 1 |
-| [sase-204.3](sase-204.3.md) | TUI and CLI visibility for top-level plan models | ◐ in_progress | medium | 2026-12-18 | 1 | 0 |
+| [sase-204.2](sase-204.2.md) | Host-side authoring and approval-preflight model validation | ✓ closed | small | 2026-12-18 | 1 | 1 |
+| [sase-204.3](sase-204.3.md) | TUI and CLI visibility for top-level plan models | ◐ in_progress | medium | 2026-12-18 | 1 | 1 |
 | [sase-204.4](sase-204.4.md) | Authoring guidance, reference docs, and optional skill/memory updates | ◐ in_progress | small | 2026-12-18 | 1 | 0 |
 
 ## Lineage
@@ -38,7 +38,7 @@ Honor optional top-level `model` on approved tale plans across `%auto`, live app
 flowchart TD
     n0["sase-204: Explicit tale coder model routing, validation, and visibility [in_progress]"]
     n1["sase-204.1: Tale model routing, cross-tier guard, and directive formatting [closed]"]
-    n2["sase-204.2: Host-side authoring and approval-preflight model validation [in_progress]"]
+    n2["sase-204.2: Host-side authoring and approval-preflight model validation [closed]"]
     n3["sase-204.3: TUI and CLI visibility for top-level plan models [in_progress]"]
     n4["sase-204.4: Authoring guidance, reference docs, and optional skill/memory updates [in_progress]"]
     n0 --> n1
@@ -57,8 +57,8 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.sase-204.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-204.1.md) | [sase-204.1](sase-204.1.md) | 1 |
 | [bbugyi200.athena.sase-204.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-204.2.md) | [sase-204.2](sase-204.2.md) | 1 |
-| [bbugyi200.athena.sase-204.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-204.3/README.md) | [sase-204.3](sase-204.3.md) | 0 |
-| [bbugyi200.athena.sase-204.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-204.4/README.md) | [sase-204.4](sase-204.4.md) | 0 |
+| [bbugyi200.athena.sase-204.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-204.3.md) | [sase-204.3](sase-204.3.md) | 1 |
+| [bbugyi200.athena.sase-204.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-204.4.md) | [sase-204.4](sase-204.4.md) | 0 |
 | [bbugyi200.athena.sase-204.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-204.land/README.md) | [sase-204](README.md) | 0 |
 
 ## Commits
@@ -67,3 +67,4 @@ flowchart TD
 |---|---|---|---|---|
 | sase | [`cb4234b`](https://github.com/sase-org/sase/commit/cb4234bd8e90dcfd94a5c15db3f68ba8142863e5) | feat(plan): honor tale plan.model in follow-up routing | [sase-204.1](sase-204.1.md) | 2026-12-18 10:17:03 EST |
 | sase | [`a99006d`](https://github.com/sase-org/sase/commit/a99006db9e9e09a3f61eff91c70518765e24adfe) | feat(plan): validate plan frontmatter models at authoring and approval preflight | [sase-204.2](sase-204.2.md) | 2026-12-18 13:13:26 EST |
+| sase | [`1a7b6da`](https://github.com/sase-org/sase/commit/1a7b6da530cde710bfdc859fa123110e78f0a022) | feat(plan): surface top-level tale model across TUI and CLI review views | [sase-204.3](sase-204.3.md) | 2026-12-18 16:14:12 EST |
