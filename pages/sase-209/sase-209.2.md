@@ -13,5 +13,11 @@ relaunch-hold-store-and-collectors: ratchet sase-core-revision.txt, add lock-fre
 
 ## Dependencies
 
-- **Depends on:** [sase-209.1](sase-209.1.md) ◐ · ⧖ 2026-12-18
+- **Depends on:** [sase-209.1](sase-209.1.md) ✓ · ⧖ 2026-12-18
 - **Blocks:** [sase-209.3](sase-209.3.md) ◐ · ⧖ 2026-12-18
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-209.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-209.2/README.md) | [sase-209.2](sase-209.2.md) | 0 |
