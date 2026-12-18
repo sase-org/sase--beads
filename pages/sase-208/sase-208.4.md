@@ -21,3 +21,15 @@ proposal-gates-autonomy: implement Layer-2 research resolution and anti-self-cre
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-208.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-208.4/README.md) | [sase-208.4](sase-208.4.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-208.6][1] | Check phase file ownership boundaries so sase-208.6 avoids conflicts | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-208.6/README.md
+
+<!-- sase:referenced-by:end -->

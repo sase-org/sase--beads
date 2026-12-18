@@ -48,8 +48,10 @@ host-tier-foundation: ratchet sase-core-revision.txt, add is_multi_phase_tier(),
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-204.2--2][1] | Check if sase-208.3 has closed and landed on origin/master | 2 |
 | read-by | [agent:sase-208.3][2] | Need notes, design details, and remaining work | 6 |
+| read-by | [agent:sase-208.6][3] | Need dependency context for what primitives already landed | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-204.2.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-208.3/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-208.6/README.md
 
 <!-- sase:referenced-by:end -->

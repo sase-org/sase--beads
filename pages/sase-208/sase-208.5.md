@@ -33,3 +33,17 @@ beads-archive-links: preserve tier: legend during archive and bead launch, deriv
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`05b857b`](https://github.com/sase-org/sase/commit/05b857bc8c1b2ff6a1891118fa1ee7ddc05a2f4d) | feat(bead): preserve legend tier through launch and summaries | [sase-208.5](sase-208.5.md) | 2026-12-18 17:51:38 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-208.5][1] | Need the phase scope, design file, decisions, and prior notes before completing this reserved phase | 1 |
+| read-by | [agent:sase-208.6][2] | Check phase 5 file boundaries | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-208.5/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-208.6/README.md
+
+<!-- sase:referenced-by:end -->

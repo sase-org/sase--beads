@@ -33,3 +33,15 @@ tui-review-and-panes: build ✵ Legend Review modal with research subheader and 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`9e752ed`](https://github.com/sase-org/sase/commit/9e752ed1b6bde49a07462fbaf1dd97b66ce62862) | feat(tui): add legend plan review modal and pane surfaces | [sase-208.6](sase-208.6.md) | 2026-12-18 17:54:38 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-208.6][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-208.6/README.md
+
+<!-- sase:referenced-by:end -->
