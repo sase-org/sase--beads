@@ -17,7 +17,7 @@ core-relaunch-ownership: add additive relaunch_in_flight wire fields and owned/r
 
 ## Dependencies
 
-- **Blocks:** [sase-209.2](sase-209.2.md) ◐ · ⧖ 2026-12-18
+- **Blocks:** [sase-209.2](sase-209.2.md) ✓ · ⧖ 2026-12-18
 
 ## Agents
 
@@ -30,3 +30,15 @@ core-relaunch-ownership: add additive relaunch_in_flight wire fields and owned/r
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@941b430`](https://github.com/sase-org/sase-core/commit/941b4303bfc8be9024dc718bb85fd62d9da17192) | feat(core): add relaunch\_in\_flight ownership to stranded-work and zombie-plan evaluators | [sase-209.1](sase-209.1.md) | 2026-12-18 12:03:36 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-209.1][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-209.1/README.md
+
+<!-- sase:referenced-by:end -->
