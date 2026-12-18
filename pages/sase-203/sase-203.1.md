@@ -17,7 +17,7 @@ core-history-store: Implement the dedicated WAL-mode SQLite allowance history st
 
 ## Dependencies
 
-- **Blocks:** [sase-203.2](sase-203.2.md) ◐ · ⧖ 2026-12-18
+- **Blocks:** [sase-203.2](sase-203.2.md) ✓ · ⧖ 2026-12-18
 
 ## Agents
 
@@ -30,3 +30,15 @@ core-history-store: Implement the dedicated WAL-mode SQLite allowance history st
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@1f0d869`](https://github.com/sase-org/sase-core/commit/1f0d869f521882b98a055d311ef3d0705149bd7d) | feat(provider\_usage): add WAL SQLite allowance history store | [sase-203.1](sase-203.1.md) | 2026-12-18 09:18:54 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-203.1][1] | Confirm phase bead is closed after sase bead close | 3 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-203.1/README.md
+
+<!-- sase:referenced-by:end -->

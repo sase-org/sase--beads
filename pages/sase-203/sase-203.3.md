@@ -13,7 +13,7 @@ usage-config-loader: Ratchet sase-core-revision.txt and update tools/validate_sa
 
 ## Dependencies
 
-- **Depends on:** [sase-203.2](sase-203.2.md) ◐ · ⧖ 2026-12-18
+- **Depends on:** [sase-203.2](sase-203.2.md) ✓ · ⧖ 2026-12-18
 - **Blocks:** [sase-203.4](sase-203.4.md) ◐ · ⧖ 2026-12-18
 
 ## Agents
