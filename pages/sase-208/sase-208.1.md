@@ -19,7 +19,7 @@ core-plan-schema: add PlanTier::Legend, research: field validation, >=2 xlarge p
 
 ## Dependencies
 
-- **Blocks:** [sase-208.3](sase-208.3.md) ◐ · ⧖ 2026-12-18
+- **Blocks:** [sase-208.3](sase-208.3.md) ✓ · ⧖ 2026-12-18
 
 ## Agents
 
@@ -39,8 +39,10 @@ core-plan-schema: add PlanTier::Legend, research: field validation, >=2 xlarge p
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-208.1][1] | Verify current phase notes and exact specification details | 2 |
+| read-by | [agent:sase-204.2--2][1] | Check why sase-core updated plan schema tier to tale \| epic \| legend | 1 |
+| read-by | [agent:sase-208.1][2] | Verify current phase notes and exact specification details | 2 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-208.1/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-204.2.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-208.1/README.md
 
 <!-- sase:referenced-by:end -->

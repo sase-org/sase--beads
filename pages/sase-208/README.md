@@ -7,9 +7,27 @@
 **Created:** 2026-12-18 10:25:14 EST
 **Plan:** [202612/legend\_plan\_tier.md](https://github.com/sase-org/sase--plans/blob/main/202612/legend_plan_tier.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/legend_plan_tier.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202612/legend_plan_tier.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Ship a research-backed, human-gated tier: legend for multi-epic programs (2+ xlarge phases) layered cleanly over BeadTier.EPIC and EpicApproval across sase-core, sase host, TUI, CLI, stats, and /sase_plan.
+
+## Notes
+
+[2026-12-18T18:26:50Z · sase-205.land] DISCOVERED ISSUE: sase-205.2 proposal #1. Reproduced tests/test_plan_validate.py::test_failure_json_envelope_has_core_parity in isolation on master a99006db9e with workspace core build 941b4303. Line 733 still expects 'tale | epic', while the new sase-208.1 schema supplies 'tale | epic | legend'. Include the assertion in the Python pin/adoption work. This is distinct from closed sase-1k5's decisions.corrects change.
 
 ## Phases
 
@@ -17,7 +35,7 @@ Ship a research-backed, human-gated tier: legend for multi-epic programs (2+ xla
 |---|---|---|---|---|---:|---:|
 | [sase-208.1](sase-208.1.md) | Add PlanTier::Legend validation and plan discovery in sase-core | ✓ closed | medium | 2026-12-18 | 1 | 1 |
 | [sase-208.2](sase-208.2.md) | Add legend autonomy, @xlarge floor, phase Done-close guard, status buckets, and stats in sase-core | ✓ closed | medium | 2026-12-18 | 1 | 1 |
-| [sase-208.3](sase-208.3.md) | Ratchet sase-core pin and add Python legend tier, presentation, config, and display primitives | ◐ in_progress | medium | 2026-12-18 | 1 | 0 |
+| [sase-208.3](sase-208.3.md) | Ratchet sase-core pin and add Python legend tier, presentation, config, and display primitives | ✓ closed | medium | 2026-12-18 | 1 | 1 |
 | [sase-208.4](sase-208.4.md) | Wire host research guards, nesting ban, @xlarge escalation, and EpicApproval legend gate transport | ◐ in_progress | medium | 2026-12-18 | 1 | 0 |
 | [sase-208.5](sase-208.5.md) | Preserve legend tier through bead launch, derives-from research links, bead read, and clan summary | ◐ in_progress | medium | 2026-12-18 | 1 | 0 |
 | [sase-208.6](sase-208.6.md) | Implement Legend Review modal, R research preview, inbox badges, and Plans/Beads/Agents TUI surfaces | ◐ in_progress | medium | 2026-12-18 | 1 | 0 |
@@ -31,7 +49,7 @@ flowchart TD
     n0["sase-208: Legend Plan Tier (tier: legend) [in_progress]"]
     n1["sase-208.1: Add PlanTier::Legend validation and plan discovery in sase-core [closed]"]
     n2["sase-208.2: Add legend autonomy, @xlarge floor, phase Done-close guard, status buckets, and stats in sase-core [closed]"]
-    n3["sase-208.3: Ratchet sase-core pin and add Python legend tier, presentation, config, and display primitives [in_progress]"]
+    n3["sase-208.3: Ratchet sase-core pin and add Python legend tier, presentation, config, and display primitives [closed]"]
     n4["sase-208.4: Wire host research guards, nesting ban, @xlarge escalation, and EpicApproval legend gate transport [in_progress]"]
     n5["sase-208.5: Preserve legend tier through bead launch, derives-from research links, bead read, and clan summary [in_progress]"]
     n6["sase-208.6: Implement Legend Review modal, R research preview, inbox badges, and Plans/Beads/Agents TUI surfaces [in_progress]"]
@@ -63,7 +81,7 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.sase-208.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-208.1/README.md) | [sase-208.1](sase-208.1.md) | 1 |
 | [bbugyi200.athena.sase-208.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-208.2/README.md) | [sase-208.2](sase-208.2.md) | 1 |
-| [bbugyi200.athena.sase-208.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-208.3/README.md) | [sase-208.3](sase-208.3.md) | 0 |
+| [bbugyi200.athena.sase-208.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-208.3/README.md) | [sase-208.3](sase-208.3.md) | 1 |
 | [bbugyi200.athena.sase-208.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-208.4/README.md) | [sase-208.4](sase-208.4.md) | 0 |
 | [bbugyi200.athena.sase-208.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-208.5/README.md) | [sase-208.5](sase-208.5.md) | 0 |
 | [bbugyi200.athena.sase-208.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-208.6/README.md) | [sase-208.6](sase-208.6.md) | 0 |
@@ -77,6 +95,7 @@ flowchart TD
 |---|---|---|---|---|
 | sase-core | [`sase-core@d9d2a2f`](https://github.com/sase-org/sase-core/commit/d9d2a2f10f2182a470327bc91dba71a2db55f201) | feat(plan): add PlanTier::Legend validation and plan discovery | [sase-208.1](sase-208.1.md) | 2026-12-18 11:14:36 EST |
 | sase-core | [`sase-core@c16a27b`](https://github.com/sase-org/sase-core/commit/c16a27baa9e0896b9c38454c8a704d2e67738d64) | feat(core): add legend plan runtime policy and stats | [sase-208.2](sase-208.2.md) | 2026-12-18 11:26:56 EST |
+| sase | [`938e144`](https://github.com/sase-org/sase/commit/938e144088d016a5013f0926947fc90cea538c60) | feat(plan): add Python legend tier foundation | [sase-208.3](sase-208.3.md) | 2026-12-18 16:45:24 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -84,8 +103,10 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-208.1][1] | Confirm epic phases and ensure no epic-level notes affect sase-208.1 | 2 |
+| read-by | [agent:sase-204.3--1][1] | Need to confirm KNOWN test failure is tracked by sase-208 | 1 |
+| read-by | [agent:sase-208.1][2] | Confirm epic phases and ensure no epic-level notes affect sase-208.1 | 2 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-208.1/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-204.3.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-208.1/README.md
 
 <!-- sase:referenced-by:end -->

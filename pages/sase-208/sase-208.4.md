@@ -13,7 +13,7 @@ proposal-gates-autonomy: implement Layer-2 research resolution and anti-self-cre
 
 ## Dependencies
 
-- **Depends on:** [sase-208.3](sase-208.3.md) ◐ · ⧖ 2026-12-18
+- **Depends on:** [sase-208.3](sase-208.3.md) ✓ · ⧖ 2026-12-18
 - **Blocks:** [sase-208.8](sase-208.8.md) ◐ · ⧖ 2026-12-18
 
 ## Agents

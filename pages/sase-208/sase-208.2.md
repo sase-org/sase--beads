@@ -17,7 +17,7 @@ core-policy-runtime: add legend_plan privileged autonomy, EscalationTrigger::Leg
 
 ## Dependencies
 
-- **Blocks:** [sase-208.3](sase-208.3.md) ◐ · ⧖ 2026-12-18
+- **Blocks:** [sase-208.3](sase-208.3.md) ✓ · ⧖ 2026-12-18
 
 ## Agents
 
@@ -30,3 +30,15 @@ core-policy-runtime: add legend_plan privileged autonomy, EscalationTrigger::Leg
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@c16a27b`](https://github.com/sase-org/sase-core/commit/c16a27baa9e0896b9c38454c8a704d2e67738d64) | feat(core): add legend plan runtime policy and stats | [sase-208.2](sase-208.2.md) | 2026-12-18 11:26:56 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-208.2][1] | Need the phase scope, design file, and prior notes before implementation | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-208.2/README.md
+
+<!-- sase:referenced-by:end -->
