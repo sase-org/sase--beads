@@ -20,7 +20,7 @@ bob-claim-engine-and-cli: implement claim.py safety, privacy, writer-pin, and at
 ## Dependencies
 
 - **Depends on:** [sase-20d.2](sase-20d.2.md) ✓ · ⧖ 2026-12-18
-- **Blocks:** [sase-20d.4](sase-20d.4.md) ◐ · ⧖ 2026-12-18
+- **Blocks:** [sase-20d.4](sase-20d.4.md) ✓ · ⧖ 2026-12-18
 
 ## Agents
 
@@ -33,3 +33,15 @@ bob-claim-engine-and-cli: implement claim.py safety, privacy, writer-pin, and at
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-bob | [`sase-bob@686654f`](https://github.com/bobs-org/sase-bob/commit/686654f041606f92f6a4ec6739600a0af2da67d4) | feat(bob-sase): add guarded claim engine and sase bob claim CLI | [sase-20d.3](sase-20d.3.md) | 2026-12-19 09:09:17 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-20d.3][1] | Check existing notes before adding PROPOSED FOLLOW-UP and closing | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-20d.3/README.md
+
+<!-- sase:referenced-by:end -->
