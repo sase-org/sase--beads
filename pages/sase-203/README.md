@@ -77,7 +77,7 @@ flowchart TD
 | [bbugyi200.athena.sase-203.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-203.3/README.md) | [sase-203.3](sase-203.3.md) | 1 |
 | [bbugyi200.athena.sase-203.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-203.4.md) | [sase-203.4](sase-203.4.md) | 1 |
 | [bbugyi200.athena.sase-203.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-203.5/README.md) | [sase-203.5](sase-203.5.md) | 1 |
-| [bbugyi200.athena.sase-203.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-203.land.md) | [sase-203](README.md) | 1 |
+| [bbugyi200.athena.sase-203.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-203.land.md) | [sase-203](README.md) | 2 |
 
 ## Commits
 
@@ -89,6 +89,7 @@ flowchart TD
 | sase | [`f772da4`](https://github.com/sase-org/sase/commit/f772da448e55ecc4b768b3a158eed811a8a52a46) | feat(stats): add usage renderers and CLI | [sase-203.4](sase-203.4.md) | 2026-12-19 03:03:36 EST |
 | sase | [`ecc5a0d`](https://github.com/sase-org/sase/commit/ecc5a0d152efc3dbe7e34bd63e8f8fbe0b35263a) | feat(stats,tui): add Usage Statistics view, visual snapshots, and docs | [sase-203.5](sase-203.5.md) | 2026-12-19 04:57:52 EST |
 | sase | [`ce16d62`](https://github.com/sase-org/sase/commit/ce16d622e314a08198f23c8659d254dc5c85a551) | fix(stats): align usage wire/render/telemetry with sase-core contracts | [sase-203](README.md) | 2026-12-19 05:58:40 EST |
+| sase--plans | [`sase--plans@903d80a`](https://github.com/sase-org/sase--plans/commit/903d80a5f2f891728d992bc476a5812c11b161bf) | chore(plans): mark usage\_stats\_view done after sase-203 landing | [sase-203](README.md) | 2026-12-19 06:00:06 EST |
 
 <!-- sase:referenced-by:start -->
 
