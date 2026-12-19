@@ -76,13 +76,14 @@ Rechecked /sase_new_task searches, recent tasks, active epics and the actual pri
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1yx.8.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.8.1.land.md) | [sase-1yx.8.1](sase-1yx.8.1.md) | 2 |
+| [bbugyi200.athena.sase-1yx.8.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.8.1.land.md) | [sase-1yx.8.1](sase-1yx.8.1.md) | 3 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`85f9a31`](https://github.com/sase-org/sase/commit/85f9a315996ef906c9306fd1c99120d664dff548) | chore(symvision): replace Bob research exemptions with sase-bob consumer references | [sase-1yx.8.1](sase-1yx.8.1.md) | 2026-12-18 20:27:52 EST |
+| sase-bob | [`sase-bob@5928072`](https://github.com/bobs-org/sase-bob/commit/592807265ceefd4f9405b025896e43c780a44ac2) | feat(bob-sase): gate plan and research delegation | [sase-1yx.8.1](sase-1yx.8.1.md) | 2026-12-19 00:36:37 EST |
 | sase--plans | [`sase--plans@1d44e99`](https://github.com/sase-org/sase--plans/commit/1d44e997a40f06f00bde4850eab2a44327026d10) | docs(plans): mark Bob real-mix plans done | [sase-1yx.8.1](sase-1yx.8.1.md) | 2026-12-19 00:49:43 EST |
 
 <!-- sase:referenced-by:start -->

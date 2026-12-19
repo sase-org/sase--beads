@@ -31,7 +31,13 @@ Unset BOB_E2E_BIN: 19 e2e skipped. just test: 661 passed, 2 failed identically o
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1yx.4.1.12](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.4.1.12.md) | [sase-1yx.4.1.12](sase-1yx.4.1.12.md) | 0 |
+| [bbugyi200.athena.sase-1yx.4.1.12](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.4.1.12.md) | [sase-1yx.4.1.12](sase-1yx.4.1.12.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-bob | [`sase-bob@17aa3b6`](https://github.com/bobs-org/sase-bob/commit/17aa3b65b73bfed5b208f927cabc0f59806bd963) | test(dispatch): prove crash recovery against a real debug bob | [sase-1yx.4.1.12](sase-1yx.4.1.12.md) | 2026-12-16 09:03:15 EST |
 
 <!-- sase:referenced-by:start -->
 

@@ -56,11 +56,11 @@ _Plus 15 automatic references — see [Referenced By](#referenced-by)._
 | [bbugyi200.athena.sase-1yx.10.1.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.10.1.1.md) | [sase-1yx.10.1.1](sase-1yx.10.1.1.md) | 1 |
 | [bbugyi200.athena.sase-1yx.10.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.10.1.2/README.md) | [sase-1yx.10.1.2](sase-1yx.10.1.2.md) | 0 |
 | [bbugyi200.athena.sase-1yx.10.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.10.1.3/README.md) | [sase-1yx.10.1.3](sase-1yx.10.1.3.md) | 1 |
-| [bbugyi200.athena.sase-1yx.10.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.10.1.4/README.md) | [sase-1yx.10.1.4](sase-1yx.10.1.4.md) | 0 |
+| [bbugyi200.athena.sase-1yx.10.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.10.1.4/README.md) | [sase-1yx.10.1.4](sase-1yx.10.1.4.md) | 1 |
 | [bbugyi200.athena.sase-1yx.10.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.10.1.5/README.md) | [sase-1yx.10.1.5](sase-1yx.10.1.5.md) | 0 |
 | [bbugyi200.athena.sase-1yx.10.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.10.1.6/README.md) | [sase-1yx.10.1.6](sase-1yx.10.1.6.md) | 0 |
 | [bbugyi200.athena.sase-1yx.10.1.7](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.10.1.7.md) | [sase-1yx.10.1.7](sase-1yx.10.1.7.md) | 0 |
-| [bbugyi200.athena.sase-1yx.10.1.7.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.10.1.7.1.1/README.md) | [sase-1yx.10.1.7.1.1](sase-1yx.10.1.7.1.1.md) | 1 |
+| [bbugyi200.athena.sase-1yx.10.1.7.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.10.1.7.1.1/README.md) | [sase-1yx.10.1.7.1.1](sase-1yx.10.1.7.1.1.md) | 0 |
 | [bbugyi200.athena.sase-1yx.10.1.7.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.10.1.7.1.2/README.md) | [sase-1yx.10.1.7.1.2](sase-1yx.10.1.7.1.2.md) | 0 |
 | [bbugyi200.athena.sase-1yx.10.1.7.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.10.1.7.1.3/README.md) | [sase-1yx.10.1.7.1.3](sase-1yx.10.1.7.1.3.md) | 0 |
 | [bbugyi200.athena.sase-1yx.10.1.7.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.10.1.7.1.land/README.md) | [sase-1yx.10.1.7.1](sase-1yx.10.1.7.1.md) | 0 |
@@ -84,30 +84,31 @@ _Plus 15 automatic references — see [Referenced By](#referenced-by)._
 | [bbugyi200.athena.sase-1yx.2.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.land/README.md) | [sase-1yx.2.1](sase-1yx.2.1.md) | 1 |
 | [bbugyi200.athena.sase-1yx.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.3.md) | [sase-1yx.3](sase-1yx.3.md) | 0 |
 | [bbugyi200.athena.sase-1yx.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.4.md) | [sase-1yx.4](sase-1yx.4.md) | 0 |
-| [bbugyi200.athena.sase-1yx.4.1.12](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.4.1.12.md) | [sase-1yx.4.1.12](sase-1yx.4.1.12.md) | 0 |
-| [bbugyi200.athena.sase-1yx.4.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.land/README.md) | [sase-1yx.4.1](sase-1yx.4.1.md) | 1 |
+| [bbugyi200.athena.sase-1yx.4.1.10](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.10/README.md) | [sase-1yx.4.1.10](sase-1yx.4.1.10.md) | 1 |
+| [bbugyi200.athena.sase-1yx.4.1.11](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.11/README.md) | [sase-1yx.4.1.11](sase-1yx.4.1.11.md) | 1 |
+| [bbugyi200.athena.sase-1yx.4.1.12](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.4.1.12.md) | [sase-1yx.4.1.12](sase-1yx.4.1.12.md) | 1 |
+| [bbugyi200.athena.sase-1yx.4.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.3/README.md) | [sase-1yx.4.1.3](sase-1yx.4.1.3.md) | 1 |
+| [bbugyi200.athena.sase-1yx.4.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.7/README.md) | [sase-1yx.4.1.7](sase-1yx.4.1.7.md) | 1 |
+| [bbugyi200.athena.sase-1yx.4.1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.8/README.md) | [sase-1yx.4.1.8](sase-1yx.4.1.8.md) | 1 |
+| [bbugyi200.athena.sase-1yx.4.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.land/README.md) | [sase-1yx.4.1](sase-1yx.4.1.md) | 2 |
 | [bbugyi200.athena.sase-1yx.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.5.md) | [sase-1yx.5](sase-1yx.5.md) | 0 |
 | [bbugyi200.athena.sase-1yx.6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.6.md) | [sase-1yx.6](sase-1yx.6.md) | 0 |
 | [bbugyi200.athena.sase-1yx.6.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.1/README.md) | [sase-1yx.6.1.1](sase-1yx.6.1.1.md) | 2 |
 | [bbugyi200.athena.sase-1yx.6.1.10](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.6.1.10.md) | [sase-1yx.6.1.10](sase-1yx.6.1.10.md) | 0 |
+| [bbugyi200.athena.sase-1yx.6.1.10.1.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.6.1.10.1.1.md) | [sase-1yx.6.1.10.1.1](sase-1yx.6.1.10.1.1.md) | 1 |
+| [bbugyi200.athena.sase-1yx.6.1.10.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.10.1.2/README.md) | [sase-1yx.6.1.10.1.2](sase-1yx.6.1.10.1.2.md) | 1 |
+| [bbugyi200.athena.sase-1yx.6.1.10.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.10.1.3/README.md) | [sase-1yx.6.1.10.1.3](sase-1yx.6.1.10.1.3.md) | 1 |
 | [bbugyi200.athena.sase-1yx.6.1.10.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.10.1.4/README.md) | [sase-1yx.6.1.10.1.4](sase-1yx.6.1.10.1.4.md) | 1 |
-| [bbugyi200.athena.sase-1yx.6.1.10.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.6.1.10.1.land.md) | [sase-1yx.6.1.10.1](sase-1yx.6.1.10.1.md) | 1 |
-| [bbugyi200.athena.sase-1yx.6.1.11](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.11/README.md) | [sase-1yx.6.1.11](sase-1yx.6.1.11.md) | 0 |
-| [bbugyi200.athena.sase-1yx.6.1.12](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.6.1.12.md) | [sase-1yx.6.1.12](sase-1yx.6.1.12.md) | 0 |
-| [bbugyi200.athena.sase-1yx.6.1.12.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.12.1.1/README.md) | [sase-1yx.6.1.12.1.1](sase-1yx.6.1.12.1.1.md) | 0 |
-| [bbugyi200.athena.sase-1yx.6.1.12.1.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.6.1.12.1.2.md) | [sase-1yx.6.1.12.1.2](sase-1yx.6.1.12.1.2.md) | 0 |
-| [bbugyi200.athena.sase-1yx.6.1.12.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.12.1.3/README.md) | [sase-1yx.6.1.12.1.3](sase-1yx.6.1.12.1.3.md) | 0 |
-| [bbugyi200.athena.sase-1yx.6.1.12.1.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.6.1.12.1.4.md) | [sase-1yx.6.1.12.1.4](sase-1yx.6.1.12.1.4.md) | 2 |
-| [bbugyi200.athena.sase-1yx.6.1.12.1.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.6.1.12.1.5.md) | [sase-1yx.6.1.12.1.5](sase-1yx.6.1.12.1.5.md) | 0 |
-| [bbugyi200.athena.sase-1yx.6.1.12.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.12.1.6/README.md) | [sase-1yx.6.1.12.1.6](sase-1yx.6.1.12.1.6.md) | 0 |
-| [bbugyi200.athena.sase-1yx.6.1.12.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.6.1.12.1.land.md) | [sase-1yx.6.1.12.1](sase-1yx.6.1.12.1.md) | 1 |
+| [bbugyi200.athena.sase-1yx.6.1.10.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.6.1.10.1.land.md) | [sase-1yx.6.1.10.1](sase-1yx.6.1.10.1.md) | 2 |
+| [bbugyi200.athena.sase-1yx.6.1.11](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.6.1.11/README.md) | [sase-1yx.6.1.11](sase-1yx.6.1.11.md) | 1 |
 
-… and 35 more agents
+… and 43 more agents
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
+| sase-bob | [`sase-bob@ff8aa0a`](https://github.com/bobs-org/sase-bob/commit/ff8aa0a9b7662afae23d42da11c2deb75b9607d6) | feat(dispatch): add the inert dispatch ledger, bob task type, and strict routing | [sase-1yx.4.1.3](sase-1yx.4.1.3.md) | 2026-12-15 19:08:12 EST |
 | sase | [`5d35c39`](https://github.com/sase-org/sase/commit/5d35c390322f2984fa7b00c50c17362d01457c0a) | fix(gate-turn): take a declared failed branch when an accepted gate command fails | [sase-1yx.2.1.3](sase-1yx.2.1.3.md) | 2026-12-15 19:24:46 EST |
 | sase | [`04155e7`](https://github.com/sase-org/sase/commit/04155e757dd2ede61f68caa4616bb5adfca3d4fb) | fix(install): keep git, URL, and path plugin sources in install-dev planning | [sase-1yx.2.1.6](sase-1yx.2.1.6.md) | 2026-12-15 19:31:29 EST |
 | sase | [`d579004`](https://github.com/sase-org/sase/commit/d579004b2c7f5ac5d2c91a8078773d9311c215cd) | docs(wait): describe cross-project routing for bead= waits | [sase-1yx.2.1.7](sase-1yx.2.1.7.md) | 2026-12-15 19:38:44 EST |
@@ -118,12 +119,18 @@ _Plus 15 automatic references — see [Referenced By](#referenced-by)._
 | sase | [`d98be1f`](https://github.com/sase-org/sase/commit/d98be1fec150afda421672431226ae2df99a1d3d) | fix(install-venv): build sase\_core\_rs from a core at or past sase-core-revision.txt | [sase-1yx.2.1.5](sase-1yx.2.1.5.md) | 2026-12-15 23:02:27 EST |
 | sase | [`0263557`](https://github.com/sase-org/sase/commit/0263557d84395178f03df0084b007047236b9919) | feat(agent): guard gate-owned processes from non-gate kills | [sase-1yx.2.1.4.1.1](sase-1yx.2.1.4.1.1.md) | 2026-12-15 23:32:10 EST |
 | sase | [`fa5ebf8`](https://github.com/sase-org/sase/commit/fa5ebf84b5cb5ada8dd894ddaa77003bf2496378) | feat(axe): re-arm epic waiters a reboot killed with the epic\_rearm job | [sase-1yx.2.1.1.1.3](sase-1yx.2.1.1.1.3.md) | 2026-12-15 23:33:06 EST |
+| sase-bob | [`sase-bob@2a34d1f`](https://github.com/bobs-org/sase-bob/commit/2a34d1fa8081d5c74c461ff2853946d5be0789bc) | feat(dispatch): add the default-off dispatch tick and #agent intake | [sase-1yx.4.1.7](sase-1yx.4.1.7.md) | 2026-12-15 23:46:12 EST |
+| sase-bob | [`sase-bob@04717bb`](https://github.com/bobs-org/sase-bob/commit/04717bb6c0ffd0677f45e5a1ba710fcfe73681c1) | feat(dispatch): draft one bob bead per reserved request and claim its task | [sase-1yx.4.1.8](sase-1yx.4.1.8.md) | 2026-12-16 00:13:42 EST |
 | sase | [`3d92f8a`](https://github.com/sase-org/sase/commit/3d92f8a70f15ac6ec603a5c570af81eea26158fa) | feat(axe): post same-boot crash notices and jump re-arm notices to the land agent | [sase-1yx.2.1.1.1.4](sase-1yx.2.1.1.1.4.md) | 2026-12-16 00:44:43 EST |
+| sase-bob | [`sase-bob@d00414a`](https://github.com/bobs-org/sase-bob/commit/d00414a0a11206872d81ea817626dd8c1fbbda61) | feat(dispatch): gate every launch behind one Launch \<bead\>? gate with drift re-check, Drop, and revoke | [sase-1yx.4.1.10](sase-1yx.4.1.10.md) | 2026-12-16 00:47:19 EST |
 | sase--plans | [`sase--plans@b951a5c`](https://github.com/sase-org/sase--plans/commit/b951a5c6371e86a2e99d6cf72ab897f71fe5a613) | chore(plans): mark rearm\_dead\_epic\_waiters epic plan done | [sase-1yx.2.1.1.1](sase-1yx.2.1.1.1.md) | 2026-12-16 07:46:18 EST |
 | sase | [`a7bc52c`](https://github.com/sase-org/sase/commit/a7bc52cf64b2c12c3c78817da236750d54fda5c3) | test(gate): prove creator kills leave live gate trees intact | [sase-1yx.2.1.4.1.3](sase-1yx.2.1.4.1.3.md) | 2026-12-16 07:49:24 EST |
+| sase-bob | [`sase-bob@cbbaa35`](https://github.com/bobs-org/sase-bob/commit/cbbaa356635615f4a6c7cd2873e5c54e401b44ed) | feat(dispatch): harvest named agents onto notes every tick | [sase-1yx.4.1.11](sase-1yx.4.1.11.md) | 2026-12-16 08:21:06 EST |
 | sase | [`9e7f0e4`](https://github.com/sase-org/sase/commit/9e7f0e43051d5b8e04fc088f0f87750e65650c68) | feat(monitor): notify reboot-lost monitors and re-arm pure sleep waits | [sase-1yx.2.1.2](sase-1yx.2.1.2.md) | 2026-12-16 08:27:04 EST |
+| sase-bob | [`sase-bob@17aa3b6`](https://github.com/bobs-org/sase-bob/commit/17aa3b65b73bfed5b208f927cabc0f59806bd963) | test(dispatch): prove crash recovery against a real debug bob | [sase-1yx.4.1.12](sase-1yx.4.1.12.md) | 2026-12-16 09:03:15 EST |
 | sase | [`b55fc94`](https://github.com/sase-org/sase/commit/b55fc94ea8463207a263183d7eb91c99e04a1ea3) | fix(agent-kill): guard live gate decisions during row kills | [sase-1yx.2.1.4.1](sase-1yx.2.1.4.1.md) | 2026-12-16 09:56:28 EST |
 | sase--plans | [`sase--plans@6eef040`](https://github.com/sase-org/sase--plans/commit/6eef040d9cfb2f236de11e215080f46f01ef898e) | docs(plan): mark gate kill guard plan complete | [sase-1yx.2.1.4.1](sase-1yx.2.1.4.1.md) | 2026-12-16 09:58:35 EST |
+| sase-bob | [`sase-bob@23fc15d`](https://github.com/bobs-org/sase-bob/commit/23fc15d58256698be84aee3f1b4c6ceaf54b8052) | fix(harvest): never credit another run of the same name to a manual-bind note | [sase-1yx.4.1](sase-1yx.4.1.md) | 2026-12-16 10:13:49 EST |
 | sase--plans | [`sase--plans@8ad9312`](https://github.com/sase-org/sase--plans/commit/8ad9312e6ed128729a55c2a0d3646b13387a180e) | chore(plans): mark the Bob loop epic 2 dispatch plan done | [sase-1yx.4.1](sase-1yx.4.1.md) | 2026-12-16 10:15:06 EST |
 | sase--plans | [`sase--plans@ba02d6e`](https://github.com/sase-org/sase--plans/commit/ba02d6eeaa98155f84cf8043824b71dc7e676c66) | docs(plan): mark rails reboot and gate fixes plan complete | [sase-1yx.2.1](sase-1yx.2.1.md) | 2026-12-16 10:27:27 EST |
 | sase-core | [`sase-core@920041f`](https://github.com/sase-org/sase-core/commit/920041f87c40d2b70093615f19ce1212c825f3a5) | feat(bead): add approved-launch journal and evaluator | [sase-1yx.6.1.2](sase-1yx.6.1.2.md) | 2026-12-16 12:07:02 EST |
@@ -140,26 +147,19 @@ _Plus 15 automatic references — see [Referenced By](#referenced-by)._
 | sase | [`4df43b5`](https://github.com/sase-org/sase/commit/4df43b5d33666637c15d237b130e86adb21289d1) | test(finalizer): prove checkpoint-resume close refuses missing returns | [sase-1yx.6.1.7.1.5](sase-1yx.6.1.7.1.5.md) | 2026-12-16 20:19:20 EST |
 | sase--plans | [`sase--plans@c60f4f7`](https://github.com/sase-org/sase--plans/commit/c60f4f7ee0498df1bee445324a44fb1e43f03454) | chore(plans): mark bead\_return\_enforcement epic done | [sase-1yx.6.1.7.1](sase-1yx.6.1.7.1.md) | 2026-12-16 20:36:30 EST |
 | sase | [`a7c1daa`](https://github.com/sase-org/sase/commit/a7c1daa680810d94a3b89361c39b4d4680bffd2b) | chore(symvision): re-key HostCompletion lookup whitelist onto sase-1yx.6.1 | [sase-1yx.6.1.9](sase-1yx.6.1.9.md) | 2026-12-16 21:35:56 EST |
+| sase-bob | [`sase-bob@03ae631`](https://github.com/bobs-org/sase-bob/commit/03ae631661e08c4a260715bb946f5ae027b23489) | feat(dispatch): map enforced harvest from host completion and bead returns | [sase-1yx.6.1.9](sase-1yx.6.1.9.md) | 2026-12-16 21:37:34 EST |
+| sase-bob | [`sase-bob@deb912b`](https://github.com/bobs-org/sase-bob/commit/deb912b78dfdb524eca0a3f187c27e1b53142c70) | feat(dispatch): store launch authority and report source each tick | [sase-1yx.6.1.10.1.1](sase-1yx.6.1.10.1.1.md) | 2026-12-16 22:30:45 EST |
+| sase-bob | [`sase-bob@32ebd0f`](https://github.com/bobs-org/sase-bob/commit/32ebd0f3494bf4ab36b27b3d0e1c80db142380b9) | feat(dispatch): grant claimed requests and harvest launch proof | [sase-1yx.6.1.10.1.2](sase-1yx.6.1.10.1.2.md) | 2026-12-16 23:03:04 EST |
 | sase | [`e515f0c`](https://github.com/sase-org/sase/commit/e515f0cfcc898efc706695fa099262d916282cdb) | fix(symvision): track Bob approved launch consumers | [sase-1yx.6.1.10.1.4](sase-1yx.6.1.10.1.4.md) | 2026-12-16 23:31:23 EST |
+| sase-bob | [`sase-bob@3186296`](https://github.com/bobs-org/sase-bob/commit/3186296befca216e597a6d22d02fd6fd4f8b72b2) | feat(dispatch): add writer-locked authority handoff | [sase-1yx.6.1.10.1.3](sase-1yx.6.1.10.1.3.md) | 2026-12-16 23:53:11 EST |
+| sase-bob | [`sase-bob@c6887e6`](https://github.com/bobs-org/sase-bob/commit/c6887e6d4620941004a1533b11e9f81033040d74) | fix(dispatch): recover owned grants and make handoff replayable | [sase-1yx.6.1.10.1](sase-1yx.6.1.10.1.md) | 2026-12-17 00:29:09 EST |
 | sase--plans | [`sase--plans@17c6026`](https://github.com/sase-org/sase--plans/commit/17c6026a73fa377c78bc9657170a38880a6ce0b0) | docs(plans): mark bob dispatch authority plan done | [sase-1yx.6.1.10.1](sase-1yx.6.1.10.1.md) | 2026-12-17 00:30:53 EST |
-| sase-core | [`sase-core@4d19cad`](https://github.com/sase-org/sase-core/commit/4d19cad6a719fb38593b529cf1419023824707b3) | fix(agent-scan): accept sealed finalizer plan envelope in host completion | [sase-1yx.6.1.12.1.4](sase-1yx.6.1.12.1.4.md) | 2026-12-17 04:08:08 EST |
-| sase | [`a83f102`](https://github.com/sase-org/sase/commit/a83f10217fbf3d2e024ca4e44f8995a9a121f21e) | fix(agent): strip Rust-alias duplicates before host completion verdict | [sase-1yx.6.1.12.1.4](sase-1yx.6.1.12.1.4.md) | 2026-12-17 04:10:14 EST |
-| sase--plans | [`sase--plans@801163a`](https://github.com/sase-org/sase--plans/commit/801163a51a72accc9db08edb9f30b282d09cd9ca) | docs(plans): mark bob\_enforcement\_exit\_proofs done | [sase-1yx.6.1.12.1](sase-1yx.6.1.12.1.md) | 2026-12-17 08:47:07 EST |
-| sase | [`8d754cc`](https://github.com/sase-org/sase/commit/8d754ccabb322522d101ff26a5cd720eab291bef) | chore(symvision): replace host completion exemptions with the Bob consumer | [sase-1yx.6.1](sase-1yx.6.1.md) | 2026-12-17 09:32:46 EST |
-| sase | [`fe97466`](https://github.com/sase-org/sase/commit/fe9746667ffac273d4a48a30cdab1068f0d90bc8) | fix(approved-launch): use New York daily admission counts | [sase-1yx.6.1](sase-1yx.6.1.md) | 2026-12-17 11:26:34 EST |
-| sase--plans | [`sase--plans@2d9f79f`](https://github.com/sase-org/sase--plans/commit/2d9f79ff2c1b1fdafc56ecfd80e564d6a1c3cb38) | chore(plans): mark Bob enforcement epic plan done | [sase-1yx.6.1](sase-1yx.6.1.md) | 2026-12-17 15:12:29 EST |
-| sase-core | [`sase-core@5ad7af5`](https://github.com/sase-org/sase-core/commit/5ad7af5a1101d9b92553cc52cccf20b9df4527d8) | feat(core): support delegated parent close verdicts | [sase-1yx.8.1.1](sase-1yx.8.1.1.md) | 2026-12-17 16:26:36 EST |
-| sase | [`d8901c9`](https://github.com/sase-org/sase/commit/d8901c9dba982938bb30842d09be801f320f85c2) | feat(bead): add delegated task-parent adapters and research-swarm work launch | [sase-1yx.8.1.3](sase-1yx.8.1.3.md) | 2026-12-17 19:06:28 EST |
-| sase | [`c3379ac`](https://github.com/sase-org/sase/commit/c3379ac976feedc9cb309dba1e766c3db7d85d21) | fix(project-tags): preserve multiword project names in VCS launch refs | [sase-1yx.8.1.8.1.3](sase-1yx.8.1.8.1.3.md) | 2026-12-18 02:16:03 EST |
-| sase | [`0e7365c`](https://github.com/sase-org/sase/commit/0e7365c36cb5557ae154212a2b3466a8ab5cdca0) | fix(sdd): skip bare-git SDD init when external stores are configured | [sase-1yx.8.1.8.1.4](sase-1yx.8.1.8.1.4.md) | 2026-12-18 03:41:04 EST |
-| sase | [`d730778`](https://github.com/sase-org/sase/commit/d730778bb82cbe3b34778e7df92c61e5c9f5f67f) | fix(bead): redact Bob task titles from launch output | [sase-1yx.8.1.8.1.6](sase-1yx.8.1.8.1.6.md) | 2026-12-18 05:57:20 EST |
-| sase | [`f3c0e1a`](https://github.com/sase-org/sase/commit/f3c0e1ad8917c8b1e726f41e581044b5e9d9b283) | fix(privacy): redact Bob task titles from CLI output | [sase-1yx.8.1.8.1.6](sase-1yx.8.1.8.1.6.md) | 2026-12-18 07:25:58 EST |
-| sase--plans | [`sase--plans@4adc2b6`](https://github.com/sase-org/sase--plans/commit/4adc2b620ca23b76570979bc5543abce8c2ab358) | docs(plans): mark Bob exit proof plan done | [sase-1yx.8.1.8.1](sase-1yx.8.1.8.1.md) | 2026-12-18 11:36:26 EST |
-| sase | [`85f9a31`](https://github.com/sase-org/sase/commit/85f9a315996ef906c9306fd1c99120d664dff548) | chore(symvision): replace Bob research exemptions with sase-bob consumer references | [sase-1yx.8.1](sase-1yx.8.1.md) | 2026-12-18 20:27:52 EST |
-| sase--plans | [`sase--plans@1d44e99`](https://github.com/sase-org/sase--plans/commit/1d44e997a40f06f00bde4850eab2a44327026d10) | docs(plans): mark Bob real-mix plans done | [sase-1yx.8.1](sase-1yx.8.1.md) | 2026-12-19 00:49:43 EST |
-| sase-core | [`sase-core@6c288c2`](https://github.com/sase-org/sase-core/commit/6c288c2a34b5aed9e8e7f567f23214cfbc990e3d) | feat(core-gateway): pending gate identity and safe versioned gateway gate answers | [sase-1yx.10.1.1](sase-1yx.10.1.1.md) | 2026-12-19 01:37:06 EST |
+| sase-bob | [`sase-bob@b77e738`](https://github.com/bobs-org/sase-bob/commit/b77e738a814e0cb41bcf201510df4d8065d2625c) | feat(dispatch): react to accept, drop and redo, mint derives-from generations | [sase-1yx.6.1.11](sase-1yx.6.1.11.md) | 2026-12-17 00:52:34 EST |
+| sase-bob | [`sase-bob@a269c44`](https://github.com/bobs-org/sase-bob/commit/a269c44dbac15dee5674d83e4e3882bf9a706fdf) | test(e2e): add source SASE dispatch fixture | [sase-1yx.6.1.12.1.1](sase-1yx.6.1.12.1.1.md) | 2026-12-17 02:11:32 EST |
+| sase-bob | [`sase-bob@52534e2`](https://github.com/bobs-org/sase-bob/commit/52534e26350db925027ea3c39f27690e998c1a34) | test(e2e): prove authority handoff on source SASE | [sase-1yx.6.1.12.1.3](sase-1yx.6.1.12.1.3.md) | 2026-12-17 02:46:45 EST |
+| sase-bob | [`sase-bob@56e59ab`](https://github.com/bobs-org/sase-bob/commit/56e59abcb61cd8763df0ca31017ca762402d6396) | test(e2e): add enforced close and return proofs | [sase-1yx.6.1.12.1.2](sase-1yx.6.1.12.1.2.md) | 2026-12-17 03:10:38 EST |
 
-… and 2 more commits
+… and 42 more commits
 
 <!-- sase:referenced-by:start -->
 

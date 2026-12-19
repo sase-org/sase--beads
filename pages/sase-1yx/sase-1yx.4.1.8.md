@@ -35,6 +35,18 @@ bridge-draft: create the `bob` task bead through the Python API with the bob:req
 - **Depends on:** [sase-1yx.4.1.4](sase-1yx.4.1.4.md) ✓ · ⧖ 2026-12-15
 - **Depends on:** [sase-1yx.4.1.7](sase-1yx.4.1.7.md) ✓ · ⧖ 2026-12-15
 
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1yx.4.1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.8/README.md) | [sase-1yx.4.1.8](sase-1yx.4.1.8.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-bob | [`sase-bob@04717bb`](https://github.com/bobs-org/sase-bob/commit/04717bb6c0ffd0677f45e5a1ba710fcfe73681c1) | feat(dispatch): draft one bob bead per reserved request and claim its task | [sase-1yx.4.1.8](sase-1yx.4.1.8.md) | 2026-12-16 00:13:42 EST |
+
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
