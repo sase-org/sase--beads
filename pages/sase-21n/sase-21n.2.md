@@ -13,5 +13,11 @@ session-presentation: Preserve `ResponsivePlanSection`, `ResponsiveBeadSection`,
 
 ## Dependencies
 
-- **Depends on:** [sase-21n.1](sase-21n.1.md) ◐ · ⧖ 2026-12-19
+- **Depends on:** [sase-21n.1](sase-21n.1.md) ✓ · ⧖ 2026-12-19
 - **Blocks:** [sase-21n.3](sase-21n.3.md) ◐ · ⧖ 2026-12-19
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-21n.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21n.2/README.md) | [sase-21n.2](sase-21n.2.md) | 0 |
