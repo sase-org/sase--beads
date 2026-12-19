@@ -17,7 +17,7 @@ ci-fixes: split tests/llm_provider/test_agy_completion_guard.py below the toobig
 
 ## Dependencies
 
-- **Blocks:** [sase-1zz.4](sase-1zz.4.md) ◐ · ⧖ 2026-12-17
+- **Blocks:** [sase-1zz.4](sase-1zz.4.md) ✓ · ⧖ 2026-12-17
 
 ## Agents
 

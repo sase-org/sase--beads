@@ -14,3 +14,9 @@ publish-and-verify: release execution, PyPI verification, and evidence artifact 
 ## Dependencies
 
 - **Depends on:** [sase-1zz.6.2](sase-1zz.6.2.md) ◐ · ⧖ 2026-12-18
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1zz.6.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zz.6.3/README.md) | [sase-1zz.6.3](sase-1zz.6.3.md) | 0 |
