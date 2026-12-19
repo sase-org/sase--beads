@@ -82,7 +82,7 @@ flowchart TD
 | [bbugyi200.athena.sase-21g.4.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21g.4.2/README.md) | [sase-21g.4.2](sase-21g.4.2.md) | 1 |
 | [bbugyi200.athena.sase-21g.4.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-21g.4.3.md) | [sase-21g.4.3](sase-21g.4.3.md) | 1 |
 | [bbugyi200.athena.sase-21g.4.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21g.4.4/README.md) | [sase-21g.4.4](sase-21g.4.4.md) | 1 |
-| [bbugyi200.athena.sase-21g.4.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-21g.4.land.md) | [sase-21g.4](sase-21g.4.md) | 1 |
+| [bbugyi200.athena.sase-21g.4.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-21g.4.land.md) | [sase-21g.4](sase-21g.4.md) | 2 |
 | [bbugyi200.athena.sase-21g.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-21g.land.md) | [sase-21g](README.md) | 0 |
 
 ## Commits
@@ -97,6 +97,7 @@ flowchart TD
 | sase | [`bddc624`](https://github.com/sase-org/sase/commit/bddc624aa059f84626f97589a4a084e40ea05df9) | fix(host-completion): pin repaired core and replay gate verdicts | [sase-21g.4.3](sase-21g.4.3.md) | 2026-12-19 15:41:26 EST |
 | sase-bob | [`sase-bob@d22efce`](https://github.com/bobs-org/sase-bob/commit/d22efce038bf0f34d028ee8713460ef009eed5df) | fix(harvest): prove repaired plan transitions in real E2E replay | [sase-21g.4.4](sase-21g.4.4.md) | 2026-12-19 16:58:49 EST |
 | sase-bob | [`sase-bob@7072cfc`](https://github.com/bobs-org/sase-bob/commit/7072cfc6acbb49535b182dc98f36db8dbf20feb7) | fix(bob-harvest): preserve worker questions across gaps with v9 retention | [sase-21g.4](sase-21g.4.md) | 2026-12-19 17:46:21 EST |
+| sase--plans | [`sase--plans@3e155bf`](https://github.com/sase-org/sase--plans/commit/3e155bf0ae5ce378130f9fe16b20ae9f27785e30) | chore(plans): mark preserve\_worker\_questions landings done | [sase-21g.4](sase-21g.4.md) | 2026-12-19 17:48:16 EST |
 
 <!-- sase:referenced-by:start -->
 

@@ -37,13 +37,14 @@ Retire answered approvals on reliable evidence while preserving real questions a
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-21g.4.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-21g.4.land.md) | [sase-21g.4](sase-21g.4.md) | 1 |
+| [bbugyi200.athena.sase-21g.4.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-21g.4.land.md) | [sase-21g.4](sase-21g.4.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-bob | [`sase-bob@7072cfc`](https://github.com/bobs-org/sase-bob/commit/7072cfc6acbb49535b182dc98f36db8dbf20feb7) | fix(bob-harvest): preserve worker questions across gaps with v9 retention | [sase-21g.4](sase-21g.4.md) | 2026-12-19 17:46:21 EST |
+| sase--plans | [`sase--plans@3e155bf`](https://github.com/sase-org/sase--plans/commit/3e155bf0ae5ce378130f9fe16b20ae9f27785e30) | chore(plans): mark preserve\_worker\_questions landings done | [sase-21g.4](sase-21g.4.md) | 2026-12-19 17:48:16 EST |
 
 <!-- sase:referenced-by:start -->
 
