@@ -32,3 +32,15 @@ tui-statistics-usage-and-docs: Append usage as the 10th view in STATISTICS_VIEW_
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`ecc5a0d`](https://github.com/sase-org/sase/commit/ecc5a0d152efc3dbe7e34bd63e8f8fbe0b35263a) | feat(stats,tui): add Usage Statistics view, visual snapshots, and docs | [sase-203.5](sase-203.5.md) | 2026-12-19 04:57:52 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-203.5][1] | Verify exact phase scope and notes before close note | 3 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-203.5/README.md
+
+<!-- sase:referenced-by:end -->
