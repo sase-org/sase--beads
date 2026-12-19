@@ -20,7 +20,7 @@ host: advance the SASE core revision, verify the journal and session APIs, and e
 ## Dependencies
 
 - **Depends on:** [sase-20w.1](sase-20w.1.md) ✓ · ⧖ 2026-12-19
-- **Blocks:** [sase-20w.3](sase-20w.3.md) ◐ · ⧖ 2026-12-19
+- **Blocks:** [sase-20w.3](sase-20w.3.md) ✓ · ⧖ 2026-12-19
 
 ## Agents
 
@@ -44,6 +44,6 @@ host: advance the SASE core revision, verify the journal and session APIs, and e
 | read-by | [agent:sase-20w.3][2] | Check prior host phase completion for bridge dependencies | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-20w.2/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-20w.3/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-20w.3.md
 
 <!-- sase:referenced-by:end -->
