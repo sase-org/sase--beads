@@ -15,3 +15,9 @@ bob-claim-engine-and-cli: implement claim.py safety, privacy, writer-pin, and at
 
 - **Depends on:** [sase-20d.2](sase-20d.2.md) ◐ · ⧖ 2026-12-18
 - **Blocks:** [sase-20d.4](sase-20d.4.md) ◐ · ⧖ 2026-12-18
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.sase-20d.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-20d.3/README.md) | [sase-20d.3](sase-20d.3.md) | 0 |

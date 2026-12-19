@@ -14,3 +14,9 @@ bob-claim-e2e-verification: add integration and real-sase/bob e2e tests proving 
 ## Dependencies
 
 - **Depends on:** [sase-20d.5](sase-20d.5.md) ◐ · ⧖ 2026-12-18
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.sase-20d.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-20d.6/README.md) | [sase-20d.6](sase-20d.6.md) | 0 |

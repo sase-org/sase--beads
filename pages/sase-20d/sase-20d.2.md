@@ -13,5 +13,11 @@ bob-ledger-v7-and-sase-api: add Ledger v7 columns and intake/gate guards, Launch
 
 ## Dependencies
 
-- **Depends on:** [sase-20d.1](sase-20d.1.md) ◐ · ⧖ 2026-12-18
+- **Depends on:** [sase-20d.1](sase-20d.1.md) ✓ · ⧖ 2026-12-18
 - **Blocks:** [sase-20d.3](sase-20d.3.md) ◐ · ⧖ 2026-12-18
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.sase-20d.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-20d.2/README.md) | [sase-20d.2](sase-20d.2.md) | 0 |

@@ -15,3 +15,9 @@ bob-macro-and-skill-surfaces: author the sase-bob plugin skill and wire #bob(<lo
 
 - **Depends on:** [sase-20d.4](sase-20d.4.md) ◐ · ⧖ 2026-12-18
 - **Blocks:** [sase-20d.6](sase-20d.6.md) ◐ · ⧖ 2026-12-18
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.sase-20d.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-20d.5/README.md) | [sase-20d.5](sase-20d.5.md) | 0 |
