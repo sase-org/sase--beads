@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-1yx.8](sase-1yx.8.md) / sase-1yx.8.1
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-1yx.8](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.8.md) · **Assignee:** `sase-1yx.8.1.land`
-**Created:** 2026-12-17 15:30:14 EST
+**Created:** 2026-12-17 15:30:14 EST · **Closed:** 2026-12-19 00:28:17 EST
 **Plan:** [202612/bob\_loop\_epic4\_real\_mix.md](https://github.com/sase-org/sase--plans/blob/main/202612/bob_loop_epic4_real_mix.md)
 
 <!-- sase:links:start -->
@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/bob_loop_epic4_real_mix.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 7 automatic references — see [Referenced By](#referenced-by)._
+_Plus 8 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/bob_loop_epic4_real_mix.md
 
@@ -70,19 +70,20 @@ Rechecked /sase_new_task searches, recent tasks, active epics and the actual pri
 1. bob-cli src/native/agents/requests.rs reads before checking canonical containment, ignores canonicalization errors, and omits live inventory membership. Add the phase .2 note/line and sparse-field regressions.
 2. sase-bob Harness w
 
-… and 2142 more characters
+… and 6544 more characters
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1yx.8.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.8.1.land/README.md) | [sase-1yx.8.1](sase-1yx.8.1.md) | 1 |
+| [bbugyi200.athena.sase-1yx.8.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.8.1.land.md) | [sase-1yx.8.1](sase-1yx.8.1.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`85f9a31`](https://github.com/sase-org/sase/commit/85f9a315996ef906c9306fd1c99120d664dff548) | chore(symvision): replace Bob research exemptions with sase-bob consumer references | [sase-1yx.8.1](sase-1yx.8.1.md) | 2026-12-18 20:27:52 EST |
+| sase-bob | [`sase-bob@5928072`](https://github.com/bobs-org/sase-bob/commit/592807265ceefd4f9405b025896e43c780a44ac2) | feat(bob-sase): gate plan and research delegation | [sase-1yx.8.1](sase-1yx.8.1.md) | 2026-12-19 00:36:37 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -97,6 +98,7 @@ Rechecked /sase_new_task searches, recent tasks, active epics and the actual pri
 | read-by | [agent:sase-1yx.8.1.5][5] | Need parent epic decisions and acceptance context for this phase | 1 |
 | read-by | [agent:sase-1yx.8.1.6][6] | Need parent epic context and DECISIONS | 1 |
 | read-by | [agent:sase-1yx.8.1.7][7] | Need parent epic scope and DECISIONS for phase sase-1yx.8.1.7 | 1 |
+| read-by | [agent:sase-1yx.8.1.land][8] | Verify the note numbers and current follow-up outcomes for the tale's closeout | 3 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.9p.cdx/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.8.1.2/README.md
@@ -105,5 +107,6 @@ Rechecked /sase_new_task searches, recent tasks, active epics and the actual pri
 [5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.8.1.5/README.md
 [6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.8.1.6/README.md
 [7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.8.1.7/README.md
+[8]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.8.1.land.md
 
 <!-- sase:referenced-by:end -->

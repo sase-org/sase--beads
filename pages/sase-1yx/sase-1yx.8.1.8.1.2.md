@@ -41,7 +41,9 @@ research: drive #agent_research through both admission paths and the installed s
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1yx.8.1.8.1.2][1] | Check prior notes before closing phase bead | 3 |
+| read-by | [agent:sase-1yx.8.1.land][2] | Confirm unexplained planning turn delivered the exit proofs and inspect all delegated notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.8.1.8.1.2/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.8.1.land.md
 
 <!-- sase:referenced-by:end -->

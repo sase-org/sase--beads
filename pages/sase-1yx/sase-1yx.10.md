@@ -14,7 +14,7 @@ delight: per the delight decision, plan and land loop epic 5 (gateway answers fr
 ## Dependencies
 
 - **Blocks:** [sase-1yx.11](sase-1yx.11.md) ◐ · ⧖ 2026-12-15
-- **Depends on:** [sase-1yx.8](sase-1yx.8.md) ◐ · ⧖ 2026-12-15
+- **Depends on:** [sase-1yx.8](sase-1yx.8.md) ✓ · ⧖ 2026-12-15
 
 ## Agents
 

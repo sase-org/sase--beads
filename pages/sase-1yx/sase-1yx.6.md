@@ -75,7 +75,7 @@ notes:     First Bob train tag containing bob-cli@a6ede809 is v0.10.0. bob-plugi
 - **Depends on:** [sase-1yx.2](sase-1yx.2.md) ✓ · ⧖ 2026-12-15
 - **Depends on:** [sase-1yx.4](sase-1yx.4.md) ✓ · ⧖ 2026-12-15
 - **Blocks:** [sase-1yx.7](sase-1yx.7.md) ✓ · ⧖ 2026-12-15
-- **Blocks:** [sase-1yx.8](sase-1yx.8.md) ◐ · ⧖ 2026-12-15
+- **Blocks:** [sase-1yx.8](sase-1yx.8.md) ✓ · ⧖ 2026-12-15
 
 ## Agents
 

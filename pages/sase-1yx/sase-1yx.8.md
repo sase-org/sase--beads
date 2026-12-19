@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-1yx](README.md) / sase-1yx.8
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.1n5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.1n5.md) · **Assignee:** `sase-1yx.8` · **Size:** xlarge
-**Created:** 2026-12-15 15:40:24 EST
+**Created:** 2026-12-15 15:40:24 EST · **Closed:** 2026-12-19 00:28:17 EST
 **Plan:** [202612/bob\_loop\_umbrella.md](https://github.com/sase-org/sase--plans/blob/main/202612/bob_loop_umbrella.md)
 
 ## Description
@@ -18,6 +18,20 @@ real-mix: plan and land loop epic 4; #agent_plan through epic land, #agent_resea
 [2026-12-17T20:30:18Z · bryanbugyi34@gmail.com] NO COMMIT (unexplained): no qualifying commit and no NO_COMMIT_REASON (agent sase-1yx.8--plan)
 
 [2026-12-18T16:42:13Z · sase-1yx.8.1.land] PROPOSED FOLLOW-UP (forwarded from sase-1yx.8.1.3 note #1 per Epic 4 rule 6 / umbrella rule 12): [memory] sase/memory/sase_beads.md — document opt-in close.delegated_parent_close / close_on_delegated_child rollup on task parents with child plan epics and recording sase bead return on the parent before closing the child epic.
+
+[2026-12-19T04:49:39Z · sase-1yx.8.1.land--code] ROLLOUT MANIFEST · epic 4 · real mix
+
+Tested revisions: sase@cf62396637eb (fast-forwarded from 85f9a31599 during landing); sase-core check at c362cb168f1a, with the final Symvision setup using linked core source 6a8504b4b430 (0.46.10); current SASE core pin c362cb168f1a7680762993fbd480ad4c2c3f8ae1, containing 5ad7af5a; sase-bob base f683b1e11827; bob-cli base 7ad6be7d2d35; bob-plugins base 6564c6bc1efe; chezmoi e292fce4; research-artifacts b9aecfc0f998 (read-only). Same-turn edits for tale sase-1yx.8.1.land: bob-cli Agent Note locator and sparse fields; sase-bob plan/research readiness, plan lifecycle precedence, preview and captured-output sentinel proof; bob-plugins Agents Dash and Delegate surfaces. No source edits in sase, sase-core, research-artifacts or chezmoi. Bob CLI train tag: pending.
+
+Install: Athena — `sase update` (rebuilds `sase_core_rs`), reinstall `sase-bob`, restart `sase`, build Bob train at or above bob-cli@7ad6be7d2d35, run `bob plugins sync`, and create vault `dash_agents.md` with `parent: "[[dash]]"` and a `bob-agents` block. Apollo — same installs, without enabling dispatch or modes. Mac (best effort) — build the Bob train, update SASE and sase-bob for Delegate preview, then `bob plugins sync`.
+
+Enable during rollout-4 only, after rollout-3 is live (`bob_sase.enforcement.enabled`, `feature_flags.approved_launch`, and `agent_card.actions`). Read-only chezmoi@e292fce4 context: Athena currently has enforcement and dispatch enabled, `dispatch_ok: [bob-cli, sase, sase-spotify, tailnet, dev]`, `public_ok: [dev]`, and no plan/research modes or private_sources. Shared Bob config has `agents.writer: athena` and `agent_card.actions: true`; `agent_card.delegate` and `agents_dash.enabled` are absent. Rollout-4 may set Athena `bob_sase.modes.plan: true` and `bob_sase.modes.research: true`, and shared `agent_card.delegate: true` and `agents_dash.enabled: true`. Life-area multi-select is body, cash, job, love with default empty. For each selected area, run a fresh `sase bob area-check <area> -f json` first; add it to both `dispatch_ok` and `private_sources` only when every store is private and `sentinels_clean: true`.
+
+Exposure: no new area by default; optional selected areas stay private. Live smoke: clean `sase bob doctor`; preview a fixture using `--task` and `--note`, confirming display name and visibility glyph; area-check every selected area; check healthy `sase bob dispatch status` counts without vault text.
+
+Rollback: `sase bob dispatch pause` (intake off, harvest continues); disable plan and research modes; remove selected areas from both `dispatch_ok` and `private_sources`; disable Delegate and Agents Dash. Preserve the ledger, approval journal and notes. No install, plugin sync, vault write, service restart or live config change occurred in this landing.
+
+[2026-12-19T05:29:06Z · sase-1yx.8.1.land--code] Landing verification: the child epic sase-1yx.8.1 closed done with the verification and complete follow-up dispositions in its close note; this phase closed done through the normal delegated-close boundary. Rechecked this phase's research, plan, Delegate, Agents Dash and private opt-in scope. Rollout manifest note #4 remains intact with tested revisions, system steps and safe defaults. The body/cash/job/love multi-select remains empty by default, and deployment, plugin sync, vault writes, service restarts and live configuration changes were not performed.
 
 ## Dependencies
 
@@ -46,6 +60,7 @@ real-mix: plan and land loop epic 4; #agent_plan through epic land, #agent_resea
 | read-by | [agent:research.9p.gem][7] | Check exact landed state of Epics 4 and 5 in sase-1yx | 1 |
 | read-by | [agent:research.9p.grk][8] | Need epic 4 phase scope for plan and research delegation, the likely home of bob-task-bead-skill | 1 |
 | read-by | [agent:sase-1yx.8.1.5][9] | Need inherited Bob-loop phase context and decisions | 1 |
+| read-by | [agent:sase-1yx.8.1.land][10] | Verify parent phase exit and rollout contract | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1nh/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1nm/README.md
@@ -56,5 +71,6 @@ real-mix: plan and land loop epic 4; #agent_plan through epic land, #agent_resea
 [7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.9p.gem/README.md
 [8]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.9p.grk/README.md
 [9]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.8.1.5/README.md
+[10]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.8.1.land.md
 
 <!-- sase:referenced-by:end -->

@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/bob_real_mix_exit_proofs.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 5 automatic references — see [Referenced By](#referenced-by)._
+_Plus 6 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/bob_real_mix_exit_proofs.md
 
@@ -105,9 +105,11 @@ Failure disposition:
 | read-by | [agent:1oe--code][1] | Confirm current proof bead status and requirements before implementing the approved plan | 1 |
 | read-by | [agent:sase-1yx.8.1.8.1.1][2] | Need parent epic scope and design | 1 |
 | read-by | [agent:sase-1yx.8.1.8.1.2][3] | Verify epic DECISIONS compliance before closing child phase | 2 |
+| read-by | [agent:sase-1yx.8.1.land][4] | Confirm unexplained planning turn delivered the exit proofs and inspect all delegated notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.1oe.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.8.1.8.1.1/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.8.1.8.1.2/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.8.1.land.md
 
 <!-- sase:referenced-by:end -->

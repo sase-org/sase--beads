@@ -33,7 +33,9 @@ plugins-dash: add the opt-in bob-agents Markdown block and Open Agents Dash comm
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1yx.8.1.7][1] | Need the phase scope and design file | 3 |
+| read-by | [agent:sase-1yx.8.1.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.8.1.7/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.8.1.land.md
 
 <!-- sase:referenced-by:end -->

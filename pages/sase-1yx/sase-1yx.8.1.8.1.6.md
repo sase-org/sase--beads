@@ -43,7 +43,9 @@ privacy: drive all three modes and redo through the mixed sandbox, scan all outp
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1yx.8.1.8.1.6--1][1] | Need the phase scope, design file, decisions, and prior notes before completing remaining work | 2 |
+| read-by | [agent:sase-1yx.8.1.land][2] | Confirm unexplained planning turn delivered the exit proofs and inspect all delegated notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.8.1.8.1.6.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.8.1.land.md
 
 <!-- sase:referenced-by:end -->

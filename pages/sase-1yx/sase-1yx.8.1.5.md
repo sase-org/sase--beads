@@ -43,8 +43,10 @@ bridge-plan-preview: add #agent_plan intake, size=large drafting, and harvest (N
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1yx.8.1.5][1] | Need the phase scope, notes, and design file before implementation | 2 |
 | read-by | [agent:sase-1yx.8.1.6][2] | Need dependency context for #agent_plan, sase bob preview, and sentinel check | 1 |
+| read-by | [agent:sase-1yx.8.1.land][3] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.8.1.5/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.8.1.6/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.8.1.land.md
 
 <!-- sase:referenced-by:end -->

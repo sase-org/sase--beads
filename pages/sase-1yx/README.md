@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/bob_loop_umbrella.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 14 automatic references — see [Referenced By](#referenced-by)._
+_Plus 15 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/bob_loop_umbrella.md
 
@@ -44,7 +44,7 @@ _Plus 14 automatic references — see [Referenced By](#referenced-by)._
 | [sase-1yx.5](sase-1yx.5.md) | Go live · epic 2 dispatch on athena | ✓ closed | medium | 2026-12-15 | 1 | 0 |
 | [sase-1yx.6](sase-1yx.6.md) | Epic 3 · enforcement, approved launch, honest review, Agent Card actions | ✓ closed | xlarge | 2026-12-15 | 1 | 0 |
 | [sase-1yx.7](sase-1yx.7.md) | Go live · epic 3 approved launch and the Agent Card | ✓ closed | medium | 2026-12-15 | 1 | 2 |
-| [sase-1yx.8](sase-1yx.8.md) | Epic 4 · real mix, plan and research delegation, Delegate, Agents dash | ◐ in_progress | xlarge | 2026-12-15 | 1 | 0 |
+| [sase-1yx.8](sase-1yx.8.md) | Epic 4 · real mix, plan and research delegation, Delegate, Agents dash | ✓ closed | xlarge | 2026-12-15 | 1 | 0 |
 | [sase-1yx.9](sase-1yx.9.md) | Go live · epic 4 plan and research modes | ◐ in_progress | small | 2026-12-15 | 1 | 0 |
 
 ## Agents
@@ -159,7 +159,7 @@ _Plus 14 automatic references — see [Referenced By](#referenced-by)._
 | sase-bob | [`sase-bob@52534e2`](https://github.com/bobs-org/sase-bob/commit/52534e26350db925027ea3c39f27690e998c1a34) | test(e2e): prove authority handoff on source SASE | [sase-1yx.6.1.12.1.3](sase-1yx.6.1.12.1.3.md) | 2026-12-17 02:46:45 EST |
 | sase-bob | [`sase-bob@56e59ab`](https://github.com/bobs-org/sase-bob/commit/56e59abcb61cd8763df0ca31017ca762402d6396) | test(e2e): add enforced close and return proofs | [sase-1yx.6.1.12.1.2](sase-1yx.6.1.12.1.2.md) | 2026-12-17 03:10:38 EST |
 
-… and 39 more commits
+… and 40 more commits
 
 <!-- sase:referenced-by:start -->
 
@@ -181,6 +181,7 @@ _Plus 14 automatic references — see [Referenced By](#referenced-by)._
 | read-by | [agent:research.9p.grk][12] | Need the epic context named by the bob-task-bead-skill task | 1 |
 | read-by | [agent:sase-1yx.6.1.land][13] | Check umbrella epic notes and context for rollout manifest shape | 3 |
 | read-by | [agent:sase-1yx.7][14] | Check parent epic notes for any rollout-3 updates or constraints | 2 |
+| read-by | [agent:sase-1yx.8.1.land][15] | Check coexisting Bob claim and umbrella decisions for interface conflicts and outstanding proposals | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1nm/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1nn/README.md
@@ -196,5 +197,6 @@ _Plus 14 automatic references — see [Referenced By](#referenced-by)._
 [12]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.9p.grk/README.md
 [13]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.6.1.land.md
 [14]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.7/README.md
+[15]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.8.1.land.md
 
 <!-- sase:referenced-by:end -->

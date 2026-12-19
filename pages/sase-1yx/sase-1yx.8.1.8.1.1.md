@@ -41,8 +41,10 @@ sandbox: build the isolated mixed-mode driver, private body and public sase stor
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1yx.8.1.8.1.1][1] | Need the phase scope and design file | 2 |
 | read-by | [agent:sase-1yx.8.1.8.1.2][2] | Check how pre-existing test_harvest failure was recorded | 2 |
+| read-by | [agent:sase-1yx.8.1.land][3] | Confirm unexplained planning turn delivered the exit proofs and inspect all delegated notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.8.1.8.1.1/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.8.1.8.1.2/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.8.1.land.md
 
 <!-- sase:referenced-by:end -->

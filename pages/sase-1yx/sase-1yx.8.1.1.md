@@ -41,8 +41,10 @@ core-delegated-close: add TaskTypeCloseWire.delegated_parent_close, immutable Is
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1yx.8.1.1][1] | Need the phase scope, design file, decisions, and prior work notes | 2 |
 | read-by | [agent:sase-1yx.8.1.3][2] | Need upstream dependency phase details | 1 |
+| read-by | [agent:sase-1yx.8.1.land][3] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.8.1.1/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.8.1.3/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.8.1.land.md
 
 <!-- sase:referenced-by:end -->
