@@ -36,7 +36,7 @@ Attach active SASE workers to Obsidian Bob tasks through one guarded sase bob cl
 | [sase-20d.3](sase-20d.3.md) | Guarded sase bob claim engine and CLI | ✓ closed | medium | 2026-12-18 | 1 | 1 |
 | [sase-20d.4](sase-20d.4.md) | Harvest and reactions support for attached workers | ✓ closed | medium | 2026-12-18 | 1 | 1 |
 | [sase-20d.5](sase-20d.5.md) | Fallback plugin skill and upgraded | ✓ closed | medium | 2026-12-18 | 1 | 1 |
-| [sase-20d.6](sase-20d.6.md) | End-to-end and safety verification suite for sase bob claim | ◐ in_progress | medium | 2026-12-18 | 1 | 0 |
+| [sase-20d.6](sase-20d.6.md) | End-to-end and safety verification suite for sase bob claim | ◐ in_progress | medium | 2026-12-18 | 1 | 1 |
 
 ## Lineage
 
@@ -71,7 +71,7 @@ flowchart TD
 | [bbugyi200.apollo.sase-20d.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-20d.3/README.md) | [sase-20d.3](sase-20d.3.md) | 1 |
 | [bbugyi200.apollo.sase-20d.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-20d.4/README.md) | [sase-20d.4](sase-20d.4.md) | 1 |
 | [bbugyi200.apollo.sase-20d.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-20d.5/README.md) | [sase-20d.5](sase-20d.5.md) | 1 |
-| [bbugyi200.apollo.sase-20d.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-20d.6/README.md) | [sase-20d.6](sase-20d.6.md) | 0 |
+| [bbugyi200.apollo.sase-20d.6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-20d.6.md) | [sase-20d.6](sase-20d.6.md) | 1 |
 | [bbugyi200.apollo.sase-20d.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-20d.land/README.md) | [sase-20d](README.md) | 0 |
 
 ## Commits
@@ -84,6 +84,7 @@ flowchart TD
 | sase-bob | [`sase-bob@686654f`](https://github.com/bobs-org/sase-bob/commit/686654f041606f92f6a4ec6739600a0af2da67d4) | feat(bob-sase): add guarded claim engine and sase bob claim CLI | [sase-20d.3](sase-20d.3.md) | 2026-12-19 09:09:17 EST |
 | sase-bob | [`sase-bob@c77a257`](https://github.com/bobs-org/sase-bob/commit/c77a257f490bb3044d22213ad7275722e9c3f08f) | feat(harvest): track attached workers and escalate direct to plan | [sase-20d.4](sase-20d.4.md) | 2026-12-19 09:35:44 EST |
 | sase-bob | [`sase-bob@df8de6d`](https://github.com/bobs-org/sase-bob/commit/df8de6d40be6ebbeb2a4bc3a7906ee208f3380fe) | feat(bob): fallback bob\_claim skill and upgraded #bob macro with claim-engine attach | [sase-20d.5](sase-20d.5.md) | 2026-12-19 10:03:56 EST |
+| sase-bob | [`sase-bob@5b14f75`](https://github.com/bobs-org/sase-bob/commit/5b14f758c972f3be7370ce3ce88c8b523f72b85f) | test(claim): add end-to-end claim safety coverage | [sase-20d.6](sase-20d.6.md) | 2026-12-19 10:27:50 EST |
 
 <!-- sase:referenced-by:start -->
 
