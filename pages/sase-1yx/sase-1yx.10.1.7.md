@@ -53,7 +53,9 @@ Evidence: supplied synthetic probe 4/4; explicit hermetic GW suite 13/13; bundle
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1yx.10.1.7.1.1][1] | Check if any additional notes or context exist on parent phase | 1 |
+| read-by | [agent:sase-1yx.10.1.7.1.land--code][2] | Verify delegated close resolution and recorded repair evidence | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.10.1.7.1.1/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.10.1.7.1.land.md
 
 <!-- sase:referenced-by:end -->

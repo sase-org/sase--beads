@@ -35,7 +35,7 @@ Rollback: `sase bob dispatch pause` (intake off, harvest continues); disable pla
 
 ## Dependencies
 
-- **Blocks:** [sase-1yx.10](sase-1yx.10.md) ◐ · ⧖ 2026-12-15
+- **Blocks:** [sase-1yx.10](sase-1yx.10.md) ✓ · ⧖ 2026-12-15
 - **Depends on:** [sase-1yx.6](sase-1yx.6.md) ✓ · ⧖ 2026-12-15
 - **Blocks:** [sase-1yx.9](sase-1yx.9.md) ✓ · ⧖ 2026-12-15
 

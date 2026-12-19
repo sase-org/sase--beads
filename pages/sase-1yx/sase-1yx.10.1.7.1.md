@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/epic5_prove.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/epic5_prove.md
 
@@ -72,8 +72,10 @@ Follow-up triage: phase .1.2 note 1 is tracked as ready bug sase-20q (docs budge
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1yx.10.1.7.1.1][1] | Need parent epic DECISIONS and context | 1 |
 | read-by | [agent:sase-1yx.10.1.7.1.2][2] | Need parent epic details and DECISIONS | 1 |
+| read-by | [agent:sase-1yx.10.1.7.1.land--code][3] | Review the land phase audit before implementing its repair | 3 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.10.1.7.1.1/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.10.1.7.1.2/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.10.1.7.1.land.md
 
 <!-- sase:referenced-by:end -->
