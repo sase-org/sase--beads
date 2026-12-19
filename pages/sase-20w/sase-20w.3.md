@@ -27,13 +27,14 @@ bridge: use the host facts in sase-bob, preserve real uncertainty alerts, and re
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-20w.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-20w.3/README.md) | [sase-20w.3](sase-20w.3.md) | 1 |
+| [bbugyi200.athena.sase-20w.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-20w.3/README.md) | [sase-20w.3](sase-20w.3.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`ea0dfb1`](https://github.com/sase-org/sase/commit/ea0dfb157f0c683f13da0273efc7f53ac60ef0d2) | feat(bob-launch): keep startup Queued via host proc status and repair stale notes | [sase-20w.3](sase-20w.3.md) | 2026-12-19 11:38:54 EST |
+| sase-bob | [`sase-bob@81d382c`](https://github.com/bobs-org/sase-bob/commit/81d382c4fb210fb81bea5c696c1810b61aba9ed6) | feat(bob-launch): keep startup Queued via host proc status and repair stale notes | [sase-20w.3](sase-20w.3.md) | 2026-12-19 11:42:02 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -42,7 +43,9 @@ bridge: use the host facts in sase-bob, preserve real uncertainty alerts, and re
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-20w.2][1] | Check dependency status and notes on phase bridge | 1 |
+| read-by | [agent:sase-20w.3][2] | Need the phase scope and design file | 3 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-20w.2/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-20w.3/README.md
 
 <!-- sase:referenced-by:end -->
