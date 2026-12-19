@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-20w
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.1ok](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.1ok.md) · **Assignee:** `sase-20w.land`
-**Created:** 2026-12-19 08:42:24 EST
+**Created:** 2026-12-19 08:42:24 EST · **Closed:** 2026-12-19 13:25:40 EST
 **Plan:** [202612/bob\_launch\_status.md](https://github.com/sase-org/sase--plans/blob/main/202612/bob_launch_status.md)
 
 <!-- sase:links:start -->
@@ -35,6 +35,8 @@ One approved request starts one worker, shows Queued during startup and Running 
 - Follow-up triage (/sase_new_task): sase-20w.2 note #1 (18 GIT_EDITOR=false rebase failures) -> +1 on sase-200 (+7); sase-20w.3 note #1 (7 sase-bob research-mode unit tests without sase-research-artifacts) -> +1 on sase-20u (+1); sase-20w.3 note #2 (sase-bob test_a_draft_with_attachments_creates_one_note_with_manifest newline failure + store.py 63% branch coverage from c315f98/sase-20v.1.5) -> DISCOVERED ISSUE note recorded on active epic sase-20v.1 (no standalone task created).
 - Epic symbols & closeout: removed --epic-symbol 'sase-20w(launch_proc_status)' from Justfile; check_epic_symbol_freshness and symvision (with SYMVISION_EXTERNAL_REPO_PATHS=.../sase-bob) pass cleanly with the URI pragma on launch_proc_status standing alone. Marked plan:202612/bob_launch_status.md status: done. Staging prepared host-completion verification monitor (just check, accept: no-new) to commit sase (with bead_action: close so origin/master:Justfile drops the row before sase-20w closes) and plans. sase-20w has no parent_bead.
 
+[2026-12-19T18:25:40Z · sase-20w.land--1] Closed by explicit `sase stitch create -B close` after create_commit landed 58138de7af ("chore(symvision): retire sase-20w launch_proc_status epic symbol"). The commit author requested bead completion after verifying the bead scope. Reopen with `sase bead open sase-20w` if more work remains.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -47,7 +49,7 @@ One approved request starts one worker, shows Queued during startup and Running 
 
 ```mermaid
 flowchart TD
-    n0["sase-20w: Keep Bob launch status accurate while a SASE worker starts [in_progress]"]
+    n0["sase-20w: Keep Bob launch status accurate while a SASE worker starts [closed]"]
     n1["sase-20w.1: Recognize live project workers and retain proof when retiring a grant [closed]"]
     n2["sase-20w.2: Pin the core fixes and expose the active task launch to Bob [closed]"]
     n3["sase-20w.3: Keep startup queued and reconcile stale Bob notes [closed]"]
@@ -65,7 +67,7 @@ flowchart TD
 | [bbugyi200.athena.sase-20w.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-20w.1/README.md) | [sase-20w.1](sase-20w.1.md) | 1 |
 | [bbugyi200.athena.sase-20w.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-20w.2/README.md) | [sase-20w.2](sase-20w.2.md) | 1 |
 | [bbugyi200.athena.sase-20w.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-20w.3.md) | [sase-20w.3](sase-20w.3.md) | 3 |
-| [bbugyi200.athena.sase-20w.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-20w.land.md) | [sase-20w](README.md) | 1 |
+| [bbugyi200.athena.sase-20w.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-20w.land.md) | [sase-20w](README.md) | 2 |
 
 ## Commits
 
@@ -77,6 +79,7 @@ flowchart TD
 | sase-bob | [`sase-bob@81d382c`](https://github.com/bobs-org/sase-bob/commit/81d382c4fb210fb81bea5c696c1810b61aba9ed6) | feat(bob-launch): keep startup Queued via host proc status and repair stale notes | [sase-20w.3](sase-20w.3.md) | 2026-12-19 11:42:02 EST |
 | sase-bob | [`sase-bob@6b452e7`](https://github.com/bobs-org/sase-bob/commit/6b452e7be68a9a40cc14a7b278cdd3b46a5d4210) | fix(bob-launch): harden startup reconciliation and add real-binding replay tests | [sase-20w.3](sase-20w.3.md) | 2026-12-19 12:21:12 EST |
 | sase | [`58138de`](https://github.com/sase-org/sase/commit/58138de7af46c9d1713d855caab3ef420296f528) | chore(symvision): retire sase-20w launch\_proc\_status epic symbol | [sase-20w](README.md) | 2026-12-19 13:25:08 EST |
+| sase--plans | [`sase--plans@90eb71b`](https://github.com/sase-org/sase--plans/commit/90eb71b4ed0929dc7ffb8432fbaecca4c4fa6294) | chore(plans): mark bob\_launch\_status plan done (sase-20w) | [sase-20w](README.md) | 2026-12-19 13:25:51 EST |
 
 <!-- sase:referenced-by:start -->
 
