@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/publish_next_sase_release.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/publish_next_sase_release.md
 
@@ -60,9 +60,13 @@ flowchart TD
     n4["sase-1zz.4: Publish sase-core, abandon burned v0.19.0, refresh PR [closed]"]
     n5["sase-1zz.5: Merge release PR, publish through the steward train, and verify sase on PyPI [closed]"]
     n6["sase-1zz.6: Finish release.yml gaps, cut sase-core, and publish sase 0.19.1 to PyPI [in_progress]"]
-    n7["sase-1zz.6.1: Finish remaining sase-1zz.3 release.yml guards and steward E2E test [in_progress]"]
-    n8["sase-1zz.6.2: Cut sase-core release, verify Master Gate, refresh PR [in_progress]"]
-    n9["sase-1zz.6.3: Merge release PR [in_progress]"]
+    n7["sase-1zz.6.1: Finish remaining sase-1zz.3 release.yml guards and steward E2E test [closed]"]
+    n8["sase-1zz.6.2: Cut sase-core release, verify Master Gate, refresh PR [closed]"]
+    n9["sase-1zz.6.3: Merge release PR [closed]"]
+    n10["sase-1zz.6.4: Clear Master Gate, qualify PR 327 and verify the public sase 0.19.1 release [in_progress]"]
+    n11["sase-1zz.6.4.1: Repair the two reproducible Master Gate failures [closed]"]
+    n12["sase-1zz.6.4.2: Verify the landed fixes and rehearse the current release PR [in_progress]"]
+    n13["sase-1zz.6.4.3: Obtain merge approval and prove publication from public PyPI [in_progress]"]
     n0 --> n1
     n0 --> n2
     n0 --> n3
@@ -72,12 +76,18 @@ flowchart TD
     n6 --> n7
     n6 --> n8
     n6 --> n9
+    n6 --> n10
+    n10 --> n11
+    n10 --> n12
+    n10 --> n13
     n1 -.-> n3
     n2 -.-> n4
     n3 -.-> n4
     n4 -.-> n5
     n7 -.-> n8
     n8 -.-> n9
+    n11 -.-> n12
+    n12 -.-> n13
 ```
 
 ## Agents
@@ -90,9 +100,13 @@ flowchart TD
 | [bbugyi200.athena.sase-1zz.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1zz.4.md) | [sase-1zz.4](sase-1zz.4.md) | 4 |
 | [bbugyi200.athena.sase-1zz.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zz.5/README.md) | [sase-1zz.5](sase-1zz.5.md) | 0 |
 | [bbugyi200.athena.sase-1zz.6.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1zz.6.1.md) | [sase-1zz.6.1](sase-1zz.6.1.md) | 1 |
-| [bbugyi200.athena.sase-1zz.6.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zz.6.2/README.md) | [sase-1zz.6.2](sase-1zz.6.2.md) | 0 |
+| [bbugyi200.athena.sase-1zz.6.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1zz.6.2.md) | [sase-1zz.6.2](sase-1zz.6.2.md) | 0 |
 | [bbugyi200.athena.sase-1zz.6.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zz.6.3/README.md) | [sase-1zz.6.3](sase-1zz.6.3.md) | 0 |
-| [bbugyi200.athena.sase-1zz.6.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zz.6.land/README.md) | [sase-1zz.6](sase-1zz.6.md) | 0 |
+| [bbugyi200.athena.sase-1zz.6.4.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zz.6.4.1/README.md) | [sase-1zz.6.4.1](sase-1zz.6.4.1.md) | 1 |
+| [bbugyi200.athena.sase-1zz.6.4.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zz.6.4.2/README.md) | [sase-1zz.6.4.2](sase-1zz.6.4.2.md) | 0 |
+| [bbugyi200.athena.sase-1zz.6.4.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zz.6.4.3/README.md) | [sase-1zz.6.4.3](sase-1zz.6.4.3.md) | 0 |
+| [bbugyi200.athena.sase-1zz.6.4.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zz.6.4.land/README.md) | [sase-1zz.6.4](sase-1zz.6.4.md) | 0 |
+| [bbugyi200.athena.sase-1zz.6.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1zz.6.land.md) | [sase-1zz.6](sase-1zz.6.md) | 0 |
 | [bbugyi200.athena.sase-1zz.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1zz.land.md) | [sase-1zz](README.md) | 0 |
 
 ## Commits
@@ -107,6 +121,7 @@ flowchart TD
 | sase | [`27fb454`](https://github.com/sase-org/sase/commit/27fb4546e337836fad4257441ae5f3c32baf915f) | fix(release): skip release-run attempt check for abandoned and veto observations | [sase-1zz.4](sase-1zz.4.md) | 2026-12-17 21:14:27 EST |
 | sase | [`5854e7d`](https://github.com/sase-org/sase/commit/5854e7dcd15db87c1a32792be1e80658375fcefc) | fix(release): wait for prompt artifacts before agent wait and list in exercise\_release | [sase-1zz.4](sase-1zz.4.md) | 2026-12-17 23:52:37 EST |
 | sase | [`6342ceb`](https://github.com/sase-org/sase/commit/6342cebaf40807c56227c7f10a3ce14a9f141208) | fix(release): skip empty PyPI publish and require a complete stash dist | [sase-1zz.6.1](sase-1zz.6.1.md) | 2026-12-18 22:10:14 EST |
+| sase | [`33088cb`](https://github.com/sase-org/sase/commit/33088cb5ba6871b3f98389f0d5ba46778badb3e4) | fix(tests,tui): register snippet.apply\_retry and split oversized tests | [sase-1zz.6.4.1](sase-1zz.6.4.1.md) | 2026-12-19 00:53:38 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -114,13 +129,15 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1zz.1][1] | Need epic scope | 1 |
-| read-by | [agent:sase-1zz.2][2] | Check parent epic sase-1zz and sibling phase status | 1 |
-| read-by | [agent:sase-1zz.4--3][3] | Check epic state and sibling phases | 1 |
-| read-by | [agent:sase-1zz.4--6][3] | Check parent epic sase-1zz status and notes before deciding how to handle the exercise-legs failure in sase-1zz.4 | 1 |
+| read-by | [agent:sase-1yx.8.1.land--code][1] | Check whether the active SASE epic caused or owns the two current toobig violations. | 2 |
+| read-by | [agent:sase-1zz.1][2] | Need epic scope | 1 |
+| read-by | [agent:sase-1zz.2][3] | Check parent epic sase-1zz and sibling phase status | 1 |
+| read-by | [agent:sase-1zz.4--3][4] | Check epic state and sibling phases | 1 |
+| read-by | [agent:sase-1zz.4--6][4] | Check parent epic sase-1zz status and notes before deciding how to handle the exercise-legs failure in sase-1zz.4 | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zz.1/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zz.2/README.md
-[3]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1zz.4.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.8.1.land.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zz.1/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zz.2/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1zz.4.md
 
 <!-- sase:referenced-by:end -->

@@ -13,5 +13,11 @@ qualify-head: verify hosted Master Gate and core coverage after the fixes land, 
 
 ## Dependencies
 
-- **Depends on:** [sase-1zz.6.4.1](sase-1zz.6.4.1.md) ◐ · ⧖ 2026-12-19
+- **Depends on:** [sase-1zz.6.4.1](sase-1zz.6.4.1.md) ✓ · ⧖ 2026-12-19
 - **Blocks:** [sase-1zz.6.4.3](sase-1zz.6.4.3.md) ◐ · ⧖ 2026-12-19
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1zz.6.4.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zz.6.4.2/README.md) | [sase-1zz.6.4.2](sase-1zz.6.4.2.md) | 0 |

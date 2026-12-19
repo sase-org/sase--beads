@@ -14,3 +14,9 @@ publish-and-prove: gate the merge on the reviewed SHA, follow the live steward t
 ## Dependencies
 
 - **Depends on:** [sase-1zz.6.4.2](sase-1zz.6.4.2.md) ◐ · ⧖ 2026-12-19
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1zz.6.4.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zz.6.4.3/README.md) | [sase-1zz.6.4.3](sase-1zz.6.4.3.md) | 0 |
