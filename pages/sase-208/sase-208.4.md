@@ -20,7 +20,7 @@ proposal-gates-autonomy: implement Layer-2 research resolution and anti-self-cre
 ## Dependencies
 
 - **Depends on:** [sase-208.3](sase-208.3.md) ✓ · ⧖ 2026-12-18
-- **Blocks:** [sase-208.8](sase-208.8.md) ◐ · ⧖ 2026-12-18
+- **Blocks:** [sase-208.8](sase-208.8.md) ✓ · ⧖ 2026-12-18
 
 ## Agents
 
@@ -40,8 +40,10 @@ proposal-gates-autonomy: implement Layer-2 research resolution and anti-self-cre
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-208.6][1] | Check phase file ownership boundaries so sase-208.6 avoids conflicts | 1 |
+| read-by | [agent:sase-208.4][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:sase-208.6][2] | Check phase file ownership boundaries so sase-208.6 avoids conflicts | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-208.6/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-208.4/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-208.6/README.md
 
 <!-- sase:referenced-by:end -->

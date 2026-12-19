@@ -22,7 +22,7 @@ cli-stats-skills-docs: update sase plan validate/list/show/search/approve CLI, r
 ## Dependencies
 
 - **Depends on:** [sase-208.3](sase-208.3.md) ✓ · ⧖ 2026-12-18
-- **Blocks:** [sase-208.8](sase-208.8.md) ◐ · ⧖ 2026-12-18
+- **Blocks:** [sase-208.8](sase-208.8.md) ✓ · ⧖ 2026-12-18
 
 ## Agents
 

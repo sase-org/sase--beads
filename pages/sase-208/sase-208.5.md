@@ -20,7 +20,7 @@ beads-archive-links: preserve tier: legend during archive and bead launch, deriv
 ## Dependencies
 
 - **Depends on:** [sase-208.3](sase-208.3.md) ✓ · ⧖ 2026-12-18
-- **Blocks:** [sase-208.8](sase-208.8.md) ◐ · ⧖ 2026-12-18
+- **Blocks:** [sase-208.8](sase-208.8.md) ✓ · ⧖ 2026-12-18
 
 ## Agents
 

@@ -29,6 +29,8 @@ Ship a research-backed, human-gated tier: legend for multi-epic programs (2+ xla
 
 [2026-12-18T18:26:50Z · sase-205.land] DISCOVERED ISSUE: sase-205.2 proposal #1. Reproduced tests/test_plan_validate.py::test_failure_json_envelope_has_core_parity in isolation on master a99006db9e with workspace core build 941b4303. Line 733 still expects 'tale | epic', while the new sase-208.1 schema supplies 'tale | epic | legend'. Include the assertion in the Python pin/adoption work. This is distinct from closed sase-1k5's decisions.corrects change.
 
+[2026-12-18T23:40:02Z · sase-209.land--1] DISCOVERED ISSUE: sase-208.5 (commit 05b857bc8c) added required keyword-only 'tier' parameter to _stamp_bead_work_decisions() and _reuse_stamped_bead_work_answers() in src/sase/bead/cli_work_from_plan.py without updating 9 tests across tests/test_gate_finish_gaps_exec.py (1), tests/test_gate_finish_gaps_routes.py (5), and tests/test_gate_finish_phase.py (3). All 9 fail with TypeError: missing 1 required keyword-only argument: 'tier' (reproduced in ToolRun ab89e8a968a25e8eb4f148ee6bb38462 and solo pytest on 05b857bc8c).
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -40,7 +42,7 @@ Ship a research-backed, human-gated tier: legend for multi-epic programs (2+ xla
 | [sase-208.5](sase-208.5.md) | Preserve legend tier through bead launch, derives-from research links, bead read, and clan summary | ✓ closed | medium | 2026-12-18 | 1 | 1 |
 | [sase-208.6](sase-208.6.md) | Implement Legend Review modal, R research preview, inbox badges, and Plans/Beads/Agents TUI surfaces | ✓ closed | medium | 2026-12-18 | 1 | 1 |
 | [sase-208.7](sase-208.7.md) | Add legend CLI support, stats rendering, /sase\_plan skill guidance, and opt-in memory updates | ✓ closed | small | 2026-12-18 | 1 | 1 |
-| [sase-208.8](sase-208.8.md) | Add sase-1yx-shaped end-to-end legend tests and verify TUI visual snapshots | ◐ in_progress | small | 2026-12-18 | 1 | 0 |
+| [sase-208.8](sase-208.8.md) | Add sase-1yx-shaped end-to-end legend tests and verify TUI visual snapshots | ✓ closed | small | 2026-12-18 | 1 | 1 |
 
 ## Lineage
 
@@ -54,7 +56,7 @@ flowchart TD
     n5["sase-208.5: Preserve legend tier through bead launch, derives-from research links, bead read, and clan summary [closed]"]
     n6["sase-208.6: Implement Legend Review modal, R research preview, inbox badges, and Plans/Beads/Agents TUI surfaces [closed]"]
     n7["sase-208.7: Add legend CLI support, stats rendering, /sase_plan skill guidance, and opt-in memory updates [closed]"]
-    n8["sase-208.8: Add sase-1yx-shaped end-to-end legend tests and verify TUI visual snapshots [in_progress]"]
+    n8["sase-208.8: Add sase-1yx-shaped end-to-end legend tests and verify TUI visual snapshots [closed]"]
     n0 --> n1
     n0 --> n2
     n0 --> n3
@@ -86,7 +88,7 @@ flowchart TD
 | [bbugyi200.athena.sase-208.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-208.5/README.md) | [sase-208.5](sase-208.5.md) | 1 |
 | [bbugyi200.athena.sase-208.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-208.6/README.md) | [sase-208.6](sase-208.6.md) | 1 |
 | [bbugyi200.athena.sase-208.7](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-208.7.md) | [sase-208.7](sase-208.7.md) | 1 |
-| [bbugyi200.athena.sase-208.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-208.8/README.md) | [sase-208.8](sase-208.8.md) | 0 |
+| [bbugyi200.athena.sase-208.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-208.8/README.md) | [sase-208.8](sase-208.8.md) | 1 |
 | [bbugyi200.athena.sase-208.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-208.land/README.md) | [sase-208](README.md) | 0 |
 
 ## Commits
@@ -100,6 +102,7 @@ flowchart TD
 | sase | [`9e752ed`](https://github.com/sase-org/sase/commit/9e752ed1b6bde49a07462fbaf1dd97b66ce62862) | feat(tui): add legend plan review modal and pane surfaces | [sase-208.6](sase-208.6.md) | 2026-12-18 17:54:38 EST |
 | sase | [`18e8ebf`](https://github.com/sase-org/sase/commit/18e8ebf25cb42a4ac0e315c4da559dfc714a3f6e) | feat(plan,stats): add legend CLI, stats, skill, and memory support | [sase-208.7](sase-208.7.md) | 2026-12-18 18:08:37 EST |
 | sase | [`3393e5f`](https://github.com/sase-org/sase/commit/3393e5f06ff6d5215924b9d2dcd9e59f31013b62) | feat(legend): implement legend proposal gates, research checks, and gate transport | [sase-208.4](sase-208.4.md) | 2026-12-18 18:43:13 EST |
+| sase | [`71fd9ad`](https://github.com/sase-org/sase/commit/71fd9ad7ace146a53beff39a23e9e83694a13bfb) | feat(legend): add sase-1yx e2e tests and strict review edits | [sase-208.8](sase-208.8.md) | 2026-12-18 19:31:31 EST |
 
 <!-- sase:referenced-by:start -->
 
