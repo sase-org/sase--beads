@@ -14,7 +14,7 @@ rollout-5: one gate installs epic 5; closes as a no-op if delight was deferred.
 ## Dependencies
 
 - **Depends on:** [sase-1yx.10](sase-1yx.10.md) ◐ · ⧖ 2026-12-15
-- **Depends on:** [sase-1yx.9](sase-1yx.9.md) ◐ · ⧖ 2026-12-15
+- **Depends on:** [sase-1yx.9](sase-1yx.9.md) ✓ · ⧖ 2026-12-15
 
 ## Agents
 

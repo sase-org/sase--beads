@@ -37,7 +37,7 @@ Rollback: `sase bob dispatch pause` (intake off, harvest continues); disable pla
 
 - **Blocks:** [sase-1yx.10](sase-1yx.10.md) ◐ · ⧖ 2026-12-15
 - **Depends on:** [sase-1yx.6](sase-1yx.6.md) ✓ · ⧖ 2026-12-15
-- **Blocks:** [sase-1yx.9](sase-1yx.9.md) ◐ · ⧖ 2026-12-15
+- **Blocks:** [sase-1yx.9](sase-1yx.9.md) ✓ · ⧖ 2026-12-15
 
 ## Agents
 
@@ -62,6 +62,7 @@ Rollback: `sase bob dispatch pause` (intake off, harvest continues); disable pla
 | read-by | [agent:sase-1yx.8.1.5][9] | Need inherited Bob-loop phase context and decisions | 1 |
 | read-by | [agent:sase-1yx.8.1.land][10] | Verify parent phase exit and rollout contract | 1 |
 | read-by | [agent:sase-1yx.8.1.land--code][10] | Record the rollout manifest and close the completed Epic 4 child plus its phase parent. | 9 |
+| read-by | [agent:sase-1yx.9--2][11] | Recheck the Epic 4 rollout manifest and validation steps before final sync | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1nh/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1nm/README.md
@@ -73,5 +74,6 @@ Rollback: `sase bob dispatch pause` (intake off, harvest continues); disable pla
 [8]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.9p.grk/README.md
 [9]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.8.1.5/README.md
 [10]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.8.1.land.md
+[11]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.9.md
 
 <!-- sase:referenced-by:end -->

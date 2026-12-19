@@ -19,7 +19,7 @@ sase-bridge-adapters: bump sase-core-revision.txt past core-gateway; surface pen
 
 - **Depends on:** [sase-1yx.10.1.1](sase-1yx.10.1.1.md) ✓ · ⧖ 2026-12-19
 - **Blocks:** [sase-1yx.10.1.4](sase-1yx.10.1.4.md) ✓ · ⧖ 2026-12-19
-- **Blocks:** [sase-1yx.10.1.7](sase-1yx.10.1.7.md) ◐ · ⧖ 2026-12-19
+- **Blocks:** [sase-1yx.10.1.7](sase-1yx.10.1.7.md) ✓ · ⧖ 2026-12-19
 
 ## Agents
 

@@ -25,6 +25,10 @@ _Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 Plan and land loop epic 5 (inert until rollout-5): authenticated SASE gateway gate answering from the Agent Card with gate ID, version, original options, all five safety invariants, local-only credentials, and mobile fallback; desktop status-bar delegation counts opening filtered Agents Dash queues with a hidden zero state; and explicit deferral of goal display until host goal binding at spawn exists.
 
+## Notes
+
+[2026-12-19T11:53:04Z · sase-1yx.10.1.7.1.land] DISCOVERED ISSUE: Landing blocked by Agent Card behavior in bob-plugins 4bc50ed5. Run the synthetic modal probe file:explicit:46086570eadd8a7f38cb9fe5 under the hermetic Bob shim. The new option.id derived in fe40ea3d aliases an explicit ID with another label, or two labels with the same first 128 characters. In both valid questions clicking button 2 posts index 0 and the wrong label. Also reproduced canceled required feedback crossing to a different option (stale gateFeedbackEl in 271m from sase-1yx.10.1.6, now reachable on real branches), and a raw gh_org__repo identifier rendered in question button text and data via 142o. These are in-scope Agent Card defects. A single repair tale under sase-1yx.10.1.7.1 will address them, verify and finish the child landing and phase sase-1yx.10.1.7. Keep both open until then.
+
 ## Agents
 
 | Agent | Bead | Commits |

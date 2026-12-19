@@ -21,7 +21,7 @@ bridge-gate-id: add default-off bob_sase.gateway.gate_id config switch (default 
 
 - **Depends on:** [sase-1yx.10.1.2](sase-1yx.10.1.2.md) ✓ · ⧖ 2026-12-19
 - **Depends on:** [sase-1yx.10.1.3](sase-1yx.10.1.3.md) ✓ · ⧖ 2026-12-19
-- **Blocks:** [sase-1yx.10.1.7](sase-1yx.10.1.7.md) ◐ · ⧖ 2026-12-19
+- **Blocks:** [sase-1yx.10.1.7](sase-1yx.10.1.7.md) ✓ · ⧖ 2026-12-19
 
 ## Agents
 
