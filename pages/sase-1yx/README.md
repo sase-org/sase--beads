@@ -55,7 +55,7 @@ _Plus 15 automatic references — see [Referenced By](#referenced-by)._
 | [bbugyi200.athena.sase-1yx.10](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.10.md) | [sase-1yx.10](sase-1yx.10.md) | 0 |
 | [bbugyi200.athena.sase-1yx.10.1.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.10.1.1.md) | [sase-1yx.10.1.1](sase-1yx.10.1.1.md) | 1 |
 | [bbugyi200.athena.sase-1yx.10.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.10.1.2/README.md) | [sase-1yx.10.1.2](sase-1yx.10.1.2.md) | 0 |
-| [bbugyi200.athena.sase-1yx.10.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.10.1.3/README.md) | [sase-1yx.10.1.3](sase-1yx.10.1.3.md) | 0 |
+| [bbugyi200.athena.sase-1yx.10.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.10.1.3/README.md) | [sase-1yx.10.1.3](sase-1yx.10.1.3.md) | 1 |
 | [bbugyi200.athena.sase-1yx.10.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.10.1.4/README.md) | [sase-1yx.10.1.4](sase-1yx.10.1.4.md) | 0 |
 | [bbugyi200.athena.sase-1yx.10.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.10.1.5/README.md) | [sase-1yx.10.1.5](sase-1yx.10.1.5.md) | 0 |
 | [bbugyi200.athena.sase-1yx.10.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.10.1.6/README.md) | [sase-1yx.10.1.6](sase-1yx.10.1.6.md) | 0 |
@@ -158,6 +158,8 @@ _Plus 15 automatic references — see [Referenced By](#referenced-by)._
 | sase | [`85f9a31`](https://github.com/sase-org/sase/commit/85f9a315996ef906c9306fd1c99120d664dff548) | chore(symvision): replace Bob research exemptions with sase-bob consumer references | [sase-1yx.8.1](sase-1yx.8.1.md) | 2026-12-18 20:27:52 EST |
 | sase--plans | [`sase--plans@1d44e99`](https://github.com/sase-org/sase--plans/commit/1d44e997a40f06f00bde4850eab2a44327026d10) | docs(plans): mark Bob real-mix plans done | [sase-1yx.8.1](sase-1yx.8.1.md) | 2026-12-19 00:49:43 EST |
 | sase-core | [`sase-core@6c288c2`](https://github.com/sase-org/sase-core/commit/6c288c2a34b5aed9e8e7f567f23214cfbc990e3d) | feat(core-gateway): pending gate identity and safe versioned gateway gate answers | [sase-1yx.10.1.1](sase-1yx.10.1.1.md) | 2026-12-19 01:37:06 EST |
+
+… and 1 more commits
 
 <!-- sase:referenced-by:start -->
 
