@@ -22,7 +22,7 @@ bob-cli-gate-key: add additive sparse dispatch key gate_id to Agent Note v1 and 
 ## Dependencies
 
 - **Blocks:** [sase-1yx.10.1.4](sase-1yx.10.1.4.md) ◐ · ⧖ 2026-12-19
-- **Blocks:** [sase-1yx.10.1.5](sase-1yx.10.1.5.md) ◐ · ⧖ 2026-12-19
+- **Blocks:** [sase-1yx.10.1.5](sase-1yx.10.1.5.md) ✓ · ⧖ 2026-12-19
 - **Blocks:** [sase-1yx.10.1.6](sase-1yx.10.1.6.md) ◐ · ⧖ 2026-12-19
 
 ## Agents
@@ -30,3 +30,15 @@ bob-cli-gate-key: add additive sparse dispatch key gate_id to Agent Note v1 and 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-1yx.10.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.10.1.2/README.md) | [sase-1yx.10.1.2](sase-1yx.10.1.2.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1yx.10.1.2][1] | Confirm PROPOSED FOLLOW-UP notes landed before close | 5 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.10.1.2/README.md
+
+<!-- sase:referenced-by:end -->
