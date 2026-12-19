@@ -20,7 +20,7 @@ bob-macro-and-skill-surfaces: author the sase-bob plugin skill and wire #bob(<lo
 ## Dependencies
 
 - **Depends on:** [sase-20d.4](sase-20d.4.md) ✓ · ⧖ 2026-12-18
-- **Blocks:** [sase-20d.6](sase-20d.6.md) ◐ · ⧖ 2026-12-18
+- **Blocks:** [sase-20d.6](sase-20d.6.md) ✓ · ⧖ 2026-12-18
 
 ## Agents
 
