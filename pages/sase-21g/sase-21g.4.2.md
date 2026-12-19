@@ -25,10 +25,16 @@ harvest: correct plan and enforced direct mapping, including fallback IDs, first
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-21g.4.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21g.4.2/README.md) | [sase-21g.4.2](sase-21g.4.2.md) | 1 |
+| [bbugyi200.athena.sase-21g.4.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21g.4.2/README.md) | [sase-21g.4.2](sase-21g.4.2.md) | 0 |
 
-## Commits
+<!-- sase:referenced-by:start -->
 
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| sase-bob | [`sase-bob@d65aeda`](https://github.com/bobs-org/sase-bob/commit/d65aeda5196efb288052f2d4723c67eeb33e3723) | fix(bob-harvest): respect session evidence and preserve child questions | [sase-21g.4.2](sase-21g.4.2.md) | 2026-12-19 14:04:38 EST |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-21g.4.2][1] | Need full description notes and design link | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21g.4.2/README.md
+
+<!-- sase:referenced-by:end -->

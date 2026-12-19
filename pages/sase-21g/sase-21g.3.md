@@ -27,10 +27,4 @@ bridge: use the host verdict and child epic to update plan and enforced direct r
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-21g.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-21g.3.md) | [sase-21g.3](sase-21g.3.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| sase-bob | [`sase-bob@e58116d`](https://github.com/bobs-org/sase-bob/commit/e58116db5d075940f874ae26090ef4e0694319a8) | fix(dispatch): clear approval waits after plan handoff | [sase-21g.3](sase-21g.3.md) | 2026-12-19 13:22:55 EST |
+| [bbugyi200.athena.sase-21g.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-21g.3.md) | [sase-21g.3](sase-21g.3.md) | 0 |

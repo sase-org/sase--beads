@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/fix_needs_review_after_plan_approval.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/fix_needs_review_after_plan_approval.md
 
@@ -37,7 +37,7 @@ On the first harvest with reliable evidence, retire the answered plan's reason a
 |---|---|---|---|---|---:|---:|
 | [sase-21g.1](sase-21g.1.md) | Classify settled gate turns and monitor turns accurately in host completion | ✓ closed | medium | 2026-12-19 | 1 | 1 |
 | [sase-21g.2](sase-21g.2.md) | Pin the core revision and expose pending\_gate\_kind in SASE host\_completion | ✓ closed | medium | 2026-12-19 | 1 | 1 |
-| [sase-21g.3](sase-21g.3.md) | Clear Needs you after plan approval across all plan, epic, and direct flows in sase-bob | ✓ closed | medium | 2026-12-19 | 1 | 1 |
+| [sase-21g.3](sase-21g.3.md) | Clear Needs you after plan approval across all plan, epic, and direct flows in sase-bob | ✓ closed | medium | 2026-12-19 | 1 | 0 |
 
 ## Lineage
 
@@ -48,7 +48,7 @@ flowchart TD
     n2["sase-21g.2: Pin the core revision and expose pending_gate_kind in SASE host_completion [closed]"]
     n3["sase-21g.3: Clear Needs you after plan approval across all plan, epic, and direct flows in sase-bob [closed]"]
     n4["sase-21g.4: Preserve current decisions and worker evidence after plan approval [in_progress]"]
-    n5["sase-21g.4.1: Validate gate snapshots and distinguish monitor startup from owner evidence [in_progress]"]
+    n5["sase-21g.4.1: Validate gate snapshots and distinguish monitor startup from owner evidence [closed]"]
     n6["sase-21g.4.2: Respect session evidence and preserve current child questions in Bob [closed]"]
     n7["sase-21g.4.3: Advance the host pin and replay the corrected verdicts through the real index [in_progress]"]
     n8["sase-21g.4.4: Prove the repaired transitions with persisted Bob notes [in_progress]"]
@@ -73,9 +73,9 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.sase-21g.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21g.1/README.md) | [sase-21g.1](sase-21g.1.md) | 1 |
 | [bbugyi200.athena.sase-21g.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-21g.2.md) | [sase-21g.2](sase-21g.2.md) | 1 |
-| [bbugyi200.athena.sase-21g.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-21g.3.md) | [sase-21g.3](sase-21g.3.md) | 1 |
-| [bbugyi200.athena.sase-21g.4.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21g.4.1/README.md) | [sase-21g.4.1](sase-21g.4.1.md) | 0 |
-| [bbugyi200.athena.sase-21g.4.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21g.4.2/README.md) | [sase-21g.4.2](sase-21g.4.2.md) | 1 |
+| [bbugyi200.athena.sase-21g.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-21g.3.md) | [sase-21g.3](sase-21g.3.md) | 0 |
+| [bbugyi200.athena.sase-21g.4.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21g.4.1/README.md) | [sase-21g.4.1](sase-21g.4.1.md) | 1 |
+| [bbugyi200.athena.sase-21g.4.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21g.4.2/README.md) | [sase-21g.4.2](sase-21g.4.2.md) | 0 |
 | [bbugyi200.athena.sase-21g.4.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21g.4.3/README.md) | [sase-21g.4.3](sase-21g.4.3.md) | 0 |
 | [bbugyi200.athena.sase-21g.4.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21g.4.4/README.md) | [sase-21g.4.4](sase-21g.4.4.md) | 0 |
 | [bbugyi200.athena.sase-21g.4.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21g.4.land/README.md) | [sase-21g.4](sase-21g.4.md) | 0 |
@@ -87,8 +87,7 @@ flowchart TD
 |---|---|---|---|---|
 | sase-core | [`sase-core@98356c9`](https://github.com/sase-org/sase-core/commit/98356c9e8d25db7555d817db69245603ea81b74a) | feat(agent-scan): classify host completion with pending gate kind | [sase-21g.1](sase-21g.1.md) | 2026-12-19 11:08:10 EST |
 | sase | [`8d1bda4`](https://github.com/sase-org/sase/commit/8d1bda49e12a843149e17192c83fe8dd0232f3fd) | feat(host-completion): pin core and expose pending\_gate\_kind | [sase-21g.2](sase-21g.2.md) | 2026-12-19 12:27:45 EST |
-| sase-bob | [`sase-bob@e58116d`](https://github.com/bobs-org/sase-bob/commit/e58116db5d075940f874ae26090ef4e0694319a8) | fix(dispatch): clear approval waits after plan handoff | [sase-21g.3](sase-21g.3.md) | 2026-12-19 13:22:55 EST |
-| sase-bob | [`sase-bob@d65aeda`](https://github.com/bobs-org/sase-bob/commit/d65aeda5196efb288052f2d4723c67eeb33e3723) | fix(bob-harvest): respect session evidence and preserve child questions | [sase-21g.4.2](sase-21g.4.2.md) | 2026-12-19 14:04:38 EST |
+| sase-core | [`sase-core@b8e25f7`](https://github.com/sase-org/sase-core/commit/b8e25f7b707ce27ab7ec6b5fc87241675d289511) | fix(agent-scan): validate host completion evidence | [sase-21g.4.1](sase-21g.4.1.md) | 2026-12-19 14:37:28 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -97,7 +96,9 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-21g.1][1] | epic scope | 1 |
+| read-by | [agent:sase-21g.4.2][2] | Need top epic decisions governing harvest phase | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21g.1/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21g.4.2/README.md
 
 <!-- sase:referenced-by:end -->

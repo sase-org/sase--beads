@@ -16,3 +16,15 @@ Retire answered approvals on reliable evidence while preserving real questions a
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-21g.4.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21g.4.land/README.md) | [sase-21g.4](sase-21g.4.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-21g.4.2][1] | Need child epic decisions and harvest scope | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21g.4.2/README.md
+
+<!-- sase:referenced-by:end -->
