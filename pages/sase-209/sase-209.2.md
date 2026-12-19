@@ -22,7 +22,7 @@ relaunch-hold-store-and-collectors: ratchet sase-core-revision.txt, add lock-fre
 ## Dependencies
 
 - **Depends on:** [sase-209.1](sase-209.1.md) ✓ · ⧖ 2026-12-18
-- **Blocks:** [sase-209.3](sase-209.3.md) ◐ · ⧖ 2026-12-18
+- **Blocks:** [sase-209.3](sase-209.3.md) ✓ · ⧖ 2026-12-18
 
 ## Agents
 
