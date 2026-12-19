@@ -33,3 +33,15 @@ host: advance the SASE core revision, verify the journal and session APIs, and e
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`23e1983`](https://github.com/sase-org/sase/commit/23e1983f94240011f9f7c2a6012900ecd3a76cff) | feat(bead): ratchet sase-core, refine launch proofs, and add launch\_proc\_status | [sase-20w.2](sase-20w.2.md) | 2026-12-19 11:07:32 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-20w.2][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-20w.2/README.md
+
+<!-- sase:referenced-by:end -->

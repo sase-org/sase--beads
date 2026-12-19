@@ -11,6 +11,14 @@
 
 bridge: use the host facts in sase-bob, preserve real uncertainty alerts, and replay the incident through harvest and the host APIs.
 
+## Notes
+
+[2026-12-19T16:28:52Z · sase-20w.3] PROPOSED FOLLOW-UP: test_core_evaluator_holds_a_blocked_waiting_grant fails identically on clean sase-bob base (CLAIMED not HELD with real SaseAdmission.evaluate); needs host-journal/core-revision triage
+
+[2026-12-19T16:29:01Z · sase-20w.3] PROPOSED FOLLOW-UP: test_research_harvest_grant_proof_and_declined_via_tick fails identically on clean sase-bob base (IndexError, no CLAIMED row); needs harvest research-grant triage
+
+[2026-12-19T16:36:36Z · sase-20w.3] HANDOFF TO LAND: bridge work complete and verified (see close-note draft in turn transcript); sase bead close refused solely by origin/master Justfile row --epic-symbol sase-20w.3(launch_proc_status), which only landing can clear. Working tree re-keys that row to still-open parent sase-20w and adds the launch_proc_status URI pragma in src/sase/bead/approved_launch.py. At landing, drop the re-keyed row (pragma stands alone) and close sase-20w.3. sase-bob consumer (SaseAdmission/FakeAdmission launch_proc_status + harvest Queued/repair logic, docs, 8 new tests) is in the linked sase-bob checkout for its own commit.
+
 ## Dependencies
 
 - **Depends on:** [sase-20w.2](sase-20w.2.md) ✓ · ⧖ 2026-12-19
@@ -19,4 +27,22 @@ bridge: use the host facts in sase-bob, preserve real uncertainty alerts, and re
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-20w.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-20w.3/README.md) | [sase-20w.3](sase-20w.3.md) | 0 |
+| [bbugyi200.athena.sase-20w.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-20w.3/README.md) | [sase-20w.3](sase-20w.3.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`ea0dfb1`](https://github.com/sase-org/sase/commit/ea0dfb157f0c683f13da0273efc7f53ac60ef0d2) | feat(bob-launch): keep startup Queued via host proc status and repair stale notes | [sase-20w.3](sase-20w.3.md) | 2026-12-19 11:38:54 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-20w.2][1] | Check dependency status and notes on phase bridge | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-20w.2/README.md
+
+<!-- sase:referenced-by:end -->

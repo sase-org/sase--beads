@@ -38,7 +38,9 @@ core: fix the two Rust verdicts that misclassified the live worker and its reser
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-20w.1][1] | Need the phase scope and design file | 5 |
+| read-by | [agent:sase-20w.2][2] | Need phase core output, commit SHA, and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-20w.1/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-20w.2/README.md
 
 <!-- sase:referenced-by:end -->
