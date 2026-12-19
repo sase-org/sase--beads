@@ -56,7 +56,13 @@ Follow-up triage: phase .1.2 note 1 is tracked as ready bug sase-20q (docs budge
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1yx.10.1.7.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.10.1.7.1.land.md) | [sase-1yx.10.1.7.1](sase-1yx.10.1.7.1.md) | 0 |
+| [bbugyi200.athena.sase-1yx.10.1.7.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.10.1.7.1.land.md) | [sase-1yx.10.1.7.1](sase-1yx.10.1.7.1.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase--plans | [`sase--plans@97a7359`](https://github.com/sase-org/sase--plans/commit/97a735940e5baaf3c6eddc5eba2370d9a77e92fc) | chore(plan): mark gateway proof plan complete | [sase-1yx.10.1.7.1](sase-1yx.10.1.7.1.md) | 2026-12-19 07:55:18 EST |
 
 <!-- sase:referenced-by:start -->
 
