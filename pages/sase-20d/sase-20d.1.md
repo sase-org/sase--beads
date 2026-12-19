@@ -32,3 +32,17 @@ sase-turn-bead-binding: unify assigned-bead resolution, add atomic bind_turn_bea
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`3916f0c`](https://github.com/sase-org/sase/commit/3916f0cf329303a19a20fe74e076f9754a79864d) | feat(beads): bind assigned bead work to turns | [sase-20d.1](sase-20d.1.md) | 2026-12-18 19:36:48 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1yx.8.1.land][1] | Check coexisting Bob claim and umbrella decisions for interface conflicts and outstanding proposals | 1 |
+| read-by | [agent:sase-20d.1][2] | Need the phase scope, design file, and prior work notes before completing this reserved phase | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1yx.8.1.land/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-20d.1/README.md
+
+<!-- sase:referenced-by:end -->
