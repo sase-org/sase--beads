@@ -13,7 +13,7 @@ bridge: use the host facts in sase-bob, preserve real uncertainty alerts, and re
 
 ## Dependencies
 
-- **Depends on:** [sase-20w.2](sase-20w.2.md) ◐ · ⧖ 2026-12-19
+- **Depends on:** [sase-20w.2](sase-20w.2.md) ✓ · ⧖ 2026-12-19
 
 ## Agents
 

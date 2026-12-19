@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/bob_launch_status.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/bob_launch_status.md
 
 <!-- sase:links:end -->
@@ -28,7 +30,7 @@ One approved request starts one worker, shows Queued during startup and Running 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [sase-20w.1](sase-20w.1.md) | Recognize live project workers and retain proof when retiring a grant | ✓ closed | medium | 2026-12-19 | 1 | 1 |
-| [sase-20w.2](sase-20w.2.md) | Pin the core fixes and expose the active task launch to Bob | ◐ in_progress | medium | 2026-12-19 | 1 | 0 |
+| [sase-20w.2](sase-20w.2.md) | Pin the core fixes and expose the active task launch to Bob | ✓ closed | medium | 2026-12-19 | 1 | 1 |
 | [sase-20w.3](sase-20w.3.md) | Keep startup queued and reconcile stale Bob notes | ◐ in_progress | medium | 2026-12-19 | 1 | 0 |
 
 ## Lineage
@@ -37,7 +39,7 @@ One approved request starts one worker, shows Queued during startup and Running 
 flowchart TD
     n0["sase-20w: Keep Bob launch status accurate while a SASE worker starts [in_progress]"]
     n1["sase-20w.1: Recognize live project workers and retain proof when retiring a grant [closed]"]
-    n2["sase-20w.2: Pin the core fixes and expose the active task launch to Bob [in_progress]"]
+    n2["sase-20w.2: Pin the core fixes and expose the active task launch to Bob [closed]"]
     n3["sase-20w.3: Keep startup queued and reconcile stale Bob notes [in_progress]"]
     n0 --> n1
     n0 --> n2
@@ -51,7 +53,7 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-20w.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-20w.1/README.md) | [sase-20w.1](sase-20w.1.md) | 1 |
-| [bbugyi200.athena.sase-20w.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-20w.2/README.md) | [sase-20w.2](sase-20w.2.md) | 0 |
+| [bbugyi200.athena.sase-20w.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-20w.2/README.md) | [sase-20w.2](sase-20w.2.md) | 1 |
 | [bbugyi200.athena.sase-20w.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-20w.3/README.md) | [sase-20w.3](sase-20w.3.md) | 0 |
 | [bbugyi200.athena.sase-20w.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-20w.land/README.md) | [sase-20w](README.md) | 0 |
 
@@ -60,3 +62,18 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@2ac0322`](https://github.com/sase-org/sase-core/commit/2ac03224a280b24faae9147e308ba78b8a2cfde0) | fix(core): recognize live project workers and prove in-progress reservations | [sase-20w.1](sase-20w.1.md) | 2026-12-19 09:34:32 EST |
+| sase | [`23e1983`](https://github.com/sase-org/sase/commit/23e1983f94240011f9f7c2a6012900ecd3a76cff) | feat(bead): ratchet sase-core, refine launch proofs, and add launch\_proc\_status | [sase-20w.2](sase-20w.2.md) | 2026-12-19 11:07:32 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1yx.land][1] | Confirm status of active launch-status follow-up epic sase-20w before finalizing closing report | 3 |
+| read-by | [agent:sase-20w.1][2] | Need parent epic JSON including DECISIONS and design file | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.land/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-20w.1/README.md
+
+<!-- sase:referenced-by:end -->
