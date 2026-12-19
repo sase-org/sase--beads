@@ -15,3 +15,9 @@ plugins-status-bar: add filtered-queue support to Agents Dash (open filtered by 
 
 - **Depends on:** [sase-1yx.10.1.2](sase-1yx.10.1.2.md) ◐ · ⧖ 2026-12-19
 - **Blocks:** [sase-1yx.10.1.6](sase-1yx.10.1.6.md) ◐ · ⧖ 2026-12-19
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1yx.10.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.10.1.5/README.md) | [sase-1yx.10.1.5](sase-1yx.10.1.5.md) | 0 |

@@ -10,3 +10,9 @@
 ## Description
 
 Plan and land loop epic 5 (inert until rollout-5): authenticated SASE gateway gate answering from the Agent Card with gate ID, version, original options, all five safety invariants, local-only credentials, and mobile fallback; desktop status-bar delegation counts opening filtered Agents Dash queues with a hidden zero state; and explicit deferral of goal display until host goal binding at spawn exists.
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1yx.10.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.10.1.land/README.md) | [sase-1yx.10.1](sase-1yx.10.1.md) | 0 |

@@ -16,3 +16,9 @@ prove: run real end-to-end exit proofs across sase-core, sase, bob-cli, sase-bob
 - **Depends on:** [sase-1yx.10.1.3](sase-1yx.10.1.3.md) ◐ · ⧖ 2026-12-19
 - **Depends on:** [sase-1yx.10.1.4](sase-1yx.10.1.4.md) ◐ · ⧖ 2026-12-19
 - **Depends on:** [sase-1yx.10.1.6](sase-1yx.10.1.6.md) ◐ · ⧖ 2026-12-19
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1yx.10.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.10.1.7/README.md) | [sase-1yx.10.1.7](sase-1yx.10.1.7.md) | 0 |

@@ -11,6 +11,10 @@
 
 delight: per the delight decision, plan and land loop epic 5 (gateway answers from the card, status-bar counts, goal binding only if host binding exists), or record the deferral and close.
 
+## Notes
+
+[2026-12-19T05:45:53Z · bryanbugyi34@gmail.com] NO COMMIT (unexplained): no qualifying commit and no NO_COMMIT_REASON (agent sase-1yx.10--plan)
+
 ## Dependencies
 
 - **Blocks:** [sase-1yx.11](sase-1yx.11.md) ◐ · ⧖ 2026-12-15
