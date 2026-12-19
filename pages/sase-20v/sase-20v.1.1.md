@@ -19,10 +19,22 @@ export: Add a guarded, read-only image response to targeted bob-cli agent reques
 
 ## Dependencies
 
-- **Blocks:** [sase-20v.1.4](sase-20v.1.4.md) ◐ · ⧖ 2026-12-19
+- **Blocks:** [sase-20v.1.4](sase-20v.1.4.md) ✓ · ⧖ 2026-12-19
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-20v.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-20v.1.1/README.md) | [sase-20v.1.1](sase-20v.1.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-20v.1.1][1] | Confirm the completed phase closure before finalization | 3 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-20v.1.1/README.md
+
+<!-- sase:referenced-by:end -->
