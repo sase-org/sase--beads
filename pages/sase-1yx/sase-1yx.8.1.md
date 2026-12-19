@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/bob_loop_epic4_real_mix.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 9 automatic references — see [Referenced By](#referenced-by)._
+_Plus 10 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/bob_loop_epic4_real_mix.md
 
@@ -76,15 +76,13 @@ Rechecked /sase_new_task searches, recent tasks, active epics and the actual pri
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1yx.8.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.8.1.land.md) | [sase-1yx.8.1](sase-1yx.8.1.md) | 3 |
+| [bbugyi200.athena.sase-1yx.8.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.8.1.land.md) | [sase-1yx.8.1](sase-1yx.8.1.md) | 1 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`85f9a31`](https://github.com/sase-org/sase/commit/85f9a315996ef906c9306fd1c99120d664dff548) | chore(symvision): replace Bob research exemptions with sase-bob consumer references | [sase-1yx.8.1](sase-1yx.8.1.md) | 2026-12-18 20:27:52 EST |
-| sase-bob | [`sase-bob@5928072`](https://github.com/bobs-org/sase-bob/commit/592807265ceefd4f9405b025896e43c780a44ac2) | feat(bob-sase): gate plan and research delegation | [sase-1yx.8.1](sase-1yx.8.1.md) | 2026-12-19 00:36:37 EST |
-| sase--plans | [`sase--plans@1d44e99`](https://github.com/sase-org/sase--plans/commit/1d44e997a40f06f00bde4850eab2a44327026d10) | docs(plans): mark Bob real-mix plans done | [sase-1yx.8.1](sase-1yx.8.1.md) | 2026-12-19 00:49:43 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -101,6 +99,7 @@ Rechecked /sase_new_task searches, recent tasks, active epics and the actual pri
 | read-by | [agent:sase-1yx.8.1.7][7] | Need parent epic scope and DECISIONS for phase sase-1yx.8.1.7 | 1 |
 | read-by | [agent:sase-1yx.8.1.land][8] | Verify the note numbers and current follow-up outcomes for the tale's closeout | 3 |
 | read-by | [agent:sase-1yx.8.1.land--code][8] | Recheck landing follow-up dispositions and newest notes before closing the completed epic. | 9 |
+| read-by | [agent:sase-1zz.6.4.1][9] | Check if concurrent agents touch target test files | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.9p.cdx/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.8.1.2/README.md
@@ -110,5 +109,6 @@ Rechecked /sase_new_task searches, recent tasks, active epics and the actual pri
 [6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.8.1.6/README.md
 [7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.8.1.7/README.md
 [8]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.8.1.land.md
+[9]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zz.6.4.1/README.md
 
 <!-- sase:referenced-by:end -->

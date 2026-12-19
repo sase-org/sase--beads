@@ -28,14 +28,13 @@ plans: exercise #agent_plan gates, session settlement, two real child phases, op
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1yx.8.1.8.1.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.8.1.8.1.4.md) | [sase-1yx.8.1.8.1.4](sase-1yx.8.1.8.1.4.md) | 2 |
+| [bbugyi200.athena.sase-1yx.8.1.8.1.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.8.1.8.1.4.md) | [sase-1yx.8.1.8.1.4](sase-1yx.8.1.8.1.4.md) | 1 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`0e7365c`](https://github.com/sase-org/sase/commit/0e7365c36cb5557ae154212a2b3466a8ab5cdca0) | fix(sdd): skip bare-git SDD init when external stores are configured | [sase-1yx.8.1.8.1.4](sase-1yx.8.1.8.1.4.md) | 2026-12-18 03:41:04 EST |
-| sase-bob | [`sase-bob@2c41ee0`](https://github.com/bobs-org/sase-bob/commit/2c41ee0b23a289a9987f094086952072b2df6b74) | test(e2e): add #agent\_plan real-mix proofs and normalize host\_outcome | [sase-1yx.8.1.8.1.4](sase-1yx.8.1.8.1.4.md) | 2026-12-18 03:43:07 EST |
 
 <!-- sase:referenced-by:start -->
 

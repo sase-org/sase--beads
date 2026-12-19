@@ -85,13 +85,12 @@ Failure disposition:
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1yx.8.1.8.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.8.1.8.1.land.md) | [sase-1yx.8.1.8.1](sase-1yx.8.1.8.1.md) | 2 |
+| [bbugyi200.athena.sase-1yx.8.1.8.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.8.1.8.1.land.md) | [sase-1yx.8.1.8.1](sase-1yx.8.1.8.1.md) | 1 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase-bob | [`sase-bob@05c5048`](https://github.com/bobs-org/sase-bob/commit/05c504844ac90e343191c2fb39a4596862e200b0) | test(sase-bob): strengthen real SASE exit proofs | [sase-1yx.8.1.8.1](sase-1yx.8.1.8.1.md) | 2026-12-18 11:30:29 EST |
 | sase--plans | [`sase--plans@4adc2b6`](https://github.com/sase-org/sase--plans/commit/4adc2b620ca23b76570979bc5543abce8c2ab358) | docs(plans): mark Bob exit proof plan done | [sase-1yx.8.1.8.1](sase-1yx.8.1.8.1.md) | 2026-12-18 11:36:26 EST |
 
 <!-- sase:referenced-by:start -->

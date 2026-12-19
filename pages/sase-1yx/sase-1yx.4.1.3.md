@@ -21,18 +21,6 @@ bridge-ledger: add default-off dispatch config keys, the sqlite request ledger w
 
 - **Blocks:** [sase-1yx.4.1.7](sase-1yx.4.1.7.md) ✓ · ⧖ 2026-12-15
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1yx.4.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.3/README.md) | [sase-1yx.4.1.3](sase-1yx.4.1.3.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| sase-bob | [`sase-bob@ff8aa0a`](https://github.com/bobs-org/sase-bob/commit/ff8aa0a9b7662afae23d42da11c2deb75b9607d6) | feat(dispatch): add the inert dispatch ledger, bob task type, and strict routing | [sase-1yx.4.1.3](sase-1yx.4.1.3.md) | 2026-12-15 19:08:12 EST |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By

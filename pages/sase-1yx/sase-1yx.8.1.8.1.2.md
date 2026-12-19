@@ -26,13 +26,7 @@ research: drive #agent_research through both admission paths and the installed s
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1yx.8.1.8.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.8.1.8.1.2/README.md) | [sase-1yx.8.1.8.1.2](sase-1yx.8.1.8.1.2.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| sase-bob | [`sase-bob@208ceb2`](https://github.com/bobs-org/sase-bob/commit/208ceb20632b05fd29148de394401d592d7250a6) | feat(e2e): add default and linker research delivery and refusal proofs | [sase-1yx.8.1.8.1.2](sase-1yx.8.1.8.1.2.md) | 2026-12-17 23:50:12 EST |
+| [bbugyi200.athena.sase-1yx.8.1.8.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.8.1.8.1.2/README.md) | [sase-1yx.8.1.8.1.2](sase-1yx.8.1.8.1.2.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 

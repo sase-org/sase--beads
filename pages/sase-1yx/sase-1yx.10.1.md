@@ -7,6 +7,18 @@
 **Created:** 2026-12-19 00:45:56 EST
 **Plan:** [202612/bob\_loop\_epic5\_delight.md](https://github.com/sase-org/sase--plans/blob/main/202612/bob_loop_epic5_delight.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/bob_loop_epic5_delight.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202612/bob_loop_epic5_delight.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Plan and land loop epic 5 (inert until rollout-5): authenticated SASE gateway gate answering from the Agent Card with gate ID, version, original options, all five safety invariants, local-only credentials, and mobile fallback; desktop status-bar delegation counts opening filtered Agents Dash queues with a hidden zero state; and explicit deferral of goal display until host goal binding at spawn exists.
