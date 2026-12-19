@@ -28,7 +28,7 @@ bob-ledger-v7-and-sase-api: add Ledger v7 columns and intake/gate guards, Launch
 ## Dependencies
 
 - **Depends on:** [sase-20d.1](sase-20d.1.md) ✓ · ⧖ 2026-12-18
-- **Blocks:** [sase-20d.3](sase-20d.3.md) ◐ · ⧖ 2026-12-18
+- **Blocks:** [sase-20d.3](sase-20d.3.md) ✓ · ⧖ 2026-12-18
 
 ## Agents
 
@@ -50,7 +50,9 @@ bob-ledger-v7-and-sase-api: add Ledger v7 columns and intake/gate guards, Launch
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1yx.8.1.land][1] | Check coexisting Bob claim and umbrella decisions for interface conflicts and outstanding proposals | 1 |
+| read-by | [agent:sase-20d.2--1][2] | Need the phase scope and design file | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1yx.8.1.land/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-20d.2.md
 
 <!-- sase:referenced-by:end -->

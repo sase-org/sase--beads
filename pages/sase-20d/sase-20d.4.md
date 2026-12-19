@@ -13,7 +13,7 @@ bob-harvest-and-reactions-attached: track worker_agent/worker_run, add direct-to
 
 ## Dependencies
 
-- **Depends on:** [sase-20d.3](sase-20d.3.md) ◐ · ⧖ 2026-12-18
+- **Depends on:** [sase-20d.3](sase-20d.3.md) ✓ · ⧖ 2026-12-18
 - **Blocks:** [sase-20d.5](sase-20d.5.md) ◐ · ⧖ 2026-12-18
 
 ## Agents

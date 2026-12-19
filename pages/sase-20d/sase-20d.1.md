@@ -41,8 +41,10 @@ sase-turn-bead-binding: unify assigned-bead resolution, add atomic bind_turn_bea
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1yx.8.1.land][1] | Check coexisting Bob claim and umbrella decisions for interface conflicts and outstanding proposals | 1 |
 | read-by | [agent:sase-20d.1][2] | Need the phase scope, design file, and prior work notes before completing this reserved phase | 2 |
+| read-by | [agent:sase-20d.2--1][3] | Identify related baseline failures and any tracking IDs from this phase's prerequisite | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1yx.8.1.land/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-20d.1/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-20d.2.md
 
 <!-- sase:referenced-by:end -->
