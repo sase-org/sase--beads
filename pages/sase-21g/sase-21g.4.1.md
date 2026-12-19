@@ -38,7 +38,9 @@ evidence: fix the reproduced verdict errors in sase-core and test the Rust and P
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-21g.4.1][1] | Need the phase scope, notes, epic decisions, and design file before checking or implementing the assigned work | 1 |
+| read-by | [agent:sase-21g.4.4][2] | See prior phases' notes, verified commits/revisions, and remaining work | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21g.4.1/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21g.4.4/README.md
 
 <!-- sase:referenced-by:end -->

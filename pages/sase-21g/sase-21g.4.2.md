@@ -40,7 +40,9 @@ harvest: correct plan and enforced direct mapping, including fallback IDs, first
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-21g.4.2][1] | Need full description notes and design link | 2 |
+| read-by | [agent:sase-21g.4.4][2] | See prior phases' notes, verified commits/revisions, and remaining work | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21g.4.2/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21g.4.4/README.md
 
 <!-- sase:referenced-by:end -->

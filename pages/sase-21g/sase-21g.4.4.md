@@ -31,3 +31,15 @@ replay: close the remaining coverage gaps in the source-backed Bob plan tests an
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-bob | [`sase-bob@d22efce`](https://github.com/bobs-org/sase-bob/commit/d22efce038bf0f34d028ee8713460ef009eed5df) | fix(harvest): prove repaired plan transitions in real E2E replay | [sase-21g.4.4](sase-21g.4.4.md) | 2026-12-19 16:58:49 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-21g.4.4][1] | Verify current phase bead state and notes before finishing verification | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21g.4.4/README.md
+
+<!-- sase:referenced-by:end -->

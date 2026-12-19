@@ -33,3 +33,15 @@ binding: pin a revision containing the Rust repair and exercise the compiled loo
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`bddc624`](https://github.com/sase-org/sase/commit/bddc624aa059f84626f97589a4a084e40ea05df9) | fix(host-completion): pin repaired core and replay gate verdicts | [sase-21g.4.3](sase-21g.4.3.md) | 2026-12-19 15:41:26 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-21g.4.4][1] | See prior phases' notes, verified commits/revisions, and remaining work | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21g.4.4/README.md
+
+<!-- sase:referenced-by:end -->
