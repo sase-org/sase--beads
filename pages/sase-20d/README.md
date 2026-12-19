@@ -17,7 +17,7 @@
 | related | [bead:sase-21b][2] | Active epic unifying #bob manual binds onto sase bob claim and origin: dispatch |
 | related | [bead:sase-21m][3] | Phase 2 cross-host follow-up epic to v1 writer-host Bob task claiming implemented in sase-20d |
 
-_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/bob_task_bead_claim.md
 [2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-21b/README.md
@@ -80,7 +80,7 @@ flowchart TD
 | [bbugyi200.apollo.sase-20d.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-20d.4/README.md) | [sase-20d.4](sase-20d.4.md) | 1 |
 | [bbugyi200.apollo.sase-20d.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-20d.5/README.md) | [sase-20d.5](sase-20d.5.md) | 1 |
 | [bbugyi200.apollo.sase-20d.6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-20d.6.md) | [sase-20d.6](sase-20d.6.md) | 1 |
-| [bbugyi200.apollo.sase-20d.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-20d.land.md) | [sase-20d](README.md) | 1 |
+| [bbugyi200.apollo.sase-20d.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-20d.land.md) | [sase-20d](README.md) | 2 |
 
 ## Commits
 
@@ -94,6 +94,7 @@ flowchart TD
 | sase-bob | [`sase-bob@df8de6d`](https://github.com/bobs-org/sase-bob/commit/df8de6d40be6ebbeb2a4bc3a7906ee208f3380fe) | feat(bob): fallback bob\_claim skill and upgraded #bob macro with claim-engine attach | [sase-20d.5](sase-20d.5.md) | 2026-12-19 10:03:56 EST |
 | sase-bob | [`sase-bob@5b14f75`](https://github.com/bobs-org/sase-bob/commit/5b14f758c972f3be7370ce3ce88c8b523f72b85f) | test(claim): add end-to-end claim safety coverage | [sase-20d.6](sase-20d.6.md) | 2026-12-19 10:27:50 EST |
 | sase | [`98900e4`](https://github.com/sase-org/sase/commit/98900e42d4ade7cb967f1e7264ed822c0143043a) | feat(beads): resolve mid-turn assigned bead in commit prompting and tool recording | [sase-20d](README.md) | 2026-12-19 16:29:59 EST |
+| sase-bob | [`sase-bob@7555289`](https://github.com/bobs-org/sase-bob/commit/7555289fd8b0ec0af47c182927e6ce529d53498d) | fix(claim): mirror Bob notes/images, add --source skill, and complete claim verification | [sase-20d](README.md) | 2026-12-19 16:37:13 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -104,9 +105,11 @@ flowchart TD
 | read-by | [agent:sase-1yx.8.1.land][1] | Check coexisting Bob claim and umbrella decisions for interface conflicts and outstanding proposals | 1 |
 | read-by | [agent:sase-1yx.land][2] | Check whether sase-20w owns the Note 3 discovered issue from 1ok and whether sase-20d overlaps sase-1yx | 1 |
 | read-by | [agent:sase-20d.3][3] | Read parent epic details and notes | 1 |
+| read-by | [agent:sase-20d.land--1][4] | Confirm sase-20d closed status and parent_bead before finalizing | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1yx.8.1.land/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1yx.land/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-20d.3/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-20d.land.md
 
 <!-- sase:referenced-by:end -->
