@@ -13,7 +13,7 @@ bob-claim-e2e-verification: add integration and real-sase/bob e2e tests proving 
 
 ## Dependencies
 
-- **Depends on:** [sase-20d.5](sase-20d.5.md) ◐ · ⧖ 2026-12-18
+- **Depends on:** [sase-20d.5](sase-20d.5.md) ✓ · ⧖ 2026-12-18
 
 ## Agents
 

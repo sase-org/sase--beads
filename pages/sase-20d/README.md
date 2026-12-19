@@ -16,7 +16,7 @@
 | implemented-by | [plan:202612/bob_task_bead_claim.md][1] | derived from the plan's `bead_id:` frontmatter field |
 | related | [bead:sase-21b][2] | Active epic unifying #bob manual binds onto sase bob claim and origin: dispatch |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/bob_task_bead_claim.md
 [2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-21b/README.md
@@ -35,7 +35,7 @@ Attach active SASE workers to Obsidian Bob tasks through one guarded sase bob cl
 | [sase-20d.2](sase-20d.2.md) | Ledger v7 attached-worker schema and sase\_api adapters | ✓ closed | medium | 2026-12-18 | 1 | 2 |
 | [sase-20d.3](sase-20d.3.md) | Guarded sase bob claim engine and CLI | ✓ closed | medium | 2026-12-18 | 1 | 1 |
 | [sase-20d.4](sase-20d.4.md) | Harvest and reactions support for attached workers | ✓ closed | medium | 2026-12-18 | 1 | 1 |
-| [sase-20d.5](sase-20d.5.md) | Fallback plugin skill and upgraded | ◐ in_progress | medium | 2026-12-18 | 1 | 0 |
+| [sase-20d.5](sase-20d.5.md) | Fallback plugin skill and upgraded | ✓ closed | medium | 2026-12-18 | 1 | 1 |
 | [sase-20d.6](sase-20d.6.md) | End-to-end and safety verification suite for sase bob claim | ◐ in_progress | medium | 2026-12-18 | 1 | 0 |
 
 ## Lineage
@@ -47,7 +47,7 @@ flowchart TD
     n2["sase-20d.2: Ledger v7 attached-worker schema and sase_api adapters [closed]"]
     n3["sase-20d.3: Guarded sase bob claim engine and CLI [closed]"]
     n4["sase-20d.4: Harvest and reactions support for attached workers [closed]"]
-    n5["sase-20d.5: Fallback plugin skill and upgraded [in_progress]"]
+    n5["sase-20d.5: Fallback plugin skill and upgraded [closed]"]
     n6["sase-20d.6: End-to-end and safety verification suite for sase bob claim [in_progress]"]
     n0 --> n1
     n0 --> n2
@@ -70,7 +70,7 @@ flowchart TD
 | [bbugyi200.apollo.sase-20d.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-20d.2.md) | [sase-20d.2](sase-20d.2.md) | 2 |
 | [bbugyi200.apollo.sase-20d.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-20d.3/README.md) | [sase-20d.3](sase-20d.3.md) | 1 |
 | [bbugyi200.apollo.sase-20d.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-20d.4/README.md) | [sase-20d.4](sase-20d.4.md) | 1 |
-| [bbugyi200.apollo.sase-20d.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-20d.5/README.md) | [sase-20d.5](sase-20d.5.md) | 0 |
+| [bbugyi200.apollo.sase-20d.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-20d.5/README.md) | [sase-20d.5](sase-20d.5.md) | 1 |
 | [bbugyi200.apollo.sase-20d.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-20d.6/README.md) | [sase-20d.6](sase-20d.6.md) | 0 |
 | [bbugyi200.apollo.sase-20d.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-20d.land/README.md) | [sase-20d](README.md) | 0 |
 
@@ -83,6 +83,7 @@ flowchart TD
 | sase-bob | [`sase-bob@5a3ee34`](https://github.com/bobs-org/sase-bob/commit/5a3ee34d5184afb7f66c46f52763f2d3e86d15fb) | feat(bob-sase): track attached workers and bind their SASE beads | [sase-20d.2](sase-20d.2.md) | 2026-12-19 08:42:56 EST |
 | sase-bob | [`sase-bob@686654f`](https://github.com/bobs-org/sase-bob/commit/686654f041606f92f6a4ec6739600a0af2da67d4) | feat(bob-sase): add guarded claim engine and sase bob claim CLI | [sase-20d.3](sase-20d.3.md) | 2026-12-19 09:09:17 EST |
 | sase-bob | [`sase-bob@c77a257`](https://github.com/bobs-org/sase-bob/commit/c77a257f490bb3044d22213ad7275722e9c3f08f) | feat(harvest): track attached workers and escalate direct to plan | [sase-20d.4](sase-20d.4.md) | 2026-12-19 09:35:44 EST |
+| sase-bob | [`sase-bob@df8de6d`](https://github.com/bobs-org/sase-bob/commit/df8de6d40be6ebbeb2a4bc3a7906ee208f3380fe) | feat(bob): fallback bob\_claim skill and upgraded #bob macro with claim-engine attach | [sase-20d.5](sase-20d.5.md) | 2026-12-19 10:03:56 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -91,9 +92,11 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1yx.8.1.land][1] | Check coexisting Bob claim and umbrella decisions for interface conflicts and outstanding proposals | 1 |
-| read-by | [agent:sase-20d.3][2] | Read parent epic details and notes | 1 |
+| read-by | [agent:sase-1yx.land][2] | Check whether sase-20w owns the Note 3 discovered issue from 1ok and whether sase-20d overlaps sase-1yx | 1 |
+| read-by | [agent:sase-20d.3][3] | Read parent epic details and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1yx.8.1.land/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-20d.3/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-1yx.land/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-20d.3/README.md
 
 <!-- sase:referenced-by:end -->

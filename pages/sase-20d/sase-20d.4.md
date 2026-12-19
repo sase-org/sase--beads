@@ -22,7 +22,7 @@ bob-harvest-and-reactions-attached: track worker_agent/worker_run, add direct-to
 ## Dependencies
 
 - **Depends on:** [sase-20d.3](sase-20d.3.md) ✓ · ⧖ 2026-12-18
-- **Blocks:** [sase-20d.5](sase-20d.5.md) ◐ · ⧖ 2026-12-18
+- **Blocks:** [sase-20d.5](sase-20d.5.md) ✓ · ⧖ 2026-12-18
 
 ## Agents
 
@@ -35,3 +35,15 @@ bob-harvest-and-reactions-attached: track worker_agent/worker_run, add direct-to
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-bob | [`sase-bob@c77a257`](https://github.com/bobs-org/sase-bob/commit/c77a257f490bb3044d22213ad7275722e9c3f08f) | feat(harvest): track attached workers and escalate direct to plan | [sase-20d.4](sase-20d.4.md) | 2026-12-19 09:35:44 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-20d.4][1] | Need the phase scope, design file, notes, and DECISIONS before continuing | 5 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-20d.4/README.md
+
+<!-- sase:referenced-by:end -->
