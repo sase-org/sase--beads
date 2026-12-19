@@ -35,3 +35,15 @@ e2e-integration-snapshots: add end-to-end integration tests across proposal, gat
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`71fd9ad`](https://github.com/sase-org/sase/commit/71fd9ad7ace146a53beff39a23e9e83694a13bfb) | feat(legend): add sase-1yx e2e tests and strict review edits | [sase-208.8](sase-208.8.md) | 2026-12-18 19:31:31 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-208.8][1] | Need remaining notes, design file path, and any earlier-agent remainder | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-208.8/README.md
+
+<!-- sase:referenced-by:end -->
