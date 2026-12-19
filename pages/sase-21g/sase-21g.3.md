@@ -14,3 +14,9 @@ bridge: use the host verdict and child epic to update plan and enforced direct r
 ## Dependencies
 
 - **Depends on:** [sase-21g.2](sase-21g.2.md) ◐ · ⧖ 2026-12-19
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-21g.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21g.3/README.md) | [sase-21g.3](sase-21g.3.md) | 0 |
