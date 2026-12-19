@@ -41,7 +41,9 @@ core-gateway: extend HostCompletionWire with pending_gate_id and pending_notific
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1yx.10.1.7.1.1][1] | Check how previous sase-core phase handled check and close notes | 1 |
+| read-by | [agent:sase-1yx.10.1.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.10.1.7.1.1/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.10.1.land/README.md
 
 <!-- sase:referenced-by:end -->

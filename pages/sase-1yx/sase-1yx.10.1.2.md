@@ -39,8 +39,10 @@ bob-cli-gate-key: add additive sparse dispatch key gate_id to Agent Note v1 and 
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1yx.10.1.2][1] | Confirm PROPOSED FOLLOW-UP notes landed before close | 5 |
 | read-by | [agent:sase-1yx.10.1.5][2] | Verify prerequisite phase 2 completion details | 1 |
+| read-by | [agent:sase-1yx.10.1.land][3] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.10.1.2/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.10.1.5/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.10.1.land/README.md
 
 <!-- sase:referenced-by:end -->

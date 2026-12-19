@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-1yx
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.1n5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.1n5.md) · **Assignee:** `sase-1yx.land`
-**Created:** 2026-12-15 15:40:19 EST
+**Created:** 2026-12-15 15:40:19 EST · **Closed:** 2026-12-19 09:26:22 EST
 **Plan:** [202612/bob\_loop\_umbrella.md](https://github.com/sase-org/sase--plans/blob/main/202612/bob_loop_umbrella.md)
 
 <!-- sase:links:start -->
@@ -14,8 +14,9 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202612/bob_loop_umbrella.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | file:explicit:7fa61bd628ea39a7a4d2baf7 | attached via sase artifact create --bead |
 
-_Plus 15 automatic references — see [Referenced By](#referenced-by)._
+_Plus 16 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/bob_loop_umbrella.md
 
@@ -31,13 +32,42 @@ _Plus 15 automatic references — see [Referenced By](#referenced-by)._
 
 [2026-12-17T14:16:53Z · research.9n.cdx] Phase 8 integration check for #agent_research. In sase-research-artifacts 20eb887, xprompts/research_swarm.md gates lead registration on run_linker or plan. tests/test_macro_loading.py::test_research_swarm_defaults_to_three_expanded_agents explicitly expects no registration command. Exercise the default dispatch with registration required even when both switches are off. Also test the linker path. The bound lead remains .final, but .linker adds and registers the canonical plain Markdown, so the immutable file:explicit identity must come from that publication, separate from the lead page. Keep one research-highlights ADD and check missing registration cannot satisfy delivery.
 
+[2026-12-19T13:35:20Z · 1ok] DISCOVERED ISSUE: In the approved-launch path, sase-20v got one automatic worker. Bob posted launch unproven 21 seconds into a successful 95-second task launch. The bridge later recorded launched but kept refreshing a Held note. A live project worker had agent_meta process identity and no running.json, so host_completion.lookup returned unknown. A read-only evaluator replay also returned bead_not_open for a submitted reservation with in_progress and live proof, which makes triage release it. A separate fix plan is in progress for these status discrepancies. Keep one launch authority and avoid retrying the task.
+
+[2026-12-19T14:26:22Z · sase-1yx.land] Verified and landed umbrella epic sase-1yx (Bob -> SASE agent loop, epics 2-5).
+
+1. Verification:
+- All 11 child phases (sase-1yx.1..sase-1yx.11) and all 5 child epics (sase-1yx.2.1, .4.1, .6.1, .8.1, .10.1) are closed done; all 5 child plans have status: done; zero open descendant phases remain.
+- Epic notes verified: #1 fixed (SaseNotifier.notify passes plus_one_note in sase-bob/src/bob_sase/sase_api.py:1379-1381); #2 verified (both non-linker and linker #agent_research paths register via sase artifact create and pass repeated -e flags in src/sase/bead/work_research.py:394-447 and sase-bob/src/bob_sase/harvest.py:1138-1180); #3 (sase-20v live startup-status discrepancies) confirmed single-authority approved launch (1 worker, 0 duplicates) and is already owned by approved in-progress follow-up epic sase-20w (plan:202612/bob_launch_status.md).
+- Audited all 3 NO COMMIT (unexplained) child notes (sase-1yx.6 #1, sase-1yx.8 #2, sase-1yx.10 #1): intentional no-commit planning turns (umbrella rule 11) that authored closed child epics .6.1, .8.1, .10.1.
+- Governing DECISIONS honored: child_plans=auto (autonomy.roles.epic_phase remained standard, nothing to restore), dev_dispatch=yes (dev 🌐 added after tailnet-34 closed), delight=yes, rails=yes; zero sase/memory/ edits (rule 12).
+- Verified 108 sase-1yx* commits across 5 repos (sase: 34, sase-core: 11, sase-bob: 42, bob-cli: 9, bob-plugins: 12) + 4 chezmoi rollout commits (49a5183f, b9fdbc66, rollout-4, b5432df9).
+- Focused verification on current HEADs: sase@640e39937d (539 focused tests passed), sase-bob@5a3ee34 + 686654f (959 non-install unit tests + 97 claim/draft tests passed), bob-plugins@ef7b4472 (104/104 agent tests + 12/12 validate), bob-cli@e4d35479 (bob-docs gen -c clean), Symvision clean against sase-bob@686654f.
+- Live Athena checks: sase bob doctor ok=true (17/17 checks ok), dispatch handoff --check authority=approved flag_enabled=true (without SASE_FEATURE_FLAGS override) pending_gates=0 unsubmitted=0, dispatch status intake=on trip=null budget=2/12, gateway health ok (sase_gateway 0.46.11, owner_local_v1, protocol v3).
+
+2. Integration across intervening commits:
+- Audited post-start / post-Epic-5 commits across sase@640e39937d (sase-20d.2), sase-core@1945b820 (v0.46.12), sase-bob@686654f (sase-20d.2/.3), bob-cli@e4d35479 (bob-cli-113.1), and bob-plugins@ef7b4472 (bob-cli-112.2/.3): zero conflicts or duplications.
+
+3. dev-* absorption (tailnet-34 and tailnet-34.2 verified closed):
+- Closed 10 done: dev-3 (bob-cli@ac58066d), dev-4 (bob-cli@e9a7bb4d), dev-5 (bob-cli@af20675c), dev-6 (sase@d98be1fec1), dev-a (bob-cli@0425f506; remaining Gmail/refs/error-mapping gaps split to sase-210), dev-c (bob-cli@a53c7b6e + sase-bob@cbbaa35/35c3eca), dev-d (bob-plugins@7b276b9b), dev-e (sase@04155e757d), dev-f (sase@5d35c39032..b55fc94ea8), dev-h (Apollo/Mac rename verified).
+- Kept 6 open READY: dev-7, dev-8, dev-i (memory, rule 12), dev-9 (bob-mac-capture, outside fence), dev-b (corroborated with sase-1yx.4 #4), dev-g (partial progress note recorded: item #3 bob-plugins fixed in 7b276b9b; items #1-#2 in bob-cli remain).
+
+4. Follow-up triage (/sase_new_task):
+- Filed 19 new ready task beads: sase-20x (memory/S, sase-1yx.6#6, rel sase-20a), sase-20y (bug/S, sase-1yx.3#2, rel sase-1zi), sase-20z (feature/S, sase-1yx.4#28), sase-210 (bug/L, sase-1yx.4#6+#7+#8), sase-211 (bug/S, sase-1yx.4#12+#22), sase-212 (bug/M, sase-1yx.4#13), sase-213 (bug/S, sase-1yx.4#26), sase-214 (feature/S, sase-1yx.4#17), sase-215 (bug/S, sase-1yx.4#18), sase-216 (flake/L, sase-1yx.4#32, rel sase-20r), sase-217 (bug/M, sase-1yx.4#25), sase-218 (feature/S, sase-1yx.4#27), sase-219 (bug/S, sase-1yx.4#38, rel sase-1zz), sase-21a (feature/S, sase-1yx.5#2), sase-21b (feature/M, sase-1yx.5#3, rel sase-20d), sase-21c (bug/S, sase-1yx.5#6), sase-21d (bug/S, sase-1yx.7#4), sase-21e (bug/M, sase-1yx.9#3), sase-21f (feature/S, sase-1yx.9#4).
+- Corroborated 2 existing beads: sase-200 (+1 from sase-1yx.7#5, now +4) and dev-b (note from sase-1yx.4#4).
+- Declined (resolved/superseded/already triaged): sase-1yx.4 #1/#3/#11b (fixed dev-5/dev-4), #2/#10/#11a (fixed bob-cli@93eeda0d), #14/#31 (fixed bob-cli@9bcf38c9), #19/#20 (resolved in Epic 2), #21 (fixed sase@6107cd517b + sase-bob@52fbc7b), #23 (moot post-rollout-2), #24 (mapped to canceled), #29 (wired in Epic 3 bob-cli@a6ede809), #30 (superseded by sase-20d), #33 (bob-plugins docs-check.sh uses flock/mkdir lock), #34/#35/#36 (superseded by Epic 3 approved launch + Agent Card Drop + sase-20w), sase-1yx.5 #5 (fixed sase-1z6), sase-1yx.6 #2-#5/#7-#9 (triaged by sase-1yx.6.1.land), sase-1yx.7 #3 (fixed sase-1zy), sase-1yx.8 #3 (already filed as sase-20a), sase-1yx #3 (owned by active epic sase-20w).
+
+5. Closing report & symbols:
+- Closing report written at research:202612/bob_loop_umbrella_epic/bob_loop_closing_report.md (Mermaid figure verified at 94.0% fit, aggregate measures only, zero vault text) and registered as file:explicit:7fa61bd628ea39a7a4d2baf7 attached to sase-1yx.
+- sase bead epic-symbols sase-1yx returned zero entries; sase-1yx has no parent_bead.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [sase-1yx.1](sase-1yx.1.md) | Prep · supersede the dev hop-3 planner and give this epic one Bob chip | ✓ closed | small | 2026-12-15 | 1 | 0 |
 | [sase-1yx.10](sase-1yx.10.md) | Epic 5 · delight, answer from the card, status counts, goals | ✓ closed | xlarge | 2026-12-15 | 1 | 0 |
-| [sase-1yx.11](sase-1yx.11.md) | Go live · epic 5 delight | ◐ in_progress | small | 2026-12-15 | 1 | 0 |
+| [sase-1yx.11](sase-1yx.11.md) | Go live · epic 5 delight | ✓ closed | small | 2026-12-15 | 1 | 0 |
 | [sase-1yx.2](sase-1yx.2.md) | Rails · survive reboots and failed gates for a multi-week run | ✓ closed | large | 2026-12-15 | 1 | 0 |
 | [sase-1yx.3](sase-1yx.3.md) | Pilot · identity live on every host, stuck agent notes settled | ✓ closed | medium | 2026-12-15 | 1 | 0 |
 | [sase-1yx.4](sase-1yx.4.md) | Epic 2 · #agent dispatch: one tag becomes one named, gated worker | ✓ closed | xlarge | 2026-12-15 | 1 | 0 |
@@ -65,7 +95,7 @@ _Plus 15 automatic references — see [Referenced By](#referenced-by)._
 | [bbugyi200.athena.sase-1yx.10.1.7.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.10.1.7.1.3/README.md) | [sase-1yx.10.1.7.1.3](sase-1yx.10.1.7.1.3.md) | 3 |
 | [bbugyi200.athena.sase-1yx.10.1.7.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.10.1.7.1.land.md) | [sase-1yx.10.1.7.1](sase-1yx.10.1.7.1.md) | 1 |
 | [bbugyi200.athena.sase-1yx.10.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.10.1.land/README.md) | [sase-1yx.10.1](sase-1yx.10.1.md) | 1 |
-| [bbugyi200.athena.sase-1yx.11](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.11/README.md) | [sase-1yx.11](sase-1yx.11.md) | 0 |
+| [bbugyi200.athena.sase-1yx.11](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.11.md) | [sase-1yx.11](sase-1yx.11.md) | 0 |
 | [bbugyi200.athena.sase-1yx.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.2.md) | [sase-1yx.2](sase-1yx.2.md) | 0 |
 | [bbugyi200.athena.sase-1yx.2.1.1.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.1.1.1/README.md) | [sase-1yx.2.1.1.1.1](sase-1yx.2.1.1.1.1.md) | 2 |
 | [bbugyi200.athena.sase-1yx.2.1.1.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.2.1.1.1.2/README.md) | [sase-1yx.2.1.1.1.2](sase-1yx.2.1.1.1.2.md) | 1 |
@@ -159,7 +189,7 @@ _Plus 15 automatic references — see [Referenced By](#referenced-by)._
 | sase-bob | [`sase-bob@52534e2`](https://github.com/bobs-org/sase-bob/commit/52534e26350db925027ea3c39f27690e998c1a34) | test(e2e): prove authority handoff on source SASE | [sase-1yx.6.1.12.1.3](sase-1yx.6.1.12.1.3.md) | 2026-12-17 02:46:45 EST |
 | sase-bob | [`sase-bob@56e59ab`](https://github.com/bobs-org/sase-bob/commit/56e59abcb61cd8763df0ca31017ca762402d6396) | test(e2e): add enforced close and return proofs | [sase-1yx.6.1.12.1.2](sase-1yx.6.1.12.1.2.md) | 2026-12-17 03:10:38 EST |
 
-… and 48 more commits
+… and 49 more commits
 
 <!-- sase:referenced-by:start -->
 
@@ -179,9 +209,10 @@ _Plus 15 automatic references — see [Referenced By](#referenced-by)._
 | read-by | [agent:research.9p.final][10] | Read Bob->SASE umbrella epic context | 1 |
 | read-by | [agent:research.9p.gem][11] | Context referenced in ^bob-task-bead-skill task | 1 |
 | read-by | [agent:research.9p.grk][12] | Need the epic context named by the bob-task-bead-skill task | 1 |
-| read-by | [agent:sase-1yx.6.1.land][13] | Check umbrella epic notes and context for rollout manifest shape | 3 |
-| read-by | [agent:sase-1yx.7][14] | Check parent epic notes for any rollout-3 updates or constraints | 2 |
-| read-by | [agent:sase-1yx.8.1.land][15] | Check coexisting Bob claim and umbrella decisions for interface conflicts and outstanding proposals | 1 |
+| read-by | [agent:sase-1yx.10.1.land][13] | Verify containing umbrella epic sase-1yx and rollout-5 sase-1yx.11 remain open and untouched | 1 |
+| read-by | [agent:sase-1yx.6.1.land][14] | Check umbrella epic notes and context for rollout manifest shape | 3 |
+| read-by | [agent:sase-1yx.7][15] | Check parent epic notes for any rollout-3 updates or constraints | 2 |
+| read-by | [agent:sase-1yx.8.1.land][16] | Check coexisting Bob claim and umbrella decisions for interface conflicts and outstanding proposals | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1nm/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1nn/README.md
@@ -195,8 +226,9 @@ _Plus 15 automatic references — see [Referenced By](#referenced-by)._
 [10]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.9p.final/README.md
 [11]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.9p.gem/README.md
 [12]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.9p.grk/README.md
-[13]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.6.1.land.md
-[14]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.7/README.md
-[15]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.8.1.land.md
+[13]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.10.1.land/README.md
+[14]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.6.1.land.md
+[15]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.7/README.md
+[16]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.8.1.land.md
 
 <!-- sase:referenced-by:end -->

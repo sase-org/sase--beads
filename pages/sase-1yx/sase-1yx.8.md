@@ -59,10 +59,11 @@ Rollback: `sase bob dispatch pause` (intake off, harvest continues); disable pla
 | read-by | [agent:research.9p.cdx][6] | Check most recent plan and research dispatch scope, rollout and deferred constraints for explicit claims | 1 |
 | read-by | [agent:research.9p.gem][7] | Check exact landed state of Epics 4 and 5 in sase-1yx | 1 |
 | read-by | [agent:research.9p.grk][8] | Need epic 4 phase scope for plan and research delegation, the likely home of bob-task-bead-skill | 1 |
-| read-by | [agent:sase-1yx.8.1.5][9] | Need inherited Bob-loop phase context and decisions | 1 |
-| read-by | [agent:sase-1yx.8.1.land][10] | Verify parent phase exit and rollout contract | 1 |
-| read-by | [agent:sase-1yx.8.1.land--code][10] | Record the rollout manifest and close the completed Epic 4 child plus its phase parent. | 9 |
-| read-by | [agent:sase-1yx.9--2][11] | Recheck the Epic 4 rollout manifest and validation steps before final sync | 1 |
+| read-by | [agent:sase-1yx.10.1.land][9] | Check Epic 4 ROLLOUT MANIFEST format on umbrella phase | 1 |
+| read-by | [agent:sase-1yx.8.1.5][10] | Need inherited Bob-loop phase context and decisions | 1 |
+| read-by | [agent:sase-1yx.8.1.land][11] | Verify parent phase exit and rollout contract | 1 |
+| read-by | [agent:sase-1yx.8.1.land--code][11] | Record the rollout manifest and close the completed Epic 4 child plus its phase parent. | 9 |
+| read-by | [agent:sase-1yx.9--2][12] | Recheck the Epic 4 rollout manifest and validation steps before final sync | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1nh/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1nm/README.md
@@ -72,8 +73,9 @@ Rollback: `sase bob dispatch pause` (intake off, harvest continues); disable pla
 [6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.9p.cdx/README.md
 [7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.9p.gem/README.md
 [8]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.9p.grk/README.md
-[9]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.8.1.5/README.md
-[10]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.8.1.land.md
-[11]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.9.md
+[9]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.10.1.land/README.md
+[10]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.8.1.5/README.md
+[11]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.8.1.land.md
+[12]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.9.md
 
 <!-- sase:referenced-by:end -->

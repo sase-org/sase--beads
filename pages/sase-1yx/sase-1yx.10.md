@@ -50,7 +50,7 @@ rollback:  set `bob_sase.gateway.gate_id: false` on Athena; set
 
 ## Dependencies
 
-- **Blocks:** [sase-1yx.11](sase-1yx.11.md) ◐ · ⧖ 2026-12-15
+- **Blocks:** [sase-1yx.11](sase-1yx.11.md) ✓ · ⧖ 2026-12-15
 - **Depends on:** [sase-1yx.8](sase-1yx.8.md) ✓ · ⧖ 2026-12-15
 
 ## Agents
@@ -71,7 +71,9 @@ rollback:  set `bob_sase.gateway.gate_id: false` on Athena; set
 | read-by | [agent:research.9p.cdx][4] | Check goal linkage and other agent card features that the skill may need to preserve | 1 |
 | read-by | [agent:research.9p.gem][5] | Check exact landed state of Epics 4 and 5 in sase-1yx | 1 |
 | read-by | [agent:research.9p.grk][6] | Need epic 5 delight scope so the skill recommendation does not collide with it | 1 |
-| read-by | [agent:sase-1zz.6.4.1][7] | Check if concurrent agents touch target test files | 1 |
+| read-by | [agent:sase-1yx.10.1.land][7] | Need parent phase scope, notes, and rollout manifest requirements | 2 |
+| read-by | [agent:sase-1yx.11--1][8] | Verify Epic 5 ROLLOUT MANIFEST | 1 |
+| read-by | [agent:sase-1zz.6.4.1][9] | Check if concurrent agents touch target test files | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1nh/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1nn/README.md
@@ -79,6 +81,8 @@ rollback:  set `bob_sase.gateway.gate_id: false` on Athena; set
 [4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.9p.cdx/README.md
 [5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.9p.gem/README.md
 [6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.9p.grk/README.md
-[7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zz.6.4.1/README.md
+[7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.10.1.land/README.md
+[8]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.11.md
+[9]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zz.6.4.1/README.md
 
 <!-- sase:referenced-by:end -->
