@@ -30,3 +30,15 @@ dispatch: Connect both dispatch paths, update privacy fixtures and docs, and pro
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-bob | [`sase-bob@8f0f5f2`](https://github.com/bobs-org/sase-bob/commit/8f0f5f2305f3fe6bb0f864ac09e180c4992f12d8) | feat(dispatch): mirror Bob task notes and images with privacy proofs | [sase-20v.1.6](sase-20v.1.6.md) | 2026-12-19 13:33:58 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-20v.1.6][1] | Need phase scope, design file, prior notes, and current status | 5 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-20v.1.6/README.md
+
+<!-- sase:referenced-by:end -->
