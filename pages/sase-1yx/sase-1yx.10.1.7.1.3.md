@@ -42,10 +42,11 @@ The live plan exposed a false already_handled response. The core now recognizes 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1yx.10.1.7.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.10.1.7.1.3/README.md) | [sase-1yx.10.1.7.1.3](sase-1yx.10.1.7.1.3.md) | 1 |
+| [bbugyi200.athena.sase-1yx.10.1.7.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.10.1.7.1.3/README.md) | [sase-1yx.10.1.7.1.3](sase-1yx.10.1.7.1.3.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@00d5085`](https://github.com/sase-org/sase-core/commit/00d5085a817f212a4514cfe5a1cde541a33d7fc4) | fix(gateway): recognize pending v3 gate bundles alongside legacy requests | [sase-1yx.10.1.7.1.3](sase-1yx.10.1.7.1.3.md) | 2026-12-19 06:35:15 EST |
+| sase | [`dc989f5`](https://github.com/sase-org/sase/commit/dc989f54aeebf6e4e04d3e60f6a0ce6a7c6a835c) | build(deps): advance sase-core for v3 gateway questions and pending actions | [sase-1yx.10.1.7.1.3](sase-1yx.10.1.7.1.3.md) | 2026-12-19 06:38:02 EST |
