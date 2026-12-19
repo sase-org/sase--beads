@@ -25,13 +25,7 @@ bridge-research: build #agent_research first — add default-off bob_sase.modes 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1yx.8.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.8.1.4/README.md) | [sase-1yx.8.1.4](sase-1yx.8.1.4.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| sase-bob | [`sase-bob@1d29316`](https://github.com/bobs-org/sase-bob/commit/1d293163231ab6faf188b784c296998e80bba6a6) | feat(research): add multi-store visibility, ledger v6, and #agent\_research dispatch | [sase-1yx.8.1.4](sase-1yx.8.1.4.md) | 2026-12-17 19:48:04 EST |
+| [bbugyi200.athena.sase-1yx.8.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.8.1.4/README.md) | [sase-1yx.8.1.4](sase-1yx.8.1.4.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 

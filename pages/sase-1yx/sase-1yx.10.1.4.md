@@ -27,10 +27,16 @@ bridge-gate-id: add default-off bob_sase.gateway.gate_id config switch (default 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1yx.10.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.10.1.4/README.md) | [sase-1yx.10.1.4](sase-1yx.10.1.4.md) | 1 |
+| [bbugyi200.athena.sase-1yx.10.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.10.1.4/README.md) | [sase-1yx.10.1.4](sase-1yx.10.1.4.md) | 0 |
 
-## Commits
+<!-- sase:referenced-by:start -->
 
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| sase-bob | [`sase-bob@216271d`](https://github.com/bobs-org/sase-bob/commit/216271db1aff5c74e8f07056c86b6cd5df44eca0) | feat(bob-sase): publish pending gate\_id on needs\_you Agent Notes | [sase-1yx.10.1.4](sase-1yx.10.1.4.md) | 2026-12-19 03:33:07 EST |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1yx.10.1.4][1] | Need the phase scope and design file | 10 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.10.1.4/README.md
+
+<!-- sase:referenced-by:end -->

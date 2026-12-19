@@ -25,16 +25,14 @@ privacy: drive all three modes and redo through the mixed sandbox, scan all outp
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1yx.8.1.8.1.6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.8.1.8.1.6.md) | [sase-1yx.8.1.8.1.6](sase-1yx.8.1.8.1.6.md) | 4 |
+| [bbugyi200.athena.sase-1yx.8.1.8.1.6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.8.1.8.1.6.md) | [sase-1yx.8.1.8.1.6](sase-1yx.8.1.8.1.6.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`d730778`](https://github.com/sase-org/sase/commit/d730778bb82cbe3b34778e7df92c61e5c9f5f67f) | fix(bead): redact Bob task titles from launch output | [sase-1yx.8.1.8.1.6](sase-1yx.8.1.8.1.6.md) | 2026-12-18 05:57:20 EST |
-| sase-bob | [`sase-bob@0f16819`](https://github.com/bobs-org/sase-bob/commit/0f168191b77ae7fb7f57e30f978cf21a8a55a55b) | test(e2e): prove mixed-store privacy isolation | [sase-1yx.8.1.8.1.6](sase-1yx.8.1.8.1.6.md) | 2026-12-18 05:59:17 EST |
 | sase | [`f3c0e1a`](https://github.com/sase-org/sase/commit/f3c0e1ad8917c8b1e726f41e581044b5e9d9b283) | fix(privacy): redact Bob task titles from CLI output | [sase-1yx.8.1.8.1.6](sase-1yx.8.1.8.1.6.md) | 2026-12-18 07:25:58 EST |
-| sase-bob | [`sase-bob@b07d145`](https://github.com/bobs-org/sase-bob/commit/b07d14517c7454b542bf7bab56c744a5ce28d484) | fix(privacy): prove mixed-store data isolation | [sase-1yx.8.1.8.1.6](sase-1yx.8.1.8.1.6.md) | 2026-12-18 07:28:06 EST |
 
 <!-- sase:referenced-by:start -->
 

@@ -7,6 +7,24 @@
 **Created:** 2026-12-19 03:46:21 EST
 **Plan:** [202612/epic5\_prove.md](https://github.com/sase-org/sase--plans/blob/main/202612/epic5_prove.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/epic5_prove.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202612/epic5_prove.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Align real sase_gateway wire contracts in sase-core and bob-plugins, then prove every Epic 5 exit criterion end to end against real sase_gateway, real bob-cli, real sase, real sase-bob harvest, and built bob-plugins with zero credential leaks and complete per-repo SHA verification.
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1yx.10.1.7.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.10.1.7.1.land/README.md) | [sase-1yx.10.1.7.1](sase-1yx.10.1.7.1.md) | 0 |

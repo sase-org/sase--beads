@@ -14,3 +14,9 @@ plugins-wire-alignment: align bob-ledger-tools gateway pairing, detail parsing, 
 ## Dependencies
 
 - **Blocks:** [sase-1yx.10.1.7.1.3](sase-1yx.10.1.7.1.3.md) ◐ · ⧖ 2026-12-19
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1yx.10.1.7.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.10.1.7.1.2/README.md) | [sase-1yx.10.1.7.1.2](sase-1yx.10.1.7.1.2.md) | 0 |

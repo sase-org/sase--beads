@@ -19,18 +19,6 @@ ledger-report: append ledger v4 in sase-bob, add the injectable admission adapte
 
 - **Blocks:** [sase-1yx.6.1.10.1.2](sase-1yx.6.1.10.1.2.md) ✓ · ⧖ 2026-12-16
 
-## Agents
-
-| Agent | Bead | Commits |
-|---|---|---:|
-| [bbugyi200.athena.sase-1yx.6.1.10.1.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.6.1.10.1.1.md) | [sase-1yx.6.1.10.1.1](sase-1yx.6.1.10.1.1.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| sase-bob | [`sase-bob@deb912b`](https://github.com/bobs-org/sase-bob/commit/deb912b78dfdb524eca0a3f187c27e1b53142c70) | feat(dispatch): store launch authority and report source each tick | [sase-1yx.6.1.10.1.1](sase-1yx.6.1.10.1.1.md) | 2026-12-16 22:30:45 EST |
-
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
