@@ -17,10 +17,28 @@ core-question-items: extend user_question_identity_from_notification in sase-cor
 
 ## Dependencies
 
-- **Blocks:** [sase-1yx.10.1.7.1.3](sase-1yx.10.1.7.1.3.md) ◐ · ⧖ 2026-12-19
+- **Blocks:** [sase-1yx.10.1.7.1.3](sase-1yx.10.1.7.1.3.md) ✓ · ⧖ 2026-12-19
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1yx.10.1.7.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.10.1.7.1.1/README.md) | [sase-1yx.10.1.7.1.1](sase-1yx.10.1.7.1.1.md) | 0 |
+| [bbugyi200.athena.sase-1yx.10.1.7.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.10.1.7.1.1/README.md) | [sase-1yx.10.1.7.1.1](sase-1yx.10.1.7.1.1.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@e53a65a`](https://github.com/sase-org/sase-core/commit/e53a65a454dee29b3d060dd769989e87e95bdd47) | feat(notifications): extract v3 UserQuestion items from gate bundle payload | [sase-1yx.10.1.7.1.1](sase-1yx.10.1.7.1.1.md) | 2026-12-19 04:13:42 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1yx.10.1.7.1.1][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.10.1.7.1.1/README.md
+
+<!-- sase:referenced-by:end -->

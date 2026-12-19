@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/epic5_prove.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/epic5_prove.md
 
 <!-- sase:links:end -->
@@ -28,3 +30,17 @@ Align real sase_gateway wire contracts in sase-core and bob-plugins, then prove 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-1yx.10.1.7.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.10.1.7.1.land/README.md) | [sase-1yx.10.1.7.1](sase-1yx.10.1.7.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1yx.10.1.7.1.1][1] | Need parent epic DECISIONS and context | 1 |
+| read-by | [agent:sase-1yx.10.1.7.1.2][2] | Need parent epic details and DECISIONS | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.10.1.7.1.1/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.10.1.7.1.2/README.md
+
+<!-- sase:referenced-by:end -->

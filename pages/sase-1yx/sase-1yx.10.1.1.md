@@ -33,3 +33,15 @@ core-gateway: extend HostCompletionWire with pending_gate_id and pending_notific
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@6c288c2`](https://github.com/sase-org/sase-core/commit/6c288c2a34b5aed9e8e7f567f23214cfbc990e3d) | feat(core-gateway): pending gate identity and safe versioned gateway gate answers | [sase-1yx.10.1.1](sase-1yx.10.1.1.md) | 2026-12-19 01:37:06 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1yx.10.1.7.1.1][1] | Check how previous sase-core phase handled check and close notes | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.10.1.7.1.1/README.md
+
+<!-- sase:referenced-by:end -->
