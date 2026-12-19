@@ -104,7 +104,7 @@ flowchart TD
 | [bbugyi200.athena.sase-208.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-208.6/README.md) | [sase-208.6](sase-208.6.md) | 1 |
 | [bbugyi200.athena.sase-208.7](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-208.7.md) | [sase-208.7](sase-208.7.md) | 1 |
 | [bbugyi200.athena.sase-208.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-208.8/README.md) | [sase-208.8](sase-208.8.md) | 1 |
-| [bbugyi200.athena.sase-208.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-208.land.md) | [sase-208](README.md) | 1 |
+| [bbugyi200.athena.sase-208.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-208.land.md) | [sase-208](README.md) | 2 |
 
 ## Commits
 
@@ -119,6 +119,7 @@ flowchart TD
 | sase | [`3393e5f`](https://github.com/sase-org/sase/commit/3393e5f06ff6d5215924b9d2dcd9e59f31013b62) | feat(legend): implement legend proposal gates, research checks, and gate transport | [sase-208.4](sase-208.4.md) | 2026-12-18 18:43:13 EST |
 | sase | [`71fd9ad`](https://github.com/sase-org/sase/commit/71fd9ad7ace146a53beff39a23e9e83694a13bfb) | feat(legend): add sase-1yx e2e tests and strict review edits | [sase-208.8](sase-208.8.md) | 2026-12-18 19:31:31 EST |
 | sase | [`e97588e`](https://github.com/sase-org/sase/commit/e97588e00b156eb0c88e5561fce129153b207b95) | fix(legend): integrate legend tier across escalation, associations, decisions, and statuses | [sase-208](README.md) | 2026-12-18 20:54:22 EST |
+| sase--plans | [`sase--plans@c726596`](https://github.com/sase-org/sase--plans/commit/c7265962f581381757402bda6983506602189e0d) | chore(plans): mark legend\_plan\_tier plan done | [sase-208](README.md) | 2026-12-18 20:55:39 EST |
 
 <!-- sase:referenced-by:start -->
 
