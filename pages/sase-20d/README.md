@@ -30,7 +30,7 @@ Attach active SASE workers to Obsidian Bob tasks through one guarded sase bob cl
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [sase-20d.1](sase-20d.1.md) | SASE assigned-bead fallback, atomic turn binding, and work\_research fix | ✓ closed | medium | 2026-12-18 | 1 | 1 |
-| [sase-20d.2](sase-20d.2.md) | Ledger v7 attached-worker schema and sase\_api adapters | ◐ in_progress | medium | 2026-12-18 | 1 | 1 |
+| [sase-20d.2](sase-20d.2.md) | Ledger v7 attached-worker schema and sase\_api adapters | ✓ closed | medium | 2026-12-18 | 1 | 2 |
 | [sase-20d.3](sase-20d.3.md) | Guarded sase bob claim engine and CLI | ◐ in_progress | medium | 2026-12-18 | 1 | 0 |
 | [sase-20d.4](sase-20d.4.md) | Harvest and reactions support for attached workers | ◐ in_progress | medium | 2026-12-18 | 1 | 0 |
 | [sase-20d.5](sase-20d.5.md) | Fallback plugin skill and upgraded | ◐ in_progress | medium | 2026-12-18 | 1 | 0 |
@@ -42,7 +42,7 @@ Attach active SASE workers to Obsidian Bob tasks through one guarded sase bob cl
 flowchart TD
     n0["sase-20d: Unify SASE-to-Bob task claiming across [in_progress]"]
     n1["sase-20d.1: SASE assigned-bead fallback, atomic turn binding, and work_research fix [closed]"]
-    n2["sase-20d.2: Ledger v7 attached-worker schema and sase_api adapters [in_progress]"]
+    n2["sase-20d.2: Ledger v7 attached-worker schema and sase_api adapters [closed]"]
     n3["sase-20d.3: Guarded sase bob claim engine and CLI [in_progress]"]
     n4["sase-20d.4: Harvest and reactions support for attached workers [in_progress]"]
     n5["sase-20d.5: Fallback plugin skill and upgraded [in_progress]"]
@@ -65,7 +65,7 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.sase-20d.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-20d.1/README.md) | [sase-20d.1](sase-20d.1.md) | 1 |
-| [bbugyi200.apollo.sase-20d.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-20d.2.md) | [sase-20d.2](sase-20d.2.md) | 1 |
+| [bbugyi200.apollo.sase-20d.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-20d.2.md) | [sase-20d.2](sase-20d.2.md) | 2 |
 | [bbugyi200.apollo.sase-20d.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-20d.3/README.md) | [sase-20d.3](sase-20d.3.md) | 0 |
 | [bbugyi200.apollo.sase-20d.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-20d.4/README.md) | [sase-20d.4](sase-20d.4.md) | 0 |
 | [bbugyi200.apollo.sase-20d.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-20d.5/README.md) | [sase-20d.5](sase-20d.5.md) | 0 |
@@ -78,6 +78,7 @@ flowchart TD
 |---|---|---|---|---|
 | sase | [`3916f0c`](https://github.com/sase-org/sase/commit/3916f0cf329303a19a20fe74e076f9754a79864d) | feat(beads): bind assigned bead work to turns | [sase-20d.1](sase-20d.1.md) | 2026-12-18 19:36:48 EST |
 | sase | [`640e399`](https://github.com/sase-org/sase/commit/640e39937d3ed4b7ba57b36fb5b23e4833efd2a4) | chore(symvision): verify turn binding against the linked Bob adapters | [sase-20d.2](sase-20d.2.md) | 2026-12-19 08:41:55 EST |
+| sase-bob | [`sase-bob@5a3ee34`](https://github.com/bobs-org/sase-bob/commit/5a3ee34d5184afb7f66c46f52763f2d3e86d15fb) | feat(bob-sase): track attached workers and bind their SASE beads | [sase-20d.2](sase-20d.2.md) | 2026-12-19 08:42:56 EST |
 
 <!-- sase:referenced-by:start -->
 

@@ -19,7 +19,7 @@ sase-turn-bead-binding: unify assigned-bead resolution, add atomic bind_turn_bea
 
 ## Dependencies
 
-- **Blocks:** [sase-20d.2](sase-20d.2.md) ◐ · ⧖ 2026-12-18
+- **Blocks:** [sase-20d.2](sase-20d.2.md) ✓ · ⧖ 2026-12-18
 
 ## Agents
 

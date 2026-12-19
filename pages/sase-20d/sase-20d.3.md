@@ -13,7 +13,7 @@ bob-claim-engine-and-cli: implement claim.py safety, privacy, writer-pin, and at
 
 ## Dependencies
 
-- **Depends on:** [sase-20d.2](sase-20d.2.md) ◐ · ⧖ 2026-12-18
+- **Depends on:** [sase-20d.2](sase-20d.2.md) ✓ · ⧖ 2026-12-18
 - **Blocks:** [sase-20d.4](sase-20d.4.md) ◐ · ⧖ 2026-12-18
 
 ## Agents

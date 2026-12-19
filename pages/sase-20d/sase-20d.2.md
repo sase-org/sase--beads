@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-20d](README.md) / sase-20d.2
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.9p.plan](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.research.9p.plan.md) · **Assignee:** `sase-20d.2` · **Size:** medium
-**Created:** 2026-12-18 13:51:16 EST
+**Created:** 2026-12-18 13:51:16 EST · **Closed:** 2026-12-19 08:42:38 EST
 **Plan:** [202612/bob\_task\_bead\_claim.md](https://github.com/sase-org/sase--plans/blob/main/202612/bob_task_bead_claim.md)
 
 ## Description
@@ -23,6 +23,8 @@ bob-ledger-v7-and-sase-api: add Ledger v7 columns and intake/gate guards, Launch
 
 [2026-12-19T13:39:55Z · sase-20d.2--1] Recovery verification passed. Bob check bf1200475e5d6519678c345b784a13ab passed Ruff, formatting, mypy, 974 tests (66 skipped) and the coverage gate at 90.39%. The SASE check passed all pre-test gates including Symvision, then timed out during the full suite. Verified the SASE Python AST is unchanged and Justfile changes affect only Symvision. Reran 53 relevant SASE files via tools/run_pytest scoped on managed Python 3.12.13 with workspace dependencies (742 passed, 1 skipped), including the lean-wait checks, binding, research, symbol guards, Justfile and contract manifest. Both diffs pass git diff --check. Only origin/master retains the old exemptions, so the primary host commit requests this phase close after publication.
 
+[2026-12-19T13:42:38Z · sase-20d.2--1] Closed by explicit `sase stitch create -B close` after create_commit landed 640e39937d ("chore(symvision): verify turn binding against the linked Bob adapters"). The commit author requested bead completion after verifying the bead scope. Reopen with `sase bead open sase-20d.2` if more work remains.
+
 ## Dependencies
 
 - **Depends on:** [sase-20d.1](sase-20d.1.md) ✓ · ⧖ 2026-12-18
@@ -32,13 +34,14 @@ bob-ledger-v7-and-sase-api: add Ledger v7 columns and intake/gate guards, Launch
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.sase-20d.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-20d.2.md) | [sase-20d.2](sase-20d.2.md) | 1 |
+| [bbugyi200.apollo.sase-20d.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-20d.2.md) | [sase-20d.2](sase-20d.2.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`640e399`](https://github.com/sase-org/sase/commit/640e39937d3ed4b7ba57b36fb5b23e4833efd2a4) | chore(symvision): verify turn binding against the linked Bob adapters | [sase-20d.2](sase-20d.2.md) | 2026-12-19 08:41:55 EST |
+| sase-bob | [`sase-bob@5a3ee34`](https://github.com/bobs-org/sase-bob/commit/5a3ee34d5184afb7f66c46f52763f2d3e86d15fb) | feat(bob-sase): track attached workers and bind their SASE beads | [sase-20d.2](sase-20d.2.md) | 2026-12-19 08:42:56 EST |
 
 <!-- sase:referenced-by:start -->
 
