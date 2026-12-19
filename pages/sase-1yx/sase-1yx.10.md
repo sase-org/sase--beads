@@ -20,7 +20,7 @@ delight: per the delight decision, plan and land loop epic 5 (gateway answers fr
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1yx.10](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.10/README.md) | [sase-1yx.10](sase-1yx.10.md) | 0 |
+| [bbugyi200.athena.sase-1yx.10](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.10.md) | [sase-1yx.10](sase-1yx.10.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 

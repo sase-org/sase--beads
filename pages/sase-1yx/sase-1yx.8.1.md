@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/bob_loop_epic4_real_mix.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 8 automatic references — see [Referenced By](#referenced-by)._
+_Plus 9 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/bob_loop_epic4_real_mix.md
 
@@ -99,6 +99,7 @@ Rechecked /sase_new_task searches, recent tasks, active epics and the actual pri
 | read-by | [agent:sase-1yx.8.1.6][6] | Need parent epic context and DECISIONS | 1 |
 | read-by | [agent:sase-1yx.8.1.7][7] | Need parent epic scope and DECISIONS for phase sase-1yx.8.1.7 | 1 |
 | read-by | [agent:sase-1yx.8.1.land][8] | Verify the note numbers and current follow-up outcomes for the tale's closeout | 3 |
+| read-by | [agent:sase-1yx.8.1.land--code][8] | Recheck landing follow-up dispositions and newest notes before closing the completed epic. | 9 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.9p.cdx/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.8.1.2/README.md

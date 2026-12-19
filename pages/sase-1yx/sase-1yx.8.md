@@ -61,6 +61,7 @@ Rollback: `sase bob dispatch pause` (intake off, harvest continues); disable pla
 | read-by | [agent:research.9p.grk][8] | Need epic 4 phase scope for plan and research delegation, the likely home of bob-task-bead-skill | 1 |
 | read-by | [agent:sase-1yx.8.1.5][9] | Need inherited Bob-loop phase context and decisions | 1 |
 | read-by | [agent:sase-1yx.8.1.land][10] | Verify parent phase exit and rollout contract | 1 |
+| read-by | [agent:sase-1yx.8.1.land--code][10] | Record the rollout manifest and close the completed Epic 4 child plus its phase parent. | 9 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1nh/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1nm/README.md
