@@ -42,10 +42,12 @@ sase-plan-research: ratchet sase-core-revision.txt, wire close.delegated_parent_
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-1yx.8.1.3][1] | Review current notes before adding PROPOSED FOLLOW-UP and closing | 4 |
-| read-by | [agent:sase-1yx.8.1.4][2] | Check closed dependency notes and contracts | 1 |
+| read-by | [agent:research.9p.cdx][1] | Check owning phase for generated lead and linker return examples introduced in d8901c9dba | 1 |
+| read-by | [agent:sase-1yx.8.1.3][2] | Review current notes before adding PROPOSED FOLLOW-UP and closing | 4 |
+| read-by | [agent:sase-1yx.8.1.4][3] | Check closed dependency notes and contracts | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.8.1.3/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.8.1.4/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.9p.cdx/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.8.1.3/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.8.1.4/README.md
 
 <!-- sase:referenced-by:end -->

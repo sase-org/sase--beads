@@ -27,3 +27,15 @@ prove: real debug bob + source sase/sase-core + sase-research-artifacts + bob_re
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-1yx.8.1.8](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.8.1.8.md) | [sase-1yx.8.1.8](sase-1yx.8.1.8.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:1oe--code][1] | Confirm parent phase closure and preserve its rollout context | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.1oe.md
+
+<!-- sase:referenced-by:end -->

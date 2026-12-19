@@ -31,8 +31,12 @@ rollout-4: one gate installs epic 4 and offers private life areas as explicit op
 | --- | --- | --- | ---: |
 | read-by | [agent:1nn][1] | Check current status of rollout phases leading into Epic 5 | 1 |
 | read-by | [agent:1no][2] | Check Epic 3 landing status and Epic 4 rollout gate details | 1 |
+| read-by | [agent:research.9p.gem][3] | Check exact landed state of Epics 4 and 5 in sase-1yx | 1 |
+| read-by | [agent:research.9p.grk][4] | Need go-live constraints for epic 4 plan and research modes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1nn/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1no/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.9p.gem/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.9p.grk/README.md
 
 <!-- sase:referenced-by:end -->
