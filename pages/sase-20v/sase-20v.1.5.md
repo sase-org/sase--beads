@@ -25,7 +25,7 @@ store: Integrate the SASE adapter with per-store visibility, draft creation, ded
 
 - **Depends on:** [sase-20v.1.3](sase-20v.1.3.md) ✓ · ⧖ 2026-12-19
 - **Depends on:** [sase-20v.1.4](sase-20v.1.4.md) ✓ · ⧖ 2026-12-19
-- **Blocks:** [sase-20v.1.6](sase-20v.1.6.md) ◐ · ⧖ 2026-12-19
+- **Blocks:** [sase-20v.1.6](sase-20v.1.6.md) ✓ · ⧖ 2026-12-19
 
 ## Agents
 
@@ -38,3 +38,15 @@ store: Integrate the SASE adapter with per-store visibility, draft creation, ded
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-bob | [`sase-bob@c315f98`](https://github.com/bobs-org/sase-bob/commit/c315f989b930bd78774c41d27bb74b39bb0e1c3b) | feat(bob): create complete, retryable Bob beads with image attachments | [sase-20v.1.5](sase-20v.1.5.md) | 2026-12-19 11:49:58 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-20v.1.5][1] | Need full bead with notes | 3 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-20v.1.5/README.md
+
+<!-- sase:referenced-by:end -->

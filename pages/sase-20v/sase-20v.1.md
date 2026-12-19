@@ -25,6 +25,10 @@ _Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 Each new Bob bead preserves every task note and gives readers access to its images at the bead repository's visibility.
 
+## Notes
+
+[2026-12-19T17:35:15Z · sase-20w.land] DISCOVERED ISSUE: Proposed by sase-20w.3 (note #2, ToolRun 39b9ceae2e078b4c7d82270dc56fba33): sase-bob tests/test_sase_api.py::test_a_draft_with_attachments_creates_one_note_with_manifest (added by sase-20v.1.5 commit c315f98) fails against current sase-core because created.initial_note strips trailing newline ('...image-1.png' != '...image-1.png\n'); also src/bob_sase/store.py from c315f98 is at 63% branch coverage.
+
 ## Agents
 
 | Agent | Bead | Commits |
