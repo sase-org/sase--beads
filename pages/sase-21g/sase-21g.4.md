@@ -7,6 +7,20 @@
 **Created:** 2026-12-19 13:44:39 EST
 **Plan:** [202612/repair\_approval\_observations.md](https://github.com/sase-org/sase--plans/blob/main/202612/repair_approval_observations.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/repair_approval_observations.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202612/repair_approval_observations.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Retire answered approvals on reliable evidence while preserving real questions and reporting only verified work.

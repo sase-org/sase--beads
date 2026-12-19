@@ -11,6 +11,10 @@
 
 binding: pin a revision containing the Rust repair and exercise the compiled lookup with real flat records.
 
+## Notes
+
+[2026-12-19T20:07:12Z · sase-21g.4.3] Verified in sase_23: (1) confirmed ancestry of 76866ad8d7da1313abdffc8fc531428bda97cf1b, 2ac03224, and 98356c9e behind b8e25f7b707ce27ab7ec6b5fc87241675d289511 in sase-core; (2) ratcheted sase-core-revision.txt to b8e25f7b707ce27ab7ec6b5fc87241675d289511 and rebuilt sase_core_rs==0.46.13 via just install-venv without touching release pins; (3) updated tests/_host_completion_real.py (real status_label done markers without gate_stop_status/monitor_stop_status) and expanded tests/test_host_completion_gates.py; (4) ran .venv/bin/pytest tests/test_host_completion.py tests/test_host_completion_gates.py (34 passed in 10.74s) plus lint/fmt/validate/docs/symvision (with sase-bob opened)/committed-plan checks; (5) verified sase bead epic-symbols sase-21g.4.3 has no entries. Staging just check via sase final prepare + sase monitor start -p verify -f to run scoped check (full 6239-file suite due to core-revision change) and close sase-21g.4.3 on pass.
+
 ## Dependencies
 
 - **Depends on:** [sase-21g.4.1](sase-21g.4.1.md) ✓ · ⧖ 2026-12-19
@@ -20,4 +24,10 @@ binding: pin a revision containing the Rust repair and exercise the compiled loo
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-21g.4.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21g.4.3/README.md) | [sase-21g.4.3](sase-21g.4.3.md) | 0 |
+| [bbugyi200.athena.sase-21g.4.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-21g.4.3.md) | [sase-21g.4.3](sase-21g.4.3.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`bddc624`](https://github.com/sase-org/sase/commit/bddc624aa059f84626f97589a4a084e40ea05df9) | fix(host-completion): pin repaired core and replay gate verdicts | [sase-21g.4.3](sase-21g.4.3.md) | 2026-12-19 15:41:26 EST |

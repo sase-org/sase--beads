@@ -30,3 +30,15 @@ evidence: fix the reproduced verdict errors in sase-core and test the Rust and P
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@b8e25f7`](https://github.com/sase-org/sase-core/commit/b8e25f7b707ce27ab7ec6b5fc87241675d289511) | fix(agent-scan): validate host completion evidence | [sase-21g.4.1](sase-21g.4.1.md) | 2026-12-19 14:37:28 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-21g.4.1][1] | Need the phase scope, notes, epic decisions, and design file before checking or implementing the assigned work | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21g.4.1/README.md
+
+<!-- sase:referenced-by:end -->
