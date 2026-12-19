@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-209
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.1od](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.1od.md) · **Assignee:** `sase-209.land`
-**Created:** 2026-12-18 11:28:17 EST
+**Created:** 2026-12-18 11:28:17 EST · **Closed:** 2026-12-18 22:54:01 EST
 **Plan:** [202612/suppress\_stranded\_on\_kill\_and\_edit.md](https://github.com/sase-org/sase--plans/blob/main/202612/suppress_stranded_on_kill_and_edit.md)
 
 <!-- sase:links:start -->
@@ -60,6 +60,8 @@ Bead-linked agents killed and relaunched with ,x (and ,X) never trigger false-po
 
 [2026-12-19T03:51:35Z · sase-209.land--4] Final verification (monitor 4e8a92wdh37x / ToolRun b7985053708d5eb7a64589b830252239): all formatting, lint, SASE validation, committed-plans, and docs stages passed (exit 0), and the Justfile-escalated full test suite passed 67,693/67,694 non-skipped tests (18 skipped). The sole failure was tests/test_cmdsub_source_provenance.py::test_disabled_region_in_source_stays_literal (assert (tmp_path / 'disabled-go-marker').exists() is False), which triage linked to pre-existing unrelated load-flake bead sase-1z9 (touched=false, possible_owners=[sase-1z9]; did not +1 per lint_and_test.md possible-owner rule). Confirmed passing on the unchanged tree: 32/32 file-wide (7.00s) and 3/3 isolated reruns. Submitting final commits for main (closing sase-209) and sdd:plans (status: done).
 
+[2026-12-19T03:54:01Z · sase-209.land--4] Closed by explicit `sase stitch create -B close` after create_commit landed 1016dc08c4 ("fix(relaunch-hold): finalize sase-209 landing fixes, split store module, and clean epic symbols"). The commit author requested bead completion after verifying the bead scope. Reopen with `sase bead open sase-209` if more work remains.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -72,7 +74,7 @@ Bead-linked agents killed and relaunched with ,x (and ,X) never trigger false-po
 
 ```mermaid
 flowchart TD
-    n0["sase-209: Suppress stranded-bead notifications during ,x kill-and-edit [in_progress]"]
+    n0["sase-209: Suppress stranded-bead notifications during ,x kill-and-edit [closed]"]
     n1["sase-209.1: Add relaunch_in_flight ownership to sase-core [closed]"]
     n2["sase-209.2: Durable relaunch hold store, collectors, and cache invalidation [closed]"]
     n3["sase-209.3: Wire TUI relaunch hold lifecycle and update docs [closed]"]
@@ -90,7 +92,7 @@ flowchart TD
 | [bbugyi200.athena.sase-209.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-209.1/README.md) | [sase-209.1](sase-209.1.md) | 1 |
 | [bbugyi200.athena.sase-209.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-209.2.md) | [sase-209.2](sase-209.2.md) | 1 |
 | [bbugyi200.athena.sase-209.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-209.3/README.md) | [sase-209.3](sase-209.3.md) | 1 |
-| [bbugyi200.athena.sase-209.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-209.land.md) | [sase-209](README.md) | 1 |
+| [bbugyi200.athena.sase-209.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-209.land.md) | [sase-209](README.md) | 2 |
 
 ## Commits
 
@@ -100,6 +102,7 @@ flowchart TD
 | sase | [`83cb978`](https://github.com/sase-org/sase/commit/83cb9780372e4b2ab1c01f131f3c71b7352cd003) | feat(bead): durable relaunch hold store, collectors, and cache invalidation (sase-209.2) | [sase-209.2](sase-209.2.md) | 2026-12-18 14:34:56 EST |
 | sase | [`65fd027`](https://github.com/sase-org/sase/commit/65fd0273c7942fed4a6b3dd4cc6eea0fbc043564) | feat(tui): wire relaunch bead hold lifecycle | [sase-209.3](sase-209.3.md) | 2026-12-18 17:32:41 EST |
 | sase | [`1016dc0`](https://github.com/sase-org/sase/commit/1016dc08c4db41fcf20c45df67af68d57c2325c5) | fix(relaunch-hold): finalize sase-209 landing fixes, split store module, and clean epic symbols | [sase-209](README.md) | 2026-12-18 22:53:18 EST |
+| sase--plans | [`sase--plans@5c6d473`](https://github.com/sase-org/sase--plans/commit/5c6d4739663f68529b241e846c40fdf11ac3a27b) | docs(plans): mark sase-209 suppress\_stranded\_on\_kill\_and\_edit plan done | [sase-209](README.md) | 2026-12-18 22:54:12 EST |
 
 <!-- sase:referenced-by:start -->
 
