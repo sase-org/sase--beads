@@ -14,7 +14,7 @@ viewport-landing: Fix `spread_block_card` fallthrough while keeping explicit blo
 ## Dependencies
 
 - **Depends on:** [sase-21n.1](sase-21n.1.md) ✓ · ⧖ 2026-12-19
-- **Depends on:** [sase-21n.2](sase-21n.2.md) ◐ · ⧖ 2026-12-19
+- **Depends on:** [sase-21n.2](sase-21n.2.md) ✓ · ⧖ 2026-12-19
 
 ## Agents
 

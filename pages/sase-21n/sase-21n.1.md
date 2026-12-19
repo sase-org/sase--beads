@@ -21,7 +21,7 @@ fast-enrichment: Keep `immediate_detail_header_summary` through the 150 ms full 
 
 ## Dependencies
 
-- **Blocks:** [sase-21n.2](sase-21n.2.md) ◐ · ⧖ 2026-12-19
+- **Blocks:** [sase-21n.2](sase-21n.2.md) ✓ · ⧖ 2026-12-19
 - **Blocks:** [sase-21n.3](sase-21n.3.md) ◐ · ⧖ 2026-12-19
 
 ## Agents
@@ -35,3 +35,15 @@ fast-enrichment: Keep `immediate_detail_header_summary` through the 150 ms full 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`981597b`](https://github.com/sase-org/sase/commit/981597b3f14d725c58b68db575491fdeb78ae719) | feat(ace-main-deck): zero-I/O first paint with Fast/Slow enrichment isolation | [sase-21n.1](sase-21n.1.md) | 2026-12-19 16:58:27 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-21n.1][1] | Need full notes and prior work | 3 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21n.1/README.md
+
+<!-- sase:referenced-by:end -->
