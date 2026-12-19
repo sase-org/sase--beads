@@ -31,3 +31,15 @@ usage-config-loader: Ratchet sase-core-revision.txt and update tools/validate_sa
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`93822a2`](https://github.com/sase-org/sase/commit/93822a2202361c59ccf24a0762bb73712d297854) | feat(usage-stats): provider usage history query, retention, and stats view | [sase-203.3](sase-203.3.md) | 2026-12-18 12:33:48 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-203.3][1] | check notes and remaining work | 3 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-203.3/README.md
+
+<!-- sase:referenced-by:end -->

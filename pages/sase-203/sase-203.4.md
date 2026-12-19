@@ -11,6 +11,10 @@
 
 usage-renderers-and-cli: Implement FiraCode-safe Rich Overview, Rich Drilldown, and Markdown renderers in src/sase/stats/render/usage_*.py with wide/medium/narrow/ASCII breakpoints, wire sase stats usage in src/sase/main/{parser_stats,stats_handler, stats_handler_usage}.py, add renderer and CLI tests, and run just fix and sase tool run check.
 
+## Notes
+
+[2026-12-19T00:46:29Z · sase-203.4--7] PROPOSED FOLLOW-UP: Restore a green just check on clean base 3393e5f06f. ToolRun b2bcc53dff570e49567f71bcf3e130b4 reported 4 mypy errors in unrelated plan/research/clan modules and 18 test failures outside the usage renderer/CLI scope; 17 of those test failures reproduced in the clean-base worktree, while the lumberjack concurrency timing assertion passed on the clean base and appears flaky. The usage renderer/CLI tests and targeted mypy check pass.
+
 ## Dependencies
 
 - **Depends on:** [sase-203.3](sase-203.3.md) ✓ · ⧖ 2026-12-18
@@ -20,4 +24,22 @@ usage-renderers-and-cli: Implement FiraCode-safe Rich Overview, Rich Drilldown, 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-203.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-203.4/README.md) | [sase-203.4](sase-203.4.md) | 0 |
+| [bbugyi200.athena.sase-203.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-203.4.md) | [sase-203.4](sase-203.4.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`f772da4`](https://github.com/sase-org/sase/commit/f772da448e55ecc4b768b3a158eed811a8a52a46) | feat(stats): add usage renderers and CLI | [sase-203.4](sase-203.4.md) | 2026-12-19 03:03:36 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1zz.6.4.1][1] | Check if concurrent agents touch target test files | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1zz.6.4.1/README.md
+
+<!-- sase:referenced-by:end -->
