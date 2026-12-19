@@ -66,7 +66,7 @@ flowchart TD
 | [bbugyi200.athena.sase-20v.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-20v.1.4/README.md) | [sase-20v.1.4](sase-20v.1.4.md) | 1 |
 | [bbugyi200.athena.sase-20v.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-20v.1.5/README.md) | [sase-20v.1.5](sase-20v.1.5.md) | 1 |
 | [bbugyi200.athena.sase-20v.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-20v.1.6/README.md) | [sase-20v.1.6](sase-20v.1.6.md) | 1 |
-| [bbugyi200.athena.sase-20v.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-20v.1.land.md) | [sase-20v.1](sase-20v.1.md) | 1 |
+| [bbugyi200.athena.sase-20v.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-20v.1.land.md) | [sase-20v.1](sase-20v.1.md) | 2 |
 
 ## Commits
 
@@ -78,6 +78,7 @@ flowchart TD
 | sase-bob | [`sase-bob@c315f98`](https://github.com/bobs-org/sase-bob/commit/c315f989b930bd78774c41d27bb74b39bb0e1c3b) | feat(bob): create complete, retryable Bob beads with image attachments | [sase-20v.1.5](sase-20v.1.5.md) | 2026-12-19 11:49:58 EST |
 | sase-bob | [`sase-bob@8f0f5f2`](https://github.com/bobs-org/sase-bob/commit/8f0f5f2305f3fe6bb0f864ac09e180c4992f12d8) | feat(dispatch): mirror Bob task notes and images with privacy proofs | [sase-20v.1.6](sase-20v.1.6.md) | 2026-12-19 13:33:58 EST |
 | sase | [`411b27c`](https://github.com/sase-org/sase/commit/411b27cac684c97748d3778d62738e1f41e76179) | feat(bead): expose confirm\_prepared\_task\_image for host uploads | [sase-20v.1](sase-20v.1.md) | 2026-12-19 15:30:12 EST |
+| sase-bob | [`sase-bob@960159a`](https://github.com/bobs-org/sase-bob/commit/960159a2587989682be2aae456709b2689a15afc) | feat(dispatch): name images by MIME and finish privacy proofs | [sase-20v.1](sase-20v.1.md) | 2026-12-19 15:33:18 EST |
 
 <!-- sase:referenced-by:start -->
 

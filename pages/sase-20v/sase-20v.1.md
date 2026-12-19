@@ -39,13 +39,14 @@ Each new Bob bead preserves every task note and gives readers access to its imag
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-20v.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-20v.1.land.md) | [sase-20v.1](sase-20v.1.md) | 1 |
+| [bbugyi200.athena.sase-20v.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-20v.1.land.md) | [sase-20v.1](sase-20v.1.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`411b27c`](https://github.com/sase-org/sase/commit/411b27cac684c97748d3778d62738e1f41e76179) | feat(bead): expose confirm\_prepared\_task\_image for host uploads | [sase-20v.1](sase-20v.1.md) | 2026-12-19 15:30:12 EST |
+| sase-bob | [`sase-bob@960159a`](https://github.com/bobs-org/sase-bob/commit/960159a2587989682be2aae456709b2689a15afc) | feat(dispatch): name images by MIME and finish privacy proofs | [sase-20v.1](sase-20v.1.md) | 2026-12-19 15:33:18 EST |
 
 <!-- sase:referenced-by:start -->
 
