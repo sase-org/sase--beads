@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / sase-20v
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-20v` · **Size:** large
 **Created:** 2026-12-19 08:21:42 EST
 
 ## Description
@@ -33,5 +33,43 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["sase-20v: Fix sase-bob bead mirroring so all notes are represented in the bead! [open]"]
+    n0["sase-20v: Fix sase-bob bead mirroring so all notes are represented in the bead! [in_progress]"]
+    n1["sase-20v.1: Mirror Bob task notes and images into SASE beads [in_progress]"]
+    n2["sase-20v.1.1: Export a single task-owned image through Bob [in_progress]"]
+    n3["sase-20v.1.2: Support initial note attachments and authorized image imports [closed]"]
+    n4["sase-20v.1.3: Prepare and upload attachments in the destination project [in_progress]"]
+    n5["sase-20v.1.4: Preserve Bob notes and map their images [in_progress]"]
+    n6["sase-20v.1.5: Create complete, retryable Bob beads [in_progress]"]
+    n7["sase-20v.1.6: Enable mirroring and prove reader access and privacy [in_progress]"]
+    n0 --> n1
+    n1 --> n2
+    n1 --> n3
+    n1 --> n4
+    n1 --> n5
+    n1 --> n6
+    n1 --> n7
+    n2 -.-> n5
+    n3 -.-> n4
+    n4 -.-> n6
+    n5 -.-> n6
+    n6 -.-> n7
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-20v](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-20v.md) | [sase-20v](README.md) | 0 |
+| [bbugyi200.athena.sase-20v.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-20v.1.1/README.md) | [sase-20v.1.1](sase-20v.1.1.md) | 0 |
+| [bbugyi200.athena.sase-20v.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-20v.1.2/README.md) | [sase-20v.1.2](sase-20v.1.2.md) | 1 |
+| [bbugyi200.athena.sase-20v.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-20v.1.3/README.md) | [sase-20v.1.3](sase-20v.1.3.md) | 0 |
+| [bbugyi200.athena.sase-20v.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-20v.1.4/README.md) | [sase-20v.1.4](sase-20v.1.4.md) | 0 |
+| [bbugyi200.athena.sase-20v.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-20v.1.5/README.md) | [sase-20v.1.5](sase-20v.1.5.md) | 0 |
+| [bbugyi200.athena.sase-20v.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-20v.1.6/README.md) | [sase-20v.1.6](sase-20v.1.6.md) | 0 |
+| [bbugyi200.athena.sase-20v.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-20v.1.land/README.md) | [sase-20v.1](sase-20v.1.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@2e0a4fa`](https://github.com/sase-org/sase-core/commit/2e0a4fa210b971d40d898478b79e168eb3f4343f) | feat(beads): support initial note attachments and trusted task-image imports | [sase-20v.1.2](sase-20v.1.2.md) | 2026-12-19 09:37:51 EST |

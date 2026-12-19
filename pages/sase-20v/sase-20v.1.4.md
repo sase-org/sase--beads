@@ -15,3 +15,9 @@ snapshot: Extend the typed Bob client and build a safe, ordered snapshot for fir
 
 - **Depends on:** [sase-20v.1.1](sase-20v.1.1.md) ◐ · ⧖ 2026-12-19
 - **Blocks:** [sase-20v.1.5](sase-20v.1.5.md) ◐ · ⧖ 2026-12-19
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-20v.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-20v.1.4/README.md) | [sase-20v.1.4](sase-20v.1.4.md) | 0 |

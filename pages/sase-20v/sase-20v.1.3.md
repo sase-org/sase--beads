@@ -13,5 +13,11 @@ host: Pin the landed core revision and expose tested SASE adapters for initial n
 
 ## Dependencies
 
-- **Depends on:** [sase-20v.1.2](sase-20v.1.2.md) ◐ · ⧖ 2026-12-19
+- **Depends on:** [sase-20v.1.2](sase-20v.1.2.md) ✓ · ⧖ 2026-12-19
 - **Blocks:** [sase-20v.1.5](sase-20v.1.5.md) ◐ · ⧖ 2026-12-19
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-20v.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-20v.1.3/README.md) | [sase-20v.1.3](sase-20v.1.3.md) | 0 |

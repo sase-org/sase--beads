@@ -7,6 +7,24 @@
 **Created:** 2026-12-19 08:37:44 EST
 **Plan:** [202612/bob\_bead\_notes.md](https://github.com/sase-org/sase--plans/blob/main/202612/bob_bead_notes.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/bob_bead_notes.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202612/bob_bead_notes.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Each new Bob bead preserves every task note and gives readers access to its images at the bead repository's visibility.
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-20v.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-20v.1.land/README.md) | [sase-20v.1](sase-20v.1.md) | 0 |

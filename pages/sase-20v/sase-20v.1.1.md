@@ -11,6 +11,16 @@
 
 export: Add a guarded, read-only image response to targeted bob-cli agent requests with ownership, path and stale-read tests.
 
+## Notes
+
+[2026-12-19T14:24:30Z · sase-20v.1.1] PROPOSED FOLLOW-UP: Restore Bob base gates — clean-base ToolRuns 3e45cae137b166535af619a0de098ffc and ce6a76596e884ff6bdbe5f606d034af1 both fail on the unchanged `src/native/highlights_ref/youtube.rs:339` Clippy `collapsible_if`; clean-base `just docs-check` also finds undocumented `BOB_YOUTUBE_API_KEY` in unchanged `src/native/config/mod.rs`. No matching task bead exists.
+
 ## Dependencies
 
 - **Blocks:** [sase-20v.1.4](sase-20v.1.4.md) ◐ · ⧖ 2026-12-19
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-20v.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-20v.1.1/README.md) | [sase-20v.1.1](sase-20v.1.1.md) | 0 |

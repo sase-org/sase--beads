@@ -14,3 +14,9 @@ dispatch: Connect both dispatch paths, update privacy fixtures and docs, and pro
 ## Dependencies
 
 - **Depends on:** [sase-20v.1.5](sase-20v.1.5.md) ◐ · ⧖ 2026-12-19
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-20v.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-20v.1.6/README.md) | [sase-20v.1.6](sase-20v.1.6.md) | 0 |
