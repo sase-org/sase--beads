@@ -13,5 +13,11 @@ replay: close the remaining coverage gaps in the source-backed Bob plan tests an
 
 ## Dependencies
 
-- **Depends on:** [sase-21g.4.2](sase-21g.4.2.md) ◐ · ⧖ 2026-12-19
+- **Depends on:** [sase-21g.4.2](sase-21g.4.2.md) ✓ · ⧖ 2026-12-19
 - **Depends on:** [sase-21g.4.3](sase-21g.4.3.md) ◐ · ⧖ 2026-12-19
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-21g.4.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21g.4.4/README.md) | [sase-21g.4.4](sase-21g.4.4.md) | 0 |

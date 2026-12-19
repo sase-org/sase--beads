@@ -15,3 +15,9 @@ binding: pin a revision containing the Rust repair and exercise the compiled loo
 
 - **Depends on:** [sase-21g.4.1](sase-21g.4.1.md) ◐ · ⧖ 2026-12-19
 - **Blocks:** [sase-21g.4.4](sase-21g.4.4.md) ◐ · ⧖ 2026-12-19
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-21g.4.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21g.4.3/README.md) | [sase-21g.4.3](sase-21g.4.3.md) | 0 |

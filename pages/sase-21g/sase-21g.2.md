@@ -20,7 +20,7 @@ host: advance sase-core-revision.txt past phase core, thread additive pending_ga
 ## Dependencies
 
 - **Depends on:** [sase-21g.1](sase-21g.1.md) ✓ · ⧖ 2026-12-19
-- **Blocks:** [sase-21g.3](sase-21g.3.md) ◐ · ⧖ 2026-12-19
+- **Blocks:** [sase-21g.3](sase-21g.3.md) ✓ · ⧖ 2026-12-19
 
 ## Agents
 
