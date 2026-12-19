@@ -14,3 +14,9 @@ bridge: use the host facts in sase-bob, preserve real uncertainty alerts, and re
 ## Dependencies
 
 - **Depends on:** [sase-20w.2](sase-20w.2.md) ◐ · ⧖ 2026-12-19
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-20w.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-20w.3/README.md) | [sase-20w.3](sase-20w.3.md) | 0 |
