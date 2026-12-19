@@ -19,7 +19,7 @@ harvest: correct plan and enforced direct mapping, including fallback IDs, first
 
 ## Dependencies
 
-- **Blocks:** [sase-21g.4.4](sase-21g.4.4.md) ◐ · ⧖ 2026-12-19
+- **Blocks:** [sase-21g.4.4](sase-21g.4.4.md) ✓ · ⧖ 2026-12-19
 
 ## Agents
 

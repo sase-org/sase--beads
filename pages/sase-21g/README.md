@@ -50,8 +50,8 @@ flowchart TD
     n4["sase-21g.4: Preserve current decisions and worker evidence after plan approval [in_progress]"]
     n5["sase-21g.4.1: Validate gate snapshots and distinguish monitor startup from owner evidence [closed]"]
     n6["sase-21g.4.2: Respect session evidence and preserve current child questions in Bob [closed]"]
-    n7["sase-21g.4.3: Advance the host pin and replay the corrected verdicts through the real index [in_progress]"]
-    n8["sase-21g.4.4: Prove the repaired transitions with persisted Bob notes [in_progress]"]
+    n7["sase-21g.4.3: Advance the host pin and replay the corrected verdicts through the real index [closed]"]
+    n8["sase-21g.4.4: Prove the repaired transitions with persisted Bob notes [closed]"]
     n0 --> n1
     n0 --> n2
     n0 --> n3
@@ -77,7 +77,7 @@ flowchart TD
 | [bbugyi200.athena.sase-21g.4.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21g.4.1/README.md) | [sase-21g.4.1](sase-21g.4.1.md) | 1 |
 | [bbugyi200.athena.sase-21g.4.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21g.4.2/README.md) | [sase-21g.4.2](sase-21g.4.2.md) | 1 |
 | [bbugyi200.athena.sase-21g.4.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-21g.4.3.md) | [sase-21g.4.3](sase-21g.4.3.md) | 1 |
-| [bbugyi200.athena.sase-21g.4.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21g.4.4/README.md) | [sase-21g.4.4](sase-21g.4.4.md) | 0 |
+| [bbugyi200.athena.sase-21g.4.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21g.4.4/README.md) | [sase-21g.4.4](sase-21g.4.4.md) | 1 |
 | [bbugyi200.athena.sase-21g.4.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21g.4.land/README.md) | [sase-21g.4](sase-21g.4.md) | 0 |
 | [bbugyi200.athena.sase-21g.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-21g.land.md) | [sase-21g](README.md) | 0 |
 
@@ -91,6 +91,7 @@ flowchart TD
 | sase-bob | [`sase-bob@d65aeda`](https://github.com/bobs-org/sase-bob/commit/d65aeda5196efb288052f2d4723c67eeb33e3723) | fix(bob-harvest): respect session evidence and preserve child questions | [sase-21g.4.2](sase-21g.4.2.md) | 2026-12-19 14:04:38 EST |
 | sase-core | [`sase-core@b8e25f7`](https://github.com/sase-org/sase-core/commit/b8e25f7b707ce27ab7ec6b5fc87241675d289511) | fix(agent-scan): validate host completion evidence | [sase-21g.4.1](sase-21g.4.1.md) | 2026-12-19 14:37:28 EST |
 | sase | [`bddc624`](https://github.com/sase-org/sase/commit/bddc624aa059f84626f97589a4a084e40ea05df9) | fix(host-completion): pin repaired core and replay gate verdicts | [sase-21g.4.3](sase-21g.4.3.md) | 2026-12-19 15:41:26 EST |
+| sase-bob | [`sase-bob@d22efce`](https://github.com/bobs-org/sase-bob/commit/d22efce038bf0f34d028ee8713460ef009eed5df) | fix(harvest): prove repaired plan transitions in real E2E replay | [sase-21g.4.4](sase-21g.4.4.md) | 2026-12-19 16:58:49 EST |
 
 <!-- sase:referenced-by:start -->
 

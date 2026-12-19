@@ -17,7 +17,7 @@ evidence: fix the reproduced verdict errors in sase-core and test the Rust and P
 
 ## Dependencies
 
-- **Blocks:** [sase-21g.4.3](sase-21g.4.3.md) ◐ · ⧖ 2026-12-19
+- **Blocks:** [sase-21g.4.3](sase-21g.4.3.md) ✓ · ⧖ 2026-12-19
 
 ## Agents
 
