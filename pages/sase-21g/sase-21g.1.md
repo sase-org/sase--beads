@@ -17,7 +17,7 @@ core: distinguish actionable gates from settlement, terminal decisions and monit
 
 ## Dependencies
 
-- **Blocks:** [sase-21g.2](sase-21g.2.md) ◐ · ⧖ 2026-12-19
+- **Blocks:** [sase-21g.2](sase-21g.2.md) ✓ · ⧖ 2026-12-19
 
 ## Agents
 

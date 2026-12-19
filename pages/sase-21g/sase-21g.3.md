@@ -11,12 +11,22 @@
 
 bridge: use the host verdict and child epic to update plan and enforced direct requests on the next harvest, retire stale approval IDs, retry failed note writes and verify transitions against real Bob notes in isolation.
 
+## Notes
+
+[2026-12-19T18:19:05Z · sase-21g.3] PROPOSED FOLLOW-UP: Fix clean-base failures in tests/test_harvest.py::test_research_harvest_grant_proof_and_declined_via_tick and tests/test_sase_api.py::test_a_draft_with_attachments_creates_one_note_with_manifest; both reproduce on Bob HEAD 6b452e7 under Python 3.14.7 (empty claimed queue; initial note loses trailing newline).
+
 ## Dependencies
 
-- **Depends on:** [sase-21g.2](sase-21g.2.md) ◐ · ⧖ 2026-12-19
+- **Depends on:** [sase-21g.2](sase-21g.2.md) ✓ · ⧖ 2026-12-19
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-21g.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21g.3/README.md) | [sase-21g.3](sase-21g.3.md) | 0 |
+| [bbugyi200.athena.sase-21g.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-21g.3.md) | [sase-21g.3](sase-21g.3.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-bob | [`sase-bob@e58116d`](https://github.com/bobs-org/sase-bob/commit/e58116db5d075940f874ae26090ef4e0694319a8) | fix(dispatch): clear approval waits after plan handoff | [sase-21g.3](sase-21g.3.md) | 2026-12-19 13:22:55 EST |

@@ -30,8 +30,8 @@ On the first harvest with reliable evidence, retire the answered plan's reason a
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [sase-21g.1](sase-21g.1.md) | Classify settled gate turns and monitor turns accurately in host completion | ✓ closed | medium | 2026-12-19 | 1 | 1 |
-| [sase-21g.2](sase-21g.2.md) | Pin the core revision and expose pending\_gate\_kind in SASE host\_completion | ◐ in_progress | medium | 2026-12-19 | 1 | 1 |
-| [sase-21g.3](sase-21g.3.md) | Clear Needs you after plan approval across all plan, epic, and direct flows in sase-bob | ◐ in_progress | medium | 2026-12-19 | 1 | 0 |
+| [sase-21g.2](sase-21g.2.md) | Pin the core revision and expose pending\_gate\_kind in SASE host\_completion | ✓ closed | medium | 2026-12-19 | 1 | 1 |
+| [sase-21g.3](sase-21g.3.md) | Clear Needs you after plan approval across all plan, epic, and direct flows in sase-bob | ◐ in_progress | medium | 2026-12-19 | 1 | 1 |
 
 ## Lineage
 
@@ -39,7 +39,7 @@ On the first harvest with reliable evidence, retire the answered plan's reason a
 flowchart TD
     n0["sase-21g: Update Obsidian agent status reliably when plans are approved or answered [in_progress]"]
     n1["sase-21g.1: Classify settled gate turns and monitor turns accurately in host completion [closed]"]
-    n2["sase-21g.2: Pin the core revision and expose pending_gate_kind in SASE host_completion [in_progress]"]
+    n2["sase-21g.2: Pin the core revision and expose pending_gate_kind in SASE host_completion [closed]"]
     n3["sase-21g.3: Clear Needs you after plan approval across all plan, epic, and direct flows in sase-bob [in_progress]"]
     n0 --> n1
     n0 --> n2
@@ -54,7 +54,7 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.sase-21g.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21g.1/README.md) | [sase-21g.1](sase-21g.1.md) | 1 |
 | [bbugyi200.athena.sase-21g.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-21g.2.md) | [sase-21g.2](sase-21g.2.md) | 1 |
-| [bbugyi200.athena.sase-21g.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21g.3/README.md) | [sase-21g.3](sase-21g.3.md) | 0 |
+| [bbugyi200.athena.sase-21g.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-21g.3.md) | [sase-21g.3](sase-21g.3.md) | 1 |
 | [bbugyi200.athena.sase-21g.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21g.land/README.md) | [sase-21g](README.md) | 0 |
 
 ## Commits
@@ -63,6 +63,7 @@ flowchart TD
 |---|---|---|---|---|
 | sase-core | [`sase-core@98356c9`](https://github.com/sase-org/sase-core/commit/98356c9e8d25db7555d817db69245603ea81b74a) | feat(agent-scan): classify host completion with pending gate kind | [sase-21g.1](sase-21g.1.md) | 2026-12-19 11:08:10 EST |
 | sase | [`8d1bda4`](https://github.com/sase-org/sase/commit/8d1bda49e12a843149e17192c83fe8dd0232f3fd) | feat(host-completion): pin core and expose pending\_gate\_kind | [sase-21g.2](sase-21g.2.md) | 2026-12-19 12:27:45 EST |
+| sase-bob | [`sase-bob@e58116d`](https://github.com/bobs-org/sase-bob/commit/e58116db5d075940f874ae26090ef4e0694319a8) | fix(dispatch): clear approval waits after plan handoff | [sase-21g.3](sase-21g.3.md) | 2026-12-19 13:22:55 EST |
 
 <!-- sase:referenced-by:start -->
 
