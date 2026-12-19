@@ -25,10 +25,16 @@ core: Extend the Rust create mutation and binding, and enforce a narrow audience
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-20v.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-20v.1.2/README.md) | [sase-20v.1.2](sase-20v.1.2.md) | 1 |
+| [bbugyi200.athena.sase-20v.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-20v.1.2/README.md) | [sase-20v.1.2](sase-20v.1.2.md) | 0 |
 
-## Commits
+<!-- sase:referenced-by:start -->
 
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| sase-core | [`sase-core@2e0a4fa`](https://github.com/sase-org/sase-core/commit/2e0a4fa210b971d40d898478b79e168eb3f4343f) | feat(beads): support initial note attachments and trusted task-image imports | [sase-20v.1.2](sase-20v.1.2.md) | 2026-12-19 09:37:51 EST |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-20v.1.2][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-20v.1.2/README.md
+
+<!-- sase:referenced-by:end -->
