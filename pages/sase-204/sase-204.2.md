@@ -21,7 +21,7 @@ validation: validate `plan.model` and `phases[].model` via `classify_model_value
 
 - **Depends on:** [sase-204.1](sase-204.1.md) ✓ · ⧖ 2026-12-18
 - **Blocks:** [sase-204.3](sase-204.3.md) ✓ · ⧖ 2026-12-18
-- **Blocks:** [sase-204.4](sase-204.4.md) ◐ · ⧖ 2026-12-18
+- **Blocks:** [sase-204.4](sase-204.4.md) ✓ · ⧖ 2026-12-18
 
 ## Agents
 
