@@ -19,7 +19,7 @@ core: Extend the Rust create mutation and binding, and enforce a narrow audience
 
 ## Dependencies
 
-- **Blocks:** [sase-20v.1.3](sase-20v.1.3.md) ◐ · ⧖ 2026-12-19
+- **Blocks:** [sase-20v.1.3](sase-20v.1.3.md) ✓ · ⧖ 2026-12-19
 
 ## Agents
 

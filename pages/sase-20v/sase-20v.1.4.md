@@ -26,10 +26,16 @@ snapshot: Extend the typed Bob client and build a safe, ordered snapshot for fir
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-20v.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-20v.1.4/README.md) | [sase-20v.1.4](sase-20v.1.4.md) | 1 |
+| [bbugyi200.athena.sase-20v.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-20v.1.4/README.md) | [sase-20v.1.4](sase-20v.1.4.md) | 0 |
 
-## Commits
+<!-- sase:referenced-by:start -->
 
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| sase-bob | [`sase-bob@2b6739a`](https://github.com/bobs-org/sase-bob/commit/2b6739aa285eec0c903ff44b13df9d019fff9552) | feat(draft): preserve Bob notes and map task images in the snapshot | [sase-20v.1.4](sase-20v.1.4.md) | 2026-12-19 10:31:04 EST |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-20v.1.4][1] | Confirm the phase stayed closed after the finalizer keep on the linked repo | 5 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-20v.1.4/README.md
+
+<!-- sase:referenced-by:end -->

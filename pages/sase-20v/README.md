@@ -37,7 +37,7 @@ flowchart TD
     n1["sase-20v.1: Mirror Bob task notes and images into SASE beads [in_progress]"]
     n2["sase-20v.1.1: Export a single task-owned image through Bob [closed]"]
     n3["sase-20v.1.2: Support initial note attachments and authorized image imports [closed]"]
-    n4["sase-20v.1.3: Prepare and upload attachments in the destination project [in_progress]"]
+    n4["sase-20v.1.3: Prepare and upload attachments in the destination project [closed]"]
     n5["sase-20v.1.4: Preserve Bob notes and map their images [closed]"]
     n6["sase-20v.1.5: Create complete, retryable Bob beads [in_progress]"]
     n7["sase-20v.1.6: Enable mirroring and prove reader access and privacy [in_progress]"]
@@ -62,8 +62,8 @@ flowchart TD
 | [bbugyi200.athena.sase-20v](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-20v.md) | [sase-20v](README.md) | 0 |
 | [bbugyi200.athena.sase-20v.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-20v.1.1/README.md) | [sase-20v.1.1](sase-20v.1.1.md) | 0 |
 | [bbugyi200.athena.sase-20v.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-20v.1.2/README.md) | [sase-20v.1.2](sase-20v.1.2.md) | 1 |
-| [bbugyi200.athena.sase-20v.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-20v.1.3/README.md) | [sase-20v.1.3](sase-20v.1.3.md) | 0 |
-| [bbugyi200.athena.sase-20v.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-20v.1.4/README.md) | [sase-20v.1.4](sase-20v.1.4.md) | 1 |
+| [bbugyi200.athena.sase-20v.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-20v.1.3/README.md) | [sase-20v.1.3](sase-20v.1.3.md) | 1 |
+| [bbugyi200.athena.sase-20v.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-20v.1.4/README.md) | [sase-20v.1.4](sase-20v.1.4.md) | 0 |
 | [bbugyi200.athena.sase-20v.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-20v.1.5/README.md) | [sase-20v.1.5](sase-20v.1.5.md) | 0 |
 | [bbugyi200.athena.sase-20v.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-20v.1.6/README.md) | [sase-20v.1.6](sase-20v.1.6.md) | 0 |
 | [bbugyi200.athena.sase-20v.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-20v.1.land/README.md) | [sase-20v.1](sase-20v.1.md) | 0 |
@@ -73,7 +73,7 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@2e0a4fa`](https://github.com/sase-org/sase-core/commit/2e0a4fa210b971d40d898478b79e168eb3f4343f) | feat(beads): support initial note attachments and trusted task-image imports | [sase-20v.1.2](sase-20v.1.2.md) | 2026-12-19 09:37:51 EST |
-| sase-bob | [`sase-bob@2b6739a`](https://github.com/bobs-org/sase-bob/commit/2b6739aa285eec0c903ff44b13df9d019fff9552) | feat(draft): preserve Bob notes and map task images in the snapshot | [sase-20v.1.4](sase-20v.1.4.md) | 2026-12-19 10:31:04 EST |
+| sase | [`08978cd`](https://github.com/sase-org/sase/commit/08978cd447e87a7aa5b05a59a93c70d4a4ec83aa) | feat(bead): support initial note attachments and destination task-image imports | [sase-20v.1.3](sase-20v.1.3.md) | 2026-12-19 11:30:43 EST |
 
 <!-- sase:referenced-by:start -->
 
