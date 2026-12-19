@@ -80,7 +80,7 @@ flowchart TD
 | [bbugyi200.athena.sase-204.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-204.2.md) | [sase-204.2](sase-204.2.md) | 1 |
 | [bbugyi200.athena.sase-204.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-204.3.md) | [sase-204.3](sase-204.3.md) | 1 |
 | [bbugyi200.athena.sase-204.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-204.4.md) | [sase-204.4](sase-204.4.md) | 1 |
-| [bbugyi200.athena.sase-204.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-204.land.md) | [sase-204](README.md) | 1 |
+| [bbugyi200.athena.sase-204.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-204.land.md) | [sase-204](README.md) | 2 |
 
 ## Commits
 
@@ -91,6 +91,7 @@ flowchart TD
 | sase | [`1a7b6da`](https://github.com/sase-org/sase/commit/1a7b6da530cde710bfdc859fa123110e78f0a022) | feat(plan): surface top-level tale model across TUI and CLI review views | [sase-204.3](sase-204.3.md) | 2026-12-18 16:14:12 EST |
 | sase | [`6bc5963`](https://github.com/sase-org/sase/commit/6bc596313dc5eb99a38fee1b0d778a4c013dbd1b) | docs(plan): document tale model routing in explain, reference, skill, and sizes | [sase-204.4](sase-204.4.md) | 2026-12-18 16:52:05 EST |
 | sase | [`3cf35ac`](https://github.com/sase-org/sase/commit/3cf35ac9b51e2e783de3286c261d9d495335784f) | fix(plan): refresh tale coder model on toggle and align approval previews | [sase-204](README.md) | 2026-12-19 09:56:08 EST |
+| sase--plans | [`sase--plans@0753bbd`](https://github.com/sase-org/sase--plans/commit/0753bbdc5e1ed333c88b3f81612078cf59dc9c7e) | chore: mark tale\_explicit\_model\_routing epic plan done | [sase-204](README.md) | 2026-12-19 09:57:17 EST |
 
 <!-- sase:referenced-by:start -->
 
