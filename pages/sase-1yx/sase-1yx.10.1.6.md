@@ -14,7 +14,7 @@ plugins-card-gateway: parse sparse gate_id in Agent Card facts; add device-local
 ## Dependencies
 
 - **Depends on:** [sase-1yx.10.1.1](sase-1yx.10.1.1.md) ✓ · ⧖ 2026-12-19
-- **Depends on:** [sase-1yx.10.1.2](sase-1yx.10.1.2.md) ◐ · ⧖ 2026-12-19
+- **Depends on:** [sase-1yx.10.1.2](sase-1yx.10.1.2.md) ✓ · ⧖ 2026-12-19
 - **Depends on:** [sase-1yx.10.1.5](sase-1yx.10.1.5.md) ◐ · ⧖ 2026-12-19
 - **Blocks:** [sase-1yx.10.1.7](sase-1yx.10.1.7.md) ◐ · ⧖ 2026-12-19
 

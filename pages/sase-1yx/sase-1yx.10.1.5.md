@@ -13,7 +13,7 @@ plugins-status-bar: add filtered-queue support to Agents Dash (open filtered by 
 
 ## Dependencies
 
-- **Depends on:** [sase-1yx.10.1.2](sase-1yx.10.1.2.md) ◐ · ⧖ 2026-12-19
+- **Depends on:** [sase-1yx.10.1.2](sase-1yx.10.1.2.md) ✓ · ⧖ 2026-12-19
 - **Blocks:** [sase-1yx.10.1.6](sase-1yx.10.1.6.md) ◐ · ⧖ 2026-12-19
 
 ## Agents

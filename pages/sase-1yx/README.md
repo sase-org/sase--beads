@@ -53,7 +53,7 @@ _Plus 15 automatic references — see [Referenced By](#referenced-by)._
 |---|---|---:|
 | [bbugyi200.athena.sase-1yx.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.1/README.md) | [sase-1yx.1](sase-1yx.1.md) | 0 |
 | [bbugyi200.athena.sase-1yx.10](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.10.md) | [sase-1yx.10](sase-1yx.10.md) | 0 |
-| [bbugyi200.athena.sase-1yx.10.1.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.10.1.1.md) | [sase-1yx.10.1.1](sase-1yx.10.1.1.md) | 1 |
+| [bbugyi200.athena.sase-1yx.10.1.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.10.1.1.md) | [sase-1yx.10.1.1](sase-1yx.10.1.1.md) | 0 |
 | [bbugyi200.athena.sase-1yx.10.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.10.1.2/README.md) | [sase-1yx.10.1.2](sase-1yx.10.1.2.md) | 0 |
 | [bbugyi200.athena.sase-1yx.10.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.10.1.3/README.md) | [sase-1yx.10.1.3](sase-1yx.10.1.3.md) | 0 |
 | [bbugyi200.athena.sase-1yx.10.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.10.1.4/README.md) | [sase-1yx.10.1.4](sase-1yx.10.1.4.md) | 0 |
@@ -156,7 +156,7 @@ _Plus 15 automatic references — see [Referenced By](#referenced-by)._
 | sase | [`f3c0e1a`](https://github.com/sase-org/sase/commit/f3c0e1ad8917c8b1e726f41e581044b5e9d9b283) | fix(privacy): redact Bob task titles from CLI output | [sase-1yx.8.1.8.1.6](sase-1yx.8.1.8.1.6.md) | 2026-12-18 07:25:58 EST |
 | sase--plans | [`sase--plans@4adc2b6`](https://github.com/sase-org/sase--plans/commit/4adc2b620ca23b76570979bc5543abce8c2ab358) | docs(plans): mark Bob exit proof plan done | [sase-1yx.8.1.8.1](sase-1yx.8.1.8.1.md) | 2026-12-18 11:36:26 EST |
 | sase | [`85f9a31`](https://github.com/sase-org/sase/commit/85f9a315996ef906c9306fd1c99120d664dff548) | chore(symvision): replace Bob research exemptions with sase-bob consumer references | [sase-1yx.8.1](sase-1yx.8.1.md) | 2026-12-18 20:27:52 EST |
-| sase-core | [`sase-core@6c288c2`](https://github.com/sase-org/sase-core/commit/6c288c2a34b5aed9e8e7f567f23214cfbc990e3d) | feat(core-gateway): pending gate identity and safe versioned gateway gate answers | [sase-1yx.10.1.1](sase-1yx.10.1.1.md) | 2026-12-19 01:37:06 EST |
+| sase--plans | [`sase--plans@1d44e99`](https://github.com/sase-org/sase--plans/commit/1d44e997a40f06f00bde4850eab2a44327026d10) | docs(plans): mark Bob real-mix plans done | [sase-1yx.8.1](sase-1yx.8.1.md) | 2026-12-19 00:49:43 EST |
 
 <!-- sase:referenced-by:start -->
 
