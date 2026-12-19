@@ -1,0 +1,12 @@
+# Bead: sase-1yx.10.1 — Bob loop epic 5 · delight: answer gates from the Agent Card and status-bar counts
+
+[Bead Pages](../README.md) / [sase-1yx.10](sase-1yx.10.md) / sase-1yx.10.1
+
+**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-1yx.10](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.10.md) · **Assignee:** `sase-1yx.10.1.land`
+**Created:** 2026-12-19 00:45:56 EST
+**Plan:** [202612/bob\_loop\_epic5\_delight.md](https://github.com/sase-org/sase--plans/blob/main/202612/bob_loop_epic5_delight.md)
+
+## Description
+
+Plan and land loop epic 5 (inert until rollout-5): authenticated SASE gateway gate answering from the Agent Card with gate ID, version, original options, all five safety invariants, local-only credentials, and mobile fallback; desktop status-bar delegation counts opening filtered Agents Dash queues with a hidden zero state; and explicit deferral of goal display until host goal binding at spawn exists.
