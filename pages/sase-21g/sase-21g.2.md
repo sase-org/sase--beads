@@ -11,6 +11,10 @@
 
 host: advance sase-core-revision.txt past phase core, thread additive pending_gate_kind through sase.agent.host_completion, and prove real gate-turn and monitor-turn shapes with the compiled Rust binding.
 
+## Notes
+
+[2026-12-19T16:37:43Z · sase-21g.2] Pinned sase-core-revision.txt at 98356c9e (sase-21g.1). Added HostCompletion.pending_gate_kind (needs_you only). Real compiled-binding gate/monitor tests in tests/test_host_completion_gates.py; sase-20w.2 liveness test kept. Targeted pytest 31 passed; just fix done; epic-symbols clean.
+
 ## Dependencies
 
 - **Depends on:** [sase-21g.1](sase-21g.1.md) ✓ · ⧖ 2026-12-19
@@ -20,4 +24,10 @@ host: advance sase-core-revision.txt past phase core, thread additive pending_ga
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-21g.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21g.2/README.md) | [sase-21g.2](sase-21g.2.md) | 0 |
+| [bbugyi200.athena.sase-21g.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-21g.2.md) | [sase-21g.2](sase-21g.2.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`8d1bda4`](https://github.com/sase-org/sase/commit/8d1bda49e12a843149e17192c83fe8dd0232f3fd) | feat(host-completion): pin core and expose pending\_gate\_kind | [sase-21g.2](sase-21g.2.md) | 2026-12-19 12:27:45 EST |

@@ -30,3 +30,15 @@ core: distinguish actionable gates from settlement, terminal decisions and monit
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@98356c9`](https://github.com/sase-org/sase-core/commit/98356c9e8d25db7555d817db69245603ea81b74a) | feat(agent-scan): classify host completion with pending gate kind | [sase-21g.1](sase-21g.1.md) | 2026-12-19 11:08:10 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-21g.1][1] | Need the phase scope and design file | 3 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21g.1/README.md
+
+<!-- sase:referenced-by:end -->
