@@ -20,7 +20,7 @@ core-gateway: extend HostCompletionWire with pending_gate_id and pending_notific
 ## Dependencies
 
 - **Blocks:** [sase-1yx.10.1.3](sase-1yx.10.1.3.md) ◐ · ⧖ 2026-12-19
-- **Blocks:** [sase-1yx.10.1.6](sase-1yx.10.1.6.md) ◐ · ⧖ 2026-12-19
+- **Blocks:** [sase-1yx.10.1.6](sase-1yx.10.1.6.md) ✓ · ⧖ 2026-12-19
 
 ## Agents
 

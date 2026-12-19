@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/bob_loop_epic5_delight.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/bob_loop_epic5_delight.md
 
@@ -38,7 +38,9 @@ Plan and land loop epic 5 (inert until rollout-5): authenticated SASE gateway ga
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-1yx.10.1.2][1] | Need parent epic DECISIONS, design file, and phase definitions | 1 |
+| read-by | [agent:sase-1yx.10.1.5][2] | Check parent epic DECISIONS and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.10.1.2/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.10.1.5/README.md
 
 <!-- sase:referenced-by:end -->
