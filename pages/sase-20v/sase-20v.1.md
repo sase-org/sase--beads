@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/bob_bead_notes.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/bob_bead_notes.md
 
@@ -38,9 +38,11 @@ Each new Bob bead preserves every task note and gives readers access to its imag
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-20v.1.2][1] | Need parent epic scope | 2 |
-| read-by | [agent:sase-20v.1.4][2] | Need parent epic scope, phases, and remaining work | 1 |
+| read-by | [agent:sase-20v.1.3][2] | Check parent epic notes and context | 1 |
+| read-by | [agent:sase-20v.1.4][3] | Need parent epic scope, phases, and remaining work | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-20v.1.2/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-20v.1.4/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-20v.1.3/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-20v.1.4/README.md
 
 <!-- sase:referenced-by:end -->

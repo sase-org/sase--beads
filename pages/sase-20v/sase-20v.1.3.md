@@ -20,7 +20,7 @@ host: Pin the landed core revision and expose tested SASE adapters for initial n
 ## Dependencies
 
 - **Depends on:** [sase-20v.1.2](sase-20v.1.2.md) ✓ · ⧖ 2026-12-19
-- **Blocks:** [sase-20v.1.5](sase-20v.1.5.md) ◐ · ⧖ 2026-12-19
+- **Blocks:** [sase-20v.1.5](sase-20v.1.5.md) ✓ · ⧖ 2026-12-19
 
 ## Agents
 
@@ -33,3 +33,15 @@ host: Pin the landed core revision and expose tested SASE adapters for initial n
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`08978cd`](https://github.com/sase-org/sase/commit/08978cd447e87a7aa5b05a59a93c70d4a4ec83aa) | feat(bead): support initial note attachments and destination task-image imports | [sase-20v.1.3](sase-20v.1.3.md) | 2026-12-19 11:30:43 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-20v.1.3][1] | Double check acceptance criteria before final check | 6 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-20v.1.3/README.md
+
+<!-- sase:referenced-by:end -->

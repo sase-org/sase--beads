@@ -20,13 +20,19 @@ snapshot: Extend the typed Bob client and build a safe, ordered snapshot for fir
 ## Dependencies
 
 - **Depends on:** [sase-20v.1.1](sase-20v.1.1.md) ✓ · ⧖ 2026-12-19
-- **Blocks:** [sase-20v.1.5](sase-20v.1.5.md) ◐ · ⧖ 2026-12-19
+- **Blocks:** [sase-20v.1.5](sase-20v.1.5.md) ✓ · ⧖ 2026-12-19
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-20v.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-20v.1.4/README.md) | [sase-20v.1.4](sase-20v.1.4.md) | 0 |
+| [bbugyi200.athena.sase-20v.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-20v.1.4/README.md) | [sase-20v.1.4](sase-20v.1.4.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-bob | [`sase-bob@2b6739a`](https://github.com/bobs-org/sase-bob/commit/2b6739aa285eec0c903ff44b13df9d019fff9552) | feat(draft): preserve Bob notes and map task images in the snapshot | [sase-20v.1.4](sase-20v.1.4.md) | 2026-12-19 10:31:04 EST |
 
 <!-- sase:referenced-by:start -->
 

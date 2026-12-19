@@ -40,7 +40,9 @@ core: Extend the Rust create mutation and binding, and enforce a narrow audience
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-20v.1.2][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-20v.1.3][2] | Check predecessor phase notes and landed commits | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-20v.1.2/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-20v.1.3/README.md
 
 <!-- sase:referenced-by:end -->

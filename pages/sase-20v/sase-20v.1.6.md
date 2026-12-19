@@ -13,7 +13,7 @@ dispatch: Connect both dispatch paths, update privacy fixtures and docs, and pro
 
 ## Dependencies
 
-- **Depends on:** [sase-20v.1.5](sase-20v.1.5.md) ◐ · ⧖ 2026-12-19
+- **Depends on:** [sase-20v.1.5](sase-20v.1.5.md) ✓ · ⧖ 2026-12-19
 
 ## Agents
 
