@@ -42,6 +42,7 @@ host: advance the SASE core revision, verify the journal and session APIs, and e
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-20w.2][1] | Need the phase scope and design file | 1 |
 | read-by | [agent:sase-20w.3][2] | Check prior host phase completion for bridge dependencies | 1 |
+| read-by | [agent:sase-20w.3--esc_7821f207][2] | Check phase 2 output and host API contract | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-20w.2/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-20w.3.md

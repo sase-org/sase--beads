@@ -40,6 +40,7 @@ core: fix the two Rust verdicts that misclassified the live worker and its reser
 | read-by | [agent:sase-20w.1][1] | Need the phase scope and design file | 5 |
 | read-by | [agent:sase-20w.2][2] | Need phase core output, commit SHA, and notes | 1 |
 | read-by | [agent:sase-20w.3][3] | Check core phase completion for bridge dependencies | 1 |
+| read-by | [agent:sase-20w.3--esc_7821f207][3] | Verify core phase SHA and scope | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-20w.1/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-20w.2/README.md
