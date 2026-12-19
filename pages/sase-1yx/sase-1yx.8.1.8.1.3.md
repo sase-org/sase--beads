@@ -28,13 +28,16 @@ capture: run the installed hook filter and real chezmoi capture script on the re
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-1yx.8.1.8.1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.8.1.8.1.3.md) | [sase-1yx.8.1.8.1.3](sase-1yx.8.1.8.1.3.md) | 1 |
+| [bbugyi200.athena.sase-1yx.8.1.8.1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-1yx.8.1.8.1.3.md) | [sase-1yx.8.1.8.1.3](sase-1yx.8.1.8.1.3.md) | 4 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
+| sase-bob | [`sase-bob@c08040f`](https://github.com/bobs-org/sase-bob/commit/c08040f5015ec70b542662aad75b93efe2c53862) | test(e2e): prove research capture attribution | [sase-1yx.8.1.8.1.3](sase-1yx.8.1.8.1.3.md) | 2026-12-18 00:11:12 EST |
+| sase-bob | [`sase-bob@8885977`](https://github.com/bobs-org/sase-bob/commit/888597738e593d083678efe4c851a2ef5050ab7a) | test: preserve real research capture proof changes | [sase-1yx.8.1.8.1.3](sase-1yx.8.1.8.1.3.md) | 2026-12-18 01:21:47 EST |
 | sase | [`c3379ac`](https://github.com/sase-org/sase/commit/c3379ac976feedc9cb309dba1e766c3db7d85d21) | fix(project-tags): preserve multiword project names in VCS launch refs | [sase-1yx.8.1.8.1.3](sase-1yx.8.1.8.1.3.md) | 2026-12-18 02:16:03 EST |
+| sase-bob | [`sase-bob@0058519`](https://github.com/bobs-org/sase-bob/commit/0058519e231d647284ea016acfa9fe36df73d5e4) | test(e2e): verify research capture and publisher credit through the installed hook | [sase-1yx.8.1.8.1.3](sase-1yx.8.1.8.1.3.md) | 2026-12-18 02:18:10 EST |
 
 <!-- sase:referenced-by:start -->
 

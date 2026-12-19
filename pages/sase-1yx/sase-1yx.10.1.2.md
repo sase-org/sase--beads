@@ -21,7 +21,7 @@ bob-cli-gate-key: add additive sparse dispatch key gate_id to Agent Note v1 and 
 
 ## Dependencies
 
-- **Blocks:** [sase-1yx.10.1.4](sase-1yx.10.1.4.md) ◐ · ⧖ 2026-12-19
+- **Blocks:** [sase-1yx.10.1.4](sase-1yx.10.1.4.md) ✓ · ⧖ 2026-12-19
 - **Blocks:** [sase-1yx.10.1.5](sase-1yx.10.1.5.md) ✓ · ⧖ 2026-12-19
 - **Blocks:** [sase-1yx.10.1.6](sase-1yx.10.1.6.md) ✓ · ⧖ 2026-12-19
 

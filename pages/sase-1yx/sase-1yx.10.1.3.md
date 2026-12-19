@@ -18,7 +18,7 @@ sase-bridge-adapters: bump sase-core-revision.txt past core-gateway; surface pen
 ## Dependencies
 
 - **Depends on:** [sase-1yx.10.1.1](sase-1yx.10.1.1.md) ✓ · ⧖ 2026-12-19
-- **Blocks:** [sase-1yx.10.1.4](sase-1yx.10.1.4.md) ◐ · ⧖ 2026-12-19
+- **Blocks:** [sase-1yx.10.1.4](sase-1yx.10.1.4.md) ✓ · ⧖ 2026-12-19
 - **Blocks:** [sase-1yx.10.1.7](sase-1yx.10.1.7.md) ◐ · ⧖ 2026-12-19
 
 ## Agents
@@ -32,3 +32,15 @@ sase-bridge-adapters: bump sase-core-revision.txt past core-gateway; surface pen
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`07be5c2`](https://github.com/sase-org/sase/commit/07be5c23492af34396b445e14c57e8aceec7607a) | feat(gateway): validate gate identity in mobile actions | [sase-1yx.10.1.3](sase-1yx.10.1.3.md) | 2026-12-19 02:44:33 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-1yx.10.1.3][1] | Need the phase scope, design file, DECISIONS, and prior notes before continuing assigned work | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.10.1.3/README.md
+
+<!-- sase:referenced-by:end -->

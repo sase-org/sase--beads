@@ -36,6 +36,18 @@ bridge-intake: ship the default-off axe routine and single-instance tick runner,
 - **Depends on:** [sase-1yx.4.1.5](sase-1yx.4.1.5.md) ✓ · ⧖ 2026-12-15
 - **Blocks:** [sase-1yx.4.1.8](sase-1yx.4.1.8.md) ✓ · ⧖ 2026-12-15
 
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-1yx.4.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-1yx.4.1.7/README.md) | [sase-1yx.4.1.7](sase-1yx.4.1.7.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-bob | [`sase-bob@2a34d1f`](https://github.com/bobs-org/sase-bob/commit/2a34d1fa8081d5c74c461ff2853946d5be0789bc) | feat(dispatch): add the default-off dispatch tick and #agent intake | [sase-1yx.4.1.7](sase-1yx.4.1.7.md) | 2026-12-15 23:46:12 EST |
+
 <!-- sase:referenced-by:start -->
 
 ## Referenced By
