@@ -13,8 +13,8 @@ mirror: add the per-host bare mirror cache with per-key locks, register the ws_e
 
 ## Dependencies
 
-- **Depends on:** [sase-21s.2](sase-21s.2.md) ◐ · ⧖ 2026-12-20
-- **Depends on:** [sase-21s.3](sase-21s.3.md) ◐ · ⧖ 2026-12-20
+- **Depends on:** [sase-21s.2](sase-21s.2.md) ✓ · ⧖ 2026-12-20
+- **Depends on:** [sase-21s.3](sase-21s.3.md) ✓ · ⧖ 2026-12-20
 - **Blocks:** [sase-21s.5](sase-21s.5.md) ◐ · ⧖ 2026-12-20
 - **Blocks:** [sase-21s.6](sase-21s.6.md) ◐ · ⧖ 2026-12-20
 

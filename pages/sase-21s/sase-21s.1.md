@@ -19,7 +19,7 @@ supersede: close the dead tailnet-3a.4.1 phases and, if unstarted, the stale rec
 
 ## Dependencies
 
-- **Blocks:** [sase-21s.3](sase-21s.3.md) ◐ · ⧖ 2026-12-20
+- **Blocks:** [sase-21s.3](sase-21s.3.md) ✓ · ⧖ 2026-12-20
 
 ## Agents
 
