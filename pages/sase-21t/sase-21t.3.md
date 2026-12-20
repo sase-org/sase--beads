@@ -13,5 +13,11 @@ reply-gate: verification and gate answer only, so no commit is expected. Confirm
 
 ## Dependencies
 
-- **Depends on:** [sase-21t.1](sase-21t.1.md) ◐ · ⧖ 2026-12-20
+- **Depends on:** [sase-21t.1](sase-21t.1.md) ✓ · ⧖ 2026-12-20
 - **Depends on:** [sase-21t.2](sase-21t.2.md) ◐ · ⧖ 2026-12-20
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-21t.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21t.3/README.md) | [sase-21t.3](sase-21t.3.md) | 0 |

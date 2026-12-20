@@ -13,5 +13,11 @@ visual-repair: start from the landed gate fixes, fix the two updates-indicator P
 
 ## Dependencies
 
-- **Depends on:** [sase-21t.1](sase-21t.1.md) ◐ · ⧖ 2026-12-20
+- **Depends on:** [sase-21t.1](sase-21t.1.md) ✓ · ⧖ 2026-12-20
 - **Blocks:** [sase-21t.3](sase-21t.3.md) ◐ · ⧖ 2026-12-20
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-21t.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21t.2/README.md) | [sase-21t.2](sase-21t.2.md) | 0 |
