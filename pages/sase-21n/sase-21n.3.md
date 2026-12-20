@@ -33,3 +33,15 @@ viewport-landing: Fix `spread_block_card` fallthrough while keeping explicit blo
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`4974a9c`](https://github.com/sase-org/sase/commit/4974a9c14f559cbac35eb13a5e01d8187ee481db) | feat(tui): protect Context landing and block navigation | [sase-21n.3](sase-21n.3.md) | 2026-12-19 19:44:31 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-21n.3][1] | Need the phase scope, design file, and prior notes before continuing assigned work | 3 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21n.3/README.md
+
+<!-- sase:referenced-by:end -->

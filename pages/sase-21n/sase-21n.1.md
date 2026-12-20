@@ -43,7 +43,9 @@ fast-enrichment: Keep `immediate_detail_header_summary` through the 150 ms full 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-21n.1][1] | Need full notes and prior work | 3 |
+| read-by | [agent:sase-21n.3][2] | Confirm the previously recorded clean-base Symvision drift before noting this check result | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21n.1/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21n.3/README.md
 
 <!-- sase:referenced-by:end -->
