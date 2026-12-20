@@ -64,7 +64,7 @@ flowchart TD
 | [bbugyi200.athena.sase-21n.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21n.1/README.md) | [sase-21n.1](sase-21n.1.md) | 1 |
 | [bbugyi200.athena.sase-21n.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21n.2/README.md) | [sase-21n.2](sase-21n.2.md) | 1 |
 | [bbugyi200.athena.sase-21n.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21n.3/README.md) | [sase-21n.3](sase-21n.3.md) | 1 |
-| [bbugyi200.athena.sase-21n.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-21n.land.md) | [sase-21n](README.md) | 1 |
+| [bbugyi200.athena.sase-21n.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-21n.land.md) | [sase-21n](README.md) | 2 |
 
 ## Commits
 
@@ -74,3 +74,4 @@ flowchart TD
 | sase | [`b4fe4a2`](https://github.com/sase-org/sase/commit/b4fe4a28b54caedbd471c0566119a889145e8378) | feat(ace): add session-container responsive ranges and pending-gate callout | [sase-21n.2](sase-21n.2.md) | 2026-12-19 18:36:02 EST |
 | sase | [`4974a9c`](https://github.com/sase-org/sase/commit/4974a9c14f559cbac35eb13a5e01d8187ee481db) | feat(tui): protect Context landing and block navigation | [sase-21n.3](sase-21n.3.md) | 2026-12-19 19:44:31 EST |
 | sase | [`96ed677`](https://github.com/sase-org/sase/commit/96ed677a28976fb111e198b6ea3124ed4bdd9ef6) | feat(tui): finish Main deck review delivery and land sase-21n | [sase-21n](README.md) | 2026-12-19 20:49:12 EST |
+| sase--plans | [`sase--plans@c44875f`](https://github.com/sase-org/sase--plans/commit/c44875f90b1ac690c5338e591abe6b0388f04c9d) | docs(plans): mark main deck plans done for sase-21n landing | [sase-21n](README.md) | 2026-12-19 20:50:36 EST |
