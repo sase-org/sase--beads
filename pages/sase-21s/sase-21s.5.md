@@ -15,3 +15,9 @@ research: materialize research sidecars from the mirror instead of --reference-i
 
 - **Depends on:** [sase-21s.4](sase-21s.4.md) ◐ · ⧖ 2026-12-20
 - **Blocks:** [sase-21s.8](sase-21s.8.md) ◐ · ⧖ 2026-12-20
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-21s.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21s.5/README.md) | [sase-21s.5](sase-21s.5.md) | 0 |

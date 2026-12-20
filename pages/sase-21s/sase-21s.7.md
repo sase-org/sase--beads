@@ -15,3 +15,9 @@ apollo: update Apollo to a floor-bearing SASE and set its floor in the chezmoi A
 
 - **Depends on:** [sase-21s.3](sase-21s.3.md) ◐ · ⧖ 2026-12-20
 - **Blocks:** [sase-21s.8](sase-21s.8.md) ◐ · ⧖ 2026-12-20
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-21s.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21s.7/README.md) | [sase-21s.7](sase-21s.7.md) | 0 |

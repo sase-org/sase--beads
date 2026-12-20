@@ -11,6 +11,22 @@
 
 core: re-key mirrors without user/machine, replace pin retirement with a pure eviction decision and binding, and delete the unused lender policy.
 
+## Notes
+
+[2026-12-20T21:38:49Z · sase-21s.2] Core implementation and local verification complete. No tag contains 8263c2a2, so policy v1 stays at 1. git_object_store_key drops effective_user and host, returns v1/<provider>/<encoded remote host>/<owner>/<repo> or v1/local/<encoded canonical path>, without a .git suffix. decide_git_mirror_eviction takes now, cap_bytes, idle_ttl_seconds, optional available_bytes and target_available_bytes, and entries with key, physical_bytes, exclusive_bytes, optional last_used, busy, contained. Times are integer Unix seconds. Returns schema_version and decisions [{key, evict, reason}] in LRU/key order. Missing stamps sort first but have no proven TTL age. Fully shared mirrors are skipped under pressure alone. Removed lender and retirement APIs. admission.rs and plan.rs unchanged. Local sase-core sase tool run check 670c5ce02f780b68ed165abda4adce74 passed (including the 7 eviction tests, 9 identity tests and PyO3 round trips), git diff --check passed, epic-symbols empty. Awaiting the host push and exact-SHA CI before closure for the mirror phase pin.
+
 ## Dependencies
 
 - **Blocks:** [sase-21s.4](sase-21s.4.md) ◐ · ⧖ 2026-12-20
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-21s.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-21s.2.md) | [sase-21s.2](sase-21s.2.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@b002857`](https://github.com/sase-org/sase-core/commit/b002857b86cafb81f75d74fb768ce1f10915d0c0) | feat(git-object-sharing): key disposable mirrors and decide LRU eviction | [sase-21s.2](sase-21s.2.md) | 2026-12-20 16:40:28 EST |

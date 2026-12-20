@@ -16,3 +16,9 @@ measure: run the matched cache-off vs cache-on research fan-out on Apollo, recor
 - **Depends on:** [sase-21s.5](sase-21s.5.md) ◐ · ⧖ 2026-12-20
 - **Depends on:** [sase-21s.6](sase-21s.6.md) ◐ · ⧖ 2026-12-20
 - **Depends on:** [sase-21s.7](sase-21s.7.md) ◐ · ⧖ 2026-12-20
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-21s.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21s.8/README.md) | [sase-21s.8](sase-21s.8.md) | 0 |

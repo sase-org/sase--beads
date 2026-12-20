@@ -15,21 +15,21 @@ New on-demand opens never write below a host free-space floor. gh: and research 
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [sase-21s.1](sase-21s.1.md) | Settle the superseded and stale beads | ◐ in_progress | xsmall | 2026-12-20 | 0 | 0 |
-| [sase-21s.2](sase-21s.2.md) | Mirror key and eviction policy in sase-core | ◐ in_progress | medium | 2026-12-20 | 0 | 0 |
-| [sase-21s.3](sase-21s.3.md) | Free-space floor and safe reuse in SASE | ◐ in_progress | medium | 2026-12-20 | 0 | 0 |
-| [sase-21s.4](sase-21s.4.md) | Bare mirror cache for gh opens | ◐ in_progress | medium | 2026-12-20 | 0 | 0 |
-| [sase-21s.5](sase-21s.5.md) | Research sidecar from the mirror | ◐ in_progress | medium | 2026-12-20 | 0 | 0 |
-| [sase-21s.6](sase-21s.6.md) | Mirror accounting, eviction and default-on | ◐ in_progress | medium | 2026-12-20 | 0 | 0 |
-| [sase-21s.7](sase-21s.7.md) | Machine floor on Apollo | ◐ in_progress | small | 2026-12-20 | 0 | 0 |
-| [sase-21s.8](sase-21s.8.md) | Matched fan-out on Apollo | ◐ in_progress | medium | 2026-12-20 | 0 | 0 |
+| [sase-21s.1](sase-21s.1.md) | Settle the superseded and stale beads | ✓ closed | xsmall | 2026-12-20 | 1 | 0 |
+| [sase-21s.2](sase-21s.2.md) | Mirror key and eviction policy in sase-core | ◐ in_progress | medium | 2026-12-20 | 1 | 1 |
+| [sase-21s.3](sase-21s.3.md) | Free-space floor and safe reuse in SASE | ◐ in_progress | medium | 2026-12-20 | 1 | 0 |
+| [sase-21s.4](sase-21s.4.md) | Bare mirror cache for gh opens | ◐ in_progress | medium | 2026-12-20 | 1 | 0 |
+| [sase-21s.5](sase-21s.5.md) | Research sidecar from the mirror | ◐ in_progress | medium | 2026-12-20 | 1 | 0 |
+| [sase-21s.6](sase-21s.6.md) | Mirror accounting, eviction and default-on | ◐ in_progress | medium | 2026-12-20 | 1 | 0 |
+| [sase-21s.7](sase-21s.7.md) | Machine floor on Apollo | ◐ in_progress | small | 2026-12-20 | 1 | 0 |
+| [sase-21s.8](sase-21s.8.md) | Matched fan-out on Apollo | ◐ in_progress | medium | 2026-12-20 | 1 | 0 |
 
 ## Lineage
 
 ```mermaid
 flowchart TD
     n0["sase-21s: Hardlinked Git mirror cache for on-demand repo opens [in_progress]"]
-    n1["sase-21s.1: Settle the superseded and stale beads [in_progress]"]
+    n1["sase-21s.1: Settle the superseded and stale beads [closed]"]
     n2["sase-21s.2: Mirror key and eviction policy in sase-core [in_progress]"]
     n3["sase-21s.3: Free-space floor and safe reuse in SASE [in_progress]"]
     n4["sase-21s.4: Bare mirror cache for gh opens [in_progress]"]
@@ -55,3 +55,23 @@ flowchart TD
     n6 -.-> n8
     n7 -.-> n8
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-21s.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21s.1/README.md) | [sase-21s.1](sase-21s.1.md) | 0 |
+| [bbugyi200.athena.sase-21s.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-21s.2.md) | [sase-21s.2](sase-21s.2.md) | 1 |
+| [bbugyi200.athena.sase-21s.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-21s.3.md) | [sase-21s.3](sase-21s.3.md) | 0 |
+| [bbugyi200.athena.sase-21s.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21s.4/README.md) | [sase-21s.4](sase-21s.4.md) | 0 |
+| [bbugyi200.athena.sase-21s.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21s.5/README.md) | [sase-21s.5](sase-21s.5.md) | 0 |
+| [bbugyi200.athena.sase-21s.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21s.6/README.md) | [sase-21s.6](sase-21s.6.md) | 0 |
+| [bbugyi200.athena.sase-21s.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21s.7/README.md) | [sase-21s.7](sase-21s.7.md) | 0 |
+| [bbugyi200.athena.sase-21s.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21s.8/README.md) | [sase-21s.8](sase-21s.8.md) | 0 |
+| [bbugyi200.athena.sase-21s.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21s.land/README.md) | [sase-21s](README.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@b002857`](https://github.com/sase-org/sase-core/commit/b002857b86cafb81f75d74fb768ce1f10915d0c0) | feat(git-object-sharing): key disposable mirrors and decide LRU eviction | [sase-21s.2](sase-21s.2.md) | 2026-12-20 16:40:28 EST |
