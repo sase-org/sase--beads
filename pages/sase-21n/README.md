@@ -29,7 +29,7 @@ Deliver proposed plans, Plan Decisions, QUESTIONS, and pending gate callouts in 
 |---|---|---|---|---|---:|---:|
 | [sase-21n.1](sase-21n.1.md) | Zero-I/O first paint, Fast/Slow enrichment isolation, and cache integrity | ✓ closed | medium | 2026-12-19 | 1 | 1 |
 | [sase-21n.2](sase-21n.2.md) | Session-container responsive sections and pending-gate callout | ✓ closed | small | 2026-12-19 | 1 | 1 |
-| [sase-21n.3](sase-21n.3.md) | Main viewport Context protection, non-sticky j/k landing, and Pilot verification | ◐ in_progress | medium | 2026-12-19 | 1 | 0 |
+| [sase-21n.3](sase-21n.3.md) | Main viewport Context protection, non-sticky j/k landing, and Pilot verification | ✓ closed | medium | 2026-12-19 | 1 | 1 |
 
 ## Lineage
 
@@ -38,7 +38,7 @@ flowchart TD
     n0["sase-21n: Fast, Stable Plans and Decisions on the ACE Main Deck [in_progress]"]
     n1["sase-21n.1: Zero-I/O first paint, Fast/Slow enrichment isolation, and cache integrity [closed]"]
     n2["sase-21n.2: Session-container responsive sections and pending-gate callout [closed]"]
-    n3["sase-21n.3: Main viewport Context protection, non-sticky j/k landing, and Pilot verification [in_progress]"]
+    n3["sase-21n.3: Main viewport Context protection, non-sticky j/k landing, and Pilot verification [closed]"]
     n0 --> n1
     n0 --> n2
     n0 --> n3
@@ -53,7 +53,7 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.sase-21n.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21n.1/README.md) | [sase-21n.1](sase-21n.1.md) | 1 |
 | [bbugyi200.athena.sase-21n.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21n.2/README.md) | [sase-21n.2](sase-21n.2.md) | 1 |
-| [bbugyi200.athena.sase-21n.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21n.3/README.md) | [sase-21n.3](sase-21n.3.md) | 0 |
+| [bbugyi200.athena.sase-21n.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21n.3/README.md) | [sase-21n.3](sase-21n.3.md) | 1 |
 | [bbugyi200.athena.sase-21n.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21n.land/README.md) | [sase-21n](README.md) | 0 |
 
 ## Commits
@@ -62,3 +62,4 @@ flowchart TD
 |---|---|---|---|---|
 | sase | [`981597b`](https://github.com/sase-org/sase/commit/981597b3f14d725c58b68db575491fdeb78ae719) | feat(ace-main-deck): zero-I/O first paint with Fast/Slow enrichment isolation | [sase-21n.1](sase-21n.1.md) | 2026-12-19 16:58:27 EST |
 | sase | [`b4fe4a2`](https://github.com/sase-org/sase/commit/b4fe4a28b54caedbd471c0566119a889145e8378) | feat(ace): add session-container responsive ranges and pending-gate callout | [sase-21n.2](sase-21n.2.md) | 2026-12-19 18:36:02 EST |
+| sase | [`4974a9c`](https://github.com/sase-org/sase/commit/4974a9c14f559cbac35eb13a5e01d8187ee481db) | feat(tui): protect Context landing and block navigation | [sase-21n.3](sase-21n.3.md) | 2026-12-19 19:44:31 EST |

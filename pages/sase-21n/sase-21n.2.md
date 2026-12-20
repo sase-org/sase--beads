@@ -22,7 +22,7 @@ session-presentation: Preserve `ResponsivePlanSection`, `ResponsiveBeadSection`,
 ## Dependencies
 
 - **Depends on:** [sase-21n.1](sase-21n.1.md) ✓ · ⧖ 2026-12-19
-- **Blocks:** [sase-21n.3](sase-21n.3.md) ◐ · ⧖ 2026-12-19
+- **Blocks:** [sase-21n.3](sase-21n.3.md) ✓ · ⧖ 2026-12-19
 
 ## Agents
 
@@ -35,3 +35,15 @@ session-presentation: Preserve `ResponsivePlanSection`, `ResponsiveBeadSection`,
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`b4fe4a2`](https://github.com/sase-org/sase/commit/b4fe4a28b54caedbd471c0566119a889145e8378) | feat(ace): add session-container responsive ranges and pending-gate callout | [sase-21n.2](sase-21n.2.md) | 2026-12-19 18:36:02 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-21n.2][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21n.2/README.md
+
+<!-- sase:referenced-by:end -->

@@ -22,7 +22,7 @@ fast-enrichment: Keep `immediate_detail_header_summary` through the 150 ms full 
 ## Dependencies
 
 - **Blocks:** [sase-21n.2](sase-21n.2.md) ✓ · ⧖ 2026-12-19
-- **Blocks:** [sase-21n.3](sase-21n.3.md) ◐ · ⧖ 2026-12-19
+- **Blocks:** [sase-21n.3](sase-21n.3.md) ✓ · ⧖ 2026-12-19
 
 ## Agents
 
