@@ -47,7 +47,9 @@ mirror: add the per-host bare mirror cache with per-key locks, register the ws_e
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:1pg][1] | Assess whether the sase-21s epic swarm is stalled | 1 |
+| read-by | [agent:sase-21s.4--1][2] | Need the phase scope, notes, and design after failed just check | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1pg/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-21s.4.md
 
 <!-- sase:referenced-by:end -->
