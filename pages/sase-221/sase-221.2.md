@@ -28,10 +28,16 @@ coordinator-swap: make the detached launch-admission coordinator pause at a safe
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-221.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-221.2/README.md) | [sase-221.2](sase-221.2.md) | 1 |
+| [bbugyi200.athena.sase-221.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-221.2/README.md) | [sase-221.2](sase-221.2.md) | 0 |
 
-## Commits
+<!-- sase:referenced-by:start -->
 
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| sase | [`1e0a539`](https://github.com/sase-org/sase/commit/1e0a539e6d4faf64605e76d34f17b98dee44ccc5) | feat(coordinator): make launch-admission coordinator swap-aware and schema-safe | [sase-221.2](sase-221.2.md) | 2026-12-21 12:24:38 EST |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-221.2][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-221.2/README.md
+
+<!-- sase:referenced-by:end -->

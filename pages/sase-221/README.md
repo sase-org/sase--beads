@@ -7,6 +7,20 @@
 **Created:** 2026-12-21 11:57:02 EST
 **Plan:** [202612/toobig\_split\_unwedge.md](https://github.com/sase-org/sase--plans/blob/main/202612/toobig_split_unwedge.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/toobig_split_unwedge.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202612/toobig_split_unwedge.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 One failed or interrupted split can never stall toobig_split for more than one scan cycle. Detached launch-admission coordinators survive code swaps and schema bumps without freezing. toobig_split drains the oversized-file backlog worst-first, one file per scan, without poison-pill retries. Today's wedged toobig-bh batch is cancelled cleanly after the fix is deployed on athena.
@@ -15,11 +29,11 @@ One failed or interrupted split can never stall toobig_split for more than one s
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [sase-221.1](sase-221.1.md) | AXE typed dispatch fails fast on failed wait\_on predecessors | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
-| [sase-221.2](sase-221.2.md) | Code-swap-aware and schema-safe launch-admission coordinator | ✓ closed | medium | 2026-12-21 | 1 | 1 |
+| [sase-221.1](sase-221.1.md) | AXE typed dispatch fails fast on failed wait\_on predecessors | ✓ closed | medium | 2026-12-21 | 1 | 0 |
+| [sase-221.2](sase-221.2.md) | Code-swap-aware and schema-safe launch-admission coordinator | ✓ closed | medium | 2026-12-21 | 1 | 0 |
 | [sase-221.3](sase-221.3.md) | sase axe batch list/cancel and recovery timestamp backfill fix | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
-| [sase-221.4](sase-221.4.md) | split\_file macro Symvision hygiene | ✓ closed | small | 2026-12-21 | 1 | 1 |
-| [sase-221.5](sase-221.5.md) | Worst-first single-file toobig\_split queue in bugyi-chops plus athena config | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
+| [sase-221.4](sase-221.4.md) | split\_file macro Symvision hygiene | ✓ closed | small | 2026-12-21 | 1 | 0 |
+| [sase-221.5](sase-221.5.md) | Worst-first single-file toobig\_split queue in bugyi-chops plus athena config | ✓ closed | medium | 2026-12-21 | 1 | 1 |
 | [sase-221.6](sase-221.6.md) | Deploy on athena and cancel the wedged toobig-bh batch | ◐ in_progress | small | 2026-12-21 | 1 | 0 |
 
 ## Lineage
@@ -27,11 +41,11 @@ One failed or interrupted split can never stall toobig_split for more than one s
 ```mermaid
 flowchart TD
     n0["sase-221: Unwedge toobig_split with fail-fast waits, swap-safe coordinators, and a single-file worst-first queue [in_progress]"]
-    n1["sase-221.1: AXE typed dispatch fails fast on failed wait_on predecessors [in_progress]"]
+    n1["sase-221.1: AXE typed dispatch fails fast on failed wait_on predecessors [closed]"]
     n2["sase-221.2: Code-swap-aware and schema-safe launch-admission coordinator [closed]"]
     n3["sase-221.3: sase axe batch list/cancel and recovery timestamp backfill fix [in_progress]"]
     n4["sase-221.4: split_file macro Symvision hygiene [closed]"]
-    n5["sase-221.5: Worst-first single-file toobig_split queue in bugyi-chops plus athena config [in_progress]"]
+    n5["sase-221.5: Worst-first single-file toobig_split queue in bugyi-chops plus athena config [closed]"]
     n6["sase-221.6: Deploy on athena and cancel the wedged toobig-bh batch [in_progress]"]
     n0 --> n1
     n0 --> n2
@@ -52,10 +66,10 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-221.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-221.1/README.md) | [sase-221.1](sase-221.1.md) | 0 |
-| [bbugyi200.athena.sase-221.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-221.2/README.md) | [sase-221.2](sase-221.2.md) | 1 |
+| [bbugyi200.athena.sase-221.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-221.2/README.md) | [sase-221.2](sase-221.2.md) | 0 |
 | [bbugyi200.athena.sase-221.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-221.3/README.md) | [sase-221.3](sase-221.3.md) | 0 |
-| [bbugyi200.athena.sase-221.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-221.4/README.md) | [sase-221.4](sase-221.4.md) | 1 |
-| [bbugyi200.athena.sase-221.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-221.5/README.md) | [sase-221.5](sase-221.5.md) | 0 |
+| [bbugyi200.athena.sase-221.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-221.4/README.md) | [sase-221.4](sase-221.4.md) | 0 |
+| [bbugyi200.athena.sase-221.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-221.5/README.md) | [sase-221.5](sase-221.5.md) | 1 |
 | [bbugyi200.athena.sase-221.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-221.6/README.md) | [sase-221.6](sase-221.6.md) | 0 |
 | [bbugyi200.athena.sase-221.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-221.land/README.md) | [sase-221](README.md) | 0 |
 
@@ -63,5 +77,16 @@ flowchart TD
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`a024bf1`](https://github.com/sase-org/sase/commit/a024bf1e3272d1f2e664580db89cfd195a0c4490) | fix(macros): guide split file helper visibility | [sase-221.4](sase-221.4.md) | 2026-12-21 12:22:11 EST |
-| sase | [`1e0a539`](https://github.com/sase-org/sase/commit/1e0a539e6d4faf64605e76d34f17b98dee44ccc5) | feat(coordinator): make launch-admission coordinator swap-aware and schema-safe | [sase-221.2](sase-221.2.md) | 2026-12-21 12:24:38 EST |
+| chezmoi | [`chezmoi@7d0a4f7`](https://github.com/bbugyi200/dotfiles/commit/7d0a4f79d29a18aaed6511f8032bdfa1c7eee148) | feat(athena): run toobig\_split every 10 minutes with one proposal | [sase-221.5](sase-221.5.md) | 2026-12-21 12:39:47 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-221.2][1] | Need parent epic scope and plan path | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-221.2/README.md
+
+<!-- sase:referenced-by:end -->

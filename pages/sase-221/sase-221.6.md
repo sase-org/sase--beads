@@ -13,11 +13,11 @@ athena-cutover: verify every phase landed, inspect the live toobig batch and coo
 
 ## Dependencies
 
-- **Depends on:** [sase-221.1](sase-221.1.md) ◐ · ⧖ 2026-12-21
+- **Depends on:** [sase-221.1](sase-221.1.md) ✓ · ⧖ 2026-12-21
 - **Depends on:** [sase-221.2](sase-221.2.md) ✓ · ⧖ 2026-12-21
 - **Depends on:** [sase-221.3](sase-221.3.md) ◐ · ⧖ 2026-12-21
 - **Depends on:** [sase-221.4](sase-221.4.md) ✓ · ⧖ 2026-12-21
-- **Depends on:** [sase-221.5](sase-221.5.md) ◐ · ⧖ 2026-12-21
+- **Depends on:** [sase-221.5](sase-221.5.md) ✓ · ⧖ 2026-12-21
 
 ## Agents
 

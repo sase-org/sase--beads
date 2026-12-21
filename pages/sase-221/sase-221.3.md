@@ -21,3 +21,15 @@ batch-cli: add sase axe batch list and cancel over the existing chop-batch store
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-221.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-221.3/README.md) | [sase-221.3](sase-221.3.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-221.2][1] | check sibling phase scope for overlap | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-221.2/README.md
+
+<!-- sase:referenced-by:end -->
