@@ -25,10 +25,16 @@ telegram-sections: in sase-telegram, recognize section headers only at column 0,
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.sase-229.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-229.5/README.md) | [sase-229.5](sase-229.5.md) | 1 |
+| [bbugyi200.apollo.sase-229.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-229.5/README.md) | [sase-229.5](sase-229.5.md) | 0 |
 
-## Commits
+<!-- sase:referenced-by:start -->
 
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| sase-telegram | [`sase-telegram@59ec2dd`](https://github.com/sase-org/sase-telegram/commit/59ec2dd9621ccc281452c7f23e3015ae6809f702) | feat(telegram): parse bead sections with column-0 headers and subsection support | [sase-229.5](sase-229.5.md) | 2026-12-21 16:06:44 EST |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-229.5][1] | check notes for prior work | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-229.5/README.md
+
+<!-- sase:referenced-by:end -->

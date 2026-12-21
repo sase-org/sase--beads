@@ -7,6 +7,20 @@
 **Created:** 2026-12-21 15:41:19 EST
 **Plan:** [202612/bob\_task\_section.md](https://github.com/sase-org/sase--plans/blob/main/202612/bob_task_section.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/bob_task_section.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202612/bob_task_section.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Every surface that shows a bob task bead leads with the Obsidian task as Bryan wrote it, agents receive the same text as inert quoted data, and the bead description holds only worker rules.
@@ -15,11 +29,11 @@ Every surface that shows a bob task bead leads with the Obsidian task as Bryan w
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [sase-229.1](sase-229.1.md) | Add section fields, field search and the mobile wire to sase-core | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
+| [sase-229.1](sase-229.1.md) | Add section fields, field search and the mobile wire to sase-core | ✓ closed | medium | 2026-12-21 | 1 | 1 |
 | [sase-229.2](sase-229.2.md) | Render sections in the bead CLI, agent reads and swarm briefs | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
 | [sase-229.3](sase-229.3.md) | Lead the Agents BEAD lane with the task and fold the rules | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
 | [sase-229.4](sase-229.4.md) | Show sections in bead detail, modals, pages, gates and mobile | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
-| [sase-229.5](sase-229.5.md) | Parse bead sections safely in the Telegram bead command | ✓ closed | small | 2026-12-21 | 1 | 1 |
+| [sase-229.5](sase-229.5.md) | Parse bead sections safely in the Telegram bead command | ✓ closed | small | 2026-12-21 | 1 | 0 |
 | [sase-229.6](sase-229.6.md) | Store the Obsidian task in its own field from sase-bob | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
 
 ## Lineage
@@ -27,7 +41,7 @@ Every surface that shows a bob task bead leads with the Obsidian task as Bryan w
 ```mermaid
 flowchart TD
     n0["sase-229: Give Bob task beads their own Bob Task section on every surface [in_progress]"]
-    n1["sase-229.1: Add section fields, field search and the mobile wire to sase-core [in_progress]"]
+    n1["sase-229.1: Add section fields, field search and the mobile wire to sase-core [closed]"]
     n2["sase-229.2: Render sections in the bead CLI, agent reads and swarm briefs [in_progress]"]
     n3["sase-229.3: Lead the Agents BEAD lane with the task and fold the rules [in_progress]"]
     n4["sase-229.4: Show sections in bead detail, modals, pages, gates and mobile [in_progress]"]
@@ -52,11 +66,11 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.sase-229.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-229.1/README.md) | [sase-229.1](sase-229.1.md) | 0 |
+| [bbugyi200.apollo.sase-229.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-229.1/README.md) | [sase-229.1](sase-229.1.md) | 1 |
 | [bbugyi200.apollo.sase-229.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-229.2/README.md) | [sase-229.2](sase-229.2.md) | 0 |
 | [bbugyi200.apollo.sase-229.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-229.3/README.md) | [sase-229.3](sase-229.3.md) | 0 |
 | [bbugyi200.apollo.sase-229.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-229.4/README.md) | [sase-229.4](sase-229.4.md) | 0 |
-| [bbugyi200.apollo.sase-229.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-229.5/README.md) | [sase-229.5](sase-229.5.md) | 1 |
+| [bbugyi200.apollo.sase-229.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-229.5/README.md) | [sase-229.5](sase-229.5.md) | 0 |
 | [bbugyi200.apollo.sase-229.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-229.6/README.md) | [sase-229.6](sase-229.6.md) | 0 |
 | [bbugyi200.apollo.sase-229.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-229.land/README.md) | [sase-229](README.md) | 0 |
 
@@ -64,4 +78,16 @@ flowchart TD
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase-telegram | [`sase-telegram@59ec2dd`](https://github.com/sase-org/sase-telegram/commit/59ec2dd9621ccc281452c7f23e3015ae6809f702) | feat(telegram): parse bead sections with column-0 headers and subsection support | [sase-229.5](sase-229.5.md) | 2026-12-21 16:06:44 EST |
+| sase-core | [`sase-core@b654bc7`](https://github.com/sase-org/sase-core/commit/b654bc7b936e00e9b204e8586481803a472bbfa6) | feat: add task-type section role, quoted data, search, and mobile wire | [sase-229.1](sase-229.1.md) | 2026-12-21 17:31:08 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-229.5][1] | need example CHILDREN with PHASES rendering for telegram parser | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-229.5/README.md
+
+<!-- sase:referenced-by:end -->
