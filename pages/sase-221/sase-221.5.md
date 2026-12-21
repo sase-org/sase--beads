@@ -21,7 +21,7 @@ toobig-queue: in bugyi-chops, drop wait_on chaining, sort worst-first, add max_p
 
 ## Dependencies
 
-- **Blocks:** [sase-221.6](sase-221.6.md) ◐ · ⧖ 2026-12-21
+- **Blocks:** [sase-221.6](sase-221.6.md) ✓ · ⧖ 2026-12-21
 
 ## Agents
 

@@ -19,7 +19,7 @@ wait-fail-fast: in the AXE typed-admission dispatcher, skip a structured wait_on
 
 ## Dependencies
 
-- **Blocks:** [sase-221.6](sase-221.6.md) ◐ · ⧖ 2026-12-21
+- **Blocks:** [sase-221.6](sase-221.6.md) ✓ · ⧖ 2026-12-21
 
 ## Agents
 

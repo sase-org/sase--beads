@@ -7,6 +7,20 @@
 **Created:** 2026-12-21 11:57:04 EST · **Closed:** 2026-12-21 12:22:57 EST
 **Plan:** [202612/toobig\_split\_unwedge.md](https://github.com/sase-org/sase--plans/blob/main/202612/toobig_split_unwedge.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:sase-228][1] | sase-221.2 added the Python-side runner reaping this Rust fix would replace |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-228/README.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 coordinator-swap: make the detached launch-admission coordinator pause at a safe boundary and re-exec itself after a code swap or a newer_schema index error (bounded retries), record its boot swap generation and lifecycle in started.json and coordinator.log, and reap only the runner PIDs it spawned.
@@ -21,8 +35,8 @@ coordinator-swap: make the detached launch-admission coordinator pause at a safe
 
 ## Dependencies
 
-- **Blocks:** [sase-221.3](sase-221.3.md) ◐ · ⧖ 2026-12-21
-- **Blocks:** [sase-221.6](sase-221.6.md) ◐ · ⧖ 2026-12-21
+- **Blocks:** [sase-221.3](sase-221.3.md) ✓ · ⧖ 2026-12-21
+- **Blocks:** [sase-221.6](sase-221.6.md) ✓ · ⧖ 2026-12-21
 
 ## Agents
 
