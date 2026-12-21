@@ -28,3 +28,15 @@ toobig-queue: in bugyi-chops, drop wait_on chaining, sort worst-first, add max_p
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-221.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-221.5/README.md) | [sase-221.5](sase-221.5.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-221.5][1] | Need remaining notes and whether earlier agent left remainder | 5 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-221.5/README.md
+
+<!-- sase:referenced-by:end -->

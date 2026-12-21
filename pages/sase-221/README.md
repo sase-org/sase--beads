@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/toobig_split_unwedge.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/toobig_split_unwedge.md
 
@@ -31,7 +31,7 @@ One failed or interrupted split can never stall toobig_split for more than one s
 |---|---|---|---|---|---:|---:|
 | [sase-221.1](sase-221.1.md) | AXE typed dispatch fails fast on failed wait\_on predecessors | ✓ closed | medium | 2026-12-21 | 1 | 1 |
 | [sase-221.2](sase-221.2.md) | Code-swap-aware and schema-safe launch-admission coordinator | ✓ closed | medium | 2026-12-21 | 1 | 1 |
-| [sase-221.3](sase-221.3.md) | sase axe batch list/cancel and recovery timestamp backfill fix | ◐ in_progress | medium | 2026-12-21 | 1 | 1 |
+| [sase-221.3](sase-221.3.md) | sase axe batch list/cancel and recovery timestamp backfill fix | ◐ in_progress | medium | 2026-12-21 | 1 | 2 |
 | [sase-221.4](sase-221.4.md) | split\_file macro Symvision hygiene | ✓ closed | small | 2026-12-21 | 1 | 1 |
 | [sase-221.5](sase-221.5.md) | Worst-first single-file toobig\_split queue in bugyi-chops plus athena config | ✓ closed | medium | 2026-12-21 | 1 | 0 |
 | [sase-221.6](sase-221.6.md) | Deploy on athena and cancel the wedged toobig-bh batch | ◐ in_progress | small | 2026-12-21 | 1 | 0 |
@@ -67,7 +67,7 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.sase-221.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-221.1/README.md) | [sase-221.1](sase-221.1.md) | 1 |
 | [bbugyi200.athena.sase-221.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-221.2/README.md) | [sase-221.2](sase-221.2.md) | 1 |
-| [bbugyi200.athena.sase-221.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-221.3.md) | [sase-221.3](sase-221.3.md) | 1 |
+| [bbugyi200.athena.sase-221.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-221.3.md) | [sase-221.3](sase-221.3.md) | 2 |
 | [bbugyi200.athena.sase-221.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-221.4/README.md) | [sase-221.4](sase-221.4.md) | 1 |
 | [bbugyi200.athena.sase-221.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-221.5/README.md) | [sase-221.5](sase-221.5.md) | 0 |
 | [bbugyi200.athena.sase-221.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-221.6/README.md) | [sase-221.6](sase-221.6.md) | 0 |
@@ -81,6 +81,7 @@ flowchart TD
 | sase | [`1e0a539`](https://github.com/sase-org/sase/commit/1e0a539e6d4faf64605e76d34f17b98dee44ccc5) | feat(coordinator): make launch-admission coordinator swap-aware and schema-safe | [sase-221.2](sase-221.2.md) | 2026-12-21 12:24:38 EST |
 | sase | [`36def9c`](https://github.com/sase-org/sase/commit/36def9cf363d0628c21e09801016b66bcf97d117) | fix(axe): fail fast on failed typed waits | [sase-221.1](sase-221.1.md) | 2026-12-21 12:39:34 EST |
 | sase | [`f533b0b`](https://github.com/sase-org/sase/commit/f533b0bd820cf9634feba1e4b20abf68c69b9297) | feat(axe): add batch list/cancel commands and fix recovery backfill timestamps | [sase-221.3](sase-221.3.md) | 2026-12-21 12:45:08 EST |
+| sase | [`ab5dfd5`](https://github.com/sase-org/sase/commit/ab5dfd5793bea5103f1b008892f921b9528b1f05) | fix(axe): clear stale epic-symbol row, privatize batch\_cli helpers, fix test timestamps | [sase-221.3](sase-221.3.md) | 2026-12-21 13:21:33 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -89,7 +90,9 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-221.2][1] | Need parent epic scope and plan path | 1 |
+| read-by | [agent:sase-221.5][2] | Need parent epic scope, phases, and notes for toobig-queue context | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-221.2/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-221.5/README.md
 
 <!-- sase:referenced-by:end -->
