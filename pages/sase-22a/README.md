@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / sase-22a
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-22a` · **Size:** large
 **Created:** 2026-12-21 15:50:23 EST
 
 ## Description
@@ -49,5 +49,17 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["sase-22a: Fix false positive message about the `dev-1g` sase agent failing! [open]"]
+    n0["sase-22a: Fix false positive message about the `dev-1g` sase agent failing! [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-22a](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-22a.md) | [sase-22a](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@0cc838b`](https://github.com/sase-org/sase-core/commit/0cc838bcdaac92e8b7c920e6a188f4bcbe73a1df) | feat(escalation): report strand recovery status | [sase-22a](README.md) | 2026-12-21 17:50:43 EST |
