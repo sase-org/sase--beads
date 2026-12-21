@@ -35,3 +35,15 @@ scheduler-ownership: run the auto broad load through guarded completion and drai
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`da64d5d`](https://github.com/sase-org/sase/commit/da64d5dc43377b67a99a0c25a8f28fb1f35879e4) | fix(ace): preserve pending agents refresh work | [sase-21z.3](sase-21z.3.md) | 2026-12-21 11:51:47 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-21z.3][1] | Need the complete phase note and history state before implementation | 4 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21z.3/README.md
+
+<!-- sase:referenced-by:end -->

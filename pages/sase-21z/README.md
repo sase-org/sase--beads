@@ -33,7 +33,7 @@ Every loader-visible change to a visible local Agents row appears on its own wit
 | [sase-21z.10](sase-21z.10.md) | Measure the epic against R1 and R3 and record follow-ups | ◐ in_progress | small | 2026-12-21 | 1 | 0 |
 | [sase-21z.2](sase-21z.2.md) | Bring back the delta-scaled fast path under a large dismissed snapshot | ✓ closed | medium | 2026-12-21 | 1 | 1 |
 | [sase-21z.3](sase-21z.3.md) | Give every piece of pending refresh work a runner | ✓ closed | medium | 2026-12-21 | 1 | 1 |
-| [sase-21z.4](sase-21z.4.md) | Make watcher death visible and the token probe see WAL commits | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
+| [sase-21z.4](sase-21z.4.md) | Make watcher death visible and the token probe see WAL commits | ✓ closed | medium | 2026-12-21 | 1 | 1 |
 | [sase-21z.5](sase-21z.5.md) | Apply queued exact deltas within seconds, including while composing a prompt | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
 | [sase-21z.6](sase-21z.6.md) | Watch all live, waiting, and recently finished rows | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
 | [sase-21z.7](sase-21z.7.md) | Turn capacity drift and project pulses into exact deltas | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
@@ -49,7 +49,7 @@ flowchart TD
     n2["sase-21z.10: Measure the epic against R1 and R3 and record follow-ups [in_progress]"]
     n3["sase-21z.2: Bring back the delta-scaled fast path under a large dismissed snapshot [closed]"]
     n4["sase-21z.3: Give every piece of pending refresh work a runner [closed]"]
-    n5["sase-21z.4: Make watcher death visible and the token probe see WAL commits [in_progress]"]
+    n5["sase-21z.4: Make watcher death visible and the token probe see WAL commits [closed]"]
     n6["sase-21z.5: Apply queued exact deltas within seconds, including while composing a prompt [in_progress]"]
     n7["sase-21z.6: Watch all live, waiting, and recently finished rows [in_progress]"]
     n8["sase-21z.7: Turn capacity drift and project pulses into exact deltas [in_progress]"]
@@ -86,7 +86,7 @@ flowchart TD
 | [bbugyi200.athena.sase-21z.10](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21z.10/README.md) | [sase-21z.10](sase-21z.10.md) | 0 |
 | [bbugyi200.athena.sase-21z.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21z.2/README.md) | [sase-21z.2](sase-21z.2.md) | 1 |
 | [bbugyi200.athena.sase-21z.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21z.3/README.md) | [sase-21z.3](sase-21z.3.md) | 1 |
-| [bbugyi200.athena.sase-21z.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21z.4/README.md) | [sase-21z.4](sase-21z.4.md) | 0 |
+| [bbugyi200.athena.sase-21z.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21z.4/README.md) | [sase-21z.4](sase-21z.4.md) | 1 |
 | [bbugyi200.athena.sase-21z.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21z.5/README.md) | [sase-21z.5](sase-21z.5.md) | 0 |
 | [bbugyi200.athena.sase-21z.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21z.6/README.md) | [sase-21z.6](sase-21z.6.md) | 0 |
 | [bbugyi200.athena.sase-21z.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21z.7/README.md) | [sase-21z.7](sase-21z.7.md) | 0 |
@@ -102,6 +102,7 @@ flowchart TD
 | sase | [`0a1e023`](https://github.com/sase-org/sase/commit/0a1e0236c33ee5c6df73aec48378cef4ec6b6f00) | feat(ace): record Agents-tab rows a manual refresh has to fix | [sase-21z.1](sase-21z.1.md) | 2026-12-21 10:30:24 EST |
 | sase | [`df38707`](https://github.com/sase-org/sase/commit/df38707f9febea3e41b0c3a0ca85bf04b9097099) | feat(agents): delta-scaled fast path for dismissed bundles | [sase-21z.2](sase-21z.2.md) | 2026-12-21 11:13:51 EST |
 | sase | [`da64d5d`](https://github.com/sase-org/sase/commit/da64d5dc43377b67a99a0c25a8f28fb1f35879e4) | fix(ace): preserve pending agents refresh work | [sase-21z.3](sase-21z.3.md) | 2026-12-21 11:51:47 EST |
+| sase | [`8c849f8`](https://github.com/sase-org/sase/commit/8c849f8f5d5f24a2861b64558e96bc263a67744c) | fix(ace): keep the Agents watcher alive and WAL-aware | [sase-21z.4](sase-21z.4.md) | 2026-12-21 12:11:56 EST |
 
 <!-- sase:referenced-by:start -->
 

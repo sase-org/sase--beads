@@ -25,7 +25,7 @@ rr-witness: log one refresh.manual_fixed JSONL event per visible row that a manu
 
 - **Blocks:** [sase-21z.2](sase-21z.2.md) ✓ · ⧖ 2026-12-21
 - **Blocks:** [sase-21z.3](sase-21z.3.md) ✓ · ⧖ 2026-12-21
-- **Blocks:** [sase-21z.4](sase-21z.4.md) ◐ · ⧖ 2026-12-21
+- **Blocks:** [sase-21z.4](sase-21z.4.md) ✓ · ⧖ 2026-12-21
 
 ## Agents
 
