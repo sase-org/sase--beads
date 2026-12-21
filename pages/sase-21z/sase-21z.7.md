@@ -41,7 +41,9 @@ self-heal: feed capacity_drift's missing and stale dirs into rate-limited exact 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-21z.7][1] | Need phase notes | 3 |
+| read-by | [agent:sase-21z.9][2] | Check the phase's prior Symvision follow-up and whether it matches this check failure | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21z.7/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21z.9/README.md
 
 <!-- sase:referenced-by:end -->

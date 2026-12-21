@@ -19,7 +19,7 @@ cursor-adapter: move the core revision pin, add a thin changes_since facade, and
 
 ## Dependencies
 
-- **Blocks:** [sase-21z.10](sase-21z.10.md) ◐ · ⧖ 2026-12-21
+- **Blocks:** [sase-21z.10](sase-21z.10.md) ✓ · ⧖ 2026-12-21
 - **Depends on:** [sase-21z.4](sase-21z.4.md) ✓ · ⧖ 2026-12-21
 - **Depends on:** [sase-21z.7](sase-21z.7.md) ✓ · ⧖ 2026-12-21
 - **Depends on:** [sase-21z.8](sase-21z.8.md) ✓ · ⧖ 2026-12-21
@@ -35,3 +35,15 @@ cursor-adapter: move the core revision pin, add a thin changes_since facade, and
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`e5749d1`](https://github.com/sase-org/sase/commit/e5749d15ae01bc3abe136f24128b5abcffbefd2d) | feat(ace): route agent index drift through change cursor | [sase-21z.9](sase-21z.9.md) | 2026-12-21 14:35:05 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-21z.9][1] | Verify phase scope, recorded follow-up, and close readiness | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21z.9/README.md
+
+<!-- sase:referenced-by:end -->
