@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/agents_tab_auto_refresh.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/agents_tab_auto_refresh.md
 
@@ -24,6 +24,10 @@ _Plus 2 automatic references — see [Referenced By](#referenced-by)._
 ## Description
 
 Every loader-visible change to a visible local Agents row appears on its own within the freshness target, so `rr` fixes nothing. Quiet ticks still do O(1) stats with zero loads, and exact deltas stay O(changed rows).
+
+## Notes
+
+[2026-12-21T18:44:23Z · sase-21s.5] DISCOVERED ISSUE: just _lint-symvision on master ab5dfd5793/a16fe2aeab reports unused public DismissedLookupIndex and dismissed_lookup_for_snapshot in src/sase/ace/tui/actions/agents/_loading_delta_scaled.py, introduced by df38707f9f (sase-21z.2, delta-scaled fast path for dismissed bundles). Each is used only in its defining file and/or tests, so just check stops at lint (symvision) before its test lane. Evidence: sase tool run 0b42e879bb00d6cc9a3bd7636480d725 (triage: KNOWN, no owner). Likely fix: privatize both. Related task sase-21y tracks two other ACE leftovers.
 
 ## Phases
 
@@ -38,7 +42,7 @@ Every loader-visible change to a visible local Agents row appears on its own wit
 | [sase-21z.6](sase-21z.6.md) | Watch all live, waiting, and recently finished rows | ✓ closed | medium | 2026-12-21 | 1 | 1 |
 | [sase-21z.7](sase-21z.7.md) | Turn capacity drift and project pulses into exact deltas | ✓ closed | medium | 2026-12-21 | 1 | 1 |
 | [sase-21z.8](sase-21z.8.md) | Add a content-only change cursor to the agent artifact index (sase-core) | ✓ closed | medium | 2026-12-21 | 1 | 1 |
-| [sase-21z.9](sase-21z.9.md) | Turn index drift into exact deltas through the change cursor | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
+| [sase-21z.9](sase-21z.9.md) | Turn index drift into exact deltas through the change cursor | ✓ closed | medium | 2026-12-21 | 1 | 1 |
 
 ## Lineage
 
@@ -54,7 +58,7 @@ flowchart TD
     n7["sase-21z.6: Watch all live, waiting, and recently finished rows [closed]"]
     n8["sase-21z.7: Turn capacity drift and project pulses into exact deltas [closed]"]
     n9["sase-21z.8: Add a content-only change cursor to the agent artifact index (sase-core) [closed]"]
-    n10["sase-21z.9: Turn index drift into exact deltas through the change cursor [in_progress]"]
+    n10["sase-21z.9: Turn index drift into exact deltas through the change cursor [closed]"]
     n0 --> n1
     n0 --> n2
     n0 --> n3
@@ -91,7 +95,7 @@ flowchart TD
 | [bbugyi200.athena.sase-21z.6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-21z.6.md) | [sase-21z.6](sase-21z.6.md) | 1 |
 | [bbugyi200.athena.sase-21z.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21z.7/README.md) | [sase-21z.7](sase-21z.7.md) | 1 |
 | [bbugyi200.athena.sase-21z.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21z.8/README.md) | [sase-21z.8](sase-21z.8.md) | 1 |
-| [bbugyi200.athena.sase-21z.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21z.9/README.md) | [sase-21z.9](sase-21z.9.md) | 0 |
+| [bbugyi200.athena.sase-21z.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21z.9/README.md) | [sase-21z.9](sase-21z.9.md) | 1 |
 | [bbugyi200.athena.sase-21z.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21z.land/README.md) | [sase-21z](README.md) | 0 |
 
 ## Commits
@@ -106,6 +110,7 @@ flowchart TD
 | sase | [`bd0adf0`](https://github.com/sase-org/sase/commit/bd0adf0b14b949ad487444ae6d9160676bd6fd5e) | feat(ace): apply queued agent deltas from 1s countdown with bounded fast-path | [sase-21z.5](sase-21z.5.md) | 2026-12-21 12:17:18 EST |
 | sase | [`a981561`](https://github.com/sase-org/sase/commit/a9815610f36f22aa9512464112369804df9c33a5) | feat(ace): watch live, waiting, and recently finished Agents rows | [sase-21z.6](sase-21z.6.md) | 2026-12-21 13:09:49 EST |
 | sase | [`a16fe2a`](https://github.com/sase-org/sase/commit/a16fe2aeab15ccd0f8a0bc1e5954bc59ec445cd0) | feat(ace): feed self-heal sources into agent artifact delta queue | [sase-21z.7](sase-21z.7.md) | 2026-12-21 13:40:22 EST |
+| sase | [`e5749d1`](https://github.com/sase-org/sase/commit/e5749d15ae01bc3abe136f24128b5abcffbefd2d) | feat(ace): route agent index drift through change cursor | [sase-21z.9](sase-21z.9.md) | 2026-12-21 14:35:05 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -113,10 +118,14 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-21z.2][1] | epic context for phase 2 | 1 |
-| read-by | [agent:sase-21z.4][2] | Need parent epic scope, phase list, and whether earlier watcher-integrity work already landed | 1 |
+| read-by | [agent:sase-21s.5][1] | Check whether sase-21z epic owns DismissedLookupIndex symvision leftover | 1 |
+| read-by | [agent:sase-21z.2][2] | epic context for phase 2 | 1 |
+| read-by | [agent:sase-21z.4][3] | Need parent epic scope, phase list, and whether earlier watcher-integrity work already landed | 1 |
+| read-by | [agent:sase-21z.7][4] | Need epic plan context | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21z.2/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21z.4/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21s.5/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21z.2/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21z.4/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21z.7/README.md
 
 <!-- sase:referenced-by:end -->

@@ -19,7 +19,7 @@ core-cursor: in the linked sase-core repo, add change_seq, tombstones, a monoton
 
 ## Dependencies
 
-- **Blocks:** [sase-21z.9](sase-21z.9.md) ◐ · ⧖ 2026-12-21
+- **Blocks:** [sase-21z.9](sase-21z.9.md) ✓ · ⧖ 2026-12-21
 
 ## Agents
 

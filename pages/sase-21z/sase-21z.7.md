@@ -20,7 +20,7 @@ self-heal: feed capacity_drift's missing and stale dirs into rate-limited exact 
 ## Dependencies
 
 - **Depends on:** [sase-21z.6](sase-21z.6.md) ✓ · ⧖ 2026-12-21
-- **Blocks:** [sase-21z.9](sase-21z.9.md) ◐ · ⧖ 2026-12-21
+- **Blocks:** [sase-21z.9](sase-21z.9.md) ✓ · ⧖ 2026-12-21
 
 ## Agents
 
@@ -33,3 +33,15 @@ self-heal: feed capacity_drift's missing and stale dirs into rate-limited exact 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`a16fe2a`](https://github.com/sase-org/sase/commit/a16fe2aeab15ccd0f8a0bc1e5954bc59ec445cd0) | feat(ace): feed self-heal sources into agent artifact delta queue | [sase-21z.7](sase-21z.7.md) | 2026-12-21 13:40:22 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-21z.7][1] | Need phase notes | 3 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21z.7/README.md
+
+<!-- sase:referenced-by:end -->

@@ -13,7 +13,7 @@ live-verify: verification only, so no commit is expected. Run the trace, j/k, an
 
 ## Dependencies
 
-- **Depends on:** [sase-21z.9](sase-21z.9.md) ◐ · ⧖ 2026-12-21
+- **Depends on:** [sase-21z.9](sase-21z.9.md) ✓ · ⧖ 2026-12-21
 
 ## Agents
 
