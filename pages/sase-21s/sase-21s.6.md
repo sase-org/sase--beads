@@ -47,8 +47,11 @@ evict: account mirror bytes in sase disk, evict by cap, TTL and pressure through
 | --- | --- | --- | ---: |
 | read-by | [agent:1pg][1] | Assess whether the sase-21s epic swarm is stalled | 1 |
 | read-by | [agent:sase-21s.6--1][2] | Need phase scope, prior notes, and current completion state | 2 |
+| read-by | [agent:sase-21s.6--esc_f7973039][2] | Resume the stranded phase, review follow-ups and check scope before closing | 2 |
+| read-by | [agent:sase-221.1][3] | Check whether the existing Symvision follow-up tracks the current lint leftovers | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1pg/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-21s.6.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-221.1/README.md
 
 <!-- sase:referenced-by:end -->

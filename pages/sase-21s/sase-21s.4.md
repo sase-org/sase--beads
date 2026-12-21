@@ -48,8 +48,12 @@ mirror: add the per-host bare mirror cache with per-key locks, register the ws_e
 | --- | --- | --- | ---: |
 | read-by | [agent:1pg][1] | Assess whether the sase-21s epic swarm is stalled | 1 |
 | read-by | [agent:sase-21s.4--1][2] | Need the phase scope, notes, and design after failed just check | 1 |
+| read-by | [agent:sase-21s.6--esc_f7973039][3] | Check whether the precursor phase documented fetch permit cleanup and mirror directory audit issues seen on the phase 6 CI run | 1 |
+| read-by | [agent:sase-21z.4][4] | See whether git-mirror leftover audit failures were recorded as follow-up | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1pg/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-21s.4.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-21s.6.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21z.4/README.md
 
 <!-- sase:referenced-by:end -->
