@@ -13,7 +13,7 @@ watch-coverage: widen the watch-prune predicate to _LIVE_FILE_REFRESH_STATUSES w
 
 ## Dependencies
 
-- **Depends on:** [sase-21z.5](sase-21z.5.md) ◐ · ⧖ 2026-12-21
+- **Depends on:** [sase-21z.5](sase-21z.5.md) ✓ · ⧖ 2026-12-21
 - **Blocks:** [sase-21z.7](sase-21z.7.md) ◐ · ⧖ 2026-12-21
 
 ## Agents

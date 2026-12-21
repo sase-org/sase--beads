@@ -22,7 +22,7 @@ scheduler-ownership: run the auto broad load through guarded completion and drai
 ## Dependencies
 
 - **Depends on:** [sase-21z.1](sase-21z.1.md) ✓ · ⧖ 2026-12-21
-- **Blocks:** [sase-21z.5](sase-21z.5.md) ◐ · ⧖ 2026-12-21
+- **Blocks:** [sase-21z.5](sase-21z.5.md) ✓ · ⧖ 2026-12-21
 
 ## Agents
 
