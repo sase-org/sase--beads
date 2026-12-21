@@ -1,0 +1,65 @@
+# Bead: sase-21z — Agents tab auto-refresh converges without \`rr\`
+
+[Bead Pages](../README.md) / sase-21z
+
+**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.7g.plan](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.research.7g.plan.md) · **Assignee:** `sase-21z.land`
+**Created:** 2026-12-21 08:52:07 EST
+**Plan:** [202612/agents\_tab\_auto\_refresh.md](https://github.com/sase-org/sase--plans/blob/main/202612/agents_tab_auto_refresh.md)
+
+## Description
+
+Every loader-visible change to a visible local Agents row appears on its own within the freshness target, so `rr` fixes nothing. Quiet ticks still do O(1) stats with zero loads, and exact deltas stay O(changed rows).
+
+## Phases
+
+| Bead | Title | Status | Size | Created | Agents | Commits |
+|---|---|---|---|---|---:|---:|
+| [sase-21z.1](sase-21z.1.md) | Record every row a manual refresh fixes | ◐ in_progress | medium | 2026-12-21 | 0 | 0 |
+| [sase-21z.10](sase-21z.10.md) | Measure the epic against R1 and R3 and record follow-ups | ◐ in_progress | small | 2026-12-21 | 0 | 0 |
+| [sase-21z.2](sase-21z.2.md) | Bring back the delta-scaled fast path under a large dismissed snapshot | ◐ in_progress | medium | 2026-12-21 | 0 | 0 |
+| [sase-21z.3](sase-21z.3.md) | Give every piece of pending refresh work a runner | ◐ in_progress | medium | 2026-12-21 | 0 | 0 |
+| [sase-21z.4](sase-21z.4.md) | Make watcher death visible and the token probe see WAL commits | ◐ in_progress | medium | 2026-12-21 | 0 | 0 |
+| [sase-21z.5](sase-21z.5.md) | Apply queued exact deltas within seconds, including while composing a prompt | ◐ in_progress | medium | 2026-12-21 | 0 | 0 |
+| [sase-21z.6](sase-21z.6.md) | Watch all live, waiting, and recently finished rows | ◐ in_progress | medium | 2026-12-21 | 0 | 0 |
+| [sase-21z.7](sase-21z.7.md) | Turn capacity drift and project pulses into exact deltas | ◐ in_progress | medium | 2026-12-21 | 0 | 0 |
+| [sase-21z.8](sase-21z.8.md) | Add a content-only change cursor to the agent artifact index (sase-core) | ◐ in_progress | medium | 2026-12-21 | 0 | 0 |
+| [sase-21z.9](sase-21z.9.md) | Turn index drift into exact deltas through the change cursor | ◐ in_progress | medium | 2026-12-21 | 0 | 0 |
+
+## Lineage
+
+```mermaid
+flowchart TD
+    n0["sase-21z: Agents tab auto-refresh converges without `rr` [in_progress]"]
+    n1["sase-21z.1: Record every row a manual refresh fixes [in_progress]"]
+    n2["sase-21z.10: Measure the epic against R1 and R3 and record follow-ups [in_progress]"]
+    n3["sase-21z.2: Bring back the delta-scaled fast path under a large dismissed snapshot [in_progress]"]
+    n4["sase-21z.3: Give every piece of pending refresh work a runner [in_progress]"]
+    n5["sase-21z.4: Make watcher death visible and the token probe see WAL commits [in_progress]"]
+    n6["sase-21z.5: Apply queued exact deltas within seconds, including while composing a prompt [in_progress]"]
+    n7["sase-21z.6: Watch all live, waiting, and recently finished rows [in_progress]"]
+    n8["sase-21z.7: Turn capacity drift and project pulses into exact deltas [in_progress]"]
+    n9["sase-21z.8: Add a content-only change cursor to the agent artifact index (sase-core) [in_progress]"]
+    n10["sase-21z.9: Turn index drift into exact deltas through the change cursor [in_progress]"]
+    n0 --> n1
+    n0 --> n2
+    n0 --> n3
+    n0 --> n4
+    n0 --> n5
+    n0 --> n6
+    n0 --> n7
+    n0 --> n8
+    n0 --> n9
+    n0 --> n10
+    n1 -.-> n3
+    n1 -.-> n4
+    n1 -.-> n5
+    n3 -.-> n6
+    n4 -.-> n6
+    n5 -.-> n10
+    n6 -.-> n7
+    n7 -.-> n8
+    n8 -.-> n10
+    n9 -.-> n10
+    n10 -.-> n2
+```
