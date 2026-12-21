@@ -34,3 +34,15 @@ delta-latency: apply queued exact deltas from the 1 s countdown, drain when load
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`bd0adf0`](https://github.com/sase-org/sase/commit/bd0adf0b14b949ad487444ae6d9160676bd6fd5e) | feat(ace): apply queued agent deltas from 1s countdown with bounded fast-path | [sase-21z.5](sase-21z.5.md) | 2026-12-21 12:17:18 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-21z.5][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21z.5/README.md
+
+<!-- sase:referenced-by:end -->

@@ -46,7 +46,9 @@ rr-witness: log one refresh.manual_fixed JSONL event per visible row that a manu
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-21z.1--1][1] | Need the phase scope, notes, and whether remaining work was recorded after just check failed | 1 |
+| read-by | [agent:sase-221.1][2] | Check existing tracking for unused-public ACE TUI symbols surfaced by the required check | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-21z.1.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-221.1/README.md
 
 <!-- sase:referenced-by:end -->

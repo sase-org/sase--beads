@@ -37,3 +37,15 @@ watcher-integrity: base _watcher_active() on thread liveness, keep callback erro
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`8c849f8`](https://github.com/sase-org/sase/commit/8c849f8f5d5f24a2861b64558e96bc263a67744c) | fix(ace): keep the Agents watcher alive and WAL-aware | [sase-21z.4](sase-21z.4.md) | 2026-12-21 12:11:56 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-21z.4][1] | Need the phase scope and design file | 4 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21z.4/README.md
+
+<!-- sase:referenced-by:end -->

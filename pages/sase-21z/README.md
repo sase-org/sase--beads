@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/agents_tab_auto_refresh.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/agents_tab_auto_refresh.md
 
@@ -35,7 +35,7 @@ Every loader-visible change to a visible local Agents row appears on its own wit
 | [sase-21z.3](sase-21z.3.md) | Give every piece of pending refresh work a runner | ✓ closed | medium | 2026-12-21 | 1 | 1 |
 | [sase-21z.4](sase-21z.4.md) | Make watcher death visible and the token probe see WAL commits | ✓ closed | medium | 2026-12-21 | 1 | 1 |
 | [sase-21z.5](sase-21z.5.md) | Apply queued exact deltas within seconds, including while composing a prompt | ✓ closed | medium | 2026-12-21 | 1 | 1 |
-| [sase-21z.6](sase-21z.6.md) | Watch all live, waiting, and recently finished rows | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
+| [sase-21z.6](sase-21z.6.md) | Watch all live, waiting, and recently finished rows | ◐ in_progress | medium | 2026-12-21 | 1 | 1 |
 | [sase-21z.7](sase-21z.7.md) | Turn capacity drift and project pulses into exact deltas | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
 | [sase-21z.8](sase-21z.8.md) | Add a content-only change cursor to the agent artifact index (sase-core) | ✓ closed | medium | 2026-12-21 | 1 | 1 |
 | [sase-21z.9](sase-21z.9.md) | Turn index drift into exact deltas through the change cursor | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
@@ -88,7 +88,7 @@ flowchart TD
 | [bbugyi200.athena.sase-21z.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21z.3/README.md) | [sase-21z.3](sase-21z.3.md) | 1 |
 | [bbugyi200.athena.sase-21z.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21z.4/README.md) | [sase-21z.4](sase-21z.4.md) | 1 |
 | [bbugyi200.athena.sase-21z.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21z.5/README.md) | [sase-21z.5](sase-21z.5.md) | 1 |
-| [bbugyi200.athena.sase-21z.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21z.6/README.md) | [sase-21z.6](sase-21z.6.md) | 0 |
+| [bbugyi200.athena.sase-21z.6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-21z.6.md) | [sase-21z.6](sase-21z.6.md) | 1 |
 | [bbugyi200.athena.sase-21z.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21z.7/README.md) | [sase-21z.7](sase-21z.7.md) | 0 |
 | [bbugyi200.athena.sase-21z.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21z.8/README.md) | [sase-21z.8](sase-21z.8.md) | 1 |
 | [bbugyi200.athena.sase-21z.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21z.9/README.md) | [sase-21z.9](sase-21z.9.md) | 0 |
@@ -104,6 +104,7 @@ flowchart TD
 | sase | [`da64d5d`](https://github.com/sase-org/sase/commit/da64d5dc43377b67a99a0c25a8f28fb1f35879e4) | fix(ace): preserve pending agents refresh work | [sase-21z.3](sase-21z.3.md) | 2026-12-21 11:51:47 EST |
 | sase | [`8c849f8`](https://github.com/sase-org/sase/commit/8c849f8f5d5f24a2861b64558e96bc263a67744c) | fix(ace): keep the Agents watcher alive and WAL-aware | [sase-21z.4](sase-21z.4.md) | 2026-12-21 12:11:56 EST |
 | sase | [`bd0adf0`](https://github.com/sase-org/sase/commit/bd0adf0b14b949ad487444ae6d9160676bd6fd5e) | feat(ace): apply queued agent deltas from 1s countdown with bounded fast-path | [sase-21z.5](sase-21z.5.md) | 2026-12-21 12:17:18 EST |
+| sase | [`a981561`](https://github.com/sase-org/sase/commit/a9815610f36f22aa9512464112369804df9c33a5) | feat(ace): watch live, waiting, and recently finished Agents rows | [sase-21z.6](sase-21z.6.md) | 2026-12-21 13:09:49 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -112,7 +113,9 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-21z.2][1] | epic context for phase 2 | 1 |
+| read-by | [agent:sase-21z.4][2] | Need parent epic scope, phase list, and whether earlier watcher-integrity work already landed | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21z.2/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21z.4/README.md
 
 <!-- sase:referenced-by:end -->
