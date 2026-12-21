@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-21s](README.md) / sase-21s.5
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.7e.plan](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.research.7e.plan.md) · **Assignee:** `sase-21s.5` · **Size:** medium
-**Created:** 2026-12-20 16:16:50 EST
+**Created:** 2026-12-20 16:16:50 EST · **Closed:** 2026-12-21 13:42:31 EST
 **Plan:** [202612/git\_mirror\_cache.md](https://github.com/sase-org/sase--plans/blob/main/202612/git_mirror_cache.md)
 
 ## Description
@@ -22,6 +22,8 @@ research: materialize research sidecars from the mirror instead of --reference-i
 [2026-12-21T17:27:54Z · sase-21s.5] PROPOSED FOLLOW-UP: flaky test tests/core/test_disk_footprint_reap.py::test_proc_reap_preserves_pruned_effects_when_orphan_sweep_fails — failed once in a pytest -n 4 run of managed_tmp_reaper-related tests, passed alone twice and on the identical parallel rerun; unrelated to the mirror change.
 
 [2026-12-21T17:28:03Z · sase-21s.5] PROPOSED FOLLOW-UP: research mirror keys non-github.com hosted remotes under a generic 'git' provider, so a GitHub Enterprise research remote does not share its mirror with gh: opens of the same enterprise repo — map hosts to providers through the workspace provider plugin if that sharing matters.
+
+[2026-12-21T18:42:31Z · sase-21s.5] Closed by explicit `sase stitch create -B close` after create_commit landed def619b3eb ("feat(sdd): serve research sidecars from the per-host Git mirror"). The commit author requested bead completion after verifying the bead scope. Reopen with `sase bead open sase-21s.5` if more work remains.
 
 ## Dependencies
 
@@ -47,7 +49,9 @@ research: materialize research sidecars from the mirror instead of --reference-i
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:1pg][1] | Assess whether the sase-21s epic swarm is stalled | 1 |
+| read-by | [agent:sase-21s.5][2] | Need the phase scope and design file | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1pg/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21s.5/README.md
 
 <!-- sase:referenced-by:end -->

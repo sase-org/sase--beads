@@ -32,7 +32,13 @@ apollo: update Apollo to a floor-bearing SASE and set its floor in the chezmoi A
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-21s.7](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-21s.7.md) | [sase-21s.7](sase-21s.7.md) | 0 |
+| [bbugyi200.athena.sase-21s.7](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-21s.7.md) | [sase-21s.7](sase-21s.7.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| chezmoi | [`chezmoi@f139387`](https://github.com/bbugyi200/dotfiles/commit/f139387092250f925489619229873636c7c59030) | feat(sase): set Apollo 20 GiB on-demand clone floor | [sase-21s.7](sase-21s.7.md) | 2026-12-21 09:32:00 EST |
 
 <!-- sase:referenced-by:start -->
 
