@@ -13,7 +13,7 @@ scheduler-errors: suppress matching launch replays on finished incidents, verify
 
 ## Dependencies
 
-- **Depends on:** [sase-22l.1](sase-22l.1.md) ◐ · ⧖ 2026-12-21
+- **Depends on:** [sase-22l.1](sase-22l.1.md) ✓ · ⧖ 2026-12-21
 
 ## Agents
 

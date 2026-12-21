@@ -13,7 +13,7 @@ update-path: resolve just and put the cargo bin directory on the Rust rebuild st
 
 ## Dependencies
 
-- **Depends on:** [sase-22l.1](sase-22l.1.md) ◐ · ⧖ 2026-12-21
+- **Depends on:** [sase-22l.1](sase-22l.1.md) ✓ · ⧖ 2026-12-21
 
 ## Agents
 

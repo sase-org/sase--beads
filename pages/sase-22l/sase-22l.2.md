@@ -21,10 +21,16 @@ rust-cache: make the chezmoi rustc wrapper fall back to the real compiler when s
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-22l.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-22l.2/README.md) | [sase-22l.2](sase-22l.2.md) | 1 |
+| [bbugyi200.athena.sase-22l.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-22l.2/README.md) | [sase-22l.2](sase-22l.2.md) | 0 |
 
-## Commits
+<!-- sase:referenced-by:start -->
 
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| chezmoi | [`chezmoi@c895561`](https://github.com/bbugyi200/dotfiles/commit/c8955611c033b7063e5fd42ba277d557652355e5) | fix(athena): fall back to rustc when sccache itself fails | [sase-22l.2](sase-22l.2.md) | 2026-12-21 18:13:05 EST |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-22l.2][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-22l.2/README.md
+
+<!-- sase:referenced-by:end -->
