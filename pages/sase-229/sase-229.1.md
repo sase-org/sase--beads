@@ -14,3 +14,9 @@ core-sections: in sase-core, add the section field role, the quoted_data flag, t
 ## Dependencies
 
 - **Blocks:** [sase-229.2](sase-229.2.md) ◐ · ⧖ 2026-12-21
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.sase-229.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-229.1/README.md) | [sase-229.1](sase-229.1.md) | 0 |

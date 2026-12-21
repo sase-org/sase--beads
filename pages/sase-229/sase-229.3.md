@@ -15,3 +15,9 @@ bead-lane: in sase, show promoted sections above Description in the Agents BEAD 
 
 - **Depends on:** [sase-229.2](sase-229.2.md) ◐ · ⧖ 2026-12-21
 - **Blocks:** [sase-229.6](sase-229.6.md) ◐ · ⧖ 2026-12-21
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.sase-229.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-229.3/README.md) | [sase-229.3](sase-229.3.md) | 0 |

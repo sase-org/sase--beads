@@ -15,12 +15,12 @@ Every surface that shows a bob task bead leads with the Obsidian task as Bryan w
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [sase-229.1](sase-229.1.md) | Add section fields, field search and the mobile wire to sase-core | ◐ in_progress | medium | 2026-12-21 | 0 | 0 |
-| [sase-229.2](sase-229.2.md) | Render sections in the bead CLI, agent reads and swarm briefs | ◐ in_progress | medium | 2026-12-21 | 0 | 0 |
-| [sase-229.3](sase-229.3.md) | Lead the Agents BEAD lane with the task and fold the rules | ◐ in_progress | medium | 2026-12-21 | 0 | 0 |
-| [sase-229.4](sase-229.4.md) | Show sections in bead detail, modals, pages, gates and mobile | ◐ in_progress | medium | 2026-12-21 | 0 | 0 |
-| [sase-229.5](sase-229.5.md) | Parse bead sections safely in the Telegram bead command | ◐ in_progress | small | 2026-12-21 | 0 | 0 |
-| [sase-229.6](sase-229.6.md) | Store the Obsidian task in its own field from sase-bob | ◐ in_progress | medium | 2026-12-21 | 0 | 0 |
+| [sase-229.1](sase-229.1.md) | Add section fields, field search and the mobile wire to sase-core | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
+| [sase-229.2](sase-229.2.md) | Render sections in the bead CLI, agent reads and swarm briefs | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
+| [sase-229.3](sase-229.3.md) | Lead the Agents BEAD lane with the task and fold the rules | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
+| [sase-229.4](sase-229.4.md) | Show sections in bead detail, modals, pages, gates and mobile | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
+| [sase-229.5](sase-229.5.md) | Parse bead sections safely in the Telegram bead command | ✓ closed | small | 2026-12-21 | 1 | 1 |
+| [sase-229.6](sase-229.6.md) | Store the Obsidian task in its own field from sase-bob | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
 
 ## Lineage
 
@@ -31,7 +31,7 @@ flowchart TD
     n2["sase-229.2: Render sections in the bead CLI, agent reads and swarm briefs [in_progress]"]
     n3["sase-229.3: Lead the Agents BEAD lane with the task and fold the rules [in_progress]"]
     n4["sase-229.4: Show sections in bead detail, modals, pages, gates and mobile [in_progress]"]
-    n5["sase-229.5: Parse bead sections safely in the Telegram bead command [in_progress]"]
+    n5["sase-229.5: Parse bead sections safely in the Telegram bead command [closed]"]
     n6["sase-229.6: Store the Obsidian task in its own field from sase-bob [in_progress]"]
     n0 --> n1
     n0 --> n2
@@ -47,3 +47,21 @@ flowchart TD
     n4 -.-> n6
     n5 -.-> n6
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.sase-229.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-229.1/README.md) | [sase-229.1](sase-229.1.md) | 0 |
+| [bbugyi200.apollo.sase-229.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-229.2/README.md) | [sase-229.2](sase-229.2.md) | 0 |
+| [bbugyi200.apollo.sase-229.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-229.3/README.md) | [sase-229.3](sase-229.3.md) | 0 |
+| [bbugyi200.apollo.sase-229.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-229.4/README.md) | [sase-229.4](sase-229.4.md) | 0 |
+| [bbugyi200.apollo.sase-229.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-229.5/README.md) | [sase-229.5](sase-229.5.md) | 1 |
+| [bbugyi200.apollo.sase-229.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-229.6/README.md) | [sase-229.6](sase-229.6.md) | 0 |
+| [bbugyi200.apollo.sase-229.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-229.land/README.md) | [sase-229](README.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-telegram | [`sase-telegram@59ec2dd`](https://github.com/sase-org/sase-telegram/commit/59ec2dd9621ccc281452c7f23e3015ae6809f702) | feat(telegram): parse bead sections with column-0 headers and subsection support | [sase-229.5](sase-229.5.md) | 2026-12-21 16:06:44 EST |
