@@ -41,7 +41,9 @@ delta-fastpath: replace the dismissed-bundle bailout in _loading_delta_scaled.py
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-21z.2][1] | check notes and remaining work | 2 |
+| read-by | [agent:sase-21z.6--1][2] | Need whether delta-fastpath left public unused symbols on purpose | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21z.2/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-21z.6.md
 
 <!-- sase:referenced-by:end -->

@@ -15,7 +15,7 @@ cursor-adapter: move the core revision pin, add a thin changes_since facade, and
 
 - **Blocks:** [sase-21z.10](sase-21z.10.md) ◐ · ⧖ 2026-12-21
 - **Depends on:** [sase-21z.4](sase-21z.4.md) ✓ · ⧖ 2026-12-21
-- **Depends on:** [sase-21z.7](sase-21z.7.md) ◐ · ⧖ 2026-12-21
+- **Depends on:** [sase-21z.7](sase-21z.7.md) ✓ · ⧖ 2026-12-21
 - **Depends on:** [sase-21z.8](sase-21z.8.md) ✓ · ⧖ 2026-12-21
 
 ## Agents

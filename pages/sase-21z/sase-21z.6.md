@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-21z](README.md) / sase-21z.6
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.7g.plan](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.research.7g.plan.md) · **Assignee:** `sase-21z.6` · **Size:** medium
-**Created:** 2026-12-21 08:52:08 EST
+**Created:** 2026-12-21 08:52:08 EST · **Closed:** 2026-12-21 13:10:36 EST
 **Plan:** [202612/agents\_tab\_auto\_refresh.md](https://github.com/sase-org/sase--plans/blob/main/202612/agents_tab_auto_refresh.md)
 
 ## Description
@@ -19,10 +19,12 @@ watch-coverage: widen the watch-prune predicate to _LIVE_FILE_REFRESH_STATUSES w
 
 [2026-12-21T18:07:33Z · sase-21z.6--1] Verified: live/waiting/plan-review/STARTING rows keep inotify; 10-minute post-stop_time grace; in-flight-first 256-watch cap; wrapping 32-dir terminal poll of visible rows and session ancestors; first-obs seeds cache for terminal statuses; cache retains full terminal pool; quiet ticks schedule no reload. 47 focused tests passed; ruff/mypy on changed files clean; just fix green; epic-symbols none. just check lint (symvision) matches clean HEAD after sase-bob open (sase-21y + DismissedLookupIndex leftovers; URI misses were sase-20b). Parent epic and sase-21z.7 untouched.
 
+[2026-12-21T18:10:36Z · sase-21z.6--1] Closed by explicit `sase stitch create -B close` after create_commit landed a9815610f3 ("feat(ace): watch live, waiting, and recently finished Agents rows"). The commit author requested bead completion after verifying the bead scope. Reopen with `sase bead open sase-21z.6` if more work remains.
+
 ## Dependencies
 
 - **Depends on:** [sase-21z.5](sase-21z.5.md) ✓ · ⧖ 2026-12-21
-- **Blocks:** [sase-21z.7](sase-21z.7.md) ◐ · ⧖ 2026-12-21
+- **Blocks:** [sase-21z.7](sase-21z.7.md) ✓ · ⧖ 2026-12-21
 
 ## Agents
 
@@ -35,3 +37,15 @@ watch-coverage: widen the watch-prune predicate to _LIVE_FILE_REFRESH_STATUSES w
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`a981561`](https://github.com/sase-org/sase/commit/a9815610f36f22aa9512464112369804df9c33a5) | feat(ace): watch live, waiting, and recently finished Agents rows | [sase-21z.6](sase-21z.6.md) | 2026-12-21 13:09:49 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-21z.6--1][1] | Need the phase scope, notes, and design after just check failed | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-21z.6.md
+
+<!-- sase:referenced-by:end -->

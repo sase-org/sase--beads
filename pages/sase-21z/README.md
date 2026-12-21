@@ -35,8 +35,8 @@ Every loader-visible change to a visible local Agents row appears on its own wit
 | [sase-21z.3](sase-21z.3.md) | Give every piece of pending refresh work a runner | ✓ closed | medium | 2026-12-21 | 1 | 1 |
 | [sase-21z.4](sase-21z.4.md) | Make watcher death visible and the token probe see WAL commits | ✓ closed | medium | 2026-12-21 | 1 | 1 |
 | [sase-21z.5](sase-21z.5.md) | Apply queued exact deltas within seconds, including while composing a prompt | ✓ closed | medium | 2026-12-21 | 1 | 1 |
-| [sase-21z.6](sase-21z.6.md) | Watch all live, waiting, and recently finished rows | ◐ in_progress | medium | 2026-12-21 | 1 | 1 |
-| [sase-21z.7](sase-21z.7.md) | Turn capacity drift and project pulses into exact deltas | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
+| [sase-21z.6](sase-21z.6.md) | Watch all live, waiting, and recently finished rows | ✓ closed | medium | 2026-12-21 | 1 | 1 |
+| [sase-21z.7](sase-21z.7.md) | Turn capacity drift and project pulses into exact deltas | ✓ closed | medium | 2026-12-21 | 1 | 1 |
 | [sase-21z.8](sase-21z.8.md) | Add a content-only change cursor to the agent artifact index (sase-core) | ✓ closed | medium | 2026-12-21 | 1 | 1 |
 | [sase-21z.9](sase-21z.9.md) | Turn index drift into exact deltas through the change cursor | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
 
@@ -51,8 +51,8 @@ flowchart TD
     n4["sase-21z.3: Give every piece of pending refresh work a runner [closed]"]
     n5["sase-21z.4: Make watcher death visible and the token probe see WAL commits [closed]"]
     n6["sase-21z.5: Apply queued exact deltas within seconds, including while composing a prompt [closed]"]
-    n7["sase-21z.6: Watch all live, waiting, and recently finished rows [in_progress]"]
-    n8["sase-21z.7: Turn capacity drift and project pulses into exact deltas [in_progress]"]
+    n7["sase-21z.6: Watch all live, waiting, and recently finished rows [closed]"]
+    n8["sase-21z.7: Turn capacity drift and project pulses into exact deltas [closed]"]
     n9["sase-21z.8: Add a content-only change cursor to the agent artifact index (sase-core) [closed]"]
     n10["sase-21z.9: Turn index drift into exact deltas through the change cursor [in_progress]"]
     n0 --> n1
@@ -89,7 +89,7 @@ flowchart TD
 | [bbugyi200.athena.sase-21z.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21z.4/README.md) | [sase-21z.4](sase-21z.4.md) | 1 |
 | [bbugyi200.athena.sase-21z.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21z.5/README.md) | [sase-21z.5](sase-21z.5.md) | 1 |
 | [bbugyi200.athena.sase-21z.6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-21z.6.md) | [sase-21z.6](sase-21z.6.md) | 1 |
-| [bbugyi200.athena.sase-21z.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21z.7/README.md) | [sase-21z.7](sase-21z.7.md) | 0 |
+| [bbugyi200.athena.sase-21z.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21z.7/README.md) | [sase-21z.7](sase-21z.7.md) | 1 |
 | [bbugyi200.athena.sase-21z.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21z.8/README.md) | [sase-21z.8](sase-21z.8.md) | 1 |
 | [bbugyi200.athena.sase-21z.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21z.9/README.md) | [sase-21z.9](sase-21z.9.md) | 0 |
 | [bbugyi200.athena.sase-21z.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21z.land/README.md) | [sase-21z](README.md) | 0 |
@@ -105,6 +105,7 @@ flowchart TD
 | sase | [`8c849f8`](https://github.com/sase-org/sase/commit/8c849f8f5d5f24a2861b64558e96bc263a67744c) | fix(ace): keep the Agents watcher alive and WAL-aware | [sase-21z.4](sase-21z.4.md) | 2026-12-21 12:11:56 EST |
 | sase | [`bd0adf0`](https://github.com/sase-org/sase/commit/bd0adf0b14b949ad487444ae6d9160676bd6fd5e) | feat(ace): apply queued agent deltas from 1s countdown with bounded fast-path | [sase-21z.5](sase-21z.5.md) | 2026-12-21 12:17:18 EST |
 | sase | [`a981561`](https://github.com/sase-org/sase/commit/a9815610f36f22aa9512464112369804df9c33a5) | feat(ace): watch live, waiting, and recently finished Agents rows | [sase-21z.6](sase-21z.6.md) | 2026-12-21 13:09:49 EST |
+| sase | [`a16fe2a`](https://github.com/sase-org/sase/commit/a16fe2aeab15ccd0f8a0bc1e5954bc59ec445cd0) | feat(ace): feed self-heal sources into agent artifact delta queue | [sase-21z.7](sase-21z.7.md) | 2026-12-21 13:40:22 EST |
 
 <!-- sase:referenced-by:start -->
 
