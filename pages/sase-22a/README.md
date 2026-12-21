@@ -56,10 +56,11 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-22a](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-22a.md) | [sase-22a](README.md) | 1 |
+| [bbugyi200.athena.sase-22a](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-22a.md) | [sase-22a](README.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@0cc838b`](https://github.com/sase-org/sase-core/commit/0cc838bcdaac92e8b7c920e6a188f4bcbe73a1df) | feat(escalation): report strand recovery status | [sase-22a](README.md) | 2026-12-21 17:50:43 EST |
+| sase | [`24c6419`](https://github.com/sase-org/sase/commit/24c64195588b0e46a6dab54f24dfe7ccefacec8c) | feat(escalation): expose strand recovery in host completion | [sase-22a](README.md) | 2026-12-21 17:51:44 EST |
