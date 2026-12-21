@@ -16,7 +16,7 @@ One failed or interrupted split can never stall toobig_split for more than one s
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [sase-221.1](sase-221.1.md) | AXE typed dispatch fails fast on failed wait\_on predecessors | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
-| [sase-221.2](sase-221.2.md) | Code-swap-aware and schema-safe launch-admission coordinator | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
+| [sase-221.2](sase-221.2.md) | Code-swap-aware and schema-safe launch-admission coordinator | ✓ closed | medium | 2026-12-21 | 1 | 1 |
 | [sase-221.3](sase-221.3.md) | sase axe batch list/cancel and recovery timestamp backfill fix | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
 | [sase-221.4](sase-221.4.md) | split\_file macro Symvision hygiene | ✓ closed | small | 2026-12-21 | 1 | 1 |
 | [sase-221.5](sase-221.5.md) | Worst-first single-file toobig\_split queue in bugyi-chops plus athena config | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
@@ -28,7 +28,7 @@ One failed or interrupted split can never stall toobig_split for more than one s
 flowchart TD
     n0["sase-221: Unwedge toobig_split with fail-fast waits, swap-safe coordinators, and a single-file worst-first queue [in_progress]"]
     n1["sase-221.1: AXE typed dispatch fails fast on failed wait_on predecessors [in_progress]"]
-    n2["sase-221.2: Code-swap-aware and schema-safe launch-admission coordinator [in_progress]"]
+    n2["sase-221.2: Code-swap-aware and schema-safe launch-admission coordinator [closed]"]
     n3["sase-221.3: sase axe batch list/cancel and recovery timestamp backfill fix [in_progress]"]
     n4["sase-221.4: split_file macro Symvision hygiene [closed]"]
     n5["sase-221.5: Worst-first single-file toobig_split queue in bugyi-chops plus athena config [in_progress]"]
@@ -52,7 +52,7 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-221.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-221.1/README.md) | [sase-221.1](sase-221.1.md) | 0 |
-| [bbugyi200.athena.sase-221.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-221.2/README.md) | [sase-221.2](sase-221.2.md) | 0 |
+| [bbugyi200.athena.sase-221.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-221.2/README.md) | [sase-221.2](sase-221.2.md) | 1 |
 | [bbugyi200.athena.sase-221.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-221.3/README.md) | [sase-221.3](sase-221.3.md) | 0 |
 | [bbugyi200.athena.sase-221.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-221.4/README.md) | [sase-221.4](sase-221.4.md) | 1 |
 | [bbugyi200.athena.sase-221.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-221.5/README.md) | [sase-221.5](sase-221.5.md) | 0 |
@@ -64,3 +64,4 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`a024bf1`](https://github.com/sase-org/sase/commit/a024bf1e3272d1f2e664580db89cfd195a0c4490) | fix(macros): guide split file helper visibility | [sase-221.4](sase-221.4.md) | 2026-12-21 12:22:11 EST |
+| sase | [`1e0a539`](https://github.com/sase-org/sase/commit/1e0a539e6d4faf64605e76d34f17b98dee44ccc5) | feat(coordinator): make launch-admission coordinator swap-aware and schema-safe | [sase-221.2](sase-221.2.md) | 2026-12-21 12:24:38 EST |
