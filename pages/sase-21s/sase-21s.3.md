@@ -52,8 +52,8 @@ floor: land the floor config, statvfs preflight, refusal contract, bounded reuse
 ## Dependencies
 
 - **Depends on:** [sase-21s.1](sase-21s.1.md) ✓ · ⧖ 2026-12-20
-- **Blocks:** [sase-21s.4](sase-21s.4.md) ◐ · ⧖ 2026-12-20
-- **Blocks:** [sase-21s.7](sase-21s.7.md) ◐ · ⧖ 2026-12-20
+- **Blocks:** [sase-21s.4](sase-21s.4.md) ✓ · ⧖ 2026-12-20
+- **Blocks:** [sase-21s.7](sase-21s.7.md) ✓ · ⧖ 2026-12-20
 
 ## Agents
 

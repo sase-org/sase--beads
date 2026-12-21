@@ -21,7 +21,7 @@ core: re-key mirrors without user/machine, replace pin retirement with a pure ev
 
 ## Dependencies
 
-- **Blocks:** [sase-21s.4](sase-21s.4.md) ◐ · ⧖ 2026-12-20
+- **Blocks:** [sase-21s.4](sase-21s.4.md) ✓ · ⧖ 2026-12-20
 
 ## Agents
 

@@ -32,10 +32,10 @@ New on-demand opens never write below a host free-space floor. gh: and research 
 | [sase-21s.1](sase-21s.1.md) | Settle the superseded and stale beads | ✓ closed | xsmall | 2026-12-20 | 1 | 0 |
 | [sase-21s.2](sase-21s.2.md) | Mirror key and eviction policy in sase-core | ✓ closed | medium | 2026-12-20 | 1 | 1 |
 | [sase-21s.3](sase-21s.3.md) | Free-space floor and safe reuse in SASE | ✓ closed | medium | 2026-12-20 | 1 | 1 |
-| [sase-21s.4](sase-21s.4.md) | Bare mirror cache for gh opens | ◐ in_progress | medium | 2026-12-20 | 1 | 0 |
+| [sase-21s.4](sase-21s.4.md) | Bare mirror cache for gh opens | ✓ closed | medium | 2026-12-20 | 1 | 1 |
 | [sase-21s.5](sase-21s.5.md) | Research sidecar from the mirror | ◐ in_progress | medium | 2026-12-20 | 1 | 0 |
 | [sase-21s.6](sase-21s.6.md) | Mirror accounting, eviction and default-on | ◐ in_progress | medium | 2026-12-20 | 1 | 0 |
-| [sase-21s.7](sase-21s.7.md) | Machine floor on Apollo | ◐ in_progress | small | 2026-12-20 | 1 | 1 |
+| [sase-21s.7](sase-21s.7.md) | Machine floor on Apollo | ✓ closed | small | 2026-12-20 | 1 | 0 |
 | [sase-21s.8](sase-21s.8.md) | Matched fan-out on Apollo | ◐ in_progress | medium | 2026-12-20 | 1 | 0 |
 
 ## Lineage
@@ -46,10 +46,10 @@ flowchart TD
     n1["sase-21s.1: Settle the superseded and stale beads [closed]"]
     n2["sase-21s.2: Mirror key and eviction policy in sase-core [closed]"]
     n3["sase-21s.3: Free-space floor and safe reuse in SASE [closed]"]
-    n4["sase-21s.4: Bare mirror cache for gh opens [in_progress]"]
+    n4["sase-21s.4: Bare mirror cache for gh opens [closed]"]
     n5["sase-21s.5: Research sidecar from the mirror [in_progress]"]
     n6["sase-21s.6: Mirror accounting, eviction and default-on [in_progress]"]
-    n7["sase-21s.7: Machine floor on Apollo [in_progress]"]
+    n7["sase-21s.7: Machine floor on Apollo [closed]"]
     n8["sase-21s.8: Matched fan-out on Apollo [in_progress]"]
     n0 --> n1
     n0 --> n2
@@ -77,10 +77,10 @@ flowchart TD
 | [bbugyi200.athena.sase-21s.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21s.1/README.md) | [sase-21s.1](sase-21s.1.md) | 0 |
 | [bbugyi200.athena.sase-21s.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-21s.2.md) | [sase-21s.2](sase-21s.2.md) | 1 |
 | [bbugyi200.athena.sase-21s.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-21s.3.md) | [sase-21s.3](sase-21s.3.md) | 1 |
-| [bbugyi200.athena.sase-21s.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21s.4/README.md) | [sase-21s.4](sase-21s.4.md) | 0 |
+| [bbugyi200.athena.sase-21s.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-21s.4.md) | [sase-21s.4](sase-21s.4.md) | 1 |
 | [bbugyi200.athena.sase-21s.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21s.5/README.md) | [sase-21s.5](sase-21s.5.md) | 0 |
 | [bbugyi200.athena.sase-21s.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21s.6/README.md) | [sase-21s.6](sase-21s.6.md) | 0 |
-| [bbugyi200.athena.sase-21s.7](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-21s.7.md) | [sase-21s.7](sase-21s.7.md) | 1 |
+| [bbugyi200.athena.sase-21s.7](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-21s.7.md) | [sase-21s.7](sase-21s.7.md) | 0 |
 | [bbugyi200.athena.sase-21s.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21s.8/README.md) | [sase-21s.8](sase-21s.8.md) | 0 |
 | [bbugyi200.athena.sase-21s.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21s.land/README.md) | [sase-21s](README.md) | 0 |
 
@@ -90,7 +90,7 @@ flowchart TD
 |---|---|---|---|---|
 | sase-core | [`sase-core@b002857`](https://github.com/sase-org/sase-core/commit/b002857b86cafb81f75d74fb768ce1f10915d0c0) | feat(git-object-sharing): key disposable mirrors and decide LRU eviction | [sase-21s.2](sase-21s.2.md) | 2026-12-20 16:40:28 EST |
 | sase | [`5f80259`](https://github.com/sase-org/sase/commit/5f802599ca30496b20628dd9b22aada0cab572d5) | fix(repo): preflight on-demand clones without a host lock | [sase-21s.3](sase-21s.3.md) | 2026-12-20 18:32:59 EST |
-| chezmoi | [`chezmoi@f139387`](https://github.com/bbugyi200/dotfiles/commit/f139387092250f925489619229873636c7c59030) | feat(sase): set Apollo 20 GiB on-demand clone floor | [sase-21s.7](sase-21s.7.md) | 2026-12-21 09:32:00 EST |
+| sase | [`8fc0132`](https://github.com/sase-org/sase/commit/8fc013270b91cbae1f10961285ee42284281365a) | feat(workspace): add per-host bare Git mirror cache for gh: opens | [sase-21s.4](sase-21s.4.md) | 2026-12-21 10:27:49 EST |
 
 <!-- sase:referenced-by:start -->
 

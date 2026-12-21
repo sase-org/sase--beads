@@ -15,7 +15,7 @@ measure: run the matched cache-off vs cache-on research fan-out on Apollo, recor
 
 - **Depends on:** [sase-21s.5](sase-21s.5.md) ◐ · ⧖ 2026-12-20
 - **Depends on:** [sase-21s.6](sase-21s.6.md) ◐ · ⧖ 2026-12-20
-- **Depends on:** [sase-21s.7](sase-21s.7.md) ◐ · ⧖ 2026-12-20
+- **Depends on:** [sase-21s.7](sase-21s.7.md) ✓ · ⧖ 2026-12-20
 
 ## Agents
 
