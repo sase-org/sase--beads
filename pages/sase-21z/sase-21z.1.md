@@ -23,7 +23,7 @@ rr-witness: log one refresh.manual_fixed JSONL event per visible row that a manu
 
 ## Dependencies
 
-- **Blocks:** [sase-21z.2](sase-21z.2.md) ◐ · ⧖ 2026-12-21
+- **Blocks:** [sase-21z.2](sase-21z.2.md) ✓ · ⧖ 2026-12-21
 - **Blocks:** [sase-21z.3](sase-21z.3.md) ◐ · ⧖ 2026-12-21
 - **Blocks:** [sase-21z.4](sase-21z.4.md) ◐ · ⧖ 2026-12-21
 
@@ -38,3 +38,15 @@ rr-witness: log one refresh.manual_fixed JSONL event per visible row that a manu
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`0a1e023`](https://github.com/sase-org/sase/commit/0a1e0236c33ee5c6df73aec48378cef4ec6b6f00) | feat(ace): record Agents-tab rows a manual refresh has to fix | [sase-21z.1](sase-21z.1.md) | 2026-12-21 10:30:24 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-21z.1--1][1] | Need the phase scope, notes, and whether remaining work was recorded after just check failed | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-21z.1.md
+
+<!-- sase:referenced-by:end -->
