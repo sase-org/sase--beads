@@ -32,3 +32,15 @@ core-cursor: in the linked sase-core repo, add change_seq, tombstones, a monoton
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@e6fec6a`](https://github.com/sase-org/sase-core/commit/e6fec6aff86de055e8408649b96514c365e6a3d7) | feat(agent-scan): add content change cursor to artifact index | [sase-21z.8](sase-21z.8.md) | 2026-12-21 09:41:57 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-21z.8][1] | Need the phase scope, design file, decisions, and prior notes before doing work | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21z.8/README.md
+
+<!-- sase:referenced-by:end -->

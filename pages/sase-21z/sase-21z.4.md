@@ -13,7 +13,7 @@ watcher-integrity: base _watcher_active() on thread liveness, keep callback erro
 
 ## Dependencies
 
-- **Depends on:** [sase-21z.1](sase-21z.1.md) ◐ · ⧖ 2026-12-21
+- **Depends on:** [sase-21z.1](sase-21z.1.md) ✓ · ⧖ 2026-12-21
 - **Blocks:** [sase-21z.9](sase-21z.9.md) ◐ · ⧖ 2026-12-21
 
 ## Agents

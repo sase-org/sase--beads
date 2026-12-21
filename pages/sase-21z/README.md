@@ -27,7 +27,7 @@ Every loader-visible change to a visible local Agents row appears on its own wit
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [sase-21z.1](sase-21z.1.md) | Record every row a manual refresh fixes | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
+| [sase-21z.1](sase-21z.1.md) | Record every row a manual refresh fixes | ✓ closed | medium | 2026-12-21 | 1 | 1 |
 | [sase-21z.10](sase-21z.10.md) | Measure the epic against R1 and R3 and record follow-ups | ◐ in_progress | small | 2026-12-21 | 1 | 0 |
 | [sase-21z.2](sase-21z.2.md) | Bring back the delta-scaled fast path under a large dismissed snapshot | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
 | [sase-21z.3](sase-21z.3.md) | Give every piece of pending refresh work a runner | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
@@ -43,7 +43,7 @@ Every loader-visible change to a visible local Agents row appears on its own wit
 ```mermaid
 flowchart TD
     n0["sase-21z: Agents tab auto-refresh converges without `rr` [in_progress]"]
-    n1["sase-21z.1: Record every row a manual refresh fixes [in_progress]"]
+    n1["sase-21z.1: Record every row a manual refresh fixes [closed]"]
     n2["sase-21z.10: Measure the epic against R1 and R3 and record follow-ups [in_progress]"]
     n3["sase-21z.2: Bring back the delta-scaled fast path under a large dismissed snapshot [in_progress]"]
     n4["sase-21z.3: Give every piece of pending refresh work a runner [in_progress]"]
@@ -80,7 +80,7 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-21z.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-21z.1.md) | [sase-21z.1](sase-21z.1.md) | 0 |
+| [bbugyi200.athena.sase-21z.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-21z.1.md) | [sase-21z.1](sase-21z.1.md) | 1 |
 | [bbugyi200.athena.sase-21z.10](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21z.10/README.md) | [sase-21z.10](sase-21z.10.md) | 0 |
 | [bbugyi200.athena.sase-21z.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21z.2/README.md) | [sase-21z.2](sase-21z.2.md) | 0 |
 | [bbugyi200.athena.sase-21z.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21z.3/README.md) | [sase-21z.3](sase-21z.3.md) | 0 |
@@ -97,3 +97,4 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@e6fec6a`](https://github.com/sase-org/sase-core/commit/e6fec6aff86de055e8408649b96514c365e6a3d7) | feat(agent-scan): add content change cursor to artifact index | [sase-21z.8](sase-21z.8.md) | 2026-12-21 09:41:57 EST |
+| sase | [`0a1e023`](https://github.com/sase-org/sase/commit/0a1e0236c33ee5c6df73aec48378cef4ec6b6f00) | feat(ace): record Agents-tab rows a manual refresh has to fix | [sase-21z.1](sase-21z.1.md) | 2026-12-21 10:30:24 EST |

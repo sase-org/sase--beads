@@ -13,7 +13,7 @@ delta-fastpath: replace the dismissed-bundle bailout in _loading_delta_scaled.py
 
 ## Dependencies
 
-- **Depends on:** [sase-21z.1](sase-21z.1.md) ◐ · ⧖ 2026-12-21
+- **Depends on:** [sase-21z.1](sase-21z.1.md) ✓ · ⧖ 2026-12-21
 - **Blocks:** [sase-21z.5](sase-21z.5.md) ◐ · ⧖ 2026-12-21
 
 ## Agents
