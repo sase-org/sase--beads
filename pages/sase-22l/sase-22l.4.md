@@ -14,3 +14,9 @@ update-path: resolve just and put the cargo bin directory on the Rust rebuild st
 ## Dependencies
 
 - **Depends on:** [sase-22l.1](sase-22l.1.md) ◐ · ⧖ 2026-12-21
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-22l.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-22l.4/README.md) | [sase-22l.4](sase-22l.4.md) | 0 |

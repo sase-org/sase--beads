@@ -10,3 +10,9 @@
 ## Description
 
 rust-cache: make the chezmoi rustc wrapper fall back to the real compiler when sccache itself fails, pin a durable server temp directory, and check whether athena still needs recovery (sase-1sp).
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-22l.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-22l.2/README.md) | [sase-22l.2](sase-22l.2.md) | 0 |

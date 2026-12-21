@@ -14,3 +14,9 @@ update-lock: make sase run adopt and release the guarded-exec lock handoff so es
 ## Dependencies
 
 - **Depends on:** [sase-22l.1](sase-22l.1.md) ◐ · ⧖ 2026-12-21
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-22l.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-22l.3/README.md) | [sase-22l.3](sase-22l.3.md) | 0 |

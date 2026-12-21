@@ -15,11 +15,11 @@ Master CI is green again, Rust builds and sase update work on every host, and th
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [sase-22l.1](sase-22l.1.md) | Clear every deterministic failure on the master tip | ◐ in_progress | small | 2026-12-21 | 0 | 0 |
-| [sase-22l.2](sase-22l.2.md) | Stop a broken sccache server from failing Rust builds | ◐ in_progress | medium | 2026-12-21 | 0 | 0 |
-| [sase-22l.3](sase-22l.3.md) | Release the code-swap lock once a strand escalation has launched | ◐ in_progress | medium | 2026-12-21 | 0 | 0 |
-| [sase-22l.4](sase-22l.4.md) | Find just and cargo when sase update runs over non-login SSH | ◐ in_progress | small | 2026-12-21 | 0 | 0 |
-| [sase-22l.5](sase-22l.5.md) | Fix the replayed-launch error and the escalation job timeouts | ◐ in_progress | medium | 2026-12-21 | 0 | 0 |
+| [sase-22l.1](sase-22l.1.md) | Clear every deterministic failure on the master tip | ◐ in_progress | small | 2026-12-21 | 1 | 1 |
+| [sase-22l.2](sase-22l.2.md) | Stop a broken sccache server from failing Rust builds | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
+| [sase-22l.3](sase-22l.3.md) | Release the code-swap lock once a strand escalation has launched | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
+| [sase-22l.4](sase-22l.4.md) | Find just and cargo when sase update runs over non-login SSH | ◐ in_progress | small | 2026-12-21 | 1 | 0 |
+| [sase-22l.5](sase-22l.5.md) | Fix the replayed-launch error and the escalation job timeouts | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
 
 ## Lineage
 
@@ -40,3 +40,20 @@ flowchart TD
     n1 -.-> n4
     n1 -.-> n5
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-22l.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-22l.1/README.md) | [sase-22l.1](sase-22l.1.md) | 1 |
+| [bbugyi200.athena.sase-22l.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-22l.2/README.md) | [sase-22l.2](sase-22l.2.md) | 0 |
+| [bbugyi200.athena.sase-22l.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-22l.3/README.md) | [sase-22l.3](sase-22l.3.md) | 0 |
+| [bbugyi200.athena.sase-22l.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-22l.4/README.md) | [sase-22l.4](sase-22l.4.md) | 0 |
+| [bbugyi200.athena.sase-22l.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-22l.5/README.md) | [sase-22l.5](sase-22l.5.md) | 0 |
+| [bbugyi200.athena.sase-22l.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-22l.land/README.md) | [sase-22l](README.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`a0663e4`](https://github.com/sase-org/sase/commit/a0663e443df5d70d502b5746f18b658e36cf2082) | fix(master): begin deterministic failure cleanup | [sase-22l.1](sase-22l.1.md) | 2026-12-21 18:02:06 EST |
