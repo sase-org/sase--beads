@@ -25,4 +25,10 @@ wait-fail-fast: in the AXE typed-admission dispatcher, skip a structured wait_on
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-221.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-221.1/README.md) | [sase-221.1](sase-221.1.md) | 0 |
+| [bbugyi200.athena.sase-221.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-221.1/README.md) | [sase-221.1](sase-221.1.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`36def9c`](https://github.com/sase-org/sase/commit/36def9cf363d0628c21e09801016b66bcf97d117) | fix(axe): fail fast on failed typed waits | [sase-221.1](sase-221.1.md) | 2026-12-21 12:39:34 EST |
