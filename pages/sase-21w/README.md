@@ -2,9 +2,29 @@
 
 [Bead Pages](../README.md) / sase-21w
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ⨯ bug
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.1pg](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1pg/README.md) · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ⨯ bug
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.1pg](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1pg/README.md) · **Assignee:** `sase-21w` · **Size:** large
 **Created:** 2026-12-21 07:33:37 EST
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:sase-1sh][1] | Earlier shape: staged monitor from a failed turn never adopted; its fix added the readopt path this bug follows |
+| related | [bead:sase-1v3][2] | Session failure rollup is being ported to sase-core; the supersede rule may need to move there |
+| related | [bead:sase-21s.3][3] | Live instance: notes #9 and #11 document the stuck session |
+| related | [bead:sase-21x][4] | Both use the CLI session classifier, but sase-21x has two monitor turns and no failed agent or readoption. |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1sh/README.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-1v3/README.md
+[3]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-21s/sase-21s.3.md
+[4]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-21x/README.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -70,5 +90,29 @@ Session %w waiters never release after a readopt; sase-21s froze 6 agents for 13
 
 ```mermaid
 flowchart TD
-    n0["sase-21w: Readopted held monitor never supersedes its failed turn, so session waiters stay WAITING forever [open]"]
+    n0["sase-21w: Readopted held monitor never supersedes its failed turn, so session waiters stay WAITING forever [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-21w](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-21w.md) | [sase-21w](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@31f25a4`](https://github.com/sase-org/sase-core/commit/31f25a441af798baeb4a2e2e0bc1ff7389f9a689) | feat(staged-handoff): decide readopted monitor supersession | [sase-21w](README.md) | 2026-12-21 10:27:35 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:1pg][1] | Verify which links and status landed after timeout | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1pg/README.md
+
+<!-- sase:referenced-by:end -->
