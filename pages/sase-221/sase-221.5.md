@@ -27,10 +27,4 @@ toobig-queue: in bugyi-chops, drop wait_on chaining, sort worst-first, add max_p
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-221.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-221.5/README.md) | [sase-221.5](sase-221.5.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| chezmoi | [`chezmoi@7d0a4f7`](https://github.com/bbugyi200/dotfiles/commit/7d0a4f79d29a18aaed6511f8032bdfa1c7eee148) | feat(athena): run toobig\_split every 10 minutes with one proposal | [sase-221.5](sase-221.5.md) | 2026-12-21 12:39:47 EST |
+| [bbugyi200.athena.sase-221.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-221.5/README.md) | [sase-221.5](sase-221.5.md) | 0 |

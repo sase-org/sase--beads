@@ -20,7 +20,13 @@ batch-cli: add sase axe batch list and cancel over the existing chop-batch store
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-221.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-221.3/README.md) | [sase-221.3](sase-221.3.md) | 0 |
+| [bbugyi200.athena.sase-221.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-221.3.md) | [sase-221.3](sase-221.3.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`f533b0b`](https://github.com/sase-org/sase/commit/f533b0bd820cf9634feba1e4b20abf68c69b9297) | feat(axe): add batch list/cancel commands and fix recovery backfill timestamps | [sase-221.3](sase-221.3.md) | 2026-12-21 12:45:08 EST |
 
 <!-- sase:referenced-by:start -->
 
