@@ -97,13 +97,14 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-21w](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-21w.md) | [sase-21w](README.md) | 1 |
+| [bbugyi200.athena.sase-21w](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-21w.md) | [sase-21w](README.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@31f25a4`](https://github.com/sase-org/sase-core/commit/31f25a441af798baeb4a2e2e0bc1ff7389f9a689) | feat(staged-handoff): decide readopted monitor supersession | [sase-21w](README.md) | 2026-12-21 10:27:35 EST |
+| sase | [`f8f0a08`](https://github.com/sase-org/sase/commit/f8f0a085375e9807c32bdc749c716b32687e5012) | feat(wait): release session waits after readopted monitor succeeds | [sase-21w](README.md) | 2026-12-21 10:28:36 EST |
 
 <!-- sase:referenced-by:start -->
 
