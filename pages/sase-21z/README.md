@@ -102,7 +102,7 @@ flowchart TD
 | [bbugyi200.athena.sase-21z.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21z.7/README.md) | [sase-21z.7](sase-21z.7.md) | 1 |
 | [bbugyi200.athena.sase-21z.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21z.8/README.md) | [sase-21z.8](sase-21z.8.md) | 1 |
 | [bbugyi200.athena.sase-21z.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21z.9/README.md) | [sase-21z.9](sase-21z.9.md) | 1 |
-| [bbugyi200.athena.sase-21z.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21z.land/README.md) | [sase-21z](README.md) | 1 |
+| [bbugyi200.athena.sase-21z.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21z.land/README.md) | [sase-21z](README.md) | 2 |
 
 ## Commits
 
@@ -118,6 +118,7 @@ flowchart TD
 | sase | [`a16fe2a`](https://github.com/sase-org/sase/commit/a16fe2aeab15ccd0f8a0bc1e5954bc59ec445cd0) | feat(ace): feed self-heal sources into agent artifact delta queue | [sase-21z.7](sase-21z.7.md) | 2026-12-21 13:40:22 EST |
 | sase | [`e5749d1`](https://github.com/sase-org/sase/commit/e5749d15ae01bc3abe136f24128b5abcffbefd2d) | feat(ace): route agent index drift through change cursor | [sase-21z.9](sase-21z.9.md) | 2026-12-21 14:35:05 EST |
 | sase | [`8b050c9`](https://github.com/sase-org/sase/commit/8b050c90ac22c256d172ec9e9769fc17c4e8e3ad) | fix(ace): land sase-21z Agents auto-refresh leftovers | [sase-21z](README.md) | 2026-12-21 16:40:36 EST |
+| sase--plans | [`sase--plans@3315223`](https://github.com/sase-org/sase--plans/commit/331522395655a6741047f74fdee2e3d4d0d9250a) | chore(plans): mark agents\_tab\_auto\_refresh plan done | [sase-21z](README.md) | 2026-12-21 16:41:32 EST |
 
 <!-- sase:referenced-by:start -->
 
