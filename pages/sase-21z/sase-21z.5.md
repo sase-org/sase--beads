@@ -14,7 +14,7 @@ delta-latency: apply queued exact deltas from the 1 s countdown, drain when load
 ## Dependencies
 
 - **Depends on:** [sase-21z.2](sase-21z.2.md) ✓ · ⧖ 2026-12-21
-- **Depends on:** [sase-21z.3](sase-21z.3.md) ◐ · ⧖ 2026-12-21
+- **Depends on:** [sase-21z.3](sase-21z.3.md) ✓ · ⧖ 2026-12-21
 - **Blocks:** [sase-21z.6](sase-21z.6.md) ◐ · ⧖ 2026-12-21
 
 ## Agents

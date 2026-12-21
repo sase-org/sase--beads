@@ -33,3 +33,15 @@ delta-fastpath: replace the dismissed-bundle bailout in _loading_delta_scaled.py
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`df38707`](https://github.com/sase-org/sase/commit/df38707f9febea3e41b0c3a0ca85bf04b9097099) | feat(agents): delta-scaled fast path for dismissed bundles | [sase-21z.2](sase-21z.2.md) | 2026-12-21 11:13:51 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-21z.2][1] | check notes and remaining work | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21z.2/README.md
+
+<!-- sase:referenced-by:end -->
