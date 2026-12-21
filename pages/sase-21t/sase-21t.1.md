@@ -25,7 +25,7 @@ gate-fixes: land one commit that clears the lint, shard 1, shard 4 (Python 3.12)
 
 ## Dependencies
 
-- **Blocks:** [sase-21t.2](sase-21t.2.md) ◐ · ⧖ 2026-12-20
+- **Blocks:** [sase-21t.2](sase-21t.2.md) ✓ · ⧖ 2026-12-20
 - **Blocks:** [sase-21t.3](sase-21t.3.md) ◐ · ⧖ 2026-12-20
 
 ## Agents
@@ -47,7 +47,9 @@ gate-fixes: land one commit that clears the lint, shard 1, shard 4 (Python 3.12)
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:1pb--code][1] | Check if the ongoing Master Gate repair includes the xprompts_enabled literal in test_directive_edit.py | 1 |
+| read-by | [agent:sase-21t.1][2] | Need the phase scope and design file | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.1pb.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21t.1/README.md
 
 <!-- sase:referenced-by:end -->

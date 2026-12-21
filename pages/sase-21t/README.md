@@ -34,7 +34,7 @@ Master Gate and the scheduled Full CI are green on a master tip that contains th
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [sase-21t.1](sase-21t.1.md) | Repair the four deterministic Master Gate failures | ✓ closed | small | 2026-12-20 | 1 | 1 |
-| [sase-21t.2](sase-21t.2.md) | Make the scheduled Full CI visual-test job green | ◐ in_progress | medium | 2026-12-20 | 1 | 0 |
+| [sase-21t.2](sase-21t.2.md) | Make the scheduled Full CI visual-test job green | ✓ closed | medium | 2026-12-20 | 1 | 1 |
 | [sase-21t.3](sase-21t.3.md) | Verify green CI on the repaired master tip and answer the qualification gate | ◐ in_progress | small | 2026-12-20 | 1 | 0 |
 
 ## Lineage
@@ -43,7 +43,7 @@ Master Gate and the scheduled Full CI are green on a master tip that contains th
 flowchart TD
     n0["sase-21t: Repair master CI and answer the SASE 0.19.1 qualification gate [in_progress]"]
     n1["sase-21t.1: Repair the four deterministic Master Gate failures [closed]"]
-    n2["sase-21t.2: Make the scheduled Full CI visual-test job green [in_progress]"]
+    n2["sase-21t.2: Make the scheduled Full CI visual-test job green [closed]"]
     n3["sase-21t.3: Verify green CI on the repaired master tip and answer the qualification gate [in_progress]"]
     n0 --> n1
     n0 --> n2
@@ -58,7 +58,7 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-21t.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21t.1/README.md) | [sase-21t.1](sase-21t.1.md) | 1 |
-| [bbugyi200.athena.sase-21t.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21t.2/README.md) | [sase-21t.2](sase-21t.2.md) | 0 |
+| [bbugyi200.athena.sase-21t.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21t.2/README.md) | [sase-21t.2](sase-21t.2.md) | 1 |
 | [bbugyi200.athena.sase-21t.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21t.3/README.md) | [sase-21t.3](sase-21t.3.md) | 0 |
 | [bbugyi200.athena.sase-21t.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21t.land/README.md) | [sase-21t](README.md) | 0 |
 
@@ -67,6 +67,7 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`ad4fc94`](https://github.com/sase-org/sase/commit/ad4fc94acb6461d06fe43150424a3aede3adf8c3) | fix(ci): repair Master Gate tests and defer commit work on TUI startup | [sase-21t.1](sase-21t.1.md) | 2026-12-20 17:52:14 EST |
+| sase | [`ff4ca2e`](https://github.com/sase-org/sase/commit/ff4ca2e262da8603fb1d517b008c7b9d28da9830) | fix(tui): repair Full CI visual-test and keep named procs off pending SASE CONTEXT lanes | [sase-21t.2](sase-21t.2.md) | 2026-12-20 22:20:52 EST |
 
 <!-- sase:referenced-by:start -->
 

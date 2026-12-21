@@ -14,7 +14,7 @@ reply-gate: verification and gate answer only, so no commit is expected. Confirm
 ## Dependencies
 
 - **Depends on:** [sase-21t.1](sase-21t.1.md) ✓ · ⧖ 2026-12-20
-- **Depends on:** [sase-21t.2](sase-21t.2.md) ◐ · ⧖ 2026-12-20
+- **Depends on:** [sase-21t.2](sase-21t.2.md) ✓ · ⧖ 2026-12-20
 
 ## Agents
 
