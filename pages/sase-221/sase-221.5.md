@@ -14,3 +14,9 @@ toobig-queue: in bugyi-chops, drop wait_on chaining, sort worst-first, add max_p
 ## Dependencies
 
 - **Blocks:** [sase-221.6](sase-221.6.md) ◐ · ⧖ 2026-12-21
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-221.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-221.5/README.md) | [sase-221.5](sase-221.5.md) | 0 |

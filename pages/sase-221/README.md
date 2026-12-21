@@ -15,12 +15,12 @@ One failed or interrupted split can never stall toobig_split for more than one s
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [sase-221.1](sase-221.1.md) | AXE typed dispatch fails fast on failed wait\_on predecessors | ◐ in_progress | medium | 2026-12-21 | 0 | 0 |
-| [sase-221.2](sase-221.2.md) | Code-swap-aware and schema-safe launch-admission coordinator | ◐ in_progress | medium | 2026-12-21 | 0 | 0 |
-| [sase-221.3](sase-221.3.md) | sase axe batch list/cancel and recovery timestamp backfill fix | ◐ in_progress | medium | 2026-12-21 | 0 | 0 |
-| [sase-221.4](sase-221.4.md) | split\_file macro Symvision hygiene | ◐ in_progress | small | 2026-12-21 | 0 | 0 |
-| [sase-221.5](sase-221.5.md) | Worst-first single-file toobig\_split queue in bugyi-chops plus athena config | ◐ in_progress | medium | 2026-12-21 | 0 | 0 |
-| [sase-221.6](sase-221.6.md) | Deploy on athena and cancel the wedged toobig-bh batch | ◐ in_progress | small | 2026-12-21 | 0 | 0 |
+| [sase-221.1](sase-221.1.md) | AXE typed dispatch fails fast on failed wait\_on predecessors | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
+| [sase-221.2](sase-221.2.md) | Code-swap-aware and schema-safe launch-admission coordinator | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
+| [sase-221.3](sase-221.3.md) | sase axe batch list/cancel and recovery timestamp backfill fix | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
+| [sase-221.4](sase-221.4.md) | split\_file macro Symvision hygiene | ✓ closed | small | 2026-12-21 | 1 | 1 |
+| [sase-221.5](sase-221.5.md) | Worst-first single-file toobig\_split queue in bugyi-chops plus athena config | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
+| [sase-221.6](sase-221.6.md) | Deploy on athena and cancel the wedged toobig-bh batch | ◐ in_progress | small | 2026-12-21 | 1 | 0 |
 
 ## Lineage
 
@@ -30,7 +30,7 @@ flowchart TD
     n1["sase-221.1: AXE typed dispatch fails fast on failed wait_on predecessors [in_progress]"]
     n2["sase-221.2: Code-swap-aware and schema-safe launch-admission coordinator [in_progress]"]
     n3["sase-221.3: sase axe batch list/cancel and recovery timestamp backfill fix [in_progress]"]
-    n4["sase-221.4: split_file macro Symvision hygiene [in_progress]"]
+    n4["sase-221.4: split_file macro Symvision hygiene [closed]"]
     n5["sase-221.5: Worst-first single-file toobig_split queue in bugyi-chops plus athena config [in_progress]"]
     n6["sase-221.6: Deploy on athena and cancel the wedged toobig-bh batch [in_progress]"]
     n0 --> n1
@@ -46,3 +46,21 @@ flowchart TD
     n4 -.-> n6
     n5 -.-> n6
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-221.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-221.1/README.md) | [sase-221.1](sase-221.1.md) | 0 |
+| [bbugyi200.athena.sase-221.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-221.2/README.md) | [sase-221.2](sase-221.2.md) | 0 |
+| [bbugyi200.athena.sase-221.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-221.3/README.md) | [sase-221.3](sase-221.3.md) | 0 |
+| [bbugyi200.athena.sase-221.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-221.4/README.md) | [sase-221.4](sase-221.4.md) | 1 |
+| [bbugyi200.athena.sase-221.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-221.5/README.md) | [sase-221.5](sase-221.5.md) | 0 |
+| [bbugyi200.athena.sase-221.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-221.6/README.md) | [sase-221.6](sase-221.6.md) | 0 |
+| [bbugyi200.athena.sase-221.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-221.land/README.md) | [sase-221](README.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`a024bf1`](https://github.com/sase-org/sase/commit/a024bf1e3272d1f2e664580db89cfd195a0c4490) | fix(macros): guide split file helper visibility | [sase-221.4](sase-221.4.md) | 2026-12-21 12:22:11 EST |
