@@ -28,7 +28,7 @@ research: materialize research sidecars from the mirror instead of --reference-i
 ## Dependencies
 
 - **Depends on:** [sase-21s.4](sase-21s.4.md) ✓ · ⧖ 2026-12-20
-- **Blocks:** [sase-21s.8](sase-21s.8.md) ◐ · ⧖ 2026-12-20
+- **Blocks:** [sase-21s.8](sase-21s.8.md) ✓ · ⧖ 2026-12-20
 
 ## Agents
 

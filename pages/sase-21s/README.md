@@ -36,7 +36,7 @@ New on-demand opens never write below a host free-space floor. gh: and research 
 | [sase-21s.5](sase-21s.5.md) | Research sidecar from the mirror | ✓ closed | medium | 2026-12-20 | 1 | 1 |
 | [sase-21s.6](sase-21s.6.md) | Mirror accounting, eviction and default-on | ✓ closed | medium | 2026-12-20 | 1 | 2 |
 | [sase-21s.7](sase-21s.7.md) | Machine floor on Apollo | ✓ closed | small | 2026-12-20 | 1 | 1 |
-| [sase-21s.8](sase-21s.8.md) | Matched fan-out on Apollo | ◐ in_progress | medium | 2026-12-20 | 1 | 1 |
+| [sase-21s.8](sase-21s.8.md) | Matched fan-out on Apollo | ✓ closed | medium | 2026-12-20 | 1 | 2 |
 
 ## Lineage
 
@@ -50,7 +50,7 @@ flowchart TD
     n5["sase-21s.5: Research sidecar from the mirror [closed]"]
     n6["sase-21s.6: Mirror accounting, eviction and default-on [closed]"]
     n7["sase-21s.7: Machine floor on Apollo [closed]"]
-    n8["sase-21s.8: Matched fan-out on Apollo [in_progress]"]
+    n8["sase-21s.8: Matched fan-out on Apollo [closed]"]
     n0 --> n1
     n0 --> n2
     n0 --> n3
@@ -81,7 +81,7 @@ flowchart TD
 | [bbugyi200.athena.sase-21s.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21s.5/README.md) | [sase-21s.5](sase-21s.5.md) | 1 |
 | [bbugyi200.athena.sase-21s.6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-21s.6.md) | [sase-21s.6](sase-21s.6.md) | 2 |
 | [bbugyi200.athena.sase-21s.7](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-21s.7.md) | [sase-21s.7](sase-21s.7.md) | 1 |
-| [bbugyi200.athena.sase-21s.8](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-21s.8.md) | [sase-21s.8](sase-21s.8.md) | 1 |
+| [bbugyi200.athena.sase-21s.8](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-21s.8.md) | [sase-21s.8](sase-21s.8.md) | 2 |
 | [bbugyi200.athena.sase-21s.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21s.land/README.md) | [sase-21s](README.md) | 0 |
 
 ## Commits
@@ -96,6 +96,7 @@ flowchart TD
 | sase | [`bb853e8`](https://github.com/sase-org/sase/commit/bb853e8498dcea2647132ad93e1b8a7e0a280239) | fix(git-mirror): report reclaimed bytes per eviction and cover cleanup audits | [sase-21s.6](sase-21s.6.md) | 2026-12-21 12:05:28 EST |
 | sase | [`def619b`](https://github.com/sase-org/sase/commit/def619b3eba042286f23700e2fa4f50012857224) | feat(sdd): serve research sidecars from the per-host Git mirror | [sase-21s.5](sase-21s.5.md) | 2026-12-21 13:41:41 EST |
 | chezmoi | [`chezmoi@597a9a4`](https://github.com/bbugyi200/dotfiles/commit/597a9a41491df60882ab6b20c3dd5db6a44313c1) | feat(sase): cap Apollo git mirror cache at 10 GiB | [sase-21s.8](sase-21s.8.md) | 2026-12-21 14:08:05 EST |
+| chezmoi | [`chezmoi@db93ce7`](https://github.com/bbugyi200/dotfiles/commit/db93ce71031d77583bd15145a30e620f6760a5d5) | docs(sase): record Apollo git-mirror-cache keep after matched fan-out | [sase-21s.8](sase-21s.8.md) | 2026-12-21 14:22:47 EST |
 
 <!-- sase:referenced-by:start -->
 
