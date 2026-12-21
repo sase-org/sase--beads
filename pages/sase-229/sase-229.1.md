@@ -19,7 +19,7 @@ core-sections: in sase-core, add the section field role, the quoted_data flag, t
 
 ## Dependencies
 
-- **Blocks:** [sase-229.2](sase-229.2.md) ◐ · ⧖ 2026-12-21
+- **Blocks:** [sase-229.2](sase-229.2.md) ✓ · ⧖ 2026-12-21
 
 ## Agents
 
@@ -32,3 +32,15 @@ core-sections: in sase-core, add the section field role, the quoted_data flag, t
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@b654bc7`](https://github.com/sase-org/sase-core/commit/b654bc7b936e00e9b204e8586481803a472bbfa6) | feat: add task-type section role, quoted data, search, and mobile wire | [sase-229.1](sase-229.1.md) | 2026-12-21 17:31:08 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-229.1][1] | Confirm the phase bead stayed closed after finalizer keep on the linked repo | 3 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-229.1/README.md
+
+<!-- sase:referenced-by:end -->

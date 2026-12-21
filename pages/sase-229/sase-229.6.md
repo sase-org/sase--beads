@@ -13,7 +13,7 @@ bob-writer: in sase-bob, write bob_task and requested_changes behind a host capa
 
 ## Dependencies
 
-- **Depends on:** [sase-229.2](sase-229.2.md) ◐ · ⧖ 2026-12-21
+- **Depends on:** [sase-229.2](sase-229.2.md) ✓ · ⧖ 2026-12-21
 - **Depends on:** [sase-229.3](sase-229.3.md) ◐ · ⧖ 2026-12-21
 - **Depends on:** [sase-229.4](sase-229.4.md) ◐ · ⧖ 2026-12-21
 - **Depends on:** [sase-229.5](sase-229.5.md) ✓ · ⧖ 2026-12-21
