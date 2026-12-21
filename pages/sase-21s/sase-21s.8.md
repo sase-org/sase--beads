@@ -19,6 +19,8 @@ measure: run the matched cache-off vs cache-on research fan-out on Apollo, recor
 
 [2026-12-21T19:20:49Z · sase-21s.8--1] Matched Apollo fan-out 2026-12-21 passed at sase def619b3eba042286f23700e2fa4f50012857224 (0.19.0+778.gdef619b3e) and sase-core-rs 8281196d768b0c223cb788e009bfb3e5c7a6d5d7 (0.46.14). Overlay keep: git_mirror_cache default true, cap 10737418240 applied at chezmoi 597a9a41; floor 21474836480. Peak 101273600 cache-on vs 116137984 cache-off; warm research 0.759s/0.739s; fsck --full and historical blobs after cache delete; origins sase-core/sase-github/sase-spotify--research; no alternates; shared pack inode 319939 nlink=3. Athena floor stays 0. Record apollo/git-clone-sharing-2026-12-21.md.
 
+[2026-12-21T19:37:21Z · sase-21s.8--2] Exact-SHA GitHub checks red on 3763e00d3fcd4df6521081c1dab22912169ccfbb (docs(apollo): record 2026-12-21 git mirror cache fan-out). Workflow checks run 50879834272 failed; job checks, step Repository checks (root README Checks list). Failing test: hosts/athena/root-cron/tests/test_boundary.py::BackupVerifierAndExerciseTests.test_verifier_requires_flock_and_executable_start_epoch_lines (AssertionError: verify.check_content() is False). Same failure already red on previous origin/main 48bc0354ffb2348b00b803941611eea5c9002d05 (run 50674968993). Docs-only SHA; no reopen of sase-21s.8. https://github.com/bbugyi200/tailnet/actions/runs/50879834272
+
 ## Dependencies
 
 - **Depends on:** [sase-21s.5](sase-21s.5.md) ✓ · ⧖ 2026-12-20
@@ -45,7 +47,9 @@ measure: run the matched cache-off vs cache-on research fan-out on Apollo, recor
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:1pg][1] | Assess whether the sase-21s epic swarm is stalled | 1 |
+| read-by | [agent:sase-21s.8--1][2] | Need the phase scope, design file, DECISIONS, and notes after the Apollo fan-out | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1pg/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-21s.8.md
 
 <!-- sase:referenced-by:end -->
