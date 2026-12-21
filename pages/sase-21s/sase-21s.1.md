@@ -26,3 +26,15 @@ supersede: close the dead tailnet-3a.4.1 phases and, if unstarted, the stale rec
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-21s.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21s.1/README.md) | [sase-21s.1](sase-21s.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:1pg][1] | Find close time of dependency for stalled sase-21s swarm | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1pg/README.md
+
+<!-- sase:referenced-by:end -->

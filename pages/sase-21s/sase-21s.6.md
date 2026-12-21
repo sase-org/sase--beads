@@ -21,3 +21,15 @@ evict: account mirror bytes in sase disk, evict by cap, TTL and pressure through
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-21s.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21s.6/README.md) | [sase-21s.6](sase-21s.6.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:1pg][1] | Assess whether the sase-21s epic swarm is stalled | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1pg/README.md
+
+<!-- sase:referenced-by:end -->

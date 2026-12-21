@@ -34,3 +34,15 @@ core: re-key mirrors without user/machine, replace pin retirement with a pure ev
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@b002857`](https://github.com/sase-org/sase-core/commit/b002857b86cafb81f75d74fb768ce1f10915d0c0) | feat(git-object-sharing): key disposable mirrors and decide LRU eviction | [sase-21s.2](sase-21s.2.md) | 2026-12-20 16:40:28 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:1pg][1] | Find close time of dependency for stalled sase-21s swarm | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1pg/README.md
+
+<!-- sase:referenced-by:end -->

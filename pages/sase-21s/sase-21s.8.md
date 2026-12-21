@@ -22,3 +22,15 @@ measure: run the matched cache-off vs cache-on research fan-out on Apollo, recor
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-21s.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21s.8/README.md) | [sase-21s.8](sase-21s.8.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:1pg][1] | Assess whether the sase-21s epic swarm is stalled | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1pg/README.md
+
+<!-- sase:referenced-by:end -->
