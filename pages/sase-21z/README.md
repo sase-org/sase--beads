@@ -7,6 +7,18 @@
 **Created:** 2026-12-21 08:52:07 EST
 **Plan:** [202612/agents\_tab\_auto\_refresh.md](https://github.com/sase-org/sase--plans/blob/main/202612/agents_tab_auto_refresh.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/agents_tab_auto_refresh.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202612/agents_tab_auto_refresh.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Every loader-visible change to a visible local Agents row appears on its own within the freshness target, so `rr` fixes nothing. Quiet ticks still do O(1) stats with zero loads, and exact deltas stay O(changed rows).
@@ -15,16 +27,16 @@ Every loader-visible change to a visible local Agents row appears on its own wit
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [sase-21z.1](sase-21z.1.md) | Record every row a manual refresh fixes | ◐ in_progress | medium | 2026-12-21 | 0 | 0 |
-| [sase-21z.10](sase-21z.10.md) | Measure the epic against R1 and R3 and record follow-ups | ◐ in_progress | small | 2026-12-21 | 0 | 0 |
-| [sase-21z.2](sase-21z.2.md) | Bring back the delta-scaled fast path under a large dismissed snapshot | ◐ in_progress | medium | 2026-12-21 | 0 | 0 |
-| [sase-21z.3](sase-21z.3.md) | Give every piece of pending refresh work a runner | ◐ in_progress | medium | 2026-12-21 | 0 | 0 |
-| [sase-21z.4](sase-21z.4.md) | Make watcher death visible and the token probe see WAL commits | ◐ in_progress | medium | 2026-12-21 | 0 | 0 |
-| [sase-21z.5](sase-21z.5.md) | Apply queued exact deltas within seconds, including while composing a prompt | ◐ in_progress | medium | 2026-12-21 | 0 | 0 |
-| [sase-21z.6](sase-21z.6.md) | Watch all live, waiting, and recently finished rows | ◐ in_progress | medium | 2026-12-21 | 0 | 0 |
-| [sase-21z.7](sase-21z.7.md) | Turn capacity drift and project pulses into exact deltas | ◐ in_progress | medium | 2026-12-21 | 0 | 0 |
-| [sase-21z.8](sase-21z.8.md) | Add a content-only change cursor to the agent artifact index (sase-core) | ◐ in_progress | medium | 2026-12-21 | 0 | 0 |
-| [sase-21z.9](sase-21z.9.md) | Turn index drift into exact deltas through the change cursor | ◐ in_progress | medium | 2026-12-21 | 0 | 0 |
+| [sase-21z.1](sase-21z.1.md) | Record every row a manual refresh fixes | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
+| [sase-21z.10](sase-21z.10.md) | Measure the epic against R1 and R3 and record follow-ups | ◐ in_progress | small | 2026-12-21 | 1 | 0 |
+| [sase-21z.2](sase-21z.2.md) | Bring back the delta-scaled fast path under a large dismissed snapshot | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
+| [sase-21z.3](sase-21z.3.md) | Give every piece of pending refresh work a runner | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
+| [sase-21z.4](sase-21z.4.md) | Make watcher death visible and the token probe see WAL commits | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
+| [sase-21z.5](sase-21z.5.md) | Apply queued exact deltas within seconds, including while composing a prompt | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
+| [sase-21z.6](sase-21z.6.md) | Watch all live, waiting, and recently finished rows | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
+| [sase-21z.7](sase-21z.7.md) | Turn capacity drift and project pulses into exact deltas | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
+| [sase-21z.8](sase-21z.8.md) | Add a content-only change cursor to the agent artifact index (sase-core) | ✓ closed | medium | 2026-12-21 | 1 | 1 |
+| [sase-21z.9](sase-21z.9.md) | Turn index drift into exact deltas through the change cursor | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
 
 ## Lineage
 
@@ -39,7 +51,7 @@ flowchart TD
     n6["sase-21z.5: Apply queued exact deltas within seconds, including while composing a prompt [in_progress]"]
     n7["sase-21z.6: Watch all live, waiting, and recently finished rows [in_progress]"]
     n8["sase-21z.7: Turn capacity drift and project pulses into exact deltas [in_progress]"]
-    n9["sase-21z.8: Add a content-only change cursor to the agent artifact index (sase-core) [in_progress]"]
+    n9["sase-21z.8: Add a content-only change cursor to the agent artifact index (sase-core) [closed]"]
     n10["sase-21z.9: Turn index drift into exact deltas through the change cursor [in_progress]"]
     n0 --> n1
     n0 --> n2
@@ -63,3 +75,25 @@ flowchart TD
     n9 -.-> n10
     n10 -.-> n2
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-21z.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-21z.1.md) | [sase-21z.1](sase-21z.1.md) | 0 |
+| [bbugyi200.athena.sase-21z.10](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21z.10/README.md) | [sase-21z.10](sase-21z.10.md) | 0 |
+| [bbugyi200.athena.sase-21z.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21z.2/README.md) | [sase-21z.2](sase-21z.2.md) | 0 |
+| [bbugyi200.athena.sase-21z.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21z.3/README.md) | [sase-21z.3](sase-21z.3.md) | 0 |
+| [bbugyi200.athena.sase-21z.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21z.4/README.md) | [sase-21z.4](sase-21z.4.md) | 0 |
+| [bbugyi200.athena.sase-21z.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21z.5/README.md) | [sase-21z.5](sase-21z.5.md) | 0 |
+| [bbugyi200.athena.sase-21z.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21z.6/README.md) | [sase-21z.6](sase-21z.6.md) | 0 |
+| [bbugyi200.athena.sase-21z.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21z.7/README.md) | [sase-21z.7](sase-21z.7.md) | 0 |
+| [bbugyi200.athena.sase-21z.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21z.8/README.md) | [sase-21z.8](sase-21z.8.md) | 1 |
+| [bbugyi200.athena.sase-21z.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21z.9/README.md) | [sase-21z.9](sase-21z.9.md) | 0 |
+| [bbugyi200.athena.sase-21z.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21z.land/README.md) | [sase-21z](README.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@e6fec6a`](https://github.com/sase-org/sase-core/commit/e6fec6aff86de055e8408649b96514c365e6a3d7) | feat(agent-scan): add content change cursor to artifact index | [sase-21z.8](sase-21z.8.md) | 2026-12-21 09:41:57 EST |

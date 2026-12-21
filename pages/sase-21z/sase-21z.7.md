@@ -15,3 +15,9 @@ self-heal: feed capacity_drift's missing and stale dirs into rate-limited exact 
 
 - **Depends on:** [sase-21z.6](sase-21z.6.md) ◐ · ⧖ 2026-12-21
 - **Blocks:** [sase-21z.9](sase-21z.9.md) ◐ · ⧖ 2026-12-21
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-21z.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21z.7/README.md) | [sase-21z.7](sase-21z.7.md) | 0 |

@@ -16,4 +16,10 @@ cursor-adapter: move the core revision pin, add a thin changes_since facade, and
 - **Blocks:** [sase-21z.10](sase-21z.10.md) ◐ · ⧖ 2026-12-21
 - **Depends on:** [sase-21z.4](sase-21z.4.md) ◐ · ⧖ 2026-12-21
 - **Depends on:** [sase-21z.7](sase-21z.7.md) ◐ · ⧖ 2026-12-21
-- **Depends on:** [sase-21z.8](sase-21z.8.md) ◐ · ⧖ 2026-12-21
+- **Depends on:** [sase-21z.8](sase-21z.8.md) ✓ · ⧖ 2026-12-21
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-21z.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21z.9/README.md) | [sase-21z.9](sase-21z.9.md) | 0 |

@@ -14,3 +14,9 @@ live-verify: verification only, so no commit is expected. Run the trace, j/k, an
 ## Dependencies
 
 - **Depends on:** [sase-21z.9](sase-21z.9.md) ◐ · ⧖ 2026-12-21
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-21z.10](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21z.10/README.md) | [sase-21z.10](sase-21z.10.md) | 0 |
