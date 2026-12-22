@@ -58,10 +58,11 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-233](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-233.md) | [sase-233](README.md) | 1 |
+| [bbugyi200.athena.sase-233](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-233.md) | [sase-233](README.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@2efdef7`](https://github.com/sase-org/sase-core/commit/2efdef75081aab51bcb031b13912bf2c4bcadda5) | fix(mobile-pairing): repair the gateway's own loose state directory | [sase-233](README.md) | 2026-12-22 11:51:32 EST |
+| sase | [`03b6b8b`](https://github.com/sase-org/sase/commit/03b6b8beb7171a801a4bfcaba7e0c06bfb25da9f) | docs(mobile-gateway): describe how pair treats loose state directories | [sase-233](README.md) | 2026-12-22 11:52:36 EST |
