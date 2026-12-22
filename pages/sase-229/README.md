@@ -98,7 +98,7 @@ flowchart TD
 | [bbugyi200.apollo.sase-229.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-229.4/README.md) | [sase-229.4](sase-229.4.md) | 1 |
 | [bbugyi200.apollo.sase-229.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-229.5/README.md) | [sase-229.5](sase-229.5.md) | 0 |
 | [bbugyi200.apollo.sase-229.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-229.6/README.md) | [sase-229.6](sase-229.6.md) | 1 |
-| [bbugyi200.apollo.sase-229.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-229.land.md) | [sase-229](README.md) | 1 |
+| [bbugyi200.apollo.sase-229.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-229.land.md) | [sase-229](README.md) | 2 |
 
 ## Commits
 
@@ -110,6 +110,7 @@ flowchart TD
 | sase | [`d61dfaa`](https://github.com/sase-org/sase/commit/d61dfaa04a02987e22a40e16ab1f600e0e79ffa3) | feat(ace): lead the Agents BEAD lane with task-type sections | [sase-229.3](sase-229.3.md) | 2026-12-21 23:24:50 EST |
 | sase-bob | [`sase-bob@8241452`](https://github.com/bobs-org/sase-bob/commit/82414522a83cd3dde803c149efb0446ee3281477) | feat(dispatch): store the Bob task and redo feedback in their own bead fields | [sase-229.6](sase-229.6.md) | 2026-12-22 00:38:53 EST |
 | sase | [`af69263`](https://github.com/sase-org/sase/commit/af69263d679bd049e85a97a0b4d16c46b4c5fdaf) | test(beads): cover task-type sections in CLI, search, and swarm output | [sase-229](README.md) | 2026-12-22 04:08:35 EST |
+| sase--plans | [`sase--plans@1dc37ff`](https://github.com/sase-org/sase--plans/commit/1dc37ffb5bdf65e17969b3fe56449ce371964a85) | docs(plans): mark the bob\_task\_section epic plan done | [sase-229](README.md) | 2026-12-22 04:09:53 EST |
 
 <!-- sase:referenced-by:start -->
 
