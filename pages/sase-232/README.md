@@ -74,10 +74,11 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-232](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-232.md) | [sase-232](README.md) | 1 |
+| [bbugyi200.athena.sase-232](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-232.md) | [sase-232](README.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@15db61c`](https://github.com/sase-org/sase-core/commit/15db61c1de766b656988f80f4ef8c04edeb85855) | feat(provider-usage)!: report burn rates over several periods and an outlook | [sase-232](README.md) | 2026-12-22 12:36:35 EST |
+| sase | [`76402da`](https://github.com/sase-org/sase/commit/76402da3e1c295d4a11cef5a2e150483eac087e4) | feat(stats): show clear multi-period burn rates in Usage statistics | [sase-232](README.md) | 2026-12-22 12:38:07 EST |
