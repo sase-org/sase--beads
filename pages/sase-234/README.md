@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-234
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
-**Created:** 2026-12-22 11:32:38 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-234` · **Size:** large
+**Created:** 2026-12-22 11:32:38 EST · **Closed:** 2026-12-22 12:19:32 EST
 
 <!-- sase:links:start -->
 
@@ -57,6 +57,8 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 [video-1.mp4](https://raw.githubusercontent.com/sase-org/sase--attachments/main/files/objects/sha256/1c/1ce858022a9bf063c0082642ea16bed59320f2499c424e46e340d9fd461a4b72.mp4)
 
+[2026-12-22T17:19:32Z · sase-234--code] bob-ledger-tools 1.193.0 deployed to the athena vault; the three files match the build. Verified: 21 gateway tests; a real throwaway loopback gateway paired from the command's own output and stored a token, and refused the right code after a wrong one; validate, docs:check and the scratch-vault Obsidian smoke pass. npm test still has two failures from d838d338, already on bob-cli-122 (notes 7, 8, 11): the bob-sase bundle ceiling and the task-structure providers perf case. The deployed-vault smoke stopped at its pre-check because block-id-prompt, bob-navigation-hotkeys and bob-snippets in the vault are behind master; those were left alone. Not tried by hand in Bryan's own Obsidian.
+
 ## Attachments
 
 - 🌐 [video-1.mp4](https://raw.githubusercontent.com/sase-org/sase--attachments/main/files/objects/sha256/1c/1ce858022a9bf063c0082642ea16bed59320f2499c424e46e340d9fd461a4b72.mp4) · video/mp4 · 1.09648 MiB
@@ -65,5 +67,11 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["sase-234: Fix sase mobile gateway pairing in Obsidian! [open]"]
+    n0["sase-234: Fix sase mobile gateway pairing in Obsidian! [closed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-234](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-234.md) | [sase-234](README.md) | 0 |
