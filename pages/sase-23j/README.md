@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / sase-23j
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-23j` · **Size:** large
 **Created:** 2026-12-22 18:35:00 EST
 
 ## Bob Task
@@ -38,9 +38,25 @@ sase bead return <this-bead-id> -o done -s '<one line, at most 160 characters>' 
 
 When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcomes are done, partial, or declined.
 
+## Notes
+
+[2026-12-22T23:57:14Z · sase-23j] Research done: research:202612/ship_sase_0_20_0_ci_repairs.md. No running agent overlaps. Coordination notes left on sase-1zz.6.4.2, sase-1zz.6.4.3, sase-23d, sase-1vv and sase-1vf. The CI REPAIRS gate is deliberately still pending until the repairs are green on master. Next: an opus planner drafts the plan, then an astra reviewer improves and proposes it.
+
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["sase-23j: Settle the `CI REPAIRS` gate left by the `sase-1zz.6.4.2` sase agent! [open]"]
+    n0["sase-23j: Settle the `CI REPAIRS` gate left by the `sase-1zz.6.4.2` sase agent! [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-23j](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23j/README.md) | [sase-23j](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase--research | [`sase--research@6055514`](https://github.com/sase-org/sase--research/commit/60555142123980fecf72d528b07778feeb0c8904) | docs(research): report what still blocks sase 0.20.0 | [sase-23j](README.md) | 2026-12-22 18:58:22 EST |
