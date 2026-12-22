@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / sase-23e
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-23e` · **Size:** large
 **Created:** 2026-12-22 15:52:42 EST
 
 ## Bob Task
@@ -35,5 +35,17 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["sase-23e: Fix whatever caused the `apollo.research.bob-cli-13l.plan` sase agent to fail! [open]"]
+    n0["sase-23e: Fix whatever caused the `apollo.research.bob-cli-13l.plan` sase agent to fail! [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-23e](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23e.md) | [sase-23e](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`0a2e780`](https://github.com/sase-org/sase/commit/0a2e780423e984df790abd15b65d0c8b535031d7) | fix(finalizers): stop owing commits for another workspace's clone | [sase-23e](README.md) | 2026-12-22 17:16:47 EST |
