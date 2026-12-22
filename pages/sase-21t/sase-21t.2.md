@@ -36,7 +36,7 @@ visual-repair: start from the landed gate fixes, fix the two updates-indicator P
 ## Dependencies
 
 - **Depends on:** [sase-21t.1](sase-21t.1.md) ✓ · ⧖ 2026-12-20
-- **Blocks:** [sase-21t.3](sase-21t.3.md) ◐ · ⧖ 2026-12-20
+- **Blocks:** [sase-21t.3](sase-21t.3.md) ✓ · ⧖ 2026-12-20
 
 ## Agents
 
@@ -49,3 +49,15 @@ visual-repair: start from the landed gate fixes, fix the two updates-indicator P
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`ff4ca2e`](https://github.com/sase-org/sase/commit/ff4ca2e262da8603fb1d517b008c7b9d28da9830) | fix(tui): repair Full CI visual-test and keep named procs off pending SASE CONTEXT lanes | [sase-21t.2](sase-21t.2.md) | 2026-12-20 22:20:52 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-21t.2][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21t.2/README.md
+
+<!-- sase:referenced-by:end -->

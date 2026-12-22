@@ -2,22 +2,61 @@
 
 [Bead Pages](../README.md) / [sase-21t](README.md) / sase-21t.3
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** superseded · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.1pc--review](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.1pc.md) · **Assignee:** `sase-21t.3` · **Size:** small
-**Created:** 2026-12-20 16:49:50 EST
+**Created:** 2026-12-20 16:49:50 EST · **Closed:** 2026-12-22 12:11:27 EST
 **Plan:** [202612/repair\_master\_ci\_and\_answer\_qualification\_gate.md](https://github.com/sase-org/sase--plans/blob/main/202612/repair_master_ci_and_answer_qualification_gate.md)
 
 ## Description
 
 reply-gate: verification and gate answer only, so no commit is expected. Confirm both repair commits are on fetched origin/master, follow Master Gate (and, per the full_ci_wait decision, the next scheduled Full CI) on a tip containing them, then answer CustomGate custom-e5fb73ab-8088-4474-84d2-5a41f70d08d1 for sase-1zz.6.4.2 with the recheck option and evidence feedback.
 
+## Notes
+
+[2026-12-21T03:28:26Z · sase-21t.3] Reply-gate progress: both repairs are ancestors of fetched origin/master ff4ca2e262. sase-21t.1 landed as ad4fc94acb (Master Gate 50691110234 success, attempt 1, all 11 jobs green). sase-21t.2 landed as ff4ca2e262 (current tip). CustomGate custom-e5fb73ab-8088-4474-84d2-5a41f70d08d1 is still pending, member sase-1zz.6.4.2--gate, no execution_failure, recheck option present. Master Gate on the tip is in_progress run 50720541770 attempt 1 (https://github.com/sase-org/sase/actions/runs/50720541770); core-wheel and docs already success, remaining lint+8 shards running. Latest scheduled Full CI 50695724773 failed on faf20ae2fa (contains gate-fixes, not visual-repair); next qualifying schedule has not started (full.yml cron 17 */2 * * *; do not dispatch). Staging a 1h zero-weight watch on Master Gate 50720541770; Full CI wait follows if that run is green. sase-core master b002857b86 CI 50683587853 success; PR 362 head f87ea048c8 CI 50684408406 success.
+
+[2026-12-21T03:40:04Z · sase-21t.3--1] Master Gate 50720541770 attempt 1 failed only test (3) job 156511728455 on ff4ca2e262: test_matrix_closed_epic_via_links_panel line 357 AssertionError id:alpha-open vs id:alpha-1 id:alpha-1.*. Exact sase-1zf signature (prior reruns on that flake passed). Other 10 jobs green. CustomGate still pending. Latest scheduled Full CI still 50695724773 failed on faf20ae2fa (pre visual-repair). Using the one allowed failed-jobs rerun on 50720541770; Full CI wait follows if attempt 2 is green. Do not rerun this Master Gate run again.
+
+[2026-12-21T03:53:18Z · sase-21t.3--2] Master Gate 50720541770 attempt 2 success on ff4ca2e262 (all 11 jobs green, updated 2026-12-21T03:49:57Z). Attempt 1 sase-1zf flake confirmed; one allowed rerun used, do not rerun. origin/master still ff4ca2e262 with both repairs as ancestors (ad4fc94acb, ff4ca2e262). CustomGate custom-e5fb73ab-8088-4474-84d2-5a41f70d08d1 still pending. Latest scheduled Full CI still 50695724773 failed on faf20ae2fa (pre visual-repair); no qualifying scheduled run yet. sase-core master b002857b86, PR 362 f87ea048c8 open. Staging 10h Full CI watch.
+
+[2026-12-21T13:58:44Z · sase-21t.3--3] 10h Full CI watch expired. Fetched origin/master: tip moved ff4ca2e262 -> 5aeb092e6af51a3bca2923b19a57eeee8fa3764e; both repairs still ancestors (ad4fc94acb, ff4ca2e262). Master Gate 50720541770 attempt 2 success on ff4ca2e262 still stands (all 11 jobs green); one allowed rerun used, not rerun again. Scheduled Full CI 50737905028 on ff4ca2e262 failed only visual-test job 156572495935: agents_final_rows_60x40, agents_final_rows_80x40, agents_weighted_runner_capacity_expanded_80x32 (14077px) plus SVG sentinel 'jump' 15s timeout. Exact sase-21t.2 note 6 footer jump/cards race (8/53 runs, always 14077px). Attempt 1, so used Full CI one allowed failed-jobs rerun: gh run rerun 50737905028 --failed, now attempt 2 queued at 2026-12-21T13:58:29Z. CustomGate custom-e5fb73ab-8088-4474-84d2-5a41f70d08d1 still pending, not answered. PROPOSED FOLLOW-UP: origin/master moved past the verified tip; Master Gate on new tip is red - 50809647760, 50807475144, 50806278871, 50804136321 all failed lint _lint-symvision unused public functions projected_detail_row_version in src/sase/ace/tui/actions/agents/_display_detail_projected.py and provider_badge_markup in src/sase/ace/tui/modals/_plan_approval_view_verdict.py, plus 50816016611 in_progress on 5aeb092e6a. Owner must land symvision fix and get Master Gate green on exact current tip; then follow Full CI attempt 2 on ff4ca2e262 to success and answer gate with recheck. Kept phase open.
+
+[2026-12-21T14:00:48Z · sase-21t.3--3] Follow-up check: fetched origin/master, tip still 5aeb092e6af51a3bca2923b19a57eeee8fa3764e. Both repairs are ancestors (ad4fc94acb6461d06fe43150424a3aede3adf8c3 exit 0, ff4ca2e262 exit 0; ad4 is 3 commits behind ff4 in ff4 log). Master Gate 50720541770 attempt 2 success on ff4ca2e262 still stands; not rerun. Full CI 50737905028 attempt 2 (one allowed rerun) is in_progress since 2026-12-21T13:58:37Z, visual-test running, other jobs green so far. Master Gate 50816016611 on exact current tip 5aeb092e6a is in_progress since 2026-12-21T13:55:51Z. CustomGate custom-e5fb73ab-8088-4474-84d2-5a41f70d08d1 still pending, followup_outcome null, not answered. PROPOSED FOLLOW-UP: still need Master Gate success on exact current tip plus qualifying scheduled Full CI success on a tip containing both repairs before answering with recheck. Staging zero-weight watch for both runs to conclusion.
+
+[2026-12-21T14:37:34Z · sase-21t.3--4] PROPOSED FOLLOW-UP: Full CI 50737905028 attempt 2 success on ff4ca2e262 (scheduled, contains both repairs ad4fc94acb + ff4ca2e262; all jobs success 2026-12-21T14:27:37Z). Master Gate 50816016611 on 5aeb092e6a failed lint + test (6), so not green on exact tip. origin/master moved 5aeb092e6a -> 9430ae78df2887c8d883e4267c3977763d98d50c; both repairs still ancestors. New Master Gate 50823818448 on 9430ae78df is in_progress (started 2026-12-21T14:35:47Z). CustomGate custom-e5fb73ab-8088-4474-84d2-5a41f70d08d1 still pending, not answered. Next: wait for Master Gate 50823818448 success on exact tip 9430ae78df, re-fetch before answering, then answer once with recheck; Full CI qualifying success already held, rerun budget used. Do not rerun 50720541770.
+
+[2026-12-21T14:58:28Z · sase-21t.3--esc_4c644353] PROPOSED FOLLOW-UP: Master Gate red on exact tip, gate left pending. Fetched origin/master 9430ae78df2887c8d883e4267c3977763d98d50c; both repairs still ancestors (ad4fc94acb, ff4ca2e262). Master Gate 50823818448 on 9430ae78df (https://github.com/sase-org/sase/actions/runs/50823818448) failed only lint job 156853632472, 10 of 11 green: _lint-symvision unused public projected_detail_row_version (src/sase/ace/tui/actions/agents/_display_detail_projected.py, from 02541b8b7a toobig-bh.display_detail_render.0) and provider_badge_markup (src/sase/ace/tui/modals/_plan_approval_view_verdict.py, from dae704a32d toobig-bh.plan_approval_modal_view.0). It is deterministic, red on every Master Gate since 02541b8b7a, so I did not rerun it. It is already tracked by CI task sase-21y (READY, unassigned). I added a +1 with the Master Gate run list and added dep sase-21t.3 -> sase-21y. Prior Master Gate 50816016611 on 5aeb092e6a also failed test (6) tests/ace/tui/test_question_copy_shelf.py:160 '-flash' not in card.classes (did not recur on 9430ae78df). Qualifying scheduled Full CI 50737905028 attempt 2 success on ff4ca2e262 still the latest scheduled run (no newer schedule since 05:47Z); its rerun budget is used. A newer scheduled run will fail lint until sase-21y lands, so recheck freshness then. CustomGate custom-e5fb73ab-8088-4474-84d2-5a41f70d08d1 still pending with recheck/track options and no followup. Owner action: launch sase-21y (privatize both helpers). Staging a 24h zero-weight poll for Master Gate success on the then-current tip (or sase-21y closed plus tip run completed).
+
+[2026-12-22T00:40:29Z · sase-21t.3--5] PROPOSED FOLLOW-UP: gate left pending; Master Gate is recovering but the latest scheduled Full CI does not qualify. Fetched origin/master f8bfe724cd8445aa4db68b28ba1c412781fe0bdc; both repairs still ancestors (ad4fc94acb, ff4ca2e262). Master Gate success: 50928640262 on 50f51e322b and 50934324920 on db8f59fbe7 (all jobs green). Exact tip run 50935549400 on f8bfe724cd (https://github.com/sase-org/sase/actions/runs/50935549400) is in_progress, lint already success. The sase-21y lint failure is fixed on master by sase-22l.1 (a0663e443d privatized both helpers, 50f51e322b cut the scheduler-jobs.md docs-lint budget overrun). sase-21y is still READY because sase-22l.land closes it once Master Gate is green, so I left it alone. Scheduled Full CI: 50835554008 on 0a1e0236c3 failed (lint, test 3.12/3.13/3.14). Newest 50920956139 on a0663e443d (https://github.com/sase-org/sase/actions/runs/50920956139) already failed lint job 157199446015; its log is unavailable until the run ends, but Master Gate 50920666400 on the same SHA failed lint only on the docs-lint budget error that 50f51e322b fixed. visual-test and test 3.13/3.14 are green there; test 3.12 is still running. No rerun: it would test the same SHA. 50737905028 attempt 2 (success on ff4ca2e262) is no longer the latest scheduled run. A scheduled run newer than 50920956139 must succeed; recent starts are 6 to 10h apart and take about 2h. CustomGate custom-e5fb73ab-8088-4474-84d2-5a41f70d08d1 still pending with recheck/track, no execution failure, no followup; not answered. Changed since planning: sase-core PR 362 MERGED 2026-12-21T17:50:10Z as 8281196d76 (head 33dd9046b7), v0.46.14 released; sase-core master 0cc838bcda CI 50918666117 success; sase PR 327 is OPEN and now titled release 0.20.0 (head de301412fe). Staging an 11h zero-weight poll for a newer scheduled Full CI success plus Master Gate success on the then-current tip.
+
+[2026-12-22T07:55:32Z · sase-21t.3--6] PROPOSED FOLLOW-UP: gate left pending; the newer scheduled Full CI failed on a new deterministic defect that nobody is fixing. Fetched origin/master 6c26ef9b66c5259512512b493ca58852ec14ed09; both repairs (ad4fc94acb, ff4ca2e262) are ancestors of it and of the Full CI head. sase-21y is closed as done. Scheduled Full CI 50993684207 attempt 1 on 449622735053fa0042b85e6c3015dabc0cfc5a9e (https://github.com/sase-org/sase/actions/runs/50993684207) failed only 'full / test (3.12)' job 157461926445, step Merge shard reports. All 8 test shards, lint, visual-test, test 3.13 and test 3.14 are green, and 3.12 has 68,776 passed and 0 failed. Error: 'shard 3: coverage database measured 30 file(s) outside src/sase', all from tests/test_check_rebase_imports.py::test_subprocess_count_does_not_scale_with_loaded_modules. That test imports a fake sase package (chain0..chain29) from its tmp repo in-process, and coverage source_pkgs=["sase"] records those files. The test is old; the check that refuses them is new in tools/full_ci_shards
+
+… and 5614 more characters
+
 ## Dependencies
 
 - **Depends on:** [sase-21t.1](sase-21t.1.md) ✓ · ⧖ 2026-12-20
 - **Depends on:** [sase-21t.2](sase-21t.2.md) ✓ · ⧖ 2026-12-20
+- **Depends on:** [sase-21y](../sase-21y/README.md) ✓ · ⧖ 2026-12-21
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-21t.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21t.3/README.md) | [sase-21t.3](sase-21t.3.md) | 0 |
+| [bbugyi200.athena.sase-21t.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-21t.3.md) | [sase-21t.3](sase-21t.3.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:full-ci-coverage-fix][1] | Review the most recent coverage failure diagnosis before fixing shard 3. | 1 |
+| read-by | [agent:sase-22a--code][2] | Check whether final CI qualification includes the current check blockers | 1 |
+| read-by | [agent:toobig-bi.snipstop_facade.0][3] | Need whether master-CI epics caused the SDD unused-public leftovers | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.full-ci-coverage-fix/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-22a.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.toobig-bi.snipstop_facade.0/README.md
+
+<!-- sase:referenced-by:end -->

@@ -26,7 +26,7 @@ gate-fixes: land one commit that clears the lint, shard 1, shard 4 (Python 3.12)
 ## Dependencies
 
 - **Blocks:** [sase-21t.2](sase-21t.2.md) ✓ · ⧖ 2026-12-20
-- **Blocks:** [sase-21t.3](sase-21t.3.md) ◐ · ⧖ 2026-12-20
+- **Blocks:** [sase-21t.3](sase-21t.3.md) ✓ · ⧖ 2026-12-20
 
 ## Agents
 
