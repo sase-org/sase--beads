@@ -2,9 +2,21 @@
 
 [Bead Pages](../README.md) / sase-232
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
-**Created:** 2026-12-22 09:31:01 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-232` · **Size:** large
+**Created:** 2026-12-22 09:31:01 EST · **Closed:** 2026-12-22 12:35:30 EST
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:sase-23c][1] | Found while verifying sase-232; the new burn rates make this reading visible |
+
+[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-23c/README.md
+
+<!-- sase:links:end -->
 
 ## Bob Task
 
@@ -44,6 +56,8 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 [image-1.png](https://raw.githubusercontent.com/sase-org/sase--attachments/main/files/objects/sha256/75/757c7d864a6d367fd1f89bc970e5804146f59e96149878aa15efbfa5d6092697.png)
 
+[2026-12-22T17:35:30Z · sase-232--code] Verified: sase-core gate green (all crates). sase gate green on every stage; symvision needed a current sase-bob checkout because its cached clone is stale (sase-20b). Three Usage goldens updated, inspected, and rechecked twice, once under TZ=UTC. Live CLI output for 1h, 24h, 7d, 30d, and a past date matches an independent running-peak calculation on every window without a reset, and the TUI matches the CLI. Follow-up sase-23c: one bogus 0% agy reading still counts as burn.
+
 ## Attachments
 
 - 🌐 [image-1.png](https://raw.githubusercontent.com/sase-org/sase--attachments/main/files/objects/sha256/75/757c7d864a6d367fd1f89bc970e5804146f59e96149878aa15efbfa5d6092697.png) · image/png · 2880×1740 · 191.493 KiB
@@ -53,5 +67,17 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["sase-232: Make the `sase stats usage` command's \"pace\" column much clearer! [open]"]
+    n0["sase-232: Make the `sase stats usage` command's \"pace\" column much clearer! [closed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-232](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-232.md) | [sase-232](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@15db61c`](https://github.com/sase-org/sase-core/commit/15db61c1de766b656988f80f4ef8c04edeb85855) | feat(provider-usage)!: report burn rates over several periods and an outlook | [sase-232](README.md) | 2026-12-22 12:36:35 EST |
