@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-23f
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
-**Created:** 2026-12-22 15:53:03 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-23f` · **Size:** large
+**Created:** 2026-12-22 15:53:03 EST · **Closed:** 2026-12-22 17:52:49 EST
 
 ## Bob Task
 
@@ -40,6 +40,8 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 [image-1.png](https://raw.githubusercontent.com/sase-org/sase--attachments/main/files/objects/sha256/f7/f703950dda217e9157faf4dbc3c3054560317df4f8071dab80ea5b940f2a64f8.png)
 
+[2026-12-22T22:52:49Z · sase-23f--code] Verified: live TUI showed '5 running · 8 monitoring' with matching M chips and banners while 8 agents were WATCHING CI; full visual run applied 8 inspected goldens plus one new snapshot; every lint gate passed. Two full check runs: first failed only on a stale help assertion (fixed), second failed only on test_limit_two_with_four_runs_never_overlaps_more_than_two, the flake tracked in sase-1vw (passed in the first run and 6/6 isolated repeats).
+
 ## Attachments
 
 - 🌐 [image-1.png](https://raw.githubusercontent.com/sase-org/sase--attachments/main/files/objects/sha256/f7/f703950dda217e9157faf4dbc3c3054560317df4f8071dab80ea5b940f2a64f8.png) · image/png · 2880×1740 · 727.128 KiB
@@ -49,5 +51,17 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["sase-23f: Add a new \"monitors\" count to distinguish between sase agents that are running ond ones that have launched sase monitors! [open]"]
+    n0["sase-23f: Add a new \"monitors\" count to distinguish between sase agents that are running ond ones that have launched sase monitors! [closed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-23f](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23f.md) | [sase-23f](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`007e664`](https://github.com/sase-org/sase/commit/007e664bcfe5d37196d73bd6bef88e25195e7ebc) | feat(ace): count monitoring agents separately from running agents | [sase-23f](README.md) | 2026-12-22 17:54:23 EST |
