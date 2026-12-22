@@ -24,7 +24,7 @@ master-green: privatize five unused public symbols, caption five completion slot
 ## Dependencies
 
 - **Blocks:** [sase-22l.3](sase-22l.3.md) ✓ · ⧖ 2026-12-21
-- **Blocks:** [sase-22l.4](sase-22l.4.md) ◐ · ⧖ 2026-12-21
+- **Blocks:** [sase-22l.4](sase-22l.4.md) ✓ · ⧖ 2026-12-21
 - **Blocks:** [sase-22l.5](sase-22l.5.md) ◐ · ⧖ 2026-12-21
 
 ## Agents

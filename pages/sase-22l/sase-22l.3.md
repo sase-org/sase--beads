@@ -32,3 +32,15 @@ update-lock: make sase run adopt and release the guarded-exec lock handoff so es
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`db8f59f`](https://github.com/sase-org/sase/commit/db8f59fbe7ad0bc375db95fa0603ce3d8e59dd7f) | fix(run): release the code-swap lock once a guarded launch ends | [sase-22l.3](sase-22l.3.md) | 2026-12-21 19:22:21 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-22l.3][1] | Check for notes added while working | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-22l.3/README.md
+
+<!-- sase:referenced-by:end -->
