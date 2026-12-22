@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / sase-23i
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `research.sase-23i.final` · **Size:** large
 **Created:** 2026-12-22 18:22:24 EST
 
 ## Bob Task
@@ -46,5 +46,33 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["sase-23i: Any change to a bead that an agent is working on should result in an informative message from the `sase tool` command (or any other appropriate sase entry poin… [open]"]
+    n0["sase-23i: Any change to a bead that an agent is working on should result in an informative message from the `sase tool` command (or any other appropriate sase entry poin… [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.research.sase-23i.final](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-23i.final/README.md) | [sase-23i](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase--research | [`sase--research@fe9bf12`](https://github.com/sase-org/sase--research/commit/fe9bf120ce6bba442be0b2d75ee0a327ccb517c5) | docs(research): consolidate bead-change steering reports for sase-23i | [sase-23i](README.md) | 2026-12-22 18:54:28 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.sase-23i.cld][1] | Research task bead for this report | 4 |
+| read-by | [agent:research.sase-23i.gem][2] | Inspect task bead sase-23i structure and full Bob task context | 1 |
+| read-by | [agent:research.sase-23i.grk][3] | Research bead-change agent nudges from the Bob task requirements | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-23i.cld/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-23i.gem/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-23i.grk/README.md
+
+<!-- sase:referenced-by:end -->
