@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-22l
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.1pj--review](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.1pj.md) · **Assignee:** `sase-22l.land`
-**Created:** 2026-12-21 17:55:09 EST
+**Created:** 2026-12-21 17:55:09 EST · **Closed:** 2026-12-21 22:53:05 EST
 **Plan:** [202612/fix\_pressing\_recent\_task\_beads.md](https://github.com/sase-org/sase--plans/blob/main/202612/fix_pressing_recent_task_beads.md)
 
 <!-- sase:links:start -->
@@ -39,6 +39,12 @@ Closed: sase-1sp, sase-22h, sase-225, sase-22i, sase-21u. sase-21y stays open un
 
 Follow-ups: .1 note 1 declined, finished within the phase. .1 note 3 filed as sase-22r. .4 note 1 filed as sase-22s. .5 note 4 filed as sase-22q. .5 note 5 added as a +1 on sase-wy. Epic note 1 is fixed by sase-22l.1. The sase-1zf flake got a +1 from run 50944358496.
 
+[2026-12-22T03:53:05Z · sase-22l.land--1] Landed. Landing note 2 records the full verification: all five phases checked against source and commits a0663e443d, 50f51e322b, db8f59fbe7, f8bfe724cd, 9fd9437c64 and chezmoi c8955611, integration with later commits, and the outcome of every proposed follow-up. The landing repairs are in 65c9f73fcf.
+
+Green gate: Master Gate 50962041936 passed all 11 jobs on 928d0100e7, the origin/master tip at close, which contains 65c9f73fcf. The gate on 65c9f73fcf (50961362972) failed one test, the tracked flake sase-1zf, which predates this epic; the occurrence is noted there. sase-21y is closed on this evidence. No epic-symbol entries remained.
+
+Not verified live: the update lock with a real strand escalation, and sase update on apollo over SSH; both were tested with stand-ins. The scheduler and sase update on each host keep the old code until a human updates the installed SASE. Check afterwards: (1) no new escalation_chop or staged_handoff_reconcile errors in the next digests; (2) an update started during a strand escalation does not wait for that agent; (3) ssh apollo "sase update -j" completes the Rust rebuild step.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -53,7 +59,7 @@ Follow-ups: .1 note 1 declined, finished within the phase. .1 note 3 filed as sa
 
 ```mermaid
 flowchart TD
-    n0["sase-22l: Fix the most pressing defects behind the last day of task beads [in_progress]"]
+    n0["sase-22l: Fix the most pressing defects behind the last day of task beads [closed]"]
     n1["sase-22l.1: Clear every deterministic failure on the master tip [closed]"]
     n2["sase-22l.2: Stop a broken sccache server from failing Rust builds [closed]"]
     n3["sase-22l.3: Release the code-swap lock once a strand escalation has launched [closed]"]
@@ -78,7 +84,7 @@ flowchart TD
 | [bbugyi200.athena.sase-22l.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-22l.3/README.md) | [sase-22l.3](sase-22l.3.md) | 1 |
 | [bbugyi200.athena.sase-22l.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-22l.4/README.md) | [sase-22l.4](sase-22l.4.md) | 1 |
 | [bbugyi200.athena.sase-22l.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-22l.5/README.md) | [sase-22l.5](sase-22l.5.md) | 1 |
-| [bbugyi200.athena.sase-22l.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-22l.land.md) | [sase-22l](README.md) | 1 |
+| [bbugyi200.athena.sase-22l.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-22l.land.md) | [sase-22l](README.md) | 2 |
 
 ## Commits
 
@@ -91,6 +97,7 @@ flowchart TD
 | sase | [`f8bfe72`](https://github.com/sase-org/sase/commit/f8bfe724cd8445aa4db68b28ba1c412781fe0bdc) | fix(update): find just and cargo when updating over non-login SSH | [sase-22l.4](sase-22l.4.md) | 2026-12-21 19:29:49 EST |
 | sase | [`9fd9437`](https://github.com/sase-org/sase/commit/9fd9437c64f81b11c4d0120983a123cfad062352) | fix(escalation): stop replayed-launch errors and escalation job timeouts | [sase-22l.5](sase-22l.5.md) | 2026-12-21 20:24:44 EST |
 | sase | [`65c9f73`](https://github.com/sase-org/sase/commit/65c9f73fcfd4609d8298821a3d774c09965c8038) | test: stop a leaked chat mock and a misplaced wait pragma failing master | [sase-22l](README.md) | 2026-12-21 22:15:03 EST |
+| sase--plans | [`sase--plans@369b48c`](https://github.com/sase-org/sase--plans/commit/369b48c3aa43ea821b4f37f198aa6658c19d2028) | chore(plans): mark the pressing task beads epic done | [sase-22l](README.md) | 2026-12-21 22:55:51 EST |
 
 <!-- sase:referenced-by:start -->
 
