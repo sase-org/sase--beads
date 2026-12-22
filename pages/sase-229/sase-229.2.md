@@ -21,7 +21,7 @@ cli-and-agents: in sase, ratchet the core pin, add the shared section adapter, a
 
 - **Depends on:** [sase-229.1](sase-229.1.md) ✓ · ⧖ 2026-12-21
 - **Blocks:** [sase-229.3](sase-229.3.md) ◐ · ⧖ 2026-12-21
-- **Blocks:** [sase-229.4](sase-229.4.md) ◐ · ⧖ 2026-12-21
+- **Blocks:** [sase-229.4](sase-229.4.md) ✓ · ⧖ 2026-12-21
 - **Blocks:** [sase-229.6](sase-229.6.md) ◐ · ⧖ 2026-12-21
 
 ## Agents
@@ -35,3 +35,15 @@ cli-and-agents: in sase, ratchet the core pin, add the shared section adapter, a
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`40e4faf`](https://github.com/sase-org/sase/commit/40e4faf16f679fba47d5eef7aa7b0e99d735bd5c) | feat(beads): render task-type sections in CLI, reads, swarm and protection | [sase-229.2](sase-229.2.md) | 2026-12-21 18:44:03 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-229.2][1] | Need full details including notes and design | 3 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-229.2/README.md
+
+<!-- sase:referenced-by:end -->
