@@ -41,3 +41,15 @@ Fix: the strand attach already knows its exact suffix, so it reads only the reco
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`9fd9437`](https://github.com/sase-org/sase/commit/9fd9437c64f81b11c4d0120983a123cfad062352) | fix(escalation): stop replayed-launch errors and escalation job timeouts | [sase-22l.5](sase-22l.5.md) | 2026-12-21 20:24:44 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-22l.5][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-22l.5/README.md
+
+<!-- sase:referenced-by:end -->
