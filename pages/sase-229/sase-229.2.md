@@ -44,8 +44,10 @@ cli-and-agents: in sase, ratchet the core pin, add the shared section adapter, a
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-229.2][1] | Need full details including notes and design | 3 |
 | read-by | [agent:sase-229.4][2] | Check notes the prior phase left for detail-surfaces | 1 |
+| read-by | [agent:sase-229.6][3] | Prior phase notes for the writer phase | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-229.2/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-229.4/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-229.6/README.md
 
 <!-- sase:referenced-by:end -->

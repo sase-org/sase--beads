@@ -39,3 +39,15 @@ bob-writer: in sase-bob, write bob_task and requested_changes behind a host capa
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-bob | [`sase-bob@8241452`](https://github.com/bobs-org/sase-bob/commit/82414522a83cd3dde803c149efb0446ee3281477) | feat(dispatch): store the Bob task and redo feedback in their own bead fields | [sase-229.6](sase-229.6.md) | 2026-12-22 00:38:53 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-229.6][1] | Need the phase scope and design file | 3 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-229.6/README.md
+
+<!-- sase:referenced-by:end -->

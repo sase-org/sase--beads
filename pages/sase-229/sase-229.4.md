@@ -45,7 +45,9 @@ detail-surfaces: in sase, render promoted sections above Description in the Arti
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-229.4][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-229.6][2] | Prior phase notes for the writer phase | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-229.4/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-229.6/README.md
 
 <!-- sase:referenced-by:end -->

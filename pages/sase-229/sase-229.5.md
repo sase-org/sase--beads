@@ -34,7 +34,9 @@ telegram-sections: in sase-telegram, recognize section headers only at column 0,
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-229.5][1] | check notes for prior work | 2 |
+| read-by | [agent:sase-229.6][2] | Prior phase notes for the writer phase | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-229.5/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-229.6/README.md
 
 <!-- sase:referenced-by:end -->

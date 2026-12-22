@@ -40,7 +40,9 @@ core-sections: in sase-core, add the section field role, the quoted_data flag, t
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-229.1][1] | Confirm the phase bead stayed closed after finalizer keep on the linked repo | 3 |
+| read-by | [agent:sase-229.6][2] | Prior phase notes for the writer phase | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-229.1/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-229.6/README.md
 
 <!-- sase:referenced-by:end -->
