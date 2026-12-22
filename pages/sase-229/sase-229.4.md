@@ -37,3 +37,15 @@ detail-surfaces: in sase, render promoted sections above Description in the Arti
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`928d010`](https://github.com/sase-org/sase/commit/928d0100e74b4540a2245581dc379f1d03a01a15) | feat(beads): show task-type sections in detail, modals, pages, gates and mobile | [sase-229.4](sase-229.4.md) | 2026-12-21 22:19:21 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-229.4][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-229.4/README.md
+
+<!-- sase:referenced-by:end -->
