@@ -22,7 +22,7 @@ bead-lane: in sase, show promoted sections above Description in the Agents BEAD 
 ## Dependencies
 
 - **Depends on:** [sase-229.2](sase-229.2.md) ✓ · ⧖ 2026-12-21
-- **Blocks:** [sase-229.6](sase-229.6.md) ◐ · ⧖ 2026-12-21
+- **Blocks:** [sase-229.6](sase-229.6.md) ✓ · ⧖ 2026-12-21
 
 ## Agents
 
@@ -42,8 +42,10 @@ bead-lane: in sase, show promoted sections above Description in the Agents BEAD 
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-229.4][1] | Check overlap with the in-flight BEAD lane phase | 1 |
+| read-by | [agent:sase-229.3][1] | Confirm the phase closed | 2 |
+| read-by | [agent:sase-229.4][2] | Check overlap with the in-flight BEAD lane phase | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-229.4/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-229.3/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-229.4/README.md
 
 <!-- sase:referenced-by:end -->

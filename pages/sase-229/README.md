@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/bob_task_section.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/bob_task_section.md
 
@@ -34,7 +34,7 @@ Every surface that shows a bob task bead leads with the Obsidian task as Bryan w
 | [sase-229.3](sase-229.3.md) | Lead the Agents BEAD lane with the task and fold the rules | ✓ closed | medium | 2026-12-21 | 1 | 1 |
 | [sase-229.4](sase-229.4.md) | Show sections in bead detail, modals, pages, gates and mobile | ✓ closed | medium | 2026-12-21 | 1 | 1 |
 | [sase-229.5](sase-229.5.md) | Parse bead sections safely in the Telegram bead command | ✓ closed | small | 2026-12-21 | 1 | 0 |
-| [sase-229.6](sase-229.6.md) | Store the Obsidian task in its own field from sase-bob | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
+| [sase-229.6](sase-229.6.md) | Store the Obsidian task in its own field from sase-bob | ✓ closed | medium | 2026-12-21 | 1 | 1 |
 
 ## Lineage
 
@@ -46,7 +46,7 @@ flowchart TD
     n3["sase-229.3: Lead the Agents BEAD lane with the task and fold the rules [closed]"]
     n4["sase-229.4: Show sections in bead detail, modals, pages, gates and mobile [closed]"]
     n5["sase-229.5: Parse bead sections safely in the Telegram bead command [closed]"]
-    n6["sase-229.6: Store the Obsidian task in its own field from sase-bob [in_progress]"]
+    n6["sase-229.6: Store the Obsidian task in its own field from sase-bob [closed]"]
     n0 --> n1
     n0 --> n2
     n0 --> n3
@@ -71,7 +71,7 @@ flowchart TD
 | [bbugyi200.apollo.sase-229.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-229.3/README.md) | [sase-229.3](sase-229.3.md) | 1 |
 | [bbugyi200.apollo.sase-229.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-229.4/README.md) | [sase-229.4](sase-229.4.md) | 1 |
 | [bbugyi200.apollo.sase-229.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-229.5/README.md) | [sase-229.5](sase-229.5.md) | 0 |
-| [bbugyi200.apollo.sase-229.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-229.6/README.md) | [sase-229.6](sase-229.6.md) | 0 |
+| [bbugyi200.apollo.sase-229.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-229.6/README.md) | [sase-229.6](sase-229.6.md) | 1 |
 | [bbugyi200.apollo.sase-229.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-229.land/README.md) | [sase-229](README.md) | 0 |
 
 ## Commits
@@ -82,6 +82,7 @@ flowchart TD
 | sase | [`40e4faf`](https://github.com/sase-org/sase/commit/40e4faf16f679fba47d5eef7aa7b0e99d735bd5c) | feat(beads): render task-type sections in CLI, reads, swarm and protection | [sase-229.2](sase-229.2.md) | 2026-12-21 18:44:03 EST |
 | sase | [`928d010`](https://github.com/sase-org/sase/commit/928d0100e74b4540a2245581dc379f1d03a01a15) | feat(beads): show task-type sections in detail, modals, pages, gates and mobile | [sase-229.4](sase-229.4.md) | 2026-12-21 22:19:21 EST |
 | sase | [`d61dfaa`](https://github.com/sase-org/sase/commit/d61dfaa04a02987e22a40e16ab1f600e0e79ffa3) | feat(ace): lead the Agents BEAD lane with task-type sections | [sase-229.3](sase-229.3.md) | 2026-12-21 23:24:50 EST |
+| sase-bob | [`sase-bob@8241452`](https://github.com/bobs-org/sase-bob/commit/82414522a83cd3dde803c149efb0446ee3281477) | feat(dispatch): store the Bob task and redo feedback in their own bead fields | [sase-229.6](sase-229.6.md) | 2026-12-22 00:38:53 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -89,8 +90,10 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-229.5][1] | need example CHILDREN with PHASES rendering for telegram parser | 1 |
+| read-by | [agent:sase-229.3][1] | Epic context and sibling status | 1 |
+| read-by | [agent:sase-229.5][2] | need example CHILDREN with PHASES rendering for telegram parser | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-229.5/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-229.3/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-229.5/README.md
 
 <!-- sase:referenced-by:end -->

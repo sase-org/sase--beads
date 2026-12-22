@@ -24,7 +24,7 @@ detail-surfaces: in sase, render promoted sections above Description in the Arti
 ## Dependencies
 
 - **Depends on:** [sase-229.2](sase-229.2.md) ✓ · ⧖ 2026-12-21
-- **Blocks:** [sase-229.6](sase-229.6.md) ◐ · ⧖ 2026-12-21
+- **Blocks:** [sase-229.6](sase-229.6.md) ✓ · ⧖ 2026-12-21
 
 ## Agents
 

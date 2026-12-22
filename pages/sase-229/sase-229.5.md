@@ -19,7 +19,7 @@ telegram-sections: in sase-telegram, recognize section headers only at column 0,
 
 ## Dependencies
 
-- **Blocks:** [sase-229.6](sase-229.6.md) ◐ · ⧖ 2026-12-21
+- **Blocks:** [sase-229.6](sase-229.6.md) ✓ · ⧖ 2026-12-21
 
 ## Agents
 

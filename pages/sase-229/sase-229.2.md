@@ -22,7 +22,7 @@ cli-and-agents: in sase, ratchet the core pin, add the shared section adapter, a
 - **Depends on:** [sase-229.1](sase-229.1.md) ✓ · ⧖ 2026-12-21
 - **Blocks:** [sase-229.3](sase-229.3.md) ✓ · ⧖ 2026-12-21
 - **Blocks:** [sase-229.4](sase-229.4.md) ✓ · ⧖ 2026-12-21
-- **Blocks:** [sase-229.6](sase-229.6.md) ◐ · ⧖ 2026-12-21
+- **Blocks:** [sase-229.6](sase-229.6.md) ✓ · ⧖ 2026-12-21
 
 ## Agents
 
