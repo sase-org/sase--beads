@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-22p
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
-**Created:** 2026-12-21 22:00:52 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-22p` · **Size:** large
+**Created:** 2026-12-21 22:00:52 EST · **Closed:** 2026-12-21 23:20:27 EST
 
 ## Description
 
@@ -34,9 +34,25 @@ sase bead return <this-bead-id> -o done -s '<one line, at most 160 characters>' 
 
 When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcomes are done, partial, or declined.
 
+## Notes
+
+[2026-12-22T04:20:27Z · sase-22p--code] Verified: sase tool run check passed in full (run 8683cc33bbe37ce85189388d6374c7fe). Live opens: tailnet printed the -p form and the suggested read of fleet_alerting.md worked; the checkout form also read it from the opened clone; chezmoi (not registered) got the checkout form; sase-core got one line; sase got no hint from its root or a subdirectory. Skills are not deployed yet: run sase skill init --force from a clean landed tree.
+
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["sase-22p: Implement the changes recommended in sase! [open]"]
+    n0["sase-22p: Implement the changes recommended in sase! [closed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-22p](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-22p.md) | [sase-22p](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`8a9be0e`](https://github.com/sase-org/sase/commit/8a9be0ea51832e04872e3f2eea3c09d1db8ccee2) | feat(repo): tell agents how to read an opened project's memory | [sase-22p](README.md) | 2026-12-21 23:22:02 EST |
