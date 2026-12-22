@@ -49,7 +49,7 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-23g](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23g.md) | [sase-23g](README.md) | 2 |
+| [bbugyi200.athena.sase-23g](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23g.md) | [sase-23g](README.md) | 3 |
 
 ## Commits
 
@@ -57,3 +57,4 @@ flowchart TD
 |---|---|---|---|---|
 | sase | [`2bc0e47`](https://github.com/sase-org/sase/commit/2bc0e475981d7a936eb4ff22ed7171e34b893730) | feat(bead): let a planning swarm's planner own its task bead | [sase-23g](README.md) | 2026-12-22 17:58:18 EST |
 | sase-bob | [`sase-bob@e164684`](https://github.com/bobs-org/sase-bob/commit/e16468489c13adb757fa32d27608da20bfc1d861) | feat(research): follow a planning swarm's planner through claim and harvest | [sase-23g](README.md) | 2026-12-22 17:59:08 EST |
+| sase-research-artifacts | [`sase-research-artifacts@12d9110`](https://github.com/sase-org/sase-research-artifacts/commit/12d91105b4f43b61b1307e3efb46a7c05a67f496) | feat(research-swarm): bind the bead to the planner when the swarm plans | [sase-23g](README.md) | 2026-12-22 17:59:38 EST |
