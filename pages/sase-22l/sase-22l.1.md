@@ -23,7 +23,7 @@ master-green: privatize five unused public symbols, caption five completion slot
 
 ## Dependencies
 
-- **Blocks:** [sase-22l.3](sase-22l.3.md) ◐ · ⧖ 2026-12-21
+- **Blocks:** [sase-22l.3](sase-22l.3.md) ✓ · ⧖ 2026-12-21
 - **Blocks:** [sase-22l.4](sase-22l.4.md) ◐ · ⧖ 2026-12-21
 - **Blocks:** [sase-22l.5](sase-22l.5.md) ◐ · ⧖ 2026-12-21
 
@@ -47,6 +47,7 @@ master-green: privatize five unused public symbols, caption five completion slot
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-22l.1][1] | Need the phase scope, design file, and notes before implementation | 1 |
+| read-by | [agent:sase-22l.1--esc_ca5ff8d0][1] | Need the phase scope and design file | 1 |
 | read-by | [agent:toobig-bi.snipstop_facade.0][2] | Need whether master-CI epics caused the SDD unused-public leftovers | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-22l.1.md
