@@ -32,3 +32,15 @@ update-path: resolve just and put the cargo bin directory on the Rust rebuild st
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`f8bfe72`](https://github.com/sase-org/sase/commit/f8bfe724cd8445aa4db68b28ba1c412781fe0bdc) | fix(update): find just and cargo when updating over non-login SSH | [sase-22l.4](sase-22l.4.md) | 2026-12-21 19:29:49 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-22l.4][1] | Need the phase scope and design file | 3 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-22l.4/README.md
+
+<!-- sase:referenced-by:end -->

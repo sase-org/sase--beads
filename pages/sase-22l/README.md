@@ -37,7 +37,7 @@ Master CI is green again, Rust builds and sase update work on every host, and th
 | [sase-22l.2](sase-22l.2.md) | Stop a broken sccache server from failing Rust builds | ✓ closed | medium | 2026-12-21 | 1 | 0 |
 | [sase-22l.3](sase-22l.3.md) | Release the code-swap lock once a strand escalation has launched | ✓ closed | medium | 2026-12-21 | 1 | 1 |
 | [sase-22l.4](sase-22l.4.md) | Find just and cargo when sase update runs over non-login SSH | ✓ closed | small | 2026-12-21 | 1 | 1 |
-| [sase-22l.5](sase-22l.5.md) | Fix the replayed-launch error and the escalation job timeouts | ◐ in_progress | medium | 2026-12-21 | 1 | 0 |
+| [sase-22l.5](sase-22l.5.md) | Fix the replayed-launch error and the escalation job timeouts | ✓ closed | medium | 2026-12-21 | 1 | 1 |
 
 ## Lineage
 
@@ -48,7 +48,7 @@ flowchart TD
     n2["sase-22l.2: Stop a broken sccache server from failing Rust builds [closed]"]
     n3["sase-22l.3: Release the code-swap lock once a strand escalation has launched [closed]"]
     n4["sase-22l.4: Find just and cargo when sase update runs over non-login SSH [closed]"]
-    n5["sase-22l.5: Fix the replayed-launch error and the escalation job timeouts [in_progress]"]
+    n5["sase-22l.5: Fix the replayed-launch error and the escalation job timeouts [closed]"]
     n0 --> n1
     n0 --> n2
     n0 --> n3
@@ -67,7 +67,7 @@ flowchart TD
 | [bbugyi200.athena.sase-22l.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-22l.2/README.md) | [sase-22l.2](sase-22l.2.md) | 0 |
 | [bbugyi200.athena.sase-22l.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-22l.3/README.md) | [sase-22l.3](sase-22l.3.md) | 1 |
 | [bbugyi200.athena.sase-22l.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-22l.4/README.md) | [sase-22l.4](sase-22l.4.md) | 1 |
-| [bbugyi200.athena.sase-22l.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-22l.5/README.md) | [sase-22l.5](sase-22l.5.md) | 0 |
+| [bbugyi200.athena.sase-22l.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-22l.5/README.md) | [sase-22l.5](sase-22l.5.md) | 1 |
 | [bbugyi200.athena.sase-22l.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-22l.land/README.md) | [sase-22l](README.md) | 0 |
 
 ## Commits
@@ -78,6 +78,7 @@ flowchart TD
 | sase | [`50f51e3`](https://github.com/sase-org/sase/commit/50f51e322bb7efd067ddcfdc2eee9b4b6119f449) | fix(master): keep the evidence resolver private and trim scheduler docs | [sase-22l.1](sase-22l.1.md) | 2026-12-21 18:47:37 EST |
 | sase | [`db8f59f`](https://github.com/sase-org/sase/commit/db8f59fbe7ad0bc375db95fa0603ce3d8e59dd7f) | fix(run): release the code-swap lock once a guarded launch ends | [sase-22l.3](sase-22l.3.md) | 2026-12-21 19:22:21 EST |
 | sase | [`f8bfe72`](https://github.com/sase-org/sase/commit/f8bfe724cd8445aa4db68b28ba1c412781fe0bdc) | fix(update): find just and cargo when updating over non-login SSH | [sase-22l.4](sase-22l.4.md) | 2026-12-21 19:29:49 EST |
+| sase | [`9fd9437`](https://github.com/sase-org/sase/commit/9fd9437c64f81b11c4d0120983a123cfad062352) | fix(escalation): stop replayed-launch errors and escalation job timeouts | [sase-22l.5](sase-22l.5.md) | 2026-12-21 20:24:44 EST |
 
 <!-- sase:referenced-by:start -->
 
