@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / sase-23g
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-23g` · **Size:** large
 **Created:** 2026-12-22 15:59:49 EST
 
 ## Bob Task
@@ -38,5 +38,17 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["sase-23g: Fix sase-bob's integration with the research swarm macro! [open]"]
+    n0["sase-23g: Fix sase-bob's integration with the research swarm macro! [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-23g](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23g.md) | [sase-23g](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`2bc0e47`](https://github.com/sase-org/sase/commit/2bc0e475981d7a936eb4ff22ed7171e34b893730) | feat(bead): let a planning swarm's planner own its task bead | [sase-23g](README.md) | 2026-12-22 17:58:18 EST |
