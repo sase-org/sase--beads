@@ -84,7 +84,7 @@ flowchart TD
 | [bbugyi200.athena.sase-21t.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21t.1/README.md) | [sase-21t.1](sase-21t.1.md) | 1 |
 | [bbugyi200.athena.sase-21t.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-21t.2/README.md) | [sase-21t.2](sase-21t.2.md) | 1 |
 | [bbugyi200.athena.sase-21t.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-21t.3.md) | [sase-21t.3](sase-21t.3.md) | 0 |
-| [bbugyi200.athena.sase-21t.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-21t.land.md) | [sase-21t](README.md) | 1 |
+| [bbugyi200.athena.sase-21t.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-21t.land.md) | [sase-21t](README.md) | 2 |
 
 ## Commits
 
@@ -93,6 +93,7 @@ flowchart TD
 | sase | [`ad4fc94`](https://github.com/sase-org/sase/commit/ad4fc94acb6461d06fe43150424a3aede3adf8c3) | fix(ci): repair Master Gate tests and defer commit work on TUI startup | [sase-21t.1](sase-21t.1.md) | 2026-12-20 17:52:14 EST |
 | sase | [`ff4ca2e`](https://github.com/sase-org/sase/commit/ff4ca2e262da8603fb1d517b008c7b9d28da9830) | fix(tui): repair Full CI visual-test and keep named procs off pending SASE CONTEXT lanes | [sase-21t.2](sase-21t.2.md) | 2026-12-20 22:20:52 EST |
 | sase | [`3247772`](https://github.com/sase-org/sase/commit/3247772d76da4cb81902ae3e949f44b179427f5a) | test(ace): capture a settled retry session and current Archive help | [sase-21t](README.md) | 2026-12-22 14:04:17 EST |
+| sase--plans | [`sase--plans@5a8ff17`](https://github.com/sase-org/sase--plans/commit/5a8ff17007c2104314fe104f686ddb6ebb63fab5) | docs(plans): mark the sase-21t master CI repair plan done | [sase-21t](README.md) | 2026-12-22 14:05:22 EST |
 
 <!-- sase:referenced-by:start -->
 
