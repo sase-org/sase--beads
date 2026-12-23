@@ -29,6 +29,8 @@ When someone changes a bead, the agent working on it finds out at its next sase 
 
 [2026-12-23T09:20:47Z · sase-23j.1.3--1] OWNER: sase-23j.1.3 is taking the TUI startup import repair, as qualify asked in note 5 on sase-23j. Scope: defer the outcome_bead_ids import in src/sase/bead/_project_store.py, cap unchanged. Master f62ea162644e6b0aa90b8bb76932c3fe123671d7 measures 11,367,334 bytes against the 11,366,949 cap, https://github.com/sase-org/sase/actions/runs/51292547695. Please do not make the same edit. New sase.bead code that the TUI app imports at startup counts against the same cap, so import it where it is used.
 
+[2026-12-23T12:16:58Z · sase-23j.1.3--3] OWNER: sase-23j.1.3 is repairing test_the_root_agent_gets_the_shared_notice_once in tests/llm_provider/test_claude_bead_change_hook.py, added by sase-23l.8. It fails on UTC CI runners because the hook subprocess does not inherit the timezone the suite pins in process. Please do not make the same edit. A new test that compares rendered times from a subprocess should pass TZ to it.
+
 ## Phases
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
@@ -43,7 +45,7 @@ When someone changes a bead, the agent working on it finds out at its next sase 
 | [sase-23l.6](sase-23l.6.md) | Tell the author whether the change was seen | ✓ closed | medium | 2026-12-22 | 1 | 1 |
 | [sase-23l.7](sase-23l.7.md) | Give an agent one retry, then log or fail the run | ✓ closed | medium | 2026-12-22 | 1 | 2 |
 | [sase-23l.8](sase-23l.8.md) | Remind Claude agents after any tool call | ✓ closed | small | 2026-12-22 | 1 | 1 |
-| [sase-23l.9](sase-23l.9.md) | Stop a monitor and restart its agent with the note | ◐ in_progress | medium | 2026-12-22 | 1 | 0 |
+| [sase-23l.9](sase-23l.9.md) | Stop a monitor and restart its agent with the note | ✓ closed | medium | 2026-12-22 | 1 | 1 |
 
 ## Lineage
 
@@ -60,7 +62,7 @@ flowchart TD
     n8["sase-23l.6: Tell the author whether the change was seen [closed]"]
     n9["sase-23l.7: Give an agent one retry, then log or fail the run [closed]"]
     n10["sase-23l.8: Remind Claude agents after any tool call [closed]"]
-    n11["sase-23l.9: Stop a monitor and restart its agent with the note [in_progress]"]
+    n11["sase-23l.9: Stop a monitor and restart its agent with the note [closed]"]
     n0 --> n1
     n0 --> n2
     n0 --> n3
@@ -101,7 +103,7 @@ flowchart TD
 | [bbugyi200.athena.sase-23l.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.6/README.md) | [sase-23l.6](sase-23l.6.md) | 1 |
 | [bbugyi200.athena.sase-23l.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.7/README.md) | [sase-23l.7](sase-23l.7.md) | 2 |
 | [bbugyi200.athena.sase-23l.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.8/README.md) | [sase-23l.8](sase-23l.8.md) | 1 |
-| [bbugyi200.athena.sase-23l.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.9/README.md) | [sase-23l.9](sase-23l.9.md) | 0 |
+| [bbugyi200.athena.sase-23l.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.9/README.md) | [sase-23l.9](sase-23l.9.md) | 1 |
 | [bbugyi200.athena.sase-23l.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.land/README.md) | [sase-23l](README.md) | 0 |
 
 ## Commits
@@ -118,6 +120,7 @@ flowchart TD
 | sase | [`45b09b8`](https://github.com/sase-org/sase/commit/45b09b890e47f2364e789cf505fe1dfbac8d47cc) | feat(finalizers): give an agent one more turn to read bead changes | [sase-23l.7](sase-23l.7.md) | 2026-12-23 04:53:16 EST |
 | sase | [`ddb110f`](https://github.com/sase-org/sase/commit/ddb110f6956bbad42c8e94844a36406c9e536601) | feat(bead): remind Claude agents of bead changes after any tool call | [sase-23l.8](sase-23l.8.md) | 2026-12-23 06:05:06 EST |
 | sase | [`44b706e`](https://github.com/sase-org/sase/commit/44b706e1fa42e27703fdc529f2a929adf95ff5db) | feat(bead): tell the author whether a bead change was seen | [sase-23l.6](sase-23l.6.md) | 2026-12-23 06:56:22 EST |
+| sase | [`6e1d134`](https://github.com/sase-org/sase/commit/6e1d134fc66dbffb7be97d751d80cd2d17ad52fc) | feat(bead): stop a monitor and restart its agent with a note | [sase-23l.9](sase-23l.9.md) | 2026-12-23 08:06:37 EST |
 
 <!-- sase:referenced-by:start -->
 

@@ -15,7 +15,7 @@ interrupt_tui: add the stop-the-monitor checkbox and the INTERRUPTED label to th
 
 - **Blocks:** [sase-23l.11](sase-23l.11.md) ◐ · ⧖ 2026-12-22
 - **Depends on:** [sase-23l.6](sase-23l.6.md) ✓ · ⧖ 2026-12-22
-- **Depends on:** [sase-23l.9](sase-23l.9.md) ◐ · ⧖ 2026-12-22
+- **Depends on:** [sase-23l.9](sase-23l.9.md) ✓ · ⧖ 2026-12-22
 
 ## Agents
 
@@ -29,8 +29,10 @@ interrupt_tui: add the stop-the-monitor checkbox and the INTERRUPTED label to th
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-23l.8][1] | Sibling phase status for the hook phase | 1 |
+| read-by | [agent:sase-23l.6][1] | Sibling phase status and notes for the status phase | 1 |
+| read-by | [agent:sase-23l.8][2] | Sibling phase status for the hook phase | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.8/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.6/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.8/README.md
 
 <!-- sase:referenced-by:end -->

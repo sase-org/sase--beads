@@ -40,7 +40,7 @@ Verified:
 ## Dependencies
 
 - **Depends on:** [sase-23l.5](sase-23l.5.md) ✓ · ⧖ 2026-12-22
-- **Blocks:** [sase-23l.9](sase-23l.9.md) ◐ · ⧖ 2026-12-22
+- **Blocks:** [sase-23l.9](sase-23l.9.md) ✓ · ⧖ 2026-12-22
 
 ## Agents
 
@@ -63,12 +63,14 @@ Verified:
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-23j.1.3--1][1] | Make sure sase-23l.7 has not already picked up the startup import repair | 1 |
 | read-by | [agent:sase-23l.5][2] | Need sibling phase status and notes for the gates phase | 1 |
-| read-by | [agent:sase-23l.7][3] | Check my own bead for new notes before closing | 3 |
-| read-by | [agent:sase-23l.8][4] | Sibling phase status for the hook phase | 1 |
+| read-by | [agent:sase-23l.6][3] | Contract notes for the status phase | 2 |
+| read-by | [agent:sase-23l.7][4] | Check my own bead for new notes before closing | 3 |
+| read-by | [agent:sase-23l.8][5] | Sibling phase status for the hook phase | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.5/README.md
-[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.7/README.md
-[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.8/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.6/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.7/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.8/README.md
 
 <!-- sase:referenced-by:end -->
