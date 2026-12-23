@@ -56,8 +56,10 @@ Verified:
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-23l.4][1] | Conflict repair: understand phase 5 gate intent | 1 |
 | read-by | [agent:sase-23l.5][2] | Seed change tracking with the new code and confirm the gate stays quiet | 4 |
+| read-by | [agent:sase-23l.7][3] | Contract notes from the gates phase | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.4/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.5/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.7/README.md
 
 <!-- sase:referenced-by:end -->

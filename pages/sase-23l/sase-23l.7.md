@@ -61,8 +61,12 @@ Verified:
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-23l.5][1] | Need sibling phase status and notes for the gates phase | 1 |
+| read-by | [agent:sase-23j.1.3--1][1] | Make sure sase-23l.7 has not already picked up the startup import repair | 1 |
+| read-by | [agent:sase-23l.5][2] | Need sibling phase status and notes for the gates phase | 1 |
+| read-by | [agent:sase-23l.7][3] | Check my own bead for new notes before closing | 3 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.5/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.5/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.7/README.md
 
 <!-- sase:referenced-by:end -->

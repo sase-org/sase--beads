@@ -14,7 +14,7 @@ prove: run the end-to-end and race tests against real processes, check the remin
 ## Dependencies
 
 - **Depends on:** [sase-23l.10](sase-23l.10.md) ◐ · ⧖ 2026-12-22
-- **Depends on:** [sase-23l.8](sase-23l.8.md) ◐ · ⧖ 2026-12-22
+- **Depends on:** [sase-23l.8](sase-23l.8.md) ✓ · ⧖ 2026-12-22
 
 ## Agents
 

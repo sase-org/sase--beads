@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/bead_change_messages.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+_Plus 7 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/bead_change_messages.md
 
@@ -42,7 +42,7 @@ When someone changes a bead, the agent working on it finds out at its next sase 
 | [sase-23l.5](sase-23l.5.md) | Refuse to finish while changes are unread | ✓ closed | medium | 2026-12-22 | 1 | 1 |
 | [sase-23l.6](sase-23l.6.md) | Tell the author whether the change was seen | ◐ in_progress | medium | 2026-12-22 | 1 | 0 |
 | [sase-23l.7](sase-23l.7.md) | Give an agent one retry, then log or fail the run | ✓ closed | medium | 2026-12-22 | 1 | 2 |
-| [sase-23l.8](sase-23l.8.md) | Remind Claude agents after any tool call | ◐ in_progress | small | 2026-12-22 | 1 | 0 |
+| [sase-23l.8](sase-23l.8.md) | Remind Claude agents after any tool call | ✓ closed | small | 2026-12-22 | 1 | 1 |
 | [sase-23l.9](sase-23l.9.md) | Stop a monitor and restart its agent with the note | ◐ in_progress | medium | 2026-12-22 | 1 | 0 |
 
 ## Lineage
@@ -59,7 +59,7 @@ flowchart TD
     n7["sase-23l.5: Refuse to finish while changes are unread [closed]"]
     n8["sase-23l.6: Tell the author whether the change was seen [in_progress]"]
     n9["sase-23l.7: Give an agent one retry, then log or fail the run [closed]"]
-    n10["sase-23l.8: Remind Claude agents after any tool call [in_progress]"]
+    n10["sase-23l.8: Remind Claude agents after any tool call [closed]"]
     n11["sase-23l.9: Stop a monitor and restart its agent with the note [in_progress]"]
     n0 --> n1
     n0 --> n2
@@ -100,7 +100,7 @@ flowchart TD
 | [bbugyi200.athena.sase-23l.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.5/README.md) | [sase-23l.5](sase-23l.5.md) | 1 |
 | [bbugyi200.athena.sase-23l.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.6/README.md) | [sase-23l.6](sase-23l.6.md) | 0 |
 | [bbugyi200.athena.sase-23l.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.7/README.md) | [sase-23l.7](sase-23l.7.md) | 2 |
-| [bbugyi200.athena.sase-23l.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.8/README.md) | [sase-23l.8](sase-23l.8.md) | 0 |
+| [bbugyi200.athena.sase-23l.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.8/README.md) | [sase-23l.8](sase-23l.8.md) | 1 |
 | [bbugyi200.athena.sase-23l.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.9/README.md) | [sase-23l.9](sase-23l.9.md) | 0 |
 | [bbugyi200.athena.sase-23l.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.land/README.md) | [sase-23l](README.md) | 0 |
 
@@ -116,6 +116,7 @@ flowchart TD
 | sase | [`f62ea16`](https://github.com/sase-org/sase/commit/f62ea162644e6b0aa90b8bb76932c3fe123671d7) | feat(bead): remind the agent of bead changes after every sase command | [sase-23l.4](sase-23l.4.md) | 2026-12-23 03:59:38 EST |
 | sase-core | [`sase-core@d471085`](https://github.com/sase-org/sase-core/commit/d471085c6bad5aa71918762507d2337ca1be6ee4) | feat(instructions): accept the bead\_change\_recovery purpose | [sase-23l.7](sase-23l.7.md) | 2026-12-23 04:51:40 EST |
 | sase | [`45b09b8`](https://github.com/sase-org/sase/commit/45b09b890e47f2364e789cf505fe1dfbac8d47cc) | feat(finalizers): give an agent one more turn to read bead changes | [sase-23l.7](sase-23l.7.md) | 2026-12-23 04:53:16 EST |
+| sase | [`ddb110f`](https://github.com/sase-org/sase/commit/ddb110f6956bbad42c8e94844a36406c9e536601) | feat(bead): remind Claude agents of bead changes after any tool call | [sase-23l.8](sase-23l.8.md) | 2026-12-23 06:05:06 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -123,14 +124,20 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-23l.1][1] | Need epic context and sibling phase scopes | 1 |
-| read-by | [agent:sase-23l.2][2] | Parent epic context for phase 2 | 1 |
-| read-by | [agent:sase-23l.4][3] | Need the epic's shared context and notes | 1 |
-| read-by | [agent:sase-23l.5][4] | Need the parent epic notes and phase map | 1 |
+| read-by | [agent:sase-23j.1.3--1][1] | Find who owns the startup import repair before asking for one | 1 |
+| read-by | [agent:sase-23k.1.land][2] | Find the owner of the startup import budget failure before filing anything | 1 |
+| read-by | [agent:sase-23l.1][3] | Need epic context and sibling phase scopes | 1 |
+| read-by | [agent:sase-23l.2][4] | Parent epic context for phase 2 | 1 |
+| read-by | [agent:sase-23l.4][5] | Need the epic's shared context and notes | 1 |
+| read-by | [agent:sase-23l.5][6] | Need the parent epic notes and phase map | 1 |
+| read-by | [agent:sase-23l.7][7] | Need parent epic status and notes | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.1/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.2/README.md
-[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.4/README.md
-[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.5/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23k.1.land/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.1/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.2/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.4/README.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.5/README.md
+[7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.7/README.md
 
 <!-- sase:referenced-by:end -->

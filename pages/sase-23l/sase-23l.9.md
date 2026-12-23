@@ -11,6 +11,14 @@
 
 interrupt: add sase bead note -i, a durable interrupt request, a confirmed kill, and exactly one follow-up.
 
+## Notes
+
+[2026-12-23T10:48:49Z · sase-23l.9] CONTRACT FOR sase-23l.10 AND sase-23l.6 (lands with this phase):
+- src/sase/bead/changes/interrupt.py: `interruptible_monitor(issue)` returns the running or staged MonitorRecord that -i would stop, or None (no assigned agent waiting here, a held stage, or an epic launch by SASE). `monitor_command_name(monitor)` is the short command name for a label. `interrupt_for_note(issue, note)` does the whole job after the note is saved and published: it returns `.lines` to show and `.ok`. It blocks for seconds, so call it off the event loop. `issue.notes[-1]` right after the append is the note to pass.
+- `interrupt_offer(issue)` is the line that offers -i. handle_bead_note prints it last, so with sase-23l.6 it follows print_replies.
+- A settled monitor that was interrupted has `monitor_interrupt` in agent_meta.json and done.json (name: sase.monitor_interrupt.INTERRUPT_META_FIELD). `stopped: true` in it means the stop was confirmed: that is the one to label INTERRUPTED. `error` is set when it was not. monitor_state stays `stopped`.
+- The two epic-symbol rows for sase-23l.10 in the Justfile go once the dialog uses both functions.
+
 ## Dependencies
 
 - **Blocks:** [sase-23l.10](sase-23l.10.md) ◐ · ⧖ 2026-12-22
