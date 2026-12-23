@@ -1,0 +1,16 @@
+# Bead: sase-23j.1.4 — Make the sase-core revalidate timing test robust
+
+[Bead Pages](../README.md) / [sase-23j.1](sase-23j.1.md) / sase-23j.1.4
+
+**Status:** ◐ in_progress · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-23j--review](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.md) · **Assignee:** `sase-23j.1.4` · **Size:** small
+**Created:** 2026-12-22 20:28:24 EST
+**Plan:** [202612/ship\_sase\_0\_20\_0.md](https://github.com/sase-org/sase--plans/blob/main/202612/ship_sase_0_20_0.md)
+
+## Description
+
+core-timing-test: compare best-of-several warm and cold samples in the sase-1vv test after 0.20.0 is public, keeping every existing assertion.
+
+## Dependencies
+
+- **Depends on:** [sase-23j.1.3](sase-23j.1.3.md) ◐ · ⧖ 2026-12-22

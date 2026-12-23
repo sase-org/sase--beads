@@ -1,0 +1,16 @@
+# Bead: sase-23j.1.1 — Land the CI repairs and prove them locally
+
+[Bead Pages](../README.md) / [sase-23j.1](sase-23j.1.md) / sase-23j.1.1
+
+**Status:** ◐ in_progress · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-23j--review](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.md) · **Assignee:** `sase-23j.1.1` · **Size:** medium
+**Created:** 2026-12-22 20:28:23 EST
+**Plan:** [202612/ship\_sase\_0\_20\_0.md](https://github.com/sase-org/sase--plans/blob/main/202612/ship_sase_0_20_0.md)
+
+## Description
+
+green-master: take finalizer execution off the TUI startup path, fix the Python 3.12 worker crash and the config-token test race, recheck the two Statistics goldens, and land it as one release-visible fix commit.
+
+## Dependencies
+
+- **Blocks:** [sase-23j.1.2](sase-23j.1.2.md) ◐ · ⧖ 2026-12-22
