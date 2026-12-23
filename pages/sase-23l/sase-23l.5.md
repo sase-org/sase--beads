@@ -54,18 +54,20 @@ Verified:
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-23l.4][1] | Conflict repair: understand phase 5 gate intent | 1 |
-| read-by | [agent:sase-23l.5][2] | Seed change tracking with the new code and confirm the gate stays quiet | 4 |
-| read-by | [agent:sase-23l.6][3] | Contract notes for the status phase | 2 |
-| read-by | [agent:sase-23l.7][4] | Contract notes from the gates phase | 1 |
-| read-by | [agent:sase-23l.8][5] | Sibling phase status for the hook phase | 1 |
-| read-by | [agent:sase-23l.9][6] | Dependency phase notes | 1 |
+| read-by | [agent:sase-23l.11][1] | Need sibling phase notes and proposed follow-ups | 1 |
+| read-by | [agent:sase-23l.4][2] | Conflict repair: understand phase 5 gate intent | 1 |
+| read-by | [agent:sase-23l.5][3] | Seed change tracking with the new code and confirm the gate stays quiet | 4 |
+| read-by | [agent:sase-23l.6][4] | Contract notes for the status phase | 2 |
+| read-by | [agent:sase-23l.7][5] | Contract notes from the gates phase | 1 |
+| read-by | [agent:sase-23l.8][6] | Sibling phase status for the hook phase | 1 |
+| read-by | [agent:sase-23l.9][7] | Dependency phase notes | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.4/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.5/README.md
-[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.6/README.md
-[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.7/README.md
-[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.8/README.md
-[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.9/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.11/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.4/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.5/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.6/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.7/README.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.8/README.md
+[7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.9/README.md
 
 <!-- sase:referenced-by:end -->

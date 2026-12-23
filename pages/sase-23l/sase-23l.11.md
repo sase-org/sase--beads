@@ -62,10 +62,14 @@ Known limit: a process that leaves the command's process group, such as one star
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-23l.6][1] | Sibling phase status and notes for the status phase | 1 |
-| read-by | [agent:sase-23l.8][2] | Sibling phase status for the hook phase | 2 |
+| read-by | [agent:sase-23j.1.3--5][1] | See what the author of the failing e2e tests recorded | 1 |
+| read-by | [agent:sase-23l.11][2] | Need the phase scope and design file | 2 |
+| read-by | [agent:sase-23l.6][3] | Sibling phase status and notes for the status phase | 1 |
+| read-by | [agent:sase-23l.8][4] | Sibling phase status for the hook phase | 2 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.6/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.8/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.11/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.6/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.8/README.md
 
 <!-- sase:referenced-by:end -->

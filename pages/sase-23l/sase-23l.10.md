@@ -67,13 +67,15 @@ Verified:
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-23l.10][1] | Need the phase scope and design file | 2 |
-| read-by | [agent:sase-23l.6][2] | Sibling phase status and notes for the status phase | 1 |
-| read-by | [agent:sase-23l.8][3] | Sibling phase status for the hook phase | 1 |
-| read-by | [agent:sase-23l.9][4] | What the TUI phase needs from the interrupt API | 1 |
+| read-by | [agent:sase-23l.11][2] | Need sibling phase notes and proposed follow-ups | 1 |
+| read-by | [agent:sase-23l.6][3] | Sibling phase status and notes for the status phase | 1 |
+| read-by | [agent:sase-23l.8][4] | Sibling phase status for the hook phase | 1 |
+| read-by | [agent:sase-23l.9][5] | What the TUI phase needs from the interrupt API | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.10/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.6/README.md
-[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.8/README.md
-[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.9/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.11/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.6/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.8/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.9/README.md
 
 <!-- sase:referenced-by:end -->
