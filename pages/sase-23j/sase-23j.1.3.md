@@ -27,6 +27,12 @@ LEFT: after train start, watch again with --until published. Then do the indepen
 
 [2026-12-23T10:49:54Z · sase-23j.1.3--1] STATE at 10:50 UTC Dec 23: the first watch ended on qualify's BLOCKER (sase-23j note 5), the startup import budget. Nobody owned the repair, so this phase made it, one commit with the subject "fix(bead): keep commit-message code off the TUI startup path". sase 0.20.0 is not on PyPI. PR 327 is open at 5beca636f7. Core 0.47.0 is not published. No holds. WATCH: same script and deadline (16:59 UTC Dec 24), now with --repair, so it also exits when Master Gate finishes on a commit containing the repair. LEFT: post the repair SHA and gate result on sase-23j, watch for the train, then for publication, then do the step 3 PyPI proof.
 
+[2026-12-23T11:27:53Z · sase-23j.1.3--2] STATE at 11:26 UTC Dec 23: the startup import repair landed as 1c129621e7 and its Master Gate passed, https://github.com/sase-org/sase/actions/runs/51313951148. Posted on sase-23j for qualify. PR 327 is open at 5beca636f7 and behind master. sase 0.20.0 and sase-core-rs 0.47.0 are not on PyPI. No holds. WATCH: same script and deadline (16:59 UTC Dec 24), --until train, now without --repair. LEFT: watch for the train, then for publication, then do the step 3 PyPI proof, record it on sase-23j and close this bead.
+
+[2026-12-23T13:31:01Z · sase-23j.1.3--3] PROPOSED FOLLOW-UP: tests/pager/test_rendered_link_contract.py::test_screenshot_plan_and_capture_paths_follow_through_real_labels failed once at line 153 (screen.document is not document) in a full fast suite of 8 concurrent shards with 24 workers on 6e1d134fc6, then passed 5 of 5 alone. Not caused by the timezone repair. Closed bead sase-zr.7.1.1.5.2 mentions the same flake. sase-19l (closed) and sase-1sf (open) cover neighbouring tests in the pager link area. Check those before filing.
+
+[2026-12-23T13:31:02Z · sase-23j.1.3--3] STATE at 13:35 UTC Dec 23: the second watch ended on qualify's note 16 on sase-23j, a test from sase-23l.8 that fails on UTC runners. Nobody owned it, so this phase repaired it, test only, with the subject "test(bead): give the change hook subprocess the pinned timezone". sase 0.20.0 and sase-core-rs 0.47.0 are not on PyPI. PR 327 is open at 5beca636f7 and behind master. No holds. WATCH: same script and deadline (16:59 UTC Dec 24), --until train, with --repair for the new subject. LEFT: post the repair SHA and gate result on sase-23j, watch for the train, then for publication, then do the step 3 PyPI proof.
+
 ## Dependencies
 
 - **Depends on:** [sase-23j.1.2](sase-23j.1.2.md) ✓ · ⧖ 2026-12-22
@@ -36,10 +42,25 @@ LEFT: after train start, watch again with --until published. Then do the indepen
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-23j.1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md) | [sase-23j.1.3](sase-23j.1.3.md) | 1 |
+| [bbugyi200.athena.sase-23j.1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md) | [sase-23j.1.3](sase-23j.1.3.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`1c12962`](https://github.com/sase-org/sase/commit/1c129621e71d927cd86454feaa69bee67cf160b5) | fix(bead): keep commit-message code off the TUI startup path | [sase-23j.1.3](sase-23j.1.3.md) | 2026-12-23 05:51:21 EST |
+| sase | [`d73f65f`](https://github.com/sase-org/sase/commit/d73f65f24dcb18671fec47ff97a0d0029108ceb6) | test(bead): give the change hook subprocess the pinned timezone | [sase-23j.1.3](sase-23j.1.3.md) | 2026-12-23 08:32:40 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-23j.1.3--1][1] | Continue carry-release from its latest note | 1 |
+| read-by | [agent:sase-23k.1.land][2] | Find the owner of the startup import budget failure before filing anything | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23k.1.land/README.md
+
+<!-- sase:referenced-by:end -->

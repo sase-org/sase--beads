@@ -66,7 +66,7 @@ Core master c0cf26751ad63b82d1c252ef43d7d96a5d130c98 passed https://github.com/s
 
 Tip 45b09b890e47f2364e789cf505fe1dfbac8d47cc https://github.com/sase-org/sase/actions/runs/51302792799 still running. Measured 11,367,251 byte
 
-… and 3636 more characters
+… and 19711 more characters
 
 ## Lineage
 
@@ -95,7 +95,7 @@ flowchart TD
 | [bbugyi200.athena.sase-23j](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.md) | [sase-23j](README.md) | 0 |
 | [bbugyi200.athena.sase-23j.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23j.1.1/README.md) | [sase-23j.1.1](sase-23j.1.1.md) | 1 |
 | [bbugyi200.athena.sase-23j.1.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.2.md) | [sase-23j.1.2](sase-23j.1.2.md) | 0 |
-| [bbugyi200.athena.sase-23j.1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md) | [sase-23j.1.3](sase-23j.1.3.md) | 1 |
+| [bbugyi200.athena.sase-23j.1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md) | [sase-23j.1.3](sase-23j.1.3.md) | 2 |
 | [bbugyi200.athena.sase-23j.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23j.1.4/README.md) | [sase-23j.1.4](sase-23j.1.4.md) | 0 |
 | [bbugyi200.athena.sase-23j.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23j.1.land/README.md) | [sase-23j.1](sase-23j.1.md) | 0 |
 
@@ -105,6 +105,7 @@ flowchart TD
 |---|---|---|---|---|
 | sase | [`859f17b`](https://github.com/sase-org/sase/commit/859f17bd077695d956306286e0d56611b0eed93f) | fix(ace): keep finalizer execution off the TUI startup path | [sase-23j.1.1](sase-23j.1.1.md) | 2026-12-22 22:01:20 EST |
 | sase | [`1c12962`](https://github.com/sase-org/sase/commit/1c129621e71d927cd86454feaa69bee67cf160b5) | fix(bead): keep commit-message code off the TUI startup path | [sase-23j.1.3](sase-23j.1.3.md) | 2026-12-23 05:51:21 EST |
+| sase | [`d73f65f`](https://github.com/sase-org/sase/commit/d73f65f24dcb18671fec47ff97a0d0029108ceb6) | test(bead): give the change hook subprocess the pinned timezone | [sase-23j.1.3](sase-23j.1.3.md) | 2026-12-23 08:32:40 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -114,10 +115,12 @@ flowchart TD
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-23j][1] | Need the task scope | 1 |
 | read-by | [agent:sase-23j.1.1][2] | Root task context | 1 |
-| read-by | [agent:toobig-cd.repo_handler_common.0][3] | Check whether the parent CI repair epic already covers the import budget overrun | 1 |
+| read-by | [agent:sase-23j.1.3--1][3] | Poll the 0.20.0 release window | 6 |
+| read-by | [agent:toobig-cd.repo_handler_common.0][4] | Check whether the parent CI repair epic already covers the import budget overrun | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23j.1.1/README.md
-[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.toobig-cd.repo_handler_common.0/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.toobig-cd.repo_handler_common.0/README.md
 
 <!-- sase:referenced-by:end -->

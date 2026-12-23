@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/ship_sase_0_20_0.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/ship_sase_0_20_0.md
 
@@ -42,13 +42,15 @@ Master Gate is green on a commit holding the CI repairs, the CI REPAIRS gate is 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-23j.1.1][1] | Parent epic notes and context | 1 |
-| read-by | [agent:sase-23l.1][2] | Check whether it tracks the import budget failure seen in my check | 1 |
-| read-by | [agent:sase-23l.4][3] | Check whether the CI repair epic already tracks the import budget | 2 |
-| read-by | [agent:toobig-cd.repo_handler_common.0][4] | Check whether the active master-CI repair epic already covers the import budget overrun | 1 |
+| read-by | [agent:sase-23k.1.land][2] | Find the owner of the startup import budget failure before filing anything | 1 |
+| read-by | [agent:sase-23l.1][3] | Check whether it tracks the import budget failure seen in my check | 1 |
+| read-by | [agent:sase-23l.4][4] | Check whether the CI repair epic already tracks the import budget | 2 |
+| read-by | [agent:toobig-cd.repo_handler_common.0][5] | Check whether the active master-CI repair epic already covers the import budget overrun | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23j.1.1/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.1/README.md
-[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.4/README.md
-[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.toobig-cd.repo_handler_common.0/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23k.1.land/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.1/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.4/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.toobig-cd.repo_handler_common.0/README.md
 
 <!-- sase:referenced-by:end -->
