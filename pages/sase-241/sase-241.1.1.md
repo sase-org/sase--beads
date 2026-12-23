@@ -21,10 +21,16 @@ connector: In sase, add the claude.ai Gmail server to the Claude provider's deni
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-241.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-241.1.1/README.md) | [sase-241.1.1](sase-241.1.1.md) | 1 |
+| [bbugyi200.athena.sase-241.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-241.1.1/README.md) | [sase-241.1.1](sase-241.1.1.md) | 0 |
 
-## Commits
+<!-- sase:referenced-by:start -->
 
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| sase | [`ef74425`](https://github.com/sase-org/sase/commit/ef744258fc9603596fa3a7faf65b30b022929524) | fix(claude): block the claude.ai Gmail connector in SASE agents | [sase-241.1.1](sase-241.1.1.md) | 2026-12-23 14:24:44 EST |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-241.1.1][1] | Confirm the bead is unchanged after the long check | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-241.1.1/README.md
+
+<!-- sase:referenced-by:end -->

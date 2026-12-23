@@ -50,7 +50,7 @@ flowchart TD
     n4["sase-241.1.3: Report a task's email from bob [in_progress]"]
     n5["sase-241.1.4: Give workers the email without copying it into beads [in_progress]"]
     n6["sase-241.1.5: Replace the ban with a private-only rule [in_progress]"]
-    n7["sase-241.1.6: Say what Accept did on the Agent Card [in_progress]"]
+    n7["sase-241.1.6: Say what Accept did on the Agent Card [closed]"]
     n0 --> n1
     n1 --> n2
     n1 --> n3
@@ -68,19 +68,13 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-241.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-241.1.1/README.md) | [sase-241.1.1](sase-241.1.1.md) | 1 |
+| [bbugyi200.athena.sase-241.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-241.1.1/README.md) | [sase-241.1.1](sase-241.1.1.md) | 0 |
 | [bbugyi200.athena.sase-241.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-241.1.2/README.md) | [sase-241.1.2](sase-241.1.2.md) | 0 |
 | [bbugyi200.athena.sase-241.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-241.1.3/README.md) | [sase-241.1.3](sase-241.1.3.md) | 0 |
 | [bbugyi200.athena.sase-241.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-241.1.4/README.md) | [sase-241.1.4](sase-241.1.4.md) | 0 |
 | [bbugyi200.athena.sase-241.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-241.1.5/README.md) | [sase-241.1.5](sase-241.1.5.md) | 0 |
 | [bbugyi200.athena.sase-241.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-241.1.6/README.md) | [sase-241.1.6](sase-241.1.6.md) | 0 |
 | [bbugyi200.athena.sase-241.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-241.1.land/README.md) | [sase-241.1](sase-241.1.md) | 0 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| sase | [`ef74425`](https://github.com/sase-org/sase/commit/ef744258fc9603596fa3a7faf65b30b022929524) | fix(claude): block the claude.ai Gmail connector in SASE agents | [sase-241.1.1](sase-241.1.1.md) | 2026-12-23 14:24:44 EST |
 
 <!-- sase:referenced-by:start -->
 

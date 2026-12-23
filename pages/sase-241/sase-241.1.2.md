@@ -18,7 +18,7 @@ accept: In bob-cli, make `bob agents accept` settle runs on open and Done Gmail 
 ## Dependencies
 
 - **Blocks:** [sase-241.1.3](sase-241.1.3.md) ◐ · ⧖ 2026-12-23
-- **Blocks:** [sase-241.1.6](sase-241.1.6.md) ◐ · ⧖ 2026-12-23
+- **Blocks:** [sase-241.1.6](sase-241.1.6.md) ✓ · ⧖ 2026-12-23
 
 ## Agents
 
