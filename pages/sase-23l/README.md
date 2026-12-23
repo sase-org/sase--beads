@@ -33,7 +33,7 @@ When someone changes a bead, the agent working on it finds out at its next sase 
 | [sase-23l.10](sase-23l.10.md) | Interrupt from the Add note dialog | ◐ in_progress | small | 2026-12-22 | 1 | 0 |
 | [sase-23l.11](sase-23l.11.md) | Prove the whole flow and document it | ◐ in_progress | medium | 2026-12-22 | 1 | 0 |
 | [sase-23l.2](sase-23l.2.md) | Store what each agent session has seen | ✓ closed | medium | 2026-12-22 | 1 | 1 |
-| [sase-23l.3](sase-23l.3.md) | Track changes and reads in every bead command | ◐ in_progress | medium | 2026-12-22 | 1 | 0 |
+| [sase-23l.3](sase-23l.3.md) | Track changes and reads in every bead command | ✓ closed | medium | 2026-12-22 | 1 | 1 |
 | [sase-23l.4](sase-23l.4.md) | Remind the agent at its next sase command | ◐ in_progress | medium | 2026-12-22 | 1 | 0 |
 | [sase-23l.5](sase-23l.5.md) | Refuse to finish while changes are unread | ◐ in_progress | medium | 2026-12-22 | 1 | 0 |
 | [sase-23l.6](sase-23l.6.md) | Tell the author whether the change was seen | ◐ in_progress | medium | 2026-12-22 | 1 | 0 |
@@ -50,7 +50,7 @@ flowchart TD
     n2["sase-23l.10: Interrupt from the Add note dialog [in_progress]"]
     n3["sase-23l.11: Prove the whole flow and document it [in_progress]"]
     n4["sase-23l.2: Store what each agent session has seen [closed]"]
-    n5["sase-23l.3: Track changes and reads in every bead command [in_progress]"]
+    n5["sase-23l.3: Track changes and reads in every bead command [closed]"]
     n6["sase-23l.4: Remind the agent at its next sase command [in_progress]"]
     n7["sase-23l.5: Refuse to finish while changes are unread [in_progress]"]
     n8["sase-23l.6: Tell the author whether the change was seen [in_progress]"]
@@ -91,7 +91,7 @@ flowchart TD
 | [bbugyi200.athena.sase-23l.10](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.10/README.md) | [sase-23l.10](sase-23l.10.md) | 0 |
 | [bbugyi200.athena.sase-23l.11](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.11/README.md) | [sase-23l.11](sase-23l.11.md) | 0 |
 | [bbugyi200.athena.sase-23l.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.2/README.md) | [sase-23l.2](sase-23l.2.md) | 1 |
-| [bbugyi200.athena.sase-23l.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.3/README.md) | [sase-23l.3](sase-23l.3.md) | 0 |
+| [bbugyi200.athena.sase-23l.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.3/README.md) | [sase-23l.3](sase-23l.3.md) | 1 |
 | [bbugyi200.athena.sase-23l.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.4/README.md) | [sase-23l.4](sase-23l.4.md) | 0 |
 | [bbugyi200.athena.sase-23l.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.5/README.md) | [sase-23l.5](sase-23l.5.md) | 0 |
 | [bbugyi200.athena.sase-23l.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.6/README.md) | [sase-23l.6](sase-23l.6.md) | 0 |
@@ -107,6 +107,7 @@ flowchart TD
 | sase-core | [`sase-core@e42b54b`](https://github.com/sase-org/sase-core/commit/e42b54b55687319710407ff078408a6bd645be57) | feat(bead): record what each agent session has seen of a bead | [sase-23l.2](sase-23l.2.md) | 2026-12-22 19:50:41 EST |
 | sase-core | [`sase-core@05b7918`](https://github.com/sase-org/sase-core/commit/05b7918b79d280659bdce688f734196a29b5fb9f) | feat(bead): record who made each change and report what is unread | [sase-23l.1](sase-23l.1.md) | 2026-12-22 22:07:38 EST |
 | sase | [`7381046`](https://github.com/sase-org/sase/commit/738104663e4055d4c69743cf59bf08ea6aa64ee1) | test(bead): keep event fields an older sase does not know | [sase-23l.1](sase-23l.1.md) | 2026-12-22 22:22:29 EST |
+| sase | [`047d726`](https://github.com/sase-org/sase/commit/047d72602f16b5003e81ca256922695ea1aec3eb) | feat(bead): track changes and reads in every bead command | [sase-23l.3](sase-23l.3.md) | 2026-12-23 00:01:41 EST |
 
 <!-- sase:referenced-by:start -->
 

@@ -23,7 +23,7 @@ For wiring: bindings are bead_change_signal_publish/_read, bead_change_session_u
 
 ## Dependencies
 
-- **Blocks:** [sase-23l.3](sase-23l.3.md) ◐ · ⧖ 2026-12-22
+- **Blocks:** [sase-23l.3](sase-23l.3.md) ✓ · ⧖ 2026-12-22
 
 ## Agents
 

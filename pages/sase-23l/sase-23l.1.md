@@ -23,7 +23,7 @@ events: in sase-core, add an optional origin to bead events and return the unrea
 
 ## Dependencies
 
-- **Blocks:** [sase-23l.3](sase-23l.3.md) ◐ · ⧖ 2026-12-22
+- **Blocks:** [sase-23l.3](sase-23l.3.md) ✓ · ⧖ 2026-12-22
 
 ## Agents
 
@@ -44,7 +44,7 @@ events: in sase-core, add an optional origin to bead events and return the unrea
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-23l.1][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-23l.1][1] | decide bead_action and check whether phase 1 is complete before final declaration | 2 |
 | read-by | [agent:sase-23l.2][2] | Preceding phase interface | 3 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.1/README.md

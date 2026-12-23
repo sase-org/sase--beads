@@ -13,7 +13,7 @@ gates: refuse close, declare, monitor and plan commands until changes are read, 
 
 ## Dependencies
 
-- **Depends on:** [sase-23l.3](sase-23l.3.md) ◐ · ⧖ 2026-12-22
+- **Depends on:** [sase-23l.3](sase-23l.3.md) ✓ · ⧖ 2026-12-22
 - **Blocks:** [sase-23l.7](sase-23l.7.md) ◐ · ⧖ 2026-12-22
 
 ## Agents

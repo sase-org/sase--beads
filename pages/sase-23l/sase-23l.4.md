@@ -13,7 +13,7 @@ reminder: print the change notice after any sase command, in monitor follow-ups,
 
 ## Dependencies
 
-- **Depends on:** [sase-23l.3](sase-23l.3.md) ◐ · ⧖ 2026-12-22
+- **Depends on:** [sase-23l.3](sase-23l.3.md) ✓ · ⧖ 2026-12-22
 - **Blocks:** [sase-23l.6](sase-23l.6.md) ◐ · ⧖ 2026-12-22
 - **Blocks:** [sase-23l.8](sase-23l.8.md) ◐ · ⧖ 2026-12-22
 - **Blocks:** [sase-23l.9](sase-23l.9.md) ◐ · ⧖ 2026-12-22
