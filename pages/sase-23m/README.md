@@ -2,9 +2,23 @@
 
 [Bead Pages](../README.md) / sase-23m
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
-**Created:** 2026-12-22 19:39:11 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `research.sase-23m.plan` · **Size:** large
+**Created:** 2026-12-22 19:39:11 EST · **Closed:** 2026-12-22 20:49:48 EST
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:sase-23n][1] | The grill macro omits --name to avoid this collision; fixing it would let reviewers use readable names |
+
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-23n/README.md
+
+<!-- sase:links:end -->
 
 ## Bob Task
 
@@ -40,9 +54,43 @@ sase bead return <this-bead-id> -o done -s '<one line, at most 160 characters>' 
 
 When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcomes are done, partial, or declined.
 
+## Notes
+
+[2026-12-23T01:49:48Z · research.sase-23m.plan--code] Replaced the grill macro in chezmoi home/dot_config/sase/sase.yml per plan:202612/grill_notes_and_models.md (handoff_names=allow, model_limit=none; no follow-up beads selected). Verified: every call in the plan's table expands as expected against the edited YAML, bad models fail, git diff --check and just lint-keep-sorted pass. Closed directly because the final declaration only allows bead_action close on the primary repo, and only chezmoi changed; the host commits chezmoi when this turn ends. No live #grill run yet.
+
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["sase-23m: The `#grill` macro should instruct the agent to leave notes about changes it made using sase variables! [open]"]
+    n0["sase-23m: The `#grill` macro should instruct the agent to leave notes about changes it made using sase variables! [closed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.research.sase-23m.plan](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.research.sase-23m.plan.md) | [sase-23m](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| chezmoi | [`chezmoi@beb6148`](https://github.com/bbugyi200/dotfiles/commit/beb6148597c3634254daf8151eaabd180c94f088) | feat(macros): let #grill take several reviewers and record grill\_notes | [sase-23m](README.md) | 2026-12-22 20:51:28 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.sase-23m.cld][1] | Research the assigned task | 1 |
+| read-by | [agent:research.sase-23m.final][2] | Lead research: need the sponsoring bead's task and notes | 1 |
+| read-by | [agent:research.sase-23m.gem][3] | Inspect full task brief and metadata for bead sase-23m | 1 |
+| read-by | [agent:research.sase-23m.grk][4] | Read the grill Bob task and any feedback before researching the design | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.research.sase-23m.cld/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.research.sase-23m.final/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.research.sase-23m.gem/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.research.sase-23m.grk/README.md
+
+<!-- sase:referenced-by:end -->
