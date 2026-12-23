@@ -20,10 +20,22 @@ mail-read: In bob-cli, fix the Gmail flag, add the opt-in `--mail` read to `bob 
 ## Dependencies
 
 - **Depends on:** [sase-241.1.2](sase-241.1.2.md) ✓ · ⧖ 2026-12-23
-- **Blocks:** [sase-241.1.4](sase-241.1.4.md) ◐ · ⧖ 2026-12-23
+- **Blocks:** [sase-241.1.4](sase-241.1.4.md) ✓ · ⧖ 2026-12-23
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-241.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-241.1.3/README.md) | [sase-241.1.3](sase-241.1.3.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-241.1.3][1] | Check for changes before closing | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-241.1.3/README.md
+
+<!-- sase:referenced-by:end -->

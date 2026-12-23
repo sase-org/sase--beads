@@ -48,7 +48,7 @@ flowchart TD
     n2["sase-241.1.1: Block the Gmail connector in SASE's Claude agents [closed]"]
     n3["sase-241.1.2: Let Accept settle a run on an email task [closed]"]
     n4["sase-241.1.3: Report a task's email from bob [closed]"]
-    n5["sase-241.1.4: Give workers the email without copying it into beads [in_progress]"]
+    n5["sase-241.1.4: Give workers the email without copying it into beads [closed]"]
     n6["sase-241.1.5: Replace the ban with a private-only rule [in_progress]"]
     n7["sase-241.1.6: Say what Accept did on the Agent Card [closed]"]
     n0 --> n1
@@ -68,13 +68,20 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-241.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-241.1.1/README.md) | [sase-241.1.1](sase-241.1.1.md) | 0 |
+| [bbugyi200.athena.sase-241.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-241.1.1/README.md) | [sase-241.1.1](sase-241.1.1.md) | 1 |
 | [bbugyi200.athena.sase-241.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-241.1.2/README.md) | [sase-241.1.2](sase-241.1.2.md) | 0 |
 | [bbugyi200.athena.sase-241.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-241.1.3/README.md) | [sase-241.1.3](sase-241.1.3.md) | 0 |
-| [bbugyi200.athena.sase-241.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-241.1.4/README.md) | [sase-241.1.4](sase-241.1.4.md) | 0 |
+| [bbugyi200.athena.sase-241.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-241.1.4/README.md) | [sase-241.1.4](sase-241.1.4.md) | 1 |
 | [bbugyi200.athena.sase-241.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-241.1.5/README.md) | [sase-241.1.5](sase-241.1.5.md) | 0 |
 | [bbugyi200.athena.sase-241.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-241.1.6/README.md) | [sase-241.1.6](sase-241.1.6.md) | 0 |
 | [bbugyi200.athena.sase-241.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-241.1.land/README.md) | [sase-241.1](sase-241.1.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`ef74425`](https://github.com/sase-org/sase/commit/ef744258fc9603596fa3a7faf65b30b022929524) | fix(claude): block the claude.ai Gmail connector in SASE agents | [sase-241.1.1](sase-241.1.1.md) | 2026-12-23 14:24:44 EST |
+| sase-bob | [`sase-bob@a895922`](https://github.com/bobs-org/sase-bob/commit/a8959226a7a9dbac94a1048db30794050c295bda) | feat(mail): let a worker read its task's email without copying it | [sase-241.1.4](sase-241.1.4.md) | 2026-12-23 16:33:07 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -86,10 +93,12 @@ flowchart TD
 | read-by | [agent:research.sase-241.final][2] | Read the sponsoring Bob task and any feedback | 1 |
 | read-by | [agent:research.sase-241.gem][3] | Inspect full bead sase-241 metadata, task_type_fields, and notes | 1 |
 | read-by | [agent:research.sase-241.grk][4] | Read the Bob task bead that asks agents to work Gmail tasks | 1 |
+| read-by | [agent:sase-241.1.3][5] | Parent task context for mail-read | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-241.cld/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-241.final/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-241.gem/README.md
 [4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-241.grk/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-241.1.3/README.md
 
 <!-- sase:referenced-by:end -->

@@ -13,7 +13,7 @@ allow: In sase-bob, replace the blanket Gmail refusals with a private-output rul
 
 ## Dependencies
 
-- **Depends on:** [sase-241.1.4](sase-241.1.4.md) ◐ · ⧖ 2026-12-23
+- **Depends on:** [sase-241.1.4](sase-241.1.4.md) ✓ · ⧖ 2026-12-23
 
 ## Agents
 
