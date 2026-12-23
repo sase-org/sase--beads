@@ -68,8 +68,10 @@ Verified:
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-23l.6][1] | Sibling phase status and notes for the status phase | 1 |
 | read-by | [agent:sase-23l.8][2] | Sibling phase status for the hook phase | 1 |
+| read-by | [agent:sase-23l.9][3] | Check for changes to my bead | 3 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.6/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.8/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.9/README.md
 
 <!-- sase:referenced-by:end -->

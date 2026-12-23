@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/bead_change_messages.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 7 automatic references — see [Referenced By](#referenced-by)._
+_Plus 9 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/bead_change_messages.md
 
@@ -36,7 +36,7 @@ When someone changes a bead, the agent working on it finds out at its next sase 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [sase-23l.1](sase-23l.1.md) | Record who made each change and work out what is unread | ✓ closed | medium | 2026-12-22 | 1 | 2 |
-| [sase-23l.10](sase-23l.10.md) | Interrupt from the Add note dialog | ◐ in_progress | small | 2026-12-22 | 1 | 0 |
+| [sase-23l.10](sase-23l.10.md) | Interrupt from the Add note dialog | ◐ in_progress | small | 2026-12-22 | 1 | 1 |
 | [sase-23l.11](sase-23l.11.md) | Prove the whole flow and document it | ◐ in_progress | medium | 2026-12-22 | 1 | 0 |
 | [sase-23l.2](sase-23l.2.md) | Store what each agent session has seen | ✓ closed | medium | 2026-12-22 | 1 | 1 |
 | [sase-23l.3](sase-23l.3.md) | Track changes and reads in every bead command | ✓ closed | medium | 2026-12-22 | 1 | 1 |
@@ -94,7 +94,7 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-23l.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.1/README.md) | [sase-23l.1](sase-23l.1.md) | 2 |
-| [bbugyi200.athena.sase-23l.10](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.10/README.md) | [sase-23l.10](sase-23l.10.md) | 0 |
+| [bbugyi200.athena.sase-23l.10](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.10/README.md) | [sase-23l.10](sase-23l.10.md) | 1 |
 | [bbugyi200.athena.sase-23l.11](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.11/README.md) | [sase-23l.11](sase-23l.11.md) | 0 |
 | [bbugyi200.athena.sase-23l.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.2/README.md) | [sase-23l.2](sase-23l.2.md) | 1 |
 | [bbugyi200.athena.sase-23l.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.3/README.md) | [sase-23l.3](sase-23l.3.md) | 1 |
@@ -121,6 +121,7 @@ flowchart TD
 | sase | [`ddb110f`](https://github.com/sase-org/sase/commit/ddb110f6956bbad42c8e94844a36406c9e536601) | feat(bead): remind Claude agents of bead changes after any tool call | [sase-23l.8](sase-23l.8.md) | 2026-12-23 06:05:06 EST |
 | sase | [`44b706e`](https://github.com/sase-org/sase/commit/44b706e1fa42e27703fdc529f2a929adf95ff5db) | feat(bead): tell the author whether a bead change was seen | [sase-23l.6](sase-23l.6.md) | 2026-12-23 06:56:22 EST |
 | sase | [`6e1d134`](https://github.com/sase-org/sase/commit/6e1d134fc66dbffb7be97d751d80cd2d17ad52fc) | feat(bead): stop a monitor and restart its agent with a note | [sase-23l.9](sase-23l.9.md) | 2026-12-23 08:06:37 EST |
+| sase | [`7e9d4d9`](https://github.com/sase-org/sase/commit/7e9d4d992c5b74236893dc9a582a8791145d70ed) | feat(bead): stop a monitor from the Add note dialog | [sase-23l.10](sase-23l.10.md) | 2026-12-23 09:14:35 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -129,12 +130,14 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-23j.1.3--1][1] | Find who owns the startup import repair before asking for one | 1 |
+| read-by | [agent:sase-23j.1.3--3][1] | Find who owns the UTC failure in test_claude_bead_change_hook.py | 1 |
 | read-by | [agent:sase-23k.1.land][2] | Find the owner of the startup import budget failure before filing anything | 1 |
 | read-by | [agent:sase-23l.1][3] | Need epic context and sibling phase scopes | 1 |
 | read-by | [agent:sase-23l.2][4] | Parent epic context for phase 2 | 1 |
 | read-by | [agent:sase-23l.4][5] | Need the epic's shared context and notes | 1 |
 | read-by | [agent:sase-23l.5][6] | Need the parent epic notes and phase map | 1 |
 | read-by | [agent:sase-23l.7][7] | Need parent epic status and notes | 1 |
+| read-by | [agent:sase-23l.9][8] | Epic notes and phase status | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23k.1.land/README.md
@@ -143,5 +146,6 @@ flowchart TD
 [5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.4/README.md
 [6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.5/README.md
 [7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.7/README.md
+[8]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.9/README.md
 
 <!-- sase:referenced-by:end -->

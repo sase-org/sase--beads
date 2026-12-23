@@ -76,11 +76,13 @@ PROPOSED FOLLOW-UP: the TUI import budget test is red on master, 385 bytes over.
 | read-by | [agent:sase-23l.6][3] | Contract notes for the status phase | 2 |
 | read-by | [agent:sase-23l.7][4] | Contract notes for later phases of the epic | 1 |
 | read-by | [agent:sase-23l.8][5] | Sibling phase status for the hook phase | 1 |
+| read-by | [agent:sase-23l.9][6] | Dependency phase notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.4/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.5/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.6/README.md
 [4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.7/README.md
 [5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.8/README.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.9/README.md
 
 <!-- sase:referenced-by:end -->
