@@ -59,13 +59,14 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-243](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-243.md) | [sase-243](README.md) | 1 |
+| [bbugyi200.athena.sase-243](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-243.md) | [sase-243](README.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@a6d7a30`](https://github.com/sase-org/sase-core/commit/a6d7a30616150a594627c1ff726250441d6b0f67) | feat(agent-archive): decide group status and clan source member | [sase-243](README.md) | 2026-12-23 17:28:53 EST |
+| sase | [`3c5f7d7`](https://github.com/sase-org/sase/commit/3c5f7d79d078669397bbcf17303b4171afe008f5) | fix(ace): show a clan's only stopped member's status | [sase-243](README.md) | 2026-12-23 17:30:15 EST |
 
 <!-- sase:referenced-by:start -->
 
