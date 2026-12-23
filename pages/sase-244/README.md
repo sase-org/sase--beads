@@ -2,9 +2,21 @@
 
 [Bead Pages](../README.md) / sase-244
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** medium
-**Created:** 2026-12-23 14:41:58 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-244` · **Size:** medium
+**Created:** 2026-12-23 14:41:58 EST · **Closed:** 2026-12-23 15:05:38 EST
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:sase-245][1] | Found while researching sase-244; its report shows the compiler results |
+
+[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-245/README.md
+
+<!-- sase:links:end -->
 
 ## Bob Task
 
@@ -40,9 +52,25 @@ sase bead return <this-bead-id> -o partial -s '<one line, at most 160 characters
 
 A done close without a return is refused while you are still alive. One without an answer is refused too, and shows as Failed (`no answer`).
 
+## Notes
+
+[2026-12-23T20:05:38Z · sase-244] Wrote and registered research:202612/sase_recipes_critique.md (chart plus Mermaid diagram, both rendered and inspected). Findings checked against 69 real sase blocks and by dry-run compiling test blocks with the installed SASE. Answer recorded on the Bob task with sase bob answer and read back. Filed sase-245 for a related analyzer bug. No product code changed, so no test suite was run.
+
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["sase-244: Can you help me think about the sase_bob task? Namely, is this a good idea? If so, what requirements would you change (i.e. how would you change the task)? [open]"]
+    n0["sase-244: Can you help me think about the sase_bob task? Namely, is this a good idea? If so, what requirements would you change (i.e. how would you change the task)? [closed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.sase-244](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-244/README.md) | [sase-244](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase--research | [`sase--research@f658639`](https://github.com/sase-org/sase--research/commit/f658639965b92d410124c1962b0e00d06638329e) | docs(research): critique the sase recipes task | [sase-244](README.md) | 2026-12-23 15:09:15 EST |
