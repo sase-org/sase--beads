@@ -11,13 +11,35 @@
 
 carry-release: coordinate the chosen pause across qualification and publication, undo it and record independent PyPI proof on sase-23j. No commit is expected because this phase only coordinates and verifies.
 
+## Notes
+
+[2026-12-23T05:06:10Z · sase-23j.1.3] Started 04:59 UTC Dec 23. Deadline 16:59 UTC Dec 24.
+
+STATE at 05:05 UTC: sase 0.20.0 is not on PyPI (404). PR 327 is open at fac830fa86, 4 commits behind master 047d72602f. The core cut has not happened (PyPI latest sase-core-rs 0.46.14). Qualify (sase-1zz.6.4.2) is live, waiting on Full CI 51249046847 and two sase-core CI runs. Publish waits for qualify.
+
+HOLDS: none armed, per natural_gap. sase agent hold list is empty.
+
+WATCH: one zero-weight monitor polls every 10 minutes. It exits on train start, PR 327 closed unmerged, a release bead closed without success, a BLOCKER note on sase-23j, any other new note there after 4 hours, no live release owner for an hour, a merge with no train after 6 hours, or the deadline. Script: /home/bryan/.sase/projects/gh_sase-org__sase/artifacts/ace-run/202612/22/20261222203114/release_window_watch.py
+
+LEFT: after train start, watch again with --until published. Then do the independent PyPI proof in step 3 of the plan's carry-release section, record it on sase-23j, and close this bead.
+
+[2026-12-23T10:49:21Z · sase-23j.1.3--1] PROPOSED FOLLOW-UP: Two test flakes seen in ToolRun 68ad1e6f0573500ffbc550b34f370d0b, neither caused by the startup import repair. (1) tests/ace/tui/test_statistics_view_number_select_late_workers.py::test_picker_commit_ignores_late_footprint_card_after_tab_change compares a Range label with minute precision and failed when the clock rolled from 05:37 to 05:38 mid-test. It passed 3 of 3 alone. No bead tracks it; freezing the clock should fix it. (2) test_refresh_warmup_gc.py retains one DetailHeaderSummary in 5 of 16 single-test runs on clean f62ea16264, a different signature from sase-21j and sase-1zq. Evidence is on sase-21j.
+
+[2026-12-23T10:49:54Z · sase-23j.1.3--1] STATE at 10:50 UTC Dec 23: the first watch ended on qualify's BLOCKER (sase-23j note 5), the startup import budget. Nobody owned the repair, so this phase made it, one commit with the subject "fix(bead): keep commit-message code off the TUI startup path". sase 0.20.0 is not on PyPI. PR 327 is open at 5beca636f7. Core 0.47.0 is not published. No holds. WATCH: same script and deadline (16:59 UTC Dec 24), now with --repair, so it also exits when Master Gate finishes on a commit containing the repair. LEFT: post the repair SHA and gate result on sase-23j, watch for the train, then for publication, then do the step 3 PyPI proof.
+
 ## Dependencies
 
-- **Depends on:** [sase-23j.1.2](sase-23j.1.2.md) ◐ · ⧖ 2026-12-22
+- **Depends on:** [sase-23j.1.2](sase-23j.1.2.md) ✓ · ⧖ 2026-12-22
 - **Blocks:** [sase-23j.1.4](sase-23j.1.4.md) ◐ · ⧖ 2026-12-22
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-23j.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23j.1.3/README.md) | [sase-23j.1.3](sase-23j.1.3.md) | 0 |
+| [bbugyi200.athena.sase-23j.1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md) | [sase-23j.1.3](sase-23j.1.3.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`1c12962`](https://github.com/sase-org/sase/commit/1c129621e71d927cd86454feaa69bee67cf160b5) | fix(bead): keep commit-message code off the TUI startup path | [sase-23j.1.3](sase-23j.1.3.md) | 2026-12-23 05:51:21 EST |

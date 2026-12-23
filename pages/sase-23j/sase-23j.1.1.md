@@ -31,7 +31,7 @@ An earlier check (1379f6f435281ff6137404097b182104) stopped at symvision on sase
 
 ## Dependencies
 
-- **Blocks:** [sase-23j.1.2](sase-23j.1.2.md) ◐ · ⧖ 2026-12-22
+- **Blocks:** [sase-23j.1.2](sase-23j.1.2.md) ✓ · ⧖ 2026-12-22
 
 ## Agents
 
@@ -44,3 +44,17 @@ An earlier check (1379f6f435281ff6137404097b182104) stopped at symvision on sase
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`859f17b`](https://github.com/sase-org/sase/commit/859f17bd077695d956306286e0d56611b0eed93f) | fix(ace): keep finalizer execution off the TUI startup path | [sase-23j.1.1](sase-23j.1.1.md) | 2026-12-22 22:01:20 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-23j.1.1][1] | Verify the evidence note rendered | 2 |
+| read-by | [agent:sase-23k.1.2][2] | Check whether the TUI import budget overrun is already repaired | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23j.1.1/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23k.1.2/README.md
+
+<!-- sase:referenced-by:end -->
