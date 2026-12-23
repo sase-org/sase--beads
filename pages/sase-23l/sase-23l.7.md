@@ -15,3 +15,9 @@ recovery: add the single bead-change recovery turn, the finishing cutoff, and th
 
 - **Depends on:** [sase-23l.5](sase-23l.5.md) ◐ · ⧖ 2026-12-22
 - **Blocks:** [sase-23l.9](sase-23l.9.md) ◐ · ⧖ 2026-12-22
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-23l.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.7/README.md) | [sase-23l.7](sase-23l.7.md) | 0 |

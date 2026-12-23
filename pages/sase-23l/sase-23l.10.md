@@ -16,3 +16,9 @@ interrupt_tui: add the stop-the-monitor checkbox and the INTERRUPTED label to th
 - **Blocks:** [sase-23l.11](sase-23l.11.md) ◐ · ⧖ 2026-12-22
 - **Depends on:** [sase-23l.6](sase-23l.6.md) ◐ · ⧖ 2026-12-22
 - **Depends on:** [sase-23l.9](sase-23l.9.md) ◐ · ⧖ 2026-12-22
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-23l.10](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.10/README.md) | [sase-23l.10](sase-23l.10.md) | 0 |

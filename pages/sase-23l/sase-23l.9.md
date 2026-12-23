@@ -16,3 +16,9 @@ interrupt: add sase bead note -i, a durable interrupt request, a confirmed kill,
 - **Blocks:** [sase-23l.10](sase-23l.10.md) ◐ · ⧖ 2026-12-22
 - **Depends on:** [sase-23l.4](sase-23l.4.md) ◐ · ⧖ 2026-12-22
 - **Depends on:** [sase-23l.7](sase-23l.7.md) ◐ · ⧖ 2026-12-22
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-23l.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.9/README.md) | [sase-23l.9](sase-23l.9.md) | 0 |

@@ -17,3 +17,9 @@ reminder: print the change notice after any sase command, in monitor follow-ups,
 - **Blocks:** [sase-23l.6](sase-23l.6.md) ◐ · ⧖ 2026-12-22
 - **Blocks:** [sase-23l.8](sase-23l.8.md) ◐ · ⧖ 2026-12-22
 - **Blocks:** [sase-23l.9](sase-23l.9.md) ◐ · ⧖ 2026-12-22
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-23l.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.4/README.md) | [sase-23l.4](sase-23l.4.md) | 0 |

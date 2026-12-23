@@ -15,3 +15,9 @@ status: make edit replies say what happens next and show Saved, Shown, Read or T
 
 - **Blocks:** [sase-23l.10](sase-23l.10.md) ◐ · ⧖ 2026-12-22
 - **Depends on:** [sase-23l.4](sase-23l.4.md) ◐ · ⧖ 2026-12-22
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-23l.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.6/README.md) | [sase-23l.6](sase-23l.6.md) | 0 |

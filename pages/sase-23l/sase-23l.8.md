@@ -15,3 +15,9 @@ hook: add a PostToolUse hook that shows the same notice to root Claude agents be
 
 - **Blocks:** [sase-23l.11](sase-23l.11.md) ◐ · ⧖ 2026-12-22
 - **Depends on:** [sase-23l.4](sase-23l.4.md) ◐ · ⧖ 2026-12-22
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-23l.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.8/README.md) | [sase-23l.8](sase-23l.8.md) | 0 |

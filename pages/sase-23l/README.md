@@ -15,17 +15,17 @@ When someone changes a bead, the agent working on it finds out at its next sase 
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [sase-23l.1](sase-23l.1.md) | Record who made each change and work out what is unread | ◐ in_progress | medium | 2026-12-22 | 0 | 0 |
-| [sase-23l.10](sase-23l.10.md) | Interrupt from the Add note dialog | ◐ in_progress | small | 2026-12-22 | 0 | 0 |
-| [sase-23l.11](sase-23l.11.md) | Prove the whole flow and document it | ◐ in_progress | medium | 2026-12-22 | 0 | 0 |
-| [sase-23l.2](sase-23l.2.md) | Store what each agent session has seen | ◐ in_progress | medium | 2026-12-22 | 0 | 0 |
-| [sase-23l.3](sase-23l.3.md) | Track changes and reads in every bead command | ◐ in_progress | medium | 2026-12-22 | 0 | 0 |
-| [sase-23l.4](sase-23l.4.md) | Remind the agent at its next sase command | ◐ in_progress | medium | 2026-12-22 | 0 | 0 |
-| [sase-23l.5](sase-23l.5.md) | Refuse to finish while changes are unread | ◐ in_progress | medium | 2026-12-22 | 0 | 0 |
-| [sase-23l.6](sase-23l.6.md) | Tell the author whether the change was seen | ◐ in_progress | medium | 2026-12-22 | 0 | 0 |
-| [sase-23l.7](sase-23l.7.md) | Give an agent one retry, then log or fail the run | ◐ in_progress | medium | 2026-12-22 | 0 | 0 |
-| [sase-23l.8](sase-23l.8.md) | Remind Claude agents after any tool call | ◐ in_progress | small | 2026-12-22 | 0 | 0 |
-| [sase-23l.9](sase-23l.9.md) | Stop a monitor and restart its agent with the note | ◐ in_progress | medium | 2026-12-22 | 0 | 0 |
+| [sase-23l.1](sase-23l.1.md) | Record who made each change and work out what is unread | ◐ in_progress | medium | 2026-12-22 | 1 | 0 |
+| [sase-23l.10](sase-23l.10.md) | Interrupt from the Add note dialog | ◐ in_progress | small | 2026-12-22 | 1 | 0 |
+| [sase-23l.11](sase-23l.11.md) | Prove the whole flow and document it | ◐ in_progress | medium | 2026-12-22 | 1 | 0 |
+| [sase-23l.2](sase-23l.2.md) | Store what each agent session has seen | ✓ closed | medium | 2026-12-22 | 1 | 1 |
+| [sase-23l.3](sase-23l.3.md) | Track changes and reads in every bead command | ◐ in_progress | medium | 2026-12-22 | 1 | 0 |
+| [sase-23l.4](sase-23l.4.md) | Remind the agent at its next sase command | ◐ in_progress | medium | 2026-12-22 | 1 | 0 |
+| [sase-23l.5](sase-23l.5.md) | Refuse to finish while changes are unread | ◐ in_progress | medium | 2026-12-22 | 1 | 0 |
+| [sase-23l.6](sase-23l.6.md) | Tell the author whether the change was seen | ◐ in_progress | medium | 2026-12-22 | 1 | 0 |
+| [sase-23l.7](sase-23l.7.md) | Give an agent one retry, then log or fail the run | ◐ in_progress | medium | 2026-12-22 | 1 | 0 |
+| [sase-23l.8](sase-23l.8.md) | Remind Claude agents after any tool call | ◐ in_progress | small | 2026-12-22 | 1 | 0 |
+| [sase-23l.9](sase-23l.9.md) | Stop a monitor and restart its agent with the note | ◐ in_progress | medium | 2026-12-22 | 1 | 0 |
 
 ## Lineage
 
@@ -35,7 +35,7 @@ flowchart TD
     n1["sase-23l.1: Record who made each change and work out what is unread [in_progress]"]
     n2["sase-23l.10: Interrupt from the Add note dialog [in_progress]"]
     n3["sase-23l.11: Prove the whole flow and document it [in_progress]"]
-    n4["sase-23l.2: Store what each agent session has seen [in_progress]"]
+    n4["sase-23l.2: Store what each agent session has seen [closed]"]
     n5["sase-23l.3: Track changes and reads in every bead command [in_progress]"]
     n6["sase-23l.4: Remind the agent at its next sase command [in_progress]"]
     n7["sase-23l.5: Refuse to finish while changes are unread [in_progress]"]
@@ -68,3 +68,26 @@ flowchart TD
     n10 -.-> n3
     n11 -.-> n2
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-23l.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.1/README.md) | [sase-23l.1](sase-23l.1.md) | 0 |
+| [bbugyi200.athena.sase-23l.10](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.10/README.md) | [sase-23l.10](sase-23l.10.md) | 0 |
+| [bbugyi200.athena.sase-23l.11](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.11/README.md) | [sase-23l.11](sase-23l.11.md) | 0 |
+| [bbugyi200.athena.sase-23l.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.2/README.md) | [sase-23l.2](sase-23l.2.md) | 1 |
+| [bbugyi200.athena.sase-23l.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.3/README.md) | [sase-23l.3](sase-23l.3.md) | 0 |
+| [bbugyi200.athena.sase-23l.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.4/README.md) | [sase-23l.4](sase-23l.4.md) | 0 |
+| [bbugyi200.athena.sase-23l.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.5/README.md) | [sase-23l.5](sase-23l.5.md) | 0 |
+| [bbugyi200.athena.sase-23l.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.6/README.md) | [sase-23l.6](sase-23l.6.md) | 0 |
+| [bbugyi200.athena.sase-23l.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.7/README.md) | [sase-23l.7](sase-23l.7.md) | 0 |
+| [bbugyi200.athena.sase-23l.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.8/README.md) | [sase-23l.8](sase-23l.8.md) | 0 |
+| [bbugyi200.athena.sase-23l.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.9/README.md) | [sase-23l.9](sase-23l.9.md) | 0 |
+| [bbugyi200.athena.sase-23l.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.land/README.md) | [sase-23l](README.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@e42b54b`](https://github.com/sase-org/sase-core/commit/e42b54b55687319710407ff078408a6bd645be57) | feat(bead): record what each agent session has seen of a bead | [sase-23l.2](sase-23l.2.md) | 2026-12-22 19:50:41 EST |

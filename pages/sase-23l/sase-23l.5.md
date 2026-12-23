@@ -15,3 +15,9 @@ gates: refuse close, declare, monitor and plan commands until changes are read, 
 
 - **Depends on:** [sase-23l.3](sase-23l.3.md) ◐ · ⧖ 2026-12-22
 - **Blocks:** [sase-23l.7](sase-23l.7.md) ◐ · ⧖ 2026-12-22
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-23l.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.5/README.md) | [sase-23l.5](sase-23l.5.md) | 0 |

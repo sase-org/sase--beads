@@ -14,3 +14,9 @@ events: in sase-core, add an optional origin to bead events and return the unrea
 ## Dependencies
 
 - **Blocks:** [sase-23l.3](sase-23l.3.md) ◐ · ⧖ 2026-12-22
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-23l.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.1/README.md) | [sase-23l.1](sase-23l.1.md) | 0 |

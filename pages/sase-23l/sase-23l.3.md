@@ -14,6 +14,12 @@ wiring: stamp origins, publish signals, seed and inherit session records, record
 ## Dependencies
 
 - **Depends on:** [sase-23l.1](sase-23l.1.md) ◐ · ⧖ 2026-12-22
-- **Depends on:** [sase-23l.2](sase-23l.2.md) ◐ · ⧖ 2026-12-22
+- **Depends on:** [sase-23l.2](sase-23l.2.md) ✓ · ⧖ 2026-12-22
 - **Blocks:** [sase-23l.4](sase-23l.4.md) ◐ · ⧖ 2026-12-22
 - **Blocks:** [sase-23l.5](sase-23l.5.md) ◐ · ⧖ 2026-12-22
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-23l.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.3/README.md) | [sase-23l.3](sase-23l.3.md) | 0 |
