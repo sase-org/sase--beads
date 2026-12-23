@@ -36,3 +36,15 @@ For wiring: bindings are bead_change_signal_publish/_read, bead_change_session_u
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@e42b54b`](https://github.com/sase-org/sase-core/commit/e42b54b55687319710407ff078408a6bd645be57) | feat(bead): record what each agent session has seen of a bead | [sase-23l.2](sase-23l.2.md) | 2026-12-22 19:50:41 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-23l.2][1] | Confirm the phase closed | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.2/README.md
+
+<!-- sase:referenced-by:end -->

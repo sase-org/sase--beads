@@ -7,6 +7,20 @@
 **Created:** 2026-12-22 19:12:39 EST
 **Plan:** [202612/bead\_change\_messages.md](https://github.com/sase-org/sase--plans/blob/main/202612/bead_change_messages.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/bead_change_messages.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202612/bead_change_messages.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 When someone changes a bead, the agent working on it finds out at its next sase command, must read the change before it can finish, and can have its running monitor stopped on request so it starts again with the note.
@@ -15,7 +29,7 @@ When someone changes a bead, the agent working on it finds out at its next sase 
 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
-| [sase-23l.1](sase-23l.1.md) | Record who made each change and work out what is unread | ◐ in_progress | medium | 2026-12-22 | 1 | 0 |
+| [sase-23l.1](sase-23l.1.md) | Record who made each change and work out what is unread | ✓ closed | medium | 2026-12-22 | 1 | 1 |
 | [sase-23l.10](sase-23l.10.md) | Interrupt from the Add note dialog | ◐ in_progress | small | 2026-12-22 | 1 | 0 |
 | [sase-23l.11](sase-23l.11.md) | Prove the whole flow and document it | ◐ in_progress | medium | 2026-12-22 | 1 | 0 |
 | [sase-23l.2](sase-23l.2.md) | Store what each agent session has seen | ✓ closed | medium | 2026-12-22 | 1 | 1 |
@@ -32,7 +46,7 @@ When someone changes a bead, the agent working on it finds out at its next sase 
 ```mermaid
 flowchart TD
     n0["sase-23l: Talk to a running agent through its bead [in_progress]"]
-    n1["sase-23l.1: Record who made each change and work out what is unread [in_progress]"]
+    n1["sase-23l.1: Record who made each change and work out what is unread [closed]"]
     n2["sase-23l.10: Interrupt from the Add note dialog [in_progress]"]
     n3["sase-23l.11: Prove the whole flow and document it [in_progress]"]
     n4["sase-23l.2: Store what each agent session has seen [closed]"]
@@ -73,7 +87,7 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-23l.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.1/README.md) | [sase-23l.1](sase-23l.1.md) | 0 |
+| [bbugyi200.athena.sase-23l.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.1/README.md) | [sase-23l.1](sase-23l.1.md) | 1 |
 | [bbugyi200.athena.sase-23l.10](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.10/README.md) | [sase-23l.10](sase-23l.10.md) | 0 |
 | [bbugyi200.athena.sase-23l.11](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.11/README.md) | [sase-23l.11](sase-23l.11.md) | 0 |
 | [bbugyi200.athena.sase-23l.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.2/README.md) | [sase-23l.2](sase-23l.2.md) | 1 |
@@ -91,3 +105,16 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@e42b54b`](https://github.com/sase-org/sase-core/commit/e42b54b55687319710407ff078408a6bd645be57) | feat(bead): record what each agent session has seen of a bead | [sase-23l.2](sase-23l.2.md) | 2026-12-22 19:50:41 EST |
+| sase-core | [`sase-core@05b7918`](https://github.com/sase-org/sase-core/commit/05b7918b79d280659bdce688f734196a29b5fb9f) | feat(bead): record who made each change and report what is unread | [sase-23l.1](sase-23l.1.md) | 2026-12-22 22:07:38 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-23l.2][1] | Parent epic context for phase 2 | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.2/README.md
+
+<!-- sase:referenced-by:end -->
