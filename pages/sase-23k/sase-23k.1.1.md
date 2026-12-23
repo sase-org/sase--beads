@@ -17,7 +17,7 @@ false-reset: in sase-core, drop short-lived readings whose reset time moves forw
 
 ## Dependencies
 
-- **Blocks:** [sase-23k.1.5](sase-23k.1.5.md) ◐ · ⧖ 2026-12-22
+- **Blocks:** [sase-23k.1.5](sase-23k.1.5.md) ✓ · ⧖ 2026-12-22
 
 ## Agents
 
@@ -30,3 +30,15 @@ false-reset: in sase-core, drop short-lived readings whose reset time moves forw
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@9688bd2`](https://github.com/sase-org/sase-core/commit/9688bd21d38d4882fab4dd2d9f8a828053be33a7) | fix(provider-usage): ignore readings the provider takes back | [sase-23k.1.1](sase-23k.1.1.md) | 2026-12-22 21:56:02 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-23k.1.1][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23k.1.1/README.md
+
+<!-- sase:referenced-by:end -->
