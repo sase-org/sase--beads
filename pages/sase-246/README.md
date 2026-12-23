@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / sase-246
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-246` · **Size:** large
 **Created:** 2026-12-23 15:17:13 EST
 
 ## Bob Task
@@ -50,5 +50,17 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["sase-246: Make the research swarm clan summary look much nicer when the sase-bob integration creates the swarm! [open]"]
+    n0["sase-246: Make the research swarm clan summary look much nicer when the sase-bob integration creates the swarm! [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-246](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-246.md) | [sase-246](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`650e4e4`](https://github.com/sase-org/sase/commit/650e4e4a98eb2eb9e13b495359b269ef33472ad9) | feat(bead): show the task bead as a card in a swarm clan summary | [sase-246](README.md) | 2026-12-23 18:18:52 EST |
