@@ -36,8 +36,8 @@ When someone changes a bead, the agent working on it finds out at its next sase 
 | Bead | Title | Status | Size | Created | Agents | Commits |
 |---|---|---|---|---|---:|---:|
 | [sase-23l.1](sase-23l.1.md) | Record who made each change and work out what is unread | ✓ closed | medium | 2026-12-22 | 1 | 2 |
-| [sase-23l.10](sase-23l.10.md) | Interrupt from the Add note dialog | ◐ in_progress | small | 2026-12-22 | 1 | 1 |
-| [sase-23l.11](sase-23l.11.md) | Prove the whole flow and document it | ◐ in_progress | medium | 2026-12-22 | 1 | 0 |
+| [sase-23l.10](sase-23l.10.md) | Interrupt from the Add note dialog | ✓ closed | small | 2026-12-22 | 1 | 1 |
+| [sase-23l.11](sase-23l.11.md) | Prove the whole flow and document it | ✓ closed | medium | 2026-12-22 | 1 | 1 |
 | [sase-23l.2](sase-23l.2.md) | Store what each agent session has seen | ✓ closed | medium | 2026-12-22 | 1 | 1 |
 | [sase-23l.3](sase-23l.3.md) | Track changes and reads in every bead command | ✓ closed | medium | 2026-12-22 | 1 | 1 |
 | [sase-23l.4](sase-23l.4.md) | Remind the agent at its next sase command | ✓ closed | medium | 2026-12-22 | 1 | 1 |
@@ -53,8 +53,8 @@ When someone changes a bead, the agent working on it finds out at its next sase 
 flowchart TD
     n0["sase-23l: Talk to a running agent through its bead [in_progress]"]
     n1["sase-23l.1: Record who made each change and work out what is unread [closed]"]
-    n2["sase-23l.10: Interrupt from the Add note dialog [in_progress]"]
-    n3["sase-23l.11: Prove the whole flow and document it [in_progress]"]
+    n2["sase-23l.10: Interrupt from the Add note dialog [closed]"]
+    n3["sase-23l.11: Prove the whole flow and document it [closed]"]
     n4["sase-23l.2: Store what each agent session has seen [closed]"]
     n5["sase-23l.3: Track changes and reads in every bead command [closed]"]
     n6["sase-23l.4: Remind the agent at its next sase command [closed]"]
@@ -95,7 +95,7 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.sase-23l.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.1/README.md) | [sase-23l.1](sase-23l.1.md) | 2 |
 | [bbugyi200.athena.sase-23l.10](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.10/README.md) | [sase-23l.10](sase-23l.10.md) | 1 |
-| [bbugyi200.athena.sase-23l.11](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.11/README.md) | [sase-23l.11](sase-23l.11.md) | 0 |
+| [bbugyi200.athena.sase-23l.11](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.11/README.md) | [sase-23l.11](sase-23l.11.md) | 1 |
 | [bbugyi200.athena.sase-23l.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.2/README.md) | [sase-23l.2](sase-23l.2.md) | 1 |
 | [bbugyi200.athena.sase-23l.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.3/README.md) | [sase-23l.3](sase-23l.3.md) | 1 |
 | [bbugyi200.athena.sase-23l.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.4/README.md) | [sase-23l.4](sase-23l.4.md) | 1 |
@@ -122,6 +122,7 @@ flowchart TD
 | sase | [`44b706e`](https://github.com/sase-org/sase/commit/44b706e1fa42e27703fdc529f2a929adf95ff5db) | feat(bead): tell the author whether a bead change was seen | [sase-23l.6](sase-23l.6.md) | 2026-12-23 06:56:22 EST |
 | sase | [`6e1d134`](https://github.com/sase-org/sase/commit/6e1d134fc66dbffb7be97d751d80cd2d17ad52fc) | feat(bead): stop a monitor and restart its agent with a note | [sase-23l.9](sase-23l.9.md) | 2026-12-23 08:06:37 EST |
 | sase | [`7e9d4d9`](https://github.com/sase-org/sase/commit/7e9d4d992c5b74236893dc9a582a8791145d70ed) | feat(bead): stop a monitor from the Add note dialog | [sase-23l.10](sase-23l.10.md) | 2026-12-23 09:14:35 EST |
+| sase | [`eccef81`](https://github.com/sase-org/sase/commit/eccef815c9c5eddedb07c84b799b0a612ba8e76d) | fix(bead): find the agent a person interrupts, and prove the whole flow | [sase-23l.11](sase-23l.11.md) | 2026-12-23 10:49:24 EST |
 
 <!-- sase:referenced-by:start -->
 

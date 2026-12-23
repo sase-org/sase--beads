@@ -30,7 +30,7 @@ Verified:
 
 ## Dependencies
 
-- **Blocks:** [sase-23l.11](sase-23l.11.md) ◐ · ⧖ 2026-12-22
+- **Blocks:** [sase-23l.11](sase-23l.11.md) ✓ · ⧖ 2026-12-22
 - **Depends on:** [sase-23l.4](sase-23l.4.md) ✓ · ⧖ 2026-12-22
 
 ## Agents

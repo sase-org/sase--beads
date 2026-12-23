@@ -44,7 +44,7 @@ Verified:
 
 ## Dependencies
 
-- **Blocks:** [sase-23l.10](sase-23l.10.md) ◐ · ⧖ 2026-12-22
+- **Blocks:** [sase-23l.10](sase-23l.10.md) ✓ · ⧖ 2026-12-22
 - **Depends on:** [sase-23l.4](sase-23l.4.md) ✓ · ⧖ 2026-12-22
 - **Depends on:** [sase-23l.7](sase-23l.7.md) ✓ · ⧖ 2026-12-22
 
@@ -66,12 +66,14 @@ Verified:
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-23l.6][1] | Sibling phase status and notes for the status phase | 1 |
-| read-by | [agent:sase-23l.8][2] | Sibling phase status for the hook phase | 1 |
-| read-by | [agent:sase-23l.9][3] | Check for changes to my bead | 3 |
+| read-by | [agent:sase-23l.10][1] | What the interrupt API phase recorded for the TUI | 1 |
+| read-by | [agent:sase-23l.6][2] | Sibling phase status and notes for the status phase | 1 |
+| read-by | [agent:sase-23l.8][3] | Sibling phase status for the hook phase | 1 |
+| read-by | [agent:sase-23l.9][4] | Check for changes to my bead | 3 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.6/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.8/README.md
-[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.9/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.10/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.6/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.8/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.9/README.md
 
 <!-- sase:referenced-by:end -->
