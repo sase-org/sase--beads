@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-243
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
-**Created:** 2026-12-23 14:13:21 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-243` · **Size:** large
+**Created:** 2026-12-23 14:13:21 EST · **Closed:** 2026-12-23 17:27:34 EST
 
 ## Bob Task
 
@@ -41,6 +41,8 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 [image-1.png](https://raw.githubusercontent.com/sase-org/sase--attachments/main/files/objects/sha256/0b/0bb00b892412918ecc635033183706cc3f984cc6c53936dec72c4613a52365b9.png)
 
+[2026-12-23T22:27:34Z · sase-243--code] Verified: sase-core check passed. sase check: every lint, docs and validation stage passed; scoped tests 69,837 passed, 2 failed. Both failures match open flakes sase-1up and sase-1vw, pass on rerun of the same tree, and touch none of the changed modules. Clan, tribe and hijack snapshots: 52 goldens unchanged.
+
 ## Attachments
 
 - 🌐 [image-1.png](https://raw.githubusercontent.com/sase-org/sase--attachments/main/files/objects/sha256/0b/0bb00b892412918ecc635033183706cc3f984cc6c53936dec72c4613a52365b9.png) · image/png · 2880×1740 · 650.318 KiB
@@ -50,5 +52,29 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["sase-243: Fix agent clan node stopped statuses so they match their only stopped child! [open]"]
+    n0["sase-243: Fix agent clan node stopped statuses so they match their only stopped child! [closed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-243](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-243.md) | [sase-243](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@a6d7a30`](https://github.com/sase-org/sase-core/commit/a6d7a30616150a594627c1ff726250441d6b0f67) | feat(agent-archive): decide group status and clan source member | [sase-243](README.md) | 2026-12-23 17:28:53 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-23j.1.3--8][1] | Check whether this running work touches the monitor interrupt race | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md
+
+<!-- sase:referenced-by:end -->
