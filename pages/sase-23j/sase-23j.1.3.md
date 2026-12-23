@@ -37,6 +37,21 @@ LEFT: after train start, watch again with --until published. Then do the indepen
 
 [2026-12-23T17:06:21Z · sase-23j.1.3--5] STATE at 17:10 UTC Dec 23: the watch ended on notes 27 and 29 on sase-23j. (1) The two bead-change e2e tests belong to sase-23l.land, which has the fix in its workspace. (2) The daily core cut merged core PR 363 at 15:52 UTC and tagged v0.47.0 at 0c86fb878e, but publication failed. maturin 1.17.0 makes the sdist job hang every time (PyO3/maturin#3439). Nobody owned it, so this phase repaired it in sase-core with the subject "ci(release): pin maturin so a tagged release can be published". The push should publish 0.47.0 and give core master a new CI run. sase 0.20.0 and sase-core-rs 0.47.0 are not on PyPI. PR 327 is open at 5beca636f7, 11 behind. No holds. WATCH: same script and deadline (16:59 UTC Dec 24), --until train, now with a new --core-repair option for that subject. LEFT: post the core repair result on sase-23j, watch for the train, then for publication, then do the step 3 PyPI proof, record it on sase-23j and close this bead.
 
+[2026-12-23T18:05:39Z · sase-23j.1.3--6] Dec 23 18:10 UTC, sase-23j.1.3--6. The core repair 7d6e2daffbfafda23f0396afb8f7765ede0a8290 landed. Its sdist built in 21 s with maturin 1.16.0. Core CI 51390204605 is red after 2 attempts because no macOS runner arrived. Bryan was asked to approve one rerun through gate custom-ca29edd6-004b-4c9b-884c-876703ea8009. Release-plz 51390204483 attempt 2 is building the macOS wheel, and 0.47.0 is not on PyPI yet. The watcher has a new option, --core-ci-known '<run url> attempt <n>', which skips one reviewed failure and still reports a later attempt. It is staged again with the same deadline, 2026-12-24T16:59:00+00:00.
+
+[2026-12-23T18:10:17Z · sase-23j.1.3--6] Update, Dec 23 18:11 UTC, sase-23j.1.3--6. Bryan approved the gate at 18:06 UTC, so it is no longer an open question. Core CI 51390204605 is on attempt 3. If macOS starves again, a new gate is needed. The staged watcher command carries doubled quotes on its two core arguments. The script now strips them, and the exact staged command was run once with --once and read the core state correctly. When staging it again, quote each argument once.
+PROPOSED FOLLOW-UP: sase monitor stop on a staged monitor exits 0 with changed=false and leaves it staged, so an agent cannot withdraw a wrong start. In the same turn sase monitor show took over 25 s, and show plus list ran past 2 minutes.
+
+[2026-12-23T18:48:29Z · sase-23j.1.3--7] Dec 23 18:55 UTC, sase-23j.1.3--7. sase-core-rs 0.47.0 is on PyPI with all five files. Core CI 51390204605 attempt 3 starved: the macOS job never got a runner. Gate custom-3db56965-989f-4705-9cf3-d47918564227 asks Bryan to choose series, once or decline, and expires about 16:35 UTC Dec 24. "series" writes core_ci_rerun_approval.json next to the watcher script. While that file is valid, the watcher reruns starved core CI itself, at most 12 times and until 16:59 UTC Dec 24, and it still exits on a real test failure. The logic is in core_ci_rerun.py in the same directory. The watcher is staged again with the same deadline, 2026-12-24T16:59:00+00:00, and --core-ci-known set to attempt 3.
+PROPOSED FOLLOW-UP: the runner starvation retry in sase-core stops at MAX_ATTEMPTS=2 and reruns within a minute, so a macOS shortage longer than 30 minutes leaves core master CI red until someone acts. Nothing scheduled reruns ci.yml. A higher cap with a delay, or a scheduled heal for CI, would fix it.
+
+[2026-12-23T18:49:37Z · sase-23j.1.3--7] Dec 23 18:50 UTC, sase-23j.1.3--7. Bryan answered gate custom-3db56965-989f-4705-9cf3-d47918564227 with series, so it is no longer an open question. Attempt 4 is queued and counts as rerun 1 of 12. core_ci_rerun_approval.json exists and the watcher reads it as usable.
+
+[2026-12-23T21:45:47Z · sase-23j.1.3--8] Dec 23 21:55 UTC, sase-23j.1.3--8. DONE: core CI is green at 7d6e2daffb (51390204605 attempt 4) and sase-core-rs 0.47.0 is complete on PyPI, so the core repair is finished and --core-repair and --core-ci-known are dropped. Gate custom-3db56965-989f-4705-9cf3-d47918564227 was answered (series) and needs nothing more. One of the 12 reruns was used.
+The watch ended on sase-23j #45, a lost monitor interrupt that nobody owned. This phase repaired it in src/sase/monitor with the subject "fix(monitor): answer an interrupt that arrives after settlement". Evidence is on sase-23j.
+STATE: Master Gate is green at c75fce7073. Full CI 51413838857 on 0fb1fca409 failed on this race (3.13) and on sase-1z9 (3.12). PR 327 is open at 09429aa3c1, two commits behind. No holds. sase 0.20.0 is not released.
+WATCH: same script and deadline (16:59 UTC Dec 24), --until train, now with --repair for that subject. LEFT: post the landed SHA and its Gate on sase-23j, watch for the train, then for publication, then do the step 3 PyPI proof, record it on sase-23j and close this bead.
+
 ## Dependencies
 
 - **Depends on:** [sase-23j.1.2](sase-23j.1.2.md) ✓ · ⧖ 2026-12-22
@@ -46,7 +61,7 @@ LEFT: after train start, watch again with --until published. Then do the indepen
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-23j.1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md) | [sase-23j.1.3](sase-23j.1.3.md) | 3 |
+| [bbugyi200.athena.sase-23j.1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md) | [sase-23j.1.3](sase-23j.1.3.md) | 4 |
 
 ## Commits
 
@@ -55,6 +70,7 @@ LEFT: after train start, watch again with --until published. Then do the indepen
 | sase | [`1c12962`](https://github.com/sase-org/sase/commit/1c129621e71d927cd86454feaa69bee67cf160b5) | fix(bead): keep commit-message code off the TUI startup path | [sase-23j.1.3](sase-23j.1.3.md) | 2026-12-23 05:51:21 EST |
 | sase | [`d73f65f`](https://github.com/sase-org/sase/commit/d73f65f24dcb18671fec47ff97a0d0029108ceb6) | test(bead): give the change hook subprocess the pinned timezone | [sase-23j.1.3](sase-23j.1.3.md) | 2026-12-23 08:32:40 EST |
 | sase-core | [`sase-core@7d6e2da`](https://github.com/sase-org/sase-core/commit/7d6e2daffbfafda23f0396afb8f7765ede0a8290) | ci(release): pin maturin so a tagged release can be published | [sase-23j.1.3](sase-23j.1.3.md) | 2026-12-23 12:07:30 EST |
+| sase | [`0da5780`](https://github.com/sase-org/sase/commit/0da578002c337086473591c5820c01777904f0d5) | fix(monitor): answer an interrupt that arrives after settlement | [sase-23j.1.3](sase-23j.1.3.md) | 2026-12-23 16:48:10 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -64,9 +80,12 @@ LEFT: after train start, watch again with --until published. Then do the indepen
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-23j.1.3--1][1] | Continue carry-release from its latest note | 1 |
 | read-by | [agent:sase-23j.1.3--3][1] | Resume carry-release from its latest note | 1 |
+| read-by | [agent:sase-23j.1.3--5][1] | Continue the carry-release phase from its latest note | 1 |
 | read-by | [agent:sase-23k.1.land][2] | Find the owner of the startup import budget failure before filing anything | 1 |
+| read-by | [agent:sase-23l.land][3] | Find who owns the test_bead_change_e2e gate failure before landing a fix | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23k.1.land/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.land/README.md
 
 <!-- sase:referenced-by:end -->
