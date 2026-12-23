@@ -25,3 +25,15 @@ accept: In bob-cli, make `bob agents accept` settle runs on open and Done Gmail 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-241.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-241.1.2/README.md) | [sase-241.1.2](sase-241.1.2.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-241.1.2][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-241.1.2/README.md
+
+<!-- sase:referenced-by:end -->
