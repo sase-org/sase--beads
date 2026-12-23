@@ -47,3 +47,15 @@ Verified:
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`f95441e`](https://github.com/sase-org/sase/commit/f95441ebd9ab2a9cc16765984c08679d8af8e306) | feat(bead): refuse to finish while bead changes are unread | [sase-23l.5](sase-23l.5.md) | 2026-12-23 01:22:59 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-23l.5][1] | Seed change tracking with the new code and confirm the gate stays quiet | 4 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.5/README.md
+
+<!-- sase:referenced-by:end -->

@@ -14,10 +14,22 @@ status: make edit replies say what happens next and show Saved, Shown, Read or T
 ## Dependencies
 
 - **Blocks:** [sase-23l.10](sase-23l.10.md) ◐ · ⧖ 2026-12-22
-- **Depends on:** [sase-23l.4](sase-23l.4.md) ◐ · ⧖ 2026-12-22
+- **Depends on:** [sase-23l.4](sase-23l.4.md) ✓ · ⧖ 2026-12-22
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-23l.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.6/README.md) | [sase-23l.6](sase-23l.6.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-23l.5][1] | Need sibling phase status and notes for the gates phase | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.5/README.md
+
+<!-- sase:referenced-by:end -->

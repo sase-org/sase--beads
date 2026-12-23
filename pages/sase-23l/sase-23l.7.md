@@ -21,3 +21,15 @@ recovery: add the single bead-change recovery turn, the finishing cutoff, and th
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-23l.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.7/README.md) | [sase-23l.7](sase-23l.7.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-23l.5][1] | Need sibling phase status and notes for the gates phase | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.5/README.md
+
+<!-- sase:referenced-by:end -->

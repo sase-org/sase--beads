@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/bead_change_messages.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/bead_change_messages.md
 
@@ -34,7 +34,7 @@ When someone changes a bead, the agent working on it finds out at its next sase 
 | [sase-23l.11](sase-23l.11.md) | Prove the whole flow and document it | ◐ in_progress | medium | 2026-12-22 | 1 | 0 |
 | [sase-23l.2](sase-23l.2.md) | Store what each agent session has seen | ✓ closed | medium | 2026-12-22 | 1 | 1 |
 | [sase-23l.3](sase-23l.3.md) | Track changes and reads in every bead command | ✓ closed | medium | 2026-12-22 | 1 | 1 |
-| [sase-23l.4](sase-23l.4.md) | Remind the agent at its next sase command | ◐ in_progress | medium | 2026-12-22 | 1 | 0 |
+| [sase-23l.4](sase-23l.4.md) | Remind the agent at its next sase command | ✓ closed | medium | 2026-12-22 | 1 | 1 |
 | [sase-23l.5](sase-23l.5.md) | Refuse to finish while changes are unread | ✓ closed | medium | 2026-12-22 | 1 | 1 |
 | [sase-23l.6](sase-23l.6.md) | Tell the author whether the change was seen | ◐ in_progress | medium | 2026-12-22 | 1 | 0 |
 | [sase-23l.7](sase-23l.7.md) | Give an agent one retry, then log or fail the run | ◐ in_progress | medium | 2026-12-22 | 1 | 0 |
@@ -51,7 +51,7 @@ flowchart TD
     n3["sase-23l.11: Prove the whole flow and document it [in_progress]"]
     n4["sase-23l.2: Store what each agent session has seen [closed]"]
     n5["sase-23l.3: Track changes and reads in every bead command [closed]"]
-    n6["sase-23l.4: Remind the agent at its next sase command [in_progress]"]
+    n6["sase-23l.4: Remind the agent at its next sase command [closed]"]
     n7["sase-23l.5: Refuse to finish while changes are unread [closed]"]
     n8["sase-23l.6: Tell the author whether the change was seen [in_progress]"]
     n9["sase-23l.7: Give an agent one retry, then log or fail the run [in_progress]"]
@@ -92,7 +92,7 @@ flowchart TD
 | [bbugyi200.athena.sase-23l.11](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.11/README.md) | [sase-23l.11](sase-23l.11.md) | 0 |
 | [bbugyi200.athena.sase-23l.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.2/README.md) | [sase-23l.2](sase-23l.2.md) | 1 |
 | [bbugyi200.athena.sase-23l.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.3/README.md) | [sase-23l.3](sase-23l.3.md) | 1 |
-| [bbugyi200.athena.sase-23l.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.4/README.md) | [sase-23l.4](sase-23l.4.md) | 0 |
+| [bbugyi200.athena.sase-23l.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.4/README.md) | [sase-23l.4](sase-23l.4.md) | 1 |
 | [bbugyi200.athena.sase-23l.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.5/README.md) | [sase-23l.5](sase-23l.5.md) | 1 |
 | [bbugyi200.athena.sase-23l.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.6/README.md) | [sase-23l.6](sase-23l.6.md) | 0 |
 | [bbugyi200.athena.sase-23l.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.7/README.md) | [sase-23l.7](sase-23l.7.md) | 0 |
@@ -109,6 +109,7 @@ flowchart TD
 | sase | [`7381046`](https://github.com/sase-org/sase/commit/738104663e4055d4c69743cf59bf08ea6aa64ee1) | test(bead): keep event fields an older sase does not know | [sase-23l.1](sase-23l.1.md) | 2026-12-22 22:22:29 EST |
 | sase | [`047d726`](https://github.com/sase-org/sase/commit/047d72602f16b5003e81ca256922695ea1aec3eb) | feat(bead): track changes and reads in every bead command | [sase-23l.3](sase-23l.3.md) | 2026-12-23 00:01:41 EST |
 | sase | [`f95441e`](https://github.com/sase-org/sase/commit/f95441ebd9ab2a9cc16765984c08679d8af8e306) | feat(bead): refuse to finish while bead changes are unread | [sase-23l.5](sase-23l.5.md) | 2026-12-23 01:22:59 EST |
+| sase | [`f62ea16`](https://github.com/sase-org/sase/commit/f62ea162644e6b0aa90b8bb76932c3fe123671d7) | feat(bead): remind the agent of bead changes after every sase command | [sase-23l.4](sase-23l.4.md) | 2026-12-23 03:59:38 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -118,8 +119,10 @@ flowchart TD
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-23l.1][1] | Need epic context and sibling phase scopes | 1 |
 | read-by | [agent:sase-23l.2][2] | Parent epic context for phase 2 | 1 |
+| read-by | [agent:sase-23l.5][3] | Need the parent epic notes and phase map | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.1/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.2/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.5/README.md
 
 <!-- sase:referenced-by:end -->
