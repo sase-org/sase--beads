@@ -15,3 +15,9 @@ worker: In sase-bob, add `sase bob mail`, the email rules and default brief, a u
 
 - **Depends on:** [sase-241.1.3](sase-241.1.3.md) ◐ · ⧖ 2026-12-23
 - **Blocks:** [sase-241.1.5](sase-241.1.5.md) ◐ · ⧖ 2026-12-23
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-241.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-241.1.4/README.md) | [sase-241.1.4](sase-241.1.4.md) | 0 |

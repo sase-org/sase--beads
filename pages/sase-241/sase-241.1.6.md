@@ -13,4 +13,10 @@ card: In bob-plugins, label Accept correctly on email tasks and explain the two 
 
 ## Dependencies
 
-- **Depends on:** [sase-241.1.2](sase-241.1.2.md) ◐ · ⧖ 2026-12-23
+- **Depends on:** [sase-241.1.2](sase-241.1.2.md) ✓ · ⧖ 2026-12-23
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-241.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-241.1.6/README.md) | [sase-241.1.6](sase-241.1.6.md) | 0 |

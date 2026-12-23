@@ -10,3 +10,9 @@
 ## Description
 
 connector: In sase, add the claude.ai Gmail server to the Claude provider's denied tools, with launch-argument tests and the provider doc.
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-241.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-241.1.1/README.md) | [sase-241.1.1](sase-241.1.1.md) | 0 |

@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / sase-241
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `research.sase-241.plan` · **Size:** large
 **Created:** 2026-12-23 12:01:58 EST
 
 ## Bob Task
@@ -43,5 +43,53 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["sase-241: Fix sase-bob integration so gmail tasks can be worked by agents! [open]"]
+    n0["sase-241: Fix sase-bob integration so gmail tasks can be worked by agents! [in_progress]"]
+    n1["sase-241.1: Let agents work Bob's Gmail Tasks [in_progress]"]
+    n2["sase-241.1.1: Block the Gmail connector in SASE's Claude agents [in_progress]"]
+    n3["sase-241.1.2: Let Accept settle a run on an email task [closed]"]
+    n4["sase-241.1.3: Report a task's email from bob [in_progress]"]
+    n5["sase-241.1.4: Give workers the email without copying it into beads [in_progress]"]
+    n6["sase-241.1.5: Replace the ban with a private-only rule [in_progress]"]
+    n7["sase-241.1.6: Say what Accept did on the Agent Card [in_progress]"]
+    n0 --> n1
+    n1 --> n2
+    n1 --> n3
+    n1 --> n4
+    n1 --> n5
+    n1 --> n6
+    n1 --> n7
+    n3 -.-> n4
+    n3 -.-> n7
+    n4 -.-> n5
+    n5 -.-> n6
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-241.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-241.1.1/README.md) | [sase-241.1.1](sase-241.1.1.md) | 0 |
+| [bbugyi200.athena.sase-241.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-241.1.2/README.md) | [sase-241.1.2](sase-241.1.2.md) | 0 |
+| [bbugyi200.athena.sase-241.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-241.1.3/README.md) | [sase-241.1.3](sase-241.1.3.md) | 0 |
+| [bbugyi200.athena.sase-241.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-241.1.4/README.md) | [sase-241.1.4](sase-241.1.4.md) | 0 |
+| [bbugyi200.athena.sase-241.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-241.1.5/README.md) | [sase-241.1.5](sase-241.1.5.md) | 0 |
+| [bbugyi200.athena.sase-241.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-241.1.6/README.md) | [sase-241.1.6](sase-241.1.6.md) | 0 |
+| [bbugyi200.athena.sase-241.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-241.1.land/README.md) | [sase-241.1](sase-241.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.sase-241.cld][1] | Research the sponsoring Bob task | 1 |
+| read-by | [agent:research.sase-241.final][2] | Read the sponsoring Bob task and any feedback | 1 |
+| read-by | [agent:research.sase-241.gem][3] | Inspect full bead sase-241 metadata, task_type_fields, and notes | 1 |
+| read-by | [agent:research.sase-241.grk][4] | Read the Bob task bead that asks agents to work Gmail tasks | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-241.cld/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-241.final/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-241.gem/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-241.grk/README.md
+
+<!-- sase:referenced-by:end -->

@@ -14,3 +14,9 @@ allow: In sase-bob, replace the blanket Gmail refusals with a private-output rul
 ## Dependencies
 
 - **Depends on:** [sase-241.1.4](sase-241.1.4.md) ◐ · ⧖ 2026-12-23
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-241.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-241.1.5/README.md) | [sase-241.1.5](sase-241.1.5.md) | 0 |
