@@ -126,7 +126,7 @@ flowchart TD
 | [bbugyi200.athena.sase-23l.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.7/README.md) | [sase-23l.7](sase-23l.7.md) | 2 |
 | [bbugyi200.athena.sase-23l.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.8/README.md) | [sase-23l.8](sase-23l.8.md) | 1 |
 | [bbugyi200.athena.sase-23l.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.9/README.md) | [sase-23l.9](sase-23l.9.md) | 1 |
-| [bbugyi200.athena.sase-23l.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.land/README.md) | [sase-23l](README.md) | 1 |
+| [bbugyi200.athena.sase-23l.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.land/README.md) | [sase-23l](README.md) | 2 |
 
 ## Commits
 
@@ -146,6 +146,7 @@ flowchart TD
 | sase | [`7e9d4d9`](https://github.com/sase-org/sase/commit/7e9d4d992c5b74236893dc9a582a8791145d70ed) | feat(bead): stop a monitor from the Add note dialog | [sase-23l.10](sase-23l.10.md) | 2026-12-23 09:14:35 EST |
 | sase | [`eccef81`](https://github.com/sase-org/sase/commit/eccef815c9c5eddedb07c84b799b0a612ba8e76d) | fix(bead): find the agent a person interrupts, and prove the whole flow | [sase-23l.11](sase-23l.11.md) | 2026-12-23 10:49:24 EST |
 | sase | [`0fb1fca`](https://github.com/sase-org/sase/commit/0fb1fca40962f43773a58d29303bb5cd51abffe9) | test(bead): run this checkout's sase in every bead change process | [sase-23l](README.md) | 2026-12-23 13:49:53 EST |
+| sase--plans | [`sase--plans@12fcf54`](https://github.com/sase-org/sase--plans/commit/12fcf546d4ccf7bc0fe8ad6fc7cf0c2ddbc6b3e3) | docs(plans): mark the bead change messages epic done | [sase-23l](README.md) | 2026-12-23 13:51:20 EST |
 
 <!-- sase:referenced-by:start -->
 
