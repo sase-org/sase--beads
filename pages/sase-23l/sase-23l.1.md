@@ -19,6 +19,8 @@ events: in sase-core, add an optional origin to bead events and return the unrea
 
 [2026-12-23T02:47:49Z · sase-23l.1] Added an optional origin to bead events, stamped in MutationView::stage_event and left out of event IDs, plus bead/changes/ with bead_unread_changes. Verified: full sase-core check passes (sase tool run check, exit 0). Tests cover each table row through real mutations, a bead closed by its own agent, a late merge with an old timestamp, events with no origin, and stamping on both the cached and replay paths. A new sase test merges events carrying origin through the then-installed core that did not know the field and keeps them byte for byte. On the real bead store event_ids match bead_history and unread checks took 50-80 ms. sase check ran against the new core: 69165 passed, 4 failed; 3 passed when rerun alone (load flakes), and the TUI import budget failure is pre-existing and tracked on sase-23j.1.
 
+[2026-12-23T03:20:01Z · sase-23l.1] PROPOSED FOLLOW-UP (for the wiring in sase-23l.3): bead_unread_changes and bead_change_signal_publish disagree on `actor`. The query leaves the key out when an event from before origins names only the bead's creator (BeadChangeWire.actor is optional), but the ledger requires it (BeadChangeSignalEventWire.actor is a plain String with no default). Passing `changes` straight to publish raises ValueError and rejects the whole batch. Either pass actor="" for those events (the ledger accepts an empty actor) or make the ledger field default to empty in sase-core. Found by reading both modules while rebasing this phase onto sase-23l.2 (landed as sase-core 05b7918b); no test covers the pair together.
+
 ## Dependencies
 
 - **Blocks:** [sase-23l.3](sase-23l.3.md) ◐ · ⧖ 2026-12-22
@@ -27,13 +29,14 @@ events: in sase-core, add an optional origin to bead events and return the unrea
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-23l.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.1/README.md) | [sase-23l.1](sase-23l.1.md) | 1 |
+| [bbugyi200.athena.sase-23l.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.1/README.md) | [sase-23l.1](sase-23l.1.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@05b7918`](https://github.com/sase-org/sase-core/commit/05b7918b79d280659bdce688f734196a29b5fb9f) | feat(bead): record who made each change and report what is unread | [sase-23l.1](sase-23l.1.md) | 2026-12-22 22:07:38 EST |
+| sase | [`7381046`](https://github.com/sase-org/sase/commit/738104663e4055d4c69743cf59bf08ea6aa64ee1) | test(bead): keep event fields an older sase does not know | [sase-23l.1](sase-23l.1.md) | 2026-12-22 22:22:29 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -41,8 +44,10 @@ events: in sase-core, add an optional origin to bead events and return the unrea
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-23l.2][1] | Preceding phase interface | 3 |
+| read-by | [agent:sase-23l.1][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-23l.2][2] | Preceding phase interface | 3 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.2/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.1/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.2/README.md
 
 <!-- sase:referenced-by:end -->
