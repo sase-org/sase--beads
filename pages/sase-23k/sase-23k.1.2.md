@@ -40,7 +40,9 @@ overview: build the shared time axis and allowance chart, and rebuild the Overvi
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-23k.1.2][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-23k.1.3][2] | What the prior phase landed | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23k.1.2/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23k.1.3/README.md
 
 <!-- sase:referenced-by:end -->

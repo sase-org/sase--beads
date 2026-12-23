@@ -22,7 +22,7 @@ drilldown: replace the hero chart with the large forecast chart, turn the reset 
 ## Dependencies
 
 - **Depends on:** [sase-23k.1.2](sase-23k.1.2.md) ✓ · ⧖ 2026-12-22
-- **Blocks:** [sase-23k.1.4](sase-23k.1.4.md) ◐ · ⧖ 2026-12-22
+- **Blocks:** [sase-23k.1.4](sase-23k.1.4.md) ✓ · ⧖ 2026-12-22
 
 ## Agents
 
@@ -35,3 +35,15 @@ drilldown: replace the hero chart with the large forecast chart, turn the reset 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`38f6883`](https://github.com/sase-org/sase/commit/38f68838c389274f9ca7e0730cba860990f28837) | feat(stats): lead the Usage Drilldown with a large forecast chart | [sase-23k.1.3](sase-23k.1.3.md) | 2026-12-23 01:53:25 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-23k.1.3][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23k.1.3/README.md
+
+<!-- sase:referenced-by:end -->
