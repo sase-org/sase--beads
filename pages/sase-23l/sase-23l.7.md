@@ -46,13 +46,14 @@ Verified:
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-23l.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.7/README.md) | [sase-23l.7](sase-23l.7.md) | 1 |
+| [bbugyi200.athena.sase-23l.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.7/README.md) | [sase-23l.7](sase-23l.7.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@d471085`](https://github.com/sase-org/sase-core/commit/d471085c6bad5aa71918762507d2337ca1be6ee4) | feat(instructions): accept the bead\_change\_recovery purpose | [sase-23l.7](sase-23l.7.md) | 2026-12-23 04:51:40 EST |
+| sase | [`45b09b8`](https://github.com/sase-org/sase/commit/45b09b890e47f2364e789cf505fe1dfbac8d47cc) | feat(finalizers): give an agent one more turn to read bead changes | [sase-23l.7](sase-23l.7.md) | 2026-12-23 04:53:16 EST |
 
 <!-- sase:referenced-by:start -->
 
