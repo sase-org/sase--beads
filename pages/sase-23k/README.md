@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / sase-23k
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `research.sase-23k.plan` · **Size:** large
 **Created:** 2026-12-22 18:58:52 EST
 
 ## Bob Task
@@ -56,5 +56,62 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["sase-23k: Make the \"Trend” charts much more useful! [open]"]
+    n0["sase-23k: Make the \"Trend” charts much more useful! [in_progress]"]
+    n1["sase-23k.1: Usage Trend charts that show what is left and whether it lasts [in_progress]"]
+    n2["sase-23k.1.1: Ignore readings the provider takes back [closed]"]
+    n3["sase-23k.1.2: Forecast charts in the Overview [in_progress]"]
+    n4["sase-23k.1.3: Large forecast chart and period bars in the Drilldown [in_progress]"]
+    n5["sase-23k.1.4: Markdown report, shared window selection, and docs [in_progress]"]
+    n6["sase-23k.1.5: Burn per time bucket in the core [in_progress]"]
+    n7["sase-23k.1.6: Burn strip in the Drilldown [in_progress]"]
+    n0 --> n1
+    n1 --> n2
+    n1 --> n3
+    n1 --> n4
+    n1 --> n5
+    n1 --> n6
+    n1 --> n7
+    n2 -.-> n6
+    n3 -.-> n4
+    n4 -.-> n5
+    n5 -.-> n7
+    n6 -.-> n7
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-23k.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23k.1.1/README.md) | [sase-23k.1.1](sase-23k.1.1.md) | 1 |
+| [bbugyi200.athena.sase-23k.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23k.1.2/README.md) | [sase-23k.1.2](sase-23k.1.2.md) | 0 |
+| [bbugyi200.athena.sase-23k.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23k.1.3/README.md) | [sase-23k.1.3](sase-23k.1.3.md) | 0 |
+| [bbugyi200.athena.sase-23k.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23k.1.4/README.md) | [sase-23k.1.4](sase-23k.1.4.md) | 0 |
+| [bbugyi200.athena.sase-23k.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23k.1.5/README.md) | [sase-23k.1.5](sase-23k.1.5.md) | 0 |
+| [bbugyi200.athena.sase-23k.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23k.1.6/README.md) | [sase-23k.1.6](sase-23k.1.6.md) | 0 |
+| [bbugyi200.athena.sase-23k.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23k.1.land/README.md) | [sase-23k.1](sase-23k.1.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@9688bd2`](https://github.com/sase-org/sase-core/commit/9688bd21d38d4882fab4dd2d9f8a828053be33a7) | fix(provider-usage): ignore readings the provider takes back | [sase-23k.1.1](sase-23k.1.1.md) | 2026-12-22 21:56:02 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.sase-23k.cdx][1] | Find only the indexed image-1.png input from Bob dispatch | 3 |
+| read-by | [agent:research.sase-23k.cld][2] | Research brief for usage trend charts | 1 |
+| read-by | [agent:research.sase-23k.final][3] | Need the task brief | 1 |
+| read-by | [agent:research.sase-23k.gem][4] | Inspect full sase-23k bead details and locate image-1.png | 1 |
+| read-by | [agent:research.sase-23k.grk][5] | Read the Trend charts Bob task before designing the feature | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-23k.cdx/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-23k.cld/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-23k.final/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-23k.gem/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-23k.grk/README.md
+
+<!-- sase:referenced-by:end -->

@@ -13,5 +13,11 @@ burn-bins: in sase-core, add burn per bucket to the usage bins so that the bucke
 
 ## Dependencies
 
-- **Depends on:** [sase-23k.1.1](sase-23k.1.1.md) ◐ · ⧖ 2026-12-22
+- **Depends on:** [sase-23k.1.1](sase-23k.1.1.md) ✓ · ⧖ 2026-12-22
 - **Blocks:** [sase-23k.1.6](sase-23k.1.6.md) ◐ · ⧖ 2026-12-22
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-23k.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23k.1.5/README.md) | [sase-23k.1.5](sase-23k.1.5.md) | 0 |

@@ -7,6 +7,24 @@
 **Created:** 2026-12-22 20:35:07 EST
 **Plan:** [202612/usage\_trend\_forecast.md](https://github.com/sase-org/sase--plans/blob/main/202612/usage_trend_forecast.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/usage_trend_forecast.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202612/usage_trend_forecast.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 `sase stats usage` and Admin Center → Statistics → Usage draw each allowance as a wide chart of what is left over time, continued as a forecast to its next reset, and no chart is ever cropped at any supported width.
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-23k.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23k.1.land/README.md) | [sase-23k.1](sase-23k.1.md) | 0 |

@@ -15,3 +15,9 @@ burn-strip: move sase's core pin past the new field and draw burn per column und
 
 - **Depends on:** [sase-23k.1.4](sase-23k.1.4.md) ◐ · ⧖ 2026-12-22
 - **Depends on:** [sase-23k.1.5](sase-23k.1.5.md) ◐ · ⧖ 2026-12-22
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-23k.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23k.1.6/README.md) | [sase-23k.1.6](sase-23k.1.6.md) | 0 |

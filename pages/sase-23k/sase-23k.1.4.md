@@ -15,3 +15,9 @@ report: switch the Markdown report to the chosen level, share one window selecti
 
 - **Depends on:** [sase-23k.1.3](sase-23k.1.3.md) ◐ · ⧖ 2026-12-22
 - **Blocks:** [sase-23k.1.6](sase-23k.1.6.md) ◐ · ⧖ 2026-12-22
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-23k.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23k.1.4/README.md) | [sase-23k.1.4](sase-23k.1.4.md) | 0 |

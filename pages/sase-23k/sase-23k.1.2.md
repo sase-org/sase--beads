@@ -14,3 +14,9 @@ overview: build the shared time axis and allowance chart, and rebuild the Overvi
 ## Dependencies
 
 - **Blocks:** [sase-23k.1.3](sase-23k.1.3.md) ◐ · ⧖ 2026-12-22
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-23k.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23k.1.2/README.md) | [sase-23k.1.2](sase-23k.1.2.md) | 0 |
