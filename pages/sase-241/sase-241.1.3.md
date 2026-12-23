@@ -36,8 +36,10 @@ mail-read: In bob-cli, fix the Gmail flag, add the opt-in `--mail` read to `bob 
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-241.1.3][1] | Check for changes before closing | 2 |
 | read-by | [agent:sase-241.1.4][2] | What the prerequisite phase delivered | 1 |
+| read-by | [agent:sase-241.1.5][3] | See what earlier phases landed and noted | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-241.1.3/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-241.1.4/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-241.1.5/README.md
 
 <!-- sase:referenced-by:end -->

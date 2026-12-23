@@ -37,8 +37,10 @@ connector: In sase, add the claude.ai Gmail server to the Claude provider's deni
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-241.1.1][1] | Confirm the bead is unchanged after the long check | 2 |
 | read-by | [agent:sase-241.1.4][2] | What the first phases delivered | 1 |
+| read-by | [agent:sase-241.1.5][3] | See what earlier phases landed and noted | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-241.1.1/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-241.1.4/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-241.1.5/README.md
 
 <!-- sase:referenced-by:end -->

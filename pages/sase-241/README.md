@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-241
 
-**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `research.sase-241.plan` · **Size:** large
-**Created:** 2026-12-23 12:01:58 EST
+**Created:** 2026-12-23 12:01:58 EST · **Closed:** 2026-12-23 18:48:16 EST
 
 ## Bob Task
 
@@ -43,8 +43,8 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["sase-241: Fix sase-bob integration so gmail tasks can be worked by agents! [in_progress]"]
-    n1["sase-241.1: Let agents work Bob's Gmail Tasks [in_progress]"]
+    n0["sase-241: Fix sase-bob integration so gmail tasks can be worked by agents! [closed]"]
+    n1["sase-241.1: Let agents work Bob's Gmail Tasks [closed]"]
     n2["sase-241.1.1: Block the Gmail connector in SASE's Claude agents [closed]"]
     n3["sase-241.1.2: Let Accept settle a run on an email task [closed]"]
     n4["sase-241.1.3: Report a task's email from bob [closed]"]

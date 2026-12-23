@@ -44,8 +44,10 @@ worker: In sase-bob, add `sase bob mail`, the email rules and default brief, a u
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-241.1.3][1] | What the next phase consumes from mine | 1 |
 | read-by | [agent:sase-241.1.4][2] | Confirm the close | 4 |
+| read-by | [agent:sase-241.1.5][3] | See what earlier phases landed and noted | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-241.1.3/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-241.1.4/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-241.1.5/README.md
 
 <!-- sase:referenced-by:end -->
