@@ -47,16 +47,49 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 ```mermaid
 flowchart TD
     n0["sase-23j: Settle the `CI REPAIRS` gate left by the `sase-1zz.6.4.2` sase agent! [in_progress]"]
+    n1["sase-23j.1: Repair master CI, settle the CI REPAIRS gate, and get sase 0.20.0 onto PyPI [in_progress]"]
+    n2["sase-23j.1.1: Land the CI repairs and prove them locally [closed]"]
+    n3["sase-23j.1.2: Prove the landed commit and answer the CI REPAIRS gate [in_progress]"]
+    n4["sase-23j.1.3: Keep the window quiet and confirm the publication [in_progress]"]
+    n5["sase-23j.1.4: Make the sase-core revalidate timing test robust [in_progress]"]
+    n0 --> n1
+    n1 --> n2
+    n1 --> n3
+    n1 --> n4
+    n1 --> n5
+    n2 -.-> n3
+    n3 -.-> n4
+    n4 -.-> n5
 ```
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-23j](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23j/README.md) | [sase-23j](README.md) | 1 |
+| [bbugyi200.athena.sase-23j](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.md) | [sase-23j](README.md) | 1 |
+| [bbugyi200.athena.sase-23j.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23j.1.1/README.md) | [sase-23j.1.1](sase-23j.1.1.md) | 1 |
+| [bbugyi200.athena.sase-23j.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23j.1.2/README.md) | [sase-23j.1.2](sase-23j.1.2.md) | 0 |
+| [bbugyi200.athena.sase-23j.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23j.1.3/README.md) | [sase-23j.1.3](sase-23j.1.3.md) | 0 |
+| [bbugyi200.athena.sase-23j.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23j.1.4/README.md) | [sase-23j.1.4](sase-23j.1.4.md) | 0 |
+| [bbugyi200.athena.sase-23j.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23j.1.land/README.md) | [sase-23j.1](sase-23j.1.md) | 0 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase--research | [`sase--research@6055514`](https://github.com/sase-org/sase--research/commit/60555142123980fecf72d528b07778feeb0c8904) | docs(research): report what still blocks sase 0.20.0 | [sase-23j](README.md) | 2026-12-22 18:58:22 EST |
+| sase | [`859f17b`](https://github.com/sase-org/sase/commit/859f17bd077695d956306286e0d56611b0eed93f) | fix(ace): keep finalizer execution off the TUI startup path | [sase-23j.1.1](sase-23j.1.1.md) | 2026-12-22 22:01:20 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-23j][1] | Need the task scope | 1 |
+| read-by | [agent:toobig-cd.repo_handler_common.0][2] | Check whether the parent CI repair epic already covers the import budget overrun | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.toobig-cd.repo_handler_common.0/README.md
+
+<!-- sase:referenced-by:end -->

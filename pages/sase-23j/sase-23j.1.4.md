@@ -14,3 +14,9 @@ core-timing-test: compare best-of-several warm and cold samples in the sase-1vv 
 ## Dependencies
 
 - **Depends on:** [sase-23j.1.3](sase-23j.1.3.md) ◐ · ⧖ 2026-12-22
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-23j.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23j.1.4/README.md) | [sase-23j.1.4](sase-23j.1.4.md) | 0 |

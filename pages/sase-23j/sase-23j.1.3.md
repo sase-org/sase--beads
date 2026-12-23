@@ -15,3 +15,9 @@ carry-release: coordinate the chosen pause across qualification and publication,
 
 - **Depends on:** [sase-23j.1.2](sase-23j.1.2.md) ◐ · ⧖ 2026-12-22
 - **Blocks:** [sase-23j.1.4](sase-23j.1.4.md) ◐ · ⧖ 2026-12-22
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-23j.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23j.1.3/README.md) | [sase-23j.1.3](sase-23j.1.3.md) | 0 |
