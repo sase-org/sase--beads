@@ -13,7 +13,7 @@ drilldown: replace the hero chart with the large forecast chart, turn the reset 
 
 ## Dependencies
 
-- **Depends on:** [sase-23k.1.2](sase-23k.1.2.md) ◐ · ⧖ 2026-12-22
+- **Depends on:** [sase-23k.1.2](sase-23k.1.2.md) ✓ · ⧖ 2026-12-22
 - **Blocks:** [sase-23k.1.4](sase-23k.1.4.md) ◐ · ⧖ 2026-12-22
 
 ## Agents
