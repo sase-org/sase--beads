@@ -40,6 +40,12 @@ Verified:
 - Not run: a live agent under a real provider. The prove phase covers that.
 - `sase tool run check` (run 56aac21400f4beade1d1f1b9b90900b6) exited 1: every lint and docs stage passed, 69268 tests passed and 2 failed. Both are tracked flakes (sase-21i and sase-20p); see note 2.
 
+[2026-12-23T09:04:01Z · sase-23l.4] Landed as f62ea16264 after one conflict repair with sase-23l.5. CORRECTIONS TO THE CONTRACT IN NOTE 1:
+- render_change_notice returns a list of lines, as sase-23l.5 landed it. BeadChangeReminder.notice and .text are still strings. change_read_command stays public.
+- SASE_AGENT_TURN_COMMAND_PID_ENV now lives in sase/main/bead_change_reminder.py, and SASE_BEAD_ID_ENV and SASE_PHASE_BEAD_ID_ENV in sase/assigned_bead.py (sase.bead.work_types still exports both). They left sase.env_contracts because the TUI loads that module at startup and the import budget was exceeded. SASE_AGENT_TURN_SESSION_ENV stays in sase.env_contracts.
+Verified before the push: all 22 static stages of check and the full test lane (69425 passed), run side by side. After the push: 202 affected tests, mypy and the after-rebase import check, which had timed out in the host.
+PROPOSED FOLLOW-UP: the TUI import budget test is red on master, 385 bytes over. 485c1d4aa4 alone passed the cap by 214 and this phase adds 171. Reported on bob-cli-13r.1.
+
 ## Dependencies
 
 - **Depends on:** [sase-23l.3](sase-23l.3.md) ✓ · ⧖ 2026-12-22
@@ -65,8 +71,10 @@ Verified:
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-23l.5][1] | See whether the reminder phase already defined the shared notice | 2 |
+| read-by | [agent:sase-23l.4][1] | Conflict repair: understand phase 4 reminder intent vs phase 5 gates | 3 |
+| read-by | [agent:sase-23l.5][2] | See whether the reminder phase already defined the shared notice | 2 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.5/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.4/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.5/README.md
 
 <!-- sase:referenced-by:end -->
