@@ -33,6 +33,10 @@ LEFT: after train start, watch again with --until published. Then do the indepen
 
 [2026-12-23T13:31:02Z · sase-23j.1.3--3] STATE at 13:35 UTC Dec 23: the second watch ended on qualify's note 16 on sase-23j, a test from sase-23l.8 that fails on UTC runners. Nobody owned it, so this phase repaired it, test only, with the subject "test(bead): give the change hook subprocess the pinned timezone". sase 0.20.0 and sase-core-rs 0.47.0 are not on PyPI. PR 327 is open at 5beca636f7 and behind master. No holds. WATCH: same script and deadline (16:59 UTC Dec 24), --until train, with --repair for the new subject. LEFT: post the repair SHA and gate result on sase-23j, watch for the train, then for publication, then do the step 3 PyPI proof.
 
+[2026-12-23T14:04:19Z · sase-23j.1.3--4] STATE at 14:05 UTC Dec 23: the timezone test repair landed as d73f65f24dcb18671fec47ff97a0d0029108ceb6 and its Master Gate passed, https://github.com/sase-org/sase/actions/runs/51344798092. Posted on sase-23j for qualify. PR 327 is open at 5beca636f7 and behind master. sase 0.20.0 and sase-core-rs 0.47.0 are not on PyPI, and today's core daily cut has not appeared. Recent cuts arrived between 13:44 and 17:09 UTC. No holds. WATCH: same script and deadline (16:59 UTC Dec 24), --until train, now without --repair. LEFT: watch for the train, then for publication, then do the step 3 PyPI proof, record it on sase-23j and close this bead.
+
+[2026-12-23T17:06:21Z · sase-23j.1.3--5] STATE at 17:10 UTC Dec 23: the watch ended on notes 27 and 29 on sase-23j. (1) The two bead-change e2e tests belong to sase-23l.land, which has the fix in its workspace. (2) The daily core cut merged core PR 363 at 15:52 UTC and tagged v0.47.0 at 0c86fb878e, but publication failed. maturin 1.17.0 makes the sdist job hang every time (PyO3/maturin#3439). Nobody owned it, so this phase repaired it in sase-core with the subject "ci(release): pin maturin so a tagged release can be published". The push should publish 0.47.0 and give core master a new CI run. sase 0.20.0 and sase-core-rs 0.47.0 are not on PyPI. PR 327 is open at 5beca636f7, 11 behind. No holds. WATCH: same script and deadline (16:59 UTC Dec 24), --until train, now with a new --core-repair option for that subject. LEFT: post the core repair result on sase-23j, watch for the train, then for publication, then do the step 3 PyPI proof, record it on sase-23j and close this bead.
+
 ## Dependencies
 
 - **Depends on:** [sase-23j.1.2](sase-23j.1.2.md) ✓ · ⧖ 2026-12-22
@@ -42,7 +46,7 @@ LEFT: after train start, watch again with --until published. Then do the indepen
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-23j.1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md) | [sase-23j.1.3](sase-23j.1.3.md) | 2 |
+| [bbugyi200.athena.sase-23j.1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md) | [sase-23j.1.3](sase-23j.1.3.md) | 3 |
 
 ## Commits
 
@@ -50,6 +54,7 @@ LEFT: after train start, watch again with --until published. Then do the indepen
 |---|---|---|---|---|
 | sase | [`1c12962`](https://github.com/sase-org/sase/commit/1c129621e71d927cd86454feaa69bee67cf160b5) | fix(bead): keep commit-message code off the TUI startup path | [sase-23j.1.3](sase-23j.1.3.md) | 2026-12-23 05:51:21 EST |
 | sase | [`d73f65f`](https://github.com/sase-org/sase/commit/d73f65f24dcb18671fec47ff97a0d0029108ceb6) | test(bead): give the change hook subprocess the pinned timezone | [sase-23j.1.3](sase-23j.1.3.md) | 2026-12-23 08:32:40 EST |
+| sase-core | [`sase-core@7d6e2da`](https://github.com/sase-org/sase-core/commit/7d6e2daffbfafda23f0396afb8f7765ede0a8290) | ci(release): pin maturin so a tagged release can be published | [sase-23j.1.3](sase-23j.1.3.md) | 2026-12-23 12:07:30 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -58,6 +63,7 @@ LEFT: after train start, watch again with --until published. Then do the indepen
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-23j.1.3--1][1] | Continue carry-release from its latest note | 1 |
+| read-by | [agent:sase-23j.1.3--3][1] | Resume carry-release from its latest note | 1 |
 | read-by | [agent:sase-23k.1.land][2] | Find the owner of the startup import budget failure before filing anything | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md
