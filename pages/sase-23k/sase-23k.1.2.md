@@ -19,7 +19,7 @@ overview: build the shared time axis and allowance chart, and rebuild the Overvi
 
 ## Dependencies
 
-- **Blocks:** [sase-23k.1.3](sase-23k.1.3.md) ◐ · ⧖ 2026-12-22
+- **Blocks:** [sase-23k.1.3](sase-23k.1.3.md) ✓ · ⧖ 2026-12-22
 
 ## Agents
 
@@ -32,3 +32,15 @@ overview: build the shared time axis and allowance chart, and rebuild the Overvi
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`297536e`](https://github.com/sase-org/sase/commit/297536e1b4c75f1f3a6518f16a4ee339e0f2643f) | feat(stats): chart what is left with a forecast in the Usage Overview | [sase-23k.1.2](sase-23k.1.2.md) | 2026-12-23 00:10:19 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-23k.1.2][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23k.1.2/README.md
+
+<!-- sase:referenced-by:end -->

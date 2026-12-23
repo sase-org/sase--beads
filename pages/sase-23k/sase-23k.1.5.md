@@ -28,7 +28,13 @@ burn-bins: in sase-core, add burn per bucket to the usage bins so that the bucke
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-23k.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23k.1.5/README.md) | [sase-23k.1.5](sase-23k.1.5.md) | 0 |
+| [bbugyi200.athena.sase-23k.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23k.1.5/README.md) | [sase-23k.1.5](sase-23k.1.5.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@2471ec6`](https://github.com/sase-org/sase-core/commit/2471ec66e99f585fb6885e2741cc435acaa02c98) | feat(provider-usage)!: report burn in each usage stats bin | [sase-23k.1.5](sase-23k.1.5.md) | 2026-12-22 23:42:37 EST |
 
 <!-- sase:referenced-by:start -->
 

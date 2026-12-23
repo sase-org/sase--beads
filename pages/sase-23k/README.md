@@ -60,7 +60,7 @@ flowchart TD
     n1["sase-23k.1: Usage Trend charts that show what is left and whether it lasts [in_progress]"]
     n2["sase-23k.1.1: Ignore readings the provider takes back [closed]"]
     n3["sase-23k.1.2: Forecast charts in the Overview [closed]"]
-    n4["sase-23k.1.3: Large forecast chart and period bars in the Drilldown [in_progress]"]
+    n4["sase-23k.1.3: Large forecast chart and period bars in the Drilldown [closed]"]
     n5["sase-23k.1.4: Markdown report, shared window selection, and docs [in_progress]"]
     n6["sase-23k.1.5: Burn per time bucket in the core [closed]"]
     n7["sase-23k.1.6: Burn strip in the Drilldown [in_progress]"]
@@ -84,9 +84,9 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.sase-23k.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23k.1.1/README.md) | [sase-23k.1.1](sase-23k.1.1.md) | 1 |
 | [bbugyi200.athena.sase-23k.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23k.1.2/README.md) | [sase-23k.1.2](sase-23k.1.2.md) | 1 |
-| [bbugyi200.athena.sase-23k.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23k.1.3/README.md) | [sase-23k.1.3](sase-23k.1.3.md) | 0 |
+| [bbugyi200.athena.sase-23k.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23k.1.3/README.md) | [sase-23k.1.3](sase-23k.1.3.md) | 1 |
 | [bbugyi200.athena.sase-23k.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23k.1.4/README.md) | [sase-23k.1.4](sase-23k.1.4.md) | 0 |
-| [bbugyi200.athena.sase-23k.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23k.1.5/README.md) | [sase-23k.1.5](sase-23k.1.5.md) | 0 |
+| [bbugyi200.athena.sase-23k.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23k.1.5/README.md) | [sase-23k.1.5](sase-23k.1.5.md) | 1 |
 | [bbugyi200.athena.sase-23k.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23k.1.6/README.md) | [sase-23k.1.6](sase-23k.1.6.md) | 0 |
 | [bbugyi200.athena.sase-23k.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23k.1.land/README.md) | [sase-23k.1](sase-23k.1.md) | 0 |
 
@@ -95,7 +95,9 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@9688bd2`](https://github.com/sase-org/sase-core/commit/9688bd21d38d4882fab4dd2d9f8a828053be33a7) | fix(provider-usage): ignore readings the provider takes back | [sase-23k.1.1](sase-23k.1.1.md) | 2026-12-22 21:56:02 EST |
+| sase-core | [`sase-core@2471ec6`](https://github.com/sase-org/sase-core/commit/2471ec66e99f585fb6885e2741cc435acaa02c98) | feat(provider-usage)!: report burn in each usage stats bin | [sase-23k.1.5](sase-23k.1.5.md) | 2026-12-22 23:42:37 EST |
 | sase | [`297536e`](https://github.com/sase-org/sase/commit/297536e1b4c75f1f3a6518f16a4ee339e0f2643f) | feat(stats): chart what is left with a forecast in the Usage Overview | [sase-23k.1.2](sase-23k.1.2.md) | 2026-12-23 00:10:19 EST |
+| sase | [`38f6883`](https://github.com/sase-org/sase/commit/38f68838c389274f9ca7e0730cba860990f28837) | feat(stats): lead the Usage Drilldown with a large forecast chart | [sase-23k.1.3](sase-23k.1.3.md) | 2026-12-23 01:53:25 EST |
 
 <!-- sase:referenced-by:start -->
 

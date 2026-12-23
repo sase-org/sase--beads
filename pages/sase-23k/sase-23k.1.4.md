@@ -13,7 +13,7 @@ report: switch the Markdown report to the chosen level, share one window selecti
 
 ## Dependencies
 
-- **Depends on:** [sase-23k.1.3](sase-23k.1.3.md) ◐ · ⧖ 2026-12-22
+- **Depends on:** [sase-23k.1.3](sase-23k.1.3.md) ✓ · ⧖ 2026-12-22
 - **Blocks:** [sase-23k.1.6](sase-23k.1.6.md) ◐ · ⧖ 2026-12-22
 
 ## Agents
