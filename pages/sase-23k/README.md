@@ -63,7 +63,7 @@ flowchart TD
     n4["sase-23k.1.3: Large forecast chart and period bars in the Drilldown [closed]"]
     n5["sase-23k.1.4: Markdown report, shared window selection, and docs [closed]"]
     n6["sase-23k.1.5: Burn per time bucket in the core [closed]"]
-    n7["sase-23k.1.6: Burn strip in the Drilldown [in_progress]"]
+    n7["sase-23k.1.6: Burn strip in the Drilldown [closed]"]
     n0 --> n1
     n1 --> n2
     n1 --> n3
@@ -87,7 +87,7 @@ flowchart TD
 | [bbugyi200.athena.sase-23k.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23k.1.3/README.md) | [sase-23k.1.3](sase-23k.1.3.md) | 1 |
 | [bbugyi200.athena.sase-23k.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23k.1.4/README.md) | [sase-23k.1.4](sase-23k.1.4.md) | 1 |
 | [bbugyi200.athena.sase-23k.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23k.1.5/README.md) | [sase-23k.1.5](sase-23k.1.5.md) | 1 |
-| [bbugyi200.athena.sase-23k.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23k.1.6/README.md) | [sase-23k.1.6](sase-23k.1.6.md) | 0 |
+| [bbugyi200.athena.sase-23k.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23k.1.6/README.md) | [sase-23k.1.6](sase-23k.1.6.md) | 1 |
 | [bbugyi200.athena.sase-23k.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23k.1.land/README.md) | [sase-23k.1](sase-23k.1.md) | 0 |
 
 ## Commits
@@ -99,6 +99,7 @@ flowchart TD
 | sase | [`297536e`](https://github.com/sase-org/sase/commit/297536e1b4c75f1f3a6518f16a4ee339e0f2643f) | feat(stats): chart what is left with a forecast in the Usage Overview | [sase-23k.1.2](sase-23k.1.2.md) | 2026-12-23 00:10:19 EST |
 | sase | [`38f6883`](https://github.com/sase-org/sase/commit/38f68838c389274f9ca7e0730cba860990f28837) | feat(stats): lead the Usage Drilldown with a large forecast chart | [sase-23k.1.3](sase-23k.1.3.md) | 2026-12-23 01:53:25 EST |
 | sase | [`74037dd`](https://github.com/sase-org/sase/commit/74037ddc792b0b3434ffbe395e8e10fa9ae6e4c3) | feat(stats): report what is left in Markdown and share window selection | [sase-23k.1.4](sase-23k.1.4.md) | 2026-12-23 03:56:27 EST |
+| sase | [`779580b`](https://github.com/sase-org/sase/commit/779580b90678438f7a1684c24080eb6d09896eaa) | feat(stats): show when the allowance burned in the Usage Drilldown | [sase-23k.1.6](sase-23k.1.6.md) | 2026-12-23 04:48:02 EST |
 
 <!-- sase:referenced-by:start -->
 

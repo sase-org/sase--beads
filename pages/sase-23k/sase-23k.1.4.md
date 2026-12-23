@@ -24,7 +24,7 @@ report: switch the Markdown report to the chosen level, share one window selecti
 ## Dependencies
 
 - **Depends on:** [sase-23k.1.3](sase-23k.1.3.md) ✓ · ⧖ 2026-12-22
-- **Blocks:** [sase-23k.1.6](sase-23k.1.6.md) ◐ · ⧖ 2026-12-22
+- **Blocks:** [sase-23k.1.6](sase-23k.1.6.md) ✓ · ⧖ 2026-12-22
 
 ## Agents
 
@@ -37,3 +37,15 @@ report: switch the Markdown report to the chosen level, share one window selecti
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`74037dd`](https://github.com/sase-org/sase/commit/74037ddc792b0b3434ffbe395e8e10fa9ae6e4c3) | feat(stats): report what is left in Markdown and share window selection | [sase-23k.1.4](sase-23k.1.4.md) | 2026-12-23 03:56:27 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-23k.1.4][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23k.1.4/README.md
+
+<!-- sase:referenced-by:end -->

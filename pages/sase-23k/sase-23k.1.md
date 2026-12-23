@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/usage_trend_forecast.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/usage_trend_forecast.md
 
@@ -39,10 +39,12 @@ _Plus 3 automatic references — see [Referenced By](#referenced-by)._
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-23k.1.2][1] | Need parent epic context and decisions | 1 |
 | read-by | [agent:sase-23k.1.3][2] | Parent epic notes and phase state | 1 |
-| read-by | [agent:sase-23k.1.5][3] | Check epic notes and sibling phases | 1 |
+| read-by | [agent:sase-23k.1.4][3] | Epic notes for phase 4 | 1 |
+| read-by | [agent:sase-23k.1.5][4] | Check epic notes and sibling phases | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23k.1.2/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23k.1.3/README.md
-[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23k.1.5/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23k.1.4/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23k.1.5/README.md
 
 <!-- sase:referenced-by:end -->
