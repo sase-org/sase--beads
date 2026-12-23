@@ -26,3 +26,15 @@ card: In bob-plugins, label Accept correctly on email tasks and explain the two 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-241.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-241.1.6/README.md) | [sase-241.1.6](sase-241.1.6.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-241.1.6][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-241.1.6/README.md
+
+<!-- sase:referenced-by:end -->

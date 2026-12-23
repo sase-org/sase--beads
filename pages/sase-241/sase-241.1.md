@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/gmail_tasks_for_agents.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/gmail_tasks_for_agents.md
 
 <!-- sase:links:end -->
@@ -28,3 +30,15 @@ Bryan can tag a Gmail Task for an agent in a private project, the agent can read
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-241.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-241.1.land/README.md) | [sase-241.1](sase-241.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-241.1.6][1] | See epic notes and phase statuses | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-241.1.6/README.md
+
+<!-- sase:referenced-by:end -->

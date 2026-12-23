@@ -17,7 +17,7 @@ accept: In bob-cli, make `bob agents accept` settle runs on open and Done Gmail 
 
 ## Dependencies
 
-- **Blocks:** [sase-241.1.3](sase-241.1.3.md) ◐ · ⧖ 2026-12-23
+- **Blocks:** [sase-241.1.3](sase-241.1.3.md) ✓ · ⧖ 2026-12-23
 - **Blocks:** [sase-241.1.6](sase-241.1.6.md) ✓ · ⧖ 2026-12-23
 
 ## Agents
@@ -33,7 +33,9 @@ accept: In bob-cli, make `bob agents accept` settle runs on open and Done Gmail 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-241.1.2][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:sase-241.1.6][2] | See what the dependency phase landed (accept results) | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-241.1.2/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-241.1.6/README.md
 
 <!-- sase:referenced-by:end -->

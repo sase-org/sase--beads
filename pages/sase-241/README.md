@@ -47,7 +47,7 @@ flowchart TD
     n1["sase-241.1: Let agents work Bob's Gmail Tasks [in_progress]"]
     n2["sase-241.1.1: Block the Gmail connector in SASE's Claude agents [closed]"]
     n3["sase-241.1.2: Let Accept settle a run on an email task [closed]"]
-    n4["sase-241.1.3: Report a task's email from bob [in_progress]"]
+    n4["sase-241.1.3: Report a task's email from bob [closed]"]
     n5["sase-241.1.4: Give workers the email without copying it into beads [in_progress]"]
     n6["sase-241.1.5: Replace the ban with a private-only rule [in_progress]"]
     n7["sase-241.1.6: Say what Accept did on the Agent Card [closed]"]

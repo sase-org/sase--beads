@@ -13,7 +13,7 @@ worker: In sase-bob, add `sase bob mail`, the email rules and default brief, a u
 
 ## Dependencies
 
-- **Depends on:** [sase-241.1.3](sase-241.1.3.md) ◐ · ⧖ 2026-12-23
+- **Depends on:** [sase-241.1.3](sase-241.1.3.md) ✓ · ⧖ 2026-12-23
 - **Blocks:** [sase-241.1.5](sase-241.1.5.md) ◐ · ⧖ 2026-12-23
 
 ## Agents
