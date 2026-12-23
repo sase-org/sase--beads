@@ -46,8 +46,10 @@ events: in sase-core, add an optional origin to bead events and return the unrea
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-23l.1][1] | decide bead_action and check whether phase 1 is complete before final declaration | 2 |
 | read-by | [agent:sase-23l.2][2] | Preceding phase interface | 3 |
+| read-by | [agent:sase-23l.3][3] | Predecessor API and notes for wiring | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.1/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.2/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.3/README.md
 
 <!-- sase:referenced-by:end -->

@@ -39,7 +39,7 @@ Verified:
 - **Depends on:** [sase-23l.1](sase-23l.1.md) ✓ · ⧖ 2026-12-22
 - **Depends on:** [sase-23l.2](sase-23l.2.md) ✓ · ⧖ 2026-12-22
 - **Blocks:** [sase-23l.4](sase-23l.4.md) ◐ · ⧖ 2026-12-22
-- **Blocks:** [sase-23l.5](sase-23l.5.md) ◐ · ⧖ 2026-12-22
+- **Blocks:** [sase-23l.5](sase-23l.5.md) ✓ · ⧖ 2026-12-22
 
 ## Agents
 
@@ -61,8 +61,10 @@ Verified:
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-23l.1][1] | check whether the wiring phase already knows about the optional actor mismatch | 1 |
 | read-by | [agent:sase-23l.2][2] | See the consumer phase's notes before finalizing the ledger API | 1 |
+| read-by | [agent:sase-23l.3][3] | Need the phase scope and design file | 3 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.1/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.2/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.3/README.md
 
 <!-- sase:referenced-by:end -->

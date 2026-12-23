@@ -13,7 +13,7 @@ recovery: add the single bead-change recovery turn, the finishing cutoff, and th
 
 ## Dependencies
 
-- **Depends on:** [sase-23l.5](sase-23l.5.md) ◐ · ⧖ 2026-12-22
+- **Depends on:** [sase-23l.5](sase-23l.5.md) ✓ · ⧖ 2026-12-22
 - **Blocks:** [sase-23l.9](sase-23l.9.md) ◐ · ⧖ 2026-12-22
 
 ## Agents

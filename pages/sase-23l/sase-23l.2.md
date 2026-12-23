@@ -44,7 +44,9 @@ For wiring: bindings are bead_change_signal_publish/_read, bead_change_session_u
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-23l.2][1] | Confirm the phase closed | 2 |
+| read-by | [agent:sase-23l.3][2] | Predecessor API and notes for wiring | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.2/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.3/README.md
 
 <!-- sase:referenced-by:end -->
