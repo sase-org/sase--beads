@@ -46,9 +46,11 @@ For wiring: bindings are bead_change_signal_publish/_read, bead_change_session_u
 | read-by | [agent:sase-23l.2][1] | Confirm the phase closed | 2 |
 | read-by | [agent:sase-23l.3][2] | Predecessor API and notes for wiring | 1 |
 | read-by | [agent:sase-23l.5][3] | Need sibling phase status and notes for the gates phase | 1 |
+| read-by | [agent:sase-23l.8][4] | Sibling phase status for the hook phase | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.2/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.3/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.5/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.8/README.md
 
 <!-- sase:referenced-by:end -->

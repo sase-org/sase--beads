@@ -52,7 +52,9 @@ Verified:
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-23l.5][1] | Need sibling phase status and notes for the gates phase | 1 |
+| read-by | [agent:sase-23l.8][2] | Need the phase scope and design file | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.5/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.8/README.md
 
 <!-- sase:referenced-by:end -->

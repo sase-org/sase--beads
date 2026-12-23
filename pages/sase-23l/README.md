@@ -40,7 +40,7 @@ When someone changes a bead, the agent working on it finds out at its next sase 
 | [sase-23l.3](sase-23l.3.md) | Track changes and reads in every bead command | ✓ closed | medium | 2026-12-22 | 1 | 1 |
 | [sase-23l.4](sase-23l.4.md) | Remind the agent at its next sase command | ✓ closed | medium | 2026-12-22 | 1 | 1 |
 | [sase-23l.5](sase-23l.5.md) | Refuse to finish while changes are unread | ✓ closed | medium | 2026-12-22 | 1 | 1 |
-| [sase-23l.6](sase-23l.6.md) | Tell the author whether the change was seen | ◐ in_progress | medium | 2026-12-22 | 1 | 0 |
+| [sase-23l.6](sase-23l.6.md) | Tell the author whether the change was seen | ✓ closed | medium | 2026-12-22 | 1 | 1 |
 | [sase-23l.7](sase-23l.7.md) | Give an agent one retry, then log or fail the run | ✓ closed | medium | 2026-12-22 | 1 | 2 |
 | [sase-23l.8](sase-23l.8.md) | Remind Claude agents after any tool call | ✓ closed | small | 2026-12-22 | 1 | 1 |
 | [sase-23l.9](sase-23l.9.md) | Stop a monitor and restart its agent with the note | ◐ in_progress | medium | 2026-12-22 | 1 | 0 |
@@ -57,7 +57,7 @@ flowchart TD
     n5["sase-23l.3: Track changes and reads in every bead command [closed]"]
     n6["sase-23l.4: Remind the agent at its next sase command [closed]"]
     n7["sase-23l.5: Refuse to finish while changes are unread [closed]"]
-    n8["sase-23l.6: Tell the author whether the change was seen [in_progress]"]
+    n8["sase-23l.6: Tell the author whether the change was seen [closed]"]
     n9["sase-23l.7: Give an agent one retry, then log or fail the run [closed]"]
     n10["sase-23l.8: Remind Claude agents after any tool call [closed]"]
     n11["sase-23l.9: Stop a monitor and restart its agent with the note [in_progress]"]
@@ -98,7 +98,7 @@ flowchart TD
 | [bbugyi200.athena.sase-23l.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.3/README.md) | [sase-23l.3](sase-23l.3.md) | 1 |
 | [bbugyi200.athena.sase-23l.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.4/README.md) | [sase-23l.4](sase-23l.4.md) | 1 |
 | [bbugyi200.athena.sase-23l.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.5/README.md) | [sase-23l.5](sase-23l.5.md) | 1 |
-| [bbugyi200.athena.sase-23l.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.6/README.md) | [sase-23l.6](sase-23l.6.md) | 0 |
+| [bbugyi200.athena.sase-23l.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.6/README.md) | [sase-23l.6](sase-23l.6.md) | 1 |
 | [bbugyi200.athena.sase-23l.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.7/README.md) | [sase-23l.7](sase-23l.7.md) | 2 |
 | [bbugyi200.athena.sase-23l.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.8/README.md) | [sase-23l.8](sase-23l.8.md) | 1 |
 | [bbugyi200.athena.sase-23l.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.9/README.md) | [sase-23l.9](sase-23l.9.md) | 0 |
@@ -117,6 +117,7 @@ flowchart TD
 | sase-core | [`sase-core@d471085`](https://github.com/sase-org/sase-core/commit/d471085c6bad5aa71918762507d2337ca1be6ee4) | feat(instructions): accept the bead\_change\_recovery purpose | [sase-23l.7](sase-23l.7.md) | 2026-12-23 04:51:40 EST |
 | sase | [`45b09b8`](https://github.com/sase-org/sase/commit/45b09b890e47f2364e789cf505fe1dfbac8d47cc) | feat(finalizers): give an agent one more turn to read bead changes | [sase-23l.7](sase-23l.7.md) | 2026-12-23 04:53:16 EST |
 | sase | [`ddb110f`](https://github.com/sase-org/sase/commit/ddb110f6956bbad42c8e94844a36406c9e536601) | feat(bead): remind Claude agents of bead changes after any tool call | [sase-23l.8](sase-23l.8.md) | 2026-12-23 06:05:06 EST |
+| sase | [`44b706e`](https://github.com/sase-org/sase/commit/44b706e1fa42e27703fdc529f2a929adf95ff5db) | feat(bead): tell the author whether a bead change was seen | [sase-23l.6](sase-23l.6.md) | 2026-12-23 06:56:22 EST |
 
 <!-- sase:referenced-by:start -->
 

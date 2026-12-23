@@ -21,3 +21,15 @@ prove: run the end-to-end and race tests against real processes, check the remin
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-23l.11](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.11/README.md) | [sase-23l.11](sase-23l.11.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-23l.8][1] | Sibling phase status for the hook phase | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.8/README.md
+
+<!-- sase:referenced-by:end -->

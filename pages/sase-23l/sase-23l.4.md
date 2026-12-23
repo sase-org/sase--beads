@@ -49,7 +49,7 @@ PROPOSED FOLLOW-UP: the TUI import budget test is red on master, 385 bytes over.
 ## Dependencies
 
 - **Depends on:** [sase-23l.3](sase-23l.3.md) ✓ · ⧖ 2026-12-22
-- **Blocks:** [sase-23l.6](sase-23l.6.md) ◐ · ⧖ 2026-12-22
+- **Blocks:** [sase-23l.6](sase-23l.6.md) ✓ · ⧖ 2026-12-22
 - **Blocks:** [sase-23l.8](sase-23l.8.md) ✓ · ⧖ 2026-12-22
 - **Blocks:** [sase-23l.9](sase-23l.9.md) ◐ · ⧖ 2026-12-22
 
@@ -74,9 +74,11 @@ PROPOSED FOLLOW-UP: the TUI import budget test is red on master, 385 bytes over.
 | read-by | [agent:sase-23l.4][1] | Conflict repair: understand phase 4 reminder intent vs phase 5 gates | 3 |
 | read-by | [agent:sase-23l.5][2] | See whether the reminder phase already defined the shared notice | 2 |
 | read-by | [agent:sase-23l.7][3] | Contract notes for later phases of the epic | 1 |
+| read-by | [agent:sase-23l.8][4] | Sibling phase status for the hook phase | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.4/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.5/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.7/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.8/README.md
 
 <!-- sase:referenced-by:end -->

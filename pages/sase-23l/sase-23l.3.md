@@ -64,11 +64,13 @@ Verified:
 | read-by | [agent:sase-23l.3][3] | Need the phase scope and design file | 3 |
 | read-by | [agent:sase-23l.4][4] | Need what the prior phase landed | 1 |
 | read-by | [agent:sase-23l.5][5] | Need sibling phase status and notes for the gates phase | 1 |
+| read-by | [agent:sase-23l.8][6] | Sibling phase status for the hook phase | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.1/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.2/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.3/README.md
 [4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.4/README.md
 [5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.5/README.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.8/README.md
 
 <!-- sase:referenced-by:end -->
