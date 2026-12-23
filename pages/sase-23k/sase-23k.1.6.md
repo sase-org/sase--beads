@@ -41,7 +41,9 @@ burn-strip: move sase's core pin past the new field and draw burn per column und
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-23k.1.5][1] | Check how the dependent phase consumes burn | 1 |
+| read-by | [agent:sase-23k.1.6][2] | Check for new notes before closing | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23k.1.5/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23k.1.6/README.md
 
 <!-- sase:referenced-by:end -->

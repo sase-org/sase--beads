@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-23k
 
-**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `research.sase-23k.plan` · **Size:** large
-**Created:** 2026-12-22 18:58:52 EST
+**Created:** 2026-12-22 18:58:52 EST · **Closed:** 2026-12-23 05:51:45 EST
 
 ## Bob Task
 
@@ -56,8 +56,8 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["sase-23k: Make the \"Trend” charts much more useful! [in_progress]"]
-    n1["sase-23k.1: Usage Trend charts that show what is left and whether it lasts [in_progress]"]
+    n0["sase-23k: Make the \"Trend” charts much more useful! [closed]"]
+    n1["sase-23k.1: Usage Trend charts that show what is left and whether it lasts [closed]"]
     n2["sase-23k.1.1: Ignore readings the provider takes back [closed]"]
     n3["sase-23k.1.2: Forecast charts in the Overview [closed]"]
     n4["sase-23k.1.3: Large forecast chart and period bars in the Drilldown [closed]"]
@@ -88,7 +88,7 @@ flowchart TD
 | [bbugyi200.athena.sase-23k.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23k.1.4/README.md) | [sase-23k.1.4](sase-23k.1.4.md) | 1 |
 | [bbugyi200.athena.sase-23k.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23k.1.5/README.md) | [sase-23k.1.5](sase-23k.1.5.md) | 1 |
 | [bbugyi200.athena.sase-23k.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23k.1.6/README.md) | [sase-23k.1.6](sase-23k.1.6.md) | 1 |
-| [bbugyi200.athena.sase-23k.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23k.1.land/README.md) | [sase-23k.1](sase-23k.1.md) | 0 |
+| [bbugyi200.athena.sase-23k.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23k.1.land/README.md) | [sase-23k.1](sase-23k.1.md) | 1 |
 
 ## Commits
 
@@ -100,6 +100,7 @@ flowchart TD
 | sase | [`38f6883`](https://github.com/sase-org/sase/commit/38f68838c389274f9ca7e0730cba860990f28837) | feat(stats): lead the Usage Drilldown with a large forecast chart | [sase-23k.1.3](sase-23k.1.3.md) | 2026-12-23 01:53:25 EST |
 | sase | [`74037dd`](https://github.com/sase-org/sase/commit/74037ddc792b0b3434ffbe395e8e10fa9ae6e4c3) | feat(stats): report what is left in Markdown and share window selection | [sase-23k.1.4](sase-23k.1.4.md) | 2026-12-23 03:56:27 EST |
 | sase | [`779580b`](https://github.com/sase-org/sase/commit/779580b90678438f7a1684c24080eb6d09896eaa) | feat(stats): show when the allowance burned in the Usage Drilldown | [sase-23k.1.6](sase-23k.1.6.md) | 2026-12-23 04:48:02 EST |
+| sase--plans | [`sase--plans@c51c287`](https://github.com/sase-org/sase--plans/commit/c51c2874df31c40f86fda3b46bd067f63b6a48cd) | chore(plans): mark the usage trend forecast epic done | [sase-23k.1](sase-23k.1.md) | 2026-12-23 05:53:49 EST |
 
 <!-- sase:referenced-by:start -->
 

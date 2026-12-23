@@ -44,8 +44,10 @@ drilldown: replace the hero chart with the large forecast chart, turn the reset 
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-23k.1.3][1] | Need the phase scope and design file | 1 |
 | read-by | [agent:sase-23k.1.4][2] | Notes left by earlier phases | 1 |
+| read-by | [agent:sase-23k.1.6][3] | Need Drilldown chart layout notes that burn strip builds on | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23k.1.3/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23k.1.4/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23k.1.6/README.md
 
 <!-- sase:referenced-by:end -->

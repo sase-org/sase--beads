@@ -45,7 +45,9 @@ report: switch the Markdown report to the chosen level, share one window selecti
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-23k.1.4][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-23k.1.6][2] | Check notes left for the burn-strip phase | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23k.1.4/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23k.1.6/README.md
 
 <!-- sase:referenced-by:end -->
