@@ -54,7 +54,7 @@ WATCH: same script and deadline (16:59 UTC Dec 24), --until train, now with --re
 
 [2026-12-23T22:12:56Z · sase-23j.1.3--9] Dec 23 22:15 UTC, sase-23j.1.3--9. DONE: the monitor interrupt repair landed as 0da578002c337086473591c5820c01777904f0d5, the current master tip, and Master Gate https://github.com/sase-org/sase/actions/runs/51446013754 passed all 11 jobs on it. Posted on sase-23j
 
-… and 5318 more characters
+… and 6711 more characters
 
 ## Dependencies
 
@@ -65,7 +65,7 @@ WATCH: same script and deadline (16:59 UTC Dec 24), --until train, now with --re
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-23j.1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md) | [sase-23j.1.3](sase-23j.1.3.md) | 5 |
+| [bbugyi200.athena.sase-23j.1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md) | [sase-23j.1.3](sase-23j.1.3.md) | 6 |
 
 ## Commits
 
@@ -76,6 +76,7 @@ WATCH: same script and deadline (16:59 UTC Dec 24), --until train, now with --re
 | sase-core | [`sase-core@7d6e2da`](https://github.com/sase-org/sase-core/commit/7d6e2daffbfafda23f0396afb8f7765ede0a8290) | ci(release): pin maturin so a tagged release can be published | [sase-23j.1.3](sase-23j.1.3.md) | 2026-12-23 12:07:30 EST |
 | sase | [`0da5780`](https://github.com/sase-org/sase/commit/0da578002c337086473591c5820c01777904f0d5) | fix(monitor): answer an interrupt that arrives after settlement | [sase-23j.1.3](sase-23j.1.3.md) | 2026-12-23 16:48:10 EST |
 | sase | [`9c31608`](https://github.com/sase-org/sase/commit/9c316084a6ca58395954c5b4ee17e7b6a0605d1b) | ci(master-gate): build the core wheel with the dev-update profile | [sase-23j.1.3](sase-23j.1.3.md) | 2026-12-24 00:33:24 EST |
+| sase | [`4f1f90a`](https://github.com/sase-org/sase/commit/4f1f90a2c75256062cebf24c40f76fea94a89ff0) | test(ace): wait for bead rows before following a link | [sase-23j.1.3](sase-23j.1.3.md) | 2026-12-24 04:17:39 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -87,6 +88,7 @@ WATCH: same script and deadline (16:59 UTC Dec 24), --until train, now with --re
 | read-by | [agent:sase-23j.1.3--3][1] | Resume carry-release from its latest note | 1 |
 | read-by | [agent:sase-23j.1.3--5][1] | Continue the carry-release phase from its latest note | 1 |
 | read-by | [agent:sase-23j.1.3--8][1] | Continue carry-release from its latest note | 1 |
+| read-by | [agent:sase-23j.1.3--d][1] | Check this phase's own latest notes before taking ownership of the Gate timeout | 1 |
 | read-by | [agent:sase-23k.1.land][2] | Find the owner of the startup import budget failure before filing anything | 1 |
 | read-by | [agent:sase-23l.land][3] | Find who owns the test_bead_change_e2e gate failure before landing a fix | 1 |
 

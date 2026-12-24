@@ -66,7 +66,7 @@ Core master c0cf26751ad63b82d1c252ef43d7d96a5d130c98 passed https://github.com/s
 
 Tip 45b09b890e47f2364e789cf505fe1dfbac8d47cc https://github.com/sase-org/sase/actions/runs/51302792799 still running. Measured 11,367,251 byte
 
-… and 129101 more characters
+… and 150688 more characters
 
 ## Lineage
 
@@ -95,7 +95,7 @@ flowchart TD
 | [bbugyi200.athena.sase-23j](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.md) | [sase-23j](README.md) | 0 |
 | [bbugyi200.athena.sase-23j.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23j.1.1/README.md) | [sase-23j.1.1](sase-23j.1.1.md) | 1 |
 | [bbugyi200.athena.sase-23j.1.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.2.md) | [sase-23j.1.2](sase-23j.1.2.md) | 0 |
-| [bbugyi200.athena.sase-23j.1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md) | [sase-23j.1.3](sase-23j.1.3.md) | 5 |
+| [bbugyi200.athena.sase-23j.1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md) | [sase-23j.1.3](sase-23j.1.3.md) | 6 |
 | [bbugyi200.athena.sase-23j.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23j.1.4/README.md) | [sase-23j.1.4](sase-23j.1.4.md) | 0 |
 | [bbugyi200.athena.sase-23j.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23j.1.land/README.md) | [sase-23j.1](sase-23j.1.md) | 0 |
 
@@ -109,6 +109,7 @@ flowchart TD
 | sase-core | [`sase-core@7d6e2da`](https://github.com/sase-org/sase-core/commit/7d6e2daffbfafda23f0396afb8f7765ede0a8290) | ci(release): pin maturin so a tagged release can be published | [sase-23j.1.3](sase-23j.1.3.md) | 2026-12-23 12:07:30 EST |
 | sase | [`0da5780`](https://github.com/sase-org/sase/commit/0da578002c337086473591c5820c01777904f0d5) | fix(monitor): answer an interrupt that arrives after settlement | [sase-23j.1.3](sase-23j.1.3.md) | 2026-12-23 16:48:10 EST |
 | sase | [`9c31608`](https://github.com/sase-org/sase/commit/9c316084a6ca58395954c5b4ee17e7b6a0605d1b) | ci(master-gate): build the core wheel with the dev-update profile | [sase-23j.1.3](sase-23j.1.3.md) | 2026-12-24 00:33:24 EST |
+| sase | [`4f1f90a`](https://github.com/sase-org/sase/commit/4f1f90a2c75256062cebf24c40f76fea94a89ff0) | test(ace): wait for bead rows before following a link | [sase-23j.1.3](sase-23j.1.3.md) | 2026-12-24 04:17:39 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -122,6 +123,7 @@ flowchart TD
 | read-by | [agent:sase-23j.1.3--3][3] | Read the new blocker note that ended the release watcher | 2 |
 | read-by | [agent:sase-23j.1.3--5][3] | Check for new notes before posting the repair result | 7 |
 | read-by | [agent:sase-23j.1.3--8][3] | Read note 49 added while the check ran | 5 |
+| read-by | [agent:sase-23j.1.3--d][3] | Read notes added after the 65th to handle BLOCKER_ON_TASK for carry-release | 5 |
 | read-by | [agent:sase-23l.land][4] | Find who owns the test_bead_change_e2e gate failure before landing a fix | 1 |
 | read-by | [agent:toobig-cd.repo_handler_common.0][5] | Check whether the parent CI repair epic already covers the import budget overrun | 1 |
 
