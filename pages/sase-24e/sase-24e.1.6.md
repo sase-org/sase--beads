@@ -1,0 +1,17 @@
+# Bead: sase-24e.1.6 — Settings row in bob-cli
+
+[Bead Pages](../README.md) / [sase-24e.1](sase-24e.1.md) / sase-24e.1.6
+
+**Status:** ◐ in_progress · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.sase-24e.plan](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.research.sase-24e.plan.md) · **Assignee:** `sase-24e.1.6` · **Size:** medium
+**Created:** 2026-12-23 21:52:34 EST
+**Plan:** [202612/bob\_agent\_instructions.md](https://github.com/sase-org/sase--plans/blob/main/202612/bob_agent_instructions.md)
+
+## Description
+
+settings-row: add the agent_instructions setting to the area and project contract with validation, quoted writes, a length warning, help and editor coverage.
+
+## Dependencies
+
+- **Depends on:** [sase-24e.1.3](sase-24e.1.3.md) ◐ · ⧖ 2026-12-23
+- **Depends on:** [sase-24e.1.4](sase-24e.1.4.md) ◐ · ⧖ 2026-12-23
