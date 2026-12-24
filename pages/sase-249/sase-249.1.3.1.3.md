@@ -60,3 +60,15 @@ Verified: 28 new tests with real core verdicts cover a blocked mixed request, a 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`2a81035`](https://github.com/sase-org/sase/commit/2a81035754c92a0b585afa42be53caed6fc14afc) | feat(bead): cancel queued launches of a canceled bead | [sase-249.1.3.1.3](sase-249.1.3.1.3.md) | 2026-12-24 07:00:32 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-249.1.3.1.3][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.3/README.md
+
+<!-- sase:referenced-by:end -->

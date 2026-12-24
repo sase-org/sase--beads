@@ -100,7 +100,7 @@ flowchart TD
 | [bbugyi200.athena.sase-249.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.2/README.md) | [sase-249.1.2](sase-249.1.2.md) | 1 |
 | [bbugyi200.athena.sase-249.1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-249.1.3.md) | [sase-249.1.3](sase-249.1.3.md) | 0 |
 | [bbugyi200.athena.sase-249.1.3.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.1/README.md) | [sase-249.1.3.1.1](sase-249.1.3.1.1.md) | 1 |
-| [bbugyi200.athena.sase-249.1.3.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.2/README.md) | [sase-249.1.3.1.2](sase-249.1.3.1.2.md) | 0 |
+| [bbugyi200.athena.sase-249.1.3.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.2/README.md) | [sase-249.1.3.1.2](sase-249.1.3.1.2.md) | 1 |
 | [bbugyi200.athena.sase-249.1.3.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.3/README.md) | [sase-249.1.3.1.3](sase-249.1.3.1.3.md) | 1 |
 | [bbugyi200.athena.sase-249.1.3.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.4/README.md) | [sase-249.1.3.1.4](sase-249.1.3.1.4.md) | 0 |
 | [bbugyi200.athena.sase-249.1.3.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.5/README.md) | [sase-249.1.3.1.5](sase-249.1.3.1.5.md) | 0 |
@@ -120,6 +120,7 @@ flowchart TD
 | sase | [`f13ceb0`](https://github.com/sase-org/sase/commit/f13ceb0560eb29908d510bcd111e7729fd441f3a) | feat(bead): start nothing new for a canceled bead | [sase-249.1.2](sase-249.1.2.md) | 2026-12-24 03:43:05 EST |
 | sase | [`3bce24c`](https://github.com/sase-org/sase/commit/3bce24ceada4e78d50c8611042c388145041cf0c) | feat(bead): find the exact agents behind a canceled bead | [sase-249.1.3.1.1](sase-249.1.3.1.1.md) | 2026-12-24 06:02:19 EST |
 | sase | [`2a81035`](https://github.com/sase-org/sase/commit/2a81035754c92a0b585afa42be53caed6fc14afc) | feat(bead): cancel queued launches of a canceled bead | [sase-249.1.3.1.3](sase-249.1.3.1.3.md) | 2026-12-24 07:00:32 EST |
+| sase | [`a1c6dd9`](https://github.com/sase-org/sase/commit/a1c6dd9a2e3e22aa9ca687906654280b45487c47) | feat(bead): save a stopped agent's work before its workspace is reused | [sase-249.1.3.1.2](sase-249.1.3.1.2.md) | 2026-12-24 08:10:15 EST |
 
 <!-- sase:referenced-by:start -->
 
