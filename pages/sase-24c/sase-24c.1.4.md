@@ -13,7 +13,7 @@ proof: test the whole path from an Agents-tab row to a real stopped monitor, add
 
 ## Dependencies
 
-- **Depends on:** [sase-24c.1.2](sase-24c.1.2.md) ◐ · ⧖ 2026-12-23
+- **Depends on:** [sase-24c.1.2](sase-24c.1.2.md) ✓ · ⧖ 2026-12-23
 - **Depends on:** [sase-24c.1.3](sase-24c.1.3.md) ✓ · ⧖ 2026-12-23
 
 ## Agents
