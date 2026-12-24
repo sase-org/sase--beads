@@ -72,13 +72,14 @@ NOT DONE: athena still runs sase-bob f4851c6, so sase-24k has no live link to bo
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-24k.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-24k.1.land.md) | [sase-24k.1](sase-24k.1.md) | 1 |
+| [bbugyi200.athena.sase-24k.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-24k.1.land.md) | [sase-24k.1](sase-24k.1.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-bob | [`sase-bob@20bbfc9`](https://github.com/bobs-org/sase-bob/commit/20bbfc98b7b2c1f0d01b5d2a101a68ea412be8e6) | fix(dispatch): repair Bob links when a new bead loses its ID | [sase-24k.1](sase-24k.1.md) | 2026-12-24 17:47:47 EST |
+| sase--plans | [`sase--plans@e6c4850`](https://github.com/sase-org/sase--plans/commit/e6c4850fab8df9536a58095c7e9e86b57b4d6cc1) | docs(plan): mark the Bob task link epic done | [sase-24k.1](sase-24k.1.md) | 2026-12-24 17:48:38 EST |
 
 <!-- sase:referenced-by:start -->
 

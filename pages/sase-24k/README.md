@@ -83,7 +83,7 @@ flowchart TD
 | [bbugyi200.athena.sase-24k.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24k.1.4/README.md) | [sase-24k.1.4](sase-24k.1.4.md) | 1 |
 | [bbugyi200.athena.sase-24k.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24k.1.5/README.md) | [sase-24k.1.5](sase-24k.1.5.md) | 1 |
 | [bbugyi200.athena.sase-24k.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24k.1.6/README.md) | [sase-24k.1.6](sase-24k.1.6.md) | 1 |
-| [bbugyi200.athena.sase-24k.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-24k.1.land.md) | [sase-24k.1](sase-24k.1.md) | 1 |
+| [bbugyi200.athena.sase-24k.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-24k.1.land.md) | [sase-24k.1](sase-24k.1.md) | 2 |
 
 ## Commits
 
@@ -95,6 +95,7 @@ flowchart TD
 | sase-bob | [`sase-bob@5c82fc9`](https://github.com/bobs-org/sase-bob/commit/5c82fc9ad2ce5c0ea201efcc63d10568675d6887) | feat(dispatch): copy linked tasks that have no bead onto the bead | [sase-24k.1.5](sase-24k.1.5.md) | 2026-12-24 15:37:41 EST |
 | sase-bob | [`sase-bob@7fe7966`](https://github.com/bobs-org/sase-bob/commit/7fe7966fb280278f88064f849cbb0a86b8981c9c) | feat(harvest): add links that reach a task after its dispatch | [sase-24k.1.6](sase-24k.1.6.md) | 2026-12-24 16:16:47 EST |
 | sase-bob | [`sase-bob@20bbfc9`](https://github.com/bobs-org/sase-bob/commit/20bbfc98b7b2c1f0d01b5d2a101a68ea412be8e6) | fix(dispatch): repair Bob links when a new bead loses its ID | [sase-24k.1](sase-24k.1.md) | 2026-12-24 17:47:47 EST |
+| sase--plans | [`sase--plans@e6c4850`](https://github.com/sase-org/sase--plans/commit/e6c4850fab8df9536a58095c7e9e86b57b4d6cc1) | docs(plan): mark the Bob task link epic done | [sase-24k.1](sase-24k.1.md) | 2026-12-24 17:48:38 EST |
 
 <!-- sase:referenced-by:start -->
 
