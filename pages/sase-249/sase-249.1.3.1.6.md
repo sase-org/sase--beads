@@ -90,9 +90,11 @@ Verified: 83 new tests with real core verdicts, processes, Git repositories, cla
 | read-by | [agent:sase-23j.1.3--g][1] | Find an owner for the TUI startup size regression in sase-23j #125 | 1 |
 | read-by | [agent:sase-249.1.3.1.5][2] | Need epic decisions and sibling phase results for the members phase | 1 |
 | read-by | [agent:sase-249.1.3.1.6][3] | Check for changes before closing | 2 |
+| read-by | [agent:sase-249.1.4][4] | Need notes that govern the wire phase | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.5/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.6/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.4/README.md
 
 <!-- sase:referenced-by:end -->

@@ -13,7 +13,7 @@ show: in bob-plugins, add the "Also stops" line to the cancel step, the stopping
 
 ## Dependencies
 
-- **Depends on:** [sase-249.1.5](sase-249.1.5.md) ◐ · ⧖ 2026-12-23
+- **Depends on:** [sase-249.1.5](sase-249.1.5.md) ✓ · ⧖ 2026-12-23
 
 ## Agents
 

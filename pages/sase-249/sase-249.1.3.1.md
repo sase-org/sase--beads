@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/stop_canceled_bead_agents.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 8 automatic references — see [Referenced By](#referenced-by)._
+_Plus 9 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/stop_canceled_bead_agents.md
 
@@ -66,7 +66,13 @@ Give SASE and Bob one retryable way to stop the right turns, save their work and
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-249.1.3.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-249.1.3.1.land.md) | [sase-249.1.3.1](sase-249.1.3.1.md) | 0 |
+| [bbugyi200.athena.sase-249.1.3.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-249.1.3.1.land.md) | [sase-249.1.3.1](sase-249.1.3.1.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase--plans | [`sase--plans@d7b45c5`](https://github.com/sase-org/sase--plans/commit/d7b45c57a5545733f7f69f68707e8b9895cbe9a2) | docs(plans): mark the canceled-bead agent stop plan done | [sase-249.1.3.1](sase-249.1.3.1.md) | 2026-12-24 14:36:58 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -82,6 +88,7 @@ Give SASE and Bob one retryable way to stop the right turns, save their work and
 | read-by | [agent:sase-249.1.3.1.5][6] | Need epic decisions and sibling phase results for the members phase | 1 |
 | read-by | [agent:sase-249.1.3.1.6][7] | Need epic decisions and sibling results | 1 |
 | read-by | [agent:sase-249.1.3.1.land--1][8] | Review bead changes | 1 |
+| read-by | [agent:sase-249.1.4][9] | Need notes that govern the wire phase | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.1/README.md
@@ -91,5 +98,6 @@ Give SASE and Bob one retryable way to stop the right turns, save their work and
 [6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.5/README.md
 [7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.6/README.md
 [8]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-249.1.3.1.land.md
+[9]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.4/README.md
 
 <!-- sase:referenced-by:end -->

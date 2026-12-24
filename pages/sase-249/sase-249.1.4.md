@@ -45,7 +45,7 @@ wire: call the engine from the CLI and the TUI, add the 10-second job, the repli
 ## Dependencies
 
 - **Depends on:** [sase-249.1.3](sase-249.1.3.md) ✓ · ⧖ 2026-12-23
-- **Blocks:** [sase-249.1.5](sase-249.1.5.md) ◐ · ⧖ 2026-12-23
+- **Blocks:** [sase-249.1.5](sase-249.1.5.md) ✓ · ⧖ 2026-12-23
 
 ## Agents
 
@@ -58,3 +58,15 @@ wire: call the engine from the CLI and the TUI, add the 10-second job, the repli
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`a729927`](https://github.com/sase-org/sase/commit/a7299270ba0ac3fb4d4a2f2f742d254b21ddc8a5) | feat(bead): stop a bead's agents when a person cancels it | [sase-249.1.4](sase-249.1.4.md) | 2026-12-24 16:00:18 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-249.1.4][1] | Check for changes before closing | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.4/README.md
+
+<!-- sase:referenced-by:end -->
