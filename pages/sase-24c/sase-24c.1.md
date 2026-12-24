@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/agents_tab_bead_notes.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/agents_tab_bead_notes.md
 
@@ -37,8 +37,12 @@ On the Agents tab, a person selects a row, presses one short key, and adds a not
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-24c.1.3][1] | Need parent epic notes and sibling status | 1 |
+| read-by | [agent:sase-23j.1.3--e][1] | Find the owner of test_agents_bead_note_key for the 0.20.0 release | 1 |
+| read-by | [agent:sase-24c.1.2][2] | Epic notes | 1 |
+| read-by | [agent:sase-24c.1.3][3] | Need parent epic notes and sibling status | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24c.1.3/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24c.1.2/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24c.1.3/README.md
 
 <!-- sase:referenced-by:end -->

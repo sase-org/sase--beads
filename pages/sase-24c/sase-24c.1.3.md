@@ -22,7 +22,7 @@ dialog: show the bead's title, who sees the note and when, and a clear amber sto
 ## Dependencies
 
 - **Depends on:** [sase-24c.1.1](sase-24c.1.1.md) ✓ · ⧖ 2026-12-23
-- **Blocks:** [sase-24c.1.4](sase-24c.1.4.md) ◐ · ⧖ 2026-12-23
+- **Blocks:** [sase-24c.1.4](sase-24c.1.4.md) ✓ · ⧖ 2026-12-23
 
 ## Agents
 

@@ -43,9 +43,11 @@ flow: move the Add note flow out of the Beads pane into a module any tab can cal
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-24c.1.1][1] | Need the phase scope and design file | 1 |
-| read-by | [agent:sase-24c.1.3][2] | Need what phase 1 landed | 1 |
+| read-by | [agent:sase-24c.1.2][2] | What landed in the prior phase | 1 |
+| read-by | [agent:sase-24c.1.3][3] | Need what phase 1 landed | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24c.1.1/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24c.1.3/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24c.1.2/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24c.1.3/README.md
 
 <!-- sase:referenced-by:end -->
