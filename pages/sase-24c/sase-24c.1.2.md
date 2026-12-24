@@ -30,13 +30,14 @@ keys: carry the assigned bead on every agent row (sase-core and sase), choose th
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-24c.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24c.1.2/README.md) | [sase-24c.1.2](sase-24c.1.2.md) | 1 |
+| [bbugyi200.athena.sase-24c.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24c.1.2/README.md) | [sase-24c.1.2](sase-24c.1.2.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@1f8ebda`](https://github.com/sase-org/sase-core/commit/1f8ebdabce0ed270e6601507d9914885ea2d881d) | feat(agent-scan): carry the assigned bead on compact rows | [sase-24c.1.2](sase-24c.1.2.md) | 2026-12-24 01:51:03 EST |
+| sase | [`f36370b`](https://github.com/sase-org/sase/commit/f36370b4f32eafe97a84b30e520ce5ec070d823e) | feat(ace): add a bead note from an Agents-tab row | [sase-24c.1.2](sase-24c.1.2.md) | 2026-12-24 01:52:34 EST |
 
 <!-- sase:referenced-by:start -->
 
