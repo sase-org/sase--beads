@@ -22,7 +22,7 @@ flow: move the Add note flow out of the Beads pane into a module any tab can cal
 ## Dependencies
 
 - **Blocks:** [sase-24c.1.2](sase-24c.1.2.md) ◐ · ⧖ 2026-12-23
-- **Blocks:** [sase-24c.1.3](sase-24c.1.3.md) ◐ · ⧖ 2026-12-23
+- **Blocks:** [sase-24c.1.3](sase-24c.1.3.md) ✓ · ⧖ 2026-12-23
 
 ## Agents
 
@@ -35,3 +35,15 @@ flow: move the Add note flow out of the Beads pane into a module any tab can cal
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`4927c68`](https://github.com/sase-org/sase/commit/4927c68f453ceba9151bcc9ea0a6e4025c3d9884) | feat(ace): add bead notes from any tab without losing text | [sase-24c.1.1](sase-24c.1.1.md) | 2026-12-23 21:18:28 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-24c.1.1][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24c.1.1/README.md
+
+<!-- sase:referenced-by:end -->
