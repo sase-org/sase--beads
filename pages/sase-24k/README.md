@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-24k
 
-**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `research.sase-24k.plan` · **Size:** large
-**Created:** 2026-12-24 08:58:46 EST
+**Created:** 2026-12-24 08:58:46 EST · **Closed:** 2026-12-24 17:45:27 EST
 
 ## Bob Task
 
@@ -50,8 +50,8 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["sase-24k: Add excellent support for bob task bead link mirroring! [in_progress]"]
-    n1["sase-24k.1: Carry a Bob task's links onto its bead [in_progress]"]
+    n0["sase-24k: Add excellent support for bob task bead link mirroring! [closed]"]
+    n1["sase-24k.1: Carry a Bob task's links onto its bead [closed]"]
     n2["sase-24k.1.1: Bead pages and link checks understand other projects' beads [closed]"]
     n3["sase-24k.1.2: Bob reports link labels and reads archived tasks [closed]"]
     n4["sase-24k.1.3: Linked tasks with beads become bead links [closed]"]
@@ -83,7 +83,7 @@ flowchart TD
 | [bbugyi200.athena.sase-24k.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24k.1.4/README.md) | [sase-24k.1.4](sase-24k.1.4.md) | 1 |
 | [bbugyi200.athena.sase-24k.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24k.1.5/README.md) | [sase-24k.1.5](sase-24k.1.5.md) | 1 |
 | [bbugyi200.athena.sase-24k.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24k.1.6/README.md) | [sase-24k.1.6](sase-24k.1.6.md) | 1 |
-| [bbugyi200.athena.sase-24k.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24k.1.land/README.md) | [sase-24k.1](sase-24k.1.md) | 0 |
+| [bbugyi200.athena.sase-24k.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-24k.1.land.md) | [sase-24k.1](sase-24k.1.md) | 1 |
 
 ## Commits
 
@@ -94,6 +94,7 @@ flowchart TD
 | sase-bob | [`sase-bob@0989755`](https://github.com/bobs-org/sase-bob/commit/09897559308af855ff26552c4704d43669f9ed9b) | feat(dispatch): name a task's linked tasks in a section of its bead | [sase-24k.1.4](sase-24k.1.4.md) | 2026-12-24 14:55:35 EST |
 | sase-bob | [`sase-bob@5c82fc9`](https://github.com/bobs-org/sase-bob/commit/5c82fc9ad2ce5c0ea201efcc63d10568675d6887) | feat(dispatch): copy linked tasks that have no bead onto the bead | [sase-24k.1.5](sase-24k.1.5.md) | 2026-12-24 15:37:41 EST |
 | sase-bob | [`sase-bob@7fe7966`](https://github.com/bobs-org/sase-bob/commit/7fe7966fb280278f88064f849cbb0a86b8981c9c) | feat(harvest): add links that reach a task after its dispatch | [sase-24k.1.6](sase-24k.1.6.md) | 2026-12-24 16:16:47 EST |
+| sase-bob | [`sase-bob@20bbfc9`](https://github.com/bobs-org/sase-bob/commit/20bbfc98b7b2c1f0d01b5d2a101a68ea412be8e6) | fix(dispatch): repair Bob links when a new bead loses its ID | [sase-24k.1](sase-24k.1.md) | 2026-12-24 17:47:47 EST |
 
 <!-- sase:referenced-by:start -->
 

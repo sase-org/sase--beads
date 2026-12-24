@@ -40,10 +40,12 @@ bob-json: in bob-cli, add each link's label, sentence, and mention marker to the
 | read-by | [agent:sase-24k.1.3][2] | Bob JSON phase: which fields landed | 1 |
 | read-by | [agent:sase-24k.1.4][3] | Dependency phase: Bob label reports | 1 |
 | read-by | [agent:sase-24k.1.5][4] | Need prior phase outcome for snapshots phase | 1 |
+| read-by | [agent:sase-24k.1.6][5] | Prior phase outcome for late-links phase | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24k.1.2/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24k.1.3/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24k.1.4/README.md
 [4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24k.1.5/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24k.1.6/README.md
 
 <!-- sase:referenced-by:end -->

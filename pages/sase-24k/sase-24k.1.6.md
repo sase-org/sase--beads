@@ -49,7 +49,9 @@ For the land agent: the first tick on the new code moves the live ledger to v13,
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-24k.1.5][1] | Need prior phase outcome for snapshots phase | 1 |
+| read-by | [agent:sase-24k.1.6][2] | Need the phase scope and design file | 3 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24k.1.5/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24k.1.6/README.md
 
 <!-- sase:referenced-by:end -->
