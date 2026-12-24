@@ -22,7 +22,7 @@ bob-read: parse and validate the property, report it on each parent_chain entry 
 ## Dependencies
 
 - **Blocks:** [sase-24e.1.4](sase-24e.1.4.md) ◐ · ⧖ 2026-12-23
-- **Blocks:** [sase-24e.1.5](sase-24e.1.5.md) ◐ · ⧖ 2026-12-23
+- **Blocks:** [sase-24e.1.5](sase-24e.1.5.md) ✓ · ⧖ 2026-12-23
 
 ## Agents
 

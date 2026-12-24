@@ -21,10 +21,4 @@ sase-surfaces: give sections that are not quoted data their own lead-in in the s
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.sase-24e.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-24e.1.1/README.md) | [sase-24e.1.1](sase-24e.1.1.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| sase | [`4465437`](https://github.com/sase-org/sase/commit/446543770fa3ac7afda250763973eb33b635f033) | feat(bead): show followable task sections as text to follow | [sase-24e.1.1](sase-24e.1.1.md) | 2026-12-24 01:35:34 EST |
+| [bbugyi200.apollo.sase-24e.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-24e.1.1/README.md) | [sase-24e.1.1](sase-24e.1.1.md) | 0 |

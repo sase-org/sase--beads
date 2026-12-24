@@ -13,7 +13,7 @@ bridge-surfaces: carry the instructions into `#bob` prompts, `sase bob claim`, `
 
 ## Dependencies
 
-- **Depends on:** [sase-24e.1.5](sase-24e.1.5.md) ◐ · ⧖ 2026-12-23
+- **Depends on:** [sase-24e.1.5](sase-24e.1.5.md) ✓ · ⧖ 2026-12-23
 
 ## Agents
 
