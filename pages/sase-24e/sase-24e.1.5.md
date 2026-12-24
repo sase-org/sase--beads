@@ -13,7 +13,7 @@ bridge-bead: render inherited instructions into a new Instructions section at dr
 
 ## Dependencies
 
-- **Depends on:** [sase-24e.1.2](sase-24e.1.2.md) ◐ · ⧖ 2026-12-23
+- **Depends on:** [sase-24e.1.2](sase-24e.1.2.md) ✓ · ⧖ 2026-12-23
 - **Blocks:** [sase-24e.1.7](sase-24e.1.7.md) ◐ · ⧖ 2026-12-23
 
 ## Agents

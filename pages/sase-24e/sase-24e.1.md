@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/bob_agent_instructions.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/bob_agent_instructions.md
 
 <!-- sase:links:end -->
@@ -28,3 +30,15 @@ An agent_instructions list on any Bob area or project note reaches every agent t
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.sase-24e.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-24e.1.land/README.md) | [sase-24e.1](sase-24e.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-24e.1.3][1] | Parent epic context | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-24e.1.3/README.md
+
+<!-- sase:referenced-by:end -->

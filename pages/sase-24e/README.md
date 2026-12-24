@@ -51,7 +51,7 @@ flowchart TD
     n0["sase-24e: Add support for `bob_bead_task_instructions` field to area/project notes! [in_progress]"]
     n1["sase-24e.1: Standing agent instructions on Bob area and project notes [in_progress]"]
     n2["sase-24e.1.1: Show followable sections correctly in sase [in_progress]"]
-    n3["sase-24e.1.2: Read and report agent_instructions in bob-cli [in_progress]"]
+    n3["sase-24e.1.2: Read and report agent_instructions in bob-cli [closed]"]
     n4["sase-24e.1.3: Card chip and editor row in bob-plugins [closed]"]
     n5["sase-24e.1.4: Stop agents from writing the property [in_progress]"]
     n6["sase-24e.1.5: Put the instructions on the bead in sase-bob [in_progress]"]

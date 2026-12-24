@@ -13,7 +13,7 @@ bob-guard: refuse agent writes that add, change or remove agent_instructions, in
 
 ## Dependencies
 
-- **Depends on:** [sase-24e.1.2](sase-24e.1.2.md) ◐ · ⧖ 2026-12-23
+- **Depends on:** [sase-24e.1.2](sase-24e.1.2.md) ✓ · ⧖ 2026-12-23
 - **Blocks:** [sase-24e.1.6](sase-24e.1.6.md) ◐ · ⧖ 2026-12-23
 
 ## Agents
