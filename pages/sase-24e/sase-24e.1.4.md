@@ -35,7 +35,9 @@ bob-guard: refuse agent writes that add, change or remove agent_instructions, in
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-24e.1.4][1] | Need the phase scope and design file | 3 |
+| read-by | [agent:sase-24e.1.6][2] | Prior phase notes for settings-row | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-24e.1.4/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-24e.1.6/README.md
 
 <!-- sase:referenced-by:end -->

@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/bob_agent_instructions.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/bob_agent_instructions.md
 
@@ -40,9 +40,11 @@ An agent_instructions list on any Bob area or project note reaches every agent t
 | read-by | [agent:sase-24e.1.3][1] | Parent epic context | 1 |
 | read-by | [agent:sase-24e.1.4][2] | Check epic notes and sibling phases | 1 |
 | read-by | [agent:sase-24e.1.5][3] | Parent epic context and notes | 1 |
+| read-by | [agent:sase-24e.1.6][4] | Parent epic context for settings-row phase | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-24e.1.3/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-24e.1.4/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-24e.1.5/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-24e.1.6/README.md
 
 <!-- sase:referenced-by:end -->
