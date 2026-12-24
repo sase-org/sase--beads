@@ -16,7 +16,7 @@ reconcile: assemble the public stop and inspection APIs, serialize overlapping p
 - **Depends on:** [sase-249.1.3.1.1](sase-249.1.3.1.1.md) ✓ · ⧖ 2026-12-24
 - **Depends on:** [sase-249.1.3.1.2](sase-249.1.3.1.2.md) ✓ · ⧖ 2026-12-24
 - **Depends on:** [sase-249.1.3.1.3](sase-249.1.3.1.3.md) ✓ · ⧖ 2026-12-24
-- **Depends on:** [sase-249.1.3.1.4](sase-249.1.3.1.4.md) ◐ · ⧖ 2026-12-24
+- **Depends on:** [sase-249.1.3.1.4](sase-249.1.3.1.4.md) ✓ · ⧖ 2026-12-24
 - **Depends on:** [sase-249.1.3.1.5](sase-249.1.3.1.5.md) ✓ · ⧖ 2026-12-24
 
 ## Agents
@@ -24,3 +24,15 @@ reconcile: assemble the public stop and inspection APIs, serialize overlapping p
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-249.1.3.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.6/README.md) | [sase-249.1.3.1.6](sase-249.1.3.1.6.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-249.1.3.1.5][1] | Need epic decisions and sibling phase results for the members phase | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.5/README.md
+
+<!-- sase:referenced-by:end -->

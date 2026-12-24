@@ -53,7 +53,7 @@ flowchart TD
     n6["sase-249.1.3.1.1: Find exact turns and explain what remains [closed]"]
     n7["sase-249.1.3.1.2: Keep the workspace safe until every changed checkout is saved [closed]"]
     n8["sase-249.1.3.1.3: Cancel individual queued launches and close the gap before boot [closed]"]
-    n9["sase-249.1.3.1.4: Stop working and waiting runners without interrupting a commit [in_progress]"]
+    n9["sase-249.1.3.1.4: Stop working and waiting runners without interrupting a commit [closed]"]
     n10["sase-249.1.3.1.5: Cancel pending gates and stop exact monitors [closed]"]
     n11["sase-249.1.3.1.6: Repeat the stop safely and clean up late child epics [in_progress]"]
     n12["sase-249.1.4: Connect every way to cancel a bead [in_progress]"]
@@ -102,7 +102,7 @@ flowchart TD
 | [bbugyi200.athena.sase-249.1.3.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.1/README.md) | [sase-249.1.3.1.1](sase-249.1.3.1.1.md) | 1 |
 | [bbugyi200.athena.sase-249.1.3.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.2/README.md) | [sase-249.1.3.1.2](sase-249.1.3.1.2.md) | 1 |
 | [bbugyi200.athena.sase-249.1.3.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.3/README.md) | [sase-249.1.3.1.3](sase-249.1.3.1.3.md) | 1 |
-| [bbugyi200.athena.sase-249.1.3.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.4/README.md) | [sase-249.1.3.1.4](sase-249.1.3.1.4.md) | 0 |
+| [bbugyi200.athena.sase-249.1.3.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.4/README.md) | [sase-249.1.3.1.4](sase-249.1.3.1.4.md) | 1 |
 | [bbugyi200.athena.sase-249.1.3.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.5/README.md) | [sase-249.1.3.1.5](sase-249.1.3.1.5.md) | 1 |
 | [bbugyi200.athena.sase-249.1.3.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.6/README.md) | [sase-249.1.3.1.6](sase-249.1.3.1.6.md) | 0 |
 | [bbugyi200.athena.sase-249.1.3.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.land/README.md) | [sase-249.1.3.1](sase-249.1.3.1.md) | 0 |
@@ -122,6 +122,7 @@ flowchart TD
 | sase | [`2a81035`](https://github.com/sase-org/sase/commit/2a81035754c92a0b585afa42be53caed6fc14afc) | feat(bead): cancel queued launches of a canceled bead | [sase-249.1.3.1.3](sase-249.1.3.1.3.md) | 2026-12-24 07:00:32 EST |
 | sase | [`a1c6dd9`](https://github.com/sase-org/sase/commit/a1c6dd9a2e3e22aa9ca687906654280b45487c47) | feat(bead): save a stopped agent's work before its workspace is reused | [sase-249.1.3.1.2](sase-249.1.3.1.2.md) | 2026-12-24 08:10:15 EST |
 | sase | [`fca90e5`](https://github.com/sase-org/sase/commit/fca90e5a91182f68ee6e568ceb26883f3c76cff1) | feat(bead): stop the gates and monitors of a canceled bead | [sase-249.1.3.1.5](sase-249.1.3.1.5.md) | 2026-12-24 09:10:51 EST |
+| sase | [`6dc3dd8`](https://github.com/sase-org/sase/commit/6dc3dd8bca980bb4cdfc5052e7baa504ae6212aa) | feat(bead): stop a canceled bead's agents without interrupting a commit | [sase-249.1.3.1.4](sase-249.1.3.1.4.md) | 2026-12-24 10:56:55 EST |
 
 <!-- sase:referenced-by:start -->
 
