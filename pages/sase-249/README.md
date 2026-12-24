@@ -107,7 +107,7 @@ flowchart TD
 | [bbugyi200.athena.sase-249.1.3.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.6/README.md) | [sase-249.1.3.1.6](sase-249.1.3.1.6.md) | 1 |
 | [bbugyi200.athena.sase-249.1.3.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-249.1.3.1.land.md) | [sase-249.1.3.1](sase-249.1.3.1.md) | 1 |
 | [bbugyi200.athena.sase-249.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.4/README.md) | [sase-249.1.4](sase-249.1.4.md) | 1 |
-| [bbugyi200.athena.sase-249.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.5/README.md) | [sase-249.1.5](sase-249.1.5.md) | 1 |
+| [bbugyi200.athena.sase-249.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.5/README.md) | [sase-249.1.5](sase-249.1.5.md) | 2 |
 | [bbugyi200.athena.sase-249.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.6/README.md) | [sase-249.1.6](sase-249.1.6.md) | 0 |
 | [bbugyi200.athena.sase-249.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.land/README.md) | [sase-249.1](sase-249.1.md) | 0 |
 
@@ -127,6 +127,7 @@ flowchart TD
 | sase--plans | [`sase--plans@d7b45c5`](https://github.com/sase-org/sase--plans/commit/d7b45c57a5545733f7f69f68707e8b9895cbe9a2) | docs(plans): mark the canceled-bead agent stop plan done | [sase-249.1.3.1](sase-249.1.3.1.md) | 2026-12-24 14:36:58 EST |
 | sase | [`a729927`](https://github.com/sase-org/sase/commit/a7299270ba0ac3fb4d4a2f2f742d254b21ddc8a5) | feat(bead): stop a bead's agents when a person cancels it | [sase-249.1.4](sase-249.1.4.md) | 2026-12-24 16:00:18 EST |
 | sase | [`0f13f9a`](https://github.com/sase-org/sase/commit/0f13f9a48ecb6da5b4e5840c9ea0f84f3978dadf) | feat(bead): make a bead that an agent claims its launch bead | [sase-249.1.5](sase-249.1.5.md) | 2026-12-24 17:38:25 EST |
+| sase-bob | [`sase-bob@0fbc852`](https://github.com/bobs-org/sase-bob/commit/0fbc8526d73e4ddb2b733ff40ca895143a38dd51) | feat(dispatch): cancel the bead when its Bob task is canceled | [sase-249.1.5](sase-249.1.5.md) | 2026-12-24 17:39:21 EST |
 
 <!-- sase:referenced-by:start -->
 

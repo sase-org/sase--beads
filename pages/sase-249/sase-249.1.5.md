@@ -28,10 +28,11 @@ bob: in sase-bob, close the bead once a canceled task stays canceled across a va
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-249.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.5/README.md) | [sase-249.1.5](sase-249.1.5.md) | 1 |
+| [bbugyi200.athena.sase-249.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.5/README.md) | [sase-249.1.5](sase-249.1.5.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`0f13f9a`](https://github.com/sase-org/sase/commit/0f13f9a48ecb6da5b4e5840c9ea0f84f3978dadf) | feat(bead): make a bead that an agent claims its launch bead | [sase-249.1.5](sase-249.1.5.md) | 2026-12-24 17:38:25 EST |
+| sase-bob | [`sase-bob@0fbc852`](https://github.com/bobs-org/sase-bob/commit/0fbc8526d73e4ddb2b733ff40ca895143a38dd51) | feat(dispatch): cancel the bead when its Bob task is canceled | [sase-249.1.5](sase-249.1.5.md) | 2026-12-24 17:39:21 EST |
