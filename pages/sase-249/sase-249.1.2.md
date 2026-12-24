@@ -97,11 +97,13 @@ Verified: 62 new tests cover each table row, the unreadable store, the setting t
 | read-by | [agent:sase-249.1.3.1.1][3] | Need the notes section of sibling phases for binding and guard details | 2 |
 | read-by | [agent:sase-249.1.3.1.3][4] | Read note 2: the dispatch-to-boot race this phase closes | 1 |
 | read-by | [agent:sase-249.1.4][5] | Need notes that govern the wire phase | 1 |
+| read-by | [agent:sase-249.1.5][6] | Read the start guard contract | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.1/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.2/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.1/README.md
 [4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.3/README.md
 [5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.4/README.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.5/README.md
 
 <!-- sase:referenced-by:end -->

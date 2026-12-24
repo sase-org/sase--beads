@@ -60,6 +60,7 @@ stop: build the engine that stops each covered agent according to its state, sav
 | read-by | [agent:sase-249.1.3.1.5][4] | Need epic decisions and sibling phase results for the members phase | 1 |
 | read-by | [agent:sase-249.1.3.1.land--1][5] | Need the parent phase scope, status and close rules before closing it | 1 |
 | read-by | [agent:sase-249.1.4][6] | Need earlier phase's results | 1 |
+| read-by | [agent:sase-249.1.5][7] | Read the stop engine contract for the bob phase | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.1/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.1/README.md
@@ -67,5 +68,6 @@ stop: build the engine that stops each covered agent according to its state, sav
 [4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.5/README.md
 [5]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-249.1.3.1.land.md
 [6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.4/README.md
+[7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.5/README.md
 
 <!-- sase:referenced-by:end -->

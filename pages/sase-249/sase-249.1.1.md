@@ -62,10 +62,12 @@ Choices the plan left open:
 | read-by | [agent:sase-249.1.2][2] | Read the core rule API that landed | 2 |
 | read-by | [agent:sase-249.1.3.1.1][3] | Need notes from sibling phases that this one builds on | 2 |
 | read-by | [agent:sase-249.1.4][4] | Need notes that govern the wire phase | 1 |
+| read-by | [agent:sase-249.1.5][5] | Read the launch bead facts contract for sase bob claim | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.1/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.2/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.1/README.md
 [4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.4/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.5/README.md
 
 <!-- sase:referenced-by:end -->

@@ -58,7 +58,7 @@ flowchart TD
     n11["sase-249.1.3.1.6: Repeat the stop safely and clean up late child epics [closed]"]
     n12["sase-249.1.4: Connect every way to cancel a bead [closed]"]
     n13["sase-249.1.5: Cancel the bead when its Obsidian task is canceled [closed]"]
-    n14["sase-249.1.6: Show the stop in Obsidian [in_progress]"]
+    n14["sase-249.1.6: Show the stop in Obsidian [closed]"]
     n0 --> n1
     n1 --> n2
     n1 --> n3

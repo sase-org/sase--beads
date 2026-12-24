@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/canceled_bead_stops_agents.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/canceled_bead_stops_agents.md
 
@@ -45,10 +45,12 @@ When a person cancels a bead, in SASE or by canceling its Obsidian task, every a
 | read-by | [agent:sase-249.1.3.1.1][2] | Need the wider epic context for cancel | 1 |
 | read-by | [agent:sase-249.1.3.1.3][3] | Need parent epic decisions | 1 |
 | read-by | [agent:sase-249.1.4][4] | Need epic notes and decisions | 1 |
+| read-by | [agent:sase-249.1.5][5] | See epic notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.1/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.1/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.3/README.md
 [4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.4/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.5/README.md
 
 <!-- sase:referenced-by:end -->

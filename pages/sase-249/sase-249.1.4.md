@@ -66,7 +66,9 @@ wire: call the engine from the CLI and the TUI, add the 10-second job, the repli
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-249.1.4][1] | Check for changes before closing | 2 |
+| read-by | [agent:sase-249.1.5][2] | See what the previous phase delivered | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.4/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.5/README.md
 
 <!-- sase:referenced-by:end -->
