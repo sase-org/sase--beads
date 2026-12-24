@@ -29,3 +29,15 @@ bob-json: in bob-cli, add each link's label, sentence, and mention marker to the
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-24k.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24k.1.2/README.md) | [sase-24k.1.2](sase-24k.1.2.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-24k.1.2][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24k.1.2/README.md
+
+<!-- sase:referenced-by:end -->

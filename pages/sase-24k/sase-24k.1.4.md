@@ -14,7 +14,7 @@ section: in sase-bob, replace the Related block with a Linked Tasks section, sho
 ## Dependencies
 
 - **Depends on:** [sase-24k.1.2](sase-24k.1.2.md) ✓ · ⧖ 2026-12-24
-- **Depends on:** [sase-24k.1.3](sase-24k.1.3.md) ◐ · ⧖ 2026-12-24
+- **Depends on:** [sase-24k.1.3](sase-24k.1.3.md) ✓ · ⧖ 2026-12-24
 - **Blocks:** [sase-24k.1.5](sase-24k.1.5.md) ◐ · ⧖ 2026-12-24
 
 ## Agents

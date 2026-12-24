@@ -19,10 +19,28 @@ page-links: in sase, link another project's bead to that project's page, and sto
 
 ## Dependencies
 
-- **Blocks:** [sase-24k.1.3](sase-24k.1.3.md) ◐ · ⧖ 2026-12-24
+- **Blocks:** [sase-24k.1.3](sase-24k.1.3.md) ✓ · ⧖ 2026-12-24
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-24k.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24k.1.1/README.md) | [sase-24k.1.1](sase-24k.1.1.md) | 0 |
+| [bbugyi200.athena.sase-24k.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24k.1.1/README.md) | [sase-24k.1.1](sase-24k.1.1.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`37a0cc6`](https://github.com/sase-org/sase/commit/37a0cc6092d287a5d0512054a33c5702327b5109) | feat(bead): link another project's bead to its own page | [sase-24k.1.1](sase-24k.1.1.md) | 2026-12-24 11:18:39 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-24k.1.1][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24k.1.1/README.md
+
+<!-- sase:referenced-by:end -->

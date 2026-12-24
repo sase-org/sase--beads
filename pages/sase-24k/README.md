@@ -54,7 +54,7 @@ flowchart TD
     n1["sase-24k.1: Carry a Bob task's links onto its bead [in_progress]"]
     n2["sase-24k.1.1: Bead pages and link checks understand other projects' beads [closed]"]
     n3["sase-24k.1.2: Bob reports link labels and reads archived tasks [closed]"]
-    n4["sase-24k.1.3: Linked tasks with beads become bead links [in_progress]"]
+    n4["sase-24k.1.3: Linked tasks with beads become bead links [closed]"]
     n5["sase-24k.1.4: The Linked Tasks section [in_progress]"]
     n6["sase-24k.1.5: Copies of linked tasks that have no bead [in_progress]"]
     n7["sase-24k.1.6: Links that arrive after dispatch [in_progress]"]
@@ -77,13 +77,20 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-24k.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24k.1.1/README.md) | [sase-24k.1.1](sase-24k.1.1.md) | 0 |
+| [bbugyi200.athena.sase-24k.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24k.1.1/README.md) | [sase-24k.1.1](sase-24k.1.1.md) | 1 |
 | [bbugyi200.athena.sase-24k.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24k.1.2/README.md) | [sase-24k.1.2](sase-24k.1.2.md) | 0 |
-| [bbugyi200.athena.sase-24k.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24k.1.3/README.md) | [sase-24k.1.3](sase-24k.1.3.md) | 0 |
+| [bbugyi200.athena.sase-24k.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24k.1.3/README.md) | [sase-24k.1.3](sase-24k.1.3.md) | 1 |
 | [bbugyi200.athena.sase-24k.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24k.1.4/README.md) | [sase-24k.1.4](sase-24k.1.4.md) | 0 |
 | [bbugyi200.athena.sase-24k.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24k.1.5/README.md) | [sase-24k.1.5](sase-24k.1.5.md) | 0 |
 | [bbugyi200.athena.sase-24k.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24k.1.6/README.md) | [sase-24k.1.6](sase-24k.1.6.md) | 0 |
 | [bbugyi200.athena.sase-24k.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24k.1.land/README.md) | [sase-24k.1](sase-24k.1.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`37a0cc6`](https://github.com/sase-org/sase/commit/37a0cc6092d287a5d0512054a33c5702327b5109) | feat(bead): link another project's bead to its own page | [sase-24k.1.1](sase-24k.1.1.md) | 2026-12-24 11:18:39 EST |
+| sase-bob | [`sase-bob@5f81937`](https://github.com/bobs-org/sase-bob/commit/5f819371ae0a0004d71e9ace596dfe8bd523954b) | feat(dispatch): link a bead to the beads of its task's linked tasks | [sase-24k.1.3](sase-24k.1.3.md) | 2026-12-24 12:31:37 EST |
 
 <!-- sase:referenced-by:start -->
 
