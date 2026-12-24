@@ -59,7 +59,9 @@ Choices the plan left open:
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-249.1.1][1] | Confirm notes and check for changes before closing | 2 |
+| read-by | [agent:sase-249.1.2][2] | Read the core rule API that landed | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.1/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.2/README.md
 
 <!-- sase:referenced-by:end -->

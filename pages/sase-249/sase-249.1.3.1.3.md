@@ -13,5 +13,11 @@ queue: inspect and cancel covered admission units through the journal even while
 
 ## Dependencies
 
-- **Depends on:** [sase-249.1.3.1.1](sase-249.1.3.1.1.md) ◐ · ⧖ 2026-12-24
+- **Depends on:** [sase-249.1.3.1.1](sase-249.1.3.1.1.md) ✓ · ⧖ 2026-12-24
 - **Blocks:** [sase-249.1.3.1.6](sase-249.1.3.1.6.md) ◐ · ⧖ 2026-12-24
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-249.1.3.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.3/README.md) | [sase-249.1.3.1.3](sase-249.1.3.1.3.md) | 0 |

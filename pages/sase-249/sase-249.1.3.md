@@ -21,7 +21,7 @@ stop: build the engine that stops each covered agent according to its state, sav
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-249.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3/README.md) | [sase-249.1.3](sase-249.1.3.md) | 0 |
+| [bbugyi200.athena.sase-249.1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-249.1.3.md) | [sase-249.1.3](sase-249.1.3.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 

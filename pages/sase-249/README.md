@@ -49,22 +49,47 @@ flowchart TD
     n2["sase-249.1.1: Know which agents a cancel covers [closed]"]
     n3["sase-249.1.2: Start nothing new for a canceled bead [closed]"]
     n4["sase-249.1.3: Stop the agents and save their work [in_progress]"]
-    n5["sase-249.1.4: Connect every way to cancel a bead [in_progress]"]
-    n6["sase-249.1.5: Cancel the bead when its Obsidian task is canceled [in_progress]"]
-    n7["sase-249.1.6: Show the stop in Obsidian [in_progress]"]
+    n5["sase-249.1.3.1: Stop a canceled bead's agents and preserve unfinished work [in_progress]"]
+    n6["sase-249.1.3.1.1: Find exact turns and explain what remains [closed]"]
+    n7["sase-249.1.3.1.2: Keep the workspace safe until every changed checkout is saved [in_progress]"]
+    n8["sase-249.1.3.1.3: Cancel individual queued launches and close the gap before boot [in_progress]"]
+    n9["sase-249.1.3.1.4: Stop working and waiting runners without interrupting a commit [in_progress]"]
+    n10["sase-249.1.3.1.5: Cancel pending gates and stop exact monitors [in_progress]"]
+    n11["sase-249.1.3.1.6: Repeat the stop safely and clean up late child epics [in_progress]"]
+    n12["sase-249.1.4: Connect every way to cancel a bead [in_progress]"]
+    n13["sase-249.1.5: Cancel the bead when its Obsidian task is canceled [in_progress]"]
+    n14["sase-249.1.6: Show the stop in Obsidian [in_progress]"]
     n0 --> n1
     n1 --> n2
     n1 --> n3
     n1 --> n4
-    n1 --> n5
-    n1 --> n6
-    n1 --> n7
+    n4 --> n5
+    n5 --> n6
+    n5 --> n7
+    n5 --> n8
+    n5 --> n9
+    n5 --> n10
+    n5 --> n11
+    n1 --> n12
+    n1 --> n13
+    n1 --> n14
     n2 -.-> n3
     n2 -.-> n4
     n3 -.-> n4
-    n4 -.-> n5
-    n5 -.-> n6
+    n4 -.-> n12
     n6 -.-> n7
+    n6 -.-> n8
+    n6 -.-> n9
+    n6 -.-> n10
+    n6 -.-> n11
+    n7 -.-> n9
+    n7 -.-> n10
+    n7 -.-> n11
+    n8 -.-> n11
+    n9 -.-> n11
+    n10 -.-> n11
+    n12 -.-> n13
+    n13 -.-> n14
 ```
 
 ## Agents
@@ -73,7 +98,14 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.sase-249.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.1/README.md) | [sase-249.1.1](sase-249.1.1.md) | 2 |
 | [bbugyi200.athena.sase-249.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.2/README.md) | [sase-249.1.2](sase-249.1.2.md) | 1 |
-| [bbugyi200.athena.sase-249.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3/README.md) | [sase-249.1.3](sase-249.1.3.md) | 0 |
+| [bbugyi200.athena.sase-249.1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-249.1.3.md) | [sase-249.1.3](sase-249.1.3.md) | 0 |
+| [bbugyi200.athena.sase-249.1.3.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.1/README.md) | [sase-249.1.3.1.1](sase-249.1.3.1.1.md) | 1 |
+| [bbugyi200.athena.sase-249.1.3.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.2/README.md) | [sase-249.1.3.1.2](sase-249.1.3.1.2.md) | 0 |
+| [bbugyi200.athena.sase-249.1.3.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.3/README.md) | [sase-249.1.3.1.3](sase-249.1.3.1.3.md) | 0 |
+| [bbugyi200.athena.sase-249.1.3.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.4/README.md) | [sase-249.1.3.1.4](sase-249.1.3.1.4.md) | 0 |
+| [bbugyi200.athena.sase-249.1.3.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.5/README.md) | [sase-249.1.3.1.5](sase-249.1.3.1.5.md) | 0 |
+| [bbugyi200.athena.sase-249.1.3.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.6/README.md) | [sase-249.1.3.1.6](sase-249.1.3.1.6.md) | 0 |
+| [bbugyi200.athena.sase-249.1.3.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.land/README.md) | [sase-249.1.3.1](sase-249.1.3.1.md) | 0 |
 | [bbugyi200.athena.sase-249.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.4/README.md) | [sase-249.1.4](sase-249.1.4.md) | 0 |
 | [bbugyi200.athena.sase-249.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.5/README.md) | [sase-249.1.5](sase-249.1.5.md) | 0 |
 | [bbugyi200.athena.sase-249.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.6/README.md) | [sase-249.1.6](sase-249.1.6.md) | 0 |
@@ -86,6 +118,7 @@ flowchart TD
 | sase-core | [`sase-core@d40e565`](https://github.com/sase-org/sase-core/commit/d40e5658822caef9177fd6b6c9be37d7f7919b33) | feat(bead): decide which agents a canceled bead stops | [sase-249.1.1](sase-249.1.1.md) | 2026-12-23 22:14:18 EST |
 | sase | [`d81b3cf`](https://github.com/sase-org/sase/commit/d81b3cf6525da1e3a516382f30e073e0423c2361) | feat(bead): record the bead each agent was launched for | [sase-249.1.1](sase-249.1.1.md) | 2026-12-23 22:15:42 EST |
 | sase | [`f13ceb0`](https://github.com/sase-org/sase/commit/f13ceb0560eb29908d510bcd111e7729fd441f3a) | feat(bead): start nothing new for a canceled bead | [sase-249.1.2](sase-249.1.2.md) | 2026-12-24 03:43:05 EST |
+| sase | [`3bce24c`](https://github.com/sase-org/sase/commit/3bce24ceada4e78d50c8611042c388145041cf0c) | feat(bead): find the exact agents behind a canceled bead | [sase-249.1.3.1.1](sase-249.1.3.1.1.md) | 2026-12-24 06:02:19 EST |
 
 <!-- sase:referenced-by:start -->
 

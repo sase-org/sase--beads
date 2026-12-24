@@ -7,6 +7,24 @@
 **Created:** 2026-12-24 03:56:23 EST
 **Plan:** [202612/stop\_canceled\_bead\_agents.md](https://github.com/sase-org/sase--plans/blob/main/202612/stop_canceled_bead_agents.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/stop_canceled_bead_agents.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202612/stop_canceled_bead_agents.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Give SASE and Bob one retryable way to stop the right turns, save their work and tell when they have actually stopped.
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-249.1.3.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.land/README.md) | [sase-249.1.3.1](sase-249.1.3.1.md) | 0 |

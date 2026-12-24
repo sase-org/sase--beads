@@ -13,7 +13,13 @@ preserve: protect the exact owner against early release, reuse and verify recove
 
 ## Dependencies
 
-- **Depends on:** [sase-249.1.3.1.1](sase-249.1.3.1.1.md) ◐ · ⧖ 2026-12-24
+- **Depends on:** [sase-249.1.3.1.1](sase-249.1.3.1.1.md) ✓ · ⧖ 2026-12-24
 - **Blocks:** [sase-249.1.3.1.4](sase-249.1.3.1.4.md) ◐ · ⧖ 2026-12-24
 - **Blocks:** [sase-249.1.3.1.5](sase-249.1.3.1.5.md) ◐ · ⧖ 2026-12-24
 - **Blocks:** [sase-249.1.3.1.6](sase-249.1.3.1.6.md) ◐ · ⧖ 2026-12-24
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-249.1.3.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.2/README.md) | [sase-249.1.3.1.2](sase-249.1.3.1.2.md) | 0 |

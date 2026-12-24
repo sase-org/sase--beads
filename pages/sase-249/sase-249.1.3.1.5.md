@@ -13,6 +13,12 @@ members: apply the gate and monitor APIs to exact turns, preserve inherited work
 
 ## Dependencies
 
-- **Depends on:** [sase-249.1.3.1.1](sase-249.1.3.1.1.md) ◐ · ⧖ 2026-12-24
+- **Depends on:** [sase-249.1.3.1.1](sase-249.1.3.1.1.md) ✓ · ⧖ 2026-12-24
 - **Depends on:** [sase-249.1.3.1.2](sase-249.1.3.1.2.md) ◐ · ⧖ 2026-12-24
 - **Blocks:** [sase-249.1.3.1.6](sase-249.1.3.1.6.md) ◐ · ⧖ 2026-12-24
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-249.1.3.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.5/README.md) | [sase-249.1.3.1.5](sase-249.1.3.1.5.md) | 0 |
