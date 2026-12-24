@@ -14,7 +14,7 @@ stop: build the engine that stops each covered agent according to its state, sav
 ## Dependencies
 
 - **Depends on:** [sase-249.1.1](sase-249.1.1.md) ✓ · ⧖ 2026-12-23
-- **Depends on:** [sase-249.1.2](sase-249.1.2.md) ◐ · ⧖ 2026-12-23
+- **Depends on:** [sase-249.1.2](sase-249.1.2.md) ✓ · ⧖ 2026-12-23
 - **Blocks:** [sase-249.1.4](sase-249.1.4.md) ◐ · ⧖ 2026-12-23
 
 ## Agents
@@ -22,3 +22,15 @@ stop: build the engine that stops each covered agent according to its state, sav
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-249.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3/README.md) | [sase-249.1.3](sase-249.1.3.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-249.1.1][1] | See the consumer of facts phase | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.1/README.md
+
+<!-- sase:referenced-by:end -->
