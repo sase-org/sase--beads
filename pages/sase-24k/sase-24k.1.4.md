@@ -25,7 +25,7 @@ For sase-24k.1.5: rows are built in src/bob_sase/linked_section.py; add the snap
 
 - **Depends on:** [sase-24k.1.2](sase-24k.1.2.md) ✓ · ⧖ 2026-12-24
 - **Depends on:** [sase-24k.1.3](sase-24k.1.3.md) ✓ · ⧖ 2026-12-24
-- **Blocks:** [sase-24k.1.5](sase-24k.1.5.md) ◐ · ⧖ 2026-12-24
+- **Blocks:** [sase-24k.1.5](sase-24k.1.5.md) ✓ · ⧖ 2026-12-24
 
 ## Agents
 
@@ -38,3 +38,15 @@ For sase-24k.1.5: rows are built in src/bob_sase/linked_section.py; add the snap
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-bob | [`sase-bob@0989755`](https://github.com/bobs-org/sase-bob/commit/09897559308af855ff26552c4704d43669f9ed9b) | feat(dispatch): name a task's linked tasks in a section of its bead | [sase-24k.1.4](sase-24k.1.4.md) | 2026-12-24 14:55:35 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-24k.1.4][1] | Confirm the phase closed | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24k.1.4/README.md
+
+<!-- sase:referenced-by:end -->

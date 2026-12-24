@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/bob_task_link_mirroring.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/bob_task_link_mirroring.md
 
@@ -39,8 +39,10 @@ Every `bob` bead shows the tasks its Bob task is linked to, in Bob's own words. 
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-24k.1.1][1] | Parent epic context for phase sase-24k.1.1 | 1 |
 | read-by | [agent:sase-24k.1.3][2] | Epic phase statuses and notes | 1 |
+| read-by | [agent:sase-24k.1.4][3] | Epic notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24k.1.1/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24k.1.3/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24k.1.4/README.md
 
 <!-- sase:referenced-by:end -->
