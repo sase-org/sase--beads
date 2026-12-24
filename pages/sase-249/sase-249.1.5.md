@@ -13,7 +13,7 @@ bob: in sase-bob, close the bead once a canceled task stays canceled across a va
 
 ## Dependencies
 
-- **Depends on:** [sase-249.1.4](sase-249.1.4.md) ◐ · ⧖ 2026-12-23
+- **Depends on:** [sase-249.1.4](sase-249.1.4.md) ✓ · ⧖ 2026-12-23
 - **Blocks:** [sase-249.1.6](sase-249.1.6.md) ◐ · ⧖ 2026-12-23
 
 ## Agents

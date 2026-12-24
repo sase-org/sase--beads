@@ -56,7 +56,7 @@ flowchart TD
     n9["sase-249.1.3.1.4: Stop working and waiting runners without interrupting a commit [closed]"]
     n10["sase-249.1.3.1.5: Cancel pending gates and stop exact monitors [closed]"]
     n11["sase-249.1.3.1.6: Repeat the stop safely and clean up late child epics [closed]"]
-    n12["sase-249.1.4: Connect every way to cancel a bead [in_progress]"]
+    n12["sase-249.1.4: Connect every way to cancel a bead [closed]"]
     n13["sase-249.1.5: Cancel the bead when its Obsidian task is canceled [in_progress]"]
     n14["sase-249.1.6: Show the stop in Obsidian [in_progress]"]
     n0 --> n1
@@ -105,8 +105,8 @@ flowchart TD
 | [bbugyi200.athena.sase-249.1.3.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.4/README.md) | [sase-249.1.3.1.4](sase-249.1.3.1.4.md) | 1 |
 | [bbugyi200.athena.sase-249.1.3.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.5/README.md) | [sase-249.1.3.1.5](sase-249.1.3.1.5.md) | 1 |
 | [bbugyi200.athena.sase-249.1.3.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.6/README.md) | [sase-249.1.3.1.6](sase-249.1.3.1.6.md) | 1 |
-| [bbugyi200.athena.sase-249.1.3.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-249.1.3.1.land.md) | [sase-249.1.3.1](sase-249.1.3.1.md) | 1 |
-| [bbugyi200.athena.sase-249.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.4/README.md) | [sase-249.1.4](sase-249.1.4.md) | 0 |
+| [bbugyi200.athena.sase-249.1.3.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-249.1.3.1.land.md) | [sase-249.1.3.1](sase-249.1.3.1.md) | 0 |
+| [bbugyi200.athena.sase-249.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.4/README.md) | [sase-249.1.4](sase-249.1.4.md) | 1 |
 | [bbugyi200.athena.sase-249.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.5/README.md) | [sase-249.1.5](sase-249.1.5.md) | 0 |
 | [bbugyi200.athena.sase-249.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.6/README.md) | [sase-249.1.6](sase-249.1.6.md) | 0 |
 | [bbugyi200.athena.sase-249.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.land/README.md) | [sase-249.1](sase-249.1.md) | 0 |
@@ -124,7 +124,7 @@ flowchart TD
 | sase | [`fca90e5`](https://github.com/sase-org/sase/commit/fca90e5a91182f68ee6e568ceb26883f3c76cff1) | feat(bead): stop the gates and monitors of a canceled bead | [sase-249.1.3.1.5](sase-249.1.3.1.5.md) | 2026-12-24 09:10:51 EST |
 | sase | [`6dc3dd8`](https://github.com/sase-org/sase/commit/6dc3dd8bca980bb4cdfc5052e7baa504ae6212aa) | feat(bead): stop a canceled bead's agents without interrupting a commit | [sase-249.1.3.1.4](sase-249.1.3.1.4.md) | 2026-12-24 10:56:55 EST |
 | sase | [`7ea9854`](https://github.com/sase-org/sase/commit/7ea9854cdf4aa37fe975af61accefba1e1337806) | feat(bead): stop everybody behind a canceled bead in one repeatable call | [sase-249.1.3.1.6](sase-249.1.3.1.6.md) | 2026-12-24 13:04:37 EST |
-| sase--plans | [`sase--plans@d7b45c5`](https://github.com/sase-org/sase--plans/commit/d7b45c57a5545733f7f69f68707e8b9895cbe9a2) | docs(plans): mark the canceled-bead agent stop plan done | [sase-249.1.3.1](sase-249.1.3.1.md) | 2026-12-24 14:36:58 EST |
+| sase | [`a729927`](https://github.com/sase-org/sase/commit/a7299270ba0ac3fb4d4a2f2f742d254b21ddc8a5) | feat(bead): stop a bead's agents when a person cancels it | [sase-249.1.4](sase-249.1.4.md) | 2026-12-24 16:00:18 EST |
 
 <!-- sase:referenced-by:start -->
 
