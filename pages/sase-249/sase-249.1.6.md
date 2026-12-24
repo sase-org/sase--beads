@@ -14,3 +14,9 @@ show: in bob-plugins, add the "Also stops" line to the cancel step, the stopping
 ## Dependencies
 
 - **Depends on:** [sase-249.1.5](sase-249.1.5.md) ◐ · ⧖ 2026-12-23
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-249.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.6/README.md) | [sase-249.1.6](sase-249.1.6.md) | 0 |

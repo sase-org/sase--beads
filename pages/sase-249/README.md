@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / sase-249
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `research.sase-249.plan` · **Size:** large
 **Created:** 2026-12-23 18:22:09 EST
 
 ## Bob Task
@@ -44,5 +44,61 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["sase-249: Canceling an Obsidian task should cancel the bead, which should kill the corresponding agent(s)! [open]"]
+    n0["sase-249: Canceling an Obsidian task should cancel the bead, which should kill the corresponding agent(s)! [in_progress]"]
+    n1["sase-249.1: Canceling a bead stops its agents [in_progress]"]
+    n2["sase-249.1.1: Know which agents a cancel covers [closed]"]
+    n3["sase-249.1.2: Start nothing new for a canceled bead [in_progress]"]
+    n4["sase-249.1.3: Stop the agents and save their work [in_progress]"]
+    n5["sase-249.1.4: Connect every way to cancel a bead [in_progress]"]
+    n6["sase-249.1.5: Cancel the bead when its Obsidian task is canceled [in_progress]"]
+    n7["sase-249.1.6: Show the stop in Obsidian [in_progress]"]
+    n0 --> n1
+    n1 --> n2
+    n1 --> n3
+    n1 --> n4
+    n1 --> n5
+    n1 --> n6
+    n1 --> n7
+    n2 -.-> n3
+    n2 -.-> n4
+    n3 -.-> n4
+    n4 -.-> n5
+    n5 -.-> n6
+    n6 -.-> n7
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-249.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.1/README.md) | [sase-249.1.1](sase-249.1.1.md) | 1 |
+| [bbugyi200.athena.sase-249.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.2/README.md) | [sase-249.1.2](sase-249.1.2.md) | 0 |
+| [bbugyi200.athena.sase-249.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3/README.md) | [sase-249.1.3](sase-249.1.3.md) | 0 |
+| [bbugyi200.athena.sase-249.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.4/README.md) | [sase-249.1.4](sase-249.1.4.md) | 0 |
+| [bbugyi200.athena.sase-249.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.5/README.md) | [sase-249.1.5](sase-249.1.5.md) | 0 |
+| [bbugyi200.athena.sase-249.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.6/README.md) | [sase-249.1.6](sase-249.1.6.md) | 0 |
+| [bbugyi200.athena.sase-249.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.land/README.md) | [sase-249.1](sase-249.1.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@d40e565`](https://github.com/sase-org/sase-core/commit/d40e5658822caef9177fd6b6c9be37d7f7919b33) | feat(bead): decide which agents a canceled bead stops | [sase-249.1.1](sase-249.1.1.md) | 2026-12-23 22:14:18 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.sase-249.cld][1] | Research the sponsoring bead | 1 |
+| read-by | [agent:research.sase-249.final][2] | Research brief for the lead report | 1 |
+| read-by | [agent:research.sase-249.gem][3] | Inspect task brief and metadata for bead sase-249 | 1 |
+| read-by | [agent:research.sase-249.grk][4] | Human-readable bead body for the cancel-kills-agents task | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-249.cld/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-249.final/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-249.gem/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-249.grk/README.md
+
+<!-- sase:referenced-by:end -->

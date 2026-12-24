@@ -15,3 +15,9 @@ wire: call the engine from the CLI and the TUI, add the 10-second job, the repli
 
 - **Depends on:** [sase-249.1.3](sase-249.1.3.md) ◐ · ⧖ 2026-12-23
 - **Blocks:** [sase-249.1.5](sase-249.1.5.md) ◐ · ⧖ 2026-12-23
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-249.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.4/README.md) | [sase-249.1.4](sase-249.1.4.md) | 0 |

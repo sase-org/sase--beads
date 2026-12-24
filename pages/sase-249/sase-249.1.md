@@ -7,6 +7,24 @@
 **Created:** 2026-12-23 19:13:59 EST
 **Plan:** [202612/canceled\_bead\_stops\_agents.md](https://github.com/sase-org/sase--plans/blob/main/202612/canceled_bead_stops_agents.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/canceled_bead_stops_agents.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202612/canceled_bead_stops_agents.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 When a person cancels a bead, in SASE or by canceling its Obsidian task, every agent launched for that bead stops with its unfinished work saved, nothing new starts for it, and both SASE and Obsidian show what happened.
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-249.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.land/README.md) | [sase-249.1](sase-249.1.md) | 0 |
