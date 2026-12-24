@@ -29,3 +29,15 @@ bob-read: parse and validate the property, report it on each parent_chain entry 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.sase-24e.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-24e.1.2/README.md) | [sase-24e.1.2](sase-24e.1.2.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-24e.1.2][1] | Need the phase scope and design file | 3 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-24e.1.2/README.md
+
+<!-- sase:referenced-by:end -->
