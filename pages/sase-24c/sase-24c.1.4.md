@@ -15,3 +15,9 @@ proof: test the whole path from an Agents-tab row to a real stopped monitor, add
 
 - **Depends on:** [sase-24c.1.2](sase-24c.1.2.md) ◐ · ⧖ 2026-12-23
 - **Depends on:** [sase-24c.1.3](sase-24c.1.3.md) ◐ · ⧖ 2026-12-23
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-24c.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24c.1.4/README.md) | [sase-24c.1.4](sase-24c.1.4.md) | 0 |

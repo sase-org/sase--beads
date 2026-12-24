@@ -2,9 +2,23 @@
 
 [Bead Pages](../README.md) / sase-24c
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `research.sase-24c.plan` · **Size:** large
 **Created:** 2026-12-23 18:55:28 EST
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:sase-24d][1] | Matters only if the note key becomes b instead of N |
+
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-24d/README.md
+
+<!-- sase:links:end -->
 
 ## Bob Task
 
@@ -48,5 +62,53 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["sase-24c: Allow adding note to bead attached to node from the \"Agents\" tab! [open]"]
+    n0["sase-24c: Allow adding note to bead attached to node from the \"Agents\" tab! [in_progress]"]
+    n1["sase-24c.1: Add a bead note from the Agents tab [in_progress]"]
+    n2["sase-24c.1.1: Shared, loss-proof note flow [closed]"]
+    n3["sase-24c.1.2: Add note from an Agents-tab row [in_progress]"]
+    n4["sase-24c.1.3: A dialog that says what will happen [in_progress]"]
+    n5["sase-24c.1.4: End-to-end proof from the Agents tab [in_progress]"]
+    n0 --> n1
+    n1 --> n2
+    n1 --> n3
+    n1 --> n4
+    n1 --> n5
+    n2 -.-> n3
+    n2 -.-> n4
+    n3 -.-> n5
+    n4 -.-> n5
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-24c.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24c.1.1/README.md) | [sase-24c.1.1](sase-24c.1.1.md) | 1 |
+| [bbugyi200.athena.sase-24c.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24c.1.2/README.md) | [sase-24c.1.2](sase-24c.1.2.md) | 0 |
+| [bbugyi200.athena.sase-24c.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24c.1.3/README.md) | [sase-24c.1.3](sase-24c.1.3.md) | 0 |
+| [bbugyi200.athena.sase-24c.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24c.1.4/README.md) | [sase-24c.1.4](sase-24c.1.4.md) | 0 |
+| [bbugyi200.athena.sase-24c.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24c.1.land/README.md) | [sase-24c.1](sase-24c.1.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`4927c68`](https://github.com/sase-org/sase/commit/4927c68f453ceba9151bcc9ea0a6e4025c3d9884) | feat(ace): add bead notes from any tab without losing text | [sase-24c.1.1](sase-24c.1.1.md) | 2026-12-23 21:18:28 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.sase-24c.cld][1] | Read the task brief for this research | 1 |
+| read-by | [agent:research.sase-24c.final][2] | Ground the consolidated report in the sponsoring bead | 1 |
+| read-by | [agent:research.sase-24c.gem][3] | Read full task context and metadata for sase-24c | 1 |
+| read-by | [agent:research.sase-24c.grk][4] | Read the Agents-tab note bead before designing the feature | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-24c.cld/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-24c.final/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-24c.gem/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-24c.grk/README.md
+
+<!-- sase:referenced-by:end -->

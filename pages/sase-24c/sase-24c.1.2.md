@@ -13,5 +13,11 @@ keys: carry the assigned bead on every agent row (sase-core and sase), choose th
 
 ## Dependencies
 
-- **Depends on:** [sase-24c.1.1](sase-24c.1.1.md) ◐ · ⧖ 2026-12-23
+- **Depends on:** [sase-24c.1.1](sase-24c.1.1.md) ✓ · ⧖ 2026-12-23
 - **Blocks:** [sase-24c.1.4](sase-24c.1.4.md) ◐ · ⧖ 2026-12-23
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-24c.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24c.1.2/README.md) | [sase-24c.1.2](sase-24c.1.2.md) | 0 |

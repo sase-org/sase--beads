@@ -13,5 +13,11 @@ dialog: show the bead's title, who sees the note and when, and a clear amber sto
 
 ## Dependencies
 
-- **Depends on:** [sase-24c.1.1](sase-24c.1.1.md) ◐ · ⧖ 2026-12-23
+- **Depends on:** [sase-24c.1.1](sase-24c.1.1.md) ✓ · ⧖ 2026-12-23
 - **Blocks:** [sase-24c.1.4](sase-24c.1.4.md) ◐ · ⧖ 2026-12-23
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-24c.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24c.1.3/README.md) | [sase-24c.1.3](sase-24c.1.3.md) | 0 |
