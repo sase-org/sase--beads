@@ -15,3 +15,9 @@ bridge-bead: render inherited instructions into a new Instructions section at dr
 
 - **Depends on:** [sase-24e.1.2](sase-24e.1.2.md) ◐ · ⧖ 2026-12-23
 - **Blocks:** [sase-24e.1.7](sase-24e.1.7.md) ◐ · ⧖ 2026-12-23
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.sase-24e.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-24e.1.5/README.md) | [sase-24e.1.5](sase-24e.1.5.md) | 0 |

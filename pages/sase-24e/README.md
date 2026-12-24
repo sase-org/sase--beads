@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / sase-24e
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `research.sase-24e.plan` · **Size:** large
 **Created:** 2026-12-23 21:05:43 EST
 
 ## Bob Task
@@ -48,5 +48,57 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["sase-24e: Add support for `bob_bead_task_instructions` field to area/project notes! [open]"]
+    n0["sase-24e: Add support for `bob_bead_task_instructions` field to area/project notes! [in_progress]"]
+    n1["sase-24e.1: Standing agent instructions on Bob area and project notes [in_progress]"]
+    n2["sase-24e.1.1: Show followable sections correctly in sase [in_progress]"]
+    n3["sase-24e.1.2: Read and report agent_instructions in bob-cli [in_progress]"]
+    n4["sase-24e.1.3: Card chip and editor row in bob-plugins [closed]"]
+    n5["sase-24e.1.4: Stop agents from writing the property [in_progress]"]
+    n6["sase-24e.1.5: Put the instructions on the bead in sase-bob [in_progress]"]
+    n7["sase-24e.1.6: Settings row in bob-cli [in_progress]"]
+    n8["sase-24e.1.7: Prompt, claim, mirror and preview in sase-bob [in_progress]"]
+    n0 --> n1
+    n1 --> n2
+    n1 --> n3
+    n1 --> n4
+    n1 --> n5
+    n1 --> n6
+    n1 --> n7
+    n1 --> n8
+    n3 -.-> n5
+    n3 -.-> n6
+    n4 -.-> n7
+    n5 -.-> n7
+    n6 -.-> n8
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.sase-24e.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-24e.1.1/README.md) | [sase-24e.1.1](sase-24e.1.1.md) | 0 |
+| [bbugyi200.apollo.sase-24e.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-24e.1.2/README.md) | [sase-24e.1.2](sase-24e.1.2.md) | 0 |
+| [bbugyi200.apollo.sase-24e.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-24e.1.3/README.md) | [sase-24e.1.3](sase-24e.1.3.md) | 0 |
+| [bbugyi200.apollo.sase-24e.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-24e.1.4/README.md) | [sase-24e.1.4](sase-24e.1.4.md) | 0 |
+| [bbugyi200.apollo.sase-24e.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-24e.1.5/README.md) | [sase-24e.1.5](sase-24e.1.5.md) | 0 |
+| [bbugyi200.apollo.sase-24e.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-24e.1.6/README.md) | [sase-24e.1.6](sase-24e.1.6.md) | 0 |
+| [bbugyi200.apollo.sase-24e.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-24e.1.7/README.md) | [sase-24e.1.7](sase-24e.1.7.md) | 0 |
+| [bbugyi200.apollo.sase-24e.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-24e.1.land/README.md) | [sase-24e.1](sase-24e.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.sase-24e.cld][1] | Read research request | 1 |
+| read-by | [agent:research.sase-24e.final][2] | Read the brief for sase-24e consolidation | 1 |
+| read-by | [agent:research.sase-24e.gem][3] | Inspect JSON schema of bob task bead | 2 |
+| read-by | [agent:research.sase-24e.grk][4] | Read the sponsoring bob task bead for inherited area and project instructions | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.research.sase-24e.cld/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.research.sase-24e.final/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.research.sase-24e.gem/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.research.sase-24e.grk/README.md
+
+<!-- sase:referenced-by:end -->

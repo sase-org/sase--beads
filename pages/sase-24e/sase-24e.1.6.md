@@ -13,5 +13,11 @@ settings-row: add the agent_instructions setting to the area and project contrac
 
 ## Dependencies
 
-- **Depends on:** [sase-24e.1.3](sase-24e.1.3.md) ◐ · ⧖ 2026-12-23
+- **Depends on:** [sase-24e.1.3](sase-24e.1.3.md) ✓ · ⧖ 2026-12-23
 - **Depends on:** [sase-24e.1.4](sase-24e.1.4.md) ◐ · ⧖ 2026-12-23
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.sase-24e.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-24e.1.6/README.md) | [sase-24e.1.6](sase-24e.1.6.md) | 0 |

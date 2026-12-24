@@ -15,3 +15,9 @@ bob-read: parse and validate the property, report it on each parent_chain entry 
 
 - **Blocks:** [sase-24e.1.4](sase-24e.1.4.md) ◐ · ⧖ 2026-12-23
 - **Blocks:** [sase-24e.1.5](sase-24e.1.5.md) ◐ · ⧖ 2026-12-23
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.sase-24e.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-24e.1.2/README.md) | [sase-24e.1.2](sase-24e.1.2.md) | 0 |

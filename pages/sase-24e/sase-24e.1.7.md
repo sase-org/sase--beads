@@ -14,3 +14,9 @@ bridge-surfaces: carry the instructions into `#bob` prompts, `sase bob claim`, `
 ## Dependencies
 
 - **Depends on:** [sase-24e.1.5](sase-24e.1.5.md) ◐ · ⧖ 2026-12-23
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.sase-24e.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-24e.1.7/README.md) | [sase-24e.1.7](sase-24e.1.7.md) | 0 |

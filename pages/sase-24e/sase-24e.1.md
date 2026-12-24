@@ -7,6 +7,24 @@
 **Created:** 2026-12-23 21:52:28 EST
 **Plan:** [202612/bob\_agent\_instructions.md](https://github.com/sase-org/sase--plans/blob/main/202612/bob_agent_instructions.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/bob_agent_instructions.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202612/bob_agent_instructions.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 An agent_instructions list on any Bob area or project note reaches every agent that works on a task at or below that note, as a readable Instructions section that names each source note, with no change to beads whose notes set nothing.
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.sase-24e.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-24e.1.land/README.md) | [sase-24e.1](sase-24e.1.md) | 0 |
