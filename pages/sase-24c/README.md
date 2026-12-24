@@ -87,7 +87,7 @@ flowchart TD
 | [bbugyi200.athena.sase-24c.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24c.1.2/README.md) | [sase-24c.1.2](sase-24c.1.2.md) | 2 |
 | [bbugyi200.athena.sase-24c.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24c.1.3/README.md) | [sase-24c.1.3](sase-24c.1.3.md) | 1 |
 | [bbugyi200.athena.sase-24c.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24c.1.4/README.md) | [sase-24c.1.4](sase-24c.1.4.md) | 1 |
-| [bbugyi200.athena.sase-24c.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-24c.1.land.md) | [sase-24c.1](sase-24c.1.md) | 1 |
+| [bbugyi200.athena.sase-24c.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-24c.1.land.md) | [sase-24c.1](sase-24c.1.md) | 2 |
 
 ## Commits
 
@@ -99,6 +99,7 @@ flowchart TD
 | sase | [`f36370b`](https://github.com/sase-org/sase/commit/f36370b4f32eafe97a84b30e520ce5ec070d823e) | feat(ace): add a bead note from an Agents-tab row | [sase-24c.1.2](sase-24c.1.2.md) | 2026-12-24 01:52:34 EST |
 | sase | [`23ab0a3`](https://github.com/sase-org/sase/commit/23ab0a3f652497e898387b63288ce3a3b0156a77) | test(ace): prove Add note from the Agents tab on a real monitor | [sase-24c.1.4](sase-24c.1.4.md) | 2026-12-24 04:31:56 EST |
 | sase | [`8168a06`](https://github.com/sase-org/sase/commit/8168a066050df36eb9c625801e23812f8aac8eae) | fix(ace): send an Agents-tab note only to the row's own bead | [sase-24c.1](sase-24c.1.md) | 2026-12-24 06:14:23 EST |
+| sase--plans | [`sase--plans@2db0438`](https://github.com/sase-org/sase--plans/commit/2db0438ee36846bebbfb34d7f318f0f4f451849f) | chore(plans): mark the Agents-tab bead note epic done | [sase-24c.1](sase-24c.1.md) | 2026-12-24 06:15:49 EST |
 
 <!-- sase:referenced-by:start -->
 

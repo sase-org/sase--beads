@@ -44,13 +44,14 @@ FOLLOW-UPS (landing note 2): stale claim reports are sase-24f; metadata search s
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-24c.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-24c.1.land.md) | [sase-24c.1](sase-24c.1.md) | 1 |
+| [bbugyi200.athena.sase-24c.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-24c.1.land.md) | [sase-24c.1](sase-24c.1.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`8168a06`](https://github.com/sase-org/sase/commit/8168a066050df36eb9c625801e23812f8aac8eae) | fix(ace): send an Agents-tab note only to the row's own bead | [sase-24c.1](sase-24c.1.md) | 2026-12-24 06:14:23 EST |
+| sase--plans | [`sase--plans@2db0438`](https://github.com/sase-org/sase--plans/commit/2db0438ee36846bebbfb34d7f318f0f4f451849f) | chore(plans): mark the Agents-tab bead note epic done | [sase-24c.1](sase-24c.1.md) | 2026-12-24 06:15:49 EST |
 
 <!-- sase:referenced-by:start -->
 
