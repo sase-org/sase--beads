@@ -23,7 +23,7 @@ card-plugin: accept the new settings row whether or not bob sends it, edit it wi
 
 ## Dependencies
 
-- **Blocks:** [sase-24e.1.6](sase-24e.1.6.md) ◐ · ⧖ 2026-12-23
+- **Blocks:** [sase-24e.1.6](sase-24e.1.6.md) ✓ · ⧖ 2026-12-23
 
 ## Agents
 

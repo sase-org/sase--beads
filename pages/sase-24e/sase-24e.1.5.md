@@ -30,7 +30,13 @@ bridge-bead: render inherited instructions into a new Instructions section at dr
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.sase-24e.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-24e.1.5/README.md) | [sase-24e.1.5](sase-24e.1.5.md) | 0 |
+| [bbugyi200.apollo.sase-24e.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-24e.1.5/README.md) | [sase-24e.1.5](sase-24e.1.5.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-bob | [`sase-bob@7c9e8b5`](https://github.com/bobs-org/sase-bob/commit/7c9e8b531303ccb69b7aa4ea4fb9f16fec03d19a) | feat(dispatch): put inherited agent instructions on the bead | [sase-24e.1.5](sase-24e.1.5.md) | 2026-12-24 01:39:10 EST |
 
 <!-- sase:referenced-by:start -->
 

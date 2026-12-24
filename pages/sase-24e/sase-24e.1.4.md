@@ -20,10 +20,22 @@ bob-guard: refuse agent writes that add, change or remove agent_instructions, in
 ## Dependencies
 
 - **Depends on:** [sase-24e.1.2](sase-24e.1.2.md) ✓ · ⧖ 2026-12-23
-- **Blocks:** [sase-24e.1.6](sase-24e.1.6.md) ◐ · ⧖ 2026-12-23
+- **Blocks:** [sase-24e.1.6](sase-24e.1.6.md) ✓ · ⧖ 2026-12-23
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.sase-24e.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-24e.1.4/README.md) | [sase-24e.1.4](sase-24e.1.4.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-24e.1.4][1] | Need the phase scope and design file | 3 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-24e.1.4/README.md
+
+<!-- sase:referenced-by:end -->

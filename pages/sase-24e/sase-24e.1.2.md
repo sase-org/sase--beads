@@ -37,9 +37,11 @@ bob-read: parse and validate the property, report it on each parent_chain entry 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-24e.1.2][1] | Need the phase scope and design file | 3 |
-| read-by | [agent:sase-24e.1.5][2] | Contract shipped by the bob-cli phase | 1 |
+| read-by | [agent:sase-24e.1.4][2] | See what the earlier phase landed in bob-cli that this one builds on | 1 |
+| read-by | [agent:sase-24e.1.5][3] | Contract shipped by the bob-cli phase | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-24e.1.2/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-24e.1.5/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-24e.1.4/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-24e.1.5/README.md
 
 <!-- sase:referenced-by:end -->
