@@ -46,7 +46,9 @@ For sase-24k.1.5: rows are built in src/bob_sase/linked_section.py; add the snap
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-24k.1.4][1] | Confirm the phase closed | 2 |
+| read-by | [agent:sase-24k.1.5][2] | Need prior phase outcome for snapshots phase | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24k.1.4/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24k.1.5/README.md
 
 <!-- sase:referenced-by:end -->

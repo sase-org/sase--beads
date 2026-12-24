@@ -26,7 +26,7 @@ For sase-24k.1.6: sase refuses to change a bob bead's task_type_fields after cre
 ## Dependencies
 
 - **Depends on:** [sase-24k.1.4](sase-24k.1.4.md) ✓ · ⧖ 2026-12-24
-- **Blocks:** [sase-24k.1.6](sase-24k.1.6.md) ◐ · ⧖ 2026-12-24
+- **Blocks:** [sase-24k.1.6](sase-24k.1.6.md) ✓ · ⧖ 2026-12-24
 
 ## Agents
 
@@ -39,3 +39,15 @@ For sase-24k.1.6: sase refuses to change a bob bead's task_type_fields after cre
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-bob | [`sase-bob@5c82fc9`](https://github.com/bobs-org/sase-bob/commit/5c82fc9ad2ce5c0ea201efcc63d10568675d6887) | feat(dispatch): copy linked tasks that have no bead onto the bead | [sase-24k.1.5](sase-24k.1.5.md) | 2026-12-24 15:37:41 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-24k.1.5][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24k.1.5/README.md
+
+<!-- sase:referenced-by:end -->

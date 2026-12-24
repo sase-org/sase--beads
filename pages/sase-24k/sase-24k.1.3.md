@@ -46,8 +46,10 @@ bead-links: in sase-bob, gather linked tasks, apply the privacy rule, and write 
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-24k.1.3][1] | Check for changes to the phase before closing it | 2 |
 | read-by | [agent:sase-24k.1.4][2] | Dependency phase: what landed for bead links | 1 |
+| read-by | [agent:sase-24k.1.5][3] | Need prior phase outcome for snapshots phase | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24k.1.3/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24k.1.4/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24k.1.5/README.md
 
 <!-- sase:referenced-by:end -->
