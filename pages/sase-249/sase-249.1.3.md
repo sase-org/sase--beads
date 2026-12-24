@@ -1,0 +1,18 @@
+# Bead: sase-249.1.3 — Stop the agents and save their work
+
+[Bead Pages](../README.md) / [sase-249.1](sase-249.1.md) / sase-249.1.3
+
+**Status:** ◐ in_progress · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.sase-249.plan](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.research.sase-249.plan.md) · **Assignee:** `sase-249.1.3` · **Size:** large
+**Created:** 2026-12-23 19:14:01 EST
+**Plan:** [202612/canceled\_bead\_stops\_agents.md](https://github.com/sase-org/sase--plans/blob/main/202612/canceled_bead_stops_agents.md)
+
+## Description
+
+stop: build the engine that stops each covered agent according to its state, saves unfinished work, proves the process is dead and repeats until nothing is left.
+
+## Dependencies
+
+- **Depends on:** [sase-249.1.1](sase-249.1.1.md) ◐ · ⧖ 2026-12-23
+- **Depends on:** [sase-249.1.2](sase-249.1.2.md) ◐ · ⧖ 2026-12-23
+- **Blocks:** [sase-249.1.4](sase-249.1.4.md) ◐ · ⧖ 2026-12-23
