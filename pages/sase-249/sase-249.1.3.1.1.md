@@ -42,7 +42,7 @@ Known limit: a settled turn that has only a `bead_id` and ended more than a day 
 ## Dependencies
 
 - **Blocks:** [sase-249.1.3.1.2](sase-249.1.3.1.2.md) ◐ · ⧖ 2026-12-24
-- **Blocks:** [sase-249.1.3.1.3](sase-249.1.3.1.3.md) ◐ · ⧖ 2026-12-24
+- **Blocks:** [sase-249.1.3.1.3](sase-249.1.3.1.3.md) ✓ · ⧖ 2026-12-24
 - **Blocks:** [sase-249.1.3.1.4](sase-249.1.3.1.4.md) ◐ · ⧖ 2026-12-24
 - **Blocks:** [sase-249.1.3.1.5](sase-249.1.3.1.5.md) ◐ · ⧖ 2026-12-24
 - **Blocks:** [sase-249.1.3.1.6](sase-249.1.3.1.6.md) ◐ · ⧖ 2026-12-24
@@ -58,3 +58,15 @@ Known limit: a settled turn that has only a `bead_id` and ended more than a day 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`3bce24c`](https://github.com/sase-org/sase/commit/3bce24ceada4e78d50c8611042c388145041cf0c) | feat(bead): find the exact agents behind a canceled bead | [sase-249.1.3.1.1](sase-249.1.3.1.1.md) | 2026-12-24 06:02:19 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-249.1.3.1.1][1] | Correct the test count in my own close note | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.1/README.md
+
+<!-- sase:referenced-by:end -->

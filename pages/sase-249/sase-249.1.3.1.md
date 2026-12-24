@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/stop_canceled_bead_agents.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/stop_canceled_bead_agents.md
 
 <!-- sase:links:end -->
@@ -28,3 +30,15 @@ Give SASE and Bob one retryable way to stop the right turns, save their work and
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-249.1.3.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.land/README.md) | [sase-249.1.3.1](sase-249.1.3.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-249.1.3.1.1][1] | Need epic decisions and notes | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.1/README.md
+
+<!-- sase:referenced-by:end -->
