@@ -40,7 +40,9 @@ page-links: in sase, link another project's bead to that project's page, and sto
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-24k.1.1][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:sase-24k.1.3][2] | Dependency phase notes on cross-project lookup | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24k.1.1/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24k.1.3/README.md
 
 <!-- sase:referenced-by:end -->

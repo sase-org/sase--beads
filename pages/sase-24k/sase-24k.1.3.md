@@ -24,7 +24,7 @@ bead-links: in sase-bob, gather linked tasks, apply the privacy rule, and write 
 ## Dependencies
 
 - **Depends on:** [sase-24k.1.1](sase-24k.1.1.md) ✓ · ⧖ 2026-12-24
-- **Blocks:** [sase-24k.1.4](sase-24k.1.4.md) ◐ · ⧖ 2026-12-24
+- **Blocks:** [sase-24k.1.4](sase-24k.1.4.md) ✓ · ⧖ 2026-12-24
 
 ## Agents
 
@@ -37,3 +37,15 @@ bead-links: in sase-bob, gather linked tasks, apply the privacy rule, and write 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-bob | [`sase-bob@5f81937`](https://github.com/bobs-org/sase-bob/commit/5f819371ae0a0004d71e9ace596dfe8bd523954b) | feat(dispatch): link a bead to the beads of its task's linked tasks | [sase-24k.1.3](sase-24k.1.3.md) | 2026-12-24 12:31:37 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-24k.1.3][1] | Check for changes to the phase before closing it | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24k.1.3/README.md
+
+<!-- sase:referenced-by:end -->

@@ -13,7 +13,7 @@ snapshots: in sase-bob, attach a Markdown copy of each linked task that has no b
 
 ## Dependencies
 
-- **Depends on:** [sase-24k.1.4](sase-24k.1.4.md) ◐ · ⧖ 2026-12-24
+- **Depends on:** [sase-24k.1.4](sase-24k.1.4.md) ✓ · ⧖ 2026-12-24
 - **Blocks:** [sase-24k.1.6](sase-24k.1.6.md) ◐ · ⧖ 2026-12-24
 
 ## Agents
