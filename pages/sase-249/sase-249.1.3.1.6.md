@@ -14,10 +14,10 @@ reconcile: assemble the public stop and inspection APIs, serialize overlapping p
 ## Dependencies
 
 - **Depends on:** [sase-249.1.3.1.1](sase-249.1.3.1.1.md) ✓ · ⧖ 2026-12-24
-- **Depends on:** [sase-249.1.3.1.2](sase-249.1.3.1.2.md) ◐ · ⧖ 2026-12-24
+- **Depends on:** [sase-249.1.3.1.2](sase-249.1.3.1.2.md) ✓ · ⧖ 2026-12-24
 - **Depends on:** [sase-249.1.3.1.3](sase-249.1.3.1.3.md) ✓ · ⧖ 2026-12-24
 - **Depends on:** [sase-249.1.3.1.4](sase-249.1.3.1.4.md) ◐ · ⧖ 2026-12-24
-- **Depends on:** [sase-249.1.3.1.5](sase-249.1.3.1.5.md) ◐ · ⧖ 2026-12-24
+- **Depends on:** [sase-249.1.3.1.5](sase-249.1.3.1.5.md) ✓ · ⧖ 2026-12-24
 
 ## Agents
 

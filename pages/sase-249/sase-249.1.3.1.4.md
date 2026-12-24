@@ -14,7 +14,7 @@ runners: serialize the final check and first signal with hijack and the start of
 ## Dependencies
 
 - **Depends on:** [sase-249.1.3.1.1](sase-249.1.3.1.1.md) ✓ · ⧖ 2026-12-24
-- **Depends on:** [sase-249.1.3.1.2](sase-249.1.3.1.2.md) ◐ · ⧖ 2026-12-24
+- **Depends on:** [sase-249.1.3.1.2](sase-249.1.3.1.2.md) ✓ · ⧖ 2026-12-24
 - **Blocks:** [sase-249.1.3.1.6](sase-249.1.3.1.6.md) ◐ · ⧖ 2026-12-24
 
 ## Agents

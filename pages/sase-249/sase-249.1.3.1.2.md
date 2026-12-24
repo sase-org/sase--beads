@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-249.1.3.1](sase-249.1.3.1.md) / sase-249.1.3.1.2
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-249.1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-249.1.3.md) · **Assignee:** `sase-249.1.3.1.2` · **Size:** medium
-**Created:** 2026-12-24 03:56:24 EST
+**Created:** 2026-12-24 03:56:24 EST · **Closed:** 2026-12-24 08:11:13 EST
 **Plan:** [202612/stop\_canceled\_bead\_agents.md](https://github.com/sase-org/sase--plans/blob/main/202612/stop_canceled_bead_agents.md)
 
 ## Description
@@ -46,11 +46,13 @@ Known limits:
 
 [2026-12-24T12:35:01Z · sase-249.1.3.1.2] VERIFIED (closing note; the host closes this bead with the commit, because the close guard still sees the two --epic-symbol rows upstream until the commit that removes them lands): built prepare_save, finish_save, undo_save and repair_saves in sase.agent.bead_stop, plus a hold on the exact workspace claim that the runner's signal handler and shutdown, the VCS release step, gate and monitor settlement and the stale sweep all respect. 87 new save tests with real Git repositories, claim files and processes cover staged, unstaged and untracked work, the last write before death, failed captures, a replaced owner, a surviving child, an earlier pin, and a crash after each step that is then repeated, undone or repaired. Removing 16 safeguards one at a time made at least one test fail each time. Final sase tool run check: every lint stage passed, 70322 tests passed, 3 disk-footprint tests failed as they do on the clean base (sase-22r).
 
+[2026-12-24T13:11:13Z · sase-249.1.3.1.2] Closed by explicit `sase stitch create -B close` after create_commit landed a1c6dd9a2e ("feat(bead): save a stopped agent's work before its workspace is reused"). The commit author requested bead completion after verifying the bead scope. Reopen with `sase bead open sase-249.1.3.1.2` if more work remains.
+
 ## Dependencies
 
 - **Depends on:** [sase-249.1.3.1.1](sase-249.1.3.1.1.md) ✓ · ⧖ 2026-12-24
 - **Blocks:** [sase-249.1.3.1.4](sase-249.1.3.1.4.md) ◐ · ⧖ 2026-12-24
-- **Blocks:** [sase-249.1.3.1.5](sase-249.1.3.1.5.md) ◐ · ⧖ 2026-12-24
+- **Blocks:** [sase-249.1.3.1.5](sase-249.1.3.1.5.md) ✓ · ⧖ 2026-12-24
 - **Blocks:** [sase-249.1.3.1.6](sase-249.1.3.1.6.md) ◐ · ⧖ 2026-12-24
 
 ## Agents
@@ -64,3 +66,15 @@ Known limits:
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`a1c6dd9`](https://github.com/sase-org/sase/commit/a1c6dd9a2e3e22aa9ca687906654280b45487c47) | feat(bead): save a stopped agent's work before its workspace is reused | [sase-249.1.3.1.2](sase-249.1.3.1.2.md) | 2026-12-24 08:10:15 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-249.1.3.1.2][1] | Resolving the rebase conflict of this phase commit | 3 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.2/README.md
+
+<!-- sase:referenced-by:end -->
