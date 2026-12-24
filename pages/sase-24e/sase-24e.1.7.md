@@ -41,8 +41,10 @@ bridge-surfaces: carry the instructions into `#bob` prompts, `sase bob claim`, `
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-24e.1.5][1] | Know what the next phase owns | 1 |
 | read-by | [agent:sase-24e.1.6][2] | Check whether bridge-surfaces depends on anything this row reports | 1 |
+| read-by | [agent:sase-24e.1.7][3] | Need the phase scope and design file | 3 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-24e.1.5/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-24e.1.6/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-24e.1.7/README.md
 
 <!-- sase:referenced-by:end -->

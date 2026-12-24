@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-24e
 
-**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `research.sase-24e.plan` · **Size:** large
-**Created:** 2026-12-23 21:05:43 EST
+**Created:** 2026-12-23 21:05:43 EST · **Closed:** 2026-12-24 06:59:43 EST
 
 ## Bob Task
 
@@ -48,8 +48,8 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["sase-24e: Add support for `bob_bead_task_instructions` field to area/project notes! [in_progress]"]
-    n1["sase-24e.1: Standing agent instructions on Bob area and project notes [in_progress]"]
+    n0["sase-24e: Add support for `bob_bead_task_instructions` field to area/project notes! [closed]"]
+    n1["sase-24e.1: Standing agent instructions on Bob area and project notes [closed]"]
     n2["sase-24e.1.1: Show followable sections correctly in sase [closed]"]
     n3["sase-24e.1.2: Read and report agent_instructions in bob-cli [closed]"]
     n4["sase-24e.1.3: Card chip and editor row in bob-plugins [closed]"]
@@ -83,7 +83,7 @@ flowchart TD
 | [bbugyi200.apollo.sase-24e.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-24e.1.5/README.md) | [sase-24e.1.5](sase-24e.1.5.md) | 1 |
 | [bbugyi200.apollo.sase-24e.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-24e.1.6/README.md) | [sase-24e.1.6](sase-24e.1.6.md) | 0 |
 | [bbugyi200.apollo.sase-24e.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-24e.1.7/README.md) | [sase-24e.1.7](sase-24e.1.7.md) | 1 |
-| [bbugyi200.apollo.sase-24e.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-24e.1.land/README.md) | [sase-24e.1](sase-24e.1.md) | 0 |
+| [bbugyi200.apollo.sase-24e.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-24e.1.land/README.md) | [sase-24e.1](sase-24e.1.md) | 1 |
 
 ## Commits
 
@@ -92,6 +92,7 @@ flowchart TD
 | sase | [`4465437`](https://github.com/sase-org/sase/commit/446543770fa3ac7afda250763973eb33b635f033) | feat(bead): show followable task sections as text to follow | [sase-24e.1.1](sase-24e.1.1.md) | 2026-12-24 01:35:34 EST |
 | sase-bob | [`sase-bob@7c9e8b5`](https://github.com/bobs-org/sase-bob/commit/7c9e8b531303ccb69b7aa4ea4fb9f16fec03d19a) | feat(dispatch): put inherited agent instructions on the bead | [sase-24e.1.5](sase-24e.1.5.md) | 2026-12-24 01:39:10 EST |
 | sase-bob | [`sase-bob@f4851c6`](https://github.com/bobs-org/sase-bob/commit/f4851c67bf73d9a8f62a8969ff08db84505b7631) | feat(bob): show inherited instructions in prompts, claim, mirror and preview | [sase-24e.1.7](sase-24e.1.7.md) | 2026-12-24 05:00:54 EST |
+| sase--plans | [`sase--plans@ebdcc47`](https://github.com/sase-org/sase--plans/commit/ebdcc47474404c0f0249e35c9257421cf7f693ec) | docs(plans): mark the Bob agent instructions plan done | [sase-24e.1](sase-24e.1.md) | 2026-12-24 07:02:57 EST |
 
 <!-- sase:referenced-by:start -->
 

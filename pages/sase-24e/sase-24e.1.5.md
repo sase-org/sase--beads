@@ -45,7 +45,9 @@ bridge-bead: render inherited instructions into a new Instructions section at dr
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-24e.1.5][1] | Need the phase scope and design file | 3 |
+| read-by | [agent:sase-24e.1.7][2] | What the previous sase-bob phase landed and noted | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-24e.1.5/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-24e.1.7/README.md
 
 <!-- sase:referenced-by:end -->
