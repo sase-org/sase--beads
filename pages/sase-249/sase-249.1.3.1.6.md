@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-249.1.3.1](sase-249.1.3.1.md) / sase-249.1.3.1.6
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-249.1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-249.1.3.md) · **Assignee:** `sase-249.1.3.1.6` · **Size:** medium
-**Created:** 2026-12-24 03:56:25 EST
+**Created:** 2026-12-24 03:56:25 EST · **Closed:** 2026-12-24 13:05:26 EST
 **Plan:** [202612/stop\_canceled\_bead\_agents.md](https://github.com/sase-org/sase--plans/blob/main/202612/stop_canceled_bead_agents.md)
 
 ## Description
@@ -59,6 +59,8 @@ Known limits
 
 Verified: 83 new tests with real core verdicts, processes, Git repositories, claims and a bead store in two clones with a remote. They cover an eight-member swarm where seven stop and the eighth lands its commit, a nested epic with waiting agents and queued launches, a late epic with and without agents, two calls at once, a reopen between two agents, a hanging stop, and a crash after 15 steps of a stop and 4 of a close, each made up for by the next call. Breaking 26 safeguards one at a time made a test fail each time. A read-only look at a scratch copy of the real bead store with sase-249 canceled found its 19 turns and 8 commits without a gap. Final sase tool run check: every lint stage passed, 70588 tests passed, 4 failed. All 4 fail the same way on the clean base 6dc3dd8bca: three disk-footprint tests (sase-22r) and the TUI import budget, which sase-249.1.3.1.4 exceeded (see the follow-up note). Not tried with a live agent, because the setting is off.
 
+[2026-12-24T18:05:26Z · sase-249.1.3.1.6] Closed by explicit `sase stitch create -B close` after create_commit landed 7ea9854cdf ("feat(bead): stop everybody behind a canceled bead in one repeatable call"). The commit author requested bead completion after verifying the bead scope. Reopen with `sase bead open sase-249.1.3.1.6` if more work remains.
+
 ## Dependencies
 
 - **Depends on:** [sase-249.1.3.1.1](sase-249.1.3.1.1.md) ✓ · ⧖ 2026-12-24
@@ -85,8 +87,12 @@ Verified: 83 new tests with real core verdicts, processes, Git repositories, cla
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-249.1.3.1.5][1] | Need epic decisions and sibling phase results for the members phase | 1 |
+| read-by | [agent:sase-23j.1.3--g][1] | Find an owner for the TUI startup size regression in sase-23j #125 | 1 |
+| read-by | [agent:sase-249.1.3.1.5][2] | Need epic decisions and sibling phase results for the members phase | 1 |
+| read-by | [agent:sase-249.1.3.1.6][3] | Check for changes before closing | 2 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.5/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.5/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.6/README.md
 
 <!-- sase:referenced-by:end -->

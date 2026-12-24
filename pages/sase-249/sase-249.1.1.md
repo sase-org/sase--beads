@@ -37,7 +37,7 @@ Choices the plan left open:
 ## Dependencies
 
 - **Blocks:** [sase-249.1.2](sase-249.1.2.md) ✓ · ⧖ 2026-12-23
-- **Blocks:** [sase-249.1.3](sase-249.1.3.md) ◐ · ⧖ 2026-12-23
+- **Blocks:** [sase-249.1.3](sase-249.1.3.md) ✓ · ⧖ 2026-12-23
 
 ## Agents
 

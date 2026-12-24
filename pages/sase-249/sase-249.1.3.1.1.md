@@ -45,7 +45,7 @@ Known limit: a settled turn that has only a `bead_id` and ended more than a day 
 - **Blocks:** [sase-249.1.3.1.3](sase-249.1.3.1.3.md) ✓ · ⧖ 2026-12-24
 - **Blocks:** [sase-249.1.3.1.4](sase-249.1.3.1.4.md) ✓ · ⧖ 2026-12-24
 - **Blocks:** [sase-249.1.3.1.5](sase-249.1.3.1.5.md) ✓ · ⧖ 2026-12-24
-- **Blocks:** [sase-249.1.3.1.6](sase-249.1.3.1.6.md) ◐ · ⧖ 2026-12-24
+- **Blocks:** [sase-249.1.3.1.6](sase-249.1.3.1.6.md) ✓ · ⧖ 2026-12-24
 
 ## Agents
 
@@ -70,11 +70,13 @@ Known limit: a settled turn that has only a `bead_id` and ended more than a day 
 | read-by | [agent:sase-249.1.3.1.3][3] | See what the finished dependency phase delivered | 1 |
 | read-by | [agent:sase-249.1.3.1.4][4] | Notes of finished sibling phases | 1 |
 | read-by | [agent:sase-249.1.3.1.5][5] | Need epic decisions and sibling phase results for the members phase | 1 |
+| read-by | [agent:sase-249.1.3.1.6][6] | Need sibling phase result for reconcile | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.1/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.2/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.3/README.md
 [4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.4/README.md
 [5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.5/README.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.6/README.md
 
 <!-- sase:referenced-by:end -->

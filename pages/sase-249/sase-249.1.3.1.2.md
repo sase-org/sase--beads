@@ -53,7 +53,7 @@ Known limits:
 - **Depends on:** [sase-249.1.3.1.1](sase-249.1.3.1.1.md) ✓ · ⧖ 2026-12-24
 - **Blocks:** [sase-249.1.3.1.4](sase-249.1.3.1.4.md) ✓ · ⧖ 2026-12-24
 - **Blocks:** [sase-249.1.3.1.5](sase-249.1.3.1.5.md) ✓ · ⧖ 2026-12-24
-- **Blocks:** [sase-249.1.3.1.6](sase-249.1.3.1.6.md) ◐ · ⧖ 2026-12-24
+- **Blocks:** [sase-249.1.3.1.6](sase-249.1.3.1.6.md) ✓ · ⧖ 2026-12-24
 
 ## Agents
 
@@ -76,9 +76,11 @@ Known limits:
 | read-by | [agent:sase-249.1.3.1.2][1] | Resolving the rebase conflict of this phase commit | 3 |
 | read-by | [agent:sase-249.1.3.1.4][2] | Closing note of the preserve phase | 2 |
 | read-by | [agent:sase-249.1.3.1.5][3] | Need epic decisions and sibling phase results for the members phase | 1 |
+| read-by | [agent:sase-249.1.3.1.6][4] | Need sibling phase result for reconcile | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.2/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.4/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.5/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.6/README.md
 
 <!-- sase:referenced-by:end -->

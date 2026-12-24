@@ -72,7 +72,7 @@ Verified: 62 new tests cover each table row, the unreadable store, the setting t
 ## Dependencies
 
 - **Depends on:** [sase-249.1.1](sase-249.1.1.md) ✓ · ⧖ 2026-12-23
-- **Blocks:** [sase-249.1.3](sase-249.1.3.md) ◐ · ⧖ 2026-12-23
+- **Blocks:** [sase-249.1.3](sase-249.1.3.md) ✓ · ⧖ 2026-12-23
 
 ## Agents
 
