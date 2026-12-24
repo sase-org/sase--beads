@@ -1,0 +1,17 @@
+# Bead: sase-24c.1.3 — A dialog that says what will happen
+
+[Bead Pages](../README.md) / [sase-24c.1](sase-24c.1.md) / sase-24c.1.3
+
+**Status:** ◐ in_progress · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.sase-24c.plan](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.research.sase-24c.plan.md) · **Assignee:** `sase-24c.1.3` · **Size:** medium
+**Created:** 2026-12-23 19:43:08 EST
+**Plan:** [202612/agents\_tab\_bead\_notes.md](https://github.com/sase-org/sase--plans/blob/main/202612/agents_tab_bead_notes.md)
+
+## Description
+
+dialog: show the bead's title, who sees the note and when, and a clear amber stop state, in a compact layout that never moves its buttons.
+
+## Dependencies
+
+- **Depends on:** [sase-24c.1.1](sase-24c.1.1.md) ◐ · ⧖ 2026-12-23
+- **Blocks:** [sase-24c.1.4](sase-24c.1.4.md) ◐ · ⧖ 2026-12-23
