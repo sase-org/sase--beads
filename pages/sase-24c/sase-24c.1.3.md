@@ -43,7 +43,9 @@ dialog: show the bead's title, who sees the note and when, and a clear amber sto
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-24c.1.3][1] | Check for changes before closing | 3 |
+| read-by | [agent:sase-24c.1.4][2] | Context for phase proof sase-24c.1.4 | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24c.1.3/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24c.1.4/README.md
 
 <!-- sase:referenced-by:end -->

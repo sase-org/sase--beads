@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-24c
 
-**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `research.sase-24c.plan` · **Size:** large
-**Created:** 2026-12-23 18:55:28 EST
+**Created:** 2026-12-23 18:55:28 EST · **Closed:** 2026-12-24 06:10:34 EST
 
 <!-- sase:links:start -->
 
@@ -14,7 +14,7 @@
 | --- | --- | --- |
 | related | [bead:sase-24d][1] | Matters only if the note key becomes b instead of N |
 
-_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-24d/README.md
 
@@ -62,8 +62,8 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["sase-24c: Allow adding note to bead attached to node from the \"Agents\" tab! [in_progress]"]
-    n1["sase-24c.1: Add a bead note from the Agents tab [in_progress]"]
+    n0["sase-24c: Allow adding note to bead attached to node from the \"Agents\" tab! [closed]"]
+    n1["sase-24c.1: Add a bead note from the Agents tab [closed]"]
     n2["sase-24c.1.1: Shared, loss-proof note flow [closed]"]
     n3["sase-24c.1.2: Add note from an Agents-tab row [closed]"]
     n4["sase-24c.1.3: A dialog that says what will happen [closed]"]
@@ -87,7 +87,7 @@ flowchart TD
 | [bbugyi200.athena.sase-24c.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24c.1.2/README.md) | [sase-24c.1.2](sase-24c.1.2.md) | 2 |
 | [bbugyi200.athena.sase-24c.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24c.1.3/README.md) | [sase-24c.1.3](sase-24c.1.3.md) | 1 |
 | [bbugyi200.athena.sase-24c.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24c.1.4/README.md) | [sase-24c.1.4](sase-24c.1.4.md) | 1 |
-| [bbugyi200.athena.sase-24c.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24c.1.land/README.md) | [sase-24c.1](sase-24c.1.md) | 0 |
+| [bbugyi200.athena.sase-24c.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-24c.1.land.md) | [sase-24c.1](sase-24c.1.md) | 1 |
 
 ## Commits
 
@@ -98,6 +98,7 @@ flowchart TD
 | sase-core | [`sase-core@1f8ebda`](https://github.com/sase-org/sase-core/commit/1f8ebdabce0ed270e6601507d9914885ea2d881d) | feat(agent-scan): carry the assigned bead on compact rows | [sase-24c.1.2](sase-24c.1.2.md) | 2026-12-24 01:51:03 EST |
 | sase | [`f36370b`](https://github.com/sase-org/sase/commit/f36370b4f32eafe97a84b30e520ce5ec070d823e) | feat(ace): add a bead note from an Agents-tab row | [sase-24c.1.2](sase-24c.1.2.md) | 2026-12-24 01:52:34 EST |
 | sase | [`23ab0a3`](https://github.com/sase-org/sase/commit/23ab0a3f652497e898387b63288ce3a3b0156a77) | test(ace): prove Add note from the Agents tab on a real monitor | [sase-24c.1.4](sase-24c.1.4.md) | 2026-12-24 04:31:56 EST |
+| sase | [`8168a06`](https://github.com/sase-org/sase/commit/8168a066050df36eb9c625801e23812f8aac8eae) | fix(ace): send an Agents-tab note only to the row's own bead | [sase-24c.1](sase-24c.1.md) | 2026-12-24 06:14:23 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -109,10 +110,12 @@ flowchart TD
 | read-by | [agent:research.sase-24c.final][2] | Ground the consolidated report in the sponsoring bead | 1 |
 | read-by | [agent:research.sase-24c.gem][3] | Read full task context and metadata for sase-24c | 1 |
 | read-by | [agent:research.sase-24c.grk][4] | Read the Agents-tab note bead before designing the feature | 1 |
+| read-by | [agent:sase-24c.1.4][5] | Context for phase proof sase-24c.1.4 | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-24c.cld/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-24c.final/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-24c.gem/README.md
 [4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-24c.grk/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24c.1.4/README.md
 
 <!-- sase:referenced-by:end -->

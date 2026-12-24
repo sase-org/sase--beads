@@ -47,8 +47,10 @@ keys: carry the assigned bead on every agent row (sase-core and sase), choose th
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-24c.1.2][1] | Need the phase scope and design file | 2 |
 | read-by | [agent:sase-24c.1.3][2] | Need sibling phase status | 1 |
+| read-by | [agent:sase-24c.1.4][3] | Context for phase proof sase-24c.1.4 | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24c.1.2/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24c.1.3/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24c.1.4/README.md
 
 <!-- sase:referenced-by:end -->
