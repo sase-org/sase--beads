@@ -1,0 +1,11 @@
+{
+  "schema_version": 1,
+  "project_id": "gh_sase-org__sase",
+  "epic_id": "sase-249.1",
+  "close_token": "sase-249.1.6:sase-249.1:000084:issue_closed:sase-249.1.6:2ea23656063c3fb5b5097b75889bd38eb73ff791f6ad6c4667e1c209aab73f7d",
+  "owner_machine": "athena",
+  "proc_id": "epic-recovery-2833b0563a0174c20bcce44e5cf8b9891c97ce5e9f7e8e10e17283dffd0d5a5b",
+  "request_fingerprint": "epic-recovery:2833b0563a0174c20bcce44e5cf8b9891c97ce5e9f7e8e10e17283dffd0d5a5b",
+  "activation_generation": 1,
+  "created_at": "2026-12-24T23:15:28Z"
+}
