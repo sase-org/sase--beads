@@ -70,8 +70,10 @@ Known limits:
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-249.1.3.1.5][1] | Check for changes before closing | 2 |
+| read-by | [agent:sase-249.1.3.1.4][1] | Check what the parallel members phase owns | 1 |
+| read-by | [agent:sase-249.1.3.1.5][2] | Check for changes before closing | 2 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.5/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.4/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.5/README.md
 
 <!-- sase:referenced-by:end -->

@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/stop_canceled_bead_agents.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/stop_canceled_bead_agents.md
 
@@ -40,11 +40,13 @@ Give SASE and Bob one retryable way to stop the right turns, save their work and
 | read-by | [agent:sase-249.1.3.1.1][1] | Need epic decisions and notes | 1 |
 | read-by | [agent:sase-249.1.3.1.2][2] | Need epic decisions and notes | 1 |
 | read-by | [agent:sase-249.1.3.1.3][3] | Need epic decisions and phase statuses | 1 |
-| read-by | [agent:sase-249.1.3.1.5][4] | Need epic decisions and sibling phase results for the members phase | 1 |
+| read-by | [agent:sase-249.1.3.1.4][4] | Parent epic decisions and notes | 1 |
+| read-by | [agent:sase-249.1.3.1.5][5] | Need epic decisions and sibling phase results for the members phase | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.1/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.2/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.3/README.md
-[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.5/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.4/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.5/README.md
 
 <!-- sase:referenced-by:end -->

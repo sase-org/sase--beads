@@ -104,7 +104,7 @@ flowchart TD
 | [bbugyi200.athena.sase-249.1.3.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.3/README.md) | [sase-249.1.3.1.3](sase-249.1.3.1.3.md) | 1 |
 | [bbugyi200.athena.sase-249.1.3.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.4/README.md) | [sase-249.1.3.1.4](sase-249.1.3.1.4.md) | 1 |
 | [bbugyi200.athena.sase-249.1.3.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.5/README.md) | [sase-249.1.3.1.5](sase-249.1.3.1.5.md) | 1 |
-| [bbugyi200.athena.sase-249.1.3.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.6/README.md) | [sase-249.1.3.1.6](sase-249.1.3.1.6.md) | 0 |
+| [bbugyi200.athena.sase-249.1.3.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.6/README.md) | [sase-249.1.3.1.6](sase-249.1.3.1.6.md) | 1 |
 | [bbugyi200.athena.sase-249.1.3.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.land/README.md) | [sase-249.1.3.1](sase-249.1.3.1.md) | 0 |
 | [bbugyi200.athena.sase-249.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.4/README.md) | [sase-249.1.4](sase-249.1.4.md) | 0 |
 | [bbugyi200.athena.sase-249.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.5/README.md) | [sase-249.1.5](sase-249.1.5.md) | 0 |
@@ -123,6 +123,7 @@ flowchart TD
 | sase | [`a1c6dd9`](https://github.com/sase-org/sase/commit/a1c6dd9a2e3e22aa9ca687906654280b45487c47) | feat(bead): save a stopped agent's work before its workspace is reused | [sase-249.1.3.1.2](sase-249.1.3.1.2.md) | 2026-12-24 08:10:15 EST |
 | sase | [`fca90e5`](https://github.com/sase-org/sase/commit/fca90e5a91182f68ee6e568ceb26883f3c76cff1) | feat(bead): stop the gates and monitors of a canceled bead | [sase-249.1.3.1.5](sase-249.1.3.1.5.md) | 2026-12-24 09:10:51 EST |
 | sase | [`6dc3dd8`](https://github.com/sase-org/sase/commit/6dc3dd8bca980bb4cdfc5052e7baa504ae6212aa) | feat(bead): stop a canceled bead's agents without interrupting a commit | [sase-249.1.3.1.4](sase-249.1.3.1.4.md) | 2026-12-24 10:56:55 EST |
+| sase | [`7ea9854`](https://github.com/sase-org/sase/commit/7ea9854cdf4aa37fe975af61accefba1e1337806) | feat(bead): stop everybody behind a canceled bead in one repeatable call | [sase-249.1.3.1.6](sase-249.1.3.1.6.md) | 2026-12-24 13:04:37 EST |
 
 <!-- sase:referenced-by:start -->
 

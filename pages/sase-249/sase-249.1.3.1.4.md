@@ -46,6 +46,9 @@ Known limits
 
 Verified: 76 new tests with real core verdicts, Git repositories, claims and processes cover both race orders with a real runner process, a hijack before and after, every runner state, a late release, PID reuse, a refused signal, surviving children, a close deadline, and a crash after each step with and without a reopened bead. Breaking 27 safeguards one at a time made at least one test fail each time. Final sase tool run check (6e73a8acabadfd074221517e0a8f87e0): every lint stage passed, 21507 tests passed, and 3 disk-footprint tests failed, which fail the same way on the clean base a1c6dd9a2e (sase-22r). Not tried with a live agent, because the setting is off.
 
+[2026-12-24T15:58:27Z · sase-249.1.3.1.4] PROPOSED FOLLOW-UP: a test race in tests/fakey/test_bead_change_e2e.py::test_an_interrupt_starts_one_follow_up_however_the_command_ends[when noted] — it failed once in the conflict-repair gate (tool run 6dfbfec924ed5e9fbfe7c63151df420e) at line 249, `prompt.index(HEADING)`: ValueError: substring not found. Not caused by this phase. The test releases the command once `note_is_saved` finds the note in the person's own clone, which is before the note is pushed. If the monitor settles before the push lands, the follow-up reads the shared store without the note, and its prompt has no BEAD CHANGED block. Rate: 1 failure in the gate; then 0 of 21 on this change and 0 of 19 on clean fca90e5a91 without any delay. Forced: a 10 s sleep before the one push that carries the note, in src/sase/bead/_sync_worker_run.py, gives the same error at the same line 2 of 2 times on clean fca90e5a91 and 2 of 2 on this change. Suggested fix: wait until the shared store has the note before releasing the command, and decide whether a follow-up that starts in that window should also lead with the note.
+Also seen in that gate: tests/ace/tui/widgets/test_completion_add_key.py::test_cold_project_catalog_shows_no_hints (load_project_tag_catalog called 4 times). Triage calls it KNOWN but names no owner. It passed 5 of 5 reruns of the file on each tree; cause not found.
+
 ## Dependencies
 
 - **Depends on:** [sase-249.1.3.1.1](sase-249.1.3.1.1.md) ✓ · ⧖ 2026-12-24
@@ -70,8 +73,10 @@ Verified: 76 new tests with real core verdicts, Git repositories, claims and pro
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-249.1.3.1.5][1] | Need epic decisions and sibling phase results for the members phase | 1 |
+| read-by | [agent:sase-249.1.3.1.4][1] | Look for new notes or changes before closing | 3 |
+| read-by | [agent:sase-249.1.3.1.5][2] | Need epic decisions and sibling phase results for the members phase | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.5/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.4/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.3.1.5/README.md
 
 <!-- sase:referenced-by:end -->
