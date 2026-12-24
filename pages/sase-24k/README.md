@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / sase-24k
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `research.sase-24k.plan` · **Size:** large
 **Created:** 2026-12-24 08:58:46 EST
 
 ## Bob Task
@@ -50,5 +50,57 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["sase-24k: Add excellent support for bob task bead link mirroring! [open]"]
+    n0["sase-24k: Add excellent support for bob task bead link mirroring! [in_progress]"]
+    n1["sase-24k.1: Carry a Bob task's links onto its bead [in_progress]"]
+    n2["sase-24k.1.1: Bead pages and link checks understand other projects' beads [closed]"]
+    n3["sase-24k.1.2: Bob reports link labels and reads archived tasks [closed]"]
+    n4["sase-24k.1.3: Linked tasks with beads become bead links [in_progress]"]
+    n5["sase-24k.1.4: The Linked Tasks section [in_progress]"]
+    n6["sase-24k.1.5: Copies of linked tasks that have no bead [in_progress]"]
+    n7["sase-24k.1.6: Links that arrive after dispatch [in_progress]"]
+    n0 --> n1
+    n1 --> n2
+    n1 --> n3
+    n1 --> n4
+    n1 --> n5
+    n1 --> n6
+    n1 --> n7
+    n2 -.-> n4
+    n3 -.-> n5
+    n3 -.-> n7
+    n4 -.-> n5
+    n5 -.-> n6
+    n6 -.-> n7
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-24k.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24k.1.1/README.md) | [sase-24k.1.1](sase-24k.1.1.md) | 0 |
+| [bbugyi200.athena.sase-24k.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24k.1.2/README.md) | [sase-24k.1.2](sase-24k.1.2.md) | 0 |
+| [bbugyi200.athena.sase-24k.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24k.1.3/README.md) | [sase-24k.1.3](sase-24k.1.3.md) | 0 |
+| [bbugyi200.athena.sase-24k.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24k.1.4/README.md) | [sase-24k.1.4](sase-24k.1.4.md) | 0 |
+| [bbugyi200.athena.sase-24k.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24k.1.5/README.md) | [sase-24k.1.5](sase-24k.1.5.md) | 0 |
+| [bbugyi200.athena.sase-24k.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24k.1.6/README.md) | [sase-24k.1.6](sase-24k.1.6.md) | 0 |
+| [bbugyi200.athena.sase-24k.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24k.1.land/README.md) | [sase-24k.1](sase-24k.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.sase-24k.cdx][1] | Check specifically if the example Bob link to bob-cli-15m persisted as a typed edge | 2 |
+| read-by | [agent:research.sase-24k.cld][2] | Research task for this bead | 1 |
+| read-by | [agent:research.sase-24k.final][3] | Lead research: read the task brief | 1 |
+| read-by | [agent:research.sase-24k.gem][4] | Inspect the full sase-24k task bead details | 1 |
+| read-by | [agent:research.sase-24k.grk][5] | Need the bob task link mirroring bead, including bob_task and relation context | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-24k.cdx/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-24k.cld/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-24k.final/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-24k.gem/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-24k.grk/README.md
+
+<!-- sase:referenced-by:end -->

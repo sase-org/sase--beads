@@ -7,6 +7,24 @@
 **Created:** 2026-12-24 10:22:02 EST
 **Plan:** [202612/bob\_task\_link\_mirroring.md](https://github.com/sase-org/sase--plans/blob/main/202612/bob_task_link_mirroring.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/bob_task_link_mirroring.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202612/bob_task_link_mirroring.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Every `bob` bead shows the tasks its Bob task is linked to, in Bob's own words. A linked task with a bead becomes a working bead link, one without a bead is copied when it has more than a title, and links added later still arrive.
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-24k.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24k.1.land/README.md) | [sase-24k.1](sase-24k.1.md) | 0 |

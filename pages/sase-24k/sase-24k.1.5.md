@@ -15,3 +15,9 @@ snapshots: in sase-bob, attach a Markdown copy of each linked task that has no b
 
 - **Depends on:** [sase-24k.1.4](sase-24k.1.4.md) ◐ · ⧖ 2026-12-24
 - **Blocks:** [sase-24k.1.6](sase-24k.1.6.md) ◐ · ⧖ 2026-12-24
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-24k.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24k.1.5/README.md) | [sase-24k.1.5](sase-24k.1.5.md) | 0 |
