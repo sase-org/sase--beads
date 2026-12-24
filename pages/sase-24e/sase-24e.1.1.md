@@ -22,3 +22,15 @@ sase-surfaces: give sections that are not quoted data their own lead-in in the s
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.sase-24e.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-24e.1.1/README.md) | [sase-24e.1.1](sase-24e.1.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-24e.1.1][1] | Need the phase scope and design file | 3 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-24e.1.1/README.md
+
+<!-- sase:referenced-by:end -->

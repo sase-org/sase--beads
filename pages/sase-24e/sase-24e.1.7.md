@@ -20,3 +20,15 @@ bridge-surfaces: carry the instructions into `#bob` prompts, `sase bob claim`, `
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.sase-24e.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-24e.1.7/README.md) | [sase-24e.1.7](sase-24e.1.7.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-24e.1.5][1] | Know what the next phase owns | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-24e.1.5/README.md
+
+<!-- sase:referenced-by:end -->

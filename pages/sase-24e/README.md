@@ -53,7 +53,7 @@ flowchart TD
     n2["sase-24e.1.1: Show followable sections correctly in sase [closed]"]
     n3["sase-24e.1.2: Read and report agent_instructions in bob-cli [closed]"]
     n4["sase-24e.1.3: Card chip and editor row in bob-plugins [closed]"]
-    n5["sase-24e.1.4: Stop agents from writing the property [in_progress]"]
+    n5["sase-24e.1.4: Stop agents from writing the property [closed]"]
     n6["sase-24e.1.5: Put the instructions on the bead in sase-bob [closed]"]
     n7["sase-24e.1.6: Settings row in bob-cli [in_progress]"]
     n8["sase-24e.1.7: Prompt, claim, mirror and preview in sase-bob [in_progress]"]
@@ -80,16 +80,10 @@ flowchart TD
 | [bbugyi200.apollo.sase-24e.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-24e.1.2/README.md) | [sase-24e.1.2](sase-24e.1.2.md) | 0 |
 | [bbugyi200.apollo.sase-24e.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-24e.1.3/README.md) | [sase-24e.1.3](sase-24e.1.3.md) | 0 |
 | [bbugyi200.apollo.sase-24e.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-24e.1.4/README.md) | [sase-24e.1.4](sase-24e.1.4.md) | 0 |
-| [bbugyi200.apollo.sase-24e.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-24e.1.5/README.md) | [sase-24e.1.5](sase-24e.1.5.md) | 1 |
+| [bbugyi200.apollo.sase-24e.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-24e.1.5/README.md) | [sase-24e.1.5](sase-24e.1.5.md) | 0 |
 | [bbugyi200.apollo.sase-24e.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-24e.1.6/README.md) | [sase-24e.1.6](sase-24e.1.6.md) | 0 |
 | [bbugyi200.apollo.sase-24e.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-24e.1.7/README.md) | [sase-24e.1.7](sase-24e.1.7.md) | 0 |
 | [bbugyi200.apollo.sase-24e.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-24e.1.land/README.md) | [sase-24e.1](sase-24e.1.md) | 0 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| sase-bob | [`sase-bob@7c9e8b5`](https://github.com/bobs-org/sase-bob/commit/7c9e8b531303ccb69b7aa4ea4fb9f16fec03d19a) | feat(dispatch): put inherited agent instructions on the bead | [sase-24e.1.5](sase-24e.1.5.md) | 2026-12-24 01:39:10 EST |
 
 <!-- sase:referenced-by:start -->
 
