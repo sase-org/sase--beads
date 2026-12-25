@@ -44,7 +44,9 @@ bob: in sase-bob, close the bead once a canceled task stays canceled across a va
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-249.1.5][1] | Check notes and state before closing | 4 |
+| read-by | [agent:sase-249.1.6][2] | See what the previous phase delivered for the Obsidian path | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.5/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.6/README.md
 
 <!-- sase:referenced-by:end -->

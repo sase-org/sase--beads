@@ -36,7 +36,9 @@ show: in bob-plugins, add the "Also stops" line to the cancel step, the stopping
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-249.1.5][1] | See the dependent phase's scope boundary | 1 |
+| read-by | [agent:sase-249.1.6][2] | Confirm the close | 3 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.5/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.6/README.md
 
 <!-- sase:referenced-by:end -->

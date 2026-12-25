@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-249
 
-**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `research.sase-249.plan` · **Size:** large
-**Created:** 2026-12-23 18:22:09 EST
+**Created:** 2026-12-23 18:22:09 EST · **Closed:** 2026-12-25 08:31:48 EST
 
 ## Bob Task
 
@@ -44,8 +44,8 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["sase-249: Canceling an Obsidian task should cancel the bead, which should kill the corresponding agent(s)! [in_progress]"]
-    n1["sase-249.1: Canceling a bead stops its agents [in_progress]"]
+    n0["sase-249: Canceling an Obsidian task should cancel the bead, which should kill the corresponding agent(s)! [closed]"]
+    n1["sase-249.1: Canceling a bead stops its agents [closed]"]
     n2["sase-249.1.1: Know which agents a cancel covers [closed]"]
     n3["sase-249.1.2: Start nothing new for a canceled bead [closed]"]
     n4["sase-249.1.3: Stop the agents and save their work [closed]"]
@@ -109,7 +109,7 @@ flowchart TD
 | [bbugyi200.athena.sase-249.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.4/README.md) | [sase-249.1.4](sase-249.1.4.md) | 1 |
 | [bbugyi200.athena.sase-249.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.5/README.md) | [sase-249.1.5](sase-249.1.5.md) | 2 |
 | [bbugyi200.athena.sase-249.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.6/README.md) | [sase-249.1.6](sase-249.1.6.md) | 0 |
-| [bbugyi200.athena.sase-249.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-249.1.land/README.md) | [sase-249.1](sase-249.1.md) | 0 |
+| [bbugyi200.athena.sase-249.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-249.1.land.md) | [sase-249.1](sase-249.1.md) | 1 |
 
 ## Commits
 
@@ -128,6 +128,7 @@ flowchart TD
 | sase | [`a729927`](https://github.com/sase-org/sase/commit/a7299270ba0ac3fb4d4a2f2f742d254b21ddc8a5) | feat(bead): stop a bead's agents when a person cancels it | [sase-249.1.4](sase-249.1.4.md) | 2026-12-24 16:00:18 EST |
 | sase | [`0f13f9a`](https://github.com/sase-org/sase/commit/0f13f9a48ecb6da5b4e5840c9ea0f84f3978dadf) | feat(bead): make a bead that an agent claims its launch bead | [sase-249.1.5](sase-249.1.5.md) | 2026-12-24 17:38:25 EST |
 | sase-bob | [`sase-bob@0fbc852`](https://github.com/bobs-org/sase-bob/commit/0fbc8526d73e4ddb2b733ff40ca895143a38dd51) | feat(dispatch): cancel the bead when its Bob task is canceled | [sase-249.1.5](sase-249.1.5.md) | 2026-12-24 17:39:21 EST |
+| sase | [`87312d3`](https://github.com/sase-org/sase/commit/87312d38169c699d415a46d2402b379aa03813a6) | fix(bead): stop an agent that a person relaunched when its bead is canceled | [sase-249.1](sase-249.1.md) | 2026-12-25 09:32:14 EST |
 
 <!-- sase:referenced-by:start -->
 
