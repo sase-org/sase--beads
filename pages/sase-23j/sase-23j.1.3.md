@@ -54,7 +54,7 @@ WATCH: same script and deadline (16:59 UTC Dec 24), --until train, now with --re
 
 [2026-12-23T22:12:56Z · sase-23j.1.3--9] Dec 23 22:15 UTC, sase-23j.1.3--9. DONE: the monitor interrupt repair landed as 0da578002c337086473591c5820c01777904f0d5, the current master tip, and Master Gate https://github.com/sase-org/sase/actions/runs/51446013754 passed all 11 jobs on it. Posted on sase-23j
 
-… and 11145 more characters
+… and 13431 more characters
 
 ## Dependencies
 
@@ -65,7 +65,7 @@ WATCH: same script and deadline (16:59 UTC Dec 24), --until train, now with --re
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-23j.1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md) | [sase-23j.1.3](sase-23j.1.3.md) | 8 |
+| [bbugyi200.athena.sase-23j.1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md) | [sase-23j.1.3](sase-23j.1.3.md) | 9 |
 
 ## Commits
 
@@ -79,6 +79,7 @@ WATCH: same script and deadline (16:59 UTC Dec 24), --until train, now with --re
 | sase | [`4f1f90a`](https://github.com/sase-org/sase/commit/4f1f90a2c75256062cebf24c40f76fea94a89ff0) | test(ace): wait for bead rows before following a link | [sase-23j.1.3](sase-23j.1.3.md) | 2026-12-24 04:17:39 EST |
 | sase-core | [`sase-core@022cbcd`](https://github.com/sase-org/sase-core/commit/022cbcdc89714230a4ffc2554401427cbf5d49c6) | refactor: clear the Clippy errors that Rust 1.101 adds | [sase-23j.1.3](sase-23j.1.3.md) | 2026-12-24 14:06:09 EST |
 | sase | [`f36653c`](https://github.com/sase-org/sase/commit/f36653c33ee42cc00cf4af409995b1f8135af961) | fix(llm-provider): keep agent invocation out of TUI startup | [sase-23j.1.3](sase-23j.1.3.md) | 2026-12-24 14:06:44 EST |
+| sase | [`b3c5a94`](https://github.com/sase-org/sase/commit/b3c5a940274e33f669dd68cf36a7bd2c9f1f2922) | test: point staged custody consumers at the renamed helper | [sase-23j.1.3](sase-23j.1.3.md) | 2026-12-25 09:08:50 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -92,6 +93,7 @@ WATCH: same script and deadline (16:59 UTC Dec 24), --until train, now with --re
 | read-by | [agent:sase-23j.1.3--8][1] | Continue carry-release from its latest note | 1 |
 | read-by | [agent:sase-23j.1.3--d][1] | Check this phase's own latest notes before taking ownership of the Gate timeout | 1 |
 | read-by | [agent:sase-23j.1.3--e][1] | Confirm the state note | 2 |
+| read-by | [agent:sase-23j.1.3--g][1] | Resume carry-release from its latest note | 3 |
 | read-by | [agent:sase-23k.1.land][2] | Find the owner of the startup import budget failure before filing anything | 1 |
 | read-by | [agent:sase-23l.land][3] | Find who owns the test_bead_change_e2e gate failure before landing a fix | 1 |
 
