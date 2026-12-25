@@ -54,7 +54,7 @@ WATCH: same script and deadline (16:59 UTC Dec 24), --until train, now with --re
 
 [2026-12-23T22:12:56Z · sase-23j.1.3--9] Dec 23 22:15 UTC, sase-23j.1.3--9. DONE: the monitor interrupt repair landed as 0da578002c337086473591c5820c01777904f0d5, the current master tip, and Master Gate https://github.com/sase-org/sase/actions/runs/51446013754 passed all 11 jobs on it. Posted on sase-23j
 
-… and 17089 more characters
+… and 18267 more characters
 
 ## Dependencies
 
@@ -65,7 +65,7 @@ WATCH: same script and deadline (16:59 UTC Dec 24), --until train, now with --re
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-23j.1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md) | [sase-23j.1.3](sase-23j.1.3.md) | 11 |
+| [bbugyi200.athena.sase-23j.1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md) | [sase-23j.1.3](sase-23j.1.3.md) | 12 |
 
 ## Commits
 
@@ -82,6 +82,7 @@ WATCH: same script and deadline (16:59 UTC Dec 24), --until train, now with --re
 | sase | [`b3c5a94`](https://github.com/sase-org/sase/commit/b3c5a940274e33f669dd68cf36a7bd2c9f1f2922) | test: point staged custody consumers at the renamed helper | [sase-23j.1.3](sase-23j.1.3.md) | 2026-12-25 09:08:50 EST |
 | sase | [`191388f`](https://github.com/sase-org/sase/commit/191388f33f80419d1c198f8fe5d3374a568235d4) | fix(commit): keep agent metadata readable while a commit updates it | [sase-23j.1.3](sase-23j.1.3.md) | 2026-12-25 10:47:42 EST |
 | sase | [`f9e5d30`](https://github.com/sase-org/sase/commit/f9e5d30496036dd7091a8c963fbb729119af6ce8) | test(mobile): stop patched helpers from leaking into other tests | [sase-23j.1.3](sase-23j.1.3.md) | 2026-12-25 14:41:07 EST |
+| sase | [`033ee5e`](https://github.com/sase-org/sase/commit/033ee5e0109aa41886e87c6ea80c88a32fefa37f) | test(tui): pin the range clock in the late Statistics worker tests | [sase-23j.1.3](sase-23j.1.3.md) | 2026-12-25 16:21:27 EST |
 
 <!-- sase:referenced-by:start -->
 
