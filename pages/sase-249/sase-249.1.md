@@ -80,13 +80,14 @@ The land agent's results in note 2 stand.
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-249.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-249.1.land.md) | [sase-249.1](sase-249.1.md) | 1 |
+| [bbugyi200.athena.sase-249.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-249.1.land.md) | [sase-249.1](sase-249.1.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`87312d3`](https://github.com/sase-org/sase/commit/87312d38169c699d415a46d2402b379aa03813a6) | fix(bead): stop an agent that a person relaunched when its bead is canceled | [sase-249.1](sase-249.1.md) | 2026-12-25 09:32:14 EST |
+| sase--plans | [`sase--plans@cad9861`](https://github.com/sase-org/sase--plans/commit/cad9861d43bf3c6ea09bc17ca2bdd71725097804) | docs(plan): mark the canceled bead epic done | [sase-249.1](sase-249.1.md) | 2026-12-25 09:34:34 EST |
 
 <!-- sase:referenced-by:start -->
 
