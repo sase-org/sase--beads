@@ -54,7 +54,7 @@ WATCH: same script and deadline (16:59 UTC Dec 24), --until train, now with --re
 
 [2026-12-23T22:12:56Z · sase-23j.1.3--9] Dec 23 22:15 UTC, sase-23j.1.3--9. DONE: the monitor interrupt repair landed as 0da578002c337086473591c5820c01777904f0d5, the current master tip, and Master Gate https://github.com/sase-org/sase/actions/runs/51446013754 passed all 11 jobs on it. Posted on sase-23j
 
-… and 13431 more characters
+… and 15951 more characters
 
 ## Dependencies
 
@@ -65,7 +65,7 @@ WATCH: same script and deadline (16:59 UTC Dec 24), --until train, now with --re
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-23j.1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md) | [sase-23j.1.3](sase-23j.1.3.md) | 9 |
+| [bbugyi200.athena.sase-23j.1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md) | [sase-23j.1.3](sase-23j.1.3.md) | 10 |
 
 ## Commits
 
@@ -80,6 +80,7 @@ WATCH: same script and deadline (16:59 UTC Dec 24), --until train, now with --re
 | sase-core | [`sase-core@022cbcd`](https://github.com/sase-org/sase-core/commit/022cbcdc89714230a4ffc2554401427cbf5d49c6) | refactor: clear the Clippy errors that Rust 1.101 adds | [sase-23j.1.3](sase-23j.1.3.md) | 2026-12-24 14:06:09 EST |
 | sase | [`f36653c`](https://github.com/sase-org/sase/commit/f36653c33ee42cc00cf4af409995b1f8135af961) | fix(llm-provider): keep agent invocation out of TUI startup | [sase-23j.1.3](sase-23j.1.3.md) | 2026-12-24 14:06:44 EST |
 | sase | [`b3c5a94`](https://github.com/sase-org/sase/commit/b3c5a940274e33f669dd68cf36a7bd2c9f1f2922) | test: point staged custody consumers at the renamed helper | [sase-23j.1.3](sase-23j.1.3.md) | 2026-12-25 09:08:50 EST |
+| sase | [`191388f`](https://github.com/sase-org/sase/commit/191388f33f80419d1c198f8fe5d3374a568235d4) | fix(commit): keep agent metadata readable while a commit updates it | [sase-23j.1.3](sase-23j.1.3.md) | 2026-12-25 10:47:42 EST |
 
 <!-- sase:referenced-by:start -->
 

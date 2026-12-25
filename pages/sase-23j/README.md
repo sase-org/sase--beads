@@ -66,7 +66,7 @@ Core master c0cf26751ad63b82d1c252ef43d7d96a5d130c98 passed https://github.com/s
 
 Tip 45b09b890e47f2364e789cf505fe1dfbac8d47cc https://github.com/sase-org/sase/actions/runs/51302792799 still running. Measured 11,367,251 byte
 
-… and 232892 more characters
+… and 245411 more characters
 
 ## Lineage
 
@@ -95,7 +95,7 @@ flowchart TD
 | [bbugyi200.athena.sase-23j](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.md) | [sase-23j](README.md) | 0 |
 | [bbugyi200.athena.sase-23j.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23j.1.1/README.md) | [sase-23j.1.1](sase-23j.1.1.md) | 1 |
 | [bbugyi200.athena.sase-23j.1.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.2.md) | [sase-23j.1.2](sase-23j.1.2.md) | 0 |
-| [bbugyi200.athena.sase-23j.1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md) | [sase-23j.1.3](sase-23j.1.3.md) | 9 |
+| [bbugyi200.athena.sase-23j.1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md) | [sase-23j.1.3](sase-23j.1.3.md) | 10 |
 | [bbugyi200.athena.sase-23j.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23j.1.4/README.md) | [sase-23j.1.4](sase-23j.1.4.md) | 0 |
 | [bbugyi200.athena.sase-23j.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23j.1.land/README.md) | [sase-23j.1](sase-23j.1.md) | 0 |
 
@@ -113,6 +113,7 @@ flowchart TD
 | sase-core | [`sase-core@022cbcd`](https://github.com/sase-org/sase-core/commit/022cbcdc89714230a4ffc2554401427cbf5d49c6) | refactor: clear the Clippy errors that Rust 1.101 adds | [sase-23j.1.3](sase-23j.1.3.md) | 2026-12-24 14:06:09 EST |
 | sase | [`f36653c`](https://github.com/sase-org/sase/commit/f36653c33ee42cc00cf4af409995b1f8135af961) | fix(llm-provider): keep agent invocation out of TUI startup | [sase-23j.1.3](sase-23j.1.3.md) | 2026-12-24 14:06:44 EST |
 | sase | [`b3c5a94`](https://github.com/sase-org/sase/commit/b3c5a940274e33f669dd68cf36a7bd2c9f1f2922) | test: point staged custody consumers at the renamed helper | [sase-23j.1.3](sase-23j.1.3.md) | 2026-12-25 09:08:50 EST |
+| sase | [`191388f`](https://github.com/sase-org/sase/commit/191388f33f80419d1c198f8fe5d3374a568235d4) | fix(commit): keep agent metadata readable while a commit updates it | [sase-23j.1.3](sase-23j.1.3.md) | 2026-12-25 10:47:42 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -130,14 +131,16 @@ flowchart TD
 | read-by | [agent:sase-23j.1.3--e][3] | Read notes after 94 | 8 |
 | read-by | [agent:sase-23j.1.3--g][3] | Read notes after #127 | 5 |
 | read-by | [agent:sase-23l.land][4] | Find who owns the test_bead_change_e2e gate failure before landing a fix | 1 |
-| read-by | [agent:sase-24c.1.4][5] | Check where to report the repaired flaky test | 1 |
-| read-by | [agent:toobig-cd.repo_handler_common.0][6] | Check whether the parent CI repair epic already covers the import budget overrun | 1 |
+| read-by | [agent:sase-249.1.land--code][5] | Confirm it still owns the _continuation import repair | 1 |
+| read-by | [agent:sase-24c.1.4][6] | Check where to report the repaired flaky test | 1 |
+| read-by | [agent:toobig-cd.repo_handler_common.0][7] | Check whether the parent CI repair epic already covers the import budget overrun | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23j.1.1/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md
 [4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23l.land/README.md
-[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24c.1.4/README.md
-[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.toobig-cd.repo_handler_common.0/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-249.1.land.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-24c.1.4/README.md
+[7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.toobig-cd.repo_handler_common.0/README.md
 
 <!-- sase:referenced-by:end -->
