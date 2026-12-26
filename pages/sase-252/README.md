@@ -50,7 +50,7 @@ flowchart TD
     n4["sase-252.1.11: Guide and the reboot alias [in_progress]"]
     n5["sase-252.1.2: One rule for what comes back [closed]"]
     n6["sase-252.1.3: Never launch a paused phase twice [closed]"]
-    n7["sase-252.1.4: A shutdown stops erasing the evidence [in_progress]"]
+    n7["sase-252.1.4: A shutdown stops erasing the evidence [closed]"]
     n8["sase-252.1.5: Bring back everything that was waiting [in_progress]"]
     n9["sase-252.1.6: Hand over commands that were cut off [in_progress]"]
     n10["sase-252.1.7: Pause working agents and continue them [in_progress]"]
@@ -89,9 +89,9 @@ flowchart TD
 | [bbugyi200.athena.sase-252.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.1/README.md) | [sase-252.1.1](sase-252.1.1.md) | 1 |
 | [bbugyi200.athena.sase-252.1.10](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.10/README.md) | [sase-252.1.10](sase-252.1.10.md) | 0 |
 | [bbugyi200.athena.sase-252.1.11](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.11/README.md) | [sase-252.1.11](sase-252.1.11.md) | 0 |
-| [bbugyi200.athena.sase-252.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.2/README.md) | [sase-252.1.2](sase-252.1.2.md) | 1 |
+| [bbugyi200.athena.sase-252.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.2/README.md) | [sase-252.1.2](sase-252.1.2.md) | 2 |
 | [bbugyi200.athena.sase-252.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.3/README.md) | [sase-252.1.3](sase-252.1.3.md) | 1 |
-| [bbugyi200.athena.sase-252.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.4/README.md) | [sase-252.1.4](sase-252.1.4.md) | 0 |
+| [bbugyi200.athena.sase-252.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.4/README.md) | [sase-252.1.4](sase-252.1.4.md) | 1 |
 | [bbugyi200.athena.sase-252.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5/README.md) | [sase-252.1.5](sase-252.1.5.md) | 0 |
 | [bbugyi200.athena.sase-252.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.6/README.md) | [sase-252.1.6](sase-252.1.6.md) | 0 |
 | [bbugyi200.athena.sase-252.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7/README.md) | [sase-252.1.7](sase-252.1.7.md) | 0 |
@@ -104,8 +104,10 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`c2f4440`](https://github.com/sase-org/sase/commit/c2f4440d234981ed49fd14d886e1d159f2fb7dd8) | fix(bead): never launch a phase that is held for recovery twice | [sase-252.1.3](sase-252.1.3.md) | 2026-12-26 12:31:45 EST |
+| sase-core | [`sase-core@5e4d03f`](https://github.com/sase-org/sase-core/commit/5e4d03fbe0e10f5d045181a85ef1ea13951f0623) | feat(machine-restart): decide which agents come back after a restart | [sase-252.1.2](sase-252.1.2.md) | 2026-12-26 13:22:15 EST |
 | sase | [`35f95fc`](https://github.com/sase-org/sase/commit/35f95fcafb71ae138062d1b5dc1114d41ad7d265) | feat(core): add the machine-restart facade | [sase-252.1.2](sase-252.1.2.md) | 2026-12-26 13:23:29 EST |
 | sase | [`fe7f2fa`](https://github.com/sase-org/sase/commit/fe7f2fae5ecf6fdb80ac52efce8e088589237da8) | feat(agent): record every deliberate stop before the signal | [sase-252.1.1](sase-252.1.1.md) | 2026-12-26 14:10:35 EST |
+| sase | [`6e73fa5`](https://github.com/sase-org/sase/commit/6e73fa58e3f7529df5d207499969b6235dfc868b) | feat(agent): keep the records of agents that a shutdown cuts off | [sase-252.1.4](sase-252.1.4.md) | 2026-12-26 16:49:29 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -116,9 +118,11 @@ flowchart TD
 | read-by | [agent:research.sase-252.final][1] | Lead research for this bead: read the task and any feedback | 1 |
 | read-by | [agent:research.sase-252.gem][2] | Read full bead sase-252 context for research | 1 |
 | read-by | [agent:research.sase-252.grk][3] | Read the seamless reboot bead before designing the feature | 1 |
+| read-by | [agent:research.sase-254.final][4] | Check overlap between seamless reboots and the Mac update/restart work | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-252.final/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-252.gem/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-252.grk/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-254.final/README.md
 
 <!-- sase:referenced-by:end -->
