@@ -14,3 +14,9 @@ rules: add the pure sase-core rule that decides what happens to each agent befor
 ## Dependencies
 
 - **Blocks:** [sase-252.1.5](sase-252.1.5.md) ◐ · ⧖ 2026-12-26
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-252.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.2/README.md) | [sase-252.1.2](sase-252.1.2.md) | 0 |

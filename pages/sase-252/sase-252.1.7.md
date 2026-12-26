@@ -15,3 +15,9 @@ pause: add a reboot-labelled hijack hold with a verified snapshot, hold agents c
 
 - **Depends on:** [sase-252.1.5](sase-252.1.5.md) ◐ · ⧖ 2026-12-26
 - **Blocks:** [sase-252.1.8](sase-252.1.8.md) ◐ · ⧖ 2026-12-26
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-252.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7/README.md) | [sase-252.1.7](sase-252.1.7.md) | 0 |

@@ -15,3 +15,9 @@ tui: add Reboot to the Q menu and command palette, the preview and live checklis
 
 - **Blocks:** [sase-252.1.11](sase-252.1.11.md) ◐ · ⧖ 2026-12-26
 - **Depends on:** [sase-252.1.8](sase-252.1.8.md) ◐ · ⧖ 2026-12-26
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-252.1.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.9/README.md) | [sase-252.1.9](sase-252.1.9.md) | 0 |

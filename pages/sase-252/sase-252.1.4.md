@@ -15,3 +15,9 @@ records: when an agent or watched command is told to exit and nobody asked for i
 
 - **Depends on:** [sase-252.1.1](sase-252.1.1.md) ◐ · ⧖ 2026-12-26
 - **Blocks:** [sase-252.1.5](sase-252.1.5.md) ◐ · ⧖ 2026-12-26
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-252.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.4/README.md) | [sase-252.1.4](sase-252.1.4.md) | 0 |

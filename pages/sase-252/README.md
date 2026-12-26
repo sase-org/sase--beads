@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / sase-252
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `research.sase-252.plan` · **Size:** large
 **Created:** 2026-12-26 10:48:30 EST
 
 ## Bob Task
@@ -43,5 +43,80 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["sase-252: Add support for seemless reboots from sase TUI (and command-line)! [open]"]
+    n0["sase-252: Add support for seemless reboots from sase TUI (and command-line)! [in_progress]"]
+    n1["sase-252.1: Seamless reboots [in_progress]"]
+    n2["sase-252.1.1: Every deliberate stop says so [in_progress]"]
+    n3["sase-252.1.10: Prove it with real shutdowns [in_progress]"]
+    n4["sase-252.1.11: Guide and the reboot alias [in_progress]"]
+    n5["sase-252.1.2: One rule for what comes back [in_progress]"]
+    n6["sase-252.1.3: Never launch a paused phase twice [closed]"]
+    n7["sase-252.1.4: A shutdown stops erasing the evidence [in_progress]"]
+    n8["sase-252.1.5: Bring back everything that was waiting [in_progress]"]
+    n9["sase-252.1.6: Hand over commands that were cut off [in_progress]"]
+    n10["sase-252.1.7: Pause working agents and continue them [in_progress]"]
+    n11["sase-252.1.8: The sase reboot command [in_progress]"]
+    n12["sase-252.1.9: Reboot from the TUI [in_progress]"]
+    n0 --> n1
+    n1 --> n2
+    n1 --> n3
+    n1 --> n4
+    n1 --> n5
+    n1 --> n6
+    n1 --> n7
+    n1 --> n8
+    n1 --> n9
+    n1 --> n10
+    n1 --> n11
+    n1 --> n12
+    n2 -.-> n7
+    n3 -.-> n4
+    n5 -.-> n8
+    n6 -.-> n8
+    n7 -.-> n8
+    n8 -.-> n9
+    n8 -.-> n10
+    n9 -.-> n11
+    n10 -.-> n11
+    n11 -.-> n3
+    n11 -.-> n12
+    n12 -.-> n4
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-252.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.1/README.md) | [sase-252.1.1](sase-252.1.1.md) | 0 |
+| [bbugyi200.athena.sase-252.1.10](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.10/README.md) | [sase-252.1.10](sase-252.1.10.md) | 0 |
+| [bbugyi200.athena.sase-252.1.11](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.11/README.md) | [sase-252.1.11](sase-252.1.11.md) | 0 |
+| [bbugyi200.athena.sase-252.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.2/README.md) | [sase-252.1.2](sase-252.1.2.md) | 0 |
+| [bbugyi200.athena.sase-252.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.3/README.md) | [sase-252.1.3](sase-252.1.3.md) | 1 |
+| [bbugyi200.athena.sase-252.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.4/README.md) | [sase-252.1.4](sase-252.1.4.md) | 0 |
+| [bbugyi200.athena.sase-252.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5/README.md) | [sase-252.1.5](sase-252.1.5.md) | 0 |
+| [bbugyi200.athena.sase-252.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.6/README.md) | [sase-252.1.6](sase-252.1.6.md) | 0 |
+| [bbugyi200.athena.sase-252.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7/README.md) | [sase-252.1.7](sase-252.1.7.md) | 0 |
+| [bbugyi200.athena.sase-252.1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8/README.md) | [sase-252.1.8](sase-252.1.8.md) | 0 |
+| [bbugyi200.athena.sase-252.1.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.9/README.md) | [sase-252.1.9](sase-252.1.9.md) | 0 |
+| [bbugyi200.athena.sase-252.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.land/README.md) | [sase-252.1](sase-252.1.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`c2f4440`](https://github.com/sase-org/sase/commit/c2f4440d234981ed49fd14d886e1d159f2fb7dd8) | fix(bead): never launch a phase that is held for recovery twice | [sase-252.1.3](sase-252.1.3.md) | 2026-12-26 12:31:45 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.sase-252.final][1] | Lead research for this bead: read the task and any feedback | 1 |
+| read-by | [agent:research.sase-252.gem][2] | Read full bead sase-252 context for research | 1 |
+| read-by | [agent:research.sase-252.grk][3] | Read the seamless reboot bead before designing the feature | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-252.final/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-252.gem/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-252.grk/README.md
+
+<!-- sase:referenced-by:end -->

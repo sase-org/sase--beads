@@ -15,3 +15,9 @@ proof: build a disposable virtual machine test that runs sase reboot, a plain re
 
 - **Blocks:** [sase-252.1.11](sase-252.1.11.md) ◐ · ⧖ 2026-12-26
 - **Depends on:** [sase-252.1.8](sase-252.1.8.md) ◐ · ⧖ 2026-12-26
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-252.1.10](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.10/README.md) | [sase-252.1.10](sase-252.1.10.md) | 0 |
