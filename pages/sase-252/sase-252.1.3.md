@@ -25,7 +25,13 @@ epics: make bead work preserve a phase whose agent is held for recovery, where t
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-252.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.3/README.md) | [sase-252.1.3](sase-252.1.3.md) | 0 |
+| [bbugyi200.athena.sase-252.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.3/README.md) | [sase-252.1.3](sase-252.1.3.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`c2f4440`](https://github.com/sase-org/sase/commit/c2f4440d234981ed49fd14d886e1d159f2fb7dd8) | fix(bead): never launch a phase that is held for recovery twice | [sase-252.1.3](sase-252.1.3.md) | 2026-12-26 12:31:45 EST |
 
 <!-- sase:referenced-by:start -->
 

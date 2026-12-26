@@ -89,8 +89,8 @@ flowchart TD
 | [bbugyi200.athena.sase-252.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.1/README.md) | [sase-252.1.1](sase-252.1.1.md) | 0 |
 | [bbugyi200.athena.sase-252.1.10](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.10/README.md) | [sase-252.1.10](sase-252.1.10.md) | 0 |
 | [bbugyi200.athena.sase-252.1.11](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.11/README.md) | [sase-252.1.11](sase-252.1.11.md) | 0 |
-| [bbugyi200.athena.sase-252.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.2/README.md) | [sase-252.1.2](sase-252.1.2.md) | 1 |
-| [bbugyi200.athena.sase-252.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.3/README.md) | [sase-252.1.3](sase-252.1.3.md) | 0 |
+| [bbugyi200.athena.sase-252.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.2/README.md) | [sase-252.1.2](sase-252.1.2.md) | 2 |
+| [bbugyi200.athena.sase-252.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.3/README.md) | [sase-252.1.3](sase-252.1.3.md) | 1 |
 | [bbugyi200.athena.sase-252.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.4/README.md) | [sase-252.1.4](sase-252.1.4.md) | 0 |
 | [bbugyi200.athena.sase-252.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5/README.md) | [sase-252.1.5](sase-252.1.5.md) | 0 |
 | [bbugyi200.athena.sase-252.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.6/README.md) | [sase-252.1.6](sase-252.1.6.md) | 0 |
@@ -103,7 +103,9 @@ flowchart TD
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
+| sase | [`c2f4440`](https://github.com/sase-org/sase/commit/c2f4440d234981ed49fd14d886e1d159f2fb7dd8) | fix(bead): never launch a phase that is held for recovery twice | [sase-252.1.3](sase-252.1.3.md) | 2026-12-26 12:31:45 EST |
 | sase-core | [`sase-core@5e4d03f`](https://github.com/sase-org/sase-core/commit/5e4d03fbe0e10f5d045181a85ef1ea13951f0623) | feat(machine-restart): decide which agents come back after a restart | [sase-252.1.2](sase-252.1.2.md) | 2026-12-26 13:22:15 EST |
+| sase | [`35f95fc`](https://github.com/sase-org/sase/commit/35f95fcafb71ae138062d1b5dc1114d41ad7d265) | feat(core): add the machine-restart facade | [sase-252.1.2](sase-252.1.2.md) | 2026-12-26 13:23:29 EST |
 
 <!-- sase:referenced-by:start -->
 
