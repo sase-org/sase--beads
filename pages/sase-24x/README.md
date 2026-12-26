@@ -46,13 +46,14 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-24x](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-24x.md) | [sase-24x](README.md) | 1 |
+| [bbugyi200.athena.sase-24x](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-24x.md) | [sase-24x](README.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@1bafb05`](https://github.com/sase-org/sase-core/commit/1bafb050f0fc75657da9ad5306a462ae1704ccdc) | feat(bead): move recovery records to a new project key | [sase-24x](README.md) | 2026-12-26 09:06:06 EST |
+| sase | [`9a0afe8`](https://github.com/sase-org/sase/commit/9a0afe815f580461ebc1f4d86a32ef3dd2e89c82) | feat(bead): repair epic recovery after a project rename | [sase-24x](README.md) | 2026-12-26 09:07:06 EST |
 
 <!-- sase:referenced-by:start -->
 
