@@ -58,7 +58,7 @@ flowchart TD
     n2["sase-254.1.1: A Bob machine can list its hostnames [closed]"]
     n3["sase-254.1.2: sase update restarts the gateway [closed]"]
     n4["sase-254.1.3: Update SASE on the Mac when it is safe [closed]"]
-    n5["sase-254.1.4: Add the Mac to the configuration [in_progress]"]
+    n5["sase-254.1.4: Add the Mac to the configuration [closed]"]
     n6["sase-254.1.5: Turn it on and prove it [in_progress]"]
     n0 --> n1
     n1 --> n2
@@ -77,9 +77,9 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-254.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-254.1.1/README.md) | [sase-254.1.1](sase-254.1.1.md) | 1 |
-| [bbugyi200.athena.sase-254.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-254.1.2/README.md) | [sase-254.1.2](sase-254.1.2.md) | 0 |
-| [bbugyi200.athena.sase-254.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-254.1.3/README.md) | [sase-254.1.3](sase-254.1.3.md) | 0 |
-| [bbugyi200.athena.sase-254.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-254.1.4/README.md) | [sase-254.1.4](sase-254.1.4.md) | 0 |
+| [bbugyi200.athena.sase-254.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-254.1.2/README.md) | [sase-254.1.2](sase-254.1.2.md) | 1 |
+| [bbugyi200.athena.sase-254.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-254.1.3/README.md) | [sase-254.1.3](sase-254.1.3.md) | 1 |
+| [bbugyi200.athena.sase-254.1.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-254.1.4.md) | [sase-254.1.4](sase-254.1.4.md) | 1 |
 | [bbugyi200.athena.sase-254.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-254.1.5/README.md) | [sase-254.1.5](sase-254.1.5.md) | 0 |
 | [bbugyi200.athena.sase-254.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-254.1.land/README.md) | [sase-254.1](sase-254.1.md) | 0 |
 
@@ -87,7 +87,10 @@ flowchart TD
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
+| chezmoi | [`chezmoi@b0bb354`](https://github.com/bbugyi200/dotfiles/commit/b0bb354450a929e638539b9b8509729a77cde8a3) | feat(cron): update SASE on the Mac when it is safe | [sase-254.1.3](sase-254.1.3.md) | 2026-12-26 15:31:24 EST |
+| sase | [`667e4b5`](https://github.com/sase-org/sase/commit/667e4b5f02eafc708878bd69c996169debee9648) | feat(update): restart a running gateway after sase update | [sase-254.1.2](sase-254.1.2.md) | 2026-12-26 15:49:33 EST |
 | sase-bob | [`sase-bob@5a97f65`](https://github.com/bobs-org/sase-bob/commit/5a97f654915d00c36dfae84e9faee80f78015222) | test(dispatch): run a task on a machine known by its hosts | [sase-254.1.1](sase-254.1.1.md) | 2026-12-26 17:07:16 EST |
+| chezmoi | [`chezmoi@3cc17a1`](https://github.com/bbugyi200/dotfiles/commit/3cc17a1387c81564e64edaf4ba616a3270bfabf3) | feat(bob): let the Mac run tasks tagged @mac | [sase-254.1.4](sase-254.1.4.md) | 2026-12-26 17:42:53 EST |
 
 <!-- sase:referenced-by:start -->
 

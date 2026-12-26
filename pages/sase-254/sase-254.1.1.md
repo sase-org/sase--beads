@@ -21,7 +21,7 @@ hosts: let an agents.machines row in bob-cli list hostnames, use the row's name 
 
 ## Dependencies
 
-- **Blocks:** [sase-254.1.4](sase-254.1.4.md) ◐ · ⧖ 2026-12-26
+- **Blocks:** [sase-254.1.4](sase-254.1.4.md) ✓ · ⧖ 2026-12-26
 
 ## Agents
 
@@ -34,3 +34,15 @@ hosts: let an agents.machines row in bob-cli list hostnames, use the row's name 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-bob | [`sase-bob@5a97f65`](https://github.com/bobs-org/sase-bob/commit/5a97f654915d00c36dfae84e9faee80f78015222) | test(dispatch): run a task on a machine known by its hosts | [sase-254.1.1](sase-254.1.1.md) | 2026-12-26 17:07:16 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-254.1.1][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-254.1.1/README.md
+
+<!-- sase:referenced-by:end -->

@@ -23,7 +23,13 @@ nightly: add a guarded script and an hourly Mac cron job in chezmoi that updates
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-254.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-254.1.3/README.md) | [sase-254.1.3](sase-254.1.3.md) | 0 |
+| [bbugyi200.athena.sase-254.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-254.1.3/README.md) | [sase-254.1.3](sase-254.1.3.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| chezmoi | [`chezmoi@b0bb354`](https://github.com/bbugyi200/dotfiles/commit/b0bb354450a929e638539b9b8509729a77cde8a3) | feat(cron): update SASE on the Mac when it is safe | [sase-254.1.3](sase-254.1.3.md) | 2026-12-26 15:31:24 EST |
 
 <!-- sase:referenced-by:start -->
 
