@@ -14,3 +14,9 @@ hosts: let an agents.machines row in bob-cli list hostnames, use the row's name 
 ## Dependencies
 
 - **Blocks:** [sase-254.1.4](sase-254.1.4.md) ◐ · ⧖ 2026-12-26
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-254.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-254.1.1/README.md) | [sase-254.1.1](sase-254.1.1.md) | 0 |

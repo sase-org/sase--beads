@@ -15,3 +15,9 @@ switch_on: confirm with Bryan that the Mac can run an agent, install the new Bob
 
 - **Depends on:** [sase-254.1.1](sase-254.1.1.md) ◐ · ⧖ 2026-12-26
 - **Blocks:** [sase-254.1.5](sase-254.1.5.md) ◐ · ⧖ 2026-12-26
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-254.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-254.1.4/README.md) | [sase-254.1.4](sase-254.1.4.md) | 0 |

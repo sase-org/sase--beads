@@ -10,3 +10,9 @@
 ## Description
 
 A Bob task whose sase block says `@mac` runs on the MacBook, its gates can be answered from its Agent Card in Obsidian, and the MacBook keeps its own SASE up to date at night without getting in the way.
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-254.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-254.1.land/README.md) | [sase-254.1](sase-254.1.md) | 0 |

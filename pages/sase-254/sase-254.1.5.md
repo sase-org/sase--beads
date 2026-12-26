@@ -14,5 +14,11 @@ pilot: apply the configuration on the Mac, pair Obsidian with its gateway, and c
 ## Dependencies
 
 - **Depends on:** [sase-254.1.2](sase-254.1.2.md) ◐ · ⧖ 2026-12-26
-- **Depends on:** [sase-254.1.3](sase-254.1.3.md) ◐ · ⧖ 2026-12-26
+- **Depends on:** [sase-254.1.3](sase-254.1.3.md) ✓ · ⧖ 2026-12-26
 - **Depends on:** [sase-254.1.4](sase-254.1.4.md) ◐ · ⧖ 2026-12-26
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-254.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-254.1.5/README.md) | [sase-254.1.5](sase-254.1.5.md) | 0 |
