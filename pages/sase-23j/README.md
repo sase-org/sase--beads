@@ -66,7 +66,7 @@ Core master c0cf26751ad63b82d1c252ef43d7d96a5d130c98 passed https://github.com/s
 
 Tip 45b09b890e47f2364e789cf505fe1dfbac8d47cc https://github.com/sase-org/sase/actions/runs/51302792799 still running. Measured 11,367,251 byte
 
-… and 287817 more characters
+… and 299189 more characters
 
 ## Lineage
 
@@ -95,7 +95,7 @@ flowchart TD
 | [bbugyi200.athena.sase-23j](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.md) | [sase-23j](README.md) | 0 |
 | [bbugyi200.athena.sase-23j.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23j.1.1/README.md) | [sase-23j.1.1](sase-23j.1.1.md) | 1 |
 | [bbugyi200.athena.sase-23j.1.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.2.md) | [sase-23j.1.2](sase-23j.1.2.md) | 0 |
-| [bbugyi200.athena.sase-23j.1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md) | [sase-23j.1.3](sase-23j.1.3.md) | 13 |
+| [bbugyi200.athena.sase-23j.1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md) | [sase-23j.1.3](sase-23j.1.3.md) | 14 |
 | [bbugyi200.athena.sase-23j.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23j.1.4/README.md) | [sase-23j.1.4](sase-23j.1.4.md) | 0 |
 | [bbugyi200.athena.sase-23j.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23j.1.land/README.md) | [sase-23j.1](sase-23j.1.md) | 0 |
 
@@ -117,6 +117,7 @@ flowchart TD
 | sase | [`f9e5d30`](https://github.com/sase-org/sase/commit/f9e5d30496036dd7091a8c963fbb729119af6ce8) | test(mobile): stop patched helpers from leaking into other tests | [sase-23j.1.3](sase-23j.1.3.md) | 2026-12-25 14:41:07 EST |
 | sase | [`033ee5e`](https://github.com/sase-org/sase/commit/033ee5e0109aa41886e87c6ea80c88a32fefa37f) | test(tui): pin the range clock in the late Statistics worker tests | [sase-23j.1.3](sase-23j.1.3.md) | 2026-12-25 16:21:27 EST |
 | sase | [`dd52ad9`](https://github.com/sase-org/sase/commit/dd52ad9cb39a6d9613433153e0faf476b04eb6a5) | test(tui): keep the refresh panel usage worker waiting under load | [sase-23j.1.3](sase-23j.1.3.md) | 2026-12-26 10:01:03 EST |
+| sase | [`6c25a9a`](https://github.com/sase-org/sase/commit/6c25a9a6befe4997b69e0ce8afb6317a517b923e) | test: stop the footprint flush thread between tests | [sase-23j.1.3](sase-23j.1.3.md) | 2026-12-26 12:28:37 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -133,7 +134,7 @@ flowchart TD
 | read-by | [agent:sase-23j.1.3--5][3] | Check for new notes before posting the repair result | 7 |
 | read-by | [agent:sase-23j.1.3--6][3] | Poll release window state | 4 |
 | read-by | [agent:sase-23j.1.3--8][3] | Read note 49 added while the check ran | 5 |
-| read-by | [agent:sase-23j.1.3--d][3] | Read notes added after the 65th to handle BLOCKER_ON_TASK for carry-release | 5 |
+| read-by | [agent:sase-23j.1.3--d][3] | Read notes added after the 65th to handle BLOCKER_ON_TASK for carry-release | 11 |
 | read-by | [agent:sase-23j.1.3--e][3] | Read notes after 94 | 8 |
 | read-by | [agent:sase-23j.1.3--g][3] | Read notes after #127 | 5 |
 | read-by | [agent:sase-23l.land][4] | Find who owns the test_bead_change_e2e gate failure before landing a fix | 1 |
