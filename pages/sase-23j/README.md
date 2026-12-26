@@ -66,7 +66,7 @@ Core master c0cf26751ad63b82d1c252ef43d7d96a5d130c98 passed https://github.com/s
 
 Tip 45b09b890e47f2364e789cf505fe1dfbac8d47cc https://github.com/sase-org/sase/actions/runs/51302792799 still running. Measured 11,367,251 byte
 
-… and 305548 more characters
+… and 308759 more characters
 
 ## Lineage
 
@@ -95,7 +95,7 @@ flowchart TD
 | [bbugyi200.athena.sase-23j](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.md) | [sase-23j](README.md) | 0 |
 | [bbugyi200.athena.sase-23j.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23j.1.1/README.md) | [sase-23j.1.1](sase-23j.1.1.md) | 1 |
 | [bbugyi200.athena.sase-23j.1.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.2.md) | [sase-23j.1.2](sase-23j.1.2.md) | 0 |
-| [bbugyi200.athena.sase-23j.1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md) | [sase-23j.1.3](sase-23j.1.3.md) | 15 |
+| [bbugyi200.athena.sase-23j.1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md) | [sase-23j.1.3](sase-23j.1.3.md) | 16 |
 | [bbugyi200.athena.sase-23j.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23j.1.4/README.md) | [sase-23j.1.4](sase-23j.1.4.md) | 0 |
 | [bbugyi200.athena.sase-23j.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23j.1.land/README.md) | [sase-23j.1](sase-23j.1.md) | 0 |
 
@@ -119,6 +119,7 @@ flowchart TD
 | sase | [`dd52ad9`](https://github.com/sase-org/sase/commit/dd52ad9cb39a6d9613433153e0faf476b04eb6a5) | test(tui): keep the refresh panel usage worker waiting under load | [sase-23j.1.3](sase-23j.1.3.md) | 2026-12-26 10:01:03 EST |
 | sase | [`6c25a9a`](https://github.com/sase-org/sase/commit/6c25a9a6befe4997b69e0ce8afb6317a517b923e) | test: stop the footprint flush thread between tests | [sase-23j.1.3](sase-23j.1.3.md) | 2026-12-26 12:28:37 EST |
 | sase | [`3ffc167`](https://github.com/sase-org/sase/commit/3ffc167ab4810b9548340e2258ca1765540357b2) | test: give command substitution tests a fresh command cache | [sase-23j.1.3](sase-23j.1.3.md) | 2026-12-26 13:13:37 EST |
+| sase | [`bfc3ac4`](https://github.com/sase-org/sase/commit/bfc3ac45f41f0541f09c1870cd6332a0b2d9185b) | test: wait for the definition finder to finish mounting | [sase-23j.1.3](sase-23j.1.3.md) | 2026-12-26 14:37:40 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -129,7 +130,7 @@ flowchart TD
 | read-by | [agent:sase-23j][1] | Need the task scope | 1 |
 | read-by | [agent:sase-23j.1.1][2] | Root task context | 1 |
 | read-by | [agent:sase-23j.1.3--1][3] | New notes after #206 | 12 |
-| read-by | [agent:sase-23j.1.3--2][3] | Read notes newer than #163 before restaging the watcher | 4 |
+| read-by | [agent:sase-23j.1.3--2][3] | Read notes newer than #163 before restaging the watcher | 7 |
 | read-by | [agent:sase-23j.1.3--3][3] | Read the new blocker note that ended the release watcher | 2 |
 | read-by | [agent:sase-23j.1.3--4][3] | Read notes after #170 to continue carry-release | 3 |
 | read-by | [agent:sase-23j.1.3--5][3] | Check for new notes before posting the repair result | 7 |
