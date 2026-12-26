@@ -1,0 +1,17 @@
+# Bead: sase-252.1.7 — Pause working agents and continue them
+
+[Bead Pages](../README.md) / [sase-252.1](sase-252.1.md) / sase-252.1.7
+
+**Status:** ◐ in_progress · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.sase-252.plan](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.research.sase-252.plan.md) · **Assignee:** `sase-252.1.7` · **Size:** large
+**Created:** 2026-12-26 11:37:12 EST
+**Plan:** [202612/seamless\_reboots.md](https://github.com/sase-org/sase--plans/blob/main/202612/seamless_reboots.md)
+
+## Description
+
+pause: add a reboot-labelled hijack hold with a verified snapshot, hold agents cut off while working, continue them in place, and add sase reboot status and resume.
+
+## Dependencies
+
+- **Depends on:** [sase-252.1.5](sase-252.1.5.md) ◐ · ⧖ 2026-12-26
+- **Blocks:** [sase-252.1.8](sase-252.1.8.md) ◐ · ⧖ 2026-12-26
