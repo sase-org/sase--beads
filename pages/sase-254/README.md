@@ -55,7 +55,7 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 flowchart TD
     n0["sase-254: Add support for targeting my MacBook when launching sase agents via Obsidian tasks! 💡 &lt;https://keep.google.com/u/0/#NOTE/1a2b3bbe9bf.a8abe6416f075780&gt; [in_progress]"]
     n1["sase-254.1: Run Obsidian tasks on the MacBook with @mac [in_progress]"]
-    n2["sase-254.1.1: A Bob machine can list its hostnames [in_progress]"]
+    n2["sase-254.1.1: A Bob machine can list its hostnames [closed]"]
     n3["sase-254.1.2: sase update restarts the gateway [closed]"]
     n4["sase-254.1.3: Update SASE on the Mac when it is safe [closed]"]
     n5["sase-254.1.4: Add the Mac to the configuration [in_progress]"]
@@ -76,8 +76,8 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-254.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-254.1.1/README.md) | [sase-254.1.1](sase-254.1.1.md) | 0 |
-| [bbugyi200.athena.sase-254.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-254.1.2/README.md) | [sase-254.1.2](sase-254.1.2.md) | 1 |
+| [bbugyi200.athena.sase-254.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-254.1.1/README.md) | [sase-254.1.1](sase-254.1.1.md) | 1 |
+| [bbugyi200.athena.sase-254.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-254.1.2/README.md) | [sase-254.1.2](sase-254.1.2.md) | 0 |
 | [bbugyi200.athena.sase-254.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-254.1.3/README.md) | [sase-254.1.3](sase-254.1.3.md) | 0 |
 | [bbugyi200.athena.sase-254.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-254.1.4/README.md) | [sase-254.1.4](sase-254.1.4.md) | 0 |
 | [bbugyi200.athena.sase-254.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-254.1.5/README.md) | [sase-254.1.5](sase-254.1.5.md) | 0 |
@@ -87,7 +87,7 @@ flowchart TD
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`667e4b5`](https://github.com/sase-org/sase/commit/667e4b5f02eafc708878bd69c996169debee9648) | feat(update): restart a running gateway after sase update | [sase-254.1.2](sase-254.1.2.md) | 2026-12-26 15:49:33 EST |
+| sase-bob | [`sase-bob@5a97f65`](https://github.com/bobs-org/sase-bob/commit/5a97f654915d00c36dfae84e9faee80f78015222) | test(dispatch): run a task on a machine known by its hosts | [sase-254.1.1](sase-254.1.1.md) | 2026-12-26 17:07:16 EST |
 
 <!-- sase:referenced-by:start -->
 

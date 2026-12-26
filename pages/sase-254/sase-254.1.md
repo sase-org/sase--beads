@@ -7,6 +7,20 @@
 **Created:** 2026-12-26 15:08:00 EST
 **Plan:** [202612/mac\_bob\_machine.md](https://github.com/sase-org/sase--plans/blob/main/202612/mac_bob_machine.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/mac_bob_machine.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202612/mac_bob_machine.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 A Bob task whose sase block says `@mac` runs on the MacBook, its gates can be answered from its Agent Card in Obsidian, and the MacBook keeps its own SASE up to date at night without getting in the way.

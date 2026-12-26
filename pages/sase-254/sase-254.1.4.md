@@ -13,7 +13,7 @@ switch_on: confirm with Bryan that the Mac can run an agent, install the new Bob
 
 ## Dependencies
 
-- **Depends on:** [sase-254.1.1](sase-254.1.1.md) ◐ · ⧖ 2026-12-26
+- **Depends on:** [sase-254.1.1](sase-254.1.1.md) ✓ · ⧖ 2026-12-26
 - **Blocks:** [sase-254.1.5](sase-254.1.5.md) ◐ · ⧖ 2026-12-26
 
 ## Agents
