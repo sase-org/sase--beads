@@ -65,7 +65,7 @@ WATCH: same script and deadline (16:59 UTC Dec 24), --until train, now with --re
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-23j.1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md) | [sase-23j.1.3](sase-23j.1.3.md) | 14 |
+| [bbugyi200.athena.sase-23j.1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md) | [sase-23j.1.3](sase-23j.1.3.md) | 15 |
 
 ## Commits
 
@@ -85,6 +85,7 @@ WATCH: same script and deadline (16:59 UTC Dec 24), --until train, now with --re
 | sase | [`033ee5e`](https://github.com/sase-org/sase/commit/033ee5e0109aa41886e87c6ea80c88a32fefa37f) | test(tui): pin the range clock in the late Statistics worker tests | [sase-23j.1.3](sase-23j.1.3.md) | 2026-12-25 16:21:27 EST |
 | sase | [`dd52ad9`](https://github.com/sase-org/sase/commit/dd52ad9cb39a6d9613433153e0faf476b04eb6a5) | test(tui): keep the refresh panel usage worker waiting under load | [sase-23j.1.3](sase-23j.1.3.md) | 2026-12-26 10:01:03 EST |
 | sase | [`6c25a9a`](https://github.com/sase-org/sase/commit/6c25a9a6befe4997b69e0ce8afb6317a517b923e) | test: stop the footprint flush thread between tests | [sase-23j.1.3](sase-23j.1.3.md) | 2026-12-26 12:28:37 EST |
+| sase | [`3ffc167`](https://github.com/sase-org/sase/commit/3ffc167ab4810b9548340e2258ca1765540357b2) | test: give command substitution tests a fresh command cache | [sase-23j.1.3](sase-23j.1.3.md) | 2026-12-26 13:13:37 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -92,7 +93,7 @@ WATCH: same script and deadline (16:59 UTC Dec 24), --until train, now with --re
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-23j.1.3--1][1] | Continue carry-release from its latest note | 1 |
+| read-by | [agent:sase-23j.1.3--1][1] | Read the carry phase's latest notes | 2 |
 | read-by | [agent:sase-23j.1.3--2][1] | Continue this phase from its latest note | 1 |
 | read-by | [agent:sase-23j.1.3--3][1] | Resume carry-release from its latest note | 1 |
 | read-by | [agent:sase-23j.1.3--5][1] | Continue the carry-release phase from its latest note | 1 |
