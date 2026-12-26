@@ -56,7 +56,7 @@ flowchart TD
     n0["sase-254: Add support for targeting my MacBook when launching sase agents via Obsidian tasks! 💡 &lt;https://keep.google.com/u/0/#NOTE/1a2b3bbe9bf.a8abe6416f075780&gt; [in_progress]"]
     n1["sase-254.1: Run Obsidian tasks on the MacBook with @mac [in_progress]"]
     n2["sase-254.1.1: A Bob machine can list its hostnames [in_progress]"]
-    n3["sase-254.1.2: sase update restarts the gateway [in_progress]"]
+    n3["sase-254.1.2: sase update restarts the gateway [closed]"]
     n4["sase-254.1.3: Update SASE on the Mac when it is safe [closed]"]
     n5["sase-254.1.4: Add the Mac to the configuration [in_progress]"]
     n6["sase-254.1.5: Turn it on and prove it [in_progress]"]
@@ -77,8 +77,8 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-254.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-254.1.1/README.md) | [sase-254.1.1](sase-254.1.1.md) | 0 |
-| [bbugyi200.athena.sase-254.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-254.1.2/README.md) | [sase-254.1.2](sase-254.1.2.md) | 0 |
-| [bbugyi200.athena.sase-254.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-254.1.3/README.md) | [sase-254.1.3](sase-254.1.3.md) | 1 |
+| [bbugyi200.athena.sase-254.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-254.1.2/README.md) | [sase-254.1.2](sase-254.1.2.md) | 1 |
+| [bbugyi200.athena.sase-254.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-254.1.3/README.md) | [sase-254.1.3](sase-254.1.3.md) | 0 |
 | [bbugyi200.athena.sase-254.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-254.1.4/README.md) | [sase-254.1.4](sase-254.1.4.md) | 0 |
 | [bbugyi200.athena.sase-254.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-254.1.5/README.md) | [sase-254.1.5](sase-254.1.5.md) | 0 |
 | [bbugyi200.athena.sase-254.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-254.1.land/README.md) | [sase-254.1](sase-254.1.md) | 0 |
@@ -87,7 +87,7 @@ flowchart TD
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| chezmoi | [`chezmoi@b0bb354`](https://github.com/bbugyi200/dotfiles/commit/b0bb354450a929e638539b9b8509729a77cde8a3) | feat(cron): update SASE on the Mac when it is safe | [sase-254.1.3](sase-254.1.3.md) | 2026-12-26 15:31:24 EST |
+| sase | [`667e4b5`](https://github.com/sase-org/sase/commit/667e4b5f02eafc708878bd69c996169debee9648) | feat(update): restart a running gateway after sase update | [sase-254.1.2](sase-254.1.2.md) | 2026-12-26 15:49:33 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -99,10 +99,12 @@ flowchart TD
 | read-by | [agent:research.sase-254.final][2] | Read the Bob task and instructions for the Mac-targeting research | 1 |
 | read-by | [agent:research.sase-254.gem][3] | Researching sase-254 requirements and metadata | 1 |
 | read-by | [agent:research.sase-254.grk][4] | Read Bob task and instructions for MacBook agent targeting research | 1 |
+| read-by | [agent:sase-254.1.3][5] | Parent task context | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-254.cld/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-254.final/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-254.gem/README.md
 [4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-254.grk/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-254.1.3/README.md
 
 <!-- sase:referenced-by:end -->

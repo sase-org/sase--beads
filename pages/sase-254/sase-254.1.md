@@ -16,3 +16,15 @@ A Bob task whose sase block says `@mac` runs on the MacBook, its gates can be an
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-254.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-254.1.land/README.md) | [sase-254.1](sase-254.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-254.1.3][1] | Epic context | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-254.1.3/README.md
+
+<!-- sase:referenced-by:end -->
