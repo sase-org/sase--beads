@@ -13,7 +13,7 @@ waiters: add the startup step and recovery job, and start agents that had not be
 
 ## Dependencies
 
-- **Depends on:** [sase-252.1.2](sase-252.1.2.md) ◐ · ⧖ 2026-12-26
+- **Depends on:** [sase-252.1.2](sase-252.1.2.md) ✓ · ⧖ 2026-12-26
 - **Depends on:** [sase-252.1.3](sase-252.1.3.md) ✓ · ⧖ 2026-12-26
 - **Depends on:** [sase-252.1.4](sase-252.1.4.md) ◐ · ⧖ 2026-12-26
 - **Blocks:** [sase-252.1.6](sase-252.1.6.md) ◐ · ⧖ 2026-12-26
@@ -24,3 +24,15 @@ waiters: add the startup step and recovery job, and start agents that had not be
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-252.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5/README.md) | [sase-252.1.5](sase-252.1.5.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-23j.1.3--2][1] | Size up the reboot phases for the release question | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md
+
+<!-- sase:referenced-by:end -->

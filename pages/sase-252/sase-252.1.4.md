@@ -21,3 +21,15 @@ records: when an agent or watched command is told to exit and nobody asked for i
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-252.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.4/README.md) | [sase-252.1.4](sase-252.1.4.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-23j.1.3--2][1] | Size up the reboot phases for the release question | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md
+
+<!-- sase:referenced-by:end -->

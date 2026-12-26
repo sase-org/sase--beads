@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/seamless_reboots.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/seamless_reboots.md
 
 <!-- sase:links:end -->
@@ -28,3 +30,18 @@ After any restart of a machine, SASE brings back the agents that were cut off wi
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-252.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.land/README.md) | [sase-252.1](sase-252.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-23j.1.3--1][1] | Will this epic land on master during the 0.20.0 rehearsal? | 1 |
+| read-by | [agent:sase-23j.1.3--2][1] | See which reboot phases are landing during the release window | 1 |
+| read-by | [agent:sase-252.1.3][2] | Need the epic state and sibling phases | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.3/README.md
+
+<!-- sase:referenced-by:end -->
