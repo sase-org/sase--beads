@@ -45,7 +45,7 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 flowchart TD
     n0["sase-252: Add support for seemless reboots from sase TUI (and command-line)! [in_progress]"]
     n1["sase-252.1: Seamless reboots [in_progress]"]
-    n2["sase-252.1.1: Every deliberate stop says so [in_progress]"]
+    n2["sase-252.1.1: Every deliberate stop says so [closed]"]
     n3["sase-252.1.10: Prove it with real shutdowns [in_progress]"]
     n4["sase-252.1.11: Guide and the reboot alias [in_progress]"]
     n5["sase-252.1.2: One rule for what comes back [closed]"]
@@ -86,10 +86,10 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-252.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.1/README.md) | [sase-252.1.1](sase-252.1.1.md) | 0 |
+| [bbugyi200.athena.sase-252.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.1/README.md) | [sase-252.1.1](sase-252.1.1.md) | 1 |
 | [bbugyi200.athena.sase-252.1.10](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.10/README.md) | [sase-252.1.10](sase-252.1.10.md) | 0 |
 | [bbugyi200.athena.sase-252.1.11](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.11/README.md) | [sase-252.1.11](sase-252.1.11.md) | 0 |
-| [bbugyi200.athena.sase-252.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.2/README.md) | [sase-252.1.2](sase-252.1.2.md) | 2 |
+| [bbugyi200.athena.sase-252.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.2/README.md) | [sase-252.1.2](sase-252.1.2.md) | 1 |
 | [bbugyi200.athena.sase-252.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.3/README.md) | [sase-252.1.3](sase-252.1.3.md) | 1 |
 | [bbugyi200.athena.sase-252.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.4/README.md) | [sase-252.1.4](sase-252.1.4.md) | 0 |
 | [bbugyi200.athena.sase-252.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5/README.md) | [sase-252.1.5](sase-252.1.5.md) | 0 |
@@ -104,8 +104,8 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`c2f4440`](https://github.com/sase-org/sase/commit/c2f4440d234981ed49fd14d886e1d159f2fb7dd8) | fix(bead): never launch a phase that is held for recovery twice | [sase-252.1.3](sase-252.1.3.md) | 2026-12-26 12:31:45 EST |
-| sase-core | [`sase-core@5e4d03f`](https://github.com/sase-org/sase-core/commit/5e4d03fbe0e10f5d045181a85ef1ea13951f0623) | feat(machine-restart): decide which agents come back after a restart | [sase-252.1.2](sase-252.1.2.md) | 2026-12-26 13:22:15 EST |
 | sase | [`35f95fc`](https://github.com/sase-org/sase/commit/35f95fcafb71ae138062d1b5dc1114d41ad7d265) | feat(core): add the machine-restart facade | [sase-252.1.2](sase-252.1.2.md) | 2026-12-26 13:23:29 EST |
+| sase | [`fe7f2fa`](https://github.com/sase-org/sase/commit/fe7f2fae5ecf6fdb80ac52efce8e088589237da8) | feat(agent): record every deliberate stop before the signal | [sase-252.1.1](sase-252.1.1.md) | 2026-12-26 14:10:35 EST |
 
 <!-- sase:referenced-by:start -->
 

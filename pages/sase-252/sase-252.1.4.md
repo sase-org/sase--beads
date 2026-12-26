@@ -13,7 +13,7 @@ records: when an agent or watched command is told to exit and nobody asked for i
 
 ## Dependencies
 
-- **Depends on:** [sase-252.1.1](sase-252.1.1.md) ◐ · ⧖ 2026-12-26
+- **Depends on:** [sase-252.1.1](sase-252.1.1.md) ✓ · ⧖ 2026-12-26
 - **Blocks:** [sase-252.1.5](sase-252.1.5.md) ◐ · ⧖ 2026-12-26
 
 ## Agents

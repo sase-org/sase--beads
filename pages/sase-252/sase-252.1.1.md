@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-252.1](sase-252.1.md) / sase-252.1.1
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.sase-252.plan](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.research.sase-252.plan.md) · **Assignee:** `sase-252.1.1` · **Size:** medium
-**Created:** 2026-12-26 11:37:10 EST
+**Created:** 2026-12-26 11:37:10 EST · **Closed:** 2026-12-26 14:08:26 EST
 **Plan:** [202612/seamless\_reboots.md](https://github.com/sase-org/sase--plans/blob/main/202612/seamless_reboots.md)
 
 ## Description
@@ -33,6 +33,10 @@ If a request cannot be saved: a person's stop goes ahead and says so (agent kill
 
 NOT requests, on purpose: scope sweeps, provider descendant reaping, and leftover process groups of a dead supervisor. Nobody asked for those stops.
 
+[2026-12-26T19:08:04Z · sase-252.1.1] PROPOSED FOLLOW-UP: symvision fails in a workspace where sase-bob was never opened — `sase tool run check` stopped with 6 "external repository does not reference symbol" errors in agent/host_completion.py, agent/bead_binding.py and bead/approved_launch.py, files this phase did not touch. Running `sase repo open sase-bob` fixed it with no code change. The lint could open the checkout itself or say that it is missing.
+
+[2026-12-26T19:08:26Z · sase-252.1.1] Every place that can stop an agent runner or a watched command's supervisor now saves its request before the signal; the full sender list is in the earlier note. Repaired: partial-launch and bead-work rollback, a lost workspace claim at spawn, hijack-recovery rollback, mentor/CRS/hook agents, failed proc starts, legacy procs and monitors. tests/test_stop_senders.py lists all signal call sites and fails on a new one; tests/test_stop_requests.py covers each repair with real processes, including targets that had already exited. Verified: sase tool run check succeeded (run 5fc6985d44a9f2526df5957f72d2b332).
+
 ## Dependencies
 
 - **Blocks:** [sase-252.1.4](sase-252.1.4.md) ◐ · ⧖ 2026-12-26
@@ -41,7 +45,13 @@ NOT requests, on purpose: scope sweeps, provider descendant reaping, and leftove
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-252.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.1/README.md) | [sase-252.1.1](sase-252.1.1.md) | 0 |
+| [bbugyi200.athena.sase-252.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.1/README.md) | [sase-252.1.1](sase-252.1.1.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`fe7f2fa`](https://github.com/sase-org/sase/commit/fe7f2fae5ecf6fdb80ac52efce8e088589237da8) | feat(agent): record every deliberate stop before the signal | [sase-252.1.1](sase-252.1.1.md) | 2026-12-26 14:10:35 EST |
 
 <!-- sase:referenced-by:start -->
 

@@ -25,13 +25,12 @@ rules: add the pure sase-core rule that decides what happens to each agent befor
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-252.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.2/README.md) | [sase-252.1.2](sase-252.1.2.md) | 2 |
+| [bbugyi200.athena.sase-252.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.2/README.md) | [sase-252.1.2](sase-252.1.2.md) | 1 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase-core | [`sase-core@5e4d03f`](https://github.com/sase-org/sase-core/commit/5e4d03fbe0e10f5d045181a85ef1ea13951f0623) | feat(machine-restart): decide which agents come back after a restart | [sase-252.1.2](sase-252.1.2.md) | 2026-12-26 13:22:15 EST |
 | sase | [`35f95fc`](https://github.com/sase-org/sase/commit/35f95fcafb71ae138062d1b5dc1114d41ad7d265) | feat(core): add the machine-restart facade | [sase-252.1.2](sase-252.1.2.md) | 2026-12-26 13:23:29 EST |
 
 <!-- sase:referenced-by:start -->
@@ -41,7 +40,9 @@ rules: add the pure sase-core rule that decides what happens to each agent befor
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-23j.1.3--2][1] | See which reboot phases are landing during the release window | 2 |
+| read-by | [agent:sase-252.1.2][2] | Need the phase scope and design file | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.2/README.md
 
 <!-- sase:referenced-by:end -->
