@@ -1,0 +1,12 @@
+# Bead: sase-252.1.5.1 — Bring waiting agents back in place after a reboot
+
+[Bead Pages](../README.md) / [sase-252.1.5](sase-252.1.5.md) / sase-252.1.5.1
+
+**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-252.1.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-252.1.5.md) · **Assignee:** `sase-252.1.5.1.land`
+**Created:** 2026-12-26 17:03:55 EST
+**Plan:** [202612/recover\_waiting\_agents.md](https://github.com/sase-org/sase--plans/blob/main/202612/recover_waiting_agents.md)
+
+## Description
+
+A local agent that was waiting or queued comes back once, under its original name with its place and claims intact. If a safe start cannot be proved, the user sees the reason and what to do.
