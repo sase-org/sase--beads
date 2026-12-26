@@ -58,10 +58,11 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-250](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-250.md) | [sase-250](README.md) | 1 |
+| [bbugyi200.athena.sase-250](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-250.md) | [sase-250](README.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@4ffeaf7`](https://github.com/sase-org/sase-core/commit/4ffeaf736a1673aec6021fc35e9bc0f7b5b88442) | feat(agent-scan): say whether a gate requested a follow-up | [sase-250](README.md) | 2026-12-26 08:55:36 EST |
+| sase | [`f770381`](https://github.com/sase-org/sase/commit/f770381dacd2308e39d2e003f8b837e52e6e17fe) | fix(tui): show DONE for sessions that end on a custom gate | [sase-250](README.md) | 2026-12-26 08:56:54 EST |
