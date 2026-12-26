@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-250
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
-**Created:** 2026-12-26 06:21:50 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-250` · **Size:** large
+**Created:** 2026-12-26 06:21:50 EST · **Closed:** 2026-12-26 08:54:39 EST
 
 ## Bob Task
 
@@ -40,6 +40,8 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 [image-1.png](https://raw.githubusercontent.com/sase-org/sase--attachments/main/files/objects/sha256/dc/dc15856575200c783d3c246f91e2b5c47f038a6714e16d5df1c2da39159f3fda.png)
 
+[2026-12-26T13:54:39Z · sase-250--code] Verified: sase tool run check passed in sase-core (3ce8cc1205a52a724be50c3c7ec98e69) and in sase (de797827787787309e8e7253c79008c8). The two gate-related PNG snapshot modules matched with no golden change. Loading the reported bob-cli-16u.1.11 artifacts through the compact path gives DONE/Done on the session root and ANSWERED/Done on its gate row.
+
 ## Attachments
 
 - 🌐 [image-1.png](https://raw.githubusercontent.com/sase-org/sase--attachments/main/files/objects/sha256/dc/dc15856575200c783d3c246f91e2b5c47f038a6714e16d5df1c2da39159f3fda.png) · image/png · 2880×1740 · 725.245 KiB
@@ -49,5 +51,17 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["sase-250: Fix issue that caused agent node to show as ANSWERED (it should be showing as DONE, right?) and appear to count as a running agent! [open]"]
+    n0["sase-250: Fix issue that caused agent node to show as ANSWERED (it should be showing as DONE, right?) and appear to count as a running agent! [closed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-250](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-250.md) | [sase-250](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@4ffeaf7`](https://github.com/sase-org/sase-core/commit/4ffeaf736a1673aec6021fc35e9bc0f7b5b88442) | feat(agent-scan): say whether a gate requested a follow-up | [sase-250](README.md) | 2026-12-26 08:55:36 EST |
