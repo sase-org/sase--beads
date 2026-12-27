@@ -15,7 +15,7 @@ service: connect the startup hook and waits job, check readiness, honor the off 
 
 - **Depends on:** [sase-252.1.5.1.3](sase-252.1.5.1.3.md) ✓ · ⧖ 2026-12-26
 - **Depends on:** [sase-252.1.5.1.4](sase-252.1.5.1.4.md) ✓ · ⧖ 2026-12-26
-- **Depends on:** [sase-252.1.5.1.5](sase-252.1.5.1.5.md) ◐ · ⧖ 2026-12-26
+- **Depends on:** [sase-252.1.5.1.5](sase-252.1.5.1.5.md) ✓ · ⧖ 2026-12-26
 - **Depends on:** [sase-252.1.5.1.6](sase-252.1.5.1.6.md) ◐ · ⧖ 2026-12-26
 - **Blocks:** [sase-252.1.5.1.8](sase-252.1.5.1.8.md) ◐ · ⧖ 2026-12-26
 

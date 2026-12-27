@@ -25,7 +25,7 @@ inventory: gather local facts from exact turns, ask the core for verdicts and ch
 
 - **Depends on:** [sase-252.1.5.1.1](sase-252.1.5.1.1.md) ✓ · ⧖ 2026-12-26
 - **Depends on:** [sase-252.1.5.1.3](sase-252.1.5.1.3.md) ✓ · ⧖ 2026-12-26
-- **Blocks:** [sase-252.1.5.1.5](sase-252.1.5.1.5.md) ◐ · ⧖ 2026-12-26
+- **Blocks:** [sase-252.1.5.1.5](sase-252.1.5.1.5.md) ✓ · ⧖ 2026-12-26
 - **Blocks:** [sase-252.1.5.1.6](sase-252.1.5.1.6.md) ◐ · ⧖ 2026-12-26
 - **Blocks:** [sase-252.1.5.1.7](sase-252.1.5.1.7.md) ◐ · ⧖ 2026-12-26
 

@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-252.1.5.1](sase-252.1.5.1.md) / sase-252.1.5.1.5
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-252.1.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-252.1.5.md) · **Assignee:** `sase-252.1.5.1.5` · **Size:** medium
-**Created:** 2026-12-26 17:03:57 EST
+**Created:** 2026-12-26 17:03:57 EST · **Closed:** 2026-12-27 03:25:17 EST
 **Plan:** [202612/recover\_waiting\_agents.md](https://github.com/sase-org/sase--plans/blob/main/202612/recover_waiting_agents.md)
 
 ## Description
@@ -24,6 +24,10 @@ The setting reboot.recover_agents (default true) exists already, with schema, ge
 [2026-12-27T07:53:33Z · sase-252.1.5.1.5] PROPOSED FOLLOW-UP: Dismissing an unfinished agent records no stop — dismiss_named_agent (src/sase/agent/running.py) releases the claim and drops the wait markers of a dead waiting agent without writing a stop request, so an agent without a workspace claim (home, or claim already gone) can still come back after a restart. sase agent kill had the same gap for an agent with no live process and is fixed here. Seen by reading, not reproduced.
 
 [2026-12-27T07:54:05Z · sase-252.1.5.1.5] Verified: sase tool run check passed in sase (1c57789b3325e06bdb0a1021398aae8b, every lint gate plus the full test suite) and in sase-core (047d36d861c7fd292410713139b068d1). New tests use the real store, scan, core rules, bead store and claims: numbered, shared slot-zero, pinned and silent claims before, during and after the search; a claim that changed hands during a launch; bead release and tombstones; manual bead work, a restart noticed during its launch, and a returning retry; every row of the epic_rearm table in the job and in the guard of a late proc; repeated restarts, the off switch and passed-over boots; zombie recovery; holds. Same-boot cleanup, live-owner and crash handling still pass. epic-symbols is clean. Nothing notes a boot in production until sase-252.1.5.1.7, so until then every cleanup follows its old rules.
+
+[2026-12-27T08:25:17Z · sase-252.1.5.1.5] Closed by explicit `sase stitch create -B close` after create_commit landed 8d62b77739 ("feat(reboot): keep what a returning agent holds away from every cleanup"). The commit author requested bead completion after verifying the bead scope. Reopen with `sase bead open sase-252.1.5.1.5` if more work remains.
+
+[2026-12-27T08:34:00Z · sase-252.1.5.1.5] PROPOSED FOLLOW-UP: The after-rebase import gate stops without checking anything when a module reads package data while it is imported — tools/_check_rebase_imports.py loads sase modules through _CommittedSourceLoader, which has no get_resource_reader, so importlib.resources.files("sase").joinpath("default_config.yml").read_text() raises "FileNotFoundError: Can't open orphan path". Example reader: src/sase/ace/tui/keymaps/defaults.py. The gate reports "checker bug" and allows publication. Reproduced with that loader alone. It happened twice while landing 8d62b77739, and 42 commit_hooks records from 202612 contain the same error, so real import conflicts can reach master unchecked. It is a different cause from sase-25e (circular import) and sase-248 (path missing from the final tree). Fix direction: give the loader a resource reader that serves the committed tree, plus a test with a module that reads default_config.yml at import. For 8d62b77739 the gap was covered by hand: mypy and ruff pass, all 31 changed sase modules import, and the 280 tests in the changed test files pass.
 
 ## Dependencies
 
@@ -51,7 +55,9 @@ The setting reboot.recover_agents (default true) exists already, with schema, ge
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-252.1.5.1.5][1] | Check for changes before closing | 2 |
+| read-by | [agent:toobig-dv.cli_detail_sections.0][2] | Check whether it tracks the new rearm reasons that break the facade count test | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.5/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.toobig-dv.cli_detail_sections.0/README.md
 
 <!-- sase:referenced-by:end -->
