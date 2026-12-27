@@ -13,7 +13,13 @@ hold: provide an idempotent pause operation for a running turn or one from an en
 
 ## Dependencies
 
-- **Depends on:** [sase-252.1.7.1.2](sase-252.1.7.1.2.md) ◐ · ⧖ 2026-12-27
+- **Depends on:** [sase-252.1.7.1.2](sase-252.1.7.1.2.md) ✓ · ⧖ 2026-12-27
 - **Depends on:** [sase-252.1.7.1.3](sase-252.1.7.1.3.md) ◐ · ⧖ 2026-12-27
 - **Blocks:** [sase-252.1.7.1.6](sase-252.1.7.1.6.md) ◐ · ⧖ 2026-12-27
 - **Blocks:** [sase-252.1.7.1.7](sase-252.1.7.1.7.md) ◐ · ⧖ 2026-12-27
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-252.1.7.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.5/README.md) | [sase-252.1.7.1.5](sase-252.1.7.1.5.md) | 0 |

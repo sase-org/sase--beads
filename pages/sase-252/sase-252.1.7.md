@@ -20,7 +20,7 @@ pause: add a reboot-labelled hijack hold with a verified snapshot, hold agents c
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-252.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7/README.md) | [sase-252.1.7](sase-252.1.7.md) | 0 |
+| [bbugyi200.athena.sase-252.1.7](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-252.1.7.md) | [sase-252.1.7](sase-252.1.7.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 

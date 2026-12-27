@@ -15,3 +15,9 @@ cli: expose status, JSON and single or bulk resume through the shared recovery s
 
 - **Depends on:** [sase-252.1.7.1.7](sase-252.1.7.1.7.md) ◐ · ⧖ 2026-12-27
 - **Blocks:** [sase-252.1.7.1.9](sase-252.1.7.1.9.md) ◐ · ⧖ 2026-12-27
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-252.1.7.1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.8/README.md) | [sase-252.1.7.1.8](sase-252.1.7.1.8.md) | 0 |

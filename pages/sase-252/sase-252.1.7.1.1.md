@@ -14,3 +14,9 @@ origin: carry reboot provenance through the Rust ledger, recovery markers, scan 
 ## Dependencies
 
 - **Blocks:** [sase-252.1.7.1.3](sase-252.1.7.1.3.md) ◐ · ⧖ 2026-12-27
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-252.1.7.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.1/README.md) | [sase-252.1.7.1.1](sase-252.1.7.1.1.md) | 0 |

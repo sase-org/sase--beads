@@ -56,6 +56,7 @@ Tested with real launched processes (ordinary, deferred, home, session member, s
 | read-by | [agent:sase-252.1.5.1.6][5] | Need sibling phase notes and handoffs for replay phase | 1 |
 | read-by | [agent:sase-252.1.5.1.7][6] | Need sibling phase notes and handoffs for the service phase | 1 |
 | read-by | [agent:sase-252.1.5.1.8][7] | Sibling phase notes for the exercise phase | 1 |
+| read-by | [agent:sase-252.1.5.1.land][8] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.1/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.3/README.md
@@ -64,5 +65,6 @@ Tested with real launched processes (ordinary, deferred, home, session member, s
 [5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.6/README.md
 [6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.7/README.md
 [7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.8/README.md
+[8]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.land/README.md
 
 <!-- sase:referenced-by:end -->

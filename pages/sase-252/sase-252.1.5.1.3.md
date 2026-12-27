@@ -47,6 +47,7 @@ store: serialize restart updates, boot history and interrupted scans using the e
 | read-by | [agent:sase-252.1.5.1.6][4] | Need sibling phase notes and handoffs for replay phase | 1 |
 | read-by | [agent:sase-252.1.5.1.7][5] | Need sibling phase notes and handoffs for the service phase | 1 |
 | read-by | [agent:sase-252.1.5.1.8][6] | Sibling phase notes for the exercise phase | 1 |
+| read-by | [agent:sase-252.1.5.1.land][7] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.3/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.4/README.md
@@ -54,5 +55,6 @@ store: serialize restart updates, boot history and interrupted scans using the e
 [4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.6/README.md
 [5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.7/README.md
 [6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.8/README.md
+[7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.land/README.md
 
 <!-- sase:referenced-by:end -->

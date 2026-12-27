@@ -64,8 +64,19 @@ flowchart TD
     n17["sase-252.1.5.1.8: Prove recovery across process failures and document it [closed]"]
     n18["sase-252.1.6: Hand over commands that were cut off [in_progress]"]
     n19["sase-252.1.7: Pause working agents and continue them [in_progress]"]
-    n20["sase-252.1.8: The sase reboot command [in_progress]"]
-    n21["sase-252.1.9: Reboot from the TUI [in_progress]"]
+    n20["sase-252.1.7.1: Pause working agents across a reboot [in_progress]"]
+    n21["sase-252.1.7.1.1: Distinguish a reboot from a personal hijack [in_progress]"]
+    n22["sase-252.1.7.1.10: Prove that a pause preserves work [in_progress]"]
+    n23["sase-252.1.7.1.2: Verify the saved work in every checkout [closed]"]
+    n24["sase-252.1.7.1.3: Decide when a pause can continue [in_progress]"]
+    n25["sase-252.1.7.1.4: Show paused agents everywhere [in_progress]"]
+    n26["sase-252.1.7.1.5: Take custody before releasing restart protection [in_progress]"]
+    n27["sase-252.1.7.1.6: Warn before a paused workspace expires [in_progress]"]
+    n28["sase-252.1.7.1.7: Continue in the same workspace once [in_progress]"]
+    n29["sase-252.1.7.1.8: Inspect a restart and resume paused agents [in_progress]"]
+    n30["sase-252.1.7.1.9: Recover working turns after boot [in_progress]"]
+    n31["sase-252.1.8: The sase reboot command [in_progress]"]
+    n32["sase-252.1.9: Reboot from the TUI [in_progress]"]
     n0 --> n1
     n1 --> n2
     n1 --> n3
@@ -85,8 +96,19 @@ flowchart TD
     n9 --> n17
     n1 --> n18
     n1 --> n19
-    n1 --> n20
-    n1 --> n21
+    n19 --> n20
+    n20 --> n21
+    n20 --> n22
+    n20 --> n23
+    n20 --> n24
+    n20 --> n25
+    n20 --> n26
+    n20 --> n27
+    n20 --> n28
+    n20 --> n29
+    n20 --> n30
+    n1 --> n31
+    n1 --> n32
     n2 -.-> n7
     n3 -.-> n4
     n5 -.-> n8
@@ -106,11 +128,22 @@ flowchart TD
     n14 -.-> n16
     n15 -.-> n16
     n16 -.-> n17
-    n18 -.-> n20
-    n19 -.-> n20
-    n20 -.-> n3
-    n20 -.-> n21
-    n21 -.-> n4
+    n18 -.-> n31
+    n19 -.-> n31
+    n21 -.-> n24
+    n23 -.-> n26
+    n24 -.-> n25
+    n24 -.-> n26
+    n25 -.-> n30
+    n26 -.-> n27
+    n26 -.-> n28
+    n27 -.-> n30
+    n28 -.-> n29
+    n29 -.-> n30
+    n30 -.-> n22
+    n31 -.-> n3
+    n31 -.-> n32
+    n32 -.-> n4
 ```
 
 ## Agents
@@ -134,7 +167,18 @@ flowchart TD
 | [bbugyi200.athena.sase-252.1.5.1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.8/README.md) | [sase-252.1.5.1.8](sase-252.1.5.1.8.md) | 1 |
 | [bbugyi200.athena.sase-252.1.5.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.land/README.md) | [sase-252.1.5.1](sase-252.1.5.1.md) | 2 |
 | [bbugyi200.athena.sase-252.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.6/README.md) | [sase-252.1.6](sase-252.1.6.md) | 0 |
-| [bbugyi200.athena.sase-252.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7/README.md) | [sase-252.1.7](sase-252.1.7.md) | 0 |
+| [bbugyi200.athena.sase-252.1.7](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-252.1.7.md) | [sase-252.1.7](sase-252.1.7.md) | 0 |
+| [bbugyi200.athena.sase-252.1.7.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.1/README.md) | [sase-252.1.7.1.1](sase-252.1.7.1.1.md) | 0 |
+| [bbugyi200.athena.sase-252.1.7.1.10](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.10/README.md) | [sase-252.1.7.1.10](sase-252.1.7.1.10.md) | 0 |
+| [bbugyi200.athena.sase-252.1.7.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.2/README.md) | [sase-252.1.7.1.2](sase-252.1.7.1.2.md) | 1 |
+| [bbugyi200.athena.sase-252.1.7.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.3/README.md) | [sase-252.1.7.1.3](sase-252.1.7.1.3.md) | 0 |
+| [bbugyi200.athena.sase-252.1.7.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.4/README.md) | [sase-252.1.7.1.4](sase-252.1.7.1.4.md) | 0 |
+| [bbugyi200.athena.sase-252.1.7.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.5/README.md) | [sase-252.1.7.1.5](sase-252.1.7.1.5.md) | 0 |
+| [bbugyi200.athena.sase-252.1.7.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.6/README.md) | [sase-252.1.7.1.6](sase-252.1.7.1.6.md) | 0 |
+| [bbugyi200.athena.sase-252.1.7.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.7/README.md) | [sase-252.1.7.1.7](sase-252.1.7.1.7.md) | 0 |
+| [bbugyi200.athena.sase-252.1.7.1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.8/README.md) | [sase-252.1.7.1.8](sase-252.1.7.1.8.md) | 0 |
+| [bbugyi200.athena.sase-252.1.7.1.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.9/README.md) | [sase-252.1.7.1.9](sase-252.1.7.1.9.md) | 0 |
+| [bbugyi200.athena.sase-252.1.7.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.land/README.md) | [sase-252.1.7.1](sase-252.1.7.1.md) | 0 |
 | [bbugyi200.athena.sase-252.1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8/README.md) | [sase-252.1.8](sase-252.1.8.md) | 0 |
 | [bbugyi200.athena.sase-252.1.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.9/README.md) | [sase-252.1.9](sase-252.1.9.md) | 0 |
 | [bbugyi200.athena.sase-252.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.land/README.md) | [sase-252.1](sase-252.1.md) | 0 |
@@ -163,6 +207,7 @@ flowchart TD
 | sase | [`c626591`](https://github.com/sase-org/sase/commit/c6265912243dca718448ed52459c1a110cdfccbe) | feat(reboot): prove the whole recovery after a restart, and document it | [sase-252.1.5.1.8](sase-252.1.5.1.8.md) | 2026-12-27 09:04:50 EST |
 | sase | [`9656c6a`](https://github.com/sase-org/sase/commit/9656c6a48e16b62a1c429d4b40632d8549885f78) | test(bead): keep a returning agent's bead from starting in another shape | [sase-252.1.5.1](sase-252.1.5.1.md) | 2026-12-27 15:03:29 EST |
 | sase--plans | [`sase--plans@f9f40f7`](https://github.com/sase-org/sase--plans/commit/f9f40f73f741f1efbcf16c287fa4c69919986999) | docs(plans): mark the waiting-agent recovery plan as done | [sase-252.1.5.1](sase-252.1.5.1.md) | 2026-12-27 15:04:49 EST |
+| sase | [`8759215`](https://github.com/sase-org/sase/commit/8759215df70a60a2e17fe4614d8eb3e864f7aa60) | feat(workspace): verify paused agents’ saved checkouts offline | [sase-252.1.7.1.2](sase-252.1.7.1.2.md) | 2026-12-27 18:08:36 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -174,10 +219,12 @@ flowchart TD
 | read-by | [agent:research.sase-252.gem][2] | Read full bead sase-252 context for research | 1 |
 | read-by | [agent:research.sase-252.grk][3] | Read the seamless reboot bead before designing the feature | 1 |
 | read-by | [agent:research.sase-254.final][4] | Check overlap between seamless reboots and the Mac update/restart work | 1 |
+| read-by | [agent:sase-252.1.5.1.land][5] | Need the parent link | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-252.final/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-252.gem/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-252.grk/README.md
 [4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-254.final/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.land/README.md
 
 <!-- sase:referenced-by:end -->

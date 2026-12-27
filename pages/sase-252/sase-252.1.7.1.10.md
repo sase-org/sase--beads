@@ -14,3 +14,9 @@ exercise: extend the isolated runner tests through two simulated boots, concurre
 ## Dependencies
 
 - **Depends on:** [sase-252.1.7.1.9](sase-252.1.7.1.9.md) ◐ · ⧖ 2026-12-27
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-252.1.7.1.10](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.10/README.md) | [sase-252.1.7.1.10](sase-252.1.7.1.10.md) | 0 |

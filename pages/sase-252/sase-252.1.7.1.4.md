@@ -15,3 +15,9 @@ labels: project the reboot label through agent list, TUI rows, mobile and fleet 
 
 - **Depends on:** [sase-252.1.7.1.3](sase-252.1.7.1.3.md) ◐ · ⧖ 2026-12-27
 - **Blocks:** [sase-252.1.7.1.9](sase-252.1.7.1.9.md) ◐ · ⧖ 2026-12-27
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-252.1.7.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.4/README.md) | [sase-252.1.7.1.4](sase-252.1.7.1.4.md) | 0 |

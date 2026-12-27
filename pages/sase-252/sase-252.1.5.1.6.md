@@ -56,10 +56,12 @@ The stale-running sweep used to end a returned agent as killed: the cut-off note
 | read-by | [agent:sase-252.1.5.1.6][2] | Check for changes before closing | 2 |
 | read-by | [agent:sase-252.1.5.1.7][3] | Need sibling phase notes and handoffs for the service phase | 1 |
 | read-by | [agent:sase-252.1.5.1.8][4] | Sibling phase notes for the exercise phase | 1 |
+| read-by | [agent:sase-252.1.5.1.land][5] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.5/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.6/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.7/README.md
 [4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.8/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.land/README.md
 
 <!-- sase:referenced-by:end -->

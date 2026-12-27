@@ -15,3 +15,9 @@ expiry: post and remember a warning ahead of the configured deadline and keep ex
 
 - **Depends on:** [sase-252.1.7.1.5](sase-252.1.7.1.5.md) ◐ · ⧖ 2026-12-27
 - **Blocks:** [sase-252.1.7.1.9](sase-252.1.7.1.9.md) ◐ · ⧖ 2026-12-27
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-252.1.7.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.6/README.md) | [sase-252.1.7.1.6](sase-252.1.7.1.6.md) | 0 |

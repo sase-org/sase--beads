@@ -16,3 +16,9 @@ rules: extend the Rust restart and hijack rules for exact custody, consent, expl
 - **Depends on:** [sase-252.1.7.1.1](sase-252.1.7.1.1.md) ◐ · ⧖ 2026-12-27
 - **Blocks:** [sase-252.1.7.1.4](sase-252.1.7.1.4.md) ◐ · ⧖ 2026-12-27
 - **Blocks:** [sase-252.1.7.1.5](sase-252.1.7.1.5.md) ◐ · ⧖ 2026-12-27
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-252.1.7.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.3/README.md) | [sase-252.1.7.1.3](sase-252.1.7.1.3.md) | 0 |
