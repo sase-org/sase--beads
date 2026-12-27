@@ -129,7 +129,7 @@ flowchart TD
 | [bbugyi200.athena.sase-252.1.5.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.3/README.md) | [sase-252.1.5.1.3](sase-252.1.5.1.3.md) | 2 |
 | [bbugyi200.athena.sase-252.1.5.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.4/README.md) | [sase-252.1.5.1.4](sase-252.1.5.1.4.md) | 2 |
 | [bbugyi200.athena.sase-252.1.5.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.5/README.md) | [sase-252.1.5.1.5](sase-252.1.5.1.5.md) | 2 |
-| [bbugyi200.athena.sase-252.1.5.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.6/README.md) | [sase-252.1.5.1.6](sase-252.1.5.1.6.md) | 1 |
+| [bbugyi200.athena.sase-252.1.5.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.6/README.md) | [sase-252.1.5.1.6](sase-252.1.5.1.6.md) | 2 |
 | [bbugyi200.athena.sase-252.1.5.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.7/README.md) | [sase-252.1.5.1.7](sase-252.1.5.1.7.md) | 0 |
 | [bbugyi200.athena.sase-252.1.5.1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.8/README.md) | [sase-252.1.5.1.8](sase-252.1.5.1.8.md) | 0 |
 | [bbugyi200.athena.sase-252.1.5.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.land/README.md) | [sase-252.1.5.1](sase-252.1.5.1.md) | 0 |
@@ -157,6 +157,7 @@ flowchart TD
 | sase-core | [`sase-core@d068fe2`](https://github.com/sase-org/sase-core/commit/d068fe25cfc1a55fa70812cb55db451a7b1258a2) | feat(machine-restart): say who owns the claims of a cut-off agent | [sase-252.1.5.1.5](sase-252.1.5.1.5.md) | 2026-12-27 02:55:00 EST |
 | sase | [`8d62b77`](https://github.com/sase-org/sase/commit/8d62b77739d2c3a698307c89a6784b60b4886c5d) | feat(reboot): keep what a returning agent holds away from every cleanup | [sase-252.1.5.1.5](sase-252.1.5.1.5.md) | 2026-12-27 03:24:21 EST |
 | sase-core | [`sase-core@8165eb6`](https://github.com/sase-org/sase-core/commit/8165eb6cf5fe9e0bb68d0230ce504bd055e7f4c9) | feat(agent-launch): move the claim of one launch and append to its log | [sase-252.1.5.1.6](sase-252.1.5.1.6.md) | 2026-12-27 04:44:04 EST |
+| sase | [`633e02f`](https://github.com/sase-org/sase/commit/633e02f2941f0d591d286cc26169ada4347aae33) | feat(reboot): start a cut-off agent again in its place, exactly once | [sase-252.1.5.1.6](sase-252.1.5.1.6.md) | 2026-12-27 04:45:40 EST |
 
 <!-- sase:referenced-by:start -->
 

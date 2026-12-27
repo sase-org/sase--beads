@@ -35,13 +35,14 @@ The stale-running sweep used to end a returned agent as killed: the cut-off note
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-252.1.5.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.6/README.md) | [sase-252.1.5.1.6](sase-252.1.5.1.6.md) | 1 |
+| [bbugyi200.athena.sase-252.1.5.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.6/README.md) | [sase-252.1.5.1.6](sase-252.1.5.1.6.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@8165eb6`](https://github.com/sase-org/sase-core/commit/8165eb6cf5fe9e0bb68d0230ce504bd055e7f4c9) | feat(agent-launch): move the claim of one launch and append to its log | [sase-252.1.5.1.6](sase-252.1.5.1.6.md) | 2026-12-27 04:44:04 EST |
+| sase | [`633e02f`](https://github.com/sase-org/sase/commit/633e02f2941f0d591d286cc26169ada4347aae33) | feat(reboot): start a cut-off agent again in its place, exactly once | [sase-252.1.5.1.6](sase-252.1.5.1.6.md) | 2026-12-27 04:45:40 EST |
 
 <!-- sase:referenced-by:start -->
 
