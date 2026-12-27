@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-25w
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** medium
-**Created:** 2026-12-27 13:39:55 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-25w` · **Size:** medium
+**Created:** 2026-12-27 13:39:55 EST · **Closed:** 2026-12-27 13:57:02 EST
 
 ## Bob Task
 
@@ -55,6 +55,8 @@ A done close without a return is refused while you are still alive. One without 
 
 [linked-pr-mode.md](https://raw.githubusercontent.com/sase-org/sase--attachments/main/files/objects/sha256/1a/1aa8033ec87bfa0a3e3f334b37ab277f6529ebf131673129d4ba18d2eedfe53b.md)
 
+[2026-12-27T18:57:02Z · sase-25w] Wrote and registered the research report research:202612/pr_only_mode_go_no_go/pr_only_mode_go_no_go.md with three figures. Verified: CI results re-read from GitHub Actions for Dec 22-27, landing and epic shares computed from 14 days of commits, code claims checked at current master, figures rendered and viewed, report links resolve. The answer is recorded on the Bob task.
+
 ## Attachments
 
 - 🌐 [linked-pr-mode.md](https://raw.githubusercontent.com/sase-org/sase--attachments/main/files/objects/sha256/1a/1aa8033ec87bfa0a3e3f334b37ab277f6529ebf131673129d4ba18d2eedfe53b.md) · text/markdown · 220 bytes
@@ -63,5 +65,17 @@ A done close without a return is refused while you are still alive. One without 
 
 ```mermaid
 flowchart TD
-    n0["sase-25w: I have no idea where to begin with “PR mode / release trains for sase and bob-cli!”, with which I hope to introduce a \"PR-only mode\" for sase projects that ena… [open]"]
+    n0["sase-25w: I have no idea where to begin with “PR mode / release trains for sase and bob-cli!”, with which I hope to introduce a \"PR-only mode\" for sase projects that ena… [closed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.sase-25w](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25w/README.md) | [sase-25w](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase--research | [`sase--research@e721279`](https://github.com/sase-org/sase--research/commit/e721279e832bd658af5a96ddbc2bf789ce84aed7) | docs(research): assess PR-only mode for sase and bob-cli | [sase-25w](README.md) | 2026-12-27 13:58:46 EST |
