@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/telegram_every_machine.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/telegram_every_machine.md
 
 <!-- sase:links:end -->
@@ -28,3 +30,15 @@ Bryan can approve plans, read agent output, and launch agents on athena, apollo,
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.sase-25a.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.land/README.md) | [sase-25a.1](sase-25a.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-23j.1.3--7][1] | Check whether this epic touches the Files deck or the release window | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-23j.1.3.md
+
+<!-- sase:referenced-by:end -->

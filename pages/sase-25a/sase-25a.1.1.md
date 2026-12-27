@@ -37,7 +37,9 @@ setup: walk Bryan through the bot and group, run the go/no-go reply test, then t
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-25a.1.1--1][1] | Resume after the setup gate: need phase scope, design file and saved notes | 1 |
+| read-by | [agent:sase-25a.1.3][2] | Check sibling phase progress and notes that affect routing | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-25a.1.1.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.3/README.md
 
 <!-- sase:referenced-by:end -->

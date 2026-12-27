@@ -30,10 +30,16 @@ The loader is strict: IDs must be quoted strings, the group chat ID must be nega
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.sase-25a.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.3/README.md) | [sase-25a.1.3](sase-25a.1.3.md) | 1 |
+| [bbugyi200.apollo.sase-25a.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.3/README.md) | [sase-25a.1.3](sase-25a.1.3.md) | 0 |
 
-## Commits
+<!-- sase:referenced-by:start -->
 
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| sase-telegram | [`sase-telegram@c177638`](https://github.com/sase-org/sase-telegram/commit/c17763819247a3c1dfb445ce088c28152d7a1370) | feat(telegram): add the shared group's config, routing rules and token check | [sase-25a.1.3](sase-25a.1.3.md) | 2026-12-26 23:08:25 EST |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-25a.1.3][1] | Check for changes to the bead before closing it | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.3/README.md
+
+<!-- sase:referenced-by:end -->

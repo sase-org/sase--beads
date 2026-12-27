@@ -13,7 +13,7 @@ switch: configure the group on apollo, confirm it on Bryan's phone, then move th
 
 ## Dependencies
 
-- **Depends on:** [sase-25a.1.2](sase-25a.1.2.md) ◐ · ⧖ 2026-12-26
+- **Depends on:** [sase-25a.1.2](sase-25a.1.2.md) ✓ · ⧖ 2026-12-26
 - **Depends on:** [sase-25a.1.6](sase-25a.1.6.md) ◐ · ⧖ 2026-12-26
 - **Blocks:** [sase-25a.1.8](sase-25a.1.8.md) ◐ · ⧖ 2026-12-26
 
