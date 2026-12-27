@@ -13,7 +13,7 @@ flip: change the clan name in the `sase-research-artifacts` macro, update its fi
 
 ## Dependencies
 
-- **Depends on:** [sase-25o.1.1](sase-25o.1.1.md) ◐ · ⧖ 2026-12-27
+- **Depends on:** [sase-25o.1.1](sase-25o.1.1.md) ✓ · ⧖ 2026-12-27
 - **Depends on:** [sase-25o.1.2](sase-25o.1.2.md) ✓ · ⧖ 2026-12-27
 
 ## Agents

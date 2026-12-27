@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/strip_research_clan_prefix.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/strip_research_clan_prefix.md
 
 <!-- sase:links:end -->
@@ -28,3 +30,15 @@
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-25o.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25o.1.land/README.md) | [sase-25o.1](sase-25o.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-25o.1.2][1] | Check epic decisions and notes | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25o.1.2/README.md
+
+<!-- sase:referenced-by:end -->
