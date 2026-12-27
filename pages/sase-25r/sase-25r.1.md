@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/attach_existing_bead.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/attach_existing_bead.md
 
@@ -37,8 +37,10 @@ Naming a bead with #for in a Bob task's sase block sends the agent to that bead:
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-25r.1.3][1] | Need sibling phase state for the parent epic | 1 |
+| read-by | [agent:sase-25r.1.2][1] | Need epic state | 1 |
+| read-by | [agent:sase-25r.1.3][2] | Need sibling phase state for the parent epic | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25r.1.3/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25r.1.2/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25r.1.3/README.md
 
 <!-- sase:referenced-by:end -->

@@ -20,7 +20,7 @@ surfaces: pass works_on through sase, show runs on the bead and the bead on the 
 ## Dependencies
 
 - **Depends on:** [sase-25r.1.1](sase-25r.1.1.md) ✓ · ⧖ 2026-12-27
-- **Blocks:** [sase-25r.1.5](sase-25r.1.5.md) ◐ · ⧖ 2026-12-27
+- **Blocks:** [sase-25r.1.5](sase-25r.1.5.md) ✓ · ⧖ 2026-12-27
 
 ## Agents
 
@@ -40,10 +40,12 @@ surfaces: pass works_on through sase, show runs on the bead and the bead on the 
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-25r.1.3][1] | Check sibling phase status and notes | 1 |
-| read-by | [agent:sase-25r.1.7][2] | See sibling phase scope/notes for the cards phase | 1 |
+| read-by | [agent:sase-25r.1.2][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:sase-25r.1.3][2] | Check sibling phase status and notes | 1 |
+| read-by | [agent:sase-25r.1.7][3] | See sibling phase scope/notes for the cards phase | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25r.1.3/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25r.1.7/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25r.1.2/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25r.1.3/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25r.1.7/README.md
 
 <!-- sase:referenced-by:end -->

@@ -21,7 +21,7 @@ syntax: ship the #for macro in sase-bob, route by the bead, write a clear warnin
 
 ## Dependencies
 
-- **Blocks:** [sase-25r.1.5](sase-25r.1.5.md) ◐ · ⧖ 2026-12-27
+- **Blocks:** [sase-25r.1.5](sase-25r.1.5.md) ✓ · ⧖ 2026-12-27
 - **Blocks:** [sase-25r.1.7](sase-25r.1.7.md) ✓ · ⧖ 2026-12-27
 
 ## Agents
