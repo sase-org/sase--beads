@@ -54,7 +54,7 @@ flowchart TD
     n7["sase-252.1.4: A shutdown stops erasing the evidence [closed]"]
     n8["sase-252.1.5: Bring back everything that was waiting [in_progress]"]
     n9["sase-252.1.5.1: Bring waiting agents back in place after a reboot [in_progress]"]
-    n10["sase-252.1.5.1.1: Save the inputs for one runner [in_progress]"]
+    n10["sase-252.1.5.1.1: Save the inputs for one runner [closed]"]
     n11["sase-252.1.5.1.2: Keep the original wait and queue position [closed]"]
     n12["sase-252.1.5.1.3: Remember which boots the service has handled [closed]"]
     n13["sase-252.1.5.1.4: Find and classify interrupted turns [in_progress]"]
@@ -127,7 +127,7 @@ flowchart TD
 | [bbugyi200.athena.sase-252.1.5.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.1/README.md) | [sase-252.1.5.1.1](sase-252.1.5.1.1.md) | 1 |
 | [bbugyi200.athena.sase-252.1.5.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.2/README.md) | [sase-252.1.5.1.2](sase-252.1.5.1.2.md) | 1 |
 | [bbugyi200.athena.sase-252.1.5.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.3/README.md) | [sase-252.1.5.1.3](sase-252.1.5.1.3.md) | 2 |
-| [bbugyi200.athena.sase-252.1.5.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.4/README.md) | [sase-252.1.5.1.4](sase-252.1.5.1.4.md) | 0 |
+| [bbugyi200.athena.sase-252.1.5.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.4/README.md) | [sase-252.1.5.1.4](sase-252.1.5.1.4.md) | 1 |
 | [bbugyi200.athena.sase-252.1.5.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.5/README.md) | [sase-252.1.5.1.5](sase-252.1.5.1.5.md) | 0 |
 | [bbugyi200.athena.sase-252.1.5.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.6/README.md) | [sase-252.1.5.1.6](sase-252.1.5.1.6.md) | 0 |
 | [bbugyi200.athena.sase-252.1.5.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.7/README.md) | [sase-252.1.5.1.7](sase-252.1.5.1.7.md) | 0 |
@@ -152,6 +152,7 @@ flowchart TD
 | sase | [`ca55737`](https://github.com/sase-org/sase/commit/ca557370323500996aa6233269e7d721de866249) | feat(reboot): remember which boots need a recovery | [sase-252.1.5.1.3](sase-252.1.5.1.3.md) | 2026-12-26 19:11:11 EST |
 | sase | [`5c58809`](https://github.com/sase-org/sase/commit/5c588097327dbba851027415a7c2ca5fac343635) | feat(agent): take a wait up where it stopped after a restart | [sase-252.1.5.1.2](sase-252.1.5.1.2.md) | 2026-12-26 19:42:30 EST |
 | sase | [`f599d1b`](https://github.com/sase-org/sase/commit/f599d1b7f5212fe5b3a4dff53420ba0a2301bd5d) | feat(agent): save what it takes to start a runner again | [sase-252.1.5.1.1](sase-252.1.5.1.1.md) | 2026-12-26 21:39:10 EST |
+| sase-core | [`sase-core@743c234`](https://github.com/sase-org/sase-core/commit/743c2348926688879968058225199782595a4aa4) | feat(machine-restart): keep agents with the user across restarts | [sase-252.1.5.1.4](sase-252.1.5.1.4.md) | 2026-12-27 01:07:03 EST |
 
 <!-- sase:referenced-by:start -->
 

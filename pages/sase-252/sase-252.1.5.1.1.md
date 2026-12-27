@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-252.1.5.1](sase-252.1.5.1.md) / sase-252.1.5.1.1
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-252.1.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-252.1.5.md) · **Assignee:** `sase-252.1.5.1.1` · **Size:** medium
-**Created:** 2026-12-26 17:03:55 EST
+**Created:** 2026-12-26 17:03:55 EST · **Closed:** 2026-12-26 21:40:15 EST
 **Plan:** [202612/recover\_waiting\_agents.md](https://github.com/sase-org/sase--plans/blob/main/202612/recover_waiting_agents.md)
 
 ## Description
@@ -23,6 +23,8 @@ What exists now:
 - A new launch variable has to be sorted in `sase.agent._runner_start_values`. An unsorted one makes that launch ineligible for automatic replay.
 
 Tested with real launched processes (ordinary, deferred, home, session member, swarm with local macros, epic phase): temporary files removed, then booted again from the start file to the same facts. The five new --epic-symbol rows in the Justfile are keyed to .4 and .6.
+
+[2026-12-27T02:40:15Z · sase-252.1.5.1.1] Closed by explicit `sase stitch create -B close` after create_commit landed f599d1b7f5 ("feat(agent): save what it takes to start a runner again"). The commit author requested bead completion after verifying the bead scope. Reopen with `sase bead open sase-252.1.5.1.1` if more work remains.
 
 ## Dependencies
 
@@ -47,8 +49,10 @@ Tested with real launched processes (ordinary, deferred, home, session member, s
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-252.1.5.1.3][1] | Check what the earlier phases landed | 1 |
+| read-by | [agent:sase-252.1.5.1.1][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:sase-252.1.5.1.3][2] | Check what the earlier phases landed | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.3/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.1/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.3/README.md
 
 <!-- sase:referenced-by:end -->
