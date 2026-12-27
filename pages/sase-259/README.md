@@ -77,7 +77,7 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-259.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-259.1.1/README.md) | [sase-259.1.1](sase-259.1.1.md) | 0 |
+| [bbugyi200.athena.sase-259.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-259.1.1/README.md) | [sase-259.1.1](sase-259.1.1.md) | 1 |
 | [bbugyi200.athena.sase-259.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-259.1.2/README.md) | [sase-259.1.2](sase-259.1.2.md) | 0 |
 | [bbugyi200.athena.sase-259.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-259.1.3/README.md) | [sase-259.1.3](sase-259.1.3.md) | 2 |
 | [bbugyi200.athena.sase-259.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-259.1.4/README.md) | [sase-259.1.4](sase-259.1.4.md) | 0 |
@@ -90,6 +90,7 @@ flowchart TD
 |---|---|---|---|---|
 | sase-core | [`sase-core@cf51727`](https://github.com/sase-org/sase-core/commit/cf51727fe7048d0cb6539af399ce2b936e961578) | fix(question-copy): reject refs that start inside a longer word | [sase-259.1.3](sase-259.1.3.md) | 2026-12-26 22:18:07 EST |
 | sase | [`002968c`](https://github.com/sase-org/sase/commit/002968c3c00bdd25abcac819ac76a0e858221f28) | fix(copy): stop offering fragments of longer words as copy values | [sase-259.1.3](sase-259.1.3.md) | 2026-12-26 22:19:29 EST |
+| sase | [`3b70fd4`](https://github.com/sase-org/sase/commit/3b70fd403637be19adc36f9a526a140899799e55) | feat(tui): copy exact text from a gate with y | [sase-259.1.1](sase-259.1.1.md) | 2026-12-26 23:19:41 EST |
 
 <!-- sase:referenced-by:start -->
 

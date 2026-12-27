@@ -35,3 +35,15 @@ detector: Fix the reference boundary check in the sase-core copy detector and mo
 |---|---|---|---|---|
 | sase-core | [`sase-core@cf51727`](https://github.com/sase-org/sase-core/commit/cf51727fe7048d0cb6539af399ce2b936e961578) | fix(question-copy): reject refs that start inside a longer word | [sase-259.1.3](sase-259.1.3.md) | 2026-12-26 22:18:07 EST |
 | sase | [`002968c`](https://github.com/sase-org/sase/commit/002968c3c00bdd25abcac819ac76a0e858221f28) | fix(copy): stop offering fragments of longer words as copy values | [sase-259.1.3](sase-259.1.3.md) | 2026-12-26 22:19:29 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-259.1.3][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-259.1.3/README.md
+
+<!-- sase:referenced-by:end -->

@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/gate_copy_panel.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/gate_copy_panel.md
 
 <!-- sase:links:end -->
@@ -28,3 +30,15 @@ On any gate, Bryan can press y and copy an exact command, URL, document or note 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-259.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-259.1.land/README.md) | [sase-259.1](sase-259.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-259.1.3][1] | See sibling phases and notes | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-259.1.3/README.md
+
+<!-- sase:referenced-by:end -->
