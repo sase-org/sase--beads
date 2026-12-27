@@ -23,7 +23,7 @@ schema: add the telegram.group shape to the sase config schema, its tests, and t
 
 ## Dependencies
 
-- **Blocks:** [sase-25a.1.7](sase-25a.1.7.md) ◐ · ⧖ 2026-12-26
+- **Blocks:** [sase-25a.1.7](sase-25a.1.7.md) ✓ · ⧖ 2026-12-26
 
 ## Agents
 

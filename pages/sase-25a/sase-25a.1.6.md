@@ -29,7 +29,7 @@ doctor = yes: `sase telegram doctor` ran read-only on apollo with its live confi
 
 - **Depends on:** [sase-25a.1.4](sase-25a.1.4.md) ✓ · ⧖ 2026-12-26
 - **Depends on:** [sase-25a.1.5](sase-25a.1.5.md) ✓ · ⧖ 2026-12-26
-- **Blocks:** [sase-25a.1.7](sase-25a.1.7.md) ◐ · ⧖ 2026-12-26
+- **Blocks:** [sase-25a.1.7](sase-25a.1.7.md) ✓ · ⧖ 2026-12-26
 
 ## Agents
 
