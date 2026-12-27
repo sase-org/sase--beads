@@ -14,3 +14,9 @@ exercise: test the whole path with real local processes and simulated boots, the
 ## Dependencies
 
 - **Depends on:** [sase-252.1.5.1.7](sase-252.1.5.1.7.md) ◐ · ⧖ 2026-12-26
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-252.1.5.1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.8/README.md) | [sase-252.1.5.1.8](sase-252.1.5.1.8.md) | 0 |

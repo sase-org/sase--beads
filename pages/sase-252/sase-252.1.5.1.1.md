@@ -15,3 +15,9 @@ capture: persist a private, validated start file for each launch and preserve on
 
 - **Blocks:** [sase-252.1.5.1.4](sase-252.1.5.1.4.md) ◐ · ⧖ 2026-12-26
 - **Blocks:** [sase-252.1.5.1.6](sase-252.1.5.1.6.md) ◐ · ⧖ 2026-12-26
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-252.1.5.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.1/README.md) | [sase-252.1.5.1.1](sase-252.1.5.1.1.md) | 0 |

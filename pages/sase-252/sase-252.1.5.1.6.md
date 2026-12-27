@@ -18,3 +18,9 @@ replay: transfer ownership to a detached runner, require proof of identity and r
 - **Depends on:** [sase-252.1.5.1.4](sase-252.1.5.1.4.md) ◐ · ⧖ 2026-12-26
 - **Depends on:** [sase-252.1.5.1.5](sase-252.1.5.1.5.md) ◐ · ⧖ 2026-12-26
 - **Blocks:** [sase-252.1.5.1.7](sase-252.1.5.1.7.md) ◐ · ⧖ 2026-12-26
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-252.1.5.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.6/README.md) | [sase-252.1.5.1.6](sase-252.1.5.1.6.md) | 0 |

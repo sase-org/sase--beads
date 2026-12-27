@@ -42,8 +42,10 @@ rules: add the pure sase-core rule that decides what happens to each agent befor
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-23j.1.3--2][1] | See which reboot phases are landing during the release window | 2 |
 | read-by | [agent:sase-252.1.2][2] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-252.1.4][3] | What rules facts exist for boots and stops | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.2/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.4/README.md
 
 <!-- sase:referenced-by:end -->

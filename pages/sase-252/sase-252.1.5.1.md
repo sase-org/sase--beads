@@ -7,6 +7,24 @@
 **Created:** 2026-12-26 17:03:55 EST
 **Plan:** [202612/recover\_waiting\_agents.md](https://github.com/sase-org/sase--plans/blob/main/202612/recover_waiting_agents.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/recover_waiting_agents.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202612/recover_waiting_agents.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 A local agent that was waiting or queued comes back once, under its original name with its place and claims intact. If a safe start cannot be proved, the user sees the reason and what to do.
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-252.1.5.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.land/README.md) | [sase-252.1.5.1](sase-252.1.5.1.md) | 0 |

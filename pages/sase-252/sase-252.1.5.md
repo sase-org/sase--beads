@@ -23,7 +23,7 @@ waiters: add the startup step and recovery job, and start agents that had not be
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-252.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5/README.md) | [sase-252.1.5](sase-252.1.5.md) | 0 |
+| [bbugyi200.athena.sase-252.1.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-252.1.5.md) | [sase-252.1.5](sase-252.1.5.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 

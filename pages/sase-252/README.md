@@ -52,10 +52,19 @@ flowchart TD
     n6["sase-252.1.3: Never launch a paused phase twice [closed]"]
     n7["sase-252.1.4: A shutdown stops erasing the evidence [closed]"]
     n8["sase-252.1.5: Bring back everything that was waiting [in_progress]"]
-    n9["sase-252.1.6: Hand over commands that were cut off [in_progress]"]
-    n10["sase-252.1.7: Pause working agents and continue them [in_progress]"]
-    n11["sase-252.1.8: The sase reboot command [in_progress]"]
-    n12["sase-252.1.9: Reboot from the TUI [in_progress]"]
+    n9["sase-252.1.5.1: Bring waiting agents back in place after a reboot [in_progress]"]
+    n10["sase-252.1.5.1.1: Save the inputs for one runner [in_progress]"]
+    n11["sase-252.1.5.1.2: Keep the original wait and queue position [in_progress]"]
+    n12["sase-252.1.5.1.3: Remember which boots the service has handled [closed]"]
+    n13["sase-252.1.5.1.4: Find and classify interrupted turns [in_progress]"]
+    n14["sase-252.1.5.1.5: Keep each claim under one owner [in_progress]"]
+    n15["sase-252.1.5.1.6: Start the same runner exactly once [in_progress]"]
+    n16["sase-252.1.5.1.7: Recover at startup and on scheduler ticks [in_progress]"]
+    n17["sase-252.1.5.1.8: Prove recovery across process failures and document it [in_progress]"]
+    n18["sase-252.1.6: Hand over commands that were cut off [in_progress]"]
+    n19["sase-252.1.7: Pause working agents and continue them [in_progress]"]
+    n20["sase-252.1.8: The sase reboot command [in_progress]"]
+    n21["sase-252.1.9: Reboot from the TUI [in_progress]"]
     n0 --> n1
     n1 --> n2
     n1 --> n3
@@ -64,22 +73,43 @@ flowchart TD
     n1 --> n6
     n1 --> n7
     n1 --> n8
-    n1 --> n9
-    n1 --> n10
-    n1 --> n11
-    n1 --> n12
+    n8 --> n9
+    n9 --> n10
+    n9 --> n11
+    n9 --> n12
+    n9 --> n13
+    n9 --> n14
+    n9 --> n15
+    n9 --> n16
+    n9 --> n17
+    n1 --> n18
+    n1 --> n19
+    n1 --> n20
+    n1 --> n21
     n2 -.-> n7
     n3 -.-> n4
     n5 -.-> n8
     n6 -.-> n8
     n7 -.-> n8
-    n8 -.-> n9
-    n8 -.-> n10
-    n9 -.-> n11
-    n10 -.-> n11
-    n11 -.-> n3
-    n11 -.-> n12
-    n12 -.-> n4
+    n8 -.-> n18
+    n8 -.-> n19
+    n10 -.-> n13
+    n10 -.-> n15
+    n11 -.-> n15
+    n12 -.-> n13
+    n12 -.-> n16
+    n13 -.-> n14
+    n13 -.-> n15
+    n13 -.-> n16
+    n14 -.-> n15
+    n14 -.-> n16
+    n15 -.-> n16
+    n16 -.-> n17
+    n18 -.-> n20
+    n19 -.-> n20
+    n20 -.-> n3
+    n20 -.-> n21
+    n21 -.-> n4
 ```
 
 ## Agents
@@ -92,7 +122,16 @@ flowchart TD
 | [bbugyi200.athena.sase-252.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.2/README.md) | [sase-252.1.2](sase-252.1.2.md) | 2 |
 | [bbugyi200.athena.sase-252.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.3/README.md) | [sase-252.1.3](sase-252.1.3.md) | 1 |
 | [bbugyi200.athena.sase-252.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.4/README.md) | [sase-252.1.4](sase-252.1.4.md) | 1 |
-| [bbugyi200.athena.sase-252.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5/README.md) | [sase-252.1.5](sase-252.1.5.md) | 0 |
+| [bbugyi200.athena.sase-252.1.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-252.1.5.md) | [sase-252.1.5](sase-252.1.5.md) | 0 |
+| [bbugyi200.athena.sase-252.1.5.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.1/README.md) | [sase-252.1.5.1.1](sase-252.1.5.1.1.md) | 0 |
+| [bbugyi200.athena.sase-252.1.5.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.2/README.md) | [sase-252.1.5.1.2](sase-252.1.5.1.2.md) | 0 |
+| [bbugyi200.athena.sase-252.1.5.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.3/README.md) | [sase-252.1.5.1.3](sase-252.1.5.1.3.md) | 1 |
+| [bbugyi200.athena.sase-252.1.5.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.4/README.md) | [sase-252.1.5.1.4](sase-252.1.5.1.4.md) | 0 |
+| [bbugyi200.athena.sase-252.1.5.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.5/README.md) | [sase-252.1.5.1.5](sase-252.1.5.1.5.md) | 0 |
+| [bbugyi200.athena.sase-252.1.5.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.6/README.md) | [sase-252.1.5.1.6](sase-252.1.5.1.6.md) | 0 |
+| [bbugyi200.athena.sase-252.1.5.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.7/README.md) | [sase-252.1.5.1.7](sase-252.1.5.1.7.md) | 0 |
+| [bbugyi200.athena.sase-252.1.5.1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.8/README.md) | [sase-252.1.5.1.8](sase-252.1.5.1.8.md) | 0 |
+| [bbugyi200.athena.sase-252.1.5.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.land/README.md) | [sase-252.1.5.1](sase-252.1.5.1.md) | 0 |
 | [bbugyi200.athena.sase-252.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.6/README.md) | [sase-252.1.6](sase-252.1.6.md) | 0 |
 | [bbugyi200.athena.sase-252.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7/README.md) | [sase-252.1.7](sase-252.1.7.md) | 0 |
 | [bbugyi200.athena.sase-252.1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8/README.md) | [sase-252.1.8](sase-252.1.8.md) | 0 |
@@ -108,6 +147,7 @@ flowchart TD
 | sase | [`35f95fc`](https://github.com/sase-org/sase/commit/35f95fcafb71ae138062d1b5dc1114d41ad7d265) | feat(core): add the machine-restart facade | [sase-252.1.2](sase-252.1.2.md) | 2026-12-26 13:23:29 EST |
 | sase | [`fe7f2fa`](https://github.com/sase-org/sase/commit/fe7f2fae5ecf6fdb80ac52efce8e088589237da8) | feat(agent): record every deliberate stop before the signal | [sase-252.1.1](sase-252.1.1.md) | 2026-12-26 14:10:35 EST |
 | sase | [`6e73fa5`](https://github.com/sase-org/sase/commit/6e73fa58e3f7529df5d207499969b6235dfc868b) | feat(agent): keep the records of agents that a shutdown cuts off | [sase-252.1.4](sase-252.1.4.md) | 2026-12-26 16:49:29 EST |
+| sase-core | [`sase-core@127297f`](https://github.com/sase-org/sase-core/commit/127297fd00fca4daa436a6480e0a0783a5baaa49) | feat(machine-restart): name the agents a record still owes | [sase-252.1.5.1.3](sase-252.1.5.1.3.md) | 2026-12-26 19:09:36 EST |
 
 <!-- sase:referenced-by:start -->
 
