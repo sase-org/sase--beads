@@ -43,9 +43,11 @@ syntax: ship the #for macro in sase-bob, route by the bead, write a clear warnin
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-25r.1.3][1] | Need the phase scope and design file | 2 |
-| read-by | [agent:sase-25r.1.7][2] | See sibling phase scope/notes for the cards phase | 1 |
+| read-by | [agent:sase-25r.1.5][2] | Identify the existing task IDs for clean-base failures previously observed in sase-bob | 1 |
+| read-by | [agent:sase-25r.1.7][3] | See sibling phase scope/notes for the cards phase | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25r.1.3/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25r.1.7/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25r.1.5/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25r.1.7/README.md
 
 <!-- sase:referenced-by:end -->

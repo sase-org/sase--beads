@@ -17,7 +17,7 @@ bob: add for_bead fields to agent notes, let the requests list include untagged 
 
 ## Dependencies
 
-- **Blocks:** [sase-25r.1.6](sase-25r.1.6.md) ◐ · ⧖ 2026-12-27
+- **Blocks:** [sase-25r.1.6](sase-25r.1.6.md) ✓ · ⧖ 2026-12-27
 - **Blocks:** [sase-25r.1.7](sase-25r.1.7.md) ✓ · ⧖ 2026-12-27
 - **Blocks:** [sase-25r.1.8](sase-25r.1.8.md) ◐ · ⧖ 2026-12-27
 
