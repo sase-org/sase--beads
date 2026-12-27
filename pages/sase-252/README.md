@@ -60,8 +60,8 @@ flowchart TD
     n13["sase-252.1.5.1.4: Find and classify interrupted turns [closed]"]
     n14["sase-252.1.5.1.5: Keep each claim under one owner [closed]"]
     n15["sase-252.1.5.1.6: Start the same runner exactly once [closed]"]
-    n16["sase-252.1.5.1.7: Recover at startup and on scheduler ticks [in_progress]"]
-    n17["sase-252.1.5.1.8: Prove recovery across process failures and document it [in_progress]"]
+    n16["sase-252.1.5.1.7: Recover at startup and on scheduler ticks [closed]"]
+    n17["sase-252.1.5.1.8: Prove recovery across process failures and document it [closed]"]
     n18["sase-252.1.6: Hand over commands that were cut off [in_progress]"]
     n19["sase-252.1.7: Pause working agents and continue them [in_progress]"]
     n20["sase-252.1.8: The sase reboot command [in_progress]"]
@@ -131,7 +131,7 @@ flowchart TD
 | [bbugyi200.athena.sase-252.1.5.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.5/README.md) | [sase-252.1.5.1.5](sase-252.1.5.1.5.md) | 2 |
 | [bbugyi200.athena.sase-252.1.5.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.6/README.md) | [sase-252.1.5.1.6](sase-252.1.5.1.6.md) | 2 |
 | [bbugyi200.athena.sase-252.1.5.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.7/README.md) | [sase-252.1.5.1.7](sase-252.1.5.1.7.md) | 2 |
-| [bbugyi200.athena.sase-252.1.5.1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.8/README.md) | [sase-252.1.5.1.8](sase-252.1.5.1.8.md) | 0 |
+| [bbugyi200.athena.sase-252.1.5.1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.8/README.md) | [sase-252.1.5.1.8](sase-252.1.5.1.8.md) | 1 |
 | [bbugyi200.athena.sase-252.1.5.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.land/README.md) | [sase-252.1.5.1](sase-252.1.5.1.md) | 0 |
 | [bbugyi200.athena.sase-252.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.6/README.md) | [sase-252.1.6](sase-252.1.6.md) | 0 |
 | [bbugyi200.athena.sase-252.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7/README.md) | [sase-252.1.7](sase-252.1.7.md) | 0 |
@@ -160,6 +160,7 @@ flowchart TD
 | sase | [`633e02f`](https://github.com/sase-org/sase/commit/633e02f2941f0d591d286cc26169ada4347aae33) | feat(reboot): start a cut-off agent again in its place, exactly once | [sase-252.1.5.1.6](sase-252.1.5.1.6.md) | 2026-12-27 04:45:40 EST |
 | sase-core | [`sase-core@cf5e6df`](https://github.com/sase-org/sase-core/commit/cf5e6df872f4d8b45e5a5f7e0c62e8fe3abbad80) | feat(machine-restart): keep agents down while recovery is off | [sase-252.1.5.1.7](sase-252.1.5.1.7.md) | 2026-12-27 06:24:48 EST |
 | sase | [`aca22bc`](https://github.com/sase-org/sase/commit/aca22bcc4aecf3e008f504b06deca8613d229386) | feat(reboot): bring waiting agents back after a restart | [sase-252.1.5.1.7](sase-252.1.5.1.7.md) | 2026-12-27 06:26:32 EST |
+| sase | [`c626591`](https://github.com/sase-org/sase/commit/c6265912243dca718448ed52459c1a110cdfccbe) | feat(reboot): prove the whole recovery after a restart, and document it | [sase-252.1.5.1.8](sase-252.1.5.1.8.md) | 2026-12-27 09:04:50 EST |
 
 <!-- sase:referenced-by:start -->
 

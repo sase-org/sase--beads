@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-252.1.5.1](sase-252.1.5.1.md) / sase-252.1.5.1.7
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-252.1.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-252.1.5.md) · **Assignee:** `sase-252.1.5.1.7` · **Size:** medium
-**Created:** 2026-12-26 17:03:58 EST
+**Created:** 2026-12-26 17:03:58 EST · **Closed:** 2026-12-27 06:27:37 EST
 **Plan:** [202612/recover\_waiting\_agents.md](https://github.com/sase-org/sase--plans/blob/main/202612/recover_waiting_agents.md)
 
 ## Description
@@ -23,13 +23,15 @@ Known limits: there is no time limit on waiting. Until sase reboot status exists
 
 [2026-12-27T11:23:34Z · sase-252.1.5.1.7] Verified: sase tool run check passed in sase (52def01c3af12a369b1206f2844fbb82, every lint gate plus the full test suite) and in sase-core (d5c751e1201e1739f0b767314faf6f19). An earlier sase run (e0551e98d0b81aca00ccf6137955c5d4) had 71,802 passes and 2 failures from one mistake in a new test, fixed since. New tests cover the order at host start, a disk that hangs, trouble with the saved state, offline and refused Git, a provider that is missing or logged out, a login that comes later, a stop and a cancel between ticks, the off switch before, during and after a launch, repeated restarts, a summary that fails, is interrupted or was dismissed, and dry runs. The store, scan, core rules, claims and runner processes in them are real; boots and outside services are simulated. The process tests passed 8 of 8 repeats, four at a time. The real job executable ran in an empty SASE home. No machine was rebooted. The five Justfile rows for this phase are gone.
 
+[2026-12-27T11:27:37Z · sase-252.1.5.1.7] Closed by explicit `sase stitch create -B close` after create_commit landed aca22bcc4a ("feat(reboot): bring waiting agents back after a restart"). The commit author requested bead completion after verifying the bead scope. Reopen with `sase bead open sase-252.1.5.1.7` if more work remains.
+
 ## Dependencies
 
 - **Depends on:** [sase-252.1.5.1.3](sase-252.1.5.1.3.md) ✓ · ⧖ 2026-12-26
 - **Depends on:** [sase-252.1.5.1.4](sase-252.1.5.1.4.md) ✓ · ⧖ 2026-12-26
 - **Depends on:** [sase-252.1.5.1.5](sase-252.1.5.1.5.md) ✓ · ⧖ 2026-12-26
 - **Depends on:** [sase-252.1.5.1.6](sase-252.1.5.1.6.md) ✓ · ⧖ 2026-12-26
-- **Blocks:** [sase-252.1.5.1.8](sase-252.1.5.1.8.md) ◐ · ⧖ 2026-12-26
+- **Blocks:** [sase-252.1.5.1.8](sase-252.1.5.1.8.md) ✓ · ⧖ 2026-12-26
 
 ## Agents
 
@@ -52,8 +54,10 @@ Known limits: there is no time limit on waiting. Until sase reboot status exists
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-252.1.5.1.5][1] | Need sibling phase notes for claims | 1 |
 | read-by | [agent:sase-252.1.5.1.6][2] | Need sibling phase notes and handoffs for replay phase | 1 |
+| read-by | [agent:sase-252.1.5.1.7][3] | Check for changes before closing | 3 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.5/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.6/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.7/README.md
 
 <!-- sase:referenced-by:end -->

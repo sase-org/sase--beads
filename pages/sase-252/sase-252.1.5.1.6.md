@@ -31,7 +31,7 @@ The stale-running sweep used to end a returned agent as killed: the cut-off note
 - **Depends on:** [sase-252.1.5.1.2](sase-252.1.5.1.2.md) ✓ · ⧖ 2026-12-26
 - **Depends on:** [sase-252.1.5.1.4](sase-252.1.5.1.4.md) ✓ · ⧖ 2026-12-26
 - **Depends on:** [sase-252.1.5.1.5](sase-252.1.5.1.5.md) ✓ · ⧖ 2026-12-26
-- **Blocks:** [sase-252.1.5.1.7](sase-252.1.5.1.7.md) ◐ · ⧖ 2026-12-26
+- **Blocks:** [sase-252.1.5.1.7](sase-252.1.5.1.7.md) ✓ · ⧖ 2026-12-26
 
 ## Agents
 
@@ -54,8 +54,10 @@ The stale-running sweep used to end a returned agent as killed: the cut-off note
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-252.1.5.1.5][1] | Need sibling phase notes for claims | 1 |
 | read-by | [agent:sase-252.1.5.1.6][2] | Check for changes before closing | 2 |
+| read-by | [agent:sase-252.1.5.1.7][3] | Need sibling phase notes and handoffs for the service phase | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.5/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.6/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.7/README.md
 
 <!-- sase:referenced-by:end -->

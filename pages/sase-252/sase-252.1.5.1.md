@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/recover_waiting_agents.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 7 automatic references — see [Referenced By](#referenced-by)._
+_Plus 8 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/recover_waiting_agents.md
 
@@ -44,6 +44,7 @@ A local agent that was waiting or queued comes back once, under its original nam
 | read-by | [agent:sase-252.1.5.1.4][5] | Context for phase inventory | 1 |
 | read-by | [agent:sase-252.1.5.1.5][6] | Need epic decisions and notes | 1 |
 | read-by | [agent:sase-252.1.5.1.6][7] | Check the epic for changed decisions before closing | 2 |
+| read-by | [agent:sase-252.1.5.1.7][8] | Check the epic for changed decisions before closing | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.1/README.md
@@ -52,5 +53,6 @@ A local agent that was waiting or queued comes back once, under its original nam
 [5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.4/README.md
 [6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.5/README.md
 [7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.6/README.md
+[8]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.7/README.md
 
 <!-- sase:referenced-by:end -->

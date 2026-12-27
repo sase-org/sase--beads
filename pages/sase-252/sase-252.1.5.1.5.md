@@ -33,7 +33,7 @@ The setting reboot.recover_agents (default true) exists already, with schema, ge
 
 - **Depends on:** [sase-252.1.5.1.4](sase-252.1.5.1.4.md) ✓ · ⧖ 2026-12-26
 - **Blocks:** [sase-252.1.5.1.6](sase-252.1.5.1.6.md) ✓ · ⧖ 2026-12-26
-- **Blocks:** [sase-252.1.5.1.7](sase-252.1.5.1.7.md) ◐ · ⧖ 2026-12-26
+- **Blocks:** [sase-252.1.5.1.7](sase-252.1.5.1.7.md) ✓ · ⧖ 2026-12-26
 
 ## Agents
 
@@ -56,10 +56,12 @@ The setting reboot.recover_agents (default true) exists already, with schema, ge
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-252.1.5.1.5][1] | Check for changes before closing | 3 |
 | read-by | [agent:sase-252.1.5.1.6][2] | Need sibling phase notes and handoffs for replay phase | 1 |
-| read-by | [agent:toobig-dv.cli_detail_sections.0][3] | Check whether it tracks the new rearm reasons that break the facade count test | 1 |
+| read-by | [agent:sase-252.1.5.1.7][3] | Need sibling phase notes and handoffs for the service phase | 1 |
+| read-by | [agent:toobig-dv.cli_detail_sections.0][4] | Check whether it tracks the new rearm reasons that break the facade count test | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.5/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.6/README.md
-[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.toobig-dv.cli_detail_sections.0/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.7/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.toobig-dv.cli_detail_sections.0/README.md
 
 <!-- sase:referenced-by:end -->

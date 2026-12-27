@@ -20,7 +20,7 @@ store: serialize restart updates, boot history and interrupted scans using the e
 ## Dependencies
 
 - **Blocks:** [sase-252.1.5.1.4](sase-252.1.5.1.4.md) ✓ · ⧖ 2026-12-26
-- **Blocks:** [sase-252.1.5.1.7](sase-252.1.5.1.7.md) ◐ · ⧖ 2026-12-26
+- **Blocks:** [sase-252.1.5.1.7](sase-252.1.5.1.7.md) ✓ · ⧖ 2026-12-26
 
 ## Agents
 
@@ -45,10 +45,12 @@ store: serialize restart updates, boot history and interrupted scans using the e
 | read-by | [agent:sase-252.1.5.1.4][2] | Context for phase inventory | 1 |
 | read-by | [agent:sase-252.1.5.1.5][3] | Need sibling phase notes for claims | 1 |
 | read-by | [agent:sase-252.1.5.1.6][4] | Need sibling phase notes and handoffs for replay phase | 1 |
+| read-by | [agent:sase-252.1.5.1.7][5] | Need sibling phase notes and handoffs for the service phase | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.3/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.4/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.5/README.md
 [4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.6/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.7/README.md
 
 <!-- sase:referenced-by:end -->

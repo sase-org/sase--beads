@@ -27,7 +27,7 @@ inventory: gather local facts from exact turns, ask the core for verdicts and ch
 - **Depends on:** [sase-252.1.5.1.3](sase-252.1.5.1.3.md) ✓ · ⧖ 2026-12-26
 - **Blocks:** [sase-252.1.5.1.5](sase-252.1.5.1.5.md) ✓ · ⧖ 2026-12-26
 - **Blocks:** [sase-252.1.5.1.6](sase-252.1.5.1.6.md) ✓ · ⧖ 2026-12-26
-- **Blocks:** [sase-252.1.5.1.7](sase-252.1.5.1.7.md) ◐ · ⧖ 2026-12-26
+- **Blocks:** [sase-252.1.5.1.7](sase-252.1.5.1.7.md) ✓ · ⧖ 2026-12-26
 
 ## Agents
 
@@ -51,9 +51,11 @@ inventory: gather local facts from exact turns, ask the core for verdicts and ch
 | read-by | [agent:sase-252.1.5.1.4][1] | Need the phase scope and design file | 1 |
 | read-by | [agent:sase-252.1.5.1.5][2] | Need sibling phase notes for claims | 1 |
 | read-by | [agent:sase-252.1.5.1.6][3] | Need sibling phase notes and handoffs for replay phase | 1 |
+| read-by | [agent:sase-252.1.5.1.7][4] | Need sibling phase notes and handoffs for the service phase | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.4/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.5/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.6/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.7/README.md
 
 <!-- sase:referenced-by:end -->
