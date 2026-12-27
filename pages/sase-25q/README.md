@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / sase-25q
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-25q` · **Size:** large
 **Created:** 2026-12-27 10:13:30 EST
 
 ## Bob Task
@@ -41,6 +41,8 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 [image-1.png](https://raw.githubusercontent.com/sase-org/sase--attachments/main/files/objects/sha256/43/43a148712ce40d9be9de047e4ea90748aeeb7b7fd910c7a83a55738dbf7ba33b.png)
 
+[2026-12-27T16:47:20Z · sase-25q--code] VERIFIED: with a launchd fake built from the plan's macOS measurements, the old code fails a slow-stop restart with the reported "Bootstrap failed: 5: Input/output error" and the new code succeeds. Darwin/Linux platform tests and the TUI startup lifecycle tests pass. sase tool run check (79eb9865f9327276ff429d22afb32c93): every lint gate passed; tests 71844 passed, 1 failed (test_between_tests_read_is_poisoning, a load flake that passes 5/5 on this tree and on clean master; recorded on sase-1im). NOT RUN: the real launchd check. No isolated macOS environment was available, and the plan keeps ssh mac read-only.
+
 ## Attachments
 
 - 🌐 [image-1.png](https://raw.githubusercontent.com/sase-org/sase--attachments/main/files/objects/sha256/43/43a148712ce40d9be9de047e4ea90748aeeb7b7fd910c7a83a55738dbf7ba33b.png) · image/png · 2880×1740 · 576.786 KiB
@@ -50,5 +52,17 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["sase-25q: Fix service failures when updating sase (via the `,E` keymap) on my macbook! [open]"]
+    n0["sase-25q: Fix service failures when updating sase (via the `,E` keymap) on my macbook! [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-25q](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-25q.md) | [sase-25q](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`78c111a`](https://github.com/sase-org/sase/commit/78c111a1bf2a8e10d62e76a63f3c58cc8c64dd89) | fix(service): wait for launchd to stop the host before restarting it | [sase-25q](README.md) | 2026-12-27 11:49:38 EST |
