@@ -13,7 +13,7 @@ rules: extend the Rust restart and hijack rules for exact custody, consent, expl
 
 ## Dependencies
 
-- **Depends on:** [sase-252.1.7.1.1](sase-252.1.7.1.1.md) ◐ · ⧖ 2026-12-27
+- **Depends on:** [sase-252.1.7.1.1](sase-252.1.7.1.1.md) ✓ · ⧖ 2026-12-27
 - **Blocks:** [sase-252.1.7.1.4](sase-252.1.7.1.4.md) ◐ · ⧖ 2026-12-27
 - **Blocks:** [sase-252.1.7.1.5](sase-252.1.7.1.5.md) ◐ · ⧖ 2026-12-27
 
