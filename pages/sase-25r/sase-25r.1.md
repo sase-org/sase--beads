@@ -7,6 +7,24 @@
 **Created:** 2026-12-27 12:28:39 EST
 **Plan:** [202612/attach\_existing\_bead.md](https://github.com/sase-org/sase--plans/blob/main/202612/attach_existing_bead.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/attach_existing_bead.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202612/attach_existing_bead.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Naming a bead with #for in a Bob task's sase block sends the agent to that bead: nobody else starts it while the run is open, it closes with the run when the work is done, and SASE, the Task Card and the Agent Card all show which run is working on it. The same task can be created from the bead with `sase bob add`.
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-25r.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25r.1.land/README.md) | [sase-25r.1](sase-25r.1.md) | 0 |

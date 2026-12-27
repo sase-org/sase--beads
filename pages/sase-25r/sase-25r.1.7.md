@@ -14,4 +14,10 @@ cards: add the For line to the Task Card's launch check and the outcome row to t
 ## Dependencies
 
 - **Depends on:** [sase-25r.1.3](sase-25r.1.3.md) ◐ · ⧖ 2026-12-27
-- **Depends on:** [sase-25r.1.4](sase-25r.1.4.md) ◐ · ⧖ 2026-12-27
+- **Depends on:** [sase-25r.1.4](sase-25r.1.4.md) ✓ · ⧖ 2026-12-27
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-25r.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25r.1.7/README.md) | [sase-25r.1.7](sase-25r.1.7.md) | 0 |

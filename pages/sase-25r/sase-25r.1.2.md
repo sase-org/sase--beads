@@ -15,3 +15,9 @@ surfaces: pass works_on through sase, show runs on the bead and the bead on the 
 
 - **Depends on:** [sase-25r.1.1](sase-25r.1.1.md) ◐ · ⧖ 2026-12-27
 - **Blocks:** [sase-25r.1.5](sase-25r.1.5.md) ◐ · ⧖ 2026-12-27
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-25r.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25r.1.2/README.md) | [sase-25r.1.2](sase-25r.1.2.md) | 0 |

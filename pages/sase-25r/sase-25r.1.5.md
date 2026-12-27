@@ -17,3 +17,9 @@ attach: stamp works_on on the drafted bead, attach the bead at the claim step so
 - **Depends on:** [sase-25r.1.3](sase-25r.1.3.md) ◐ · ⧖ 2026-12-27
 - **Blocks:** [sase-25r.1.6](sase-25r.1.6.md) ◐ · ⧖ 2026-12-27
 - **Blocks:** [sase-25r.1.8](sase-25r.1.8.md) ◐ · ⧖ 2026-12-27
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-25r.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25r.1.5/README.md) | [sase-25r.1.5](sase-25r.1.5.md) | 0 |

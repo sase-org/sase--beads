@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / sase-25r
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `research.sase-25r.plan` · **Size:** large
 **Created:** 2026-12-27 11:15:55 EST
 
 ## Bob Task
@@ -16,7 +16,7 @@ Created: 2026-12-24
 
 - Think hard about the best way to design this. I was thinking that we could create a bob task bead nested under the other task bead that auto-closes the other task bead when closed?
 
-### The Goal
+### Goals
 
 - 2026-12-27 11:14 — Add builtin support for creating Obsidian tasks that delegate to an existing sase task bead (these be nested under that bead, right?), which might have been created by a sase agent, for example.  
 - 2026-12-27 11:14 — Prepare for “Agents launched via routines should require a "standing bug"!”, which will use this functionality when creating tasks that launch agents related to standing goals.
@@ -67,6 +67,15 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 [linked-standing-bug.md](https://raw.githubusercontent.com/sase-org/sase--attachments/main/files/objects/sha256/9d/9d17587d5f0ba8be2e60f27e2dc97142e99fc460f805c4a6b778bd39992b097e.md)
 
+[2026-12-27T16:38:17Z · bob-dispatch] Bob task updated
+
+\```text
++ Section: Goals
+- Section: The Goal
+\```
+
+The Bob Task section is the current version.
+
 ## Attachments
 
 - 🌐 [linked-standing-bug.md](https://raw.githubusercontent.com/sase-org/sase--attachments/main/files/objects/sha256/9d/9d17587d5f0ba8be2e60f27e2dc97142e99fc460f805c4a6b778bd39992b097e.md) · text/markdown · 1.07324 KiB
@@ -75,5 +84,71 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["sase-25r: Add ability to attatch existing task bead to bob task! [open]"]
+    n0["sase-25r: Add ability to attatch existing task bead to bob task! [in_progress]"]
+    n1["sase-25r.1: Let a Bob task work on a bead that already exists [in_progress]"]
+    n2["sase-25r.1.1: Store what a run works on, and close it with the run [in_progress]"]
+    n3["sase-25r.1.2: Show the link in SASE and settle every close correctly [in_progress]"]
+    n4["sase-25r.1.3: Read the bead from the sase block, route by it, and refuse bad ones [in_progress]"]
+    n5["sase-25r.1.4: Give bob-cli the three generic facts this needs [closed]"]
+    n6["sase-25r.1.5: Attach the bead before the agent can launch [in_progress]"]
+    n7["sase-25r.1.6: Follow the run through redo, cancel and review [in_progress]"]
+    n8["sase-25r.1.7: Show the bead on the Task Card and the Agent Card [in_progress]"]
+    n9["sase-25r.1.8: Create the Bob task from the bead [in_progress]"]
+    n10["sase-25r.1.9: Prove the whole flow against real stores [in_progress]"]
+    n0 --> n1
+    n1 --> n2
+    n1 --> n3
+    n1 --> n4
+    n1 --> n5
+    n1 --> n6
+    n1 --> n7
+    n1 --> n8
+    n1 --> n9
+    n1 --> n10
+    n2 -.-> n3
+    n3 -.-> n6
+    n4 -.-> n6
+    n4 -.-> n8
+    n5 -.-> n7
+    n5 -.-> n8
+    n5 -.-> n9
+    n6 -.-> n7
+    n6 -.-> n9
+    n7 -.-> n10
+    n9 -.-> n10
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-25r.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25r.1.1/README.md) | [sase-25r.1.1](sase-25r.1.1.md) | 0 |
+| [bbugyi200.athena.sase-25r.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25r.1.2/README.md) | [sase-25r.1.2](sase-25r.1.2.md) | 0 |
+| [bbugyi200.athena.sase-25r.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25r.1.3/README.md) | [sase-25r.1.3](sase-25r.1.3.md) | 0 |
+| [bbugyi200.athena.sase-25r.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25r.1.4/README.md) | [sase-25r.1.4](sase-25r.1.4.md) | 0 |
+| [bbugyi200.athena.sase-25r.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25r.1.5/README.md) | [sase-25r.1.5](sase-25r.1.5.md) | 0 |
+| [bbugyi200.athena.sase-25r.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25r.1.6/README.md) | [sase-25r.1.6](sase-25r.1.6.md) | 0 |
+| [bbugyi200.athena.sase-25r.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25r.1.7/README.md) | [sase-25r.1.7](sase-25r.1.7.md) | 0 |
+| [bbugyi200.athena.sase-25r.1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25r.1.8/README.md) | [sase-25r.1.8](sase-25r.1.8.md) | 0 |
+| [bbugyi200.athena.sase-25r.1.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25r.1.9/README.md) | [sase-25r.1.9](sase-25r.1.9.md) | 0 |
+| [bbugyi200.athena.sase-25r.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25r.1.land/README.md) | [sase-25r.1](sase-25r.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.sase-25r.cdx][1] | Extract linked context metadata from the issue object | 2 |
+| read-by | [agent:research.sase-25r.cld][2] | Researching the assigned Bob task | 1 |
+| read-by | [agent:research.sase-25r.final][3] | Lead researcher: task brief, instructions and linked tasks | 1 |
+| read-by | [agent:research.sase-25r.gem][4] | Inspect task brief, linked tasks, and bead metadata for research | 1 |
+| read-by | [agent:research.sase-25r.grk][5] | Read the attach-existing-bead task before designing it | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-25r.cdx/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-25r.cld/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-25r.final/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-25r.gem/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-25r.grk/README.md
+
+<!-- sase:referenced-by:end -->

@@ -13,6 +13,12 @@ add: build sase bob add, which writes one Bob task for a bead through bob captur
 
 ## Dependencies
 
-- **Depends on:** [sase-25r.1.4](sase-25r.1.4.md) ◐ · ⧖ 2026-12-27
+- **Depends on:** [sase-25r.1.4](sase-25r.1.4.md) ✓ · ⧖ 2026-12-27
 - **Depends on:** [sase-25r.1.5](sase-25r.1.5.md) ◐ · ⧖ 2026-12-27
 - **Blocks:** [sase-25r.1.9](sase-25r.1.9.md) ◐ · ⧖ 2026-12-27
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-25r.1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25r.1.8/README.md) | [sase-25r.1.8](sase-25r.1.8.md) | 0 |
