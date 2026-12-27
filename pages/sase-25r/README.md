@@ -86,9 +86,9 @@ The Bob Task section is the current version.
 flowchart TD
     n0["sase-25r: Add ability to attatch existing task bead to bob task! [in_progress]"]
     n1["sase-25r.1: Let a Bob task work on a bead that already exists [in_progress]"]
-    n2["sase-25r.1.1: Store what a run works on, and close it with the run [in_progress]"]
+    n2["sase-25r.1.1: Store what a run works on, and close it with the run [closed]"]
     n3["sase-25r.1.2: Show the link in SASE and settle every close correctly [in_progress]"]
-    n4["sase-25r.1.3: Read the bead from the sase block, route by it, and refuse bad ones [in_progress]"]
+    n4["sase-25r.1.3: Read the bead from the sase block, route by it, and refuse bad ones [closed]"]
     n5["sase-25r.1.4: Give bob-cli the three generic facts this needs [closed]"]
     n6["sase-25r.1.5: Attach the bead before the agent can launch [in_progress]"]
     n7["sase-25r.1.6: Follow the run through redo, cancel and review [in_progress]"]
@@ -124,7 +124,7 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.sase-25r.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25r.1.1/README.md) | [sase-25r.1.1](sase-25r.1.1.md) | 0 |
 | [bbugyi200.athena.sase-25r.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25r.1.2/README.md) | [sase-25r.1.2](sase-25r.1.2.md) | 0 |
-| [bbugyi200.athena.sase-25r.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25r.1.3/README.md) | [sase-25r.1.3](sase-25r.1.3.md) | 0 |
+| [bbugyi200.athena.sase-25r.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25r.1.3/README.md) | [sase-25r.1.3](sase-25r.1.3.md) | 1 |
 | [bbugyi200.athena.sase-25r.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25r.1.4/README.md) | [sase-25r.1.4](sase-25r.1.4.md) | 0 |
 | [bbugyi200.athena.sase-25r.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25r.1.5/README.md) | [sase-25r.1.5](sase-25r.1.5.md) | 0 |
 | [bbugyi200.athena.sase-25r.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25r.1.6/README.md) | [sase-25r.1.6](sase-25r.1.6.md) | 0 |
@@ -132,6 +132,12 @@ flowchart TD
 | [bbugyi200.athena.sase-25r.1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25r.1.8/README.md) | [sase-25r.1.8](sase-25r.1.8.md) | 0 |
 | [bbugyi200.athena.sase-25r.1.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25r.1.9/README.md) | [sase-25r.1.9](sase-25r.1.9.md) | 0 |
 | [bbugyi200.athena.sase-25r.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25r.1.land/README.md) | [sase-25r.1](sase-25r.1.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-bob | [`sase-bob@7532733`](https://github.com/bobs-org/sase-bob/commit/753273331d069e7a69a715937dcf316e8f8eb4a7) | feat(dispatch): read the bead a task works on from its sase block | [sase-25r.1.3](sase-25r.1.3.md) | 2026-12-27 13:58:31 EST |
 
 <!-- sase:referenced-by:start -->
 

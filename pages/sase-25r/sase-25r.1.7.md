@@ -13,7 +13,7 @@ cards: add the For line to the Task Card's launch check and the outcome row to t
 
 ## Dependencies
 
-- **Depends on:** [sase-25r.1.3](sase-25r.1.3.md) ◐ · ⧖ 2026-12-27
+- **Depends on:** [sase-25r.1.3](sase-25r.1.3.md) ✓ · ⧖ 2026-12-27
 - **Depends on:** [sase-25r.1.4](sase-25r.1.4.md) ✓ · ⧖ 2026-12-27
 
 ## Agents

@@ -26,3 +26,15 @@ bob: add for_bead fields to agent notes, let the requests list include untagged 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-25r.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25r.1.4/README.md) | [sase-25r.1.4](sase-25r.1.4.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-25r.1.4][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25r.1.4/README.md
+
+<!-- sase:referenced-by:end -->

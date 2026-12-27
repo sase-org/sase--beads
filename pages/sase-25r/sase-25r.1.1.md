@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-25r.1](sase-25r.1.md) / sase-25r.1.1
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.sase-25r.plan](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.research.sase-25r.plan.md) · **Assignee:** `sase-25r.1.1` · **Size:** medium
-**Created:** 2026-12-27 12:28:40 EST
+**Created:** 2026-12-27 12:28:40 EST · **Closed:** 2026-12-27 13:52:07 EST
 **Plan:** [202612/attach\_existing\_bead.md](https://github.com/sase-org/sase--plans/blob/main/202612/attach_existing_bead.md)
 
 ## Description
@@ -15,6 +15,8 @@ core: add the immutable works_on field to sase-core beads, the close rule that d
 
 [2026-12-27T18:15:56Z · sase-25r.1.1] PROPOSED FOLLOW-UP: Relocating a bead does not fix references to it in other streams — events/merge.rs rewrites works_on.bead_id, dependencies and links only inside the moved stream, and src/sase/bead/conflict_resolver.py merges one conflicted stream at a time. A task has no children, so for works_on the case that matters is always in another stream: if the named bead is renumbered while the run was created in the same unpublished batch, the run keeps the old ID, which is now someone else's bead, and a done close would deliver that one. Dependencies have the same gap today. It needs both beads unpublished at once, so it is rare. A fix would rewrite unpublished local events in the other streams using the relocation records.
 
+[2026-12-27T18:52:07Z · sase-25r.1.1] sase-core now stores works_on {bead_id, close}, refuses bad targets at creation, and closes the named bead with the run on both the direct and the delegated path. Failed-close recovery returns a delivered bead to ready and leaves its dependency alone; relocation rewrites works_on inside the moved stream. New bindings: bead_create_supports_works_on, and bead_delivered_by(close_reason), which returns the run ID or None. Creation also refuses a close value other than when_done or never. READ_MODEL_REDUCER_VERSION went from 3 to 4, so each bead cache rebuilds once. Verified with sase tool run check in sase-core (run de9434975353d9d70c1f7a752ed21b86, exit 0), with new tests for every table row core owns on both close paths. Not done here: sase-core-revision.txt is unmoved, which is the surfaces phase.
+
 ## Dependencies
 
 - **Blocks:** [sase-25r.1.2](sase-25r.1.2.md) ◐ · ⧖ 2026-12-27
@@ -24,3 +26,15 @@ core: add the immutable works_on field to sase-core beads, the close rule that d
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-25r.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25r.1.1/README.md) | [sase-25r.1.1](sase-25r.1.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-25r.1.1][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25r.1.1/README.md
+
+<!-- sase:referenced-by:end -->
