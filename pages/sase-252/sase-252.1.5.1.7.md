@@ -35,13 +35,14 @@ Known limits: there is no time limit on waiting. Until sase reboot status exists
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-252.1.5.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.7/README.md) | [sase-252.1.5.1.7](sase-252.1.5.1.7.md) | 1 |
+| [bbugyi200.athena.sase-252.1.5.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.7/README.md) | [sase-252.1.5.1.7](sase-252.1.5.1.7.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@cf5e6df`](https://github.com/sase-org/sase-core/commit/cf5e6df872f4d8b45e5a5f7e0c62e8fe3abbad80) | feat(machine-restart): keep agents down while recovery is off | [sase-252.1.5.1.7](sase-252.1.5.1.7.md) | 2026-12-27 06:24:48 EST |
+| sase | [`aca22bc`](https://github.com/sase-org/sase/commit/aca22bcc4aecf3e008f504b06deca8613d229386) | feat(reboot): bring waiting agents back after a restart | [sase-252.1.5.1.7](sase-252.1.5.1.7.md) | 2026-12-27 06:26:32 EST |
 
 <!-- sase:referenced-by:start -->
 
