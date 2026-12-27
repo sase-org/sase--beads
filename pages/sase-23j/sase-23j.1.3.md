@@ -54,7 +54,7 @@ WATCH: same script and deadline (16:59 UTC Dec 24), --until train, now with --re
 
 [2026-12-23T22:12:56Z · sase-23j.1.3--9] Dec 23 22:15 UTC, sase-23j.1.3--9. DONE: the monitor interrupt repair landed as 0da578002c337086473591c5820c01777904f0d5, the current master tip, and Master Gate https://github.com/sase-org/sase/actions/runs/51446013754 passed all 11 jobs on it. Posted on sase-23j
 
-… and 34844 more characters
+… and 36346 more characters
 
 ## Dependencies
 
@@ -65,7 +65,7 @@ WATCH: same script and deadline (16:59 UTC Dec 24), --until train, now with --re
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-23j.1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md) | [sase-23j.1.3](sase-23j.1.3.md) | 17 |
+| [bbugyi200.athena.sase-23j.1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md) | [sase-23j.1.3](sase-23j.1.3.md) | 18 |
 
 ## Commits
 
@@ -88,6 +88,7 @@ WATCH: same script and deadline (16:59 UTC Dec 24), --until train, now with --re
 | sase | [`3ffc167`](https://github.com/sase-org/sase/commit/3ffc167ab4810b9548340e2258ca1765540357b2) | test: give command substitution tests a fresh command cache | [sase-23j.1.3](sase-23j.1.3.md) | 2026-12-26 13:13:37 EST |
 | sase | [`bfc3ac4`](https://github.com/sase-org/sase/commit/bfc3ac45f41f0541f09c1870cd6332a0b2d9185b) | test: wait for the definition finder to finish mounting | [sase-23j.1.3](sase-23j.1.3.md) | 2026-12-26 14:37:40 EST |
 | sase | [`246d864`](https://github.com/sase-org/sase/commit/246d864c2f501692e799d35db377d2e91ac2a401) | fix(tui): probe the Files deck again once it has a size | [sase-23j.1.3](sase-23j.1.3.md) | 2026-12-26 23:29:16 EST |
+| sase | [`5b4c011`](https://github.com/sase-org/sase/commit/5b4c0114f553a7da5d61330528375879261bbb8a) | test(tui): refresh the Statistics help screenshot | [sase-23j.1.3](sase-23j.1.3.md) | 2026-12-27 03:29:12 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -100,6 +101,7 @@ WATCH: same script and deadline (16:59 UTC Dec 24), --until train, now with --re
 | read-by | [agent:sase-23j.1.3--3][1] | Resume carry-release from its latest note | 1 |
 | read-by | [agent:sase-23j.1.3--5][1] | Continue the carry-release phase from its latest note | 1 |
 | read-by | [agent:sase-23j.1.3--6][1] | Check carry-release phase state | 1 |
+| read-by | [agent:sase-23j.1.3--7][1] | Continue the carry-release phase from its latest note | 1 |
 | read-by | [agent:sase-23j.1.3--8][1] | Continue carry-release from its latest note | 1 |
 | read-by | [agent:sase-23j.1.3--d][1] | Check this phase's own latest notes before taking ownership of the Gate timeout | 2 |
 | read-by | [agent:sase-23j.1.3--e][1] | Confirm the state note | 2 |
