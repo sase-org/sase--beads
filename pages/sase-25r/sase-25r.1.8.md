@@ -22,3 +22,15 @@ add: build sase bob add, which writes one Bob task for a bead through bob captur
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-25r.1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25r.1.8/README.md) | [sase-25r.1.8](sase-25r.1.8.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-25r.1.7][1] | See sibling phase scope/notes for the cards phase | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25r.1.7/README.md
+
+<!-- sase:referenced-by:end -->

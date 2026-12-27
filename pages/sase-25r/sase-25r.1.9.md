@@ -21,3 +21,15 @@ prove: add end-to-end tests with real sase bead stores for both close paths, two
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-25r.1.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25r.1.9/README.md) | [sase-25r.1.9](sase-25r.1.9.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-25r.1.7][1] | See sibling phase scope/notes for the cards phase | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25r.1.7/README.md
+
+<!-- sase:referenced-by:end -->
