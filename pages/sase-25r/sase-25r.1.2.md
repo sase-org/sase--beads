@@ -13,7 +13,7 @@ surfaces: pass works_on through sase, show runs on the bead and the bead on the 
 
 ## Dependencies
 
-- **Depends on:** [sase-25r.1.1](sase-25r.1.1.md) ◐ · ⧖ 2026-12-27
+- **Depends on:** [sase-25r.1.1](sase-25r.1.1.md) ✓ · ⧖ 2026-12-27
 - **Blocks:** [sase-25r.1.5](sase-25r.1.5.md) ◐ · ⧖ 2026-12-27
 
 ## Agents
