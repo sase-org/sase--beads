@@ -27,10 +27,11 @@ consumers: recognize a research swarm by its recorded tribe or member list in sa
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-25o.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25o.1.2/README.md) | [sase-25o.1.2](sase-25o.1.2.md) | 1 |
+| [bbugyi200.athena.sase-25o.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25o.1.2/README.md) | [sase-25o.1.2](sase-25o.1.2.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | chezmoi | [`chezmoi@75d9898`](https://github.com/bbugyi200/dotfiles/commit/75d9898375a9f5c3da62afc0744666c387df8361) | feat(bob-research-capture): accept swarms named after their bead | [sase-25o.1.2](sase-25o.1.2.md) | 2026-12-27 10:04:54 EST |
+| sase-bob | [`sase-bob@fe6c1e8`](https://github.com/bobs-org/sase-bob/commit/fe6c1e8b162a42ef01892c17838d4220f017cbb6) | feat(fanout): recognize a research swarm whatever its clan is called | [sase-25o.1.2](sase-25o.1.2.md) | 2026-12-27 10:05:28 EST |
