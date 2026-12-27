@@ -17,7 +17,7 @@ Created: 2026-12-27
 - Make sure this change is safe to make.  
 - image-1.png
 
-### The Goal
+### Goals
 
 - Use a more consistent clan name (the `@research` tribe already makes it clear enough that these agents are in a research clan) and start considering the research swarm clan a neighbor of the epic clan created by the swarm's planner agent (if it decided to propose an epic which I then approved).
 
@@ -46,6 +46,15 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 [image-1.png](https://raw.githubusercontent.com/sase-org/sase--attachments/main/files/objects/sha256/bb/bb4590e892f3065927ae99795110efe2fceae84b74022b820f46708224215ca9.png)
 
+[2026-12-27T16:36:08Z · bob-dispatch] Bob task updated
+
+\```text
++ Section: Goals
+- Section: The Goal
+\```
+
+The Bob Task section is the current version.
+
 ## Attachments
 
 - 🌐 [image-1.png](https://raw.githubusercontent.com/sase-org/sase--attachments/main/files/objects/sha256/bb/bb4590e892f3065927ae99795110efe2fceae84b74022b820f46708224215ca9.png) · image/png · 2880×1740 · 776.935 KiB
@@ -59,7 +68,7 @@ flowchart TD
     n1["sase-25o.1: Name research swarms after their bead, without the research. prefix [in_progress]"]
     n2["sase-25o.1.1: Make the sase host independent of the prefix [closed]"]
     n3["sase-25o.1.2: Teach sase-bob and the capture hook both name forms [closed]"]
-    n4["sase-25o.1.3: Drop the prefix in the research_swarm macro [in_progress]"]
+    n4["sase-25o.1.3: Drop the prefix in the research_swarm macro [closed]"]
     n0 --> n1
     n1 --> n2
     n1 --> n3
@@ -74,15 +83,17 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.sase-25o](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-25o.md) | [sase-25o](README.md) | 0 |
 | [bbugyi200.athena.sase-25o.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25o.1.1/README.md) | [sase-25o.1.1](sase-25o.1.1.md) | 1 |
-| [bbugyi200.athena.sase-25o.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25o.1.2/README.md) | [sase-25o.1.2](sase-25o.1.2.md) | 0 |
-| [bbugyi200.athena.sase-25o.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25o.1.3/README.md) | [sase-25o.1.3](sase-25o.1.3.md) | 0 |
+| [bbugyi200.athena.sase-25o.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25o.1.2/README.md) | [sase-25o.1.2](sase-25o.1.2.md) | 1 |
+| [bbugyi200.athena.sase-25o.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25o.1.3/README.md) | [sase-25o.1.3](sase-25o.1.3.md) | 1 |
 | [bbugyi200.athena.sase-25o.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25o.1.land/README.md) | [sase-25o.1](sase-25o.1.md) | 0 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
+| sase-bob | [`sase-bob@fe6c1e8`](https://github.com/bobs-org/sase-bob/commit/fe6c1e8b162a42ef01892c17838d4220f017cbb6) | feat(fanout): recognize a research swarm whatever its clan is called | [sase-25o.1.2](sase-25o.1.2.md) | 2026-12-27 10:05:28 EST |
 | sase | [`99426f9`](https://github.com/sase-org/sase/commit/99426f979afc55d6e0b2a19af7be5f7da612e57c) | feat(bead): stop relying on the research. prefix to recognize a swarm | [sase-25o.1.1](sase-25o.1.1.md) | 2026-12-27 11:03:13 EST |
+| sase | [`314a642`](https://github.com/sase-org/sase/commit/314a642d83d7a2948a15c458220be87be8a093cd) | docs(research): describe swarms that are named after their bead | [sase-25o.1.3](sase-25o.1.3.md) | 2026-12-27 14:12:53 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -90,8 +101,10 @@ flowchart TD
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-25o.1.2][1] | Parent task context | 1 |
+| read-by | [agent:sase-25o.1.1][1] | Need the originating task's context | 1 |
+| read-by | [agent:sase-25o.1.2][2] | Parent task context | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25o.1.2/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25o.1.1/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25o.1.2/README.md
 
 <!-- sase:referenced-by:end -->

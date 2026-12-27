@@ -21,13 +21,19 @@ consumers: recognize a research swarm by its recorded tribe or member list in sa
 
 ## Dependencies
 
-- **Blocks:** [sase-25o.1.3](sase-25o.1.3.md) ◐ · ⧖ 2026-12-27
+- **Blocks:** [sase-25o.1.3](sase-25o.1.3.md) ✓ · ⧖ 2026-12-27
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-25o.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25o.1.2/README.md) | [sase-25o.1.2](sase-25o.1.2.md) | 0 |
+| [bbugyi200.athena.sase-25o.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25o.1.2/README.md) | [sase-25o.1.2](sase-25o.1.2.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-bob | [`sase-bob@fe6c1e8`](https://github.com/bobs-org/sase-bob/commit/fe6c1e8b162a42ef01892c17838d4220f017cbb6) | feat(fanout): recognize a research swarm whatever its clan is called | [sase-25o.1.2](sase-25o.1.2.md) | 2026-12-27 10:05:28 EST |
 
 <!-- sase:referenced-by:start -->
 

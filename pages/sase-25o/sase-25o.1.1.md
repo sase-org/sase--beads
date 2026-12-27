@@ -19,7 +19,7 @@ host: record the declared clan tribe on every member, stop counting a nested epi
 
 ## Dependencies
 
-- **Blocks:** [sase-25o.1.3](sase-25o.1.3.md) ◐ · ⧖ 2026-12-27
+- **Blocks:** [sase-25o.1.3](sase-25o.1.3.md) ✓ · ⧖ 2026-12-27
 
 ## Agents
 
@@ -39,8 +39,10 @@ host: record the declared clan tribe on every member, stop counting a nested epi
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-25o.1.2][1] | See prior phase's state | 1 |
+| read-by | [agent:sase-25o.1.1][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-25o.1.2][2] | See prior phase's state | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25o.1.2/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25o.1.1/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25o.1.2/README.md
 
 <!-- sase:referenced-by:end -->

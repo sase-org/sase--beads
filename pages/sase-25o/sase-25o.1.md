@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/strip_research_clan_prefix.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/strip_research_clan_prefix.md
 
@@ -24,6 +24,17 @@ _Plus 1 automatic references — see [Referenced By](#referenced-by)._
 ## Description
 
 `#research_swarm` launches the clan `<bead-id>` (or a bare auto name when no bead is bound) instead of `research.<id>`, the swarm and the epic its planner creates are neighbors, and every consumer that relied on the prefix keeps working for both new and historical swarms.
+
+## Notes
+
+[2026-12-27T16:36:28Z · bob-dispatch] Bob task updated
+
+\```text
++ Section: Goals
+- Section: The Goal
+\```
+
+The Bob Task section of sase-25o is the current version.
 
 ## Agents
 
@@ -37,8 +48,10 @@ _Plus 1 automatic references — see [Referenced By](#referenced-by)._
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-25o.1.2][1] | Check epic decisions and notes | 1 |
+| read-by | [agent:sase-25o.1.1][1] | Need epic decisions and notes | 1 |
+| read-by | [agent:sase-25o.1.2][2] | Check epic decisions and notes | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25o.1.2/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25o.1.1/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25o.1.2/README.md
 
 <!-- sase:referenced-by:end -->
