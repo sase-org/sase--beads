@@ -53,13 +53,14 @@ Not checked: live Telegram, and a live gate over SSH and tmux.
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-259.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-259.1.land/README.md) | [sase-259.1](sase-259.1.md) | 1 |
+| [bbugyi200.athena.sase-259.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-259.1.land/README.md) | [sase-259.1](sase-259.1.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`ec524b3`](https://github.com/sase-org/sase/commit/ec524b3c75cb2c476c2a70068b433a054b1d5579) | fix(tui): keep the program visible in copy panel previews of long commands | [sase-259.1](sase-259.1.md) | 2026-12-27 04:16:34 EST |
+| sase--plans | [`sase--plans@0e0bf2a`](https://github.com/sase-org/sase--plans/commit/0e0bf2a7f54d21186cf86ac3f9e141bd0c3dab66) | docs(plans): mark the gate copy panel plan done | [sase-259.1](sase-259.1.md) | 2026-12-27 04:17:20 EST |
 
 <!-- sase:referenced-by:start -->
 

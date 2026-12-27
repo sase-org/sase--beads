@@ -82,7 +82,7 @@ flowchart TD
 | [bbugyi200.athena.sase-259.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-259.1.3/README.md) | [sase-259.1.3](sase-259.1.3.md) | 2 |
 | [bbugyi200.athena.sase-259.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-259.1.4/README.md) | [sase-259.1.4](sase-259.1.4.md) | 1 |
 | [bbugyi200.athena.sase-259.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-259.1.5/README.md) | [sase-259.1.5](sase-259.1.5.md) | 1 |
-| [bbugyi200.athena.sase-259.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-259.1.land/README.md) | [sase-259.1](sase-259.1.md) | 1 |
+| [bbugyi200.athena.sase-259.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-259.1.land/README.md) | [sase-259.1](sase-259.1.md) | 2 |
 
 ## Commits
 
@@ -95,6 +95,7 @@ flowchart TD
 | sase | [`43196d3`](https://github.com/sase-org/sase/commit/43196d396a700bf65974ea6919de801edf4d886d) | feat(gate): let custom gates declare text to copy | [sase-259.1.4](sase-259.1.4.md) | 2026-12-27 02:13:27 EST |
 | sase-telegram | [`sase-telegram@fa410e9`](https://github.com/sase-org/sase-telegram/commit/fa410e9ffc0d04a986d4f36446e4238ac0a2a9ef) | feat(gate): show copy buttons and tappable code on Telegram gates | [sase-259.1.5](sase-259.1.5.md) | 2026-12-27 02:48:01 EST |
 | sase | [`ec524b3`](https://github.com/sase-org/sase/commit/ec524b3c75cb2c476c2a70068b433a054b1d5579) | fix(tui): keep the program visible in copy panel previews of long commands | [sase-259.1](sase-259.1.md) | 2026-12-27 04:16:34 EST |
+| sase--plans | [`sase--plans@0e0bf2a`](https://github.com/sase-org/sase--plans/commit/0e0bf2a7f54d21186cf86ac3f9e141bd0c3dab66) | docs(plans): mark the gate copy panel plan done | [sase-259.1](sase-259.1.md) | 2026-12-27 04:17:20 EST |
 
 <!-- sase:referenced-by:start -->
 
