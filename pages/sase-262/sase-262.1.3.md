@@ -17,3 +17,9 @@ routing: add the enabled setting and apply the rule in alias resolution, so laun
 - **Blocks:** [sase-262.1.4](sase-262.1.4.md) ◐ · ⧖ 2026-12-27
 - **Blocks:** [sase-262.1.5](sase-262.1.5.md) ◐ · ⧖ 2026-12-27
 - **Blocks:** [sase-262.1.7](sase-262.1.7.md) ◐ · ⧖ 2026-12-27
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-262.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-262.1.3/README.md) | [sase-262.1.3](sase-262.1.3.md) | 0 |

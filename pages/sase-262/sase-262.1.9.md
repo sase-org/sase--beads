@@ -17,3 +17,9 @@ cutover: add the pacing block to the chezmoi config, apply it, and verify the li
 - **Depends on:** [sase-262.1.5](sase-262.1.5.md) ◐ · ⧖ 2026-12-27
 - **Depends on:** [sase-262.1.6](sase-262.1.6.md) ◐ · ⧖ 2026-12-27
 - **Depends on:** [sase-262.1.7](sase-262.1.7.md) ◐ · ⧖ 2026-12-27
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-262.1.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-262.1.9/README.md) | [sase-262.1.9](sase-262.1.9.md) | 0 |

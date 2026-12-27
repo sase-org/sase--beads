@@ -13,5 +13,11 @@ preview: move the core pin, parse the preference and reserve settings, and ship 
 
 ## Dependencies
 
-- **Depends on:** [sase-262.1.1](sase-262.1.1.md) ◐ · ⧖ 2026-12-27
+- **Depends on:** [sase-262.1.1](sase-262.1.1.md) ✓ · ⧖ 2026-12-27
 - **Blocks:** [sase-262.1.3](sase-262.1.3.md) ◐ · ⧖ 2026-12-27
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-262.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-262.1.2/README.md) | [sase-262.1.2](sase-262.1.2.md) | 0 |

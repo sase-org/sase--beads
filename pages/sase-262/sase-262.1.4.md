@@ -17,3 +17,9 @@ start-pick: make the queue-time model provisional, decide again once a runner sl
 - **Blocks:** [sase-262.1.6](sase-262.1.6.md) ◐ · ⧖ 2026-12-27
 - **Blocks:** [sase-262.1.8](sase-262.1.8.md) ◐ · ⧖ 2026-12-27
 - **Blocks:** [sase-262.1.9](sase-262.1.9.md) ◐ · ⧖ 2026-12-27
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-262.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-262.1.4/README.md) | [sase-262.1.4](sase-262.1.4.md) | 0 |

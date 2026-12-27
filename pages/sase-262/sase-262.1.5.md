@@ -16,3 +16,9 @@ launch-control: add the usage pacing section, paced alias rows, the explanation 
 - **Depends on:** [sase-262.1.3](sase-262.1.3.md) ◐ · ⧖ 2026-12-27
 - **Blocks:** [sase-262.1.8](sase-262.1.8.md) ◐ · ⧖ 2026-12-27
 - **Blocks:** [sase-262.1.9](sase-262.1.9.md) ◐ · ⧖ 2026-12-27
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-262.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-262.1.5/README.md) | [sase-262.1.5](sase-262.1.5.md) | 0 |

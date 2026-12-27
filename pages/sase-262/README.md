@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / sase-262
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `research.sase-262.plan` · **Size:** large
 **Created:** 2026-12-27 15:56:35 EST
 
 ## Bob Task
@@ -64,5 +64,78 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["sase-262: Automatic Usage-based Model Alias Management [open]"]
+    n0["sase-262: Automatic Usage-based Model Alias Management [in_progress]"]
+    n1["sase-262.1: Usage pacing: let weekly allowance pick the model behind a size alias [in_progress]"]
+    n2["sase-262.1.1: Pacing rule in sase-core [closed]"]
+    n3["sase-262.1.2: Settings and sase usage pace [in_progress]"]
+    n4["sase-262.1.3: Paced alias resolution [in_progress]"]
+    n5["sase-262.1.4: Decide when the agent starts [in_progress]"]
+    n6["sase-262.1.5: Launch Control section and hand over [in_progress]"]
+    n7["sase-262.1.6: Status row, completion, and Context card [in_progress]"]
+    n8["sase-262.1.7: Reserve notification and doctor check [in_progress]"]
+    n9["sase-262.1.8: Documentation [in_progress]"]
+    n10["sase-262.1.9: Bryan's configuration [in_progress]"]
+    n0 --> n1
+    n1 --> n2
+    n1 --> n3
+    n1 --> n4
+    n1 --> n5
+    n1 --> n6
+    n1 --> n7
+    n1 --> n8
+    n1 --> n9
+    n1 --> n10
+    n2 -.-> n3
+    n3 -.-> n4
+    n4 -.-> n5
+    n4 -.-> n6
+    n4 -.-> n8
+    n5 -.-> n7
+    n5 -.-> n9
+    n5 -.-> n10
+    n6 -.-> n9
+    n6 -.-> n10
+    n7 -.-> n9
+    n7 -.-> n10
+    n8 -.-> n9
+    n8 -.-> n10
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.research.sase-262.gem](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-262.gem/README.md) | [sase-262](README.md) | 1 |
+| [bbugyi200.athena.sase-262.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-262.1.1/README.md) | [sase-262.1.1](sase-262.1.1.md) | 1 |
+| [bbugyi200.athena.sase-262.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-262.1.2/README.md) | [sase-262.1.2](sase-262.1.2.md) | 0 |
+| [bbugyi200.athena.sase-262.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-262.1.3/README.md) | [sase-262.1.3](sase-262.1.3.md) | 0 |
+| [bbugyi200.athena.sase-262.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-262.1.4/README.md) | [sase-262.1.4](sase-262.1.4.md) | 0 |
+| [bbugyi200.athena.sase-262.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-262.1.5/README.md) | [sase-262.1.5](sase-262.1.5.md) | 0 |
+| [bbugyi200.athena.sase-262.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-262.1.6/README.md) | [sase-262.1.6](sase-262.1.6.md) | 0 |
+| [bbugyi200.athena.sase-262.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-262.1.7/README.md) | [sase-262.1.7](sase-262.1.7.md) | 0 |
+| [bbugyi200.athena.sase-262.1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-262.1.8/README.md) | [sase-262.1.8](sase-262.1.8.md) | 0 |
+| [bbugyi200.athena.sase-262.1.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-262.1.9/README.md) | [sase-262.1.9](sase-262.1.9.md) | 0 |
+| [bbugyi200.athena.sase-262.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-262.1.land/README.md) | [sase-262.1](sase-262.1.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase--research | [`sase--research@a4e8c4a`](https://github.com/sase-org/sase--research/commit/a4e8c4aad075ae1758ea3ea93e60fc8bc56a33a3) | docs(research): add gem design research for automatic usage-based model alias management (sase-262) | [sase-262](README.md) | 2026-12-27 16:14:43 EST |
+| sase-core | [`sase-core@d8e891b`](https://github.com/sase-org/sase-core/commit/d8e891bb49dd198b09cf5367ced484de2cbbd644) | feat(provider-usage): pace size alias choices against weekly allowances | [sase-262.1.1](sase-262.1.1.md) | 2026-12-27 18:47:43 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.sase-262.cld][1] | Research task: read the Bob Task section | 1 |
+| read-by | [agent:research.sase-262.final][2] | Lead research context for the bead | 1 |
+| read-by | [agent:research.sase-262.gem][3] | Inspect bead sase-262 Bob task fields and attached screenshot references | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-262.cld/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-262.final/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-262.gem/README.md
+
+<!-- sase:referenced-by:end -->
