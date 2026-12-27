@@ -60,7 +60,7 @@ flowchart TD
     n2["sase-259.1.1: Copy panel on the shared gate modal [closed]"]
     n3["sase-259.1.2: Copy keys on sudo, launch and HITL gates [closed]"]
     n4["sase-259.1.3: Stop offering fragments of longer words [closed]"]
-    n5["sase-259.1.4: Let custom gates declare snippets [in_progress]"]
+    n5["sase-259.1.4: Let custom gates declare snippets [closed]"]
     n6["sase-259.1.5: Copy buttons on Telegram gates [in_progress]"]
     n0 --> n1
     n1 --> n2
@@ -80,7 +80,7 @@ flowchart TD
 | [bbugyi200.athena.sase-259.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-259.1.1/README.md) | [sase-259.1.1](sase-259.1.1.md) | 1 |
 | [bbugyi200.athena.sase-259.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-259.1.2/README.md) | [sase-259.1.2](sase-259.1.2.md) | 1 |
 | [bbugyi200.athena.sase-259.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-259.1.3/README.md) | [sase-259.1.3](sase-259.1.3.md) | 2 |
-| [bbugyi200.athena.sase-259.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-259.1.4/README.md) | [sase-259.1.4](sase-259.1.4.md) | 0 |
+| [bbugyi200.athena.sase-259.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-259.1.4/README.md) | [sase-259.1.4](sase-259.1.4.md) | 1 |
 | [bbugyi200.athena.sase-259.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-259.1.5/README.md) | [sase-259.1.5](sase-259.1.5.md) | 0 |
 | [bbugyi200.athena.sase-259.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-259.1.land/README.md) | [sase-259.1](sase-259.1.md) | 0 |
 
@@ -92,6 +92,7 @@ flowchart TD
 | sase | [`002968c`](https://github.com/sase-org/sase/commit/002968c3c00bdd25abcac819ac76a0e858221f28) | fix(copy): stop offering fragments of longer words as copy values | [sase-259.1.3](sase-259.1.3.md) | 2026-12-26 22:19:29 EST |
 | sase | [`3b70fd4`](https://github.com/sase-org/sase/commit/3b70fd403637be19adc36f9a526a140899799e55) | feat(tui): copy exact text from a gate with y | [sase-259.1.1](sase-259.1.1.md) | 2026-12-26 23:19:41 EST |
 | sase | [`d33a777`](https://github.com/sase-org/sase/commit/d33a7771261bcd2b2ba04f1af78549df4ca1392e) | feat(tui): add a y copy key to sudo, launch and HITL gates | [sase-259.1.2](sase-259.1.2.md) | 2026-12-27 01:00:00 EST |
+| sase | [`43196d3`](https://github.com/sase-org/sase/commit/43196d396a700bf65974ea6919de801edf4d886d) | feat(gate): let custom gates declare text to copy | [sase-259.1.4](sase-259.1.4.md) | 2026-12-27 02:13:27 EST |
 
 <!-- sase:referenced-by:start -->
 

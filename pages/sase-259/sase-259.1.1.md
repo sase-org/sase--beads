@@ -24,7 +24,7 @@ panel: Share the question copy seam, then give the six kinds that use CustomGate
 ## Dependencies
 
 - **Blocks:** [sase-259.1.2](sase-259.1.2.md) ✓ · ⧖ 2026-12-26
-- **Blocks:** [sase-259.1.4](sase-259.1.4.md) ◐ · ⧖ 2026-12-26
+- **Blocks:** [sase-259.1.4](sase-259.1.4.md) ✓ · ⧖ 2026-12-26
 
 ## Agents
 
@@ -44,8 +44,10 @@ panel: Share the question copy seam, then give the six kinds that use CustomGate
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-259.1.1][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:sase-259.1.1][1] | Check existing notes before adding a follow-up | 3 |
+| read-by | [agent:sase-259.1.2][2] | See the notes from the previous phase | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-259.1.1/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-259.1.2/README.md
 
 <!-- sase:referenced-by:end -->

@@ -13,7 +13,7 @@ telegram: Show declared snippets as copy buttons under the decisions and render 
 
 ## Dependencies
 
-- **Depends on:** [sase-259.1.4](sase-259.1.4.md) ◐ · ⧖ 2026-12-26
+- **Depends on:** [sase-259.1.4](sase-259.1.4.md) ✓ · ⧖ 2026-12-26
 
 ## Agents
 

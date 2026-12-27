@@ -36,3 +36,15 @@ other-gates: Add a full-command panel to sudo, direct copy to launch and HITL, a
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`d33a777`](https://github.com/sase-org/sase/commit/d33a7771261bcd2b2ba04f1af78549df4ca1392e) | feat(tui): add a y copy key to sudo, launch and HITL gates | [sase-259.1.2](sase-259.1.2.md) | 2026-12-27 01:00:00 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-259.1.2][1] | Check notes before closing | 3 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-259.1.2/README.md
+
+<!-- sase:referenced-by:end -->
