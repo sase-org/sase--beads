@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-261
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** medium
-**Created:** 2026-12-27 15:18:36 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-261` · **Size:** medium
+**Created:** 2026-12-27 15:18:36 EST · **Closed:** 2026-12-27 15:40:57 EST
 
 ## Bob Task
 
@@ -61,6 +61,8 @@ A done close without a return is refused while you are still alive. One without 
 
 [linked-standing-bug.md](https://raw.githubusercontent.com/sase-org/sase--attachments/main/files/objects/sha256/af/afe991cc2b432a6a253fbb3e1a4736240e305199d83c03a15030ff803e824879.md)
 
+[2026-12-27T20:40:57Z · sase-261] Wrote and registered research:202612/nightly_release_agent/nightly_release_agent.md (file:explicit:4d3c81c8e7f3aaa2217bb9f0) with two charts and one flow diagram, and recorded the answer on the Bob task. Verified: 15-night replay from GitHub Actions, git and PyPI data; release PR force-push count from the PR timeline; release-please source at 709df69; rehearsal 50231485257 job by job. All three figures were rendered and viewed. No branch was created and no release was started.
+
 ## Attachments
 
 - 🌐 [linked-standing-bug.md](https://raw.githubusercontent.com/sase-org/sase--attachments/main/files/objects/sha256/af/afe991cc2b432a6a253fbb3e1a4736240e305199d83c03a15030ff803e824879.md) · text/markdown · 1.11719 KiB
@@ -69,5 +71,17 @@ A done close without a return is refused while you are still alive. One without 
 
 ```mermaid
 flowchart TD
-    n0["sase-261: Yet another option would be to not do any of that and start using a “Agents launched via routines should require a \"standing bug\"!” to release to master every… [open]"]
+    n0["sase-261: Yet another option would be to not do any of that and start using a “Agents launched via routines should require a \"standing bug\"!” to release to master every… [closed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.sase-261](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-261/README.md) | [sase-261](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase--research | [`sase--research@dc8a5d4`](https://github.com/sase-org/sase--research/commit/dc8a5d43add8b7150faf1339ed31c70f153f2829) | docs(research): weigh a nightly release agent for sase | [sase-261](README.md) | 2026-12-27 15:42:20 EST |
