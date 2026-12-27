@@ -2,9 +2,21 @@
 
 [Bead Pages](../README.md) / sase-25m
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-25m` · **Size:** large
 **Created:** 2026-12-27 07:24:29 EST
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:sase-25p][1] | Found while re-adopting the two apollo handoffs of this task |
+
+[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-25p/README.md
+
+<!-- sase:links:end -->
 
 ## Bob Task
 
@@ -41,6 +53,8 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 [image-1.png](https://raw.githubusercontent.com/sase-org/sase--attachments/main/files/objects/sha256/d1/d139448eaf40916720a7b69c01e2a9004553ccd41ddff440e17db658937cc11d.png)
 
+[2026-12-27T15:32:40Z · sase-25m--code] Verified: sase tool run check exits 0 in both repos (sase run 4bddaaa27bf04b82cb04d99e04265da9 on the final tree, sase-core run ab97b618cee86800a911be4282103268). tests/test_agent_auto_restart_readopt_e2e.py replays the 2026-12-27 failure with a real monitor and a separate healer process: one launch, no repeated prompt. Apollo: both held handoffs were re-adopted and both monitors ran, but their follow-ups bob-cli-181--1 and bob-cli-189--1 died because claude was not on the PATH of the plain SSH shell. Filed as sase-25p; both still need a relaunch.
+
 ## Attachments
 
 - 🌐 [image-1.png](https://raw.githubusercontent.com/sase-org/sase--attachments/main/files/objects/sha256/d1/d139448eaf40916720a7b69c01e2a9004553ccd41ddff440e17db658937cc11d.png) · image/png · 2880×1740 · 636.632 KiB
@@ -50,5 +64,17 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["sase-25m: Fix issue(s) that caused two agents to stall on my apollo machine. [open]"]
+    n0["sase-25m: Fix issue(s) that caused two agents to stall on my apollo machine. [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-25m](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-25m.md) | [sase-25m](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@1149058`](https://github.com/sase-org/sase-core/commit/11490581e77942a39aadd3d8d6a427591a9eb545) | feat(auto-restart): decide when a held handoff may start again | [sase-25m](README.md) | 2026-12-27 10:33:34 EST |
