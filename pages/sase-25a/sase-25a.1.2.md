@@ -43,8 +43,10 @@ schema: add the telegram.group shape to the sase config schema, its tests, and t
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-25a.1.3][1] | Check sibling phase progress and notes that affect routing | 1 |
+| read-by | [agent:sase-25a.1.2][1] | Check for changes to my bead before closing it | 2 |
+| read-by | [agent:sase-25a.1.3][2] | Check sibling phase progress and notes that affect routing | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.3/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.2/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.3/README.md
 
 <!-- sase:referenced-by:end -->
