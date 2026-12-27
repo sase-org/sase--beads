@@ -85,7 +85,7 @@ flowchart TD
 | [bbugyi200.athena.sase-25o.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25o.1.1/README.md) | [sase-25o.1.1](sase-25o.1.1.md) | 1 |
 | [bbugyi200.athena.sase-25o.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25o.1.2/README.md) | [sase-25o.1.2](sase-25o.1.2.md) | 2 |
 | [bbugyi200.athena.sase-25o.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25o.1.3/README.md) | [sase-25o.1.3](sase-25o.1.3.md) | 2 |
-| [bbugyi200.athena.sase-25o.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-25o.1.land.md) | [sase-25o.1](sase-25o.1.md) | 1 |
+| [bbugyi200.athena.sase-25o.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-25o.1.land.md) | [sase-25o.1](sase-25o.1.md) | 2 |
 
 ## Commits
 
@@ -97,6 +97,7 @@ flowchart TD
 | sase | [`314a642`](https://github.com/sase-org/sase/commit/314a642d83d7a2948a15c458220be87be8a093cd) | docs(research): describe swarms that are named after their bead | [sase-25o.1.3](sase-25o.1.3.md) | 2026-12-27 14:12:53 EST |
 | sase-research-artifacts | [`sase-research-artifacts@53857e6`](https://github.com/sase-org/sase-research-artifacts/commit/53857e6330bdfeffd8ccd77ad3dd3c0e9449c34c) | feat(research-swarm): name swarms after their bead, without the research. prefix | [sase-25o.1.3](sase-25o.1.3.md) | 2026-12-27 14:13:37 EST |
 | sase | [`c77b5e9`](https://github.com/sase-org/sase/commit/c77b5e9e253d77d0888c2f11b932a7cef791a9b3) | fix(bead): keep phone retries in their swarm and prove ownership before a relaunch | [sase-25o.1](sase-25o.1.md) | 2026-12-27 16:14:05 EST |
+| sase--plans | [`sase--plans@176678e`](https://github.com/sase-org/sase--plans/commit/176678e63728e34e4c8402ca48e5e63d5be121d6) | docs(plans): mark the research swarm rename plan done | [sase-25o.1](sase-25o.1.md) | 2026-12-27 16:15:43 EST |
 
 <!-- sase:referenced-by:start -->
 

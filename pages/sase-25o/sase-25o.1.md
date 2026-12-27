@@ -64,13 +64,14 @@ Proposals: sase-25o.1.1 (phone retry) is fixed here, including its older launch 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-25o.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-25o.1.land.md) | [sase-25o.1](sase-25o.1.md) | 1 |
+| [bbugyi200.athena.sase-25o.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-25o.1.land.md) | [sase-25o.1](sase-25o.1.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`c77b5e9`](https://github.com/sase-org/sase/commit/c77b5e9e253d77d0888c2f11b932a7cef791a9b3) | fix(bead): keep phone retries in their swarm and prove ownership before a relaunch | [sase-25o.1](sase-25o.1.md) | 2026-12-27 16:14:05 EST |
+| sase--plans | [`sase--plans@176678e`](https://github.com/sase-org/sase--plans/commit/176678e63728e34e4c8402ca48e5e63d5be121d6) | docs(plans): mark the research swarm rename plan done | [sase-25o.1](sase-25o.1.md) | 2026-12-27 16:15:43 EST |
 
 <!-- sase:referenced-by:start -->
 
