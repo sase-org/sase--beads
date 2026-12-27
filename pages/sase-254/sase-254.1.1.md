@@ -42,7 +42,9 @@ hosts: let an agents.machines row in bob-cli list hostnames, use the row's name 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-254.1.1][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:sase-254.1.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-254.1.1/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-254.1.land.md
 
 <!-- sase:referenced-by:end -->

@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-254
 
-**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `research.sase-254.plan` · **Size:** large
-**Created:** 2026-12-26 14:21:53 EST
+**Created:** 2026-12-26 14:21:53 EST · **Closed:** 2026-12-26 21:36:31 EST
 
 ## Bob Task
 
@@ -12,7 +12,8 @@ Add support for targeting my MacBook when launching sase agents via Obsidian tas
 Task: sase_bob.md#^mac · in sase_bob ‹ dev ‹ root  
 Created: 2026-12-26
 
-Notes:  
+### Notes
+
 - This needs to be as fast as possible since my MacBook has low resources, but I would still like to support responding to gates (which means I need the gateway running on my MacBook, right?).  
 - This also means we should probably set up a daily cronjob that runs in the middle of the night to update sase on my MacBook when it is awake and alive.  
 - I figured this might be useful for troubleshooting my MacBook or when agents need a computer with a logged-in human session (a step towards computer use?).  
@@ -64,8 +65,8 @@ The Bob Task section is the current version.
 
 ```mermaid
 flowchart TD
-    n0["sase-254: Add support for targeting my MacBook when launching sase agents via Obsidian tasks! 💡 &lt;https://keep.google.com/u/0/#NOTE/1a2b3bbe9bf.a8abe6416f075780&gt; [in_progress]"]
-    n1["sase-254.1: Run Obsidian tasks on the MacBook with @mac [in_progress]"]
+    n0["sase-254: Add support for targeting my MacBook when launching sase agents via Obsidian tasks! 💡 &lt;https://keep.google.com/u/0/#NOTE/1a2b3bbe9bf.a8abe6416f075780&gt; [closed]"]
+    n1["sase-254.1: Run Obsidian tasks on the MacBook with @mac [closed]"]
     n2["sase-254.1.1: A Bob machine can list its hostnames [closed]"]
     n3["sase-254.1.2: sase update restarts the gateway [closed]"]
     n4["sase-254.1.3: Update SASE on the Mac when it is safe [closed]"]
@@ -92,7 +93,7 @@ flowchart TD
 | [bbugyi200.athena.sase-254.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-254.1.3/README.md) | [sase-254.1.3](sase-254.1.3.md) | 1 |
 | [bbugyi200.athena.sase-254.1.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-254.1.4.md) | [sase-254.1.4](sase-254.1.4.md) | 1 |
 | [bbugyi200.athena.sase-254.1.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-254.1.5.md) | [sase-254.1.5](sase-254.1.5.md) | 0 |
-| [bbugyi200.athena.sase-254.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-254.1.land/README.md) | [sase-254.1](sase-254.1.md) | 1 |
+| [bbugyi200.athena.sase-254.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-254.1.land.md) | [sase-254.1](sase-254.1.md) | 2 |
 
 ## Commits
 
@@ -103,6 +104,7 @@ flowchart TD
 | sase-bob | [`sase-bob@5a97f65`](https://github.com/bobs-org/sase-bob/commit/5a97f654915d00c36dfae84e9faee80f78015222) | test(dispatch): run a task on a machine known by its hosts | [sase-254.1.1](sase-254.1.1.md) | 2026-12-26 17:07:16 EST |
 | chezmoi | [`chezmoi@3cc17a1`](https://github.com/bbugyi200/dotfiles/commit/3cc17a1387c81564e64edaf4ba616a3270bfabf3) | feat(bob): let the Mac run tasks tagged @mac | [sase-254.1.4](sase-254.1.4.md) | 2026-12-26 17:42:53 EST |
 | chezmoi | [`chezmoi@a6930a6`](https://github.com/bbugyi200/dotfiles/commit/a6930a6002fea411ef315a30d0b8ed32020977d3) | feat(sase): let the Mac launch tagged tasks without asking | [sase-254.1](sase-254.1.md) | 2026-12-26 21:26:34 EST |
+| sase--plans | [`sase--plans@cf784d8`](https://github.com/sase-org/sase--plans/commit/cf784d846ca7111b1f881057b64d4d96804613a5) | docs(plans): mark the Mac @mac epic plan as done | [sase-254.1](sase-254.1.md) | 2026-12-26 21:39:16 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -115,11 +117,13 @@ flowchart TD
 | read-by | [agent:research.sase-254.gem][3] | Researching sase-254 requirements and metadata | 1 |
 | read-by | [agent:research.sase-254.grk][4] | Read Bob task and instructions for MacBook agent targeting research | 1 |
 | read-by | [agent:sase-254.1.3][5] | Parent task context | 1 |
+| read-by | [agent:sase-254.1.land][6] | Find the research ref for the return evidence | 3 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-254.cld/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-254.final/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-254.gem/README.md
 [4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-254.grk/README.md
 [5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-254.1.3/README.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-254.1.land.md
 
 <!-- sase:referenced-by:end -->

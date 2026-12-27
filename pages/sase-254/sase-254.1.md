@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-254](README.md) / sase-254.1
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.sase-254.plan](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.research.sase-254.plan.md) · **Assignee:** `sase-254.1.land`
-**Created:** 2026-12-26 15:08:00 EST
+**Created:** 2026-12-26 15:08:00 EST · **Closed:** 2026-12-26 21:36:31 EST
 **Plan:** [202612/mac\_bob\_machine.md](https://github.com/sase-org/sase--plans/blob/main/202612/mac_bob_machine.md)
 
 <!-- sase:links:start -->
@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/mac_bob_machine.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/mac_bob_machine.md
 
@@ -56,17 +56,36 @@ FOLLOW-UPS
 
 UNPROVEN: a launch approved from Obsidian, a second task waiting for a slot, the nightly update, a gateway restart by the new sase update code, and a task waiting while the Mac sleeps.
 
+[2026-12-27T02:36:31Z · sase-254.1.land--code] CLOSED by the tale plan:202612/mac_auto_launch.md. @mac tasks now launch without asking, two at a time.
+
+DONE (2026-12-26, 21:34 EST)
+- chezmoi a6930a60 applied on athena, apollo and the Mac. No local drift on any of them beforehand.
+- Mac scheduler restarted with no agent running. approved_launch is effective: on, from sase_kellys_mbp.yml. No saved limit override.
+- sase bob dispatch handoff --apply on the Mac: status ok, authority approved. pending_gates and unsubmitted were both 0.
+
+CHECKED ON THE MAC AFTER THE SWITCH
+- handoff --check: authority approved, flag_enabled true. athena and apollo still say approved.
+- sase bob doctor: 0 errors, 0 warnings. dispatch status: intake on, no trip.
+- approved-launch status: not paused, bob-tag report 14 seconds old. It counts 115 unreviewed, which holds nothing: unreviewed_hold resolves to 1000000 there. dry-run: no grants to evaluate, rc 0.
+- Gateway and scheduler running. Effective agent limit is 2 (get_max_running_agents).
+
+UNPROVEN
+- A launch without a gate: no @mac task has started since the switch.
+- The first nightly update: the job runs hourly and has only skipped so far (outside 01:00-06:00, or not idle for 30 minutes). last_update.json does not exist yet, so the restart and gateway_restart results are unproven too.
+- From the land agent's list, still open: a launch approved from Obsidian, a second task waiting for a slot, and a task waiting while the Mac sleeps.
+
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-254.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-254.1.land/README.md) | [sase-254.1](sase-254.1.md) | 1 |
+| [bbugyi200.athena.sase-254.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-254.1.land.md) | [sase-254.1](sase-254.1.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | chezmoi | [`chezmoi@a6930a6`](https://github.com/bbugyi200/dotfiles/commit/a6930a6002fea411ef315a30d0b8ed32020977d3) | feat(sase): let the Mac launch tagged tasks without asking | [sase-254.1](sase-254.1.md) | 2026-12-26 21:26:34 EST |
+| sase--plans | [`sase--plans@cf784d8`](https://github.com/sase-org/sase--plans/commit/cf784d846ca7111b1f881057b64d4d96804613a5) | docs(plans): mark the Mac @mac epic plan as done | [sase-254.1](sase-254.1.md) | 2026-12-26 21:39:16 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -75,7 +94,9 @@ UNPROVEN: a launch approved from Obsidian, a second task waiting for a slot, the
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-254.1.3][1] | Epic context | 1 |
+| read-by | [agent:sase-254.1.land][2] | Need the epic scope, children, and linked plan file | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-254.1.3/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-254.1.land.md
 
 <!-- sase:referenced-by:end -->

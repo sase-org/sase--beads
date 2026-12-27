@@ -41,8 +41,10 @@ gateway: make `sase update` restart a running gateway as well as the scheduler, 
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-254.1.2][1] | Check for changes or notes before closing | 3 |
 | read-by | [agent:sase-254.1.3][2] | Sibling gateway phase defines gateway_restart shape | 1 |
+| read-by | [agent:sase-254.1.land][3] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-254.1.2/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-254.1.3/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-254.1.land.md
 
 <!-- sase:referenced-by:end -->

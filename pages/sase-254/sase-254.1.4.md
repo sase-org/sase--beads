@@ -45,7 +45,9 @@ For the pilot (details in the note on sase-254.1.5): a limit of 2 that Bryan sav
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-254.1.4--1][1] | Need the phase scope, notes and design file after the readiness gate | 1 |
+| read-by | [agent:sase-254.1.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-254.1.4.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-254.1.land.md
 
 <!-- sase:referenced-by:end -->
