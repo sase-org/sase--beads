@@ -13,7 +13,7 @@ commands: start the follow-up agent of a watched command lost to a restart and t
 
 ## Dependencies
 
-- **Depends on:** [sase-252.1.5](sase-252.1.5.md) ◐ · ⧖ 2026-12-26
+- **Depends on:** [sase-252.1.5](sase-252.1.5.md) ✓ · ⧖ 2026-12-26
 - **Blocks:** [sase-252.1.8](sase-252.1.8.md) ◐ · ⧖ 2026-12-26
 
 ## Agents

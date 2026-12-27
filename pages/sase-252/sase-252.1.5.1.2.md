@@ -49,6 +49,7 @@ clocks: persist timer bounds and preserve releases, dependencies and queue field
 | read-by | [agent:sase-252.1.5.1.5][4] | Need sibling phase notes for claims | 1 |
 | read-by | [agent:sase-252.1.5.1.6][5] | Need sibling phase notes and handoffs for replay phase | 1 |
 | read-by | [agent:sase-252.1.5.1.7][6] | Need sibling phase notes and handoffs for the service phase | 1 |
+| read-by | [agent:sase-252.1.5.1.8][7] | Sibling phase notes for the exercise phase | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.2/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.3/README.md
@@ -56,5 +57,6 @@ clocks: persist timer bounds and preserve releases, dependencies and queue field
 [4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.5/README.md
 [5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.6/README.md
 [6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.7/README.md
+[7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.8/README.md
 
 <!-- sase:referenced-by:end -->

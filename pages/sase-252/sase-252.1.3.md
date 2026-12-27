@@ -19,7 +19,7 @@ epics: make bead work preserve a phase whose agent is held for recovery, where t
 
 ## Dependencies
 
-- **Blocks:** [sase-252.1.5](sase-252.1.5.md) ◐ · ⧖ 2026-12-26
+- **Blocks:** [sase-252.1.5](sase-252.1.5.md) ✓ · ⧖ 2026-12-26
 
 ## Agents
 

@@ -54,10 +54,14 @@ Docs: new page reference/automation/reboot-recovery.md; the routines, notificati
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-252.1.5.1.5][1] | Need sibling phase notes for claims | 1 |
-| read-by | [agent:sase-252.1.5.1.7][2] | Need sibling phase notes and handoffs for the service phase | 1 |
+| read-by | [agent:sase-23j.1.3--9][1] | See whether the live phase agent is repairing the red Master Gate test | 1 |
+| read-by | [agent:sase-252.1.5.1.5][2] | Need sibling phase notes for claims | 1 |
+| read-by | [agent:sase-252.1.5.1.7][3] | Need sibling phase notes and handoffs for the service phase | 1 |
+| read-by | [agent:sase-252.1.5.1.8][4] | Check for changes before closing | 4 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.5/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.7/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.5/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.7/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.8/README.md
 
 <!-- sase:referenced-by:end -->

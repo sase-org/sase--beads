@@ -13,7 +13,7 @@ pause: add a reboot-labelled hijack hold with a verified snapshot, hold agents c
 
 ## Dependencies
 
-- **Depends on:** [sase-252.1.5](sase-252.1.5.md) ◐ · ⧖ 2026-12-26
+- **Depends on:** [sase-252.1.5](sase-252.1.5.md) ✓ · ⧖ 2026-12-26
 - **Blocks:** [sase-252.1.8](sase-252.1.8.md) ◐ · ⧖ 2026-12-26
 
 ## Agents

@@ -19,7 +19,7 @@ rules: add the pure sase-core rule that decides what happens to each agent befor
 
 ## Dependencies
 
-- **Blocks:** [sase-252.1.5](sase-252.1.5.md) ◐ · ⧖ 2026-12-26
+- **Blocks:** [sase-252.1.5](sase-252.1.5.md) ✓ · ⧖ 2026-12-26
 
 ## Agents
 
