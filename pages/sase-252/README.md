@@ -125,7 +125,7 @@ flowchart TD
 | [bbugyi200.athena.sase-252.1.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-252.1.5.md) | [sase-252.1.5](sase-252.1.5.md) | 0 |
 | [bbugyi200.athena.sase-252.1.5.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.1/README.md) | [sase-252.1.5.1.1](sase-252.1.5.1.1.md) | 0 |
 | [bbugyi200.athena.sase-252.1.5.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.2/README.md) | [sase-252.1.5.1.2](sase-252.1.5.1.2.md) | 0 |
-| [bbugyi200.athena.sase-252.1.5.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.3/README.md) | [sase-252.1.5.1.3](sase-252.1.5.1.3.md) | 1 |
+| [bbugyi200.athena.sase-252.1.5.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.3/README.md) | [sase-252.1.5.1.3](sase-252.1.5.1.3.md) | 2 |
 | [bbugyi200.athena.sase-252.1.5.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.4/README.md) | [sase-252.1.5.1.4](sase-252.1.5.1.4.md) | 0 |
 | [bbugyi200.athena.sase-252.1.5.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.5/README.md) | [sase-252.1.5.1.5](sase-252.1.5.1.5.md) | 0 |
 | [bbugyi200.athena.sase-252.1.5.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.6/README.md) | [sase-252.1.5.1.6](sase-252.1.5.1.6.md) | 0 |
@@ -148,6 +148,7 @@ flowchart TD
 | sase | [`fe7f2fa`](https://github.com/sase-org/sase/commit/fe7f2fae5ecf6fdb80ac52efce8e088589237da8) | feat(agent): record every deliberate stop before the signal | [sase-252.1.1](sase-252.1.1.md) | 2026-12-26 14:10:35 EST |
 | sase | [`6e73fa5`](https://github.com/sase-org/sase/commit/6e73fa58e3f7529df5d207499969b6235dfc868b) | feat(agent): keep the records of agents that a shutdown cuts off | [sase-252.1.4](sase-252.1.4.md) | 2026-12-26 16:49:29 EST |
 | sase-core | [`sase-core@127297f`](https://github.com/sase-org/sase-core/commit/127297fd00fca4daa436a6480e0a0783a5baaa49) | feat(machine-restart): name the agents a record still owes | [sase-252.1.5.1.3](sase-252.1.5.1.3.md) | 2026-12-26 19:09:36 EST |
+| sase | [`ca55737`](https://github.com/sase-org/sase/commit/ca557370323500996aa6233269e7d721de866249) | feat(reboot): remember which boots need a recovery | [sase-252.1.5.1.3](sase-252.1.5.1.3.md) | 2026-12-26 19:11:11 EST |
 
 <!-- sase:referenced-by:start -->
 

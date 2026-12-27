@@ -26,10 +26,11 @@ store: serialize restart updates, boot history and interrupted scans using the e
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-252.1.5.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.3/README.md) | [sase-252.1.5.1.3](sase-252.1.5.1.3.md) | 1 |
+| [bbugyi200.athena.sase-252.1.5.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.3/README.md) | [sase-252.1.5.1.3](sase-252.1.5.1.3.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@127297f`](https://github.com/sase-org/sase-core/commit/127297fd00fca4daa436a6480e0a0783a5baaa49) | feat(machine-restart): name the agents a record still owes | [sase-252.1.5.1.3](sase-252.1.5.1.3.md) | 2026-12-26 19:09:36 EST |
+| sase | [`ca55737`](https://github.com/sase-org/sase/commit/ca557370323500996aa6233269e7d721de866249) | feat(reboot): remember which boots need a recovery | [sase-252.1.5.1.3](sase-252.1.5.1.3.md) | 2026-12-26 19:11:11 EST |
