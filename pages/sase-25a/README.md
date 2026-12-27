@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / sase-25a
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `research.sase-25a.plan` · **Size:** large
 **Created:** 2026-12-26 18:57:01 EST
 
 ## Bob Task
@@ -12,14 +12,16 @@ sase-telegram for all of my machines!
 Task: sase.md#^sase-telegram-for-all · in sase ‹ dev ‹ root  
 Created: 2026-12-26
 
-Notes:  
+### Notes
+
 - Add support to sase-telegram for running (its service? its routine? both?) from all of my machines (mac, apollo, and athena).  
 - sase-telegram currently only runs (or has any effect, at least) on my athena machine.  
 - In order to support targeting other machines, we should support a syntax like `@<machine>` for Telegram messages that I send.  
 - For Telegram messages that agents send, we should make sure to tag each one with what machine it originated from (de-dup notifications when possible).  
 - See how my sase-bob integration works for inspiration (I’m not sure if this will be useful, but maybe.
 
-The Goal:  
+### The Goal
+
 - Make it so I can approve plans, review agent output, and launch agents on any machine via my Telegram integration.
 
 ## Description
@@ -50,5 +52,66 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["sase-25a: sase-telegram for all of my machines! [open]"]
+    n0["sase-25a: sase-telegram for all of my machines! [in_progress]"]
+    n1["sase-25a.1: Telegram on every machine, one bot each in one group [in_progress]"]
+    n2["sase-25a.1.1: Create apollo's bot and the group, test replies, start the apollo pilot [in_progress]"]
+    n3["sase-25a.1.2: Accept telegram.group in the SASE config schema [in_progress]"]
+    n4["sase-25a.1.3: Group config, routing rules, and the token check [in_progress]"]
+    n5["sase-25a.1.4: Route every incoming update to exactly one machine [in_progress]"]
+    n6["sase-25a.1.5: Reply boxes and copy buttons that stay on the right machine [in_progress]"]
+    n7["sase-25a.1.6: Late launches, sleeping machines, and the group guide [in_progress]"]
+    n8["sase-25a.1.7: Move apollo, then athena, into the group [in_progress]"]
+    n9["sase-25a.1.8: Bring the Mac into the group [in_progress]"]
+    n0 --> n1
+    n1 --> n2
+    n1 --> n3
+    n1 --> n4
+    n1 --> n5
+    n1 --> n6
+    n1 --> n7
+    n1 --> n8
+    n1 --> n9
+    n2 -.-> n5
+    n2 -.-> n6
+    n3 -.-> n8
+    n4 -.-> n5
+    n4 -.-> n6
+    n5 -.-> n7
+    n6 -.-> n7
+    n7 -.-> n8
+    n8 -.-> n9
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.sase-25a.1.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-25a.1.1.md) | [sase-25a.1.1](sase-25a.1.1.md) | 1 |
+| [bbugyi200.apollo.sase-25a.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.2/README.md) | [sase-25a.1.2](sase-25a.1.2.md) | 0 |
+| [bbugyi200.apollo.sase-25a.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.3/README.md) | [sase-25a.1.3](sase-25a.1.3.md) | 0 |
+| [bbugyi200.apollo.sase-25a.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.4/README.md) | [sase-25a.1.4](sase-25a.1.4.md) | 0 |
+| [bbugyi200.apollo.sase-25a.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.5/README.md) | [sase-25a.1.5](sase-25a.1.5.md) | 0 |
+| [bbugyi200.apollo.sase-25a.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.6/README.md) | [sase-25a.1.6](sase-25a.1.6.md) | 0 |
+| [bbugyi200.apollo.sase-25a.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.7/README.md) | [sase-25a.1.7](sase-25a.1.7.md) | 0 |
+| [bbugyi200.apollo.sase-25a.1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.8/README.md) | [sase-25a.1.8](sase-25a.1.8.md) | 0 |
+| [bbugyi200.apollo.sase-25a.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.land/README.md) | [sase-25a.1](sase-25a.1.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| chezmoi | [`chezmoi@09b291c`](https://github.com/bbugyi200/dotfiles/commit/09b291ca77c87d4c524dc75a8d8a890dfb30d39d) | feat(sase): give apollo its own Telegram bot | [sase-25a.1.1](sase-25a.1.1.md) | 2026-12-26 21:40:05 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.sase-25a.cld][1] | Research the bead's request | 1 |
+| read-by | [agent:research.sase-25a.gem][2] | Inspect full bead metadata and Bob task details for research | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.research.sase-25a.cld/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.research.sase-25a.gem/README.md
+
+<!-- sase:referenced-by:end -->

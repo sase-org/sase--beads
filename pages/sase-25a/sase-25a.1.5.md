@@ -16,3 +16,9 @@ replies: open a reply box for feedback and custom answers, and start copied prom
 - **Depends on:** [sase-25a.1.1](sase-25a.1.1.md) ◐ · ⧖ 2026-12-26
 - **Depends on:** [sase-25a.1.3](sase-25a.1.3.md) ◐ · ⧖ 2026-12-26
 - **Blocks:** [sase-25a.1.6](sase-25a.1.6.md) ◐ · ⧖ 2026-12-26
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.sase-25a.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.5/README.md) | [sase-25a.1.5](sase-25a.1.5.md) | 0 |

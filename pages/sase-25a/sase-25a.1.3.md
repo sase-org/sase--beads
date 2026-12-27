@@ -15,3 +15,9 @@ routing: add the pure who-acts function, the group config loader, and the startu
 
 - **Blocks:** [sase-25a.1.4](sase-25a.1.4.md) ◐ · ⧖ 2026-12-26
 - **Blocks:** [sase-25a.1.5](sase-25a.1.5.md) ◐ · ⧖ 2026-12-26
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.sase-25a.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.3/README.md) | [sase-25a.1.3](sase-25a.1.3.md) | 0 |

@@ -14,3 +14,9 @@ schema: add the telegram.group shape to the sase config schema, its tests, and t
 ## Dependencies
 
 - **Blocks:** [sase-25a.1.7](sase-25a.1.7.md) ◐ · ⧖ 2026-12-26
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.sase-25a.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.2/README.md) | [sase-25a.1.2](sase-25a.1.2.md) | 0 |

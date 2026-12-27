@@ -11,7 +11,25 @@
 
 setup: walk Bryan through the bot and group, run the go/no-go reply test, then turn on apollo in its own private chat by configuration alone.
 
+## Notes
+
+[2026-12-27T02:12:53Z · sase-25a.1.1] SETUP PROGRESS (turn 1, nothing live changed): asked Bryan for the bot, group and token. Facts checked: (a) the live bot on athena is @sase_athena2_bot; apollo's old ~/.sase/telegram_bot_token (Sep 3) belongs to the unused @sase_athena_bot, so it cannot clash with athena, but it must still be moved aside. (b) athena has no ~/.sase/telegram_bot_token; its token comes from pass (telegram_sase_bot_token). (c) apollo has no telegram_is_enabled flag and telegram_receiver is disabled. (d) Bob colours are athena blue, apollo orange, mac green; the three 640x640 JPGs are registered as explicit image artifacts of this agent. (e) apollo had 15.7 GiB free, under its 20 GiB clone floor, so sase repo open chezmoi and sase-telegram are refused in workspace clones until builds drain; sase disk reap would free under 200 MB. Remaining: steps 2 to 4 of the plan phase.
+
+[2026-12-27T02:38:37Z · sase-25a.1.1--1] SETUP PROGRESS (turn 2): step 2 mostly checked. Apollo bot is @sase_apollo_bot (id 9093731889), athena bot @sase_athena2_bot (id 8629637941) is renamed Athena; both report can_read_all_group_messages=true. Owner id 8990449281. The Apollo bot had an empty update queue although athena refused five group messages (athena update ids 141919326 to 141919332), so the group id and type are still to be read. Chezmoi config for the pilot is written (shared notification rules and telegram routine in sase.yml, per-machine env plus enabled in sase_athena.yml and sase_apollo.yml); config show before and after on athena differs only by the remote-attention rule, the routine description and an explicit enabled: true. Without ~/.sase/telegram_is_enabled both apollo entry points exit at once. Next: gate that runs the reply test (records in ~/.sase/telegram/reply_test/ on apollo) and then starts the pilot only if it passed.
+
 ## Dependencies
 
 - **Blocks:** [sase-25a.1.4](sase-25a.1.4.md) ◐ · ⧖ 2026-12-26
 - **Blocks:** [sase-25a.1.5](sase-25a.1.5.md) ◐ · ⧖ 2026-12-26
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.sase-25a.1.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-25a.1.1.md) | [sase-25a.1.1](sase-25a.1.1.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| chezmoi | [`chezmoi@09b291c`](https://github.com/bbugyi200/dotfiles/commit/09b291ca77c87d4c524dc75a8d8a890dfb30d39d) | feat(sase): give apollo its own Telegram bot | [sase-25a.1.1](sase-25a.1.1.md) | 2026-12-26 21:40:05 EST |
