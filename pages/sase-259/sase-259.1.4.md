@@ -22,7 +22,7 @@ declare: Add a validated presentation.copy to custom gates, show it in the panel
 ## Dependencies
 
 - **Depends on:** [sase-259.1.1](sase-259.1.1.md) ✓ · ⧖ 2026-12-26
-- **Blocks:** [sase-259.1.5](sase-259.1.5.md) ◐ · ⧖ 2026-12-26
+- **Blocks:** [sase-259.1.5](sase-259.1.5.md) ✓ · ⧖ 2026-12-26
 
 ## Agents
 
@@ -35,3 +35,15 @@ declare: Add a validated presentation.copy to custom gates, show it in the panel
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`43196d3`](https://github.com/sase-org/sase/commit/43196d396a700bf65974ea6919de801edf4d886d) | feat(gate): let custom gates declare text to copy | [sase-259.1.4](sase-259.1.4.md) | 2026-12-27 02:13:27 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-259.1.4][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-259.1.4/README.md
+
+<!-- sase:referenced-by:end -->
