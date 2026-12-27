@@ -27,7 +27,7 @@ Choices the plan left open: a reply that answers no prompt loses a tag naming it
 
 - **Depends on:** [sase-25a.1.1](sase-25a.1.1.md) ✓ · ⧖ 2026-12-26
 - **Depends on:** [sase-25a.1.3](sase-25a.1.3.md) ✓ · ⧖ 2026-12-26
-- **Blocks:** [sase-25a.1.6](sase-25a.1.6.md) ◐ · ⧖ 2026-12-26
+- **Blocks:** [sase-25a.1.6](sase-25a.1.6.md) ✓ · ⧖ 2026-12-26
 
 ## Agents
 
@@ -47,8 +47,10 @@ Choices the plan left open: a reply that answers no prompt loses a tag naming it
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-25a.1.5][1] | See whether inbound landed and what it expects from replies | 2 |
+| read-by | [agent:sase-25a.1.4][1] | Check for changes before closing | 2 |
+| read-by | [agent:sase-25a.1.5][2] | See whether inbound landed and what it expects from replies | 2 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.5/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.4/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.5/README.md
 
 <!-- sase:referenced-by:end -->

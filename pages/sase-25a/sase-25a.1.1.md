@@ -54,11 +54,13 @@ Remaining: Bryan answers one real apollo gate from the Apollo bot's private chat
 | read-by | [agent:sase-25a.1.1--1][1] | Resume after the setup gate: need phase scope, design file and saved notes | 1 |
 | read-by | [agent:sase-25a.1.2][2] | See recorded group facts that affect schema types | 1 |
 | read-by | [agent:sase-25a.1.3][3] | Check sibling phase progress and notes that affect routing | 1 |
-| read-by | [agent:sase-25a.1.5][4] | Reply spike results | 1 |
+| read-by | [agent:sase-25a.1.4][4] | What the bot reply tests found | 1 |
+| read-by | [agent:sase-25a.1.5][5] | Reply spike results | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-25a.1.1.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.2/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.3/README.md
-[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.5/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.4/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.5/README.md
 
 <!-- sase:referenced-by:end -->

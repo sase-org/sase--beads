@@ -31,7 +31,7 @@ For phase inbound: both phases edit text_messages.py. One waiting answer now has
 
 - **Depends on:** [sase-25a.1.1](sase-25a.1.1.md) ✓ · ⧖ 2026-12-26
 - **Depends on:** [sase-25a.1.3](sase-25a.1.3.md) ✓ · ⧖ 2026-12-26
-- **Blocks:** [sase-25a.1.6](sase-25a.1.6.md) ◐ · ⧖ 2026-12-26
+- **Blocks:** [sase-25a.1.6](sase-25a.1.6.md) ✓ · ⧖ 2026-12-26
 
 ## Agents
 
@@ -51,8 +51,10 @@ For phase inbound: both phases edit text_messages.py. One waiting answer now has
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-25a.1.5][1] | Need the phase scope and design file | 3 |
+| read-by | [agent:sase-25a.1.4][1] | Replies phase landed; check its notes for integration with inbound | 2 |
+| read-by | [agent:sase-25a.1.5][2] | Need the phase scope and design file | 3 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.5/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.4/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.5/README.md
 
 <!-- sase:referenced-by:end -->

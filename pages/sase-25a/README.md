@@ -20,7 +20,7 @@ Created: 2026-12-26
 - For Telegram messages that agents send, we should make sure to tag each one with what machine it originated from (de-dup notifications when possible).  
 - See how my sase-bob integration works for inspiration (I’m not sure if this will be useful, but maybe.
 
-### The Goal
+### Goals
 
 - Make it so I can approve plans, review agent output, and launch agents on any machine via my Telegram integration.
 
@@ -48,6 +48,17 @@ sase bead return <this-bead-id> -o done -s '<one line, at most 160 characters>' 
 
 When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcomes are done, partial, or declined.
 
+## Notes
+
+[2026-12-27T16:35:49Z · bob-dispatch] Bob task updated
+
+\```text
++ Section: Goals
+- Section: The Goal
+\```
+
+The Bob Task section is the current version.
+
 ## Lineage
 
 ```mermaid
@@ -59,7 +70,7 @@ flowchart TD
     n4["sase-25a.1.3: Group config, routing rules, and the token check [closed]"]
     n5["sase-25a.1.4: Route every incoming update to exactly one machine [closed]"]
     n6["sase-25a.1.5: Reply boxes and copy buttons that stay on the right machine [closed]"]
-    n7["sase-25a.1.6: Late launches, sleeping machines, and the group guide [in_progress]"]
+    n7["sase-25a.1.6: Late launches, sleeping machines, and the group guide [closed]"]
     n8["sase-25a.1.7: Move apollo, then athena, into the group [in_progress]"]
     n9["sase-25a.1.8: Bring the Mac into the group [in_progress]"]
     n0 --> n1
@@ -91,7 +102,7 @@ flowchart TD
 | [bbugyi200.apollo.sase-25a.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.3/README.md) | [sase-25a.1.3](sase-25a.1.3.md) | 1 |
 | [bbugyi200.apollo.sase-25a.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.4/README.md) | [sase-25a.1.4](sase-25a.1.4.md) | 1 |
 | [bbugyi200.apollo.sase-25a.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.5/README.md) | [sase-25a.1.5](sase-25a.1.5.md) | 1 |
-| [bbugyi200.apollo.sase-25a.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.6/README.md) | [sase-25a.1.6](sase-25a.1.6.md) | 0 |
+| [bbugyi200.apollo.sase-25a.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.6/README.md) | [sase-25a.1.6](sase-25a.1.6.md) | 1 |
 | [bbugyi200.apollo.sase-25a.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.7/README.md) | [sase-25a.1.7](sase-25a.1.7.md) | 0 |
 | [bbugyi200.apollo.sase-25a.1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.8/README.md) | [sase-25a.1.8](sase-25a.1.8.md) | 0 |
 | [bbugyi200.apollo.sase-25a.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.land/README.md) | [sase-25a.1](sase-25a.1.md) | 0 |
@@ -104,6 +115,7 @@ flowchart TD
 | sase | [`7b7a1b3`](https://github.com/sase-org/sase/commit/7b7a1b3c285d50fef616dbfdf73d3ceb6088fa9a) | feat(config): accept telegram.group in the config schema | [sase-25a.1.2](sase-25a.1.2.md) | 2026-12-27 01:20:53 EST |
 | sase-telegram | [`sase-telegram@6acc493`](https://github.com/sase-org/sase-telegram/commit/6acc4931aac50b0120c916b60f62167160ab2fe1) | feat(telegram): keep typed answers and copied prompts on the right machine | [sase-25a.1.5](sase-25a.1.5.md) | 2026-12-27 11:00:26 EST |
 | sase-telegram | [`sase-telegram@477b0d0`](https://github.com/sase-org/sase-telegram/commit/477b0d0a8839328fcb922395a82a13294b2b93bb) | feat(telegram): route every group message to exactly one machine | [sase-25a.1.4](sase-25a.1.4.md) | 2026-12-27 11:20:03 EST |
+| sase-telegram | [`sase-telegram@18cc020`](https://github.com/sase-org/sase-telegram/commit/18cc020bfd32234848a3e41bce6c79585fe26a1f) | feat(telegram): ask before late launches and add sase telegram doctor | [sase-25a.1.6](sase-25a.1.6.md) | 2026-12-27 12:38:29 EST |
 
 <!-- sase:referenced-by:start -->
 
