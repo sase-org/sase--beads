@@ -67,7 +67,7 @@ Core master c0cf26751ad63b82d1c252ef43d7d96a5d130c98 passed https://github.com/s
 
 Tip 45b09b890e47f2364e789cf505fe1dfbac8d47cc https://github.com/sase-org/sase/actions/runs/51302792799 still running. Measured 11,367,251 byte
 
-… and 324068 more characters
+… and 330353 more characters
 
 ## Lineage
 
@@ -96,7 +96,7 @@ flowchart TD
 | [bbugyi200.athena.sase-23j](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.md) | [sase-23j](README.md) | 0 |
 | [bbugyi200.athena.sase-23j.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23j.1.1/README.md) | [sase-23j.1.1](sase-23j.1.1.md) | 1 |
 | [bbugyi200.athena.sase-23j.1.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.2.md) | [sase-23j.1.2](sase-23j.1.2.md) | 0 |
-| [bbugyi200.athena.sase-23j.1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md) | [sase-23j.1.3](sase-23j.1.3.md) | 18 |
+| [bbugyi200.athena.sase-23j.1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md) | [sase-23j.1.3](sase-23j.1.3.md) | 19 |
 | [bbugyi200.athena.sase-23j.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23j.1.4/README.md) | [sase-23j.1.4](sase-23j.1.4.md) | 0 |
 | [bbugyi200.athena.sase-23j.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-23j.1.land/README.md) | [sase-23j.1](sase-23j.1.md) | 0 |
 
@@ -123,6 +123,7 @@ flowchart TD
 | sase | [`bfc3ac4`](https://github.com/sase-org/sase/commit/bfc3ac45f41f0541f09c1870cd6332a0b2d9185b) | test: wait for the definition finder to finish mounting | [sase-23j.1.3](sase-23j.1.3.md) | 2026-12-26 14:37:40 EST |
 | sase | [`246d864`](https://github.com/sase-org/sase/commit/246d864c2f501692e799d35db377d2e91ac2a401) | fix(tui): probe the Files deck again once it has a size | [sase-23j.1.3](sase-23j.1.3.md) | 2026-12-26 23:29:16 EST |
 | sase | [`5b4c011`](https://github.com/sase-org/sase/commit/5b4c0114f553a7da5d61330528375879261bbb8a) | test(tui): refresh the Statistics help screenshot | [sase-23j.1.3](sase-23j.1.3.md) | 2026-12-27 03:29:12 EST |
+| sase | [`35a400b`](https://github.com/sase-org/sase/commit/35a400bf55befc71f2b938f748bc88a543b350bb) | test: stop two tests from failing Master Gate | [sase-23j.1.3](sase-23j.1.3.md) | 2026-12-27 09:14:11 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -139,7 +140,7 @@ flowchart TD
 | read-by | [agent:sase-23j.1.3--5][3] | Check for new notes before posting the repair result | 7 |
 | read-by | [agent:sase-23j.1.3--6][3] | Poll release window state | 4 |
 | read-by | [agent:sase-23j.1.3--7][3] | Read release notes after #217 as the watcher asked | 6 |
-| read-by | [agent:sase-23j.1.3--8][3] | Read note 49 added while the check ran | 5 |
+| read-by | [agent:sase-23j.1.3--8][3] | Read note 49 added while the check ran | 9 |
 | read-by | [agent:sase-23j.1.3--d][3] | Read notes added after the 65th to handle BLOCKER_ON_TASK for carry-release | 11 |
 | read-by | [agent:sase-23j.1.3--e][3] | Read notes after 94 | 8 |
 | read-by | [agent:sase-23j.1.3--g][3] | Read notes after #127 | 5 |
