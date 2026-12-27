@@ -27,7 +27,13 @@ readback: read back each local rescue snapshot, compare it with the source, and 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-252.1.7.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.2/README.md) | [sase-252.1.7.1.2](sase-252.1.7.1.2.md) | 0 |
+| [bbugyi200.athena.sase-252.1.7.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.2/README.md) | [sase-252.1.7.1.2](sase-252.1.7.1.2.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`8759215`](https://github.com/sase-org/sase/commit/8759215df70a60a2e17fe4614d8eb3e864f7aa60) | feat(workspace): verify paused agents’ saved checkouts offline | [sase-252.1.7.1.2](sase-252.1.7.1.2.md) | 2026-12-27 18:08:36 EST |
 
 <!-- sase:referenced-by:start -->
 
