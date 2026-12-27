@@ -18,7 +18,7 @@ bob: add for_bead fields to agent notes, let the requests list include untagged 
 ## Dependencies
 
 - **Blocks:** [sase-25r.1.6](sase-25r.1.6.md) ◐ · ⧖ 2026-12-27
-- **Blocks:** [sase-25r.1.7](sase-25r.1.7.md) ◐ · ⧖ 2026-12-27
+- **Blocks:** [sase-25r.1.7](sase-25r.1.7.md) ✓ · ⧖ 2026-12-27
 - **Blocks:** [sase-25r.1.8](sase-25r.1.8.md) ◐ · ⧖ 2026-12-27
 
 ## Agents
@@ -33,8 +33,10 @@ bob: add for_bead fields to agent notes, let the requests list include untagged 
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-25r.1.4][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-25r.1.3][1] | Check sibling phase status and notes | 1 |
+| read-by | [agent:sase-25r.1.4][2] | Need the phase scope and design file | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25r.1.4/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25r.1.3/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25r.1.4/README.md
 
 <!-- sase:referenced-by:end -->

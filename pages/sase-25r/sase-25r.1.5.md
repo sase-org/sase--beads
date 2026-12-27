@@ -23,3 +23,15 @@ attach: stamp works_on on the drafted bead, attach the bead at the claim step so
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-25r.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25r.1.5/README.md) | [sase-25r.1.5](sase-25r.1.5.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-25r.1.3][1] | Check sibling phase status and notes | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25r.1.3/README.md
+
+<!-- sase:referenced-by:end -->

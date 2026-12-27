@@ -25,7 +25,13 @@ core: add the immutable works_on field to sase-core beads, the close rule that d
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-25r.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25r.1.1/README.md) | [sase-25r.1.1](sase-25r.1.1.md) | 0 |
+| [bbugyi200.athena.sase-25r.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25r.1.1/README.md) | [sase-25r.1.1](sase-25r.1.1.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@37a8d4d`](https://github.com/sase-org/sase-core/commit/37a8d4d9db04195c418d2d6855bc80f7b5ed25c9) | feat(bead): close the bead a run works on together with the run | [sase-25r.1.1](sase-25r.1.1.md) | 2026-12-27 13:52:52 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -34,7 +40,9 @@ core: add the immutable works_on field to sase-core beads, the close rule that d
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-25r.1.1][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-25r.1.3][2] | Check sibling phase status and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25r.1.1/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25r.1.3/README.md
 
 <!-- sase:referenced-by:end -->

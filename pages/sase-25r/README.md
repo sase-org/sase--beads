@@ -92,7 +92,7 @@ flowchart TD
     n5["sase-25r.1.4: Give bob-cli the three generic facts this needs [closed]"]
     n6["sase-25r.1.5: Attach the bead before the agent can launch [in_progress]"]
     n7["sase-25r.1.6: Follow the run through redo, cancel and review [in_progress]"]
-    n8["sase-25r.1.7: Show the bead on the Task Card and the Agent Card [in_progress]"]
+    n8["sase-25r.1.7: Show the bead on the Task Card and the Agent Card [closed]"]
     n9["sase-25r.1.8: Create the Bob task from the bead [in_progress]"]
     n10["sase-25r.1.9: Prove the whole flow against real stores [in_progress]"]
     n0 --> n1
@@ -122,7 +122,7 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-25r.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25r.1.1/README.md) | [sase-25r.1.1](sase-25r.1.1.md) | 0 |
+| [bbugyi200.athena.sase-25r.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25r.1.1/README.md) | [sase-25r.1.1](sase-25r.1.1.md) | 1 |
 | [bbugyi200.athena.sase-25r.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25r.1.2/README.md) | [sase-25r.1.2](sase-25r.1.2.md) | 0 |
 | [bbugyi200.athena.sase-25r.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25r.1.3/README.md) | [sase-25r.1.3](sase-25r.1.3.md) | 1 |
 | [bbugyi200.athena.sase-25r.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25r.1.4/README.md) | [sase-25r.1.4](sase-25r.1.4.md) | 0 |
@@ -137,6 +137,7 @@ flowchart TD
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
+| sase-core | [`sase-core@37a8d4d`](https://github.com/sase-org/sase-core/commit/37a8d4d9db04195c418d2d6855bc80f7b5ed25c9) | feat(bead): close the bead a run works on together with the run | [sase-25r.1.1](sase-25r.1.1.md) | 2026-12-27 13:52:52 EST |
 | sase-bob | [`sase-bob@7532733`](https://github.com/bobs-org/sase-bob/commit/753273331d069e7a69a715937dcf316e8f8eb4a7) | feat(dispatch): read the bead a task works on from its sase block | [sase-25r.1.3](sase-25r.1.3.md) | 2026-12-27 13:58:31 EST |
 
 <!-- sase:referenced-by:start -->

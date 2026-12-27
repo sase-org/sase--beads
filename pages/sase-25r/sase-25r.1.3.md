@@ -22,7 +22,7 @@ syntax: ship the #for macro in sase-bob, route by the bead, write a clear warnin
 ## Dependencies
 
 - **Blocks:** [sase-25r.1.5](sase-25r.1.5.md) ◐ · ⧖ 2026-12-27
-- **Blocks:** [sase-25r.1.7](sase-25r.1.7.md) ◐ · ⧖ 2026-12-27
+- **Blocks:** [sase-25r.1.7](sase-25r.1.7.md) ✓ · ⧖ 2026-12-27
 
 ## Agents
 
@@ -35,3 +35,15 @@ syntax: ship the #for macro in sase-bob, route by the bead, write a clear warnin
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-bob | [`sase-bob@7532733`](https://github.com/bobs-org/sase-bob/commit/753273331d069e7a69a715937dcf316e8f8eb4a7) | feat(dispatch): read the bead a task works on from its sase block | [sase-25r.1.3](sase-25r.1.3.md) | 2026-12-27 13:58:31 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-25r.1.3][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25r.1.3/README.md
+
+<!-- sase:referenced-by:end -->
