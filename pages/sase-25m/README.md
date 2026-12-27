@@ -71,10 +71,11 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-25m](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-25m.md) | [sase-25m](README.md) | 1 |
+| [bbugyi200.athena.sase-25m](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-25m.md) | [sase-25m](README.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@1149058`](https://github.com/sase-org/sase-core/commit/11490581e77942a39aadd3d8d6a427591a9eb545) | feat(auto-restart): decide when a held handoff may start again | [sase-25m](README.md) | 2026-12-27 10:33:34 EST |
+| sase | [`39ee677`](https://github.com/sase-org/sase/commit/39ee677b3fa25a20df0d9abd8d3007822501ef9e) | feat(auto-restart): keep a sase update from stranding a staged handoff | [sase-25m](README.md) | 2026-12-27 10:34:36 EST |
