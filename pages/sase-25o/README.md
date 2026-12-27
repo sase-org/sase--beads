@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-25o
 
-**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-25o` · **Size:** large
-**Created:** 2026-12-27 08:31:18 EST
+**Created:** 2026-12-27 08:31:18 EST · **Closed:** 2026-12-27 15:58:54 EST
 
 ## Bob Task
 
@@ -64,8 +64,8 @@ The Bob Task section is the current version.
 
 ```mermaid
 flowchart TD
-    n0["sase-25o: Strip the `research.` from the name of the agent clan (and contained agents) created by the `#research_swarm` macro! [in_progress]"]
-    n1["sase-25o.1: Name research swarms after their bead, without the research. prefix [in_progress]"]
+    n0["sase-25o: Strip the `research.` from the name of the agent clan (and contained agents) created by the `#research_swarm` macro! [closed]"]
+    n1["sase-25o.1: Name research swarms after their bead, without the research. prefix [closed]"]
     n2["sase-25o.1.1: Make the sase host independent of the prefix [closed]"]
     n3["sase-25o.1.2: Teach sase-bob and the capture hook both name forms [closed]"]
     n4["sase-25o.1.3: Drop the prefix in the research_swarm macro [closed]"]
@@ -83,18 +83,20 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.sase-25o](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-25o.md) | [sase-25o](README.md) | 0 |
 | [bbugyi200.athena.sase-25o.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25o.1.1/README.md) | [sase-25o.1.1](sase-25o.1.1.md) | 1 |
-| [bbugyi200.athena.sase-25o.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25o.1.2/README.md) | [sase-25o.1.2](sase-25o.1.2.md) | 1 |
+| [bbugyi200.athena.sase-25o.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25o.1.2/README.md) | [sase-25o.1.2](sase-25o.1.2.md) | 2 |
 | [bbugyi200.athena.sase-25o.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25o.1.3/README.md) | [sase-25o.1.3](sase-25o.1.3.md) | 2 |
-| [bbugyi200.athena.sase-25o.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25o.1.land/README.md) | [sase-25o.1](sase-25o.1.md) | 0 |
+| [bbugyi200.athena.sase-25o.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-25o.1.land.md) | [sase-25o.1](sase-25o.1.md) | 1 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
+| chezmoi | [`chezmoi@75d9898`](https://github.com/bbugyi200/dotfiles/commit/75d9898375a9f5c3da62afc0744666c387df8361) | feat(bob-research-capture): accept swarms named after their bead | [sase-25o.1.2](sase-25o.1.2.md) | 2026-12-27 10:04:54 EST |
 | sase-bob | [`sase-bob@fe6c1e8`](https://github.com/bobs-org/sase-bob/commit/fe6c1e8b162a42ef01892c17838d4220f017cbb6) | feat(fanout): recognize a research swarm whatever its clan is called | [sase-25o.1.2](sase-25o.1.2.md) | 2026-12-27 10:05:28 EST |
 | sase | [`99426f9`](https://github.com/sase-org/sase/commit/99426f979afc55d6e0b2a19af7be5f7da612e57c) | feat(bead): stop relying on the research. prefix to recognize a swarm | [sase-25o.1.1](sase-25o.1.1.md) | 2026-12-27 11:03:13 EST |
 | sase | [`314a642`](https://github.com/sase-org/sase/commit/314a642d83d7a2948a15c458220be87be8a093cd) | docs(research): describe swarms that are named after their bead | [sase-25o.1.3](sase-25o.1.3.md) | 2026-12-27 14:12:53 EST |
 | sase-research-artifacts | [`sase-research-artifacts@53857e6`](https://github.com/sase-org/sase-research-artifacts/commit/53857e6330bdfeffd8ccd77ad3dd3c0e9449c34c) | feat(research-swarm): name swarms after their bead, without the research. prefix | [sase-25o.1.3](sase-25o.1.3.md) | 2026-12-27 14:13:37 EST |
+| sase | [`c77b5e9`](https://github.com/sase-org/sase/commit/c77b5e9e253d77d0888c2f11b932a7cef791a9b3) | fix(bead): keep phone retries in their swarm and prove ownership before a relaunch | [sase-25o.1](sase-25o.1.md) | 2026-12-27 16:14:05 EST |
 
 <!-- sase:referenced-by:start -->
 
