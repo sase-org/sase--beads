@@ -34,3 +34,15 @@ telegram: Show declared snippets as copy buttons under the decisions and render 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-telegram | [`sase-telegram@fa410e9`](https://github.com/sase-org/sase-telegram/commit/fa410e9ffc0d04a986d4f36446e4238ac0a2a9ef) | feat(gate): show copy buttons and tappable code on Telegram gates | [sase-259.1.5](sase-259.1.5.md) | 2026-12-27 02:48:01 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-259.1.5][1] | Confirm the close | 3 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-259.1.5/README.md
+
+<!-- sase:referenced-by:end -->

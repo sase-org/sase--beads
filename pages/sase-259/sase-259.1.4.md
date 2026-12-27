@@ -43,7 +43,9 @@ declare: Add a validated presentation.copy to custom gates, show it in the panel
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-259.1.4][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-259.1.5][2] | See what the snippets phase delivered and noted | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-259.1.4/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-259.1.5/README.md
 
 <!-- sase:referenced-by:end -->
