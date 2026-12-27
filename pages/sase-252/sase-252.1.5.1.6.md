@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-252.1.5.1](sase-252.1.5.1.md) / sase-252.1.5.1.6
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-252.1.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-252.1.5.md) · **Assignee:** `sase-252.1.5.1.6` · **Size:** medium
-**Created:** 2026-12-26 17:03:58 EST
+**Created:** 2026-12-26 17:03:58 EST · **Closed:** 2026-12-27 04:46:35 EST
 **Plan:** [202612/recover\_waiting\_agents.md](https://github.com/sase-org/sase--plans/blob/main/202612/recover_waiting_agents.md)
 
 ## Description
@@ -22,6 +22,8 @@ A failed launch leaves its reason in the launch record and in the row's note. No
 The stale-running sweep used to end a returned agent as killed: the cut-off note of its old process was still there once the agent had begun to work. It now ignores a note about an earlier process.
 
 [2026-12-27T09:42:49Z · sase-252.1.5.1.6] Verified: sase tool run check passed in sase (c0d613aee9d3392eb65f602437bc6416, every lint gate plus the full test suite) and in sase-core (f1fe4885816b9ef3bdf2bf23ab84f787). 71 new tests in the three replay files use the real store, scan, core rules, claims and start files, and real detached processes, and count how many were created and how many began. A launcher that dies before the starting write, before the spawn, before and after the claim moves, and after the grant leads to one runner, with and without another boot in between. Also covered: six workers at once, a runner that comes too late, ends at once or vanishes, wrong or reused PIDs, two agents on slot 0 with one PID, a claim that changes hands, late stops and cancels, a full disk, a second restart within ten minutes, and three restarts in a row. The real runner boots again under its name and goes on with its wait, with and without a workspace. The replay tests passed 400 of 400 when repeated under load. The systemd scope around a runner keeps its PID and start time. sase-core got an exact-launch claim transfer and append mode for the output file. No row is left for this phase in the Justfile; bring_back, settle_launches and ReturnResult have rows for sase-252.1.5.1.7.
+
+[2026-12-27T09:46:35Z · sase-252.1.5.1.6] Closed by explicit `sase stitch create -B close` after create_commit landed 633e02f294 ("feat(reboot): start a cut-off agent again in its place, exactly once"). The commit author requested bead completion after verifying the bead scope. Reopen with `sase bead open sase-252.1.5.1.6` if more work remains.
 
 ## Dependencies
 
@@ -51,7 +53,9 @@ The stale-running sweep used to end a returned agent as killed: the cut-off note
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-252.1.5.1.5][1] | Need sibling phase notes for claims | 1 |
+| read-by | [agent:sase-252.1.5.1.6][2] | Check for changes before closing | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.5/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.6/README.md
 
 <!-- sase:referenced-by:end -->
