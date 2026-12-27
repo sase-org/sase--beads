@@ -12,7 +12,8 @@ Add support for seemless reboots from sase TUI (and command-line)!
 Task: sase.md#^reboots · in sase ‹ dev ‹ root  
 Created: 2026-12-26
 
-Requirements:  
+### Requirements
+
 1. [ ] We should properly kill agents that are currently running and then restart them when the machine finishes rebooting.
 
 ## Description
@@ -123,9 +124,9 @@ flowchart TD
 | [bbugyi200.athena.sase-252.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.3/README.md) | [sase-252.1.3](sase-252.1.3.md) | 1 |
 | [bbugyi200.athena.sase-252.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.4/README.md) | [sase-252.1.4](sase-252.1.4.md) | 1 |
 | [bbugyi200.athena.sase-252.1.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-252.1.5.md) | [sase-252.1.5](sase-252.1.5.md) | 0 |
-| [bbugyi200.athena.sase-252.1.5.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.1/README.md) | [sase-252.1.5.1.1](sase-252.1.5.1.1.md) | 0 |
+| [bbugyi200.athena.sase-252.1.5.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.1/README.md) | [sase-252.1.5.1.1](sase-252.1.5.1.1.md) | 1 |
 | [bbugyi200.athena.sase-252.1.5.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.2/README.md) | [sase-252.1.5.1.2](sase-252.1.5.1.2.md) | 1 |
-| [bbugyi200.athena.sase-252.1.5.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.3/README.md) | [sase-252.1.5.1.3](sase-252.1.5.1.3.md) | 1 |
+| [bbugyi200.athena.sase-252.1.5.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.3/README.md) | [sase-252.1.5.1.3](sase-252.1.5.1.3.md) | 2 |
 | [bbugyi200.athena.sase-252.1.5.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.4/README.md) | [sase-252.1.5.1.4](sase-252.1.5.1.4.md) | 0 |
 | [bbugyi200.athena.sase-252.1.5.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.5/README.md) | [sase-252.1.5.1.5](sase-252.1.5.1.5.md) | 0 |
 | [bbugyi200.athena.sase-252.1.5.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.6/README.md) | [sase-252.1.5.1.6](sase-252.1.5.1.6.md) | 0 |
@@ -147,8 +148,10 @@ flowchart TD
 | sase | [`35f95fc`](https://github.com/sase-org/sase/commit/35f95fcafb71ae138062d1b5dc1114d41ad7d265) | feat(core): add the machine-restart facade | [sase-252.1.2](sase-252.1.2.md) | 2026-12-26 13:23:29 EST |
 | sase | [`fe7f2fa`](https://github.com/sase-org/sase/commit/fe7f2fae5ecf6fdb80ac52efce8e088589237da8) | feat(agent): record every deliberate stop before the signal | [sase-252.1.1](sase-252.1.1.md) | 2026-12-26 14:10:35 EST |
 | sase | [`6e73fa5`](https://github.com/sase-org/sase/commit/6e73fa58e3f7529df5d207499969b6235dfc868b) | feat(agent): keep the records of agents that a shutdown cuts off | [sase-252.1.4](sase-252.1.4.md) | 2026-12-26 16:49:29 EST |
+| sase-core | [`sase-core@127297f`](https://github.com/sase-org/sase-core/commit/127297fd00fca4daa436a6480e0a0783a5baaa49) | feat(machine-restart): name the agents a record still owes | [sase-252.1.5.1.3](sase-252.1.5.1.3.md) | 2026-12-26 19:09:36 EST |
 | sase | [`ca55737`](https://github.com/sase-org/sase/commit/ca557370323500996aa6233269e7d721de866249) | feat(reboot): remember which boots need a recovery | [sase-252.1.5.1.3](sase-252.1.5.1.3.md) | 2026-12-26 19:11:11 EST |
 | sase | [`5c58809`](https://github.com/sase-org/sase/commit/5c588097327dbba851027415a7c2ca5fac343635) | feat(agent): take a wait up where it stopped after a restart | [sase-252.1.5.1.2](sase-252.1.5.1.2.md) | 2026-12-26 19:42:30 EST |
+| sase | [`f599d1b`](https://github.com/sase-org/sase/commit/f599d1b7f5212fe5b3a4dff53420ba0a2301bd5d) | feat(agent): save what it takes to start a runner again | [sase-252.1.5.1.1](sase-252.1.5.1.1.md) | 2026-12-26 21:39:10 EST |
 
 <!-- sase:referenced-by:start -->
 

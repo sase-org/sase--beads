@@ -43,8 +43,10 @@ clocks: persist timer bounds and preserve releases, dependencies and queue field
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-252.1.5.1.3][1] | Check what the earlier phase landed | 2 |
+| read-by | [agent:sase-252.1.5.1.2][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:sase-252.1.5.1.3][2] | Check what the earlier phase landed | 2 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.3/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.2/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.3/README.md
 
 <!-- sase:referenced-by:end -->

@@ -11,6 +11,19 @@
 
 capture: persist a private, validated start file for each launch and preserve one-shot inputs across loss of temporary storage.
 
+## Notes
+
+[2026-12-27T01:23:01Z · sase-252.1.5.1.1] Verified: `sase tool run check` passed (run 6f0459fa77cfc9525c50f63a4f561fc6: every lint gate plus the full test suite, which the Justfile change selects). The run before it had 71,112 passes and 3 source-audit failures from this change, fixed since. `sase bead epic-symbols sase-252.1.5.1.1` is clean.
+
+What exists now:
+- Every launch writes a private `runner_start.json` (0600) beside `agent_meta.json`. It counts only after the launcher confirmed the launch, including its claim, and the runner completed its boot. Undone launches are ruled out for good.
+- `agent_meta.json` carries `runner_start_id`, preserved over lean and code-refresh execs, which tells an old launch from a broken new one.
+- For inventory (.4): `sase.agent.runner_start_read.read_runner_start(dir)` returns ready, legacy, missing, unfinished, undone, invalid or unreadable, with a reason that never quotes a saved value.
+- For replay (.6): `sase.agent.runner_relaunch.prepare_runner_relaunch(start)` returns the prepared process and its environment. It starts nothing and takes no claim: detaching, the claim transfer and the attempt handshake are still replay's.
+- A new launch variable has to be sorted in `sase.agent._runner_start_values`. An unsorted one makes that launch ineligible for automatic replay.
+
+Tested with real launched processes (ordinary, deferred, home, session member, swarm with local macros, epic phase): temporary files removed, then booted again from the start file to the same facts. The five new --epic-symbol rows in the Justfile are keyed to .4 and .6.
+
 ## Dependencies
 
 - **Blocks:** [sase-252.1.5.1.4](sase-252.1.5.1.4.md) ◐ · ⧖ 2026-12-26
@@ -20,7 +33,13 @@ capture: persist a private, validated start file for each launch and preserve on
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-252.1.5.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.1/README.md) | [sase-252.1.5.1.1](sase-252.1.5.1.1.md) | 0 |
+| [bbugyi200.athena.sase-252.1.5.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.1/README.md) | [sase-252.1.5.1.1](sase-252.1.5.1.1.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`f599d1b`](https://github.com/sase-org/sase/commit/f599d1b7f5212fe5b3a4dff53420ba0a2301bd5d) | feat(agent): save what it takes to start a runner again | [sase-252.1.5.1.1](sase-252.1.5.1.1.md) | 2026-12-26 21:39:10 EST |
 
 <!-- sase:referenced-by:start -->
 

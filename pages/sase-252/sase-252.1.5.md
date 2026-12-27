@@ -32,7 +32,9 @@ waiters: add the startup step and recovery job, and start agents that had not be
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-23j.1.3--2][1] | Size up the reboot phases for the release question | 1 |
+| read-by | [agent:sase-252.1.5.1.2][2] | Need parent phase context | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.2/README.md
 
 <!-- sase:referenced-by:end -->
