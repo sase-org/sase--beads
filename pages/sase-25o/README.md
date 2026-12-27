@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / sase-25o
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-25o` · **Size:** large
 **Created:** 2026-12-27 08:31:18 EST
 
 ## Bob Task
@@ -55,5 +55,31 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["sase-25o: Strip the `research.` from the name of the agent clan (and contained agents) created by the `#research_swarm` macro! [open]"]
+    n0["sase-25o: Strip the `research.` from the name of the agent clan (and contained agents) created by the `#research_swarm` macro! [in_progress]"]
+    n1["sase-25o.1: Name research swarms after their bead, without the research. prefix [in_progress]"]
+    n2["sase-25o.1.1: Make the sase host independent of the prefix [in_progress]"]
+    n3["sase-25o.1.2: Teach sase-bob and the capture hook both name forms [closed]"]
+    n4["sase-25o.1.3: Drop the prefix in the research_swarm macro [in_progress]"]
+    n0 --> n1
+    n1 --> n2
+    n1 --> n3
+    n1 --> n4
+    n2 -.-> n4
+    n3 -.-> n4
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-25o](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-25o.md) | [sase-25o](README.md) | 0 |
+| [bbugyi200.athena.sase-25o.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25o.1.1/README.md) | [sase-25o.1.1](sase-25o.1.1.md) | 0 |
+| [bbugyi200.athena.sase-25o.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25o.1.2/README.md) | [sase-25o.1.2](sase-25o.1.2.md) | 1 |
+| [bbugyi200.athena.sase-25o.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25o.1.3/README.md) | [sase-25o.1.3](sase-25o.1.3.md) | 0 |
+| [bbugyi200.athena.sase-25o.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25o.1.land/README.md) | [sase-25o.1](sase-25o.1.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| chezmoi | [`chezmoi@75d9898`](https://github.com/bbugyi200/dotfiles/commit/75d9898375a9f5c3da62afc0744666c387df8361) | feat(bob-research-capture): accept swarms named after their bead | [sase-25o.1.2](sase-25o.1.2.md) | 2026-12-27 10:04:54 EST |

@@ -14,4 +14,10 @@ flip: change the clan name in the `sase-research-artifacts` macro, update its fi
 ## Dependencies
 
 - **Depends on:** [sase-25o.1.1](sase-25o.1.1.md) ◐ · ⧖ 2026-12-27
-- **Depends on:** [sase-25o.1.2](sase-25o.1.2.md) ◐ · ⧖ 2026-12-27
+- **Depends on:** [sase-25o.1.2](sase-25o.1.2.md) ✓ · ⧖ 2026-12-27
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-25o.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25o.1.3/README.md) | [sase-25o.1.3](sase-25o.1.3.md) | 0 |

@@ -7,6 +7,24 @@
 **Created:** 2026-12-27 09:01:01 EST
 **Plan:** [202612/strip\_research\_clan\_prefix.md](https://github.com/sase-org/sase--plans/blob/main/202612/strip_research_clan_prefix.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/strip_research_clan_prefix.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202612/strip_research_clan_prefix.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 `#research_swarm` launches the clan `<bead-id>` (or a bare auto name when no bead is bound) instead of `research.<id>`, the swarm and the epic its planner creates are neighbors, and every consumer that relied on the prefix keeps working for both new and historical swarms.
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-25o.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25o.1.land/README.md) | [sase-25o.1](sase-25o.1.md) | 0 |
