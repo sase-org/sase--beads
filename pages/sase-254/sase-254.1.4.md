@@ -24,7 +24,7 @@ For the pilot (details in the note on sase-254.1.5): a limit of 2 that Bryan sav
 ## Dependencies
 
 - **Depends on:** [sase-254.1.1](sase-254.1.1.md) ✓ · ⧖ 2026-12-26
-- **Blocks:** [sase-254.1.5](sase-254.1.5.md) ◐ · ⧖ 2026-12-26
+- **Blocks:** [sase-254.1.5](sase-254.1.5.md) ✓ · ⧖ 2026-12-26
 
 ## Agents
 
@@ -37,3 +37,15 @@ For the pilot (details in the note on sase-254.1.5): a limit of 2 that Bryan sav
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | chezmoi | [`chezmoi@3cc17a1`](https://github.com/bbugyi200/dotfiles/commit/3cc17a1387c81564e64edaf4ba616a3270bfabf3) | feat(bob): let the Mac run tasks tagged @mac | [sase-254.1.4](sase-254.1.4.md) | 2026-12-26 17:42:53 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-254.1.4--1][1] | Need the phase scope, notes and design file after the readiness gate | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-254.1.4.md
+
+<!-- sase:referenced-by:end -->

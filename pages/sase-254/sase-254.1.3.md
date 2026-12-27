@@ -17,7 +17,7 @@ nightly: add a guarded script and an hourly Mac cron job in chezmoi that updates
 
 ## Dependencies
 
-- **Blocks:** [sase-254.1.5](sase-254.1.5.md) ◐ · ⧖ 2026-12-26
+- **Blocks:** [sase-254.1.5](sase-254.1.5.md) ✓ · ⧖ 2026-12-26
 
 ## Agents
 

@@ -16,7 +16,8 @@ Notes:
 - This needs to be as fast as possible since my MacBook has low resources, but I would still like to support responding to gates (which means I need the gateway running on my MacBook, right?).  
 - This also means we should probably set up a daily cronjob that runs in the middle of the night to update sase on my MacBook when it is awake and alive.  
 - I figured this might be useful for troubleshooting my MacBook or when agents need a computer with a logged-in human session (a step towards computer use?).  
-- I should be able to target my MacBook using `@mac` in sase blocks.
+- I should be able to target my MacBook using `@mac` in sase blocks.  
+- 2026-12-26 18:46 — Remove the need for me to approve mac launches (they should auto-launch like my other machines) and raise the limit from 1 to 2.
 
 ## Instructions
 
@@ -49,6 +50,16 @@ sase bead return <this-bead-id> -o done -s '<one line, at most 160 characters>' 
 
 When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcomes are done, partial, or declined.
 
+## Notes
+
+[2026-12-26T23:48:30Z · bob-dispatch] Bob task updated
+
+\```text
++ Note: Remove the need for me to approve mac launches (they should auto-launch like my other machines) and raise the limit from 1 to 2.
+\```
+
+The Bob Task section is the current version.
+
 ## Lineage
 
 ```mermaid
@@ -59,7 +70,7 @@ flowchart TD
     n3["sase-254.1.2: sase update restarts the gateway [closed]"]
     n4["sase-254.1.3: Update SASE on the Mac when it is safe [closed]"]
     n5["sase-254.1.4: Add the Mac to the configuration [closed]"]
-    n6["sase-254.1.5: Turn it on and prove it [in_progress]"]
+    n6["sase-254.1.5: Turn it on and prove it [closed]"]
     n0 --> n1
     n1 --> n2
     n1 --> n3
@@ -80,8 +91,8 @@ flowchart TD
 | [bbugyi200.athena.sase-254.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-254.1.2/README.md) | [sase-254.1.2](sase-254.1.2.md) | 1 |
 | [bbugyi200.athena.sase-254.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-254.1.3/README.md) | [sase-254.1.3](sase-254.1.3.md) | 1 |
 | [bbugyi200.athena.sase-254.1.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-254.1.4.md) | [sase-254.1.4](sase-254.1.4.md) | 1 |
-| [bbugyi200.athena.sase-254.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-254.1.5/README.md) | [sase-254.1.5](sase-254.1.5.md) | 0 |
-| [bbugyi200.athena.sase-254.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-254.1.land/README.md) | [sase-254.1](sase-254.1.md) | 0 |
+| [bbugyi200.athena.sase-254.1.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-254.1.5.md) | [sase-254.1.5](sase-254.1.5.md) | 0 |
+| [bbugyi200.athena.sase-254.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-254.1.land/README.md) | [sase-254.1](sase-254.1.md) | 1 |
 
 ## Commits
 
@@ -91,6 +102,7 @@ flowchart TD
 | sase | [`667e4b5`](https://github.com/sase-org/sase/commit/667e4b5f02eafc708878bd69c996169debee9648) | feat(update): restart a running gateway after sase update | [sase-254.1.2](sase-254.1.2.md) | 2026-12-26 15:49:33 EST |
 | sase-bob | [`sase-bob@5a97f65`](https://github.com/bobs-org/sase-bob/commit/5a97f654915d00c36dfae84e9faee80f78015222) | test(dispatch): run a task on a machine known by its hosts | [sase-254.1.1](sase-254.1.1.md) | 2026-12-26 17:07:16 EST |
 | chezmoi | [`chezmoi@3cc17a1`](https://github.com/bbugyi200/dotfiles/commit/3cc17a1387c81564e64edaf4ba616a3270bfabf3) | feat(bob): let the Mac run tasks tagged @mac | [sase-254.1.4](sase-254.1.4.md) | 2026-12-26 17:42:53 EST |
+| chezmoi | [`chezmoi@a6930a6`](https://github.com/bbugyi200/dotfiles/commit/a6930a6002fea411ef315a30d0b8ed32020977d3) | feat(sase): let the Mac launch tagged tasks without asking | [sase-254.1](sase-254.1.md) | 2026-12-26 21:26:34 EST |
 
 <!-- sase:referenced-by:start -->
 

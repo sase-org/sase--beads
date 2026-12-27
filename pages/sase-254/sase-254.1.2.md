@@ -19,7 +19,7 @@ gateway: make `sase update` restart a running gateway as well as the scheduler, 
 
 ## Dependencies
 
-- **Blocks:** [sase-254.1.5](sase-254.1.5.md) ◐ · ⧖ 2026-12-26
+- **Blocks:** [sase-254.1.5](sase-254.1.5.md) ✓ · ⧖ 2026-12-26
 
 ## Agents
 
