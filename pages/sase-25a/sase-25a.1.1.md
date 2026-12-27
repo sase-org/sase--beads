@@ -36,7 +36,7 @@ Remaining: Bryan answers one real apollo gate from the Apollo bot's private chat
 
 ## Dependencies
 
-- **Blocks:** [sase-25a.1.4](sase-25a.1.4.md) ◐ · ⧖ 2026-12-26
+- **Blocks:** [sase-25a.1.4](sase-25a.1.4.md) ✓ · ⧖ 2026-12-26
 - **Blocks:** [sase-25a.1.5](sase-25a.1.5.md) ✓ · ⧖ 2026-12-26
 
 ## Agents
@@ -54,9 +54,11 @@ Remaining: Bryan answers one real apollo gate from the Apollo bot's private chat
 | read-by | [agent:sase-25a.1.1--1][1] | Resume after the setup gate: need phase scope, design file and saved notes | 1 |
 | read-by | [agent:sase-25a.1.2][2] | See recorded group facts that affect schema types | 1 |
 | read-by | [agent:sase-25a.1.3][3] | Check sibling phase progress and notes that affect routing | 1 |
+| read-by | [agent:sase-25a.1.5][4] | Reply spike results | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-25a.1.1.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.2/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.3/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.5/README.md
 
 <!-- sase:referenced-by:end -->

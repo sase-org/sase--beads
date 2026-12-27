@@ -23,7 +23,7 @@ The loader is strict: IDs must be quoted strings, the group chat ID must be nega
 
 ## Dependencies
 
-- **Blocks:** [sase-25a.1.4](sase-25a.1.4.md) ◐ · ⧖ 2026-12-26
+- **Blocks:** [sase-25a.1.4](sase-25a.1.4.md) ✓ · ⧖ 2026-12-26
 - **Blocks:** [sase-25a.1.5](sase-25a.1.5.md) ✓ · ⧖ 2026-12-26
 
 ## Agents
@@ -46,8 +46,10 @@ The loader is strict: IDs must be quoted strings, the group chat ID must be nega
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-25a.1.2][1] | Align telegram.group schema constraints with the routing phase loader | 1 |
 | read-by | [agent:sase-25a.1.3][2] | Check for changes to the bead before closing it | 2 |
+| read-by | [agent:sase-25a.1.5][3] | Routing rules the replies phase builds on | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.2/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.3/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.5/README.md
 
 <!-- sase:referenced-by:end -->

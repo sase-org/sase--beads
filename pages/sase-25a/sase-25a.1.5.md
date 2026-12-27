@@ -44,3 +44,15 @@ For phase inbound: both phases edit text_messages.py. One waiting answer now has
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-telegram | [`sase-telegram@6acc493`](https://github.com/sase-org/sase-telegram/commit/6acc4931aac50b0120c916b60f62167160ab2fe1) | feat(telegram): keep typed answers and copied prompts on the right machine | [sase-25a.1.5](sase-25a.1.5.md) | 2026-12-27 11:00:26 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-25a.1.5][1] | Need the phase scope and design file | 3 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.5/README.md
+
+<!-- sase:referenced-by:end -->

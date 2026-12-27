@@ -57,7 +57,7 @@ flowchart TD
     n2["sase-25a.1.1: Create apollo's bot and the group, test replies, start the apollo pilot [closed]"]
     n3["sase-25a.1.2: Accept telegram.group in the SASE config schema [closed]"]
     n4["sase-25a.1.3: Group config, routing rules, and the token check [closed]"]
-    n5["sase-25a.1.4: Route every incoming update to exactly one machine [in_progress]"]
+    n5["sase-25a.1.4: Route every incoming update to exactly one machine [closed]"]
     n6["sase-25a.1.5: Reply boxes and copy buttons that stay on the right machine [closed]"]
     n7["sase-25a.1.6: Late launches, sleeping machines, and the group guide [in_progress]"]
     n8["sase-25a.1.7: Move apollo, then athena, into the group [in_progress]"]
@@ -89,7 +89,7 @@ flowchart TD
 | [bbugyi200.apollo.sase-25a.1.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-25a.1.1.md) | [sase-25a.1.1](sase-25a.1.1.md) | 0 |
 | [bbugyi200.apollo.sase-25a.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.2/README.md) | [sase-25a.1.2](sase-25a.1.2.md) | 1 |
 | [bbugyi200.apollo.sase-25a.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.3/README.md) | [sase-25a.1.3](sase-25a.1.3.md) | 1 |
-| [bbugyi200.apollo.sase-25a.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.4/README.md) | [sase-25a.1.4](sase-25a.1.4.md) | 0 |
+| [bbugyi200.apollo.sase-25a.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.4/README.md) | [sase-25a.1.4](sase-25a.1.4.md) | 1 |
 | [bbugyi200.apollo.sase-25a.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.5/README.md) | [sase-25a.1.5](sase-25a.1.5.md) | 1 |
 | [bbugyi200.apollo.sase-25a.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.6/README.md) | [sase-25a.1.6](sase-25a.1.6.md) | 0 |
 | [bbugyi200.apollo.sase-25a.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.7/README.md) | [sase-25a.1.7](sase-25a.1.7.md) | 0 |
@@ -103,6 +103,7 @@ flowchart TD
 | sase-telegram | [`sase-telegram@c177638`](https://github.com/sase-org/sase-telegram/commit/c17763819247a3c1dfb445ce088c28152d7a1370) | feat(telegram): add the shared group's config, routing rules and token check | [sase-25a.1.3](sase-25a.1.3.md) | 2026-12-26 23:08:25 EST |
 | sase | [`7b7a1b3`](https://github.com/sase-org/sase/commit/7b7a1b3c285d50fef616dbfdf73d3ceb6088fa9a) | feat(config): accept telegram.group in the config schema | [sase-25a.1.2](sase-25a.1.2.md) | 2026-12-27 01:20:53 EST |
 | sase-telegram | [`sase-telegram@6acc493`](https://github.com/sase-org/sase-telegram/commit/6acc4931aac50b0120c916b60f62167160ab2fe1) | feat(telegram): keep typed answers and copied prompts on the right machine | [sase-25a.1.5](sase-25a.1.5.md) | 2026-12-27 11:00:26 EST |
+| sase-telegram | [`sase-telegram@477b0d0`](https://github.com/sase-org/sase-telegram/commit/477b0d0a8839328fcb922395a82a13294b2b93bb) | feat(telegram): route every group message to exactly one machine | [sase-25a.1.4](sase-25a.1.4.md) | 2026-12-27 11:20:03 EST |
 
 <!-- sase:referenced-by:start -->
 
