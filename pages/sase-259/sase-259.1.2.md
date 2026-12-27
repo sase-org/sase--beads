@@ -13,4 +13,10 @@ other-gates: Add a full-command panel to sudo, direct copy to launch and HITL, a
 
 ## Dependencies
 
-- **Depends on:** [sase-259.1.1](sase-259.1.1.md) ◐ · ⧖ 2026-12-26
+- **Depends on:** [sase-259.1.1](sase-259.1.1.md) ✓ · ⧖ 2026-12-26
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-259.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-259.1.2/README.md) | [sase-259.1.2](sase-259.1.2.md) | 0 |

@@ -14,3 +14,9 @@ telegram: Show declared snippets as copy buttons under the decisions and render 
 ## Dependencies
 
 - **Depends on:** [sase-259.1.4](sase-259.1.4.md) ◐ · ⧖ 2026-12-26
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-259.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-259.1.5/README.md) | [sase-259.1.5](sase-259.1.5.md) | 0 |

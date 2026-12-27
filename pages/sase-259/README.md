@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / sase-259
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `research.sase-259.plan` · **Size:** large
 **Created:** 2026-12-26 17:28:19 EST
 
 ## Bob Task
@@ -12,7 +12,8 @@ Add support to all sase gates for copiable text like question gates aleady suppo
 Task: sase.md#^sase-gates-copiable · in sase ‹ dev ‹ root  
 Created: 2026-12-26
 
-Notes:  
+### Notes
+
 - image-1.png
 
 ## Description
@@ -54,5 +55,57 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["sase-259: Add support to all sase gates for copiable text like question gates aleady support! [open]"]
+    n0["sase-259: Add support to all sase gates for copiable text like question gates aleady support! [in_progress]"]
+    n1["sase-259.1: Copyable text on every SASE gate [in_progress]"]
+    n2["sase-259.1.1: Copy panel on the shared gate modal [closed]"]
+    n3["sase-259.1.2: Copy keys on sudo, launch and HITL gates [in_progress]"]
+    n4["sase-259.1.3: Stop offering fragments of longer words [closed]"]
+    n5["sase-259.1.4: Let custom gates declare snippets [in_progress]"]
+    n6["sase-259.1.5: Copy buttons on Telegram gates [in_progress]"]
+    n0 --> n1
+    n1 --> n2
+    n1 --> n3
+    n1 --> n4
+    n1 --> n5
+    n1 --> n6
+    n2 -.-> n3
+    n2 -.-> n5
+    n5 -.-> n6
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-259.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-259.1.1/README.md) | [sase-259.1.1](sase-259.1.1.md) | 0 |
+| [bbugyi200.athena.sase-259.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-259.1.2/README.md) | [sase-259.1.2](sase-259.1.2.md) | 0 |
+| [bbugyi200.athena.sase-259.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-259.1.3/README.md) | [sase-259.1.3](sase-259.1.3.md) | 1 |
+| [bbugyi200.athena.sase-259.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-259.1.4/README.md) | [sase-259.1.4](sase-259.1.4.md) | 0 |
+| [bbugyi200.athena.sase-259.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-259.1.5/README.md) | [sase-259.1.5](sase-259.1.5.md) | 0 |
+| [bbugyi200.athena.sase-259.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-259.1.land/README.md) | [sase-259.1](sase-259.1.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@cf51727`](https://github.com/sase-org/sase-core/commit/cf51727fe7048d0cb6539af399ce2b936e961578) | fix(question-copy): reject refs that start inside a longer word | [sase-259.1.3](sase-259.1.3.md) | 2026-12-26 22:18:07 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:research.sase-259.cdx][1] | Check only issue.task_type_fields for the supplied image-1.png snapshot, excluding all work logs | 2 |
+| read-by | [agent:research.sase-259.cld][2] | Read the Bob task under research | 1 |
+| read-by | [agent:research.sase-259.final][3] | Read the sponsoring Bob task | 1 |
+| read-by | [agent:research.sase-259.gem][4] | Read sase-259 task brief and inspect attached note image-1.png | 1 |
+| read-by | [agent:research.sase-259.grk][5] | Read the Bob task and notes for copiable gate text | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-259.cdx/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-259.cld/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-259.final/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-259.gem/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-259.grk/README.md
+
+<!-- sase:referenced-by:end -->

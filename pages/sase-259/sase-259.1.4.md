@@ -13,5 +13,11 @@ declare: Add a validated presentation.copy to custom gates, show it in the panel
 
 ## Dependencies
 
-- **Depends on:** [sase-259.1.1](sase-259.1.1.md) ◐ · ⧖ 2026-12-26
+- **Depends on:** [sase-259.1.1](sase-259.1.1.md) ✓ · ⧖ 2026-12-26
 - **Blocks:** [sase-259.1.5](sase-259.1.5.md) ◐ · ⧖ 2026-12-26
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-259.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-259.1.4/README.md) | [sase-259.1.4](sase-259.1.4.md) | 0 |
