@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-25y
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** medium
-**Created:** 2026-12-27 14:44:48 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-25y` · **Size:** medium
+**Created:** 2026-12-27 14:44:48 EST · **Closed:** 2026-12-27 14:57:57 EST
 
 <!-- sase:links:start -->
 
@@ -61,9 +61,25 @@ sase bead return <this-bead-id> -o partial -s '<one line, at most 160 characters
 
 A done close without a return is refused while you are still alive. One without an answer is refused too, and shows as Failed (`no answer`).
 
+## Notes
+
+[2026-12-27T19:57:57Z · sase-25y] Wrote and registered research:202612/dev_branch_or_release_branch/dev_branch_or_release_branch.md with three figures. Verified: push, Master Gate and Full CI counts recomputed from GitHub Actions data, branch handling read in current source, old-clone behavior tested in a scratch repo, figures rendered and viewed, report links resolve. The answer is recorded on the Bob task.
+
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["sase-25y: Isn't the solution for this to use a separate branch for development (e.g. a branch named \"dev\") and then treat master the same. This way agents (and any devel… [open]"]
+    n0["sase-25y: Isn't the solution for this to use a separate branch for development (e.g. a branch named \"dev\") and then treat master the same. This way agents (and any devel… [closed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.sase-25y](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25y/README.md) | [sase-25y](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase--research | [`sase--research@a1e8fea`](https://github.com/sase-org/sase--research/commit/a1e8fea22df3451bbdd0fddde19d2745b41e14cf) | docs(research): weigh a dev branch against PR-only mode for sase | [sase-25y](README.md) | 2026-12-27 14:59:02 EST |
