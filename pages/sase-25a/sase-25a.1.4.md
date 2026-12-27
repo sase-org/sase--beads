@@ -49,8 +49,10 @@ Choices the plan left open: a reply that answers no prompt loses a tag naming it
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-25a.1.4][1] | Check for changes before closing | 2 |
 | read-by | [agent:sase-25a.1.5][2] | See whether inbound landed and what it expects from replies | 2 |
+| read-by | [agent:sase-25a.1.6][3] | Dependency notes for phase late | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.4/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.5/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.6/README.md
 
 <!-- sase:referenced-by:end -->

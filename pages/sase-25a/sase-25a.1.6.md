@@ -50,7 +50,9 @@ doctor = yes: `sase telegram doctor` ran read-only on apollo with its live confi
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-25a.1.5][1] | dependent phase scope | 1 |
+| read-by | [agent:sase-25a.1.6][2] | Confirm the close | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.5/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.6/README.md
 
 <!-- sase:referenced-by:end -->

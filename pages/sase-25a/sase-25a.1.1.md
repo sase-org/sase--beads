@@ -43,7 +43,13 @@ Remaining: Bryan answers one real apollo gate from the Apollo bot's private chat
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.sase-25a.1.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-25a.1.1.md) | [sase-25a.1.1](sase-25a.1.1.md) | 0 |
+| [bbugyi200.apollo.sase-25a.1.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-25a.1.1.md) | [sase-25a.1.1](sase-25a.1.1.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| chezmoi | [`chezmoi@09b291c`](https://github.com/bbugyi200/dotfiles/commit/09b291ca77c87d4c524dc75a8d8a890dfb30d39d) | feat(sase): give apollo its own Telegram bot | [sase-25a.1.1](sase-25a.1.1.md) | 2026-12-26 21:40:05 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -56,11 +62,13 @@ Remaining: Bryan answers one real apollo gate from the Apollo bot's private chat
 | read-by | [agent:sase-25a.1.3][3] | Check sibling phase progress and notes that affect routing | 1 |
 | read-by | [agent:sase-25a.1.4][4] | What the bot reply tests found | 1 |
 | read-by | [agent:sase-25a.1.5][5] | Reply spike results | 1 |
+| read-by | [agent:sase-25a.1.6][6] | Dependency notes for phase late | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-25a.1.1.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.2/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.3/README.md
 [4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.4/README.md
 [5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.5/README.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.6/README.md
 
 <!-- sase:referenced-by:end -->

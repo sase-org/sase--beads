@@ -48,10 +48,12 @@ The loader is strict: IDs must be quoted strings, the group chat ID must be nega
 | read-by | [agent:sase-25a.1.3][2] | Check for changes to the bead before closing it | 2 |
 | read-by | [agent:sase-25a.1.4][3] | What landed in the config/routing phase | 1 |
 | read-by | [agent:sase-25a.1.5][4] | Routing rules the replies phase builds on | 1 |
+| read-by | [agent:sase-25a.1.6][5] | Dependency notes for phase late | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.2/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.3/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.4/README.md
 [4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.5/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.6/README.md
 
 <!-- sase:referenced-by:end -->
