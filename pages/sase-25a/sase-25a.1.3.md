@@ -2,14 +2,24 @@
 
 [Bead Pages](../README.md) / [sase-25a.1](sase-25a.1.md) / sase-25a.1.3
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.apollo.research.sase-25a.plan](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.research.sase-25a.plan.md) · **Assignee:** `sase-25a.1.3` · **Size:** medium
-**Created:** 2026-12-26 20:51:55 EST
+**Created:** 2026-12-26 20:51:55 EST · **Closed:** 2026-12-26 23:07:33 EST
 **Plan:** [202612/telegram\_every\_machine.md](https://github.com/sase-org/sase--plans/blob/main/202612/telegram_every_machine.md)
 
 ## Description
 
 routing: add the pure who-acts function, the group config loader, and the startup check that a token belongs to this machine; nothing changes until a group is configured.
+
+## Notes
+
+[2026-12-27T04:07:21Z · sase-25a.1.3] PROPOSED FOLLOW-UP: receiver_identity() is keyed by chat ID, not by bot — moving a machine from its private chat to the group changes the identity, so the legacy durable-proc receiver mode (no service host) could start a second getUpdates reader for the same bot. The service host mode that athena, apollo and the Mac use is not affected. Found by reading receiver.py; not reproduced.
+
+[2026-12-27T04:07:33Z · sase-25a.1.3] Verified in sase-telegram with `sase tool run check` (run 45d78f2c4f72d3f47f7d095c4e682cb9): ruff, mypy and 1102 tests pass. On apollo with its live config and no telegram.group, load_group() is None, getMe is never called, and the chat ID and 8/15 rate limit are unchanged.
+
+For later phases: group.py has load_group(), route(MessageFacts, Group) and Route (verdict, text without the tag, tag). Empty text with a tag means a bare tag. Route replies keep their full text. Call route() on the text after code markers are rebuilt. token_check.check_token() runs before polling and sending. A broken group and a wrong token are the new degraded states group_invalid and bot_mismatch; the receiver and the sending job share one SASE notification for each, and the receiver exits 78.
+
+The loader is strict: IDs must be quoted strings, the group chat ID must be negative, unknown keys are refused, and a machine without a SASE name is refused when a group is set. The Mac's SASE and Tailscale names are not tags. The schema phase had not landed when this closed, so the two were not tested together.
 
 ## Dependencies
 
@@ -20,4 +30,10 @@ routing: add the pure who-acts function, the group config loader, and the startu
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.sase-25a.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.3/README.md) | [sase-25a.1.3](sase-25a.1.3.md) | 0 |
+| [bbugyi200.apollo.sase-25a.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.3/README.md) | [sase-25a.1.3](sase-25a.1.3.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-telegram | [`sase-telegram@c177638`](https://github.com/sase-org/sase-telegram/commit/c17763819247a3c1dfb445ce088c28152d7a1370) | feat(telegram): add the shared group's config, routing rules and token check | [sase-25a.1.3](sase-25a.1.3.md) | 2026-12-26 23:08:25 EST |

@@ -17,6 +17,8 @@ setup: walk Bryan through the bot and group, run the go/no-go reply test, then t
 
 [2026-12-27T02:38:37Z · sase-25a.1.1--1] SETUP PROGRESS (turn 2): step 2 mostly checked. Apollo bot is @sase_apollo_bot (id 9093731889), athena bot @sase_athena2_bot (id 8629637941) is renamed Athena; both report can_read_all_group_messages=true. Owner id 8990449281. The Apollo bot had an empty update queue although athena refused five group messages (athena update ids 141919326 to 141919332), so the group id and type are still to be read. Chezmoi config for the pilot is written (shared notification rules and telegram routine in sase.yml, per-machine env plus enabled in sase_athena.yml and sase_apollo.yml); config show before and after on athena differs only by the remote-attention rule, the routine description and an explicit enabled: true. Without ~/.sase/telegram_is_enabled both apollo entry points exit at once. Next: gate that runs the reply test (records in ~/.sase/telegram/reply_test/ on apollo) and then starts the pilot only if it passed.
 
+[2026-12-27T03:29:05Z · sase-25a.1.1--2] SETUP PROGRESS (turn 3): the first reply test ended incomplete and the pilot step changed nothing. Cause: Bryan's four 'hi' messages (03:06 UTC, Apollo update ids 4089946 to 4089949) arrived in the Apollo bot's private chat; neither bot got any group message after 21:25 EST, so the group id and type are still unread and Apollo's membership is unproven. Correction to turn 2: config commit 09b291ca is on chezmoi origin but is not installed on apollo or athena yet; the pilot step installs it with chezmoi update on both (no local drift on either). The new gate runs a guided test: the Apollo bot prompts Bryan, points out messages sent to the wrong chat, asks for wrong group settings to be fixed, proves that athena's bot reads plain group messages, then checks the reply and the tap. Simulated in 15 scenarios. Records again in ~/.sase/telegram/reply_test/ on apollo; the pilot still starts only on a pass.
+
 ## Dependencies
 
 - **Blocks:** [sase-25a.1.4](sase-25a.1.4.md) ◐ · ⧖ 2026-12-26
@@ -26,10 +28,16 @@ setup: walk Bryan through the bot and group, run the go/no-go reply test, then t
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.sase-25a.1.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-25a.1.1.md) | [sase-25a.1.1](sase-25a.1.1.md) | 1 |
+| [bbugyi200.apollo.sase-25a.1.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-25a.1.1.md) | [sase-25a.1.1](sase-25a.1.1.md) | 0 |
 
-## Commits
+<!-- sase:referenced-by:start -->
 
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| chezmoi | [`chezmoi@09b291c`](https://github.com/bbugyi200/dotfiles/commit/09b291ca77c87d4c524dc75a8d8a890dfb30d39d) | feat(sase): give apollo its own Telegram bot | [sase-25a.1.1](sase-25a.1.1.md) | 2026-12-26 21:40:05 EST |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-25a.1.1--1][1] | Resume after the setup gate: need phase scope, design file and saved notes | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-25a.1.1.md
+
+<!-- sase:referenced-by:end -->
