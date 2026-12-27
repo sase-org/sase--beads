@@ -84,7 +84,7 @@ flowchart TD
 | [bbugyi200.athena.sase-25o](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-25o.md) | [sase-25o](README.md) | 0 |
 | [bbugyi200.athena.sase-25o.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25o.1.1/README.md) | [sase-25o.1.1](sase-25o.1.1.md) | 1 |
 | [bbugyi200.athena.sase-25o.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25o.1.2/README.md) | [sase-25o.1.2](sase-25o.1.2.md) | 1 |
-| [bbugyi200.athena.sase-25o.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25o.1.3/README.md) | [sase-25o.1.3](sase-25o.1.3.md) | 1 |
+| [bbugyi200.athena.sase-25o.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25o.1.3/README.md) | [sase-25o.1.3](sase-25o.1.3.md) | 2 |
 | [bbugyi200.athena.sase-25o.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25o.1.land/README.md) | [sase-25o.1](sase-25o.1.md) | 0 |
 
 ## Commits
@@ -94,6 +94,7 @@ flowchart TD
 | sase-bob | [`sase-bob@fe6c1e8`](https://github.com/bobs-org/sase-bob/commit/fe6c1e8b162a42ef01892c17838d4220f017cbb6) | feat(fanout): recognize a research swarm whatever its clan is called | [sase-25o.1.2](sase-25o.1.2.md) | 2026-12-27 10:05:28 EST |
 | sase | [`99426f9`](https://github.com/sase-org/sase/commit/99426f979afc55d6e0b2a19af7be5f7da612e57c) | feat(bead): stop relying on the research. prefix to recognize a swarm | [sase-25o.1.1](sase-25o.1.1.md) | 2026-12-27 11:03:13 EST |
 | sase | [`314a642`](https://github.com/sase-org/sase/commit/314a642d83d7a2948a15c458220be87be8a093cd) | docs(research): describe swarms that are named after their bead | [sase-25o.1.3](sase-25o.1.3.md) | 2026-12-27 14:12:53 EST |
+| sase-research-artifacts | [`sase-research-artifacts@53857e6`](https://github.com/sase-org/sase-research-artifacts/commit/53857e6330bdfeffd8ccd77ad3dd3c0e9449c34c) | feat(research-swarm): name swarms after their bead, without the research. prefix | [sase-25o.1.3](sase-25o.1.3.md) | 2026-12-27 14:13:37 EST |
 
 <!-- sase:referenced-by:start -->
 
