@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-252.1.5.1](sase-252.1.5.1.md) / sase-252.1.5.1.4
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-252.1.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-252.1.5.md) · **Assignee:** `sase-252.1.5.1.4` · **Size:** medium
-**Created:** 2026-12-26 17:03:56 EST
+**Created:** 2026-12-26 17:03:56 EST · **Closed:** 2026-12-27 01:09:51 EST
 **Plan:** [202612/recover\_waiting\_agents.md](https://github.com/sase-org/sase--plans/blob/main/202612/recover_waiting_agents.md)
 
 ## Description
@@ -18,6 +18,8 @@ inventory: gather local facts from exact turns, ask the core for verdicts and ch
 [2026-12-27T06:05:24Z · sase-252.1.5.1.4] Verified: sase tool run check passed in sase (f0f7651d5027ff2552195ccdabc15494, every lint gate plus the full test suite) and in sase-core (c2aae4152b182bb52f82840ee8ec7562). An earlier sase run (e01d5ad602060cdf3544bf434e407ed2) had 71,408 passes and one audit failure from this change, fixed since. 72 new tests use the real core, store, index, bead store, hijack ledger and start files, and real runner processes that were stopped or killed. A read-only dry run on athena's own 30,000 turns found all 42 unfinished agents in about a second, the same with and without the artifact index. Nothing calls the scan yet; sase-252.1.5.1.7 does.
 
 [2026-12-27T06:05:59Z · sase-252.1.5.1.4] Correction to the note above: 80 new tests, not 72.
+
+[2026-12-27T06:09:51Z · sase-252.1.5.1.4] Closed by explicit `sase stitch create -B close` after create_commit landed e3292d5f2b ("feat(reboot): find and judge the agents a restart cut off"). The commit author requested bead completion after verifying the bead scope. Reopen with `sase bead open sase-252.1.5.1.4` if more work remains.
 
 ## Dependencies
 
@@ -39,3 +41,15 @@ inventory: gather local facts from exact turns, ask the core for verdicts and ch
 |---|---|---|---|---|
 | sase-core | [`sase-core@743c234`](https://github.com/sase-org/sase-core/commit/743c2348926688879968058225199782595a4aa4) | feat(machine-restart): keep agents with the user across restarts | [sase-252.1.5.1.4](sase-252.1.5.1.4.md) | 2026-12-27 01:07:03 EST |
 | sase | [`e3292d5`](https://github.com/sase-org/sase/commit/e3292d5f2bd6e0f26dda8aaa7a9e82bc1cf8c31f) | feat(reboot): find and judge the agents a restart cut off | [sase-252.1.5.1.4](sase-252.1.5.1.4.md) | 2026-12-27 01:08:56 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-252.1.5.1.4][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.4/README.md
+
+<!-- sase:referenced-by:end -->
