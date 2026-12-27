@@ -35,10 +35,23 @@ The setting reboot.recover_agents (default true) exists already, with schema, ge
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-252.1.5.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.5/README.md) | [sase-252.1.5.1.5](sase-252.1.5.1.5.md) | 1 |
+| [bbugyi200.athena.sase-252.1.5.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.5/README.md) | [sase-252.1.5.1.5](sase-252.1.5.1.5.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@d068fe2`](https://github.com/sase-org/sase-core/commit/d068fe25cfc1a55fa70812cb55db451a7b1258a2) | feat(machine-restart): say who owns the claims of a cut-off agent | [sase-252.1.5.1.5](sase-252.1.5.1.5.md) | 2026-12-27 02:55:00 EST |
+| sase | [`8d62b77`](https://github.com/sase-org/sase/commit/8d62b77739d2c3a698307c89a6784b60b4886c5d) | feat(reboot): keep what a returning agent holds away from every cleanup | [sase-252.1.5.1.5](sase-252.1.5.1.5.md) | 2026-12-27 03:24:21 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-252.1.5.1.5][1] | Check for changes before closing | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.5/README.md
+
+<!-- sase:referenced-by:end -->

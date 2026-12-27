@@ -43,8 +43,10 @@ store: serialize restart updates, boot history and interrupted scans using the e
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-252.1.5.1.3][1] | Need the phase scope and design file | 2 |
 | read-by | [agent:sase-252.1.5.1.4][2] | Context for phase inventory | 1 |
+| read-by | [agent:sase-252.1.5.1.5][3] | Need sibling phase notes for claims | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.3/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.4/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.5/README.md
 
 <!-- sase:referenced-by:end -->

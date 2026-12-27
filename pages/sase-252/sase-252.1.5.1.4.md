@@ -49,7 +49,9 @@ inventory: gather local facts from exact turns, ask the core for verdicts and ch
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-252.1.5.1.4][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-252.1.5.1.5][2] | Need sibling phase notes for claims | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.4/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.5/README.md
 
 <!-- sase:referenced-by:end -->

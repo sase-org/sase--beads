@@ -128,7 +128,7 @@ flowchart TD
 | [bbugyi200.athena.sase-252.1.5.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.2/README.md) | [sase-252.1.5.1.2](sase-252.1.5.1.2.md) | 1 |
 | [bbugyi200.athena.sase-252.1.5.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.3/README.md) | [sase-252.1.5.1.3](sase-252.1.5.1.3.md) | 2 |
 | [bbugyi200.athena.sase-252.1.5.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.4/README.md) | [sase-252.1.5.1.4](sase-252.1.5.1.4.md) | 2 |
-| [bbugyi200.athena.sase-252.1.5.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.5/README.md) | [sase-252.1.5.1.5](sase-252.1.5.1.5.md) | 1 |
+| [bbugyi200.athena.sase-252.1.5.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.5/README.md) | [sase-252.1.5.1.5](sase-252.1.5.1.5.md) | 2 |
 | [bbugyi200.athena.sase-252.1.5.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.6/README.md) | [sase-252.1.5.1.6](sase-252.1.5.1.6.md) | 0 |
 | [bbugyi200.athena.sase-252.1.5.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.7/README.md) | [sase-252.1.5.1.7](sase-252.1.5.1.7.md) | 0 |
 | [bbugyi200.athena.sase-252.1.5.1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.8/README.md) | [sase-252.1.5.1.8](sase-252.1.5.1.8.md) | 0 |
@@ -155,6 +155,7 @@ flowchart TD
 | sase-core | [`sase-core@743c234`](https://github.com/sase-org/sase-core/commit/743c2348926688879968058225199782595a4aa4) | feat(machine-restart): keep agents with the user across restarts | [sase-252.1.5.1.4](sase-252.1.5.1.4.md) | 2026-12-27 01:07:03 EST |
 | sase | [`e3292d5`](https://github.com/sase-org/sase/commit/e3292d5f2bd6e0f26dda8aaa7a9e82bc1cf8c31f) | feat(reboot): find and judge the agents a restart cut off | [sase-252.1.5.1.4](sase-252.1.5.1.4.md) | 2026-12-27 01:08:56 EST |
 | sase-core | [`sase-core@d068fe2`](https://github.com/sase-org/sase-core/commit/d068fe25cfc1a55fa70812cb55db451a7b1258a2) | feat(machine-restart): say who owns the claims of a cut-off agent | [sase-252.1.5.1.5](sase-252.1.5.1.5.md) | 2026-12-27 02:55:00 EST |
+| sase | [`8d62b77`](https://github.com/sase-org/sase/commit/8d62b77739d2c3a698307c89a6784b60b4886c5d) | feat(reboot): keep what a returning agent holds away from every cleanup | [sase-252.1.5.1.5](sase-252.1.5.1.5.md) | 2026-12-27 03:24:21 EST |
 
 <!-- sase:referenced-by:start -->
 
