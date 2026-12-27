@@ -103,7 +103,7 @@ flowchart TD
 | [bbugyi200.apollo.sase-25a.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.4/README.md) | [sase-25a.1.4](sase-25a.1.4.md) | 1 |
 | [bbugyi200.apollo.sase-25a.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.5/README.md) | [sase-25a.1.5](sase-25a.1.5.md) | 1 |
 | [bbugyi200.apollo.sase-25a.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.6/README.md) | [sase-25a.1.6](sase-25a.1.6.md) | 1 |
-| [bbugyi200.apollo.sase-25a.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.7/README.md) | [sase-25a.1.7](sase-25a.1.7.md) | 1 |
+| [bbugyi200.apollo.sase-25a.1.7](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-25a.1.7.md) | [sase-25a.1.7](sase-25a.1.7.md) | 2 |
 | [bbugyi200.apollo.sase-25a.1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.8/README.md) | [sase-25a.1.8](sase-25a.1.8.md) | 0 |
 | [bbugyi200.apollo.sase-25a.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.land/README.md) | [sase-25a.1](sase-25a.1.md) | 0 |
 
@@ -118,6 +118,7 @@ flowchart TD
 | sase-telegram | [`sase-telegram@477b0d0`](https://github.com/sase-org/sase-telegram/commit/477b0d0a8839328fcb922395a82a13294b2b93bb) | feat(telegram): route every group message to exactly one machine | [sase-25a.1.4](sase-25a.1.4.md) | 2026-12-27 11:20:03 EST |
 | sase-telegram | [`sase-telegram@18cc020`](https://github.com/sase-org/sase-telegram/commit/18cc020bfd32234848a3e41bce6c79585fe26a1f) | feat(telegram): ask before late launches and add sase telegram doctor | [sase-25a.1.6](sase-25a.1.6.md) | 2026-12-27 12:38:29 EST |
 | chezmoi | [`chezmoi@c6a2273`](https://github.com/bbugyi200/dotfiles/commit/c6a2273c8aea082ec7fd5288cae34f0ecd1592d6) | feat(sase): put apollo's Telegram bot in the shared group | [sase-25a.1.7](sase-25a.1.7.md) | 2026-12-27 12:48:12 EST |
+| chezmoi | [`chezmoi@71af533`](https://github.com/bbugyi200/dotfiles/commit/71af533286bc1b68c5f6bd49333b8901b4b1073a) | feat(sase): bring athena's Telegram bot into the shared group | [sase-25a.1.7](sase-25a.1.7.md) | 2026-12-27 13:26:27 EST |
 
 <!-- sase:referenced-by:start -->
 

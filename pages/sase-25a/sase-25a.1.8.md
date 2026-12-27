@@ -20,3 +20,15 @@ mac: create the Mac's bot with Bryan, mute its error reports in Telegram, and tu
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.apollo.sase-25a.1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.8/README.md) | [sase-25a.1.8](sase-25a.1.8.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-25a.1.7][1] | Check earlier/later phase notes for phase switch | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-25a.1.7.md
+
+<!-- sase:referenced-by:end -->

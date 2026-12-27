@@ -54,9 +54,11 @@ For phase inbound: both phases edit text_messages.py. One waiting answer now has
 | read-by | [agent:sase-25a.1.4][1] | Replies phase landed; check its notes for integration with inbound | 2 |
 | read-by | [agent:sase-25a.1.5][2] | Need the phase scope and design file | 3 |
 | read-by | [agent:sase-25a.1.6][3] | Dependency notes for phase late | 1 |
+| read-by | [agent:sase-25a.1.7][4] | Check earlier/later phase notes for phase switch | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.4/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.5/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.6/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-25a.1.7.md
 
 <!-- sase:referenced-by:end -->

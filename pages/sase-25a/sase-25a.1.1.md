@@ -63,6 +63,7 @@ Remaining: Bryan answers one real apollo gate from the Apollo bot's private chat
 | read-by | [agent:sase-25a.1.4][4] | What the bot reply tests found | 1 |
 | read-by | [agent:sase-25a.1.5][5] | Reply spike results | 1 |
 | read-by | [agent:sase-25a.1.6][6] | Dependency notes for phase late | 1 |
+| read-by | [agent:sase-25a.1.7][7] | Phase notes 4 to 7 truncated above | 3 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-25a.1.1.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.2/README.md
@@ -70,5 +71,6 @@ Remaining: Bryan answers one real apollo gate from the Apollo bot's private chat
 [4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.4/README.md
 [5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.5/README.md
 [6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.6/README.md
+[7]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-25a.1.7.md
 
 <!-- sase:referenced-by:end -->
