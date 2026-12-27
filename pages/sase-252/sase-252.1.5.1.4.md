@@ -31,10 +31,11 @@ inventory: gather local facts from exact turns, ask the core for verdicts and ch
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-252.1.5.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.4/README.md) | [sase-252.1.5.1.4](sase-252.1.5.1.4.md) | 1 |
+| [bbugyi200.athena.sase-252.1.5.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.4/README.md) | [sase-252.1.5.1.4](sase-252.1.5.1.4.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@743c234`](https://github.com/sase-org/sase-core/commit/743c2348926688879968058225199782595a4aa4) | feat(machine-restart): keep agents with the user across restarts | [sase-252.1.5.1.4](sase-252.1.5.1.4.md) | 2026-12-27 01:07:03 EST |
+| sase | [`e3292d5`](https://github.com/sase-org/sase/commit/e3292d5f2bd6e0f26dda8aaa7a9e82bc1cf8c31f) | feat(reboot): find and judge the agents a restart cut off | [sase-252.1.5.1.4](sase-252.1.5.1.4.md) | 2026-12-27 01:08:56 EST |
