@@ -54,7 +54,7 @@ WATCH: same script and deadline (16:59 UTC Dec 24), --until train, now with --re
 
 [2026-12-23T22:12:56Z · sase-23j.1.3--9] Dec 23 22:15 UTC, sase-23j.1.3--9. DONE: the monitor interrupt repair landed as 0da578002c337086473591c5820c01777904f0d5, the current master tip, and Master Gate https://github.com/sase-org/sase/actions/runs/51446013754 passed all 11 jobs on it. Posted on sase-23j
 
-… and 30033 more characters
+… and 34844 more characters
 
 ## Dependencies
 
@@ -65,7 +65,7 @@ WATCH: same script and deadline (16:59 UTC Dec 24), --until train, now with --re
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-23j.1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md) | [sase-23j.1.3](sase-23j.1.3.md) | 16 |
+| [bbugyi200.athena.sase-23j.1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md) | [sase-23j.1.3](sase-23j.1.3.md) | 17 |
 
 ## Commits
 
@@ -87,6 +87,7 @@ WATCH: same script and deadline (16:59 UTC Dec 24), --until train, now with --re
 | sase | [`6c25a9a`](https://github.com/sase-org/sase/commit/6c25a9a6befe4997b69e0ce8afb6317a517b923e) | test: stop the footprint flush thread between tests | [sase-23j.1.3](sase-23j.1.3.md) | 2026-12-26 12:28:37 EST |
 | sase | [`3ffc167`](https://github.com/sase-org/sase/commit/3ffc167ab4810b9548340e2258ca1765540357b2) | test: give command substitution tests a fresh command cache | [sase-23j.1.3](sase-23j.1.3.md) | 2026-12-26 13:13:37 EST |
 | sase | [`bfc3ac4`](https://github.com/sase-org/sase/commit/bfc3ac45f41f0541f09c1870cd6332a0b2d9185b) | test: wait for the definition finder to finish mounting | [sase-23j.1.3](sase-23j.1.3.md) | 2026-12-26 14:37:40 EST |
+| sase | [`246d864`](https://github.com/sase-org/sase/commit/246d864c2f501692e799d35db377d2e91ac2a401) | fix(tui): probe the Files deck again once it has a size | [sase-23j.1.3](sase-23j.1.3.md) | 2026-12-26 23:29:16 EST |
 
 <!-- sase:referenced-by:start -->
 
