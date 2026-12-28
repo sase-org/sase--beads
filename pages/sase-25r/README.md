@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-25r
 
-**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `research.sase-25r.plan` · **Size:** large
-**Created:** 2026-12-27 11:15:55 EST
+**Created:** 2026-12-27 11:15:55 EST · **Closed:** 2026-12-27 22:37:35 EST
 
 ## Bob Task
 
@@ -84,8 +84,8 @@ The Bob Task section is the current version.
 
 ```mermaid
 flowchart TD
-    n0["sase-25r: Add ability to attatch existing task bead to bob task! [in_progress]"]
-    n1["sase-25r.1: Let a Bob task work on a bead that already exists [in_progress]"]
+    n0["sase-25r: Add ability to attatch existing task bead to bob task! [closed]"]
+    n1["sase-25r.1: Let a Bob task work on a bead that already exists [closed]"]
     n2["sase-25r.1.1: Store what a run works on, and close it with the run [closed]"]
     n3["sase-25r.1.2: Show the link in SASE and settle every close correctly [closed]"]
     n4["sase-25r.1.3: Read the bead from the sase block, route by it, and refuse bad ones [closed]"]
@@ -131,7 +131,7 @@ flowchart TD
 | [bbugyi200.athena.sase-25r.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25r.1.7/README.md) | [sase-25r.1.7](sase-25r.1.7.md) | 0 |
 | [bbugyi200.athena.sase-25r.1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25r.1.8/README.md) | [sase-25r.1.8](sase-25r.1.8.md) | 1 |
 | [bbugyi200.athena.sase-25r.1.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25r.1.9/README.md) | [sase-25r.1.9](sase-25r.1.9.md) | 1 |
-| [bbugyi200.athena.sase-25r.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25r.1.land/README.md) | [sase-25r.1](sase-25r.1.md) | 0 |
+| [bbugyi200.athena.sase-25r.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-25r.1.land.md) | [sase-25r.1](sase-25r.1.md) | 1 |
 
 ## Commits
 
@@ -144,6 +144,7 @@ flowchart TD
 | sase-bob | [`sase-bob@9b63322`](https://github.com/bobs-org/sase-bob/commit/9b63322009de97ffddaabe759a75c18d1d557003) | feat(dispatch): follow linked beads through redo, cancellation and review | [sase-25r.1.6](sase-25r.1.6.md) | 2026-12-27 18:52:33 EST |
 | sase-bob | [`sase-bob@9359263`](https://github.com/bobs-org/sase-bob/commit/93592630dfce11d01ab95fe7497cf6616ff060a9) | feat(bob): create or reuse a Bob task for an existing bead | [sase-25r.1.8](sase-25r.1.8.md) | 2026-12-27 19:08:47 EST |
 | sase-bob | [`sase-bob@6106921`](https://github.com/bobs-org/sase-bob/commit/6106921a07516fc15834350bd1abff3c5df9f89c) | test(e2e): verify Bob work on existing beads across dispatch and recovery | [sase-25r.1.9](sase-25r.1.9.md) | 2026-12-27 20:31:54 EST |
+| sase-bob | [`sase-bob@b5159cd`](https://github.com/bobs-org/sase-bob/commit/b5159cd016ba9447342ddfedbf11916e7c05b17a) | fix(dispatch): credit a bead close only to the run that delivered it | [sase-25r.1](sase-25r.1.md) | 2026-12-27 22:41:02 EST |
 
 <!-- sase:referenced-by:start -->
 
