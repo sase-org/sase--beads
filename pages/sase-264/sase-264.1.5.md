@@ -14,3 +14,9 @@ release-cut: add tools/release_cut (plan, freeze, tag, copy-back, proof), prove 
 ## Dependencies
 
 - **Depends on:** [sase-264.1.4](sase-264.1.4.md) ◐ · ⧖ 2026-12-27
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-264.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-264.1.5/README.md) | [sase-264.1.5](sase-264.1.5.md) | 0 |

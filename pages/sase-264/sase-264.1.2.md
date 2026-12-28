@@ -13,5 +13,11 @@ rehearse: pick the commit, gate the steward pause and branch push, then rehearse
 
 ## Dependencies
 
-- **Depends on:** [sase-264.1.1](sase-264.1.1.md) ◐ · ⧖ 2026-12-27
+- **Depends on:** [sase-264.1.1](sase-264.1.1.md) ✓ · ⧖ 2026-12-27
 - **Blocks:** [sase-264.1.3](sase-264.1.3.md) ◐ · ⧖ 2026-12-27
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-264.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-264.1.2/README.md) | [sase-264.1.2](sase-264.1.2.md) | 0 |

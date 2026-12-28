@@ -15,3 +15,9 @@ publish: gate the tag and publish, watch release.yml through confirm, attach the
 
 - **Depends on:** [sase-264.1.2](sase-264.1.2.md) ◐ · ⧖ 2026-12-27
 - **Blocks:** [sase-264.1.4](sase-264.1.4.md) ◐ · ⧖ 2026-12-27
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-264.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-264.1.3/README.md) | [sase-264.1.3](sase-264.1.3.md) | 0 |

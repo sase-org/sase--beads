@@ -15,3 +15,9 @@ version-back: apply the six version files to master and set last-release-sha to 
 
 - **Depends on:** [sase-264.1.3](sase-264.1.3.md) ◐ · ⧖ 2026-12-27
 - **Blocks:** [sase-264.1.5](sase-264.1.5.md) ◐ · ⧖ 2026-12-27
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-264.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-264.1.4/README.md) | [sase-264.1.4](sase-264.1.4.md) | 0 |

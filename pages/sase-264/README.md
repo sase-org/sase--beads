@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / sase-264
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-264.plan` · **Size:** large
 **Created:** 2026-12-27 17:43:24 EST
 
 ## Bob Task
@@ -15,7 +15,9 @@ Type: CLEAN · Created: 2026-12-27
 ### Notes
 
 - Use best practices (but be pragmatic) and make sure to attach evidence of the next sase release (v0.20.0?) to PyPI (I want proof that it actually published).  
-- See “PR-only mode for sase and bob-cli: is it a good idea, and where do you start?” for context.
+- See “PR-only mode for sase and bob-cli: is it a good idea, and where do you start?” for context.  
+- 2026-12-27 17:48 — Make sure you also keep nightly_release_agent in mind (find the corresponding research files in the research sidecar repo) as well. I think I'm liking that report so far, so it might be follow-up work.  
+- 2026-12-27 17:54 — The corresponding ref task might link better, so I'm including that too: “Should a nightly agent release sase, instead of PR-only mode or a dev branch?”
 
 ## Linked Tasks
 
@@ -50,9 +52,78 @@ sase bead return <this-bead-id> -o done -s '<one line, at most 160 characters>' 
 
 When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcomes are done, partial, or declined.
 
+## Notes
+
+[2026-12-27T22:51:10Z · bob-dispatch] Bob task updated
+
+\```text
++ Note: Make sure you also keep nightly_release_agent in mind (find the corresponding research files in the research sidecar repo) as well. I think I'm liking that report so far, so it might be follow-up work.
+\```
+
+The Bob Task section is the current version.
+
+[2026-12-27T22:56:38Z · bob-dispatch] Bob task updated
+
+\```text
++ Note: The corresponding ref task might link better, so I'm including that too: “Should a nightly agent release sase, instead of PR-only mode or a dev branch?”
+\```
+
+The Bob Task section is the current version.
+
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["sase-264: Implement the sase release train! [open]"]
+    n0["sase-264: Implement the sase release train! [in_progress]"]
+    n1["sase-264.1: Ship sase 0.20.0 from a frozen commit, then script the release train [in_progress]"]
+    n2["sase-264.1.1: Make the PyPI confirm jobs able to pass [closed]"]
+    n3["sase-264.1.2: Freeze the 0.20.0 candidate and rehearse it [in_progress]"]
+    n4["sase-264.1.3: Tag, publish, and prove 0.20.0 [in_progress]"]
+    n5["sase-264.1.4: Copy the version bump to master [in_progress]"]
+    n6["sase-264.1.5: Script the frozen-commit release [in_progress]"]
+    n0 --> n1
+    n1 --> n2
+    n1 --> n3
+    n1 --> n4
+    n1 --> n5
+    n1 --> n6
+    n2 -.-> n3
+    n3 -.-> n4
+    n4 -.-> n5
+    n5 -.-> n6
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-264.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-264.1.1/README.md) | [sase-264.1.1](sase-264.1.1.md) | 1 |
+| [bbugyi200.athena.sase-264.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-264.1.2/README.md) | [sase-264.1.2](sase-264.1.2.md) | 0 |
+| [bbugyi200.athena.sase-264.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-264.1.3/README.md) | [sase-264.1.3](sase-264.1.3.md) | 0 |
+| [bbugyi200.athena.sase-264.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-264.1.4/README.md) | [sase-264.1.4](sase-264.1.4.md) | 0 |
+| [bbugyi200.athena.sase-264.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-264.1.5/README.md) | [sase-264.1.5](sase-264.1.5.md) | 0 |
+| [bbugyi200.athena.sase-264.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-264.1.land/README.md) | [sase-264.1](sase-264.1.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`c3bc6d6`](https://github.com/sase-org/sase/commit/c3bc6d61d412d185af52f2585c02620c602fadb3) | fix(release): verify isolated PyPI installs after publish and resume | [sase-264.1.1](sase-264.1.1.md) | 2026-12-27 21:45:58 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-264.cld][1] | Read the task brief this research serves | 1 |
+| read-by | [agent:sase-264.final][2] | Lead research: confirm the Bob task and feedback | 1 |
+| read-by | [agent:sase-264.gem][3] | Inspect task brief and linked tasks for release train research | 1 |
+| read-by | [agent:sase-264.grk][4] | Load the release-train task brief and linked context | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-264.cld/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-264.final/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-264.gem/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-264.grk/README.md
+
+<!-- sase:referenced-by:end -->
