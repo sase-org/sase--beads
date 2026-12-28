@@ -13,7 +13,7 @@ tui: fold runs under their standing task in the Beads list, show its state and n
 
 ## Dependencies
 
-- **Depends on:** [sase-26h.1.4](sase-26h.1.4.md) ◐ · ⧖ 2026-12-27
+- **Depends on:** [sase-26h.1.4](sase-26h.1.4.md) ✓ · ⧖ 2026-12-27
 
 ## Agents
 

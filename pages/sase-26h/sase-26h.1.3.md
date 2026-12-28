@@ -32,3 +32,15 @@ core-jobs: in sase-core, accept the standing and runs job keys, let a job result
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@6304777`](https://github.com/sase-org/sase-core/commit/6304777978b08080fb6e642816f37195527dd2ff) | feat(axe-chop): validate standing job findings and decide run starts and verdicts | [sase-26h.1.3](sase-26h.1.3.md) | 2026-12-28 01:25:18 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-26h.1.3][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.3/README.md
+
+<!-- sase:referenced-by:end -->

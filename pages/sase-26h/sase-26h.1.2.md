@@ -21,7 +21,7 @@ core-beads: in sase-core, add the rules for standing tasks and runs: one open ru
 
 ## Dependencies
 
-- **Blocks:** [sase-26h.1.4](sase-26h.1.4.md) ◐ · ⧖ 2026-12-27
+- **Blocks:** [sase-26h.1.4](sase-26h.1.4.md) ✓ · ⧖ 2026-12-27
 
 ## Agents
 
@@ -34,3 +34,15 @@ core-beads: in sase-core, add the rules for standing tasks and runs: one open ru
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@0e5a669`](https://github.com/sase-org/sase-core/commit/0e5a6694caad2d88738f8fee5a9daad4cdd89b48) | feat(bead): enforce standing task and run lifecycles | [sase-26h.1.2](sase-26h.1.2.md) | 2026-12-28 01:33:15 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-26h.1.2][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.2/README.md
+
+<!-- sase:referenced-by:end -->

@@ -13,7 +13,7 @@ observe: make toobig_split report every oversized file as a finding, then turn o
 
 ## Dependencies
 
-- **Depends on:** [sase-26h.1.1](sase-26h.1.1.md) ◐ · ⧖ 2026-12-27
+- **Depends on:** [sase-26h.1.1](sase-26h.1.1.md) ✓ · ⧖ 2026-12-27
 - **Blocks:** [sase-26h.1.11](sase-26h.1.11.md) ◐ · ⧖ 2026-12-27
 - **Depends on:** [sase-26h.1.6](sase-26h.1.6.md) ◐ · ⧖ 2026-12-27
 
