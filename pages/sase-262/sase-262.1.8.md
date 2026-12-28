@@ -37,3 +37,15 @@ docs: document the rule, settings, surfaces, and precedence, and correct the rou
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`b8077c8`](https://github.com/sase-org/sase/commit/b8077c8fa2c6d36e7466f130653454c3e6848c5b) | docs(usage): explain weekly pacing, model overrides and launch reservations | [sase-262.1.8](sase-262.1.8.md) | 2026-12-28 03:01:12 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-262.1.8][1] | Verify current phase scope, recorded test follow-up and any changes before completion | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-262.1.8/README.md
+
+<!-- sase:referenced-by:end -->
