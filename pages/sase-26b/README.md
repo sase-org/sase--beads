@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-26b
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** medium
-**Created:** 2026-12-27 20:32:36 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-26b` · **Size:** medium
+**Created:** 2026-12-27 20:32:36 EST · **Closed:** 2026-12-27 20:49:45 EST
 
 ## Bob Task
 
@@ -40,9 +40,25 @@ sase bead return <this-bead-id> -o partial -s '<one line, at most 160 characters
 
 A done close without a return is refused while you are still alive. One without an answer is refused too, and shows as Failed (`no answer`).
 
+## Notes
+
+[2026-12-28T01:49:45Z · sase-26b] Verified by running SASE's macro expander and task-block compiler on six forms of the macro; no agents were launched. Report registered as research:202612/research_and_plan_wrapper_macro.md. The answer is on the Bob task.
+
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["sase-26b: Is there any way for me to define a macro, named `#research_and_plan`, currently that allows me to define it as `#research_swarm(lead_model=@xxlarge,gemini=tru… [open]"]
+    n0["sase-26b: Is there any way for me to define a macro, named `#research_and_plan`, currently that allows me to define it as `#research_swarm(lead_model=@xxlarge,gemini=tru… [closed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.sase-26b](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-26b/README.md) | [sase-26b](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase--research | [`sase--research@1e25882`](https://github.com/sase-org/sase--research/commit/1e25882ccd77bc128bd86899f6de81f06543315d) | docs(research): explain how a macro can wrap #research\_swarm | [sase-26b](README.md) | 2026-12-27 20:50:48 EST |
