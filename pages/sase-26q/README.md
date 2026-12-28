@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / sase-26q
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-26q` · **Size:** large
 **Created:** 2026-12-28 13:14:58 EST
 
 ## Bob Task
@@ -40,5 +40,17 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["sase-26q: Silence all bead notifications in the TUI on all machines but my macbook! [open]"]
+    n0["sase-26q: Silence all bead notifications in the TUI on all machines but my macbook! [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-26q](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26q.md) | [sase-26q](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| chezmoi | [`chezmoi@5acf2cd`](https://github.com/bbugyi200/dotfiles/commit/5acf2cda35671b2bbe856473946d4ab1368ec5b3) | feat(sase): announce bead notifications only on the MacBook | [sase-26q](README.md) | 2026-12-28 13:42:03 EST |
