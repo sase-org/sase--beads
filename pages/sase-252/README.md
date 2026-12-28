@@ -172,8 +172,8 @@ flowchart TD
 | [bbugyi200.athena.sase-252.1.7.1.10](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.10/README.md) | [sase-252.1.7.1.10](sase-252.1.7.1.10.md) | 0 |
 | [bbugyi200.athena.sase-252.1.7.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.2/README.md) | [sase-252.1.7.1.2](sase-252.1.7.1.2.md) | 1 |
 | [bbugyi200.athena.sase-252.1.7.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.3/README.md) | [sase-252.1.7.1.3](sase-252.1.7.1.3.md) | 2 |
-| [bbugyi200.athena.sase-252.1.7.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.4/README.md) | [sase-252.1.7.1.4](sase-252.1.7.1.4.md) | 1 |
-| [bbugyi200.athena.sase-252.1.7.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.5/README.md) | [sase-252.1.7.1.5](sase-252.1.7.1.5.md) | 1 |
+| [bbugyi200.athena.sase-252.1.7.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.4/README.md) | [sase-252.1.7.1.4](sase-252.1.7.1.4.md) | 2 |
+| [bbugyi200.athena.sase-252.1.7.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.5/README.md) | [sase-252.1.7.1.5](sase-252.1.7.1.5.md) | 2 |
 | [bbugyi200.athena.sase-252.1.7.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.6/README.md) | [sase-252.1.7.1.6](sase-252.1.7.1.6.md) | 0 |
 | [bbugyi200.athena.sase-252.1.7.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.7/README.md) | [sase-252.1.7.1.7](sase-252.1.7.1.7.md) | 0 |
 | [bbugyi200.athena.sase-252.1.7.1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.8/README.md) | [sase-252.1.7.1.8](sase-252.1.7.1.8.md) | 0 |
@@ -215,7 +215,9 @@ flowchart TD
 | sase-core | [`sase-core@1b483da`](https://github.com/sase-org/sase-core/commit/1b483da5d7955f3479cf8abeb241b94d7bbeda0a) | feat(machine-restart)!: bind continuation to a verified reboot hold | [sase-252.1.7.1.3](sase-252.1.7.1.3.md) | 2026-12-27 21:14:02 EST |
 | sase | [`c2ae808`](https://github.com/sase-org/sase/commit/c2ae808a120f36837be62d2cc97089c5e19f9787) | feat(reboot): expose pause and resume decisions and validate carried turns | [sase-252.1.7.1.3](sase-252.1.7.1.3.md) | 2026-12-27 21:16:11 EST |
 | sase-core | [`sase-core@20ea2b8`](https://github.com/sase-org/sase-core/commit/20ea2b84169fa6a164d251d4a1e649823ea68e49) | feat(reboot): preserve pending pauses in status and fleet projections | [sase-252.1.7.1.4](sase-252.1.7.1.4.md) | 2026-12-28 00:19:53 EST |
+| sase | [`8dd3b15`](https://github.com/sase-org/sase/commit/8dd3b15ebebf4ffbf6ee629d0aaf740f6c2e943d) | feat(reboot): show paused agents in ACE, CLI and mobile views | [sase-252.1.7.1.4](sase-252.1.7.1.4.md) | 2026-12-28 00:21:48 EST |
 | sase-core | [`sase-core@3cbc444`](https://github.com/sase-org/sase-core/commit/3cbc444525414d5b4de6ba5df6d848d308069ada) | feat(hijack): describe same-boot restart pauses in continuation prompts | [sase-252.1.7.1.5](sase-252.1.7.1.5.md) | 2026-12-28 00:59:44 EST |
+| sase | [`32c964c`](https://github.com/sase-org/sase/commit/32c964c542cb0134f2d95ab80aace5708a4e1140) | feat(reboot): pause exact agent turns and verify workspace custody | [sase-252.1.7.1.5](sase-252.1.7.1.5.md) | 2026-12-28 01:01:34 EST |
 
 <!-- sase:referenced-by:start -->
 

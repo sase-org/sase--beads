@@ -28,10 +28,11 @@ hold: provide an idempotent pause operation for a running turn or one from an en
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-252.1.7.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.5/README.md) | [sase-252.1.7.1.5](sase-252.1.7.1.5.md) | 1 |
+| [bbugyi200.athena.sase-252.1.7.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.5/README.md) | [sase-252.1.7.1.5](sase-252.1.7.1.5.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@3cbc444`](https://github.com/sase-org/sase-core/commit/3cbc444525414d5b4de6ba5df6d848d308069ada) | feat(hijack): describe same-boot restart pauses in continuation prompts | [sase-252.1.7.1.5](sase-252.1.7.1.5.md) | 2026-12-28 00:59:44 EST |
+| sase | [`32c964c`](https://github.com/sase-org/sase/commit/32c964c542cb0134f2d95ab80aace5708a4e1140) | feat(reboot): pause exact agent turns and verify workspace custody | [sase-252.1.7.1.5](sase-252.1.7.1.5.md) | 2026-12-28 01:01:34 EST |
