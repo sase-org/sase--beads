@@ -35,7 +35,7 @@ Prior close: 2026-12-28T08:29:35Z · done.
 
 - **Depends on:** [sase-26h.1.2](sase-26h.1.2.md) ✓ · ⧖ 2026-12-27
 - **Blocks:** [sase-26h.1.5](sase-26h.1.5.md) ◐ · ⧖ 2026-12-27
-- **Blocks:** [sase-26h.1.8](sase-26h.1.8.md) ◐ · ⧖ 2026-12-27
+- **Blocks:** [sase-26h.1.8](sase-26h.1.8.md) ✓ · ⧖ 2026-12-27
 
 ## Agents
 
@@ -48,3 +48,15 @@ Prior close: 2026-12-28T08:29:35Z · done.
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`d8dad2f`](https://github.com/sase-org/sase/commit/d8dad2f9969528c6d6ee53bc6765a8f5cff689c9) | feat(standing): manage standing tasks and display scheduled run history | [sase-26h.1.4](sase-26h.1.4.md) | 2026-12-28 12:32:39 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-26h.1.4][1] | Check all notes for landing evidence | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.4/README.md
+
+<!-- sase:referenced-by:end -->

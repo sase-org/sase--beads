@@ -21,3 +21,15 @@ start: add sase standing check and start; a person's start runs now, and an agen
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-26h.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.7/README.md) | [sase-26h.1.7](sase-26h.1.7.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-26h.1.4][1] | Check sibling landing state for phase 4 | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.4/README.md
+
+<!-- sase:referenced-by:end -->

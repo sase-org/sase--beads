@@ -155,7 +155,7 @@ flowchart TD
     n10["sase-26h.1.5: Record a run, then launch its agents [in_progress]"]
     n11["sase-26h.1.6: Check again, settle the run, and apply the brakes [in_progress]"]
     n12["sase-26h.1.7: Check or start a standing task on request [in_progress]"]
-    n13["sase-26h.1.8: Standing tasks in the TUI [in_progress]"]
+    n13["sase-26h.1.8: Standing tasks in the TUI [closed]"]
     n14["sase-26h.1.9: Runs you review in Obsidian [in_progress]"]
     n0 --> n1
     n1 --> n2
@@ -203,7 +203,7 @@ flowchart TD
 | [bbugyi200.athena.sase-26h.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.5/README.md) | [sase-26h.1.5](sase-26h.1.5.md) | 0 |
 | [bbugyi200.athena.sase-26h.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.6/README.md) | [sase-26h.1.6](sase-26h.1.6.md) | 0 |
 | [bbugyi200.athena.sase-26h.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.7/README.md) | [sase-26h.1.7](sase-26h.1.7.md) | 0 |
-| [bbugyi200.athena.sase-26h.1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.8/README.md) | [sase-26h.1.8](sase-26h.1.8.md) | 0 |
+| [bbugyi200.athena.sase-26h.1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.8/README.md) | [sase-26h.1.8](sase-26h.1.8.md) | 1 |
 | [bbugyi200.athena.sase-26h.1.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.9/README.md) | [sase-26h.1.9](sase-26h.1.9.md) | 0 |
 | [bbugyi200.athena.sase-26h.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.land/README.md) | [sase-26h.1](sase-26h.1.md) | 0 |
 
@@ -214,6 +214,7 @@ flowchart TD
 | sase-core | [`sase-core@6304777`](https://github.com/sase-org/sase-core/commit/6304777978b08080fb6e642816f37195527dd2ff) | feat(axe-chop): validate standing job findings and decide run starts and verdicts | [sase-26h.1.3](sase-26h.1.3.md) | 2026-12-28 01:25:18 EST |
 | sase-core | [`sase-core@0e5a669`](https://github.com/sase-org/sase-core/commit/0e5a6694caad2d88738f8fee5a9daad4cdd89b48) | feat(bead): enforce standing task and run lifecycles | [sase-26h.1.2](sase-26h.1.2.md) | 2026-12-28 01:33:15 EST |
 | sase | [`d8dad2f`](https://github.com/sase-org/sase/commit/d8dad2f9969528c6d6ee53bc6765a8f5cff689c9) | feat(standing): manage standing tasks and display scheduled run history | [sase-26h.1.4](sase-26h.1.4.md) | 2026-12-28 12:32:39 EST |
+| sase | [`9bbfdd4`](https://github.com/sase-org/sase/commit/9bbfdd4b736140571ad6fc3ea85dab3821cb5a04) | feat(tui): show standing tasks and their runs in the Beads pane | [sase-26h.1.8](sase-26h.1.8.md) | 2026-12-28 14:24:21 EST |
 
 <!-- sase:referenced-by:start -->
 

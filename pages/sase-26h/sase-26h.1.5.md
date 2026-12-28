@@ -22,3 +22,15 @@ record: make the scheduler record a run before it launches agents, tie every age
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-26h.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.5/README.md) | [sase-26h.1.5](sase-26h.1.5.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-26h.1.4][1] | Check sibling landing state for phase 4 | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.4/README.md
+
+<!-- sase:referenced-by:end -->
