@@ -31,10 +31,11 @@ launch-control: add the usage pacing section, paced alias rows, the explanation 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-262.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-262.1.5/README.md) | [sase-262.1.5](sase-262.1.5.md) | 1 |
+| [bbugyi200.athena.sase-262.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-262.1.5/README.md) | [sase-262.1.5](sase-262.1.5.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@defa23f`](https://github.com/sase-org/sase-core/commit/defa23ff6e8204573919c8ea47a71fb97eebb058) | feat(provider): clear a disable only if it matches the reviewed record | [sase-262.1.5](sase-262.1.5.md) | 2026-12-28 01:30:59 EST |
+| sase | [`763fc92`](https://github.com/sase-org/sase/commit/763fc926e3c36c8256fd38f1519a26729add415a) | feat(ace): show usage pacing and confirm handover in Launch Control | [sase-262.1.5](sase-262.1.5.md) | 2026-12-28 01:32:35 EST |

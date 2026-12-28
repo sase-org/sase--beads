@@ -27,7 +27,13 @@ alerts: notify once per weekly window when a top provider reaches its reserve, a
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-262.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-262.1.7/README.md) | [sase-262.1.7](sase-262.1.7.md) | 0 |
+| [bbugyi200.athena.sase-262.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-262.1.7/README.md) | [sase-262.1.7](sase-262.1.7.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`24a4689`](https://github.com/sase-org/sase/commit/24a46895d9dabcf3a2f761f9fcf00ceacdebbc4e) | feat(usage): notify once per weekly reserve and diagnose blocked pacing | [sase-262.1.7](sase-262.1.7.md) | 2026-12-27 23:36:43 EST |
 
 <!-- sase:referenced-by:start -->
 
