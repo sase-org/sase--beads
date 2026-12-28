@@ -17,7 +17,7 @@ core: add the pure pacing rule, its config validation, the Python bindings, and 
 
 ## Dependencies
 
-- **Blocks:** [sase-262.1.2](sase-262.1.2.md) ◐ · ⧖ 2026-12-27
+- **Blocks:** [sase-262.1.2](sase-262.1.2.md) ✓ · ⧖ 2026-12-27
 
 ## Agents
 
@@ -30,3 +30,15 @@ core: add the pure pacing rule, its config validation, the Python bindings, and 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@d8e891b`](https://github.com/sase-org/sase-core/commit/d8e891bb49dd198b09cf5367ced484de2cbbd644) | feat(provider-usage): pace size alias choices against weekly allowances | [sase-262.1.1](sase-262.1.1.md) | 2026-12-27 18:47:43 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-262.1.1][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-262.1.1/README.md
+
+<!-- sase:referenced-by:end -->

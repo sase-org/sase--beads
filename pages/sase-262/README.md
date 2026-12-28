@@ -67,7 +67,7 @@ flowchart TD
     n0["sase-262: Automatic Usage-based Model Alias Management [in_progress]"]
     n1["sase-262.1: Usage pacing: let weekly allowance pick the model behind a size alias [in_progress]"]
     n2["sase-262.1.1: Pacing rule in sase-core [closed]"]
-    n3["sase-262.1.2: Settings and sase usage pace [in_progress]"]
+    n3["sase-262.1.2: Settings and sase usage pace [closed]"]
     n4["sase-262.1.3: Paced alias resolution [in_progress]"]
     n5["sase-262.1.4: Decide when the agent starts [in_progress]"]
     n6["sase-262.1.5: Launch Control section and hand over [in_progress]"]
@@ -105,9 +105,8 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.research.sase-262.gem](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-262.gem/README.md) | [sase-262](README.md) | 1 |
 | [bbugyi200.athena.sase-262.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-262.1.1/README.md) | [sase-262.1.1](sase-262.1.1.md) | 1 |
-| [bbugyi200.athena.sase-262.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-262.1.2/README.md) | [sase-262.1.2](sase-262.1.2.md) | 0 |
+| [bbugyi200.athena.sase-262.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-262.1.2/README.md) | [sase-262.1.2](sase-262.1.2.md) | 1 |
 | [bbugyi200.athena.sase-262.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-262.1.3/README.md) | [sase-262.1.3](sase-262.1.3.md) | 0 |
 | [bbugyi200.athena.sase-262.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-262.1.4/README.md) | [sase-262.1.4](sase-262.1.4.md) | 0 |
 | [bbugyi200.athena.sase-262.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-262.1.5/README.md) | [sase-262.1.5](sase-262.1.5.md) | 0 |
@@ -121,8 +120,8 @@ flowchart TD
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase--research | [`sase--research@a4e8c4a`](https://github.com/sase-org/sase--research/commit/a4e8c4aad075ae1758ea3ea93e60fc8bc56a33a3) | docs(research): add gem design research for automatic usage-based model alias management (sase-262) | [sase-262](README.md) | 2026-12-27 16:14:43 EST |
 | sase-core | [`sase-core@d8e891b`](https://github.com/sase-org/sase-core/commit/d8e891bb49dd198b09cf5367ced484de2cbbd644) | feat(provider-usage): pace size alias choices against weekly allowances | [sase-262.1.1](sase-262.1.1.md) | 2026-12-27 18:47:43 EST |
+| sase | [`670db69`](https://github.com/sase-org/sase/commit/670db69ab501c714718f438000807da85bcf6474) | feat(usage): preview size alias picks from weekly provider allowances | [sase-262.1.2](sase-262.1.2.md) | 2026-12-27 20:02:22 EST |
 
 <!-- sase:referenced-by:start -->
 
