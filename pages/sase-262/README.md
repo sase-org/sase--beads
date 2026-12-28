@@ -72,7 +72,7 @@ flowchart TD
     n5["sase-262.1.4: Decide when the agent starts [in_progress]"]
     n6["sase-262.1.5: Launch Control section and hand over [in_progress]"]
     n7["sase-262.1.6: Status row, completion, and Context card [in_progress]"]
-    n8["sase-262.1.7: Reserve notification and doctor check [in_progress]"]
+    n8["sase-262.1.7: Reserve notification and doctor check [closed]"]
     n9["sase-262.1.8: Documentation [in_progress]"]
     n10["sase-262.1.9: Bryan's configuration [in_progress]"]
     n0 --> n1
@@ -111,7 +111,7 @@ flowchart TD
 | [bbugyi200.athena.sase-262.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-262.1.4/README.md) | [sase-262.1.4](sase-262.1.4.md) | 0 |
 | [bbugyi200.athena.sase-262.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-262.1.5/README.md) | [sase-262.1.5](sase-262.1.5.md) | 0 |
 | [bbugyi200.athena.sase-262.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-262.1.6/README.md) | [sase-262.1.6](sase-262.1.6.md) | 0 |
-| [bbugyi200.athena.sase-262.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-262.1.7/README.md) | [sase-262.1.7](sase-262.1.7.md) | 0 |
+| [bbugyi200.athena.sase-262.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-262.1.7/README.md) | [sase-262.1.7](sase-262.1.7.md) | 1 |
 | [bbugyi200.athena.sase-262.1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-262.1.8/README.md) | [sase-262.1.8](sase-262.1.8.md) | 0 |
 | [bbugyi200.athena.sase-262.1.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-262.1.9/README.md) | [sase-262.1.9](sase-262.1.9.md) | 0 |
 | [bbugyi200.athena.sase-262.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-262.1.land/README.md) | [sase-262.1](sase-262.1.md) | 0 |
@@ -123,6 +123,7 @@ flowchart TD
 | sase-core | [`sase-core@d8e891b`](https://github.com/sase-org/sase-core/commit/d8e891bb49dd198b09cf5367ced484de2cbbd644) | feat(provider-usage): pace size alias choices against weekly allowances | [sase-262.1.1](sase-262.1.1.md) | 2026-12-27 18:47:43 EST |
 | sase | [`670db69`](https://github.com/sase-org/sase/commit/670db69ab501c714718f438000807da85bcf6474) | feat(usage): preview size alias picks from weekly provider allowances | [sase-262.1.2](sase-262.1.2.md) | 2026-12-27 20:02:22 EST |
 | sase | [`63ce7af`](https://github.com/sase-org/sase/commit/63ce7afed2a543113ea45438f1f7500b2797850d) | feat(usage): route size aliases by weekly allowance when pacing is enabled | [sase-262.1.3](sase-262.1.3.md) | 2026-12-27 22:23:36 EST |
+| sase | [`24a4689`](https://github.com/sase-org/sase/commit/24a46895d9dabcf3a2f761f9fcf00ceacdebbc4e) | feat(usage): notify once per weekly reserve and diagnose blocked pacing | [sase-262.1.7](sase-262.1.7.md) | 2026-12-27 23:36:43 EST |
 
 <!-- sase:referenced-by:start -->
 

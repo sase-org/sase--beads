@@ -22,7 +22,7 @@ routing: add the enabled setting and apply the rule in alias resolution, so laun
 - **Depends on:** [sase-262.1.2](sase-262.1.2.md) ✓ · ⧖ 2026-12-27
 - **Blocks:** [sase-262.1.4](sase-262.1.4.md) ◐ · ⧖ 2026-12-27
 - **Blocks:** [sase-262.1.5](sase-262.1.5.md) ◐ · ⧖ 2026-12-27
-- **Blocks:** [sase-262.1.7](sase-262.1.7.md) ◐ · ⧖ 2026-12-27
+- **Blocks:** [sase-262.1.7](sase-262.1.7.md) ✓ · ⧖ 2026-12-27
 
 ## Agents
 
@@ -35,3 +35,15 @@ routing: add the enabled setting and apply the rule in alias resolution, so laun
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`63ce7af`](https://github.com/sase-org/sase/commit/63ce7afed2a543113ea45438f1f7500b2797850d) | feat(usage): route size aliases by weekly allowance when pacing is enabled | [sase-262.1.3](sase-262.1.3.md) | 2026-12-27 22:23:36 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-262.1.3][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-262.1.3/README.md
+
+<!-- sase:referenced-by:end -->
