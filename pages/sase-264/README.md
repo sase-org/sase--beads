@@ -6,6 +6,20 @@
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-264.plan` · **Size:** large
 **Created:** 2026-12-27 17:43:24 EST
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:sase-26h][1] | sase-26h — mentions → sase-264 |
+
+_Plus 9 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-26h/README.md
+
+<!-- sase:links:end -->
+
 ## Bob Task
 
 Implement the sase release train!  
@@ -98,7 +112,7 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-264.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-264.1.1/README.md) | [sase-264.1.1](sase-264.1.1.md) | 1 |
-| [bbugyi200.athena.sase-264.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-264.1.2/README.md) | [sase-264.1.2](sase-264.1.2.md) | 0 |
+| [bbugyi200.athena.sase-264.1.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-264.1.2.md) | [sase-264.1.2](sase-264.1.2.md) | 1 |
 | [bbugyi200.athena.sase-264.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-264.1.3/README.md) | [sase-264.1.3](sase-264.1.3.md) | 0 |
 | [bbugyi200.athena.sase-264.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-264.1.4/README.md) | [sase-264.1.4](sase-264.1.4.md) | 0 |
 | [bbugyi200.athena.sase-264.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-264.1.5/README.md) | [sase-264.1.5](sase-264.1.5.md) | 0 |
@@ -109,6 +123,7 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`c3bc6d6`](https://github.com/sase-org/sase/commit/c3bc6d61d412d185af52f2585c02620c602fadb3) | fix(release): verify isolated PyPI installs after publish and resume | [sase-264.1.1](sase-264.1.1.md) | 2026-12-27 21:45:58 EST |
+| sase | [`cb5a370`](https://github.com/sase-org/sase/commit/cb5a3708e2961216fbb80388ee4f5a6c1039412e) | fix(ci): allow 150 minutes for Python 3.12 release coverage | [sase-264.1.2](sase-264.1.2.md) | 2026-12-28 09:38:52 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -120,10 +135,20 @@ flowchart TD
 | read-by | [agent:sase-264.final][2] | Lead research: confirm the Bob task and feedback | 1 |
 | read-by | [agent:sase-264.gem][3] | Inspect task brief and linked tasks for release train research | 1 |
 | read-by | [agent:sase-264.grk][4] | Load the release-train task brief and linked context | 1 |
+| read-by | [agent:sase-26h.cdx][5] | Assess completed integration points, release train and template constraints | 1 |
+| read-by | [agent:sase-26h.cld][6] | Recurring task research | 1 |
+| read-by | [agent:sase-26h.final][7] | Context for the standing-task consolidated report | 1 |
+| read-by | [agent:sase-26h.gem][8] | Read sase-26h and linked sase beads for recurring task design | 1 |
+| read-by | [agent:sase-26h.grk][9] | Read linked beads that constrain standing-order design | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-264.cld/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-264.final/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-264.gem/README.md
 [4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-264.grk/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.cdx/README.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.cld/README.md
+[7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.final/README.md
+[8]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.gem/README.md
+[9]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.grk/README.md
 
 <!-- sase:referenced-by:end -->

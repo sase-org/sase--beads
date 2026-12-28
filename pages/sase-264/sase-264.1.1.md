@@ -90,3 +90,15 @@ exact install reports the manifest core 0.42.6
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`c3bc6d6`](https://github.com/sase-org/sase/commit/c3bc6d61d412d185af52f2585c02620c602fadb3) | fix(release): verify isolated PyPI installs after publish and resume | [sase-264.1.1](sase-264.1.1.md) | 2026-12-27 21:45:58 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-264.1.1][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-264.1.1/README.md
+
+<!-- sase:referenced-by:end -->
