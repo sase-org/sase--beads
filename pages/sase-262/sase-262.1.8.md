@@ -13,7 +13,7 @@ docs: document the rule, settings, surfaces, and precedence, and correct the rou
 
 ## Dependencies
 
-- **Depends on:** [sase-262.1.4](sase-262.1.4.md) ◐ · ⧖ 2026-12-27
+- **Depends on:** [sase-262.1.4](sase-262.1.4.md) ✓ · ⧖ 2026-12-27
 - **Depends on:** [sase-262.1.5](sase-262.1.5.md) ◐ · ⧖ 2026-12-27
 - **Depends on:** [sase-262.1.6](sase-262.1.6.md) ◐ · ⧖ 2026-12-27
 - **Depends on:** [sase-262.1.7](sase-262.1.7.md) ✓ · ⧖ 2026-12-27

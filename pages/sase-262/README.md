@@ -69,7 +69,7 @@ flowchart TD
     n2["sase-262.1.1: Pacing rule in sase-core [closed]"]
     n3["sase-262.1.2: Settings and sase usage pace [closed]"]
     n4["sase-262.1.3: Paced alias resolution [closed]"]
-    n5["sase-262.1.4: Decide when the agent starts [in_progress]"]
+    n5["sase-262.1.4: Decide when the agent starts [closed]"]
     n6["sase-262.1.5: Launch Control section and hand over [in_progress]"]
     n7["sase-262.1.6: Status row, completion, and Context card [in_progress]"]
     n8["sase-262.1.7: Reserve notification and doctor check [closed]"]
@@ -108,7 +108,7 @@ flowchart TD
 | [bbugyi200.athena.sase-262.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-262.1.1/README.md) | [sase-262.1.1](sase-262.1.1.md) | 1 |
 | [bbugyi200.athena.sase-262.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-262.1.2/README.md) | [sase-262.1.2](sase-262.1.2.md) | 1 |
 | [bbugyi200.athena.sase-262.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-262.1.3/README.md) | [sase-262.1.3](sase-262.1.3.md) | 1 |
-| [bbugyi200.athena.sase-262.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-262.1.4/README.md) | [sase-262.1.4](sase-262.1.4.md) | 0 |
+| [bbugyi200.athena.sase-262.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-262.1.4/README.md) | [sase-262.1.4](sase-262.1.4.md) | 1 |
 | [bbugyi200.athena.sase-262.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-262.1.5/README.md) | [sase-262.1.5](sase-262.1.5.md) | 0 |
 | [bbugyi200.athena.sase-262.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-262.1.6/README.md) | [sase-262.1.6](sase-262.1.6.md) | 0 |
 | [bbugyi200.athena.sase-262.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-262.1.7/README.md) | [sase-262.1.7](sase-262.1.7.md) | 1 |
@@ -124,6 +124,7 @@ flowchart TD
 | sase | [`670db69`](https://github.com/sase-org/sase/commit/670db69ab501c714718f438000807da85bcf6474) | feat(usage): preview size alias picks from weekly provider allowances | [sase-262.1.2](sase-262.1.2.md) | 2026-12-27 20:02:22 EST |
 | sase | [`63ce7af`](https://github.com/sase-org/sase/commit/63ce7afed2a543113ea45438f1f7500b2797850d) | feat(usage): route size aliases by weekly allowance when pacing is enabled | [sase-262.1.3](sase-262.1.3.md) | 2026-12-27 22:23:36 EST |
 | sase | [`24a4689`](https://github.com/sase-org/sase/commit/24a46895d9dabcf3a2f761f9fcf00ceacdebbc4e) | feat(usage): notify once per weekly reserve and diagnose blocked pacing | [sase-262.1.7](sase-262.1.7.md) | 2026-12-27 23:36:43 EST |
+| sase | [`6004c02`](https://github.com/sase-org/sase/commit/6004c025c55a29b829c4dcb12a58c5feeeb254cc) | feat(usage): finalize paced model reservations at runner admission | [sase-262.1.4](sase-262.1.4.md) | 2026-12-27 23:54:06 EST |
 
 <!-- sase:referenced-by:start -->
 

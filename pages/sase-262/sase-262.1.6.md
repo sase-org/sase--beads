@@ -13,7 +13,7 @@ surfaces: show the paced model beside the prompt and in model completion, and an
 
 ## Dependencies
 
-- **Depends on:** [sase-262.1.4](sase-262.1.4.md) ◐ · ⧖ 2026-12-27
+- **Depends on:** [sase-262.1.4](sase-262.1.4.md) ✓ · ⧖ 2026-12-27
 - **Blocks:** [sase-262.1.8](sase-262.1.8.md) ◐ · ⧖ 2026-12-27
 - **Blocks:** [sase-262.1.9](sase-262.1.9.md) ◐ · ⧖ 2026-12-27
 
