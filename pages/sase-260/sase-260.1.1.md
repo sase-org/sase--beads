@@ -21,7 +21,7 @@ core: expose project matching and automatic add checks through PyO3 and describe
 
 ## Dependencies
 
-- **Blocks:** [sase-260.1.2](sase-260.1.2.md) ◐ · ⧖ 2026-12-27
+- **Blocks:** [sase-260.1.2](sase-260.1.2.md) ✓ · ⧖ 2026-12-27
 
 ## Agents
 
@@ -34,3 +34,15 @@ core: expose project matching and automatic add checks through PyO3 and describe
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@1803e80`](https://github.com/sase-org/sase-core/commit/1803e804f4964265a52da8671d293d70d567295f) | feat(project-onboarding): match configured projects and guard automatic adds | [sase-260.1.1](sase-260.1.1.md) | 2026-12-28 02:30:55 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-260.1.1][1] | Confirm the integration note, phase status and review decisions before final verification | 3 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-260.1.1/README.md
+
+<!-- sase:referenced-by:end -->

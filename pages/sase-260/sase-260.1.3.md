@@ -13,7 +13,7 @@ setup: reuse the add engine under its locks, enforce launch-only restrictions, a
 
 ## Dependencies
 
-- **Depends on:** [sase-260.1.2](sase-260.1.2.md) ◐ · ⧖ 2026-12-27
+- **Depends on:** [sase-260.1.2](sase-260.1.2.md) ✓ · ⧖ 2026-12-27
 - **Blocks:** [sase-260.1.4](sase-260.1.4.md) ◐ · ⧖ 2026-12-27
 
 ## Agents
