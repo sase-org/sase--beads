@@ -20,7 +20,7 @@ preview: move the core pin, parse the preference and reserve settings, and ship 
 ## Dependencies
 
 - **Depends on:** [sase-262.1.1](sase-262.1.1.md) ✓ · ⧖ 2026-12-27
-- **Blocks:** [sase-262.1.3](sase-262.1.3.md) ◐ · ⧖ 2026-12-27
+- **Blocks:** [sase-262.1.3](sase-262.1.3.md) ✓ · ⧖ 2026-12-27
 
 ## Agents
 
@@ -33,3 +33,15 @@ preview: move the core pin, parse the preference and reserve settings, and ship 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`670db69`](https://github.com/sase-org/sase/commit/670db69ab501c714718f438000807da85bcf6474) | feat(usage): preview size alias picks from weekly provider allowances | [sase-262.1.2](sase-262.1.2.md) | 2026-12-27 20:02:22 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-262.1.2][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-262.1.2/README.md
+
+<!-- sase:referenced-by:end -->

@@ -38,7 +38,9 @@ core: add the pure pacing rule, its config validation, the Python bindings, and 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-262.1.1][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-262.1.2][2] | Locate the landed core binding revision and any integration constraints for preview | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-262.1.1/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-262.1.2/README.md
 
 <!-- sase:referenced-by:end -->

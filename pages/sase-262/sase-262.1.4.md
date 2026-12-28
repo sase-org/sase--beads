@@ -13,7 +13,7 @@ start-pick: make the queue-time model provisional, decide again once a runner sl
 
 ## Dependencies
 
-- **Depends on:** [sase-262.1.3](sase-262.1.3.md) ◐ · ⧖ 2026-12-27
+- **Depends on:** [sase-262.1.3](sase-262.1.3.md) ✓ · ⧖ 2026-12-27
 - **Blocks:** [sase-262.1.6](sase-262.1.6.md) ◐ · ⧖ 2026-12-27
 - **Blocks:** [sase-262.1.8](sase-262.1.8.md) ◐ · ⧖ 2026-12-27
 - **Blocks:** [sase-262.1.9](sase-262.1.9.md) ◐ · ⧖ 2026-12-27
