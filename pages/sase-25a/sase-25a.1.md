@@ -63,13 +63,14 @@ Follow-ups:
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.sase-25a.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.land/README.md) | [sase-25a.1](sase-25a.1.md) | 1 |
+| [bbugyi200.apollo.sase-25a.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.land/README.md) | [sase-25a.1](sase-25a.1.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`7979b4c`](https://github.com/sase-org/sase/commit/7979b4c34846ea7b2348046fd78ad7eae3bb52c5) | fix(doctor): accept telegram.group in place of the Telegram chat variables | [sase-25a.1](sase-25a.1.md) | 2026-12-27 21:07:16 EST |
+| sase-telegram | [`sase-telegram@eba00cf`](https://github.com/sase-org/sase-telegram/commit/eba00cfbd458ebbfa67959ae122c14e5da27e194) | docs(telegram): say that telegram.group replaces the chat variables | [sase-25a.1](sase-25a.1.md) | 2026-12-27 21:08:06 EST |
 
 <!-- sase:referenced-by:start -->
 
