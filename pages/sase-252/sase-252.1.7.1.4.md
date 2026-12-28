@@ -26,10 +26,11 @@ labels: project the reboot label through agent list, TUI rows, mobile and fleet 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-252.1.7.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.4/README.md) | [sase-252.1.7.1.4](sase-252.1.7.1.4.md) | 1 |
+| [bbugyi200.athena.sase-252.1.7.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.4/README.md) | [sase-252.1.7.1.4](sase-252.1.7.1.4.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@20ea2b8`](https://github.com/sase-org/sase-core/commit/20ea2b84169fa6a164d251d4a1e649823ea68e49) | feat(reboot): preserve pending pauses in status and fleet projections | [sase-252.1.7.1.4](sase-252.1.7.1.4.md) | 2026-12-28 00:19:53 EST |
+| sase | [`8dd3b15`](https://github.com/sase-org/sase/commit/8dd3b15ebebf4ffbf6ee629d0aaf740f6c2e943d) | feat(reboot): show paused agents in ACE, CLI and mobile views | [sase-252.1.7.1.4](sase-252.1.7.1.4.md) | 2026-12-28 00:21:48 EST |
