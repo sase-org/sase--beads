@@ -165,12 +165,12 @@ flowchart TD
 | [bbugyi200.athena.sase-252.1.5.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.6/README.md) | [sase-252.1.5.1.6](sase-252.1.5.1.6.md) | 2 |
 | [bbugyi200.athena.sase-252.1.5.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.7/README.md) | [sase-252.1.5.1.7](sase-252.1.5.1.7.md) | 2 |
 | [bbugyi200.athena.sase-252.1.5.1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.8/README.md) | [sase-252.1.5.1.8](sase-252.1.5.1.8.md) | 1 |
-| [bbugyi200.athena.sase-252.1.5.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.land/README.md) | [sase-252.1.5.1](sase-252.1.5.1.md) | 1 |
-| [bbugyi200.athena.sase-252.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.6/README.md) | [sase-252.1.6](sase-252.1.6.md) | 1 |
+| [bbugyi200.athena.sase-252.1.5.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.land/README.md) | [sase-252.1.5.1](sase-252.1.5.1.md) | 2 |
+| [bbugyi200.athena.sase-252.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.6/README.md) | [sase-252.1.6](sase-252.1.6.md) | 2 |
 | [bbugyi200.athena.sase-252.1.7](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-252.1.7.md) | [sase-252.1.7](sase-252.1.7.md) | 0 |
-| [bbugyi200.athena.sase-252.1.7.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.1/README.md) | [sase-252.1.7.1.1](sase-252.1.7.1.1.md) | 1 |
+| [bbugyi200.athena.sase-252.1.7.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.1/README.md) | [sase-252.1.7.1.1](sase-252.1.7.1.1.md) | 2 |
 | [bbugyi200.athena.sase-252.1.7.1.10](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.10/README.md) | [sase-252.1.7.1.10](sase-252.1.7.1.10.md) | 0 |
-| [bbugyi200.athena.sase-252.1.7.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.2/README.md) | [sase-252.1.7.1.2](sase-252.1.7.1.2.md) | 0 |
+| [bbugyi200.athena.sase-252.1.7.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.2/README.md) | [sase-252.1.7.1.2](sase-252.1.7.1.2.md) | 1 |
 | [bbugyi200.athena.sase-252.1.7.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.3/README.md) | [sase-252.1.7.1.3](sase-252.1.7.1.3.md) | 0 |
 | [bbugyi200.athena.sase-252.1.7.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.4/README.md) | [sase-252.1.7.1.4](sase-252.1.7.1.4.md) | 0 |
 | [bbugyi200.athena.sase-252.1.7.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.5/README.md) | [sase-252.1.7.1.5](sase-252.1.7.1.5.md) | 0 |
@@ -205,9 +205,13 @@ flowchart TD
 | sase-core | [`sase-core@cf5e6df`](https://github.com/sase-org/sase-core/commit/cf5e6df872f4d8b45e5a5f7e0c62e8fe3abbad80) | feat(machine-restart): keep agents down while recovery is off | [sase-252.1.5.1.7](sase-252.1.5.1.7.md) | 2026-12-27 06:24:48 EST |
 | sase | [`aca22bc`](https://github.com/sase-org/sase/commit/aca22bcc4aecf3e008f504b06deca8613d229386) | feat(reboot): bring waiting agents back after a restart | [sase-252.1.5.1.7](sase-252.1.5.1.7.md) | 2026-12-27 06:26:32 EST |
 | sase | [`c626591`](https://github.com/sase-org/sase/commit/c6265912243dca718448ed52459c1a110cdfccbe) | feat(reboot): prove the whole recovery after a restart, and document it | [sase-252.1.5.1.8](sase-252.1.5.1.8.md) | 2026-12-27 09:04:50 EST |
+| sase | [`9656c6a`](https://github.com/sase-org/sase/commit/9656c6a48e16b62a1c429d4b40632d8549885f78) | test(bead): keep a returning agent's bead from starting in another shape | [sase-252.1.5.1](sase-252.1.5.1.md) | 2026-12-27 15:03:29 EST |
 | sase--plans | [`sase--plans@f9f40f7`](https://github.com/sase-org/sase--plans/commit/f9f40f73f741f1efbcf16c287fa4c69919986999) | docs(plans): mark the waiting-agent recovery plan as done | [sase-252.1.5.1](sase-252.1.5.1.md) | 2026-12-27 15:04:49 EST |
+| sase | [`8759215`](https://github.com/sase-org/sase/commit/8759215df70a60a2e17fe4614d8eb3e864f7aa60) | feat(workspace): verify paused agents’ saved checkouts offline | [sase-252.1.7.1.2](sase-252.1.7.1.2.md) | 2026-12-27 18:08:36 EST |
 | sase-core | [`sase-core@d1ec1d4`](https://github.com/sase-org/sase-core/commit/d1ec1d4ac7dbb10fabe93e82dc892a9c221e37d0) | feat(agent-hijack): record whether a person or a restart holds a turn | [sase-252.1.7.1.1](sase-252.1.7.1.1.md) | 2026-12-27 18:35:12 EST |
+| sase | [`5e109df`](https://github.com/sase-org/sase/commit/5e109df8654da0753d123ae59f970051144a5f7f) | feat(reboot): tell a restart's hold from a personal hijack | [sase-252.1.7.1.1](sase-252.1.7.1.1.md) | 2026-12-27 18:37:03 EST |
 | sase-core | [`sase-core@7fa3c43`](https://github.com/sase-org/sase-core/commit/7fa3c43f6e1b0d6b8d9ce4fc828ca7fc998e3e03) | feat(continuation): say what follows a command that a restart cut off | [sase-252.1.6](sase-252.1.6.md) | 2026-12-27 20:42:47 EST |
+| sase | [`1d09173`](https://github.com/sase-org/sase/commit/1d091733117e937de39a47a6c27fbeff5ff1dc8b) | feat(reboot): hand a command that a restart cut off to its follow-up agent | [sase-252.1.6](sase-252.1.6.md) | 2026-12-27 20:45:34 EST |
 
 <!-- sase:referenced-by:start -->
 

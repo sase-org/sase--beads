@@ -35,13 +35,14 @@ Prompt: the reboot frame says that a restart interrupted the turn. For a restart
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-252.1.7.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.1/README.md) | [sase-252.1.7.1.1](sase-252.1.7.1.1.md) | 1 |
+| [bbugyi200.athena.sase-252.1.7.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.1/README.md) | [sase-252.1.7.1.1](sase-252.1.7.1.1.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@d1ec1d4`](https://github.com/sase-org/sase-core/commit/d1ec1d4ac7dbb10fabe93e82dc892a9c221e37d0) | feat(agent-hijack): record whether a person or a restart holds a turn | [sase-252.1.7.1.1](sase-252.1.7.1.1.md) | 2026-12-27 18:35:12 EST |
+| sase | [`5e109df`](https://github.com/sase-org/sase/commit/5e109df8654da0753d123ae59f970051144a5f7f) | feat(reboot): tell a restart's hold from a personal hijack | [sase-252.1.7.1.1](sase-252.1.7.1.1.md) | 2026-12-27 18:37:03 EST |
 
 <!-- sase:referenced-by:start -->
 

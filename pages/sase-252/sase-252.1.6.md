@@ -38,13 +38,14 @@ An earlier check of this turn (c7d0b82b05b520bc58ce3d0579ac406e) also hit the tr
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-252.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.6/README.md) | [sase-252.1.6](sase-252.1.6.md) | 1 |
+| [bbugyi200.athena.sase-252.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.6/README.md) | [sase-252.1.6](sase-252.1.6.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@7fa3c43`](https://github.com/sase-org/sase-core/commit/7fa3c43f6e1b0d6b8d9ce4fc828ca7fc998e3e03) | feat(continuation): say what follows a command that a restart cut off | [sase-252.1.6](sase-252.1.6.md) | 2026-12-27 20:42:47 EST |
+| sase | [`1d09173`](https://github.com/sase-org/sase/commit/1d091733117e937de39a47a6c27fbeff5ff1dc8b) | feat(reboot): hand a command that a restart cut off to its follow-up agent | [sase-252.1.6](sase-252.1.6.md) | 2026-12-27 20:45:34 EST |
 
 <!-- sase:referenced-by:start -->
 

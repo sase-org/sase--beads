@@ -47,12 +47,13 @@ FOLLOW-UPS:
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-252.1.5.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.land/README.md) | [sase-252.1.5.1](sase-252.1.5.1.md) | 1 |
+| [bbugyi200.athena.sase-252.1.5.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.land/README.md) | [sase-252.1.5.1](sase-252.1.5.1.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
+| sase | [`9656c6a`](https://github.com/sase-org/sase/commit/9656c6a48e16b62a1c429d4b40632d8549885f78) | test(bead): keep a returning agent's bead from starting in another shape | [sase-252.1.5.1](sase-252.1.5.1.md) | 2026-12-27 15:03:29 EST |
 | sase--plans | [`sase--plans@f9f40f7`](https://github.com/sase-org/sase--plans/commit/f9f40f73f741f1efbcf16c287fa4c69919986999) | docs(plans): mark the waiting-agent recovery plan as done | [sase-252.1.5.1](sase-252.1.5.1.md) | 2026-12-27 15:04:49 EST |
 
 <!-- sase:referenced-by:start -->
