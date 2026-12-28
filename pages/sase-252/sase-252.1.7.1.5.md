@@ -11,6 +11,12 @@
 
 hold: provide an idempotent pause operation for a running turn or one from an ended boot, using hijack settlement and verified snapshots.
 
+## Notes
+
+[2026-12-28T05:57:50Z · sase-252.1.7.1.5] PROPOSED FOLLOW-UP: Existing sase-21i tracks ambient Cargo scans exhausting the disk inventory test budget — sase tool run check ab8dfe93dba3f3f9e329c95c1e4dfd15 passed 72,322 with this one failure. A simulated slow du of CARGO_TARGET_DIR produced the same forgotten-cargo-target KeyError at tests/core/test_disk_footprint_inventory.py:99 on clean c2ae808a12 and this tree. Both passed at normal speed and clearing the Cargo paths also passed.
+
+[2026-12-28T05:58:22Z · sase-252.1.7.1.5] Implemented sase.reboot.pause.pause_turn(store, restart_id, turn) with durable restart custody, verified snapshot readback, precise save and stop outcomes, and same-boot continuation wording. Verified 33 pause tests including an isolated live process and fresh-process repair at nine checkpoints, 22 audit tests, and the full sase-core check 4616d9548d21770e4752b3751919f45e. Main check ab8dfe93dba3f3f9e329c95c1e4dfd15 passed all lint and 72,322 tests. Only the clean-base disk inventory failure tracked by sase-21i remained. Both assigned Justfile exemptions were removed and Symvision passed. Direct close saw both removed exemptions only on origin/master, so closure is requested with the primary host commit.
+
 ## Dependencies
 
 - **Depends on:** [sase-252.1.7.1.2](sase-252.1.7.1.2.md) ✓ · ⧖ 2026-12-27
@@ -22,4 +28,10 @@ hold: provide an idempotent pause operation for a running turn or one from an en
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-252.1.7.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.5/README.md) | [sase-252.1.7.1.5](sase-252.1.7.1.5.md) | 0 |
+| [bbugyi200.athena.sase-252.1.7.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.5/README.md) | [sase-252.1.7.1.5](sase-252.1.7.1.5.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@3cbc444`](https://github.com/sase-org/sase-core/commit/3cbc444525414d5b4de6ba5df6d848d308069ada) | feat(hijack): describe same-boot restart pauses in continuation prompts | [sase-252.1.7.1.5](sase-252.1.7.1.5.md) | 2026-12-28 00:59:44 EST |
