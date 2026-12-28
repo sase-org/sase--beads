@@ -17,6 +17,8 @@ rollback: coordinate ownership and bounded launch holds, reconcile interrupted p
 
 [2026-12-28T18:59:20Z · sase-252.1.8.1.4] One cancellation path for the caller and the job: own_reboot(store) (kernel lock, not kept by children), LaunchHold(owner, restart_id).arm()/renew(), and roll_back(owner, restart_id, reason=, seconds=). The job calls roll_back_abandoned. For sase-252.1.8.1.5: hold own_reboot across the whole operation, arm only after begin_restart and agent_listed are saved, collect pause workers before roll_back, call it again while finished is False, and reuse SHUTDOWN_SECONDS. Remove the LaunchHold and roll_back Justfile entries there. For sase-252.1.8.1.6: status -j gained note and next_step; the docs do not describe cancellation yet. sase-core changed too: agent_carried is legal while canceling and canceled, since otherwise an earlier manual hold could not be resumed after a canceled reboot, and agent_deferred can note an unfinished pause. The coordinated host commit must advance sase-core-revision.txt; verify at epic landing. Verified: 33 rollback tests (death at 11 pause steps, order window, changed boot, second cancel, manual resume race), 539 reboot/job/CLI/hold tests, 16 fakey tests including a SIGKILLed command with two racing jobs. sase-core check 8336b67277a314f413260bff8fbdaa01 passed; an earlier run under load hit the known flake sase-1vv. sase check cabffa4854b0b55ffc99d1f45445b884: 72577 passed, all lint stages passed, and 5 failures in tests/project_onboarding/test_configured.py from sase-github 0.2.12, already recorded on sase-252.1.8.1.2 and .3; all 8 tests there pass with linked 0.2.26. No sudo, no reboot, no real agent paused.
 
+[2026-12-28T20:27:49Z · sase-252.1.8.1.4] PROPOSED FOLLOW-UP: Make concurrent launches tolerate the .git/config lock — configure_primary_for_sharing (src/sase/workspace_provider/_git_objects_git.py) writes gc.pruneExpire to the shared primary checkout on each launch without a retry, so two simultaneous sase run calls can fail with "could not lock config file .git/config: File exists". Check 35e73557090deb68c9c4f8819c1fb45d (6 workers) failed tests/fakey/test_reboot_pause_e2e.py::test_a_lost_command_continues_its_agent_in_this_boot in launch_prompts this way: 1 failed, 72661 passed. The same staged tree f4fce3c0 then passed that test 4 of 4 times, and the whole file in run f18b88791a96e34186dcb27a1c35d9e6. This is the second sighting: sase-252.1.8.1.3 recorded the same error in test_reboot_e2e.py (check b5f181da228e8fe86d6f8c891e482416). No matching task found.
+
 ## Dependencies
 
 - **Depends on:** [sase-252.1.8.1.1](sase-252.1.8.1.1.md) ✓ · ⧖ 2026-12-28
@@ -41,7 +43,7 @@ rollback: coordinate ownership and bounded launch holds, reconcile interrupted p
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-252.1.8.1.4][1] | Confirm the close | 3 |
+| read-by | [agent:sase-252.1.8.1.4][1] | See phase-worker rules for recording follow-ups | 4 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8.1.4/README.md
 
