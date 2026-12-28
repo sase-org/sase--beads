@@ -54,10 +54,11 @@ FOLLOW-UP TRIAGE
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-262.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-262.1.land.md) | [sase-262.1](sase-262.1.md) | 1 |
+| [bbugyi200.athena.sase-262.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-262.1.land.md) | [sase-262.1](sase-262.1.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`25266b3`](https://github.com/sase-org/sase/commit/25266b39a806bb750105bd5e285a61141d34ac5b) | test(usage): cover queued model metadata reads and refresh Archive help | [sase-262.1](sase-262.1.md) | 2026-12-28 05:21:36 EST |
+| sase--plans | [`sase--plans@83891c5`](https://github.com/sase-org/sase--plans/commit/83891c54042616be02e2528b3bf5e173330596e6) | docs(plans): mark the usage pacing epic done | [sase-262.1](sase-262.1.md) | 2026-12-28 05:22:55 EST |

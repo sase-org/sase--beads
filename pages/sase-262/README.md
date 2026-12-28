@@ -115,7 +115,7 @@ flowchart TD
 | [bbugyi200.athena.sase-262.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-262.1.7/README.md) | [sase-262.1.7](sase-262.1.7.md) | 1 |
 | [bbugyi200.athena.sase-262.1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-262.1.8/README.md) | [sase-262.1.8](sase-262.1.8.md) | 1 |
 | [bbugyi200.athena.sase-262.1.9](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-262.1.9.md) | [sase-262.1.9](sase-262.1.9.md) | 1 |
-| [bbugyi200.athena.sase-262.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-262.1.land.md) | [sase-262.1](sase-262.1.md) | 1 |
+| [bbugyi200.athena.sase-262.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-262.1.land.md) | [sase-262.1](sase-262.1.md) | 2 |
 
 ## Commits
 
@@ -133,6 +133,7 @@ flowchart TD
 | chezmoi | [`chezmoi@5d4987a`](https://github.com/bbugyi200/dotfiles/commit/5d4987a042e352205c6bc59253302187e0c2defe) | feat(sase): enable weekly usage pacing with a 5% reserve | [sase-262.1.9](sase-262.1.9.md) | 2026-12-28 02:33:38 EST |
 | sase | [`b8077c8`](https://github.com/sase-org/sase/commit/b8077c8fa2c6d36e7466f130653454c3e6848c5b) | docs(usage): explain weekly pacing, model overrides and launch reservations | [sase-262.1.8](sase-262.1.8.md) | 2026-12-28 03:01:12 EST |
 | sase | [`25266b3`](https://github.com/sase-org/sase/commit/25266b39a806bb750105bd5e285a61141d34ac5b) | test(usage): cover queued model metadata reads and refresh Archive help | [sase-262.1](sase-262.1.md) | 2026-12-28 05:21:36 EST |
+| sase--plans | [`sase--plans@83891c5`](https://github.com/sase-org/sase--plans/commit/83891c54042616be02e2528b3bf5e173330596e6) | docs(plans): mark the usage pacing epic done | [sase-262.1](sase-262.1.md) | 2026-12-28 05:22:55 EST |
 
 <!-- sase:referenced-by:start -->
 
