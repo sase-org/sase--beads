@@ -35,3 +35,15 @@ cli: expose status, JSON and single or bulk resume through the shared recovery s
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`42c41c9`](https://github.com/sase-org/sase/commit/42c41c9c43bf2448ffccce476712a1d14476e9f7) | feat(reboot): inspect restarts and resume paused agents in place | [sase-252.1.7.1.8](sase-252.1.7.1.8.md) | 2026-12-28 04:48:30 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-252.1.7.1.8][1] | Confirm the closure conditions and check for any feedback before recording verification | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.8/README.md
+
+<!-- sase:referenced-by:end -->

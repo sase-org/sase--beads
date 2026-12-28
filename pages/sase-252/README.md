@@ -177,7 +177,7 @@ flowchart TD
 | [bbugyi200.athena.sase-252.1.7.1.6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-252.1.7.1.6.md) | [sase-252.1.7.1.6](sase-252.1.7.1.6.md) | 1 |
 | [bbugyi200.athena.sase-252.1.7.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.7/README.md) | [sase-252.1.7.1.7](sase-252.1.7.1.7.md) | 2 |
 | [bbugyi200.athena.sase-252.1.7.1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.8/README.md) | [sase-252.1.7.1.8](sase-252.1.7.1.8.md) | 1 |
-| [bbugyi200.athena.sase-252.1.7.1.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.9/README.md) | [sase-252.1.7.1.9](sase-252.1.7.1.9.md) | 0 |
+| [bbugyi200.athena.sase-252.1.7.1.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.9/README.md) | [sase-252.1.7.1.9](sase-252.1.7.1.9.md) | 1 |
 | [bbugyi200.athena.sase-252.1.7.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.land/README.md) | [sase-252.1.7.1](sase-252.1.7.1.md) | 0 |
 | [bbugyi200.athena.sase-252.1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8/README.md) | [sase-252.1.8](sase-252.1.8.md) | 0 |
 | [bbugyi200.athena.sase-252.1.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.9/README.md) | [sase-252.1.9](sase-252.1.9.md) | 0 |
@@ -222,6 +222,7 @@ flowchart TD
 | sase-core | [`sase-core@cf2b086`](https://github.com/sase-org/sase-core/commit/cf2b086475de5d43ab6acecc007a881bc926341c) | feat(reboot): require takeover or failed launch proof to settle continuations | [sase-252.1.7.1.7](sase-252.1.7.1.7.md) | 2026-12-28 03:07:20 EST |
 | sase | [`15a1e04`](https://github.com/sase-org/sase/commit/15a1e04f5067158bdd2fad709a19f82591896c61) | feat(reboot): continue paused turns once through hijack admission | [sase-252.1.7.1.7](sase-252.1.7.1.7.md) | 2026-12-28 03:09:19 EST |
 | sase | [`42c41c9`](https://github.com/sase-org/sase/commit/42c41c9c43bf2448ffccce476712a1d14476e9f7) | feat(reboot): inspect restarts and resume paused agents in place | [sase-252.1.7.1.8](sase-252.1.7.1.8.md) | 2026-12-28 04:48:30 EST |
+| sase | [`eeb8468`](https://github.com/sase-org/sase/commit/eeb8468b9c431e952046802dd083460722441fb5) | feat(reboot): recover interrupted working turns after boot | [sase-252.1.7.1.9](sase-252.1.7.1.9.md) | 2026-12-28 05:57:58 EST |
 
 <!-- sase:referenced-by:start -->
 

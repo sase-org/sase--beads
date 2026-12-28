@@ -42,7 +42,9 @@ readback: read back each local rescue snapshot, compare it with the source, and 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-252.1.7.1.2][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:sase-252.1.7.1.8][2] | Check whether the same test_rescue type errors already have a tracking bead before recording this phase's follow-up | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.2/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.8/README.md
 
 <!-- sase:referenced-by:end -->
