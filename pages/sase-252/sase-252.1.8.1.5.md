@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-252.1.8.1](sase-252.1.8.1.md) / sase-252.1.8.1.5
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-252.1.8](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-252.1.8.md) · **Assignee:** `sase-252.1.8.1.5` · **Size:** medium
-**Created:** 2026-12-28 07:58:08 EST
+**Created:** 2026-12-28 07:58:08 EST · **Closed:** 2026-12-28 16:47:05 EST
 **Plan:** [202612/planned\_reboot.md](https://github.com/sase-org/sase--plans/blob/main/202612/planned_reboot.md)
 
 ## Description
@@ -21,6 +21,8 @@ engine: implement the shared typed interaction and progress API, durable planned
 For sase-252.1.8.1.6: implement RebootUI. authentication() is the block that leaves the terminal to sudo. canceled() is polled about every 0.1s, and choose() must return CANCEL once ended() is true. A KeyboardInterrupt before the order also cancels. After the order a SystemExit leaves the record rebooting. result.started says whether anything was recorded, result.settled whether the job still has work. Remove the run_reboot epic symbol there. Tests drive it with the private _RebootDeps (tests/_reboot_operation_helpers.py).
 Also: RebootStore.change(durable=True) raises when the file or its directories cannot be flushed, and helper.close() survives a prompt it may not signal. No sase-core change was needed.
 Verified: 65 operation tests with the real store, core, pauses, hold and rollback cover exact ordering, no effects on refusal, cancel, helper death, interrupt and terminal loss at four stages including between saving and sending the order, late agents and risks, finishing during selection, a changed claim, failed saves and stops, failed flush, same-boot timeout, changed boot and a concurrent run. 651 reboot, facade, job and signal-audit tests passed. sase tool run check c6bd213488e1ebc24ade19a48f053f06 passed with the full suite selected. Fakey reboot tests: 15 of 16 passed; the other failed on the known .git/config lock and passed on rerun. The new operation itself has no fakey test yet; that is phase integration. No sudo, no reboot, no real agent paused. Local epic symbols for this phase are gone; origin/master lists them until the host commits.
+
+[2026-12-28T21:47:05Z · sase-252.1.8.1.5] Closed by explicit `sase stitch create -B close` after create_commit landed 8f49fdb4b9 ("feat(reboot): pause working agents and order the reboot only once they are saved"). The commit author requested bead completion after verifying the bead scope. Reopen with `sase bead open sase-252.1.8.1.5` if more work remains.
 
 ## Dependencies
 
@@ -49,7 +51,9 @@ Verified: 65 operation tests with the real store, core, pauses, hold and rollbac
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-252.1.8.1.4][1] | Coordinate with sibling phases of the reboot operation | 1 |
+| read-by | [agent:sase-252.1.8.1.5][2] | Confirm the close | 3 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8.1.4/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8.1.5/README.md
 
 <!-- sase:referenced-by:end -->

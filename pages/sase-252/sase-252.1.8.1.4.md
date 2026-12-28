@@ -22,7 +22,7 @@ rollback: coordinate ownership and bounded launch holds, reconcile interrupted p
 ## Dependencies
 
 - **Depends on:** [sase-252.1.8.1.1](sase-252.1.8.1.1.md) ✓ · ⧖ 2026-12-28
-- **Blocks:** [sase-252.1.8.1.5](sase-252.1.8.1.5.md) ◐ · ⧖ 2026-12-28
+- **Blocks:** [sase-252.1.8.1.5](sase-252.1.8.1.5.md) ✓ · ⧖ 2026-12-28
 
 ## Agents
 
@@ -44,7 +44,9 @@ rollback: coordinate ownership and bounded launch holds, reconcile interrupted p
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-252.1.8.1.4][1] | See phase-worker rules for recording follow-ups | 4 |
+| read-by | [agent:sase-252.1.8.1.5][2] | Coordinate with sibling phases of the reboot operation | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8.1.4/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8.1.5/README.md
 
 <!-- sase:referenced-by:end -->

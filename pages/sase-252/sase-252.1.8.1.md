@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/planned_reboot.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/planned_reboot.md
 
@@ -38,7 +38,9 @@ Let a person preview and restart this Linux machine while preserving working age
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-252.1.8.1.4][1] | Epic decisions | 1 |
+| read-by | [agent:sase-252.1.8.1.5][2] | epic decisions and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8.1.4/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8.1.5/README.md
 
 <!-- sase:referenced-by:end -->
