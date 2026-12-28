@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/seamless_reboots.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 10 automatic references — see [Referenced By](#referenced-by)._
+_Plus 11 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/seamless_reboots.md
 
@@ -34,6 +34,8 @@ After any restart of a machine, SASE brings back the agents that were cut off wi
 [2026-12-28T12:43:31Z · sase-252.1.7.1.land] DISCOVERED ISSUE: tests/test_reboot_replay.py::test_the_launcher_dies is flaky. [noted] and [transferred] failed in one Master Gate job on 9498bdf2da (run 52261678191, test (1), job 161617375420), and [created] failed once locally on 296a8cf101. All three stop at 'alive == [meta pid]' in assert_runs_once (tests/_reboot_replay_helpers.py:193). It is a race in the test, not a second agent. I repeated the three steps 900 times with 16 workers: 2 runs saw an extra process, it never began work, and it was gone within 0.04s. Exactly one runner began in all 900. The launcher dies after it created a process, that process is refused and exits, and the test does not wait for that exit. Likely fix: wait until the refused processes are gone (wait_until_gone exists) before the assertion, and keep the check that only one began. The code is from sase-252.1.5.1, not from sase-252.1.7.1.
 
 [2026-12-28T12:43:37Z · sase-252.1.7.1.land] Follow-up to note 1 (test_everybody_comes_back_in_their_place[shutdown]): it failed a second time on 9498bdf2da (run 52261678191, test (6)), in the same step. That step relaunched the whole epic twice in a row, and the second 'sase bead work' was refused because agents of the first were still starting. eeb8468b9c replaced that step with sase reboot resume, so the test no longer does this. It passed in every gate since and in two local runs. The refusal itself is a safety check that asks for a rerun.
+
+[2026-12-28T17:33:40Z · toobig-e6.facts.0] Seen again: in one -n 4 run of the reboot tests, tests/test_reboot_replay.py::test_the_launcher_dies[transferred] and ::test_the_machine_goes_down_while_it_launches[created] failed. The same tree then passed that file 5 times in a row (46 tests each). The assertion text was not kept.
 
 ## Agents
 
@@ -57,6 +59,7 @@ After any restart of a machine, SASE brings back the agents that were cut off wi
 | read-by | [agent:sase-252.1.5.1.land][7] | Need the parent link | 1 |
 | read-by | [agent:sase-252.1.6][8] | See the epic's phase layout and notes before working phase 6 | 1 |
 | read-by | [agent:sase-252.1.7.1.land][9] | Need the containing epic's scope for the parent phase check | 4 |
+| read-by | [agent:toobig-e6.facts.0][10] | Need the epic scope for a flaky reboot replay test | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-254.cld/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md
@@ -67,5 +70,6 @@ After any restart of a machine, SASE brings back the agents that were cut off wi
 [7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.land/README.md
 [8]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.6/README.md
 [9]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.land/README.md
+[10]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.toobig-e6.facts.0/README.md
 
 <!-- sase:referenced-by:end -->

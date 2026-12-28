@@ -31,13 +31,7 @@ preview: build a read-only local inventory, before-restart judgments and boot re
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-252.1.8.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8.1.2/README.md) | [sase-252.1.8.1.2](sase-252.1.8.1.2.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| sase | [`b48b596`](https://github.com/sase-org/sase/commit/b48b5960fc655444d05647f58cdd8216146b3ed7) | feat(reboot): preview live work and verify Linux boot readiness | [sase-252.1.8.1.2](sase-252.1.8.1.2.md) | 2026-12-28 12:10:14 EST |
+| [bbugyi200.athena.sase-252.1.8.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8.1.2/README.md) | [sase-252.1.8.1.2](sase-252.1.8.1.2.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 

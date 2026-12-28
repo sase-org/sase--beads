@@ -19,7 +19,7 @@ rules: complete the planned restart rules in sase-core and its bindings, then in
 
 ## Dependencies
 
-- **Blocks:** [sase-252.1.8.1.4](sase-252.1.8.1.4.md) ◐ · ⧖ 2026-12-28
+- **Blocks:** [sase-252.1.8.1.4](sase-252.1.8.1.4.md) ✓ · ⧖ 2026-12-28
 - **Blocks:** [sase-252.1.8.1.5](sase-252.1.8.1.5.md) ◐ · ⧖ 2026-12-28
 
 ## Agents
