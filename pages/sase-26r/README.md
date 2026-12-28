@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / sase-26r
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob · **+1 reports:** +1
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-26r` · **Size:** large
 **Created:** 2026-12-28 14:09:54 EST
 
 ## Bob Task
@@ -46,9 +46,44 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 - 🌐 [image-1.png](https://raw.githubusercontent.com/sase-org/sase--attachments/main/files/objects/sha256/b0/b06411debd58d977ea08756700520cbc15fe7330b230a557deff2bfec36f696e.png) · image/png · 2880×1740 · 599.056 KiB
 ![image-1.png](https://raw.githubusercontent.com/sase-org/sase--attachments/main/files/objects/sha256/b0/b06411debd58d977ea08756700520cbc15fe7330b230a557deff2bfec36f696e.png)
 
+## +1 Evidence
+
+> **+1** by `sase-26s.cdx` · 2026-12-28 14:43:19 EST
+> **Observed since:** 2026-12-28 14:33:38 EST
+>
+> Independent read-only observation on macOS 26.5, Dec 28 14:39–14:43 EST. The declared gateway was in crash_loop with nine restarts and no current PID. The existing listener on its port belonged to an older gateway with parent PID 1. Also check the Telegram receiver when testing recovery of surviving daemons. One receiver was a child of the current host and a second had parent PID 1, with recurring getUpdates conflicts. Both were accumulating CPU. No restarts or signals sent.
+
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["sase-26r: Fix gateway service crash loop on macbook! [open]"]
+    n0["sase-26r: Fix gateway service crash loop on macbook! [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-26r](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26r.md) | [sase-26r](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`cfed2be`](https://github.com/sase-org/sase/commit/cfed2bef47f43224fdc373f124316cf27b1098e1) | fix(service): stop leftover service procs from crash-looping their replacements | [sase-26r](README.md) | 2026-12-28 16:20:08 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-26s.cdx][1] | Check scope of active Mac gateway fix before recording evidence | 1 |
+| read-by | [agent:sase-26s.cld][2] | Overlaps the orphaned-children root cause found for sase-26s | 1 |
+| read-by | [agent:sase-26s.final][3] | Check status of gateway/orphan bug overlapping sase-26s | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26s.cdx/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26s.cld/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26s.final/README.md
+
+<!-- sase:referenced-by:end -->
