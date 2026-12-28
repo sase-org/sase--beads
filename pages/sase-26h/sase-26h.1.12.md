@@ -15,3 +15,9 @@ bob-release: add a check that notices when bob-cli's daily release stops landing
 
 - **Depends on:** [sase-26h.1.11](sase-26h.1.11.md) ◐ · ⧖ 2026-12-27
 - **Depends on:** [sase-26h.1.9](sase-26h.1.9.md) ◐ · ⧖ 2026-12-27
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-26h.1.12](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.12/README.md) | [sase-26h.1.12](sase-26h.1.12.md) | 0 |

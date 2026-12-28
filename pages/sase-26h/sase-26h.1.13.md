@@ -14,3 +14,9 @@ require: refuse agents proposed by a scheduled job that names no standing task, 
 ## Dependencies
 
 - **Depends on:** [sase-26h.1.11](sase-26h.1.11.md) ◐ · ⧖ 2026-12-27
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-26h.1.13](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.13/README.md) | [sase-26h.1.13](sase-26h.1.13.md) | 0 |

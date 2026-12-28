@@ -18,3 +18,9 @@ switch: after one full day of comparison with every difference explained, ask Br
 - **Blocks:** [sase-26h.1.13](sase-26h.1.13.md) ◐ · ⧖ 2026-12-27
 - **Depends on:** [sase-26h.1.7](sase-26h.1.7.md) ◐ · ⧖ 2026-12-27
 - **Depends on:** [sase-26h.1.9](sase-26h.1.9.md) ◐ · ⧖ 2026-12-27
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-26h.1.11](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.11/README.md) | [sase-26h.1.11](sase-26h.1.11.md) | 0 |

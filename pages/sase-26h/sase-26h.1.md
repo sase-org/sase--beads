@@ -10,3 +10,9 @@
 ## Description
 
 A scheduled job starts agents only through an open standing task: a bead whose title should stay true. Every run is recorded, checked again afterwards, and stopped after repeated misses. File splits, docs refreshes and bob-cli release repairs run this way.
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-26h.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.land/README.md) | [sase-26h.1](sase-26h.1.md) | 0 |

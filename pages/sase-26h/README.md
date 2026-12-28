@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / sase-26h
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-26h.plan` · **Size:** large
 **Created:** 2026-12-27 22:47:34 EST
 
 <!-- sase:links:start -->
@@ -18,6 +18,8 @@
 | related | [bead:sase-25r][4] | sase-26h — starts after → sase-25r · Best begun once the other task ends; a reminder, not a blocker. |
 | related | [bead:sase-261][5] | sase-261 — mentions → sase-26h |
 | related | [bead:sase-264][6] | sase-26h — mentions → sase-264 |
+
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--beads/blob/HEAD/pages/bob-cli-18s/README.md
 [2]: https://github.com/bobs-org/bob-cli--beads/blob/HEAD/pages/bob-cli-18z/README.md
@@ -140,5 +142,91 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["sase-26h: Agents launched via routines should require a \"recurring task\"! [open]"]
+    n0["sase-26h: Agents launched via routines should require a \"recurring task\"! [in_progress]"]
+    n1["sase-26h.1: Standing tasks for every scheduled agent [in_progress]"]
+    n2["sase-26h.1.1: Let the docs refresh start again [in_progress]"]
+    n3["sase-26h.1.10: Compare both jobs without changing them [in_progress]"]
+    n4["sase-26h.1.11: Move both jobs to standing tasks [in_progress]"]
+    n5["sase-26h.1.12: Keep bob-cli's daily release landing [in_progress]"]
+    n6["sase-26h.1.13: Refuse scheduled agents without a standing task [in_progress]"]
+    n7["sase-26h.1.2: Standing task and run rules in the bead store [in_progress]"]
+    n8["sase-26h.1.3: Job config, findings and the start decision [in_progress]"]
+    n9["sase-26h.1.4: Task types and the sase standing command [in_progress]"]
+    n10["sase-26h.1.5: Record a run, then launch its agents [in_progress]"]
+    n11["sase-26h.1.6: Check again, settle the run, and apply the brakes [in_progress]"]
+    n12["sase-26h.1.7: Check or start a standing task on request [in_progress]"]
+    n13["sase-26h.1.8: Standing tasks in the TUI [in_progress]"]
+    n14["sase-26h.1.9: Runs you review in Obsidian [in_progress]"]
+    n0 --> n1
+    n1 --> n2
+    n1 --> n3
+    n1 --> n4
+    n1 --> n5
+    n1 --> n6
+    n1 --> n7
+    n1 --> n8
+    n1 --> n9
+    n1 --> n10
+    n1 --> n11
+    n1 --> n12
+    n1 --> n13
+    n1 --> n14
+    n2 -.-> n3
+    n3 -.-> n4
+    n4 -.-> n5
+    n4 -.-> n6
+    n7 -.-> n9
+    n8 -.-> n10
+    n9 -.-> n10
+    n9 -.-> n13
+    n10 -.-> n11
+    n11 -.-> n3
+    n11 -.-> n12
+    n11 -.-> n14
+    n12 -.-> n4
+    n14 -.-> n4
+    n14 -.-> n5
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-26h.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.1/README.md) | [sase-26h.1.1](sase-26h.1.1.md) | 1 |
+| [bbugyi200.athena.sase-26h.1.10](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.10/README.md) | [sase-26h.1.10](sase-26h.1.10.md) | 0 |
+| [bbugyi200.athena.sase-26h.1.11](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.11/README.md) | [sase-26h.1.11](sase-26h.1.11.md) | 0 |
+| [bbugyi200.athena.sase-26h.1.12](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.12/README.md) | [sase-26h.1.12](sase-26h.1.12.md) | 0 |
+| [bbugyi200.athena.sase-26h.1.13](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.13/README.md) | [sase-26h.1.13](sase-26h.1.13.md) | 0 |
+| [bbugyi200.athena.sase-26h.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.2/README.md) | [sase-26h.1.2](sase-26h.1.2.md) | 0 |
+| [bbugyi200.athena.sase-26h.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.3/README.md) | [sase-26h.1.3](sase-26h.1.3.md) | 0 |
+| [bbugyi200.athena.sase-26h.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.4/README.md) | [sase-26h.1.4](sase-26h.1.4.md) | 0 |
+| [bbugyi200.athena.sase-26h.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.5/README.md) | [sase-26h.1.5](sase-26h.1.5.md) | 0 |
+| [bbugyi200.athena.sase-26h.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.6/README.md) | [sase-26h.1.6](sase-26h.1.6.md) | 0 |
+| [bbugyi200.athena.sase-26h.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.7/README.md) | [sase-26h.1.7](sase-26h.1.7.md) | 0 |
+| [bbugyi200.athena.sase-26h.1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.8/README.md) | [sase-26h.1.8](sase-26h.1.8.md) | 0 |
+| [bbugyi200.athena.sase-26h.1.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.9/README.md) | [sase-26h.1.9](sase-26h.1.9.md) | 0 |
+| [bbugyi200.athena.sase-26h.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.land/README.md) | [sase-26h.1](sase-26h.1.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| chezmoi | [`chezmoi@cd24254`](https://github.com/bbugyi200/dotfiles/commit/cd24254024cb91d5487506134610b43746be8ba4) | fix(athena): raise the docs refresh queue limit from one to five | [sase-26h.1.1](sase-26h.1.1.md) | 2026-12-27 23:59:39 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-26h.cld][1] | Recurring task research | 1 |
+| read-by | [agent:sase-26h.final][2] | Context for the standing-task consolidated report | 1 |
+| read-by | [agent:sase-26h.gem][3] | Read sase-26h and linked sase beads for recurring task design | 1 |
+| read-by | [agent:sase-26h.grk][4] | Load the recurring-task bead brief, instructions, and links before designing | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.cld/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.final/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.gem/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.grk/README.md
+
+<!-- sase:referenced-by:end -->

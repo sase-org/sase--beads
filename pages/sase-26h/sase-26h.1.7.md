@@ -15,3 +15,9 @@ start: add sase standing check and start; a person's start runs now, and an agen
 
 - **Blocks:** [sase-26h.1.11](sase-26h.1.11.md) ◐ · ⧖ 2026-12-27
 - **Depends on:** [sase-26h.1.6](sase-26h.1.6.md) ◐ · ⧖ 2026-12-27
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-26h.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.7/README.md) | [sase-26h.1.7](sase-26h.1.7.md) | 0 |

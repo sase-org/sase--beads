@@ -14,3 +14,9 @@ core-beads: in sase-core, add the rules for standing tasks and runs: one open ru
 ## Dependencies
 
 - **Blocks:** [sase-26h.1.4](sase-26h.1.4.md) ◐ · ⧖ 2026-12-27
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-26h.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.2/README.md) | [sase-26h.1.2](sase-26h.1.2.md) | 0 |

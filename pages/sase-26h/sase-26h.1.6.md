@@ -17,3 +17,9 @@ brakes: after the last agent ends, run the check again and settle the run; set i
 - **Depends on:** [sase-26h.1.5](sase-26h.1.5.md) ◐ · ⧖ 2026-12-27
 - **Blocks:** [sase-26h.1.7](sase-26h.1.7.md) ◐ · ⧖ 2026-12-27
 - **Blocks:** [sase-26h.1.9](sase-26h.1.9.md) ◐ · ⧖ 2026-12-27
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-26h.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.6/README.md) | [sase-26h.1.6](sase-26h.1.6.md) | 0 |

@@ -16,3 +16,9 @@ beads-cli: add the standing and run task types, sase standing list, new, pause a
 - **Depends on:** [sase-26h.1.2](sase-26h.1.2.md) ◐ · ⧖ 2026-12-27
 - **Blocks:** [sase-26h.1.5](sase-26h.1.5.md) ◐ · ⧖ 2026-12-27
 - **Blocks:** [sase-26h.1.8](sase-26h.1.8.md) ◐ · ⧖ 2026-12-27
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-26h.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.4/README.md) | [sase-26h.1.4](sase-26h.1.4.md) | 0 |

@@ -14,3 +14,9 @@ tui: fold runs under their standing task in the Beads list, show its state and n
 ## Dependencies
 
 - **Depends on:** [sase-26h.1.4](sase-26h.1.4.md) ◐ · ⧖ 2026-12-27
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-26h.1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.8/README.md) | [sase-26h.1.8](sase-26h.1.8.md) | 0 |

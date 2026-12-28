@@ -14,3 +14,9 @@ core-jobs: in sase-core, accept the standing and runs job keys, let a job result
 ## Dependencies
 
 - **Blocks:** [sase-26h.1.5](sase-26h.1.5.md) ◐ · ⧖ 2026-12-27
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-26h.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.3/README.md) | [sase-26h.1.3](sase-26h.1.3.md) | 0 |
