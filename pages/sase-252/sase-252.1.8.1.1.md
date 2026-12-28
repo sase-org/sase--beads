@@ -26,10 +26,23 @@ rules: complete the planned restart rules in sase-core and its bindings, then in
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-252.1.8.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8.1.1/README.md) | [sase-252.1.8.1.1](sase-252.1.8.1.1.md) | 1 |
+| [bbugyi200.athena.sase-252.1.8.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8.1.1/README.md) | [sase-252.1.8.1.1](sase-252.1.8.1.1.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@b93cd57`](https://github.com/sase-org/sase-core/commit/b93cd578925d03faa613156431e31d8f96328513) | feat(reboot): verify unsaved holds and decide when a planned restart can proceed | [sase-252.1.8.1.1](sase-252.1.8.1.1.md) | 2026-12-28 09:55:29 EST |
+| sase | [`3bf7d21`](https://github.com/sase-org/sase/commit/3bf7d2135be99fee8db8ed33f0c2ad34ce8f9462) | feat(reboot): checkpoint failed saves and expose planned restart decisions | [sase-252.1.8.1.1](sase-252.1.8.1.1.md) | 2026-12-28 11:18:19 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-252.1.8.1.1][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8.1.1/README.md
+
+<!-- sase:referenced-by:end -->

@@ -19,6 +19,8 @@ preview: build a read-only local inventory, before-restart judgments and boot re
 
 [2026-12-28T14:25:41Z · sase-252.1.8.1.2] PROPOSED FOLLOW-UP: Ensure the sase-bob checkout is available for Symvision (related sase-20b) — without it the initial check and a clean git archive of 3a56633733 emitted six identical missing external-reference errors in host_completion.py, bead_binding.py and approved_launch.py. Opening the current linked sase-bob checkout resolves those six errors.
 
+[2026-12-28T15:47:45Z · sase-252.1.8.1.2] PROPOSED FOLLOW-UP: Check the required sase-github version for configured project onboarding — all five tests in tests/project_onboarding/test_configured.py failed identically on a clean archive of 3a56633733 and the edited tree with sase-github 0.2.16 (gh:org/code was unrecognized). The same cases passed with the linked 0.2.26 checkout.
+
 ## Dependencies
 
 - **Blocks:** [sase-252.1.8.1.5](sase-252.1.8.1.5.md) ◐ · ⧖ 2026-12-28
