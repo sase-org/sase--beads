@@ -20,8 +20,8 @@ alerts: notify once per weekly window when a top provider reaches its reserve, a
 ## Dependencies
 
 - **Depends on:** [sase-262.1.3](sase-262.1.3.md) ✓ · ⧖ 2026-12-27
-- **Blocks:** [sase-262.1.8](sase-262.1.8.md) ◐ · ⧖ 2026-12-27
-- **Blocks:** [sase-262.1.9](sase-262.1.9.md) ◐ · ⧖ 2026-12-27
+- **Blocks:** [sase-262.1.8](sase-262.1.8.md) ✓ · ⧖ 2026-12-27
+- **Blocks:** [sase-262.1.9](sase-262.1.9.md) ✓ · ⧖ 2026-12-27
 
 ## Agents
 

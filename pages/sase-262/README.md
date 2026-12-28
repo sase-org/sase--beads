@@ -73,8 +73,8 @@ flowchart TD
     n6["sase-262.1.5: Launch Control section and hand over [closed]"]
     n7["sase-262.1.6: Status row, completion, and Context card [closed]"]
     n8["sase-262.1.7: Reserve notification and doctor check [closed]"]
-    n9["sase-262.1.8: Documentation [in_progress]"]
-    n10["sase-262.1.9: Bryan's configuration [in_progress]"]
+    n9["sase-262.1.8: Documentation [closed]"]
+    n10["sase-262.1.9: Bryan's configuration [closed]"]
     n0 --> n1
     n1 --> n2
     n1 --> n3
@@ -112,8 +112,8 @@ flowchart TD
 | [bbugyi200.athena.sase-262.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-262.1.5/README.md) | [sase-262.1.5](sase-262.1.5.md) | 2 |
 | [bbugyi200.athena.sase-262.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-262.1.6/README.md) | [sase-262.1.6](sase-262.1.6.md) | 1 |
 | [bbugyi200.athena.sase-262.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-262.1.7/README.md) | [sase-262.1.7](sase-262.1.7.md) | 1 |
-| [bbugyi200.athena.sase-262.1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-262.1.8/README.md) | [sase-262.1.8](sase-262.1.8.md) | 0 |
-| [bbugyi200.athena.sase-262.1.9](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-262.1.9.md) | [sase-262.1.9](sase-262.1.9.md) | 1 |
+| [bbugyi200.athena.sase-262.1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-262.1.8/README.md) | [sase-262.1.8](sase-262.1.8.md) | 1 |
+| [bbugyi200.athena.sase-262.1.9](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-262.1.9.md) | [sase-262.1.9](sase-262.1.9.md) | 0 |
 | [bbugyi200.athena.sase-262.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-262.1.land/README.md) | [sase-262.1](sase-262.1.md) | 0 |
 
 ## Commits
@@ -128,7 +128,7 @@ flowchart TD
 | sase-core | [`sase-core@defa23f`](https://github.com/sase-org/sase-core/commit/defa23ff6e8204573919c8ea47a71fb97eebb058) | feat(provider): clear a disable only if it matches the reviewed record | [sase-262.1.5](sase-262.1.5.md) | 2026-12-28 01:30:59 EST |
 | sase | [`763fc92`](https://github.com/sase-org/sase/commit/763fc926e3c36c8256fd38f1519a26729add415a) | feat(ace): show usage pacing and confirm handover in Launch Control | [sase-262.1.5](sase-262.1.5.md) | 2026-12-28 01:32:35 EST |
 | sase | [`8f5ff02`](https://github.com/sase-org/sase/commit/8f5ff0232a1f21ed69314af3b6f37761f08d4b7b) | feat(ace): show usage-paced model choices and saved launch reasons | [sase-262.1.6](sase-262.1.6.md) | 2026-12-28 02:20:15 EST |
-| chezmoi | [`chezmoi@5d4987a`](https://github.com/bbugyi200/dotfiles/commit/5d4987a042e352205c6bc59253302187e0c2defe) | feat(sase): enable weekly usage pacing with a 5% reserve | [sase-262.1.9](sase-262.1.9.md) | 2026-12-28 02:33:38 EST |
+| sase | [`b8077c8`](https://github.com/sase-org/sase/commit/b8077c8fa2c6d36e7466f130653454c3e6848c5b) | docs(usage): explain weekly pacing, model overrides and launch reservations | [sase-262.1.8](sase-262.1.8.md) | 2026-12-28 03:01:12 EST |
 
 <!-- sase:referenced-by:start -->
 
