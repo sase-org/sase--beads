@@ -27,4 +27,10 @@ helper: implement and isolate the fixed sudo helper, its ready and go protocol, 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-252.1.8.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8.1.3/README.md) | [sase-252.1.8.1.3](sase-252.1.8.1.3.md) | 0 |
+| [bbugyi200.athena.sase-252.1.8.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8.1.3/README.md) | [sase-252.1.8.1.3](sase-252.1.8.1.3.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`42c5c5b`](https://github.com/sase-org/sase/commit/42c5c5b8694750a41eb3722d168a8c28542ce6f9) | feat(reboot): authenticate once and require an explicit reboot order | [sase-252.1.8.1.3](sase-252.1.8.1.3.md) | 2026-12-28 12:56:41 EST |
