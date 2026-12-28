@@ -23,7 +23,7 @@ follow: reopen the bead on Request changes only when the previous run closed it,
 
 - **Depends on:** [sase-25r.1.4](sase-25r.1.4.md) ✓ · ⧖ 2026-12-27
 - **Depends on:** [sase-25r.1.5](sase-25r.1.5.md) ✓ · ⧖ 2026-12-27
-- **Blocks:** [sase-25r.1.9](sase-25r.1.9.md) ◐ · ⧖ 2026-12-27
+- **Blocks:** [sase-25r.1.9](sase-25r.1.9.md) ✓ · ⧖ 2026-12-27
 
 ## Agents
 
