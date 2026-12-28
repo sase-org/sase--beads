@@ -14,7 +14,7 @@ startup: connect the bounded boot scan and recovery job to pause and continuatio
 ## Dependencies
 
 - **Blocks:** [sase-252.1.7.1.10](sase-252.1.7.1.10.md) ◐ · ⧖ 2026-12-27
-- **Depends on:** [sase-252.1.7.1.4](sase-252.1.7.1.4.md) ◐ · ⧖ 2026-12-27
+- **Depends on:** [sase-252.1.7.1.4](sase-252.1.7.1.4.md) ✓ · ⧖ 2026-12-27
 - **Depends on:** [sase-252.1.7.1.6](sase-252.1.7.1.6.md) ◐ · ⧖ 2026-12-27
 - **Depends on:** [sase-252.1.7.1.8](sase-252.1.7.1.8.md) ◐ · ⧖ 2026-12-27
 
