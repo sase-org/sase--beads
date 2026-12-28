@@ -66,7 +66,7 @@ flowchart TD
     n19["sase-252.1.7: Pause working agents and continue them [in_progress]"]
     n20["sase-252.1.7.1: Pause working agents across a reboot [in_progress]"]
     n21["sase-252.1.7.1.1: Distinguish a reboot from a personal hijack [closed]"]
-    n22["sase-252.1.7.1.10: Prove that a pause preserves work [in_progress]"]
+    n22["sase-252.1.7.1.10: Prove that a pause preserves work [closed]"]
     n23["sase-252.1.7.1.2: Verify the saved work in every checkout [closed]"]
     n24["sase-252.1.7.1.3: Decide when a pause can continue [closed]"]
     n25["sase-252.1.7.1.4: Show paused agents everywhere [closed]"]
@@ -74,7 +74,7 @@ flowchart TD
     n27["sase-252.1.7.1.6: Warn before a paused workspace expires [closed]"]
     n28["sase-252.1.7.1.7: Continue in the same workspace once [closed]"]
     n29["sase-252.1.7.1.8: Inspect a restart and resume paused agents [closed]"]
-    n30["sase-252.1.7.1.9: Recover working turns after boot [in_progress]"]
+    n30["sase-252.1.7.1.9: Recover working turns after boot [closed]"]
     n31["sase-252.1.8: The sase reboot command [in_progress]"]
     n32["sase-252.1.9: Reboot from the TUI [in_progress]"]
     n0 --> n1
@@ -169,7 +169,7 @@ flowchart TD
 | [bbugyi200.athena.sase-252.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.6/README.md) | [sase-252.1.6](sase-252.1.6.md) | 2 |
 | [bbugyi200.athena.sase-252.1.7](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-252.1.7.md) | [sase-252.1.7](sase-252.1.7.md) | 0 |
 | [bbugyi200.athena.sase-252.1.7.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.1/README.md) | [sase-252.1.7.1.1](sase-252.1.7.1.1.md) | 2 |
-| [bbugyi200.athena.sase-252.1.7.1.10](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.10/README.md) | [sase-252.1.7.1.10](sase-252.1.7.1.10.md) | 0 |
+| [bbugyi200.athena.sase-252.1.7.1.10](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.10/README.md) | [sase-252.1.7.1.10](sase-252.1.7.1.10.md) | 1 |
 | [bbugyi200.athena.sase-252.1.7.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.2/README.md) | [sase-252.1.7.1.2](sase-252.1.7.1.2.md) | 1 |
 | [bbugyi200.athena.sase-252.1.7.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.3/README.md) | [sase-252.1.7.1.3](sase-252.1.7.1.3.md) | 2 |
 | [bbugyi200.athena.sase-252.1.7.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.4/README.md) | [sase-252.1.7.1.4](sase-252.1.7.1.4.md) | 2 |
@@ -223,6 +223,7 @@ flowchart TD
 | sase | [`15a1e04`](https://github.com/sase-org/sase/commit/15a1e04f5067158bdd2fad709a19f82591896c61) | feat(reboot): continue paused turns once through hijack admission | [sase-252.1.7.1.7](sase-252.1.7.1.7.md) | 2026-12-28 03:09:19 EST |
 | sase | [`42c41c9`](https://github.com/sase-org/sase/commit/42c41c9c43bf2448ffccce476712a1d14476e9f7) | feat(reboot): inspect restarts and resume paused agents in place | [sase-252.1.7.1.8](sase-252.1.7.1.8.md) | 2026-12-28 04:48:30 EST |
 | sase | [`eeb8468`](https://github.com/sase-org/sase/commit/eeb8468b9c431e952046802dd083460722441fb5) | feat(reboot): recover interrupted working turns after boot | [sase-252.1.7.1.9](sase-252.1.7.1.9.md) | 2026-12-28 05:57:58 EST |
+| sase | [`9579dbb`](https://github.com/sase-org/sase/commit/9579dbb5910dd31b8b9ab7defffe143f2cbc3555) | fix(reboot): preserve the paused turn's goal and transcript on recovery | [sase-252.1.7.1.10](sase-252.1.7.1.10.md) | 2026-12-28 06:52:29 EST |
 
 <!-- sase:referenced-by:start -->
 

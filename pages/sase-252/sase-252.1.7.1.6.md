@@ -24,7 +24,7 @@ expiry: post and remember a warning ahead of the configured deadline and keep ex
 ## Dependencies
 
 - **Depends on:** [sase-252.1.7.1.5](sase-252.1.7.1.5.md) ✓ · ⧖ 2026-12-27
-- **Blocks:** [sase-252.1.7.1.9](sase-252.1.7.1.9.md) ◐ · ⧖ 2026-12-27
+- **Blocks:** [sase-252.1.7.1.9](sase-252.1.7.1.9.md) ✓ · ⧖ 2026-12-27
 
 ## Agents
 

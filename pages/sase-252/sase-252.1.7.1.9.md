@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-252.1.7.1](sase-252.1.7.1.md) / sase-252.1.7.1.9
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-252.1.7](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-252.1.7.md) · **Assignee:** `sase-252.1.7.1.9` · **Size:** medium
-**Created:** 2026-12-27 15:08:35 EST
+**Created:** 2026-12-27 15:08:35 EST · **Closed:** 2026-12-28 05:59:11 EST
 **Plan:** [202612/reboot\_paused\_agents.md](https://github.com/sase-org/sase--plans/blob/main/202612/reboot_paused_agents.md)
 
 ## Description
@@ -19,9 +19,11 @@ startup: connect the bounded boot scan and recovery job to pause and continuatio
 
 [2026-12-28T10:56:20Z · sase-252.1.7.1.9] Implemented offline boot checkpoints, verified workspace holds, and consent-aware continuation alongside waiter recovery. Verified 437 reboot and recovery-job tests, additional retry and carried-consent cases, and all five isolated Fakey scenarios including shutdown, power loss, and one in-place epic successor. Config validation, docs build and links, and standalone Symvision passed. The check run stopped before scoped tests on the six clean-base errors tracked by sase-20b. Removed the pause_turn exemption from the local Justfile. Direct close was refused solely for the upstream Justfile entry. Requesting host closure after the commit.
 
+[2026-12-28T10:59:11Z · sase-252.1.7.1.9] Closed by explicit `sase stitch create -B close` after create_commit landed eeb8468b9c ("feat(reboot): recover interrupted working turns after boot"). The commit author requested bead completion after verifying the bead scope. Reopen with `sase bead open sase-252.1.7.1.9` if more work remains.
+
 ## Dependencies
 
-- **Blocks:** [sase-252.1.7.1.10](sase-252.1.7.1.10.md) ◐ · ⧖ 2026-12-27
+- **Blocks:** [sase-252.1.7.1.10](sase-252.1.7.1.10.md) ✓ · ⧖ 2026-12-27
 - **Depends on:** [sase-252.1.7.1.4](sase-252.1.7.1.4.md) ✓ · ⧖ 2026-12-27
 - **Depends on:** [sase-252.1.7.1.6](sase-252.1.7.1.6.md) ✓ · ⧖ 2026-12-27
 - **Depends on:** [sase-252.1.7.1.8](sase-252.1.7.1.8.md) ✓ · ⧖ 2026-12-27
@@ -45,7 +47,9 @@ startup: connect the bounded boot scan and recovery job to pause and continuatio
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-252.1.7.1.5][1] | Verify the startup consumer before assigning the new pause API epic symbol | 1 |
+| read-by | [agent:sase-252.1.7.1.9][2] | Need the phase scope and design file | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.5/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.9/README.md
 
 <!-- sase:referenced-by:end -->

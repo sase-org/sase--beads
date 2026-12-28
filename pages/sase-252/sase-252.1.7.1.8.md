@@ -22,7 +22,7 @@ cli: expose status, JSON and single or bulk resume through the shared recovery s
 ## Dependencies
 
 - **Depends on:** [sase-252.1.7.1.7](sase-252.1.7.1.7.md) ✓ · ⧖ 2026-12-27
-- **Blocks:** [sase-252.1.7.1.9](sase-252.1.7.1.9.md) ◐ · ⧖ 2026-12-27
+- **Blocks:** [sase-252.1.7.1.9](sase-252.1.7.1.9.md) ✓ · ⧖ 2026-12-27
 
 ## Agents
 
