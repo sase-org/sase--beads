@@ -28,10 +28,11 @@ successor: connect restart launch records to the hijack continue transaction and
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-252.1.7.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.7/README.md) | [sase-252.1.7.1.7](sase-252.1.7.1.7.md) | 1 |
+| [bbugyi200.athena.sase-252.1.7.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.7/README.md) | [sase-252.1.7.1.7](sase-252.1.7.1.7.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@cf2b086`](https://github.com/sase-org/sase-core/commit/cf2b086475de5d43ab6acecc007a881bc926341c) | feat(reboot): require takeover or failed launch proof to settle continuations | [sase-252.1.7.1.7](sase-252.1.7.1.7.md) | 2026-12-28 03:07:20 EST |
+| sase | [`15a1e04`](https://github.com/sase-org/sase/commit/15a1e04f5067158bdd2fad709a19f82591896c61) | feat(reboot): continue paused turns once through hijack admission | [sase-252.1.7.1.7](sase-252.1.7.1.7.md) | 2026-12-28 03:09:19 EST |
