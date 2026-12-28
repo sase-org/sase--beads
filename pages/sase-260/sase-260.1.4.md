@@ -13,7 +13,7 @@ launch: find every configured workspace in a submission and finish setup before 
 
 ## Dependencies
 
-- **Depends on:** [sase-260.1.3](sase-260.1.3.md) ◐ · ⧖ 2026-12-27
+- **Depends on:** [sase-260.1.3](sase-260.1.3.md) ✓ · ⧖ 2026-12-27
 - **Blocks:** [sase-260.1.5](sase-260.1.5.md) ◐ · ⧖ 2026-12-27
 - **Blocks:** [sase-260.1.6](sase-260.1.6.md) ◐ · ⧖ 2026-12-27
 

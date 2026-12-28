@@ -24,7 +24,7 @@ config: add the projects key, feed it into the tag catalog, and make sase projec
 ## Dependencies
 
 - **Depends on:** [sase-260.1.1](sase-260.1.1.md) ✓ · ⧖ 2026-12-27
-- **Blocks:** [sase-260.1.3](sase-260.1.3.md) ◐ · ⧖ 2026-12-27
+- **Blocks:** [sase-260.1.3](sase-260.1.3.md) ✓ · ⧖ 2026-12-27
 
 ## Agents
 
@@ -37,3 +37,15 @@ config: add the projects key, feed it into the tag catalog, and make sase projec
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`296a8cf`](https://github.com/sase-org/sase/commit/296a8cf101139f0e4d5817acff557d613394b219) | feat(project): support configured projects across machines | [sase-260.1.2](sase-260.1.2.md) | 2026-12-28 07:30:44 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-260.1.2][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-260.1.2/README.md
+
+<!-- sase:referenced-by:end -->
