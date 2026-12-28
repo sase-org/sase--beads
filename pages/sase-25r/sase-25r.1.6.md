@@ -43,8 +43,10 @@ follow: reopen the bead on Request changes only when the previous run closed it,
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-25r.1.7][1] | See sibling phase scope/notes for the cards phase | 1 |
+| read-by | [agent:sase-25r.1.6][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:sase-25r.1.7][2] | See sibling phase scope/notes for the cards phase | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25r.1.7/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25r.1.6/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25r.1.7/README.md
 
 <!-- sase:referenced-by:end -->
