@@ -2,9 +2,21 @@
 
 [Bead Pages](../README.md) / sase-26o
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-26o` · **Size:** large
 **Created:** 2026-12-28 11:24:31 EST
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:sase-26p][1] | Caused the first sase-260.1.4 failure; sase-26o fixes the workspace failures that followed |
+
+[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-26p/README.md
+
+<!-- sase:links:end -->
 
 ## Bob Task
 
@@ -39,5 +51,17 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["sase-26o: Fix failing agents on my athena machine! [open]"]
+    n0["sase-26o: Fix failing agents on my athena machine! [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-26o](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26o.md) | [sase-26o](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`0cd16d7`](https://github.com/sase-org/sase/commit/0cd16d701d74b38ae3c37f7817bf22760e86d74f) | fix(workspace): stop a stray remote ref from failing every launch | [sase-26o](README.md) | 2026-12-28 14:49:25 EST |
