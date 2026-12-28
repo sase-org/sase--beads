@@ -1,0 +1,19 @@
+# Bead: sase-26h.1.6 — Check again, settle the run, and apply the brakes
+
+[Bead Pages](../README.md) / [sase-26h.1](sase-26h.1.md) / sase-26h.1.6
+
+**Status:** ◐ in_progress · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-26h.plan](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26h.plan.md) · **Assignee:** `sase-26h.1.6` · **Size:** medium
+**Created:** 2026-12-27 23:42:10 EST
+**Plan:** [202612/standing\_tasks.md](https://github.com/sase-org/sase--plans/blob/main/202612/standing_tasks.md)
+
+## Description
+
+brakes: after the last agent ends, run the check again and settle the run; set items aside, pause after three misses, report stuck runs, and add observe mode.
+
+## Dependencies
+
+- **Blocks:** [sase-26h.1.10](sase-26h.1.10.md) ◐ · ⧖ 2026-12-27
+- **Depends on:** [sase-26h.1.5](sase-26h.1.5.md) ◐ · ⧖ 2026-12-27
+- **Blocks:** [sase-26h.1.7](sase-26h.1.7.md) ◐ · ⧖ 2026-12-27
+- **Blocks:** [sase-26h.1.9](sase-26h.1.9.md) ◐ · ⧖ 2026-12-27
