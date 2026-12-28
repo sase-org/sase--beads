@@ -46,7 +46,9 @@ hold: provide an idempotent pause operation for a running turn or one from an en
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-252.1.7.1.5][1] | Confirm the recorded check evidence and last phase scope before closing | 3 |
+| read-by | [agent:sase-252.1.7.1.land][2] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.5/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.land/README.md
 
 <!-- sase:referenced-by:end -->

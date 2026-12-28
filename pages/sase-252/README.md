@@ -76,7 +76,15 @@ flowchart TD
     n29["sase-252.1.7.1.8: Inspect a restart and resume paused agents [closed]"]
     n30["sase-252.1.7.1.9: Recover working turns after boot [closed]"]
     n31["sase-252.1.8: The sase reboot command [in_progress]"]
-    n32["sase-252.1.9: Reboot from the TUI [in_progress]"]
+    n32["sase-252.1.8.1: Make sase reboot safe to start and safe to cancel [in_progress]"]
+    n33["sase-252.1.8.1.1: Keep failed saves attached to their reboot and decide when to proceed [closed]"]
+    n34["sase-252.1.8.1.2: Preview live work and check whether the machine can restart [in_progress]"]
+    n35["sase-252.1.8.1.3: Authenticate once and wait for an explicit reboot order [closed]"]
+    n36["sase-252.1.8.1.4: Recover paused work when a reboot is called off or abandoned [in_progress]"]
+    n37["sase-252.1.8.1.5: Wait for commits, pause working agents and order the reboot [in_progress]"]
+    n38["sase-252.1.8.1.6: Drive the shared reboot operation from a terminal [in_progress]"]
+    n39["sase-252.1.8.1.7: Prove shutdown ordering and recovery with real agent processes [in_progress]"]
+    n40["sase-252.1.9: Reboot from the TUI [in_progress]"]
     n0 --> n1
     n1 --> n2
     n1 --> n3
@@ -108,7 +116,15 @@ flowchart TD
     n20 --> n29
     n20 --> n30
     n1 --> n31
-    n1 --> n32
+    n31 --> n32
+    n32 --> n33
+    n32 --> n34
+    n32 --> n35
+    n32 --> n36
+    n32 --> n37
+    n32 --> n38
+    n32 --> n39
+    n1 --> n40
     n2 -.-> n7
     n3 -.-> n4
     n5 -.-> n8
@@ -142,8 +158,15 @@ flowchart TD
     n29 -.-> n30
     n30 -.-> n22
     n31 -.-> n3
-    n31 -.-> n32
-    n32 -.-> n4
+    n31 -.-> n40
+    n33 -.-> n36
+    n33 -.-> n37
+    n34 -.-> n37
+    n35 -.-> n37
+    n36 -.-> n37
+    n37 -.-> n38
+    n38 -.-> n39
+    n40 -.-> n4
 ```
 
 ## Agents
@@ -179,7 +202,15 @@ flowchart TD
 | [bbugyi200.athena.sase-252.1.7.1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.8/README.md) | [sase-252.1.7.1.8](sase-252.1.7.1.8.md) | 1 |
 | [bbugyi200.athena.sase-252.1.7.1.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.9/README.md) | [sase-252.1.7.1.9](sase-252.1.7.1.9.md) | 1 |
 | [bbugyi200.athena.sase-252.1.7.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.land/README.md) | [sase-252.1.7.1](sase-252.1.7.1.md) | 1 |
-| [bbugyi200.athena.sase-252.1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8/README.md) | [sase-252.1.8](sase-252.1.8.md) | 0 |
+| [bbugyi200.athena.sase-252.1.8](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-252.1.8.md) | [sase-252.1.8](sase-252.1.8.md) | 0 |
+| [bbugyi200.athena.sase-252.1.8.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8.1.1/README.md) | [sase-252.1.8.1.1](sase-252.1.8.1.1.md) | 1 |
+| [bbugyi200.athena.sase-252.1.8.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8.1.2/README.md) | [sase-252.1.8.1.2](sase-252.1.8.1.2.md) | 0 |
+| [bbugyi200.athena.sase-252.1.8.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8.1.3/README.md) | [sase-252.1.8.1.3](sase-252.1.8.1.3.md) | 0 |
+| [bbugyi200.athena.sase-252.1.8.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8.1.4/README.md) | [sase-252.1.8.1.4](sase-252.1.8.1.4.md) | 0 |
+| [bbugyi200.athena.sase-252.1.8.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8.1.5/README.md) | [sase-252.1.8.1.5](sase-252.1.8.1.5.md) | 0 |
+| [bbugyi200.athena.sase-252.1.8.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8.1.6/README.md) | [sase-252.1.8.1.6](sase-252.1.8.1.6.md) | 0 |
+| [bbugyi200.athena.sase-252.1.8.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8.1.7/README.md) | [sase-252.1.8.1.7](sase-252.1.8.1.7.md) | 0 |
+| [bbugyi200.athena.sase-252.1.8.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8.1.land/README.md) | [sase-252.1.8.1](sase-252.1.8.1.md) | 0 |
 | [bbugyi200.athena.sase-252.1.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.9/README.md) | [sase-252.1.9](sase-252.1.9.md) | 0 |
 | [bbugyi200.athena.sase-252.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.land/README.md) | [sase-252.1](sase-252.1.md) | 0 |
 
@@ -225,6 +256,7 @@ flowchart TD
 | sase | [`eeb8468`](https://github.com/sase-org/sase/commit/eeb8468b9c431e952046802dd083460722441fb5) | feat(reboot): recover interrupted working turns after boot | [sase-252.1.7.1.9](sase-252.1.7.1.9.md) | 2026-12-28 05:57:58 EST |
 | sase | [`9579dbb`](https://github.com/sase-org/sase/commit/9579dbb5910dd31b8b9ab7defffe143f2cbc3555) | fix(reboot): preserve the paused turn's goal and transcript on recovery | [sase-252.1.7.1.10](sase-252.1.7.1.10.md) | 2026-12-28 06:52:29 EST |
 | sase--plans | [`sase--plans@048e78a`](https://github.com/sase-org/sase--plans/commit/048e78a09251db13ac3e776e21d243cbe544d925) | docs(plans): mark the paused agents epic done | [sase-252.1.7.1](sase-252.1.7.1.md) | 2026-12-28 07:49:05 EST |
+| sase-core | [`sase-core@b93cd57`](https://github.com/sase-org/sase-core/commit/b93cd578925d03faa613156431e31d8f96328513) | feat(reboot): verify unsaved holds and decide when a planned restart can proceed | [sase-252.1.8.1.1](sase-252.1.8.1.1.md) | 2026-12-28 09:55:29 EST |
 
 <!-- sase:referenced-by:start -->
 

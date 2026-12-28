@@ -14,3 +14,9 @@ integration: use the isolated fakey harness and a harmless substitute helper to 
 ## Dependencies
 
 - **Depends on:** [sase-252.1.8.1.6](sase-252.1.8.1.6.md) ◐ · ⧖ 2026-12-28
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-252.1.8.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8.1.7/README.md) | [sase-252.1.8.1.7](sase-252.1.8.1.7.md) | 0 |

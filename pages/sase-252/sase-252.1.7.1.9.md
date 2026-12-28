@@ -48,8 +48,10 @@ startup: connect the bounded boot scan and recovery job to pause and continuatio
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-252.1.7.1.5][1] | Verify the startup consumer before assigning the new pause API epic symbol | 1 |
 | read-by | [agent:sase-252.1.7.1.9][2] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-252.1.7.1.land][3] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.5/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.9/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.land/README.md
 
 <!-- sase:referenced-by:end -->

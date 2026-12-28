@@ -35,8 +35,10 @@ For sase-252.1.8: call sase.reboot.pause.pause_turn(store, restart_id, turn) for
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-23j.1.3--2][1] | Size up the reboot phases for the release question | 1 |
 | read-by | [agent:sase-252.1.7.1.1][2] | Need the parent phase context and notes | 1 |
+| read-by | [agent:sase-252.1.7.1.land][3] | Need the parent link | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.1/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.land/README.md
 
 <!-- sase:referenced-by:end -->

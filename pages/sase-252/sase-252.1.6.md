@@ -57,8 +57,10 @@ An earlier check of this turn (c7d0b82b05b520bc58ce3d0579ac406e) also hit the tr
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-23j.1.3--2][1] | Size up the reboot phases for the release question | 1 |
 | read-by | [agent:sase-252.1.6][2] | Check for changes before closing | 2 |
+| read-by | [agent:sase-252.1.7.1.land][3] | Its command hand-over code has the race found while landing sase-252.1.7.1 | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.6/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.land/README.md
 
 <!-- sase:referenced-by:end -->

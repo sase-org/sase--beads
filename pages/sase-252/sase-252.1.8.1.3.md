@@ -2,15 +2,27 @@
 
 [Bead Pages](../README.md) / [sase-252.1.8.1](sase-252.1.8.1.md) / sase-252.1.8.1.3
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-252.1.8](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-252.1.8.md) · **Assignee:** `sase-252.1.8.1.3` · **Size:** medium
-**Created:** 2026-12-28 07:58:08 EST
+**Created:** 2026-12-28 07:58:08 EST · **Closed:** 2026-12-28 09:20:34 EST
 **Plan:** [202612/planned\_reboot.md](https://github.com/sase-org/sase--plans/blob/main/202612/planned_reboot.md)
 
 ## Description
 
 helper: implement and isolate the fixed sudo helper, its ready and go protocol, safe cancellation and the unconditional pytest guard.
 
+## Notes
+
+[2026-12-28T14:19:56Z · sase-252.1.8.1.3] PROPOSED FOLLOW-UP: Investigate five configured-project GitHub failures in tests/project_onboarding/test_configured.py — check c4d5b840bc7d9a0f1c36e7eacc47afca and a clean git status on 3a5663373330ce69068822cce7afdc771aeeaa83 running .venv/bin/pytest -q tests/project_onboarding/test_configured.py both fail identically at lines 82, 93, 143, 169 and 255. gh:org/code is not recognized and resolver.parse returns None with sase-github 0.2.11. The tests landed in sase-260.1.2, and I found no matching task.
+
+[2026-12-28T14:20:34Z · sase-252.1.8.1.3] Implemented sase.reboot.helper.start_reboot_helper() and the injectable RebootHelper protocol (wait_ready, is_alive, order, poll, close). The engine in sase-252.1.8.1.5 should consume the factory, protocol and RebootHelperError and remove their Justfile entries. No epic symbols remain for this phase. Verified the exact order and EOF, cancellation, reader and terminal loss, fork/exec isolation, child reaping and production spawn guards with harmless peers only. No sudo or actual reboot was run. 488 reboot/CLI/job/fakey tests passed. just fix succeeded. Check c4d5b840bc7d9a0f1c36e7eacc47afca found a missing signal audit entry, now fixed with all 55 helper and signal tests passing, and five onboarding failures reproduced identically on clean 3a56633733 and recorded in note 1.
+
 ## Dependencies
 
 - **Blocks:** [sase-252.1.8.1.5](sase-252.1.8.1.5.md) ◐ · ⧖ 2026-12-28
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-252.1.8.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8.1.3/README.md) | [sase-252.1.8.1.3](sase-252.1.8.1.3.md) | 0 |
