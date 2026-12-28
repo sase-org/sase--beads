@@ -26,10 +26,16 @@ start-pick: make the queue-time model provisional, decide again once a runner sl
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-262.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-262.1.4/README.md) | [sase-262.1.4](sase-262.1.4.md) | 1 |
+| [bbugyi200.athena.sase-262.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-262.1.4/README.md) | [sase-262.1.4](sase-262.1.4.md) | 0 |
 
-## Commits
+<!-- sase:referenced-by:start -->
 
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| sase | [`6004c02`](https://github.com/sase-org/sase/commit/6004c025c55a29b829c4dcb12a58c5feeeb254cc) | feat(usage): finalize paced model reservations at runner admission | [sase-262.1.4](sase-262.1.4.md) | 2026-12-27 23:54:06 EST |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-262.1.4][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-262.1.4/README.md
+
+<!-- sase:referenced-by:end -->

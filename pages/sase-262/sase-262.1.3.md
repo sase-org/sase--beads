@@ -21,7 +21,7 @@ routing: add the enabled setting and apply the rule in alias resolution, so laun
 
 - **Depends on:** [sase-262.1.2](sase-262.1.2.md) ✓ · ⧖ 2026-12-27
 - **Blocks:** [sase-262.1.4](sase-262.1.4.md) ✓ · ⧖ 2026-12-27
-- **Blocks:** [sase-262.1.5](sase-262.1.5.md) ◐ · ⧖ 2026-12-27
+- **Blocks:** [sase-262.1.5](sase-262.1.5.md) ✓ · ⧖ 2026-12-27
 - **Blocks:** [sase-262.1.7](sase-262.1.7.md) ✓ · ⧖ 2026-12-27
 
 ## Agents
