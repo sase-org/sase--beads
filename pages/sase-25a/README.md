@@ -105,7 +105,7 @@ flowchart TD
 | [bbugyi200.apollo.sase-25a.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.6/README.md) | [sase-25a.1.6](sase-25a.1.6.md) | 1 |
 | [bbugyi200.apollo.sase-25a.1.7](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-25a.1.7.md) | [sase-25a.1.7](sase-25a.1.7.md) | 2 |
 | [bbugyi200.apollo.sase-25a.1.8](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-25a.1.8.md) | [sase-25a.1.8](sase-25a.1.8.md) | 1 |
-| [bbugyi200.apollo.sase-25a.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.land/README.md) | [sase-25a.1](sase-25a.1.md) | 2 |
+| [bbugyi200.apollo.sase-25a.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.land/README.md) | [sase-25a.1](sase-25a.1.md) | 3 |
 
 ## Commits
 
@@ -122,6 +122,7 @@ flowchart TD
 | chezmoi | [`chezmoi@32565fc`](https://github.com/bbugyi200/dotfiles/commit/32565fc9c01cba46d144ec626e22ae8b9f737ee9) | feat(sase): add the Mac bot to the Telegram group and keep its errors local | [sase-25a.1.8](sase-25a.1.8.md) | 2026-12-27 16:53:52 EST |
 | sase | [`7979b4c`](https://github.com/sase-org/sase/commit/7979b4c34846ea7b2348046fd78ad7eae3bb52c5) | fix(doctor): accept telegram.group in place of the Telegram chat variables | [sase-25a.1](sase-25a.1.md) | 2026-12-27 21:07:16 EST |
 | sase-telegram | [`sase-telegram@eba00cf`](https://github.com/sase-org/sase-telegram/commit/eba00cfbd458ebbfa67959ae122c14e5da27e194) | docs(telegram): say that telegram.group replaces the chat variables | [sase-25a.1](sase-25a.1.md) | 2026-12-27 21:08:06 EST |
+| sase--plans | [`sase--plans@b71e48e`](https://github.com/sase-org/sase--plans/commit/b71e48e5d474f141fd7c4876b5036a92293601cd) | docs(plans): mark the Telegram on every machine plan done | [sase-25a.1](sase-25a.1.md) | 2026-12-27 21:08:44 EST |
 
 <!-- sase:referenced-by:start -->
 
