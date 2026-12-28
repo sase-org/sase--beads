@@ -33,13 +33,13 @@ switch: configure the group on apollo, confirm it on Bryan's phone, then move th
 
 [2026-12-27T21:14:55Z · sase-25a.1.7--7] SWITCH PROGRESS (turn 8): three more phone checks are DONE. (1) "@all /list": both machines logged "Processing text message" (4089963 on apollo, 141919345 on athena). (2) "@apolo hi": athena logged "Explained why nothing ran" (141919346), apollo left it alone (4089964), and nothing was launched. (3) Plan approval on athena: the untagged test launch ran on athena only (141919348, agent 1ps); its plan phone_check.md (gate 9e6323df) went out at 16:11:28 EST with attachment_failures=0, Bryan approved it from Telegram at 16:12 EST (source telegram), and the plan converts to a real PDF there. With apollo's epic approval from turn 6, "a plan can be approved on each machine, and its PDF arrives" is complete. NOT DONE: the photo. Its caption text arrived on apollo as a plain text message (4089965, "Processing text message"), so no photo was attached; agent kp said so. It launched once, on apollo, and athena left it alone (141919347), so
 
-… and 4212 more characters
+… and 4806 more characters
 
 ## Dependencies
 
 - **Depends on:** [sase-25a.1.2](sase-25a.1.2.md) ✓ · ⧖ 2026-12-26
 - **Depends on:** [sase-25a.1.6](sase-25a.1.6.md) ✓ · ⧖ 2026-12-26
-- **Blocks:** [sase-25a.1.8](sase-25a.1.8.md) ◐ · ⧖ 2026-12-26
+- **Blocks:** [sase-25a.1.8](sase-25a.1.8.md) ✓ · ⧖ 2026-12-26
 
 ## Agents
 
@@ -62,7 +62,11 @@ switch: configure the group on apollo, confirm it on Bryan's phone, then move th
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-25a.1.7][1] | Need the phase scope and design file | 1 |
 | read-by | [agent:sase-25a.1.7--1][1] | Continue the switch phase after the apollo gate: saved notes and next steps | 1 |
+| read-by | [agent:sase-25a.1.8--1][2] | Check rollout steps, shared config and live phone results after previous phase | 1 |
+| read-by | [agent:sase-25z--code][3] | Identify the phone check to repeat after both Telegram receivers update | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-25a.1.7.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-25a.1.8.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-25z.md
 
 <!-- sase:referenced-by:end -->

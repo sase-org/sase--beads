@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-25a
 
-**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `research.sase-25a.plan` · **Size:** large
-**Created:** 2026-12-26 18:57:01 EST
+**Created:** 2026-12-26 18:57:01 EST · **Closed:** 2026-12-27 20:47:03 EST
 
 ## Bob Task
 
@@ -63,8 +63,8 @@ The Bob Task section is the current version.
 
 ```mermaid
 flowchart TD
-    n0["sase-25a: sase-telegram for all of my machines! [in_progress]"]
-    n1["sase-25a.1: Telegram on every machine, one bot each in one group [in_progress]"]
+    n0["sase-25a: sase-telegram for all of my machines! [closed]"]
+    n1["sase-25a.1: Telegram on every machine, one bot each in one group [closed]"]
     n2["sase-25a.1.1: Create apollo's bot and the group, test replies, start the apollo pilot [closed]"]
     n3["sase-25a.1.2: Accept telegram.group in the SASE config schema [closed]"]
     n4["sase-25a.1.3: Group config, routing rules, and the token check [closed]"]
@@ -72,7 +72,7 @@ flowchart TD
     n6["sase-25a.1.5: Reply boxes and copy buttons that stay on the right machine [closed]"]
     n7["sase-25a.1.6: Late launches, sleeping machines, and the group guide [closed]"]
     n8["sase-25a.1.7: Move apollo, then athena, into the group [closed]"]
-    n9["sase-25a.1.8: Bring the Mac into the group [in_progress]"]
+    n9["sase-25a.1.8: Bring the Mac into the group [closed]"]
     n0 --> n1
     n1 --> n2
     n1 --> n3
@@ -105,7 +105,7 @@ flowchart TD
 | [bbugyi200.apollo.sase-25a.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.6/README.md) | [sase-25a.1.6](sase-25a.1.6.md) | 1 |
 | [bbugyi200.apollo.sase-25a.1.7](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-25a.1.7.md) | [sase-25a.1.7](sase-25a.1.7.md) | 2 |
 | [bbugyi200.apollo.sase-25a.1.8](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-25a.1.8.md) | [sase-25a.1.8](sase-25a.1.8.md) | 1 |
-| [bbugyi200.apollo.sase-25a.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.land/README.md) | [sase-25a.1](sase-25a.1.md) | 0 |
+| [bbugyi200.apollo.sase-25a.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-25a.1.land/README.md) | [sase-25a.1](sase-25a.1.md) | 1 |
 
 ## Commits
 
@@ -120,6 +120,7 @@ flowchart TD
 | chezmoi | [`chezmoi@c6a2273`](https://github.com/bbugyi200/dotfiles/commit/c6a2273c8aea082ec7fd5288cae34f0ecd1592d6) | feat(sase): put apollo's Telegram bot in the shared group | [sase-25a.1.7](sase-25a.1.7.md) | 2026-12-27 12:48:12 EST |
 | chezmoi | [`chezmoi@71af533`](https://github.com/bbugyi200/dotfiles/commit/71af533286bc1b68c5f6bd49333b8901b4b1073a) | feat(sase): bring athena's Telegram bot into the shared group | [sase-25a.1.7](sase-25a.1.7.md) | 2026-12-27 13:26:27 EST |
 | chezmoi | [`chezmoi@32565fc`](https://github.com/bbugyi200/dotfiles/commit/32565fc9c01cba46d144ec626e22ae8b9f737ee9) | feat(sase): add the Mac bot to the Telegram group and keep its errors local | [sase-25a.1.8](sase-25a.1.8.md) | 2026-12-27 16:53:52 EST |
+| sase | [`7979b4c`](https://github.com/sase-org/sase/commit/7979b4c34846ea7b2348046fd78ad7eae3bb52c5) | fix(doctor): accept telegram.group in place of the Telegram chat variables | [sase-25a.1](sase-25a.1.md) | 2026-12-27 21:07:16 EST |
 
 <!-- sase:referenced-by:start -->
 
