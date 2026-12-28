@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / sase-26s
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-26s.plan` · **Size:** large
 **Created:** 2026-12-28 14:20:06 EST
 
 ## Bob Task
@@ -58,5 +58,69 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["sase-26s: Reduce the amount of CPU time that SASE needs on my macbook! [open]"]
+    n0["sase-26s: Reduce the amount of CPU time that SASE needs on my macbook! [in_progress]"]
+    n1["sase-26s.1: Cut SASE's idle CPU use on the MacBook [in_progress]"]
+    n2["sase-26s.1.1: Let an old bead cache rebuild itself [in_progress]"]
+    n3["sase-26s.1.2: Check processes on macOS without starting ps [in_progress]"]
+    n4["sase-26s.1.3: Do the cheap check first [in_progress]"]
+    n5["sase-26s.1.4: Measure SASE's CPU and memory on macOS [in_progress]"]
+    n6["sase-26s.1.5: Start the cleanup job only when a process has died [in_progress]"]
+    n7["sase-26s.1.6: Mac settings [in_progress]"]
+    n8["sase-26s.1.7: Update the Mac, measure and check it [in_progress]"]
+    n0 --> n1
+    n1 --> n2
+    n1 --> n3
+    n1 --> n4
+    n1 --> n5
+    n1 --> n6
+    n1 --> n7
+    n1 --> n8
+    n2 -.-> n6
+    n2 -.-> n8
+    n3 -.-> n6
+    n3 -.-> n8
+    n4 -.-> n8
+    n5 -.-> n7
+    n5 -.-> n8
+    n6 -.-> n8
+    n7 -.-> n8
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-26s.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26s.1.1/README.md) | [sase-26s.1.1](sase-26s.1.1.md) | 0 |
+| [bbugyi200.athena.sase-26s.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26s.1.2/README.md) | [sase-26s.1.2](sase-26s.1.2.md) | 0 |
+| [bbugyi200.athena.sase-26s.1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26s.1.3.md) | [sase-26s.1.3](sase-26s.1.3.md) | 1 |
+| [bbugyi200.athena.sase-26s.1.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26s.1.4.md) | [sase-26s.1.4](sase-26s.1.4.md) | 0 |
+| [bbugyi200.athena.sase-26s.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26s.1.5/README.md) | [sase-26s.1.5](sase-26s.1.5.md) | 0 |
+| [bbugyi200.athena.sase-26s.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26s.1.6/README.md) | [sase-26s.1.6](sase-26s.1.6.md) | 0 |
+| [bbugyi200.athena.sase-26s.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26s.1.7/README.md) | [sase-26s.1.7](sase-26s.1.7.md) | 0 |
+| [bbugyi200.athena.sase-26s.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26s.1.land/README.md) | [sase-26s.1](sase-26s.1.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`3ac0a51`](https://github.com/sase-org/sase/commit/3ac0a510de77117c1f9fc8d513e57fbbfb1b9b07) | perf(axe,agents\_sync): skip workspace lookups and redundant cleanup when idle | [sase-26s.1.3](sase-26s.1.3.md) | 2026-12-28 17:38:41 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-26s.cdx][1] | Resolve the Mac CPU screenshot if listed on original bead | 2 |
+| read-by | [agent:sase-26s.cld][2] | Research request source bead | 1 |
+| read-by | [agent:sase-26s.final][3] | Confirm task brief and attachments for consolidation | 1 |
+| read-by | [agent:sase-26s.gem][4] | Read task bead sase-26s for MacBook CPU reduction research | 1 |
+| read-by | [agent:sase-26s.grk][5] | Load the Mac CPU reduction task, notes, and attachment refs | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26s.cdx/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26s.cld/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26s.final/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26s.gem/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26s.grk/README.md
+
+<!-- sase:referenced-by:end -->

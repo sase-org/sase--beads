@@ -15,3 +15,9 @@ process-checks: read process state, start time and boot time through macOS syste
 
 - **Blocks:** [sase-26s.1.5](sase-26s.1.5.md) ◐ · ⧖ 2026-12-28
 - **Blocks:** [sase-26s.1.7](sase-26s.1.7.md) ◐ · ⧖ 2026-12-28
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-26s.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26s.1.2/README.md) | [sase-26s.1.2](sase-26s.1.2.md) | 0 |

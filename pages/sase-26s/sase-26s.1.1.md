@@ -15,3 +15,9 @@ cache: make sase-core rebuild a bead cache from an older schema instead of faili
 
 - **Blocks:** [sase-26s.1.5](sase-26s.1.5.md) ◐ · ⧖ 2026-12-28
 - **Blocks:** [sase-26s.1.7](sase-26s.1.7.md) ◐ · ⧖ 2026-12-28
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-26s.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26s.1.1/README.md) | [sase-26s.1.1](sase-26s.1.1.md) | 0 |
