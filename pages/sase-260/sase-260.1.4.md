@@ -16,3 +16,9 @@ launch: find every configured workspace in a submission and finish setup before 
 - **Depends on:** [sase-260.1.3](sase-260.1.3.md) ◐ · ⧖ 2026-12-27
 - **Blocks:** [sase-260.1.5](sase-260.1.5.md) ◐ · ⧖ 2026-12-27
 - **Blocks:** [sase-260.1.6](sase-260.1.6.md) ◐ · ⧖ 2026-12-27
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-260.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-260.1.4/README.md) | [sase-260.1.4](sase-260.1.4.md) | 0 |

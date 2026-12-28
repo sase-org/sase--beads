@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / sase-260
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-260` · **Size:** large
 **Created:** 2026-12-27 15:01:16 EST
 
 ## Bob Task
@@ -39,5 +39,48 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["sase-260: Projects should be configurable. This way, if we launch an agent with `+foo` and the foo project is configured, it will auto-initialize automatically. 💡 &lt;https… [open]"]
+    n0["sase-260: Projects should be configurable. This way, if we launch an agent with `+foo` and the foo project is configured, it will auto-initialize automatically. 💡 &lt;https… [in_progress]"]
+    n1["sase-260.1: Configured projects that set themselves up on first launch [in_progress]"]
+    n2["sase-260.1.1: Match configured projects to this machine's records [closed]"]
+    n3["sase-260.1.2: The projects config key, tag catalog, and project CLI [in_progress]"]
+    n4["sase-260.1.3: Make first-launch onboarding safe to retry [in_progress]"]
+    n5["sase-260.1.4: Set a project up when a launch names it [in_progress]"]
+    n6["sase-260.1.5: Configured projects in the + menu and completions [in_progress]"]
+    n7["sase-260.1.6: Configured projects in the Projects tab [in_progress]"]
+    n8["sase-260.1.7: Add athena's projects to chezmoi and update the glossary [in_progress]"]
+    n0 --> n1
+    n1 --> n2
+    n1 --> n3
+    n1 --> n4
+    n1 --> n5
+    n1 --> n6
+    n1 --> n7
+    n1 --> n8
+    n2 -.-> n3
+    n3 -.-> n4
+    n4 -.-> n5
+    n5 -.-> n6
+    n5 -.-> n7
+    n6 -.-> n8
+    n7 -.-> n8
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-260](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-260.md) | [sase-260](README.md) | 0 |
+| [bbugyi200.athena.sase-260.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-260.1.1/README.md) | [sase-260.1.1](sase-260.1.1.md) | 1 |
+| [bbugyi200.athena.sase-260.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-260.1.2/README.md) | [sase-260.1.2](sase-260.1.2.md) | 0 |
+| [bbugyi200.athena.sase-260.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-260.1.3/README.md) | [sase-260.1.3](sase-260.1.3.md) | 0 |
+| [bbugyi200.athena.sase-260.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-260.1.4/README.md) | [sase-260.1.4](sase-260.1.4.md) | 0 |
+| [bbugyi200.athena.sase-260.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-260.1.5/README.md) | [sase-260.1.5](sase-260.1.5.md) | 0 |
+| [bbugyi200.athena.sase-260.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-260.1.6/README.md) | [sase-260.1.6](sase-260.1.6.md) | 0 |
+| [bbugyi200.athena.sase-260.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-260.1.7/README.md) | [sase-260.1.7](sase-260.1.7.md) | 0 |
+| [bbugyi200.athena.sase-260.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-260.1.land/README.md) | [sase-260.1](sase-260.1.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@1803e80`](https://github.com/sase-org/sase-core/commit/1803e804f4964265a52da8671d293d70d567295f) | feat(project-onboarding): match configured projects and guard automatic adds | [sase-260.1.1](sase-260.1.1.md) | 2026-12-28 02:30:55 EST |

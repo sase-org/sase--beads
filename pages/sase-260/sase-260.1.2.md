@@ -13,5 +13,11 @@ config: add the projects key, feed it into the tag catalog, and make sase projec
 
 ## Dependencies
 
-- **Depends on:** [sase-260.1.1](sase-260.1.1.md) ◐ · ⧖ 2026-12-27
+- **Depends on:** [sase-260.1.1](sase-260.1.1.md) ✓ · ⧖ 2026-12-27
 - **Blocks:** [sase-260.1.3](sase-260.1.3.md) ◐ · ⧖ 2026-12-27
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-260.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-260.1.2/README.md) | [sase-260.1.2](sase-260.1.2.md) | 0 |

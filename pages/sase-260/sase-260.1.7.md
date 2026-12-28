@@ -15,3 +15,9 @@ rollout: check compatibility, add athena's projects to the shared chezmoi config
 
 - **Depends on:** [sase-260.1.5](sase-260.1.5.md) ◐ · ⧖ 2026-12-27
 - **Depends on:** [sase-260.1.6](sase-260.1.6.md) ◐ · ⧖ 2026-12-27
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-260.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-260.1.7/README.md) | [sase-260.1.7](sase-260.1.7.md) | 0 |

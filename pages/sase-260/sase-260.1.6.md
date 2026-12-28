@@ -15,3 +15,9 @@ projects_tab: show configured projects that are not set up here in the TUI Proje
 
 - **Depends on:** [sase-260.1.4](sase-260.1.4.md) ◐ · ⧖ 2026-12-27
 - **Blocks:** [sase-260.1.7](sase-260.1.7.md) ◐ · ⧖ 2026-12-27
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-260.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-260.1.6/README.md) | [sase-260.1.6](sase-260.1.6.md) | 0 |
