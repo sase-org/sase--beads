@@ -58,6 +58,7 @@ Known limits: there is no time limit on waiting. Until sase reboot status exists
 | read-by | [agent:sase-252.1.5.1.7][4] | Check for changes before closing | 3 |
 | read-by | [agent:sase-252.1.5.1.8][5] | Sibling phase notes for the exercise phase | 1 |
 | read-by | [agent:sase-252.1.5.1.land][6] | Need the child scope and notes | 1 |
+| read-by | [agent:sase-252.1.6][7] | Notes that bind the commands phase | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.5/README.md
@@ -65,5 +66,6 @@ Known limits: there is no time limit on waiting. Until sase reboot status exists
 [4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.7/README.md
 [5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.8/README.md
 [6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.land/README.md
+[7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.6/README.md
 
 <!-- sase:referenced-by:end -->

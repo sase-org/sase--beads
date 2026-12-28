@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-252.1](sase-252.1.md) / sase-252.1.6
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.sase-252.plan](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.research.sase-252.plan.md) · **Assignee:** `sase-252.1.6` · **Size:** medium
-**Created:** 2026-12-26 11:37:11 EST
+**Created:** 2026-12-26 11:37:11 EST · **Closed:** 2026-12-27 20:47:24 EST
 **Plan:** [202612/seamless\_reboots.md](https://github.com/sase-org/sase--plans/blob/main/202612/seamless_reboots.md)
 
 ## Description
@@ -29,6 +29,8 @@ tests/test_reboot_commands.py and tests/monitor/test_monitor_restart_loss.py cov
 
 An earlier check of this turn (c7d0b82b05b520bc58ce3d0579ac406e) also hit the tracked flake sase-1ry. epic-symbols is clean. The skill was not deployed.
 
+[2026-12-28T01:47:24Z · sase-252.1.6] Closed by explicit `sase stitch create -B close` after create_commit landed 1d09173311 ("feat(reboot): hand a command that a restart cut off to its follow-up agent"). The commit author requested bead completion after verifying the bead scope. Reopen with `sase bead open sase-252.1.6` if more work remains.
+
 ## Dependencies
 
 - **Depends on:** [sase-252.1.5](sase-252.1.5.md) ✓ · ⧖ 2026-12-26
@@ -38,14 +40,13 @@ An earlier check of this turn (c7d0b82b05b520bc58ce3d0579ac406e) also hit the tr
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-252.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.6/README.md) | [sase-252.1.6](sase-252.1.6.md) | 2 |
+| [bbugyi200.athena.sase-252.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.6/README.md) | [sase-252.1.6](sase-252.1.6.md) | 1 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@7fa3c43`](https://github.com/sase-org/sase-core/commit/7fa3c43f6e1b0d6b8d9ce4fc828ca7fc998e3e03) | feat(continuation): say what follows a command that a restart cut off | [sase-252.1.6](sase-252.1.6.md) | 2026-12-27 20:42:47 EST |
-| sase | [`1d09173`](https://github.com/sase-org/sase/commit/1d091733117e937de39a47a6c27fbeff5ff1dc8b) | feat(reboot): hand a command that a restart cut off to its follow-up agent | [sase-252.1.6](sase-252.1.6.md) | 2026-12-27 20:45:34 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -54,7 +55,9 @@ An earlier check of this turn (c7d0b82b05b520bc58ce3d0579ac406e) also hit the tr
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-23j.1.3--2][1] | Size up the reboot phases for the release question | 1 |
+| read-by | [agent:sase-252.1.6][2] | Check for changes before closing | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.6/README.md
 
 <!-- sase:referenced-by:end -->

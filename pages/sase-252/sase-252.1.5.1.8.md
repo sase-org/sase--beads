@@ -59,11 +59,13 @@ Docs: new page reference/automation/reboot-recovery.md; the routines, notificati
 | read-by | [agent:sase-252.1.5.1.7][3] | Need sibling phase notes and handoffs for the service phase | 1 |
 | read-by | [agent:sase-252.1.5.1.8][4] | Check for changes before closing | 4 |
 | read-by | [agent:sase-252.1.5.1.land][5] | Need the child scope and notes | 1 |
+| read-by | [agent:sase-252.1.6][6] | Notes that bind the commands phase | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.5/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.7/README.md
 [4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.8/README.md
 [5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.land/README.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.6/README.md
 
 <!-- sase:referenced-by:end -->

@@ -29,7 +29,7 @@ Prompt: the reboot frame says that a restart interrupted the turn. For a restart
 
 ## Dependencies
 
-- **Blocks:** [sase-252.1.7.1.3](sase-252.1.7.1.3.md) ◐ · ⧖ 2026-12-27
+- **Blocks:** [sase-252.1.7.1.3](sase-252.1.7.1.3.md) ✓ · ⧖ 2026-12-27
 
 ## Agents
 

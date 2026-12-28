@@ -14,7 +14,7 @@ hold: provide an idempotent pause operation for a running turn or one from an en
 ## Dependencies
 
 - **Depends on:** [sase-252.1.7.1.2](sase-252.1.7.1.2.md) ✓ · ⧖ 2026-12-27
-- **Depends on:** [sase-252.1.7.1.3](sase-252.1.7.1.3.md) ◐ · ⧖ 2026-12-27
+- **Depends on:** [sase-252.1.7.1.3](sase-252.1.7.1.3.md) ✓ · ⧖ 2026-12-27
 - **Blocks:** [sase-252.1.7.1.6](sase-252.1.7.1.6.md) ◐ · ⧖ 2026-12-27
 - **Blocks:** [sase-252.1.7.1.7](sase-252.1.7.1.7.md) ◐ · ⧖ 2026-12-27
 

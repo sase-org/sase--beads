@@ -20,7 +20,7 @@ waiters: add the startup step and recovery job, and start agents that had not be
 - **Depends on:** [sase-252.1.2](sase-252.1.2.md) ✓ · ⧖ 2026-12-26
 - **Depends on:** [sase-252.1.3](sase-252.1.3.md) ✓ · ⧖ 2026-12-26
 - **Depends on:** [sase-252.1.4](sase-252.1.4.md) ✓ · ⧖ 2026-12-26
-- **Blocks:** [sase-252.1.6](sase-252.1.6.md) ◐ · ⧖ 2026-12-26
+- **Blocks:** [sase-252.1.6](sase-252.1.6.md) ✓ · ⧖ 2026-12-26
 - **Blocks:** [sase-252.1.7](sase-252.1.7.md) ◐ · ⧖ 2026-12-26
 
 ## Agents
@@ -39,10 +39,12 @@ waiters: add the startup step and recovery job, and start agents that had not be
 | read-by | [agent:sase-252.1.5.1.1][2] | Need parent phase context | 1 |
 | read-by | [agent:sase-252.1.5.1.2][3] | Need parent phase context | 1 |
 | read-by | [agent:sase-252.1.5.1.land][4] | Need the parent link | 2 |
+| read-by | [agent:sase-252.1.6][5] | What waiters delivered, for commands | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.1/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.2/README.md
 [4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.land/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.6/README.md
 
 <!-- sase:referenced-by:end -->

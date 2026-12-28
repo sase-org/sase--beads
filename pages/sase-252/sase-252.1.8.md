@@ -14,7 +14,7 @@ reboot: add the preview, confirmation, password-first step, commit wait, pausing
 ## Dependencies
 
 - **Blocks:** [sase-252.1.10](sase-252.1.10.md) ◐ · ⧖ 2026-12-26
-- **Depends on:** [sase-252.1.6](sase-252.1.6.md) ◐ · ⧖ 2026-12-26
+- **Depends on:** [sase-252.1.6](sase-252.1.6.md) ✓ · ⧖ 2026-12-26
 - **Depends on:** [sase-252.1.7](sase-252.1.7.md) ◐ · ⧖ 2026-12-26
 - **Blocks:** [sase-252.1.9](sase-252.1.9.md) ◐ · ⧖ 2026-12-26
 
