@@ -25,10 +25,11 @@ rules: extend the Rust restart and hijack rules for exact custody, consent, expl
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-252.1.7.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.3/README.md) | [sase-252.1.7.1.3](sase-252.1.7.1.3.md) | 1 |
+| [bbugyi200.athena.sase-252.1.7.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.3/README.md) | [sase-252.1.7.1.3](sase-252.1.7.1.3.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@1b483da`](https://github.com/sase-org/sase-core/commit/1b483da5d7955f3479cf8abeb241b94d7bbeda0a) | feat(machine-restart)!: bind continuation to a verified reboot hold | [sase-252.1.7.1.3](sase-252.1.7.1.3.md) | 2026-12-27 21:14:02 EST |
+| sase | [`c2ae808`](https://github.com/sase-org/sase/commit/c2ae808a120f36837be62d2cc97089c5e19f9787) | feat(reboot): expose pause and resume decisions and validate carried turns | [sase-252.1.7.1.3](sase-252.1.7.1.3.md) | 2026-12-27 21:16:11 EST |
