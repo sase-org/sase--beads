@@ -204,9 +204,9 @@ flowchart TD
 | [bbugyi200.athena.sase-252.1.7.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.land/README.md) | [sase-252.1.7.1](sase-252.1.7.1.md) | 1 |
 | [bbugyi200.athena.sase-252.1.8](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-252.1.8.md) | [sase-252.1.8](sase-252.1.8.md) | 0 |
 | [bbugyi200.athena.sase-252.1.8.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8.1.1/README.md) | [sase-252.1.8.1.1](sase-252.1.8.1.1.md) | 2 |
-| [bbugyi200.athena.sase-252.1.8.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8.1.2/README.md) | [sase-252.1.8.1.2](sase-252.1.8.1.2.md) | 0 |
-| [bbugyi200.athena.sase-252.1.8.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8.1.3/README.md) | [sase-252.1.8.1.3](sase-252.1.8.1.3.md) | 0 |
-| [bbugyi200.athena.sase-252.1.8.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8.1.4/README.md) | [sase-252.1.8.1.4](sase-252.1.8.1.4.md) | 1 |
+| [bbugyi200.athena.sase-252.1.8.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8.1.2/README.md) | [sase-252.1.8.1.2](sase-252.1.8.1.2.md) | 1 |
+| [bbugyi200.athena.sase-252.1.8.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8.1.3/README.md) | [sase-252.1.8.1.3](sase-252.1.8.1.3.md) | 1 |
+| [bbugyi200.athena.sase-252.1.8.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8.1.4/README.md) | [sase-252.1.8.1.4](sase-252.1.8.1.4.md) | 2 |
 | [bbugyi200.athena.sase-252.1.8.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8.1.5/README.md) | [sase-252.1.8.1.5](sase-252.1.8.1.5.md) | 0 |
 | [bbugyi200.athena.sase-252.1.8.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8.1.6/README.md) | [sase-252.1.8.1.6](sase-252.1.8.1.6.md) | 0 |
 | [bbugyi200.athena.sase-252.1.8.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8.1.7/README.md) | [sase-252.1.8.1.7](sase-252.1.8.1.7.md) | 0 |
@@ -258,7 +258,10 @@ flowchart TD
 | sase--plans | [`sase--plans@048e78a`](https://github.com/sase-org/sase--plans/commit/048e78a09251db13ac3e776e21d243cbe544d925) | docs(plans): mark the paused agents epic done | [sase-252.1.7.1](sase-252.1.7.1.md) | 2026-12-28 07:49:05 EST |
 | sase-core | [`sase-core@b93cd57`](https://github.com/sase-org/sase-core/commit/b93cd578925d03faa613156431e31d8f96328513) | feat(reboot): verify unsaved holds and decide when a planned restart can proceed | [sase-252.1.8.1.1](sase-252.1.8.1.1.md) | 2026-12-28 09:55:29 EST |
 | sase | [`3bf7d21`](https://github.com/sase-org/sase/commit/3bf7d2135be99fee8db8ed33f0c2ad34ce8f9462) | feat(reboot): checkpoint failed saves and expose planned restart decisions | [sase-252.1.8.1.1](sase-252.1.8.1.1.md) | 2026-12-28 11:18:19 EST |
+| sase | [`b48b596`](https://github.com/sase-org/sase/commit/b48b5960fc655444d05647f58cdd8216146b3ed7) | feat(reboot): preview live work and verify Linux boot readiness | [sase-252.1.8.1.2](sase-252.1.8.1.2.md) | 2026-12-28 12:10:14 EST |
+| sase | [`42c5c5b`](https://github.com/sase-org/sase/commit/42c5c5b8694750a41eb3722d168a8c28542ce6f9) | feat(reboot): authenticate once and require an explicit reboot order | [sase-252.1.8.1.3](sase-252.1.8.1.3.md) | 2026-12-28 12:56:41 EST |
 | sase-core | [`sase-core@fdbdf13`](https://github.com/sase-org/sase-core/commit/fdbdf13ccd9081004e9b1e9adb869ef194e3283c) | feat(reboot): give earlier holds back when a planned restart is canceled | [sase-252.1.8.1.4](sase-252.1.8.1.4.md) | 2026-12-28 14:00:39 EST |
+| sase | [`53f2581`](https://github.com/sase-org/sase/commit/53f2581328f771544c60f606a01f52437ba83d1f) | feat(reboot): continue paused agents when a planned restart does not happen | [sase-252.1.8.1.4](sase-252.1.8.1.4.md) | 2026-12-28 15:20:43 EST |
 
 <!-- sase:referenced-by:start -->
 

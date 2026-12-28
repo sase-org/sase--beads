@@ -26,10 +26,23 @@ rollback: coordinate ownership and bounded launch holds, reconcile interrupted p
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-252.1.8.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8.1.4/README.md) | [sase-252.1.8.1.4](sase-252.1.8.1.4.md) | 1 |
+| [bbugyi200.athena.sase-252.1.8.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8.1.4/README.md) | [sase-252.1.8.1.4](sase-252.1.8.1.4.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@fdbdf13`](https://github.com/sase-org/sase-core/commit/fdbdf13ccd9081004e9b1e9adb869ef194e3283c) | feat(reboot): give earlier holds back when a planned restart is canceled | [sase-252.1.8.1.4](sase-252.1.8.1.4.md) | 2026-12-28 14:00:39 EST |
+| sase | [`53f2581`](https://github.com/sase-org/sase/commit/53f2581328f771544c60f606a01f52437ba83d1f) | feat(reboot): continue paused agents when a planned restart does not happen | [sase-252.1.8.1.4](sase-252.1.8.1.4.md) | 2026-12-28 15:20:43 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-252.1.8.1.4][1] | Confirm the close | 3 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8.1.4/README.md
+
+<!-- sase:referenced-by:end -->

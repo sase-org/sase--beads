@@ -42,7 +42,9 @@ rules: complete the planned restart rules in sase-core and its bindings, then in
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-252.1.8.1.1][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-252.1.8.1.4][2] | Dependency phase notes: what landed | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8.1.1/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8.1.4/README.md
 
 <!-- sase:referenced-by:end -->

@@ -31,7 +31,13 @@ preview: build a read-only local inventory, before-restart judgments and boot re
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-252.1.8.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8.1.2/README.md) | [sase-252.1.8.1.2](sase-252.1.8.1.2.md) | 0 |
+| [bbugyi200.athena.sase-252.1.8.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8.1.2/README.md) | [sase-252.1.8.1.2](sase-252.1.8.1.2.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`b48b596`](https://github.com/sase-org/sase/commit/b48b5960fc655444d05647f58cdd8216146b3ed7) | feat(reboot): preview live work and verify Linux boot readiness | [sase-252.1.8.1.2](sase-252.1.8.1.2.md) | 2026-12-28 12:10:14 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -40,7 +46,9 @@ preview: build a read-only local inventory, before-restart judgments and boot re
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-252.1.8.1.2][1] | Verify the exact phase acceptance criteria against the completed preview and generated CLI files | 2 |
+| read-by | [agent:sase-252.1.8.1.4][2] | Coordinate with sibling phases of the reboot operation | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8.1.2/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8.1.4/README.md
 
 <!-- sase:referenced-by:end -->
