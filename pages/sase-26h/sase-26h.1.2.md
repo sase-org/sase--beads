@@ -11,6 +11,10 @@
 
 core-beads: in sase-core, add the rules for standing tasks and runs: one open run, who may close, pause or resume, +1 without triage, starting, settling, and finding runs by index.
 
+## Notes
+
+[2026-12-28T05:09:59Z · sase-26h.1.2] For beads-cli, record and brakes, sase_core_rs exposes bead_standing_pause(beads_dir, issue_id, reason, now=None, origin=None), bead_standing_resume(beads_dir, issue_id, now=None, origin=None), bead_standing_start(beads_dir, request, origin=None), bead_standing_hold(beads_dir, external_ref, now=None, origin=None), bead_standing_settle(beads_dir, run_id, request, origin=None), and bead_runs(beads_dir, issue_id, limit=20) returning {runs, total}. See bead/standing.rs for the two request wires. Start uses standing_id, title, size and the full job-run: external_ref. Set ready=true and created_by for a request. Promote with the same ref or pass request_id with a new job ref. Hold looks up the published ID by external_ref. Settlement takes verdict, summary, verify and either evidence or no_evidence, with optional pause_reason. Set human, bridge, host or agent origin explicitly.
+
 ## Dependencies
 
 - **Blocks:** [sase-26h.1.4](sase-26h.1.4.md) ◐ · ⧖ 2026-12-27

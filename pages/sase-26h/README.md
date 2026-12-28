@@ -150,7 +150,7 @@ flowchart TD
     n5["sase-26h.1.12: Keep bob-cli's daily release landing [in_progress]"]
     n6["sase-26h.1.13: Refuse scheduled agents without a standing task [in_progress]"]
     n7["sase-26h.1.2: Standing task and run rules in the bead store [in_progress]"]
-    n8["sase-26h.1.3: Job config, findings and the start decision [in_progress]"]
+    n8["sase-26h.1.3: Job config, findings and the start decision [closed]"]
     n9["sase-26h.1.4: Task types and the sase standing command [in_progress]"]
     n10["sase-26h.1.5: Record a run, then launch its agents [in_progress]"]
     n11["sase-26h.1.6: Check again, settle the run, and apply the brakes [in_progress]"]
@@ -192,13 +192,13 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-26h.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.1/README.md) | [sase-26h.1.1](sase-26h.1.1.md) | 1 |
+| [bbugyi200.athena.sase-26h.1.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26h.1.1.md) | [sase-26h.1.1](sase-26h.1.1.md) | 0 |
 | [bbugyi200.athena.sase-26h.1.10](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.10/README.md) | [sase-26h.1.10](sase-26h.1.10.md) | 0 |
 | [bbugyi200.athena.sase-26h.1.11](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.11/README.md) | [sase-26h.1.11](sase-26h.1.11.md) | 0 |
 | [bbugyi200.athena.sase-26h.1.12](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.12/README.md) | [sase-26h.1.12](sase-26h.1.12.md) | 0 |
 | [bbugyi200.athena.sase-26h.1.13](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.13/README.md) | [sase-26h.1.13](sase-26h.1.13.md) | 0 |
 | [bbugyi200.athena.sase-26h.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.2/README.md) | [sase-26h.1.2](sase-26h.1.2.md) | 0 |
-| [bbugyi200.athena.sase-26h.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.3/README.md) | [sase-26h.1.3](sase-26h.1.3.md) | 0 |
+| [bbugyi200.athena.sase-26h.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.3/README.md) | [sase-26h.1.3](sase-26h.1.3.md) | 1 |
 | [bbugyi200.athena.sase-26h.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.4/README.md) | [sase-26h.1.4](sase-26h.1.4.md) | 0 |
 | [bbugyi200.athena.sase-26h.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.5/README.md) | [sase-26h.1.5](sase-26h.1.5.md) | 0 |
 | [bbugyi200.athena.sase-26h.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.6/README.md) | [sase-26h.1.6](sase-26h.1.6.md) | 0 |
@@ -211,7 +211,7 @@ flowchart TD
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| chezmoi | [`chezmoi@cd24254`](https://github.com/bbugyi200/dotfiles/commit/cd24254024cb91d5487506134610b43746be8ba4) | fix(athena): raise the docs refresh queue limit from one to five | [sase-26h.1.1](sase-26h.1.1.md) | 2026-12-27 23:59:39 EST |
+| sase-core | [`sase-core@6304777`](https://github.com/sase-org/sase-core/commit/6304777978b08080fb6e642816f37195527dd2ff) | feat(axe-chop): validate standing job findings and decide run starts and verdicts | [sase-26h.1.3](sase-26h.1.3.md) | 2026-12-28 01:25:18 EST |
 
 <!-- sase:referenced-by:start -->
 

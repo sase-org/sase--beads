@@ -7,6 +7,18 @@
 **Created:** 2026-12-27 23:42:06 EST
 **Plan:** [202612/standing\_tasks.md](https://github.com/sase-org/sase--plans/blob/main/202612/standing_tasks.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/standing_tasks.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202612/standing_tasks.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 A scheduled job starts agents only through an open standing task: a bead whose title should stay true. Every run is recorded, checked again afterwards, and stopped after repeated misses. File splits, docs refreshes and bob-cli release repairs run this way.
