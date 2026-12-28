@@ -25,6 +25,10 @@ _Plus 9 automatic references — see [Referenced By](#referenced-by)._
 
 After any restart of a machine, SASE brings back the agents that were cut off without losing their work, and `sase reboot` (terminal or TUI) shows what will happen, pauses working agents safely, reboots, and continues them.
 
+## Notes
+
+[2026-12-28T09:27:33Z · sase-262.1.land] DISCOVERED ISSUE: tests/fakey/test_reboot_e2e.py::test_everybody_comes_back_in_their_place[shutdown] failed once in the Master Gate on b8077c8fa2 (run 52252749201, job 161587903573) and passed on the next commit, 15a1e04f50. After the boot, a second sase bead work was refused: 'bead-work cleanup would become destructive after preview; rerun to review ...land' (bead/cli_work_cleanup_apply.py:144). It looks like an agent changed state between the preview and the cleanup. Found while landing sase-262.1, which does not touch this code. I did not reproduce it locally.
+
 ## Agents
 
 | Agent | Bead | Commits |

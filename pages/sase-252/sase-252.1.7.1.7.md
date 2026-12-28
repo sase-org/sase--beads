@@ -22,7 +22,7 @@ successor: connect restart launch records to the hijack continue transaction and
 ## Dependencies
 
 - **Depends on:** [sase-252.1.7.1.5](sase-252.1.7.1.5.md) ✓ · ⧖ 2026-12-27
-- **Blocks:** [sase-252.1.7.1.8](sase-252.1.7.1.8.md) ◐ · ⧖ 2026-12-27
+- **Blocks:** [sase-252.1.7.1.8](sase-252.1.7.1.8.md) ✓ · ⧖ 2026-12-27
 
 ## Agents
 
@@ -36,3 +36,15 @@ successor: connect restart launch records to the hijack continue transaction and
 |---|---|---|---|---|
 | sase-core | [`sase-core@cf2b086`](https://github.com/sase-org/sase-core/commit/cf2b086475de5d43ab6acecc007a881bc926341c) | feat(reboot): require takeover or failed launch proof to settle continuations | [sase-252.1.7.1.7](sase-252.1.7.1.7.md) | 2026-12-28 03:07:20 EST |
 | sase | [`15a1e04`](https://github.com/sase-org/sase/commit/15a1e04f5067158bdd2fad709a19f82591896c61) | feat(reboot): continue paused turns once through hijack admission | [sase-252.1.7.1.7](sase-252.1.7.1.7.md) | 2026-12-28 03:09:19 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-252.1.7.1.7][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.7/README.md
+
+<!-- sase:referenced-by:end -->
