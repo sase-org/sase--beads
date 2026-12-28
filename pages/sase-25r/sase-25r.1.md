@@ -53,13 +53,14 @@ No proposal was declined.
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-25r.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-25r.1.land.md) | [sase-25r.1](sase-25r.1.md) | 1 |
+| [bbugyi200.athena.sase-25r.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-25r.1.land.md) | [sase-25r.1](sase-25r.1.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-bob | [`sase-bob@b5159cd`](https://github.com/bobs-org/sase-bob/commit/b5159cd016ba9447342ddfedbf11916e7c05b17a) | fix(dispatch): credit a bead close only to the run that delivered it | [sase-25r.1](sase-25r.1.md) | 2026-12-27 22:41:02 EST |
+| sase--plans | [`sase--plans@8370ba6`](https://github.com/sase-org/sase--plans/commit/8370ba63d025db6305342bcdfffab6ea49e3b04f) | docs(plans): mark the existing bead attachment epic done | [sase-25r.1](sase-25r.1.md) | 2026-12-27 22:43:58 EST |
 
 <!-- sase:referenced-by:start -->
 

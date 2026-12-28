@@ -131,7 +131,7 @@ flowchart TD
 | [bbugyi200.athena.sase-25r.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25r.1.7/README.md) | [sase-25r.1.7](sase-25r.1.7.md) | 0 |
 | [bbugyi200.athena.sase-25r.1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25r.1.8/README.md) | [sase-25r.1.8](sase-25r.1.8.md) | 1 |
 | [bbugyi200.athena.sase-25r.1.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-25r.1.9/README.md) | [sase-25r.1.9](sase-25r.1.9.md) | 1 |
-| [bbugyi200.athena.sase-25r.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-25r.1.land.md) | [sase-25r.1](sase-25r.1.md) | 1 |
+| [bbugyi200.athena.sase-25r.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-25r.1.land.md) | [sase-25r.1](sase-25r.1.md) | 2 |
 
 ## Commits
 
@@ -145,6 +145,7 @@ flowchart TD
 | sase-bob | [`sase-bob@9359263`](https://github.com/bobs-org/sase-bob/commit/93592630dfce11d01ab95fe7497cf6616ff060a9) | feat(bob): create or reuse a Bob task for an existing bead | [sase-25r.1.8](sase-25r.1.8.md) | 2026-12-27 19:08:47 EST |
 | sase-bob | [`sase-bob@6106921`](https://github.com/bobs-org/sase-bob/commit/6106921a07516fc15834350bd1abff3c5df9f89c) | test(e2e): verify Bob work on existing beads across dispatch and recovery | [sase-25r.1.9](sase-25r.1.9.md) | 2026-12-27 20:31:54 EST |
 | sase-bob | [`sase-bob@b5159cd`](https://github.com/bobs-org/sase-bob/commit/b5159cd016ba9447342ddfedbf11916e7c05b17a) | fix(dispatch): credit a bead close only to the run that delivered it | [sase-25r.1](sase-25r.1.md) | 2026-12-27 22:41:02 EST |
+| sase--plans | [`sase--plans@8370ba6`](https://github.com/sase-org/sase--plans/commit/8370ba63d025db6305342bcdfffab6ea49e3b04f) | docs(plans): mark the existing bead attachment epic done | [sase-25r.1](sase-25r.1.md) | 2026-12-27 22:43:58 EST |
 
 <!-- sase:referenced-by:start -->
 
