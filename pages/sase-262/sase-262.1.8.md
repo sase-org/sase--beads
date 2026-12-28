@@ -11,6 +11,10 @@
 
 docs: document the rule, settings, surfaces, and precedence, and correct the routing page's outdated account of launch reservations.
 
+## Notes
+
+[2026-12-28T07:30:11Z · sase-262.1.8] PROPOSED FOLLOW-UP: Clarify the default-setting precedence regression test — tests/llm_provider/test_alias_override_resolution.py names test_launch_default_setting_override_beats_machine_temporary_override for the opposite of what it asserts. The docs now match the resolver. Consider renaming it and covering a large= keyword with a temporary default setting, which an isolated launch selection confirmed wins before reaching @large.
+
 ## Dependencies
 
 - **Depends on:** [sase-262.1.4](sase-262.1.4.md) ✓ · ⧖ 2026-12-27

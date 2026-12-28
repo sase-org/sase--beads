@@ -34,3 +34,15 @@ surfaces: show the paced model beside the prompt and in model completion, and an
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`8f5ff02`](https://github.com/sase-org/sase/commit/8f5ff0232a1f21ed69314af3b6f37761f08d4b7b) | feat(ace): show usage-paced model choices and saved launch reasons | [sase-262.1.6](sase-262.1.6.md) | 2026-12-28 02:20:15 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-262.1.6][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-262.1.6/README.md
+
+<!-- sase:referenced-by:end -->
