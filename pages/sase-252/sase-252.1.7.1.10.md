@@ -32,3 +32,15 @@ exercise: extend the isolated runner tests through two simulated boots, concurre
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`9579dbb`](https://github.com/sase-org/sase/commit/9579dbb5910dd31b8b9ab7defffe143f2cbc3555) | fix(reboot): preserve the paused turn's goal and transcript on recovery | [sase-252.1.7.1.10](sase-252.1.7.1.10.md) | 2026-12-28 06:52:29 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-252.1.7.1.10][1] | Confirm acceptance evidence for the completed runner scenarios | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.10/README.md
+
+<!-- sase:referenced-by:end -->
