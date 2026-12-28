@@ -62,7 +62,7 @@ flowchart TD
     n1["sase-26s.1: Cut SASE's idle CPU use on the MacBook [in_progress]"]
     n2["sase-26s.1.1: Let an old bead cache rebuild itself [in_progress]"]
     n3["sase-26s.1.2: Check processes on macOS without starting ps [in_progress]"]
-    n4["sase-26s.1.3: Do the cheap check first [in_progress]"]
+    n4["sase-26s.1.3: Do the cheap check first [closed]"]
     n5["sase-26s.1.4: Measure SASE's CPU and memory on macOS [in_progress]"]
     n6["sase-26s.1.5: Start the cleanup job only when a process has died [in_progress]"]
     n7["sase-26s.1.6: Mac settings [in_progress]"]
@@ -90,9 +90,9 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-26s.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26s.1.1/README.md) | [sase-26s.1.1](sase-26s.1.1.md) | 0 |
+| [bbugyi200.athena.sase-26s.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26s.1.1/README.md) | [sase-26s.1.1](sase-26s.1.1.md) | 1 |
 | [bbugyi200.athena.sase-26s.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26s.1.2/README.md) | [sase-26s.1.2](sase-26s.1.2.md) | 0 |
-| [bbugyi200.athena.sase-26s.1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26s.1.3.md) | [sase-26s.1.3](sase-26s.1.3.md) | 1 |
+| [bbugyi200.athena.sase-26s.1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26s.1.3.md) | [sase-26s.1.3](sase-26s.1.3.md) | 0 |
 | [bbugyi200.athena.sase-26s.1.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26s.1.4.md) | [sase-26s.1.4](sase-26s.1.4.md) | 0 |
 | [bbugyi200.athena.sase-26s.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26s.1.5/README.md) | [sase-26s.1.5](sase-26s.1.5.md) | 0 |
 | [bbugyi200.athena.sase-26s.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26s.1.6/README.md) | [sase-26s.1.6](sase-26s.1.6.md) | 0 |
@@ -103,7 +103,7 @@ flowchart TD
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase | [`3ac0a51`](https://github.com/sase-org/sase/commit/3ac0a510de77117c1f9fc8d513e57fbbfb1b9b07) | perf(axe,agents\_sync): skip workspace lookups and redundant cleanup when idle | [sase-26s.1.3](sase-26s.1.3.md) | 2026-12-28 17:38:41 EST |
+| sase-core | [`sase-core@f8ea145`](https://github.com/sase-org/sase-core/commit/f8ea145fdc469bd6ba9b3a144f985d6777829e0f) | fix(bead-read-model): rebuild a cache from an older schema in place | [sase-26s.1.1](sase-26s.1.1.md) | 2026-12-28 18:58:31 EST |
 
 <!-- sase:referenced-by:start -->
 

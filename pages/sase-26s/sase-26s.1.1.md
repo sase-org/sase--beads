@@ -11,6 +11,12 @@
 
 cache: make sase-core rebuild a bead cache from an older schema instead of failing on it, and move the core pin in sase.
 
+## Notes
+
+[2026-12-28T23:57:10Z · sase-26s.1.1] Verified: sase-core now decides on the stored schema version inside the write transaction, before any DDL, in heal_schema_in_place and invalidate_cache_in_place; an older cache gets fresh tables in place and is rebuilt on that same use. Caches with a newer schema or reducer version are left untouched. On a copy of a real version 3 store from athena (9,743 beads), the first bead_closed_ids took 1.2-1.3 s CPU and later ones 0.02 s; four processes racing with a fifth holding the file open gave one recreation, one rebuild and integrity ok. sase tool run check passed in sase-core (9cb92763) and sase (1ddc99db). An older core still running can still set a version 4 cache back to version 3 until it is updated; the new core then rebuilds it.
+
+[2026-12-28T23:57:19Z · sase-26s.1.1] PROPOSED FOLLOW-UP: just check fails at symvision when sase-bob is not open in the workspace — the pragmas in bead_binding.py, host_completion.py and approved_launch.py are reported as 'does not reference symbol' instead of naming the missing checkout; it passed after 'sase repo open sase-bob' (runs 0e84c53e and 1ddc99db).
+
 ## Dependencies
 
 - **Blocks:** [sase-26s.1.5](sase-26s.1.5.md) ◐ · ⧖ 2026-12-28
@@ -20,4 +26,10 @@ cache: make sase-core rebuild a bead cache from an older schema instead of faili
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-26s.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26s.1.1/README.md) | [sase-26s.1.1](sase-26s.1.1.md) | 0 |
+| [bbugyi200.athena.sase-26s.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26s.1.1/README.md) | [sase-26s.1.1](sase-26s.1.1.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@f8ea145`](https://github.com/sase-org/sase-core/commit/f8ea145fdc469bd6ba9b3a144f985d6777829e0f) | fix(bead-read-model): rebuild a cache from an older schema in place | [sase-26s.1.1](sase-26s.1.1.md) | 2026-12-28 18:58:31 EST |
