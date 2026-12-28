@@ -70,7 +70,7 @@ flowchart TD
     n23["sase-252.1.7.1.2: Verify the saved work in every checkout [closed]"]
     n24["sase-252.1.7.1.3: Decide when a pause can continue [closed]"]
     n25["sase-252.1.7.1.4: Show paused agents everywhere [closed]"]
-    n26["sase-252.1.7.1.5: Take custody before releasing restart protection [in_progress]"]
+    n26["sase-252.1.7.1.5: Take custody before releasing restart protection [closed]"]
     n27["sase-252.1.7.1.6: Warn before a paused workspace expires [in_progress]"]
     n28["sase-252.1.7.1.7: Continue in the same workspace once [in_progress]"]
     n29["sase-252.1.7.1.8: Inspect a restart and resume paused agents [in_progress]"]
@@ -174,7 +174,7 @@ flowchart TD
 | [bbugyi200.athena.sase-252.1.7.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.3/README.md) | [sase-252.1.7.1.3](sase-252.1.7.1.3.md) | 2 |
 | [bbugyi200.athena.sase-252.1.7.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.4/README.md) | [sase-252.1.7.1.4](sase-252.1.7.1.4.md) | 2 |
 | [bbugyi200.athena.sase-252.1.7.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.5/README.md) | [sase-252.1.7.1.5](sase-252.1.7.1.5.md) | 2 |
-| [bbugyi200.athena.sase-252.1.7.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.6/README.md) | [sase-252.1.7.1.6](sase-252.1.7.1.6.md) | 0 |
+| [bbugyi200.athena.sase-252.1.7.1.6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-252.1.7.1.6.md) | [sase-252.1.7.1.6](sase-252.1.7.1.6.md) | 1 |
 | [bbugyi200.athena.sase-252.1.7.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.7/README.md) | [sase-252.1.7.1.7](sase-252.1.7.1.7.md) | 0 |
 | [bbugyi200.athena.sase-252.1.7.1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.8/README.md) | [sase-252.1.7.1.8](sase-252.1.7.1.8.md) | 0 |
 | [bbugyi200.athena.sase-252.1.7.1.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.9/README.md) | [sase-252.1.7.1.9](sase-252.1.7.1.9.md) | 0 |
@@ -218,6 +218,7 @@ flowchart TD
 | sase | [`8dd3b15`](https://github.com/sase-org/sase/commit/8dd3b15ebebf4ffbf6ee629d0aaf740f6c2e943d) | feat(reboot): show paused agents in ACE, CLI and mobile views | [sase-252.1.7.1.4](sase-252.1.7.1.4.md) | 2026-12-28 00:21:48 EST |
 | sase-core | [`sase-core@3cbc444`](https://github.com/sase-org/sase-core/commit/3cbc444525414d5b4de6ba5df6d848d308069ada) | feat(hijack): describe same-boot restart pauses in continuation prompts | [sase-252.1.7.1.5](sase-252.1.7.1.5.md) | 2026-12-28 00:59:44 EST |
 | sase | [`32c964c`](https://github.com/sase-org/sase/commit/32c964c542cb0134f2d95ab80aace5708a4e1140) | feat(reboot): pause exact agent turns and verify workspace custody | [sase-252.1.7.1.5](sase-252.1.7.1.5.md) | 2026-12-28 01:01:34 EST |
+| sase | [`0845e02`](https://github.com/sase-org/sase/commit/0845e0245c8c776ed872bdbc1286e287ded50f6b) | feat(reboot): warn before paused workspaces expire and verify snapshots before release | [sase-252.1.7.1.6](sase-252.1.7.1.6.md) | 2026-12-28 02:51:53 EST |
 
 <!-- sase:referenced-by:start -->
 

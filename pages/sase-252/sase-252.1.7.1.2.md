@@ -21,7 +21,7 @@ readback: read back each local rescue snapshot, compare it with the source, and 
 
 ## Dependencies
 
-- **Blocks:** [sase-252.1.7.1.5](sase-252.1.7.1.5.md) ◐ · ⧖ 2026-12-27
+- **Blocks:** [sase-252.1.7.1.5](sase-252.1.7.1.5.md) ✓ · ⧖ 2026-12-27
 
 ## Agents
 

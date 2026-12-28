@@ -11,9 +11,13 @@
 
 successor: connect restart launch records to the hijack continue transaction and reconcile both records across races and crashes.
 
+## Notes
+
+[2026-12-28T07:21:41Z · sase-252.1.7.1.7] PROPOSED FOLLOW-UP: Already tracked by sase-20b — check 71006da1b0f7134c0931426b915563c9 and a clean archive of HEAD reported the identical six stale sase-bob references in host_completion.py, bead_binding.py and approved_launch.py. Opening the linked plugin at a6e5caa confirmed all six consumers.
+
 ## Dependencies
 
-- **Depends on:** [sase-252.1.7.1.5](sase-252.1.7.1.5.md) ◐ · ⧖ 2026-12-27
+- **Depends on:** [sase-252.1.7.1.5](sase-252.1.7.1.5.md) ✓ · ⧖ 2026-12-27
 - **Blocks:** [sase-252.1.7.1.8](sase-252.1.7.1.8.md) ◐ · ⧖ 2026-12-27
 
 ## Agents

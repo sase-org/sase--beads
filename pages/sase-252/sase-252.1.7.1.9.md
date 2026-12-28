@@ -23,3 +23,15 @@ startup: connect the bounded boot scan and recovery job to pause and continuatio
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-252.1.7.1.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.9/README.md) | [sase-252.1.7.1.9](sase-252.1.7.1.9.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-252.1.7.1.5][1] | Verify the startup consumer before assigning the new pause API epic symbol | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.5/README.md
+
+<!-- sase:referenced-by:end -->
