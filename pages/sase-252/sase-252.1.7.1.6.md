@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-252.1.7.1](sase-252.1.7.1.md) / sase-252.1.7.1.6
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-252.1.7](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-252.1.7.md) · **Assignee:** `sase-252.1.7.1.6` · **Size:** small
-**Created:** 2026-12-27 15:08:33 EST
+**Created:** 2026-12-27 15:08:33 EST · **Closed:** 2026-12-28 02:53:08 EST
 **Plan:** [202612/reboot\_paused\_agents.md](https://github.com/sase-org/sase--plans/blob/main/202612/reboot_paused_agents.md)
 
 ## Description
@@ -19,6 +19,8 @@ expiry: post and remember a warning ahead of the configured deadline and keep ex
 
 [2026-12-28T07:50:23Z · sase-252.1.7.1.6--1] All 255 focused tests passed together on the rebuilt Rust binding, including warning retries, missed deadlines, recovery, readback, race and custody tests. The original just check stopped before the full test lane on the clean-base failure in note 2. Its failed Symvision gate passed twice with sase-bob open. Docs lint, SASE validation and committed plan validation (6,080 plans) passed separately. Direct closure still sees the exemption only on origin/master. Requesting host closure with its removal.
 
+[2026-12-28T07:53:08Z · sase-252.1.7.1.6--1] Closed by explicit `sase stitch create -B close` after create_commit landed 0845e0245c ("feat(reboot): warn before paused workspaces expire and verify snapshots before release"). The commit author requested bead completion after verifying the bead scope. Reopen with `sase bead open sase-252.1.7.1.6` if more work remains.
+
 ## Dependencies
 
 - **Depends on:** [sase-252.1.7.1.5](sase-252.1.7.1.5.md) ✓ · ⧖ 2026-12-27
@@ -28,10 +30,16 @@ expiry: post and remember a warning ahead of the configured deadline and keep ex
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-252.1.7.1.6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-252.1.7.1.6.md) | [sase-252.1.7.1.6](sase-252.1.7.1.6.md) | 1 |
+| [bbugyi200.athena.sase-252.1.7.1.6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-252.1.7.1.6.md) | [sase-252.1.7.1.6](sase-252.1.7.1.6.md) | 0 |
 
-## Commits
+<!-- sase:referenced-by:start -->
 
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| sase | [`0845e02`](https://github.com/sase-org/sase/commit/0845e0245c8c776ed872bdbc1286e287ded50f6b) | feat(reboot): warn before paused workspaces expire and verify snapshots before release | [sase-252.1.7.1.6](sase-252.1.7.1.6.md) | 2026-12-28 02:51:53 EST |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-252.1.7.1.6--1][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-252.1.7.1.6.md
+
+<!-- sase:referenced-by:end -->
