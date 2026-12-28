@@ -78,7 +78,7 @@ flowchart TD
     n31["sase-252.1.8: The sase reboot command [in_progress]"]
     n32["sase-252.1.8.1: Make sase reboot safe to start and safe to cancel [in_progress]"]
     n33["sase-252.1.8.1.1: Keep failed saves attached to their reboot and decide when to proceed [closed]"]
-    n34["sase-252.1.8.1.2: Preview live work and check whether the machine can restart [in_progress]"]
+    n34["sase-252.1.8.1.2: Preview live work and check whether the machine can restart [closed]"]
     n35["sase-252.1.8.1.3: Authenticate once and wait for an explicit reboot order [closed]"]
     n36["sase-252.1.8.1.4: Recover paused work when a reboot is called off or abandoned [in_progress]"]
     n37["sase-252.1.8.1.5: Wait for commits, pause working agents and order the reboot [in_progress]"]
@@ -204,7 +204,7 @@ flowchart TD
 | [bbugyi200.athena.sase-252.1.7.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.land/README.md) | [sase-252.1.7.1](sase-252.1.7.1.md) | 1 |
 | [bbugyi200.athena.sase-252.1.8](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-252.1.8.md) | [sase-252.1.8](sase-252.1.8.md) | 0 |
 | [bbugyi200.athena.sase-252.1.8.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8.1.1/README.md) | [sase-252.1.8.1.1](sase-252.1.8.1.1.md) | 2 |
-| [bbugyi200.athena.sase-252.1.8.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8.1.2/README.md) | [sase-252.1.8.1.2](sase-252.1.8.1.2.md) | 0 |
+| [bbugyi200.athena.sase-252.1.8.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8.1.2/README.md) | [sase-252.1.8.1.2](sase-252.1.8.1.2.md) | 1 |
 | [bbugyi200.athena.sase-252.1.8.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8.1.3/README.md) | [sase-252.1.8.1.3](sase-252.1.8.1.3.md) | 0 |
 | [bbugyi200.athena.sase-252.1.8.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8.1.4/README.md) | [sase-252.1.8.1.4](sase-252.1.8.1.4.md) | 0 |
 | [bbugyi200.athena.sase-252.1.8.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8.1.5/README.md) | [sase-252.1.8.1.5](sase-252.1.8.1.5.md) | 0 |
@@ -258,6 +258,7 @@ flowchart TD
 | sase--plans | [`sase--plans@048e78a`](https://github.com/sase-org/sase--plans/commit/048e78a09251db13ac3e776e21d243cbe544d925) | docs(plans): mark the paused agents epic done | [sase-252.1.7.1](sase-252.1.7.1.md) | 2026-12-28 07:49:05 EST |
 | sase-core | [`sase-core@b93cd57`](https://github.com/sase-org/sase-core/commit/b93cd578925d03faa613156431e31d8f96328513) | feat(reboot): verify unsaved holds and decide when a planned restart can proceed | [sase-252.1.8.1.1](sase-252.1.8.1.1.md) | 2026-12-28 09:55:29 EST |
 | sase | [`3bf7d21`](https://github.com/sase-org/sase/commit/3bf7d2135be99fee8db8ed33f0c2ad34ce8f9462) | feat(reboot): checkpoint failed saves and expose planned restart decisions | [sase-252.1.8.1.1](sase-252.1.8.1.1.md) | 2026-12-28 11:18:19 EST |
+| sase | [`b48b596`](https://github.com/sase-org/sase/commit/b48b5960fc655444d05647f58cdd8216146b3ed7) | feat(reboot): preview live work and verify Linux boot readiness | [sase-252.1.8.1.2](sase-252.1.8.1.2.md) | 2026-12-28 12:10:14 EST |
 
 <!-- sase:referenced-by:start -->
 
