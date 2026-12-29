@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-26s.1](sase-26s.1.md) / sase-26s.1.1
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-26s.plan](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26s.plan.md) · **Assignee:** `sase-26s.1.1` · **Size:** medium
-**Created:** 2026-12-28 15:53:17 EST
+**Created:** 2026-12-28 15:53:17 EST · **Closed:** 2026-12-28 19:00:43 EST
 **Plan:** [202612/mac\_cpu\_diet.md](https://github.com/sase-org/sase--plans/blob/main/202612/mac_cpu_diet.md)
 
 ## Description
@@ -17,6 +17,8 @@ cache: make sase-core rebuild a bead cache from an older schema instead of faili
 
 [2026-12-28T23:57:19Z · sase-26s.1.1] PROPOSED FOLLOW-UP: just check fails at symvision when sase-bob is not open in the workspace — the pragmas in bead_binding.py, host_completion.py and approved_launch.py are reported as 'does not reference symbol' instead of naming the missing checkout; it passed after 'sase repo open sase-bob' (runs 0e84c53e and 1ddc99db).
 
+[2026-12-29T00:00:43Z · sase-26s.1.1] Closed by explicit `sase stitch create -B close` after create_commit landed 4689e11939 ("fix(bead): rebuild bead caches left on an older schema"). The commit author requested bead completion after verifying the bead scope. Reopen with `sase bead open sase-26s.1.1` if more work remains.
+
 ## Dependencies
 
 - **Blocks:** [sase-26s.1.5](sase-26s.1.5.md) ◐ · ⧖ 2026-12-28
@@ -26,11 +28,10 @@ cache: make sase-core rebuild a bead cache from an older schema instead of faili
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-26s.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26s.1.1/README.md) | [sase-26s.1.1](sase-26s.1.1.md) | 2 |
+| [bbugyi200.athena.sase-26s.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26s.1.1/README.md) | [sase-26s.1.1](sase-26s.1.1.md) | 1 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase-core | [`sase-core@f8ea145`](https://github.com/sase-org/sase-core/commit/f8ea145fdc469bd6ba9b3a144f985d6777829e0f) | fix(bead-read-model): rebuild a cache from an older schema in place | [sase-26s.1.1](sase-26s.1.1.md) | 2026-12-28 18:58:31 EST |
 | sase | [`4689e11`](https://github.com/sase-org/sase/commit/4689e119399586558010ad2e9c29025570f47a4c) | fix(bead): rebuild bead caches left on an older schema | [sase-26s.1.1](sase-26s.1.1.md) | 2026-12-28 18:59:53 EST |
