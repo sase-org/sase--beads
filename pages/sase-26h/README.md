@@ -201,7 +201,7 @@ flowchart TD
 | [bbugyi200.athena.sase-26h.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.3/README.md) | [sase-26h.1.3](sase-26h.1.3.md) | 1 |
 | [bbugyi200.athena.sase-26h.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.4/README.md) | [sase-26h.1.4](sase-26h.1.4.md) | 1 |
 | [bbugyi200.athena.sase-26h.1.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26h.1.5.md) | [sase-26h.1.5](sase-26h.1.5.md) | 2 |
-| [bbugyi200.athena.sase-26h.1.6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26h.1.6.md) | [sase-26h.1.6](sase-26h.1.6.md) | 1 |
+| [bbugyi200.athena.sase-26h.1.6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26h.1.6.md) | [sase-26h.1.6](sase-26h.1.6.md) | 2 |
 | [bbugyi200.athena.sase-26h.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.7/README.md) | [sase-26h.1.7](sase-26h.1.7.md) | 0 |
 | [bbugyi200.athena.sase-26h.1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.8/README.md) | [sase-26h.1.8](sase-26h.1.8.md) | 1 |
 | [bbugyi200.athena.sase-26h.1.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.9/README.md) | [sase-26h.1.9](sase-26h.1.9.md) | 0 |
@@ -218,6 +218,7 @@ flowchart TD
 | sase-core | [`sase-core@e83db1f`](https://github.com/sase-org/sase-core/commit/e83db1f5a12f062c96940c61e861e89cce5b8895) | feat(bead): cancel a standing task's runs when a person cancels the task | [sase-26h.1.5](sase-26h.1.5.md) | 2026-12-29 00:12:11 EST |
 | sase | [`161b54a`](https://github.com/sase-org/sase/commit/161b54a88c1362bb0c4a7ebb53b6dc96ae7eac81) | feat(axe): record a standing task's run before launching its agents | [sase-26h.1.5](sase-26h.1.5.md) | 2026-12-29 04:19:38 EST |
 | sase-core | [`sase-core@9ce1292`](https://github.com/sase-org/sase-core/commit/9ce129289ab4e721d1637eb3fd674c3554360370) | feat(bead): keep the items a settled run left false | [sase-26h.1.6](sase-26h.1.6.md) | 2026-12-29 12:41:56 EST |
+| sase | [`76f3637`](https://github.com/sase-org/sase/commit/76f363709a00135ad1a92a53a1f5beb3e7025ee3) | feat(axe): recheck a standing run, settle it, and apply the brakes | [sase-26h.1.6](sase-26h.1.6.md) | 2026-12-29 14:14:12 EST |
 
 <!-- sase:referenced-by:start -->
 

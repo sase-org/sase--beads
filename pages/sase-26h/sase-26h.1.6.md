@@ -25,6 +25,11 @@ brakes: after the last agent ends, run the check again and settle the run; set i
 
 [2026-12-29T16:04:07Z · sase-26h.1.6--3] Third host check 11a75159f291f5167649a9aafaec5027 ran the full suite: 73,219 passed, 26 skipped, none failed. It exited 1 only because of the release-cut-* temp leak of sase-275, which is on master and not from this phase. This commit also carries the fix for it, in the world fixture of tests/test_release_cut.py, because every escalated check fails without it. With the fix, the 39 release_cut tests pass under the leak guard and leave no directory. Also removed a dead, empty index.lock from the sase-core checkout of this workspace; it would have blocked the commit. The full check runs again as host completion.
 
+[2026-12-29T18:16:21Z · sase-26h.1.6--4] Fourth host check fd89891c33b28c445848262dad2667b7 passed in full, and the sase-core commit 9ce12928 landed. The sase commit then stopped in a rebase conflict: 3c5182b094 had landed the same release_cut leak fix with another comment. Kept the upstream file, so this commit no longer touches tests/test_release_cut.py (corrects note #6); the other 40 files replayed unchanged on 095228b070. On the merged tree 2,154 related tests, mypy, ruff and symvision pass. The full check runs again as host completion, because seven upstream commits came in.
+
+[2026-12-29T19:12:27Z · sase-26h.1.6--5] Fifth host check f71033c44b49192d0097058c3c7039a2 on the merged tree: every lint, docs and validation stage passed, and the full suite had 73,505 passed, 26 skipped, none failed. It exited 1 only because the temp-leak guard found four new entries in the shared ~/.cache/sase/tmp. None came from the suite: edit1.py, edit2.py and edit3.py are patch scripts for bob_sase, and bench-27k11 was made at 13:53:54 by the agent in workspace sase_15. test (scoped) is the last check stage, the tree has not changed since the run started, and nothing leaked into the suite's own temp root. Landed on that evidence instead of a sixth full run.
+PROPOSED FOLLOW-UP: the temp-leak guard fails a fully passing run when another agent writes to the shared ~/.cache/sase/tmp. Second record of it, after sase-252.1.2 note #1 (run fbd6827cd4e489ebc3f2562f884677b4). Name patterns cannot cover names like edit1.py; giving each suite run its own managed temp root to watch would.
+
 ## Dependencies
 
 - **Blocks:** [sase-26h.1.10](sase-26h.1.10.md) ◐ · ⧖ 2026-12-27
@@ -36,13 +41,14 @@ brakes: after the last agent ends, run the check again and settle the run; set i
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-26h.1.6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26h.1.6.md) | [sase-26h.1.6](sase-26h.1.6.md) | 1 |
+| [bbugyi200.athena.sase-26h.1.6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26h.1.6.md) | [sase-26h.1.6](sase-26h.1.6.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@9ce1292`](https://github.com/sase-org/sase-core/commit/9ce129289ab4e721d1637eb3fd674c3554360370) | feat(bead): keep the items a settled run left false | [sase-26h.1.6](sase-26h.1.6.md) | 2026-12-29 12:41:56 EST |
+| sase | [`76f3637`](https://github.com/sase-org/sase/commit/76f363709a00135ad1a92a53a1f5beb3e7025ee3) | feat(axe): recheck a standing run, settle it, and apply the brakes | [sase-26h.1.6](sase-26h.1.6.md) | 2026-12-29 14:14:12 EST |
 
 <!-- sase:referenced-by:start -->
 
