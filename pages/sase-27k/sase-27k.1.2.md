@@ -14,3 +14,9 @@ quiet: recheck a note's history only when HEAD or the note file changed, so rows
 ## Dependencies
 
 - **Blocks:** [sase-27k.1.6](sase-27k.1.6.md) ◐ · ⧖ 2026-12-29
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-27k.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27k.1.2/README.md) | [sase-27k.1.2](sase-27k.1.2.md) | 0 |

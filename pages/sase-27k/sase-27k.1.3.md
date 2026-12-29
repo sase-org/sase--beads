@@ -14,3 +14,9 @@ target: make `-p` accept opened checkouts and `+name`, allow foreign core notes,
 ## Dependencies
 
 - **Blocks:** [sase-27k.1.6](sase-27k.1.6.md) ◐ · ⧖ 2026-12-29
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-27k.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27k.1.3/README.md) | [sase-27k.1.3](sase-27k.1.3.md) | 0 |

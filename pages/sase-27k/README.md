@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / sase-27k
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-27k.plan` · **Size:** large
 **Created:** 2026-12-29 12:26:25 EST
 
 ## Bob Task
@@ -45,5 +45,68 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["sase-27k: Make agents use new (or existing?) CLI command to read sase memory of other projects (without duplication) in a way that is audited. 💡 &lt;https://keep.google.com… [open]"]
+    n0["sase-27k: Make agents use new (or existing?) CLI command to read sase memory of other projects (without duplication) in a way that is audited. 💡 &lt;https://keep.google.com… [in_progress]"]
+    n1["sase-27k.1: Audited, visible reads of other projects' memory [in_progress]"]
+    n2["sase-27k.1.1: Carry and query the target of a memory read in sase-core [closed]"]
+    n3["sase-27k.1.2: Stop the idle git rechecks in the MEMORY lane (sase-277) [in_progress]"]
+    n4["sase-27k.1.3: Resolve which project and checkout `-p` means [in_progress]"]
+    n5["sase-27k.1.4: Teach the CLI and shared code to read targeted rows [in_progress]"]
+    n6["sase-27k.1.5: Show whose memory was read in the TUI [in_progress]"]
+    n7["sase-27k.1.6: File each read once, under the reader [in_progress]"]
+    n8["sase-27k.1.7: Print another project's rules through an audited, trimmed view [in_progress]"]
+    n9["sase-27k.1.8: Ask for the read at the right moment and show misses [in_progress]"]
+    n0 --> n1
+    n1 --> n2
+    n1 --> n3
+    n1 --> n4
+    n1 --> n5
+    n1 --> n6
+    n1 --> n7
+    n1 --> n8
+    n1 --> n9
+    n2 -.-> n5
+    n3 -.-> n7
+    n4 -.-> n7
+    n5 -.-> n6
+    n6 -.-> n7
+    n7 -.-> n8
+    n8 -.-> n9
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-27k.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27k.1.1/README.md) | [sase-27k.1.1](sase-27k.1.1.md) | 1 |
+| [bbugyi200.athena.sase-27k.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27k.1.2/README.md) | [sase-27k.1.2](sase-27k.1.2.md) | 0 |
+| [bbugyi200.athena.sase-27k.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27k.1.3/README.md) | [sase-27k.1.3](sase-27k.1.3.md) | 0 |
+| [bbugyi200.athena.sase-27k.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27k.1.4/README.md) | [sase-27k.1.4](sase-27k.1.4.md) | 0 |
+| [bbugyi200.athena.sase-27k.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27k.1.5/README.md) | [sase-27k.1.5](sase-27k.1.5.md) | 0 |
+| [bbugyi200.athena.sase-27k.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27k.1.6/README.md) | [sase-27k.1.6](sase-27k.1.6.md) | 0 |
+| [bbugyi200.athena.sase-27k.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27k.1.7/README.md) | [sase-27k.1.7](sase-27k.1.7.md) | 0 |
+| [bbugyi200.athena.sase-27k.1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27k.1.8/README.md) | [sase-27k.1.8](sase-27k.1.8.md) | 0 |
+| [bbugyi200.athena.sase-27k.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27k.1.land/README.md) | [sase-27k.1](sase-27k.1.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@542a5e4`](https://github.com/sase-org/sase-core/commit/542a5e417c87f9854662791965881be10ff44787) | feat(memory-reads): carry and query the target of a memory read | [sase-27k.1.1](sase-27k.1.1.md) | 2026-12-29 14:07:01 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-27k.cld][1] | Research task brief | 1 |
+| read-by | [agent:sase-27k.final][2] | Confirm the task text and any feedback before writing the consolidated report | 1 |
+| read-by | [agent:sase-27k.gem][3] | Inspect bead sase-27k metadata, bob_task, notes, and refs for research | 1 |
+| read-by | [agent:sase-27k.grk][4] | Load the Bob task brief for cross-project audited memory reads | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27k.cld/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27k.final/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27k.gem/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27k.grk/README.md
+
+<!-- sase:referenced-by:end -->

@@ -13,5 +13,11 @@ readers: parse the target fields, credit each read to the memory's owner, and up
 
 ## Dependencies
 
-- **Depends on:** [sase-27k.1.1](sase-27k.1.1.md) ◐ · ⧖ 2026-12-29
+- **Depends on:** [sase-27k.1.1](sase-27k.1.1.md) ✓ · ⧖ 2026-12-29
 - **Blocks:** [sase-27k.1.5](sase-27k.1.5.md) ◐ · ⧖ 2026-12-29
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-27k.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27k.1.4/README.md) | [sase-27k.1.4](sase-27k.1.4.md) | 0 |

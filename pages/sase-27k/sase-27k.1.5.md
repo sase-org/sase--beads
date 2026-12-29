@@ -15,3 +15,9 @@ lanes: add the `+project` chip to the MEMORY lane, clan view, Memory panel and S
 
 - **Depends on:** [sase-27k.1.4](sase-27k.1.4.md) ◐ · ⧖ 2026-12-29
 - **Blocks:** [sase-27k.1.6](sase-27k.1.6.md) ◐ · ⧖ 2026-12-29
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-27k.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27k.1.5/README.md) | [sase-27k.1.5](sase-27k.1.5.md) | 0 |

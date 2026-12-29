@@ -17,3 +17,9 @@ record: switch the write path so every row lands in the reading agent's log and 
 - **Depends on:** [sase-27k.1.3](sase-27k.1.3.md) ◐ · ⧖ 2026-12-29
 - **Depends on:** [sase-27k.1.5](sase-27k.1.5.md) ◐ · ⧖ 2026-12-29
 - **Blocks:** [sase-27k.1.7](sase-27k.1.7.md) ◐ · ⧖ 2026-12-29
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-27k.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27k.1.6/README.md) | [sase-27k.1.6](sase-27k.1.6.md) | 0 |

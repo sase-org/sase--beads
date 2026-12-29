@@ -14,3 +14,9 @@ prompt: make `sase repo open` suggest one audited command, show "memory not read
 ## Dependencies
 
 - **Depends on:** [sase-27k.1.7](sase-27k.1.7.md) ◐ · ⧖ 2026-12-29
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-27k.1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27k.1.8/README.md) | [sase-27k.1.8](sase-27k.1.8.md) | 0 |
