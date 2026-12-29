@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-281
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** medium
-**Created:** 2026-12-29 17:03:50 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-281` · **Size:** medium
+**Created:** 2026-12-29 17:03:50 EST · **Closed:** 2026-12-29 17:22:31 EST
 
 <!-- sase:links:start -->
 
@@ -75,9 +75,25 @@ sase bead return <this-bead-id> -o partial -s '<one line, at most 160 characters
 
 A done close without a return is refused while you are still alive. One without an answer is refused too, and shows as Failed (`no answer`).
 
+## Notes
+
+[2026-12-29T22:22:31Z · sase-281] Report written and registered: research:202612/role_weighted_queue_capacity.md, with a measured chart. Checked by joining two weeks of system logs to agent records on two Linux machines, running the real admission engine on synthetic agents, and replaying real launches through a simulator that matched that engine on 400 random queues. Rendered and viewed both figures. No sase code or settings changed. Added the capacity/weight interaction as a note on sase-11g.
+
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["sase-281: I think I would like to implement these suggestions and then use them to correct a flaw in the way that I model capacity. Wdyt about this? Is this a good idea?… [open]"]
+    n0["sase-281: I think I would like to implement these suggestions and then use them to correct a flaw in the way that I model capacity. Wdyt about this? Is this a good idea?… [closed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.kellys\_mbp.sase-281](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.kellys_mbp.sase-281/README.md) | [sase-281](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase--research | [`sase--research@4118b3d`](https://github.com/sase-org/sase--research/commit/4118b3d51359ba4d150cad787b55655a612f3419) | docs(research): assess role-weighted queue capacity | [sase-281](README.md) | 2026-12-29 17:24:46 EST |
