@@ -13,7 +13,7 @@ menu: offer configured projects in the + menu, shell and editor completion, and 
 
 ## Dependencies
 
-- **Depends on:** [sase-260.1.4](sase-260.1.4.md) ◐ · ⧖ 2026-12-27
+- **Depends on:** [sase-260.1.4](sase-260.1.4.md) ✓ · ⧖ 2026-12-27
 - **Blocks:** [sase-260.1.7](sase-260.1.7.md) ◐ · ⧖ 2026-12-27
 
 ## Agents
@@ -21,3 +21,15 @@ menu: offer configured projects in the + menu, shell and editor completion, and 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-260.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-260.1.5/README.md) | [sase-260.1.5](sase-260.1.5.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-260.1.4][1] | Check whether sibling phases note anything about this phase's work | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-260.1.4/README.md
+
+<!-- sase:referenced-by:end -->

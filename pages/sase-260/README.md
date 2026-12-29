@@ -44,7 +44,7 @@ flowchart TD
     n2["sase-260.1.1: Match configured projects to this machine's records [closed]"]
     n3["sase-260.1.2: The projects config key, tag catalog, and project CLI [closed]"]
     n4["sase-260.1.3: Make first-launch onboarding safe to retry [closed]"]
-    n5["sase-260.1.4: Set a project up when a launch names it [in_progress]"]
+    n5["sase-260.1.4: Set a project up when a launch names it [closed]"]
     n6["sase-260.1.5: Configured projects in the + menu and completions [in_progress]"]
     n7["sase-260.1.6: Configured projects in the Projects tab [in_progress]"]
     n8["sase-260.1.7: Add athena's projects to chezmoi and update the glossary [in_progress]"]
@@ -75,7 +75,7 @@ flowchart TD
 | [bbugyi200.athena.sase-260.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-260.1.3/README.md) | [sase-260.1.3](sase-260.1.3.md) | 1 |
 | [bbugyi200.athena.sase-260.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-260.1.4/README.md) | [sase-260.1.4](sase-260.1.4.md) | 1 |
 | [bbugyi200.athena.sase-260.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-260.1.5/README.md) | [sase-260.1.5](sase-260.1.5.md) | 0 |
-| [bbugyi200.athena.sase-260.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-260.1.6/README.md) | [sase-260.1.6](sase-260.1.6.md) | 0 |
+| [bbugyi200.athena.sase-260.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-260.1.6/README.md) | [sase-260.1.6](sase-260.1.6.md) | 1 |
 | [bbugyi200.athena.sase-260.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-260.1.7/README.md) | [sase-260.1.7](sase-260.1.7.md) | 0 |
 | [bbugyi200.athena.sase-260.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-260.1.land/README.md) | [sase-260.1](sase-260.1.md) | 0 |
 
@@ -87,3 +87,4 @@ flowchart TD
 | sase | [`296a8cf`](https://github.com/sase-org/sase/commit/296a8cf101139f0e4d5817acff557d613394b219) | feat(project): support configured projects across machines | [sase-260.1.2](sase-260.1.2.md) | 2026-12-28 07:30:44 EST |
 | sase | [`e0099c3`](https://github.com/sase-org/sase/commit/e0099c3779c0a1e268e26a2afd79533e9c434ef0) | feat(project): make first-launch onboarding safe to retry | [sase-260.1.3](sase-260.1.3.md) | 2026-12-28 08:45:27 EST |
 | sase | [`dbf9868`](https://github.com/sase-org/sase/commit/dbf9868f53c57c735428b8ca4ceaed65abb32519) | feat(project): set configured projects up when a launch names them | [sase-260.1.4](sase-260.1.4.md) | 2026-12-29 05:02:11 EST |
+| sase | [`b47cc1d`](https://github.com/sase-org/sase/commit/b47cc1db1efa7b9d687b3d5a22a8e54df9f1b632) | feat(tui): list configured projects that are not set up in the Projects tab | [sase-260.1.6](sase-260.1.6.md) | 2026-12-29 06:16:15 EST |

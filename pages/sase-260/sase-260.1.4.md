@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-260.1](sase-260.1.md) / sase-260.1.4
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-260--review](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-260.md) · **Assignee:** `sase-260.1.4` · **Size:** medium
-**Created:** 2026-12-27 15:46:18 EST
+**Created:** 2026-12-27 15:46:18 EST · **Closed:** 2026-12-29 05:02:55 EST
 **Plan:** [202612/configured\_projects.md](https://github.com/sase-org/sase--plans/blob/main/202612/configured_projects.md)
 
 ## Description
@@ -22,6 +22,8 @@ launch: find every configured workspace in a submission and finish setup before 
 [2026-12-29T10:00:30Z · sase-260.1.4] PROPOSED FOLLOW-UP: TUI import budget is red on clean master bbffb521de — tests/ace/tui/test_app_import_budget.py::test_tui_app_import_stays_under_startup_budget fails because event_refresh/_reboot.py:11 eagerly imports sase/reboot/store.py, which pulls in sase.core.atomic_temp and sase.notification_gates.durability. Not caused by this phase; notes on in-progress sase-252.1.9.1 already mention this test, so corroborate there rather than filing a duplicate.
 
 [2026-12-29T10:00:55Z · sase-260.1.4] Landed the rescued launch-preflight work (without the .env deletion) and fixed one regression it carried: launch_catalog now imports the loader from sase.project_tags.catalog, so TUI launch toasts and counts use the same catalog as every other caller. Final sase tool run -k check (2f5959d97fb842971077fcf38003ae9a): every lint/docs/validation gate passed and 73078 tests passed; the only failure is the KNOWN TUI import budget, reproduced on clean bbffb521de. The setup_configured_project epic symbol is removed. The host closes this phase with the primary commit.
+
+[2026-12-29T10:02:55Z · sase-260.1.4] Closed by explicit `sase stitch create -B close` after create_commit landed dbf9868f53 ("feat(project): set configured projects up when a launch names them"). The commit author requested bead completion after verifying the bead scope. Reopen with `sase bead open sase-260.1.4` if more work remains.
 
 ## Dependencies
 
@@ -48,9 +50,11 @@ launch: find every configured workspace in a submission and finish setup before 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-260.1.3][1] | Verify the next phase consumes setup_configured_project before adding its temporary Symvision exemption | 1 |
-| read-by | [agent:sase-26o--code][2] | Plan step 3: decide whether to note the rescued work | 2 |
+| read-by | [agent:sase-260.1.4][2] | Check for late changes before the final declaration | 2 |
+| read-by | [agent:sase-26o--code][3] | Plan step 3: decide whether to note the rescued work | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-260.1.3/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26o.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-260.1.4/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26o.md
 
 <!-- sase:referenced-by:end -->
