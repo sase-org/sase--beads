@@ -14,7 +14,7 @@ bob-release: add a check that notices when bob-cli's daily release stops landing
 ## Dependencies
 
 - **Depends on:** [sase-26h.1.11](sase-26h.1.11.md) ◐ · ⧖ 2026-12-27
-- **Depends on:** [sase-26h.1.9](sase-26h.1.9.md) ◐ · ⧖ 2026-12-27
+- **Depends on:** [sase-26h.1.9](sase-26h.1.9.md) ✓ · ⧖ 2026-12-27
 
 ## Agents
 

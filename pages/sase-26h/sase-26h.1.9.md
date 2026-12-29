@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-26h.1](sase-26h.1.md) / sase-26h.1.9
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-26h.plan](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26h.plan.md) · **Assignee:** `sase-26h.1.9` · **Size:** medium
-**Created:** 2026-12-27 23:42:11 EST
+**Created:** 2026-12-27 23:42:11 EST · **Closed:** 2026-12-29 17:20:48 EST
 **Plan:** [202612/standing\_tasks.md](https://github.com/sase-org/sase--plans/blob/main/202612/standing_tasks.md)
 
 ## Description
@@ -21,6 +21,8 @@ bob-review: add the plugin hook behind review each, implement it in sase-bob wit
 
 [2026-12-29T21:30:36Z · sase-26h.1.9] PROPOSED FOLLOW-UP: Make just install-venv in sase-bob install sase-research-artifacts from source — without it 113 unit tests fail with unknown_macro, and with the published 0.2.0 with missing_required_arg, which looks like a product failure.
 
+[2026-12-29T22:20:48Z · sase-26h.1.9--mon] Closed by explicit `sase stitch create -B close` after create_commit landed d3ffaec571 ("feat(axe): let a person review each run of a standing task"). The commit author requested bead completion after verifying the bead scope. Reopen with `sase bead open sase-26h.1.9` if more work remains.
+
 ## Dependencies
 
 - **Blocks:** [sase-26h.1.11](sase-26h.1.11.md) ◐ · ⧖ 2026-12-27
@@ -31,13 +33,14 @@ bob-review: add the plugin hook behind review each, implement it in sase-bob wit
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-26h.1.9](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26h.1.9.md) | [sase-26h.1.9](sase-26h.1.9.md) | 1 |
+| [bbugyi200.athena.sase-26h.1.9](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26h.1.9.md) | [sase-26h.1.9](sase-26h.1.9.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`d3ffaec`](https://github.com/sase-org/sase/commit/d3ffaec571d70fab57dd8ee95fda00242792e614) | feat(axe): let a person review each run of a standing task | [sase-26h.1.9](sase-26h.1.9.md) | 2026-12-29 17:19:39 EST |
+| sase-bob | [`sase-bob@f455b47`](https://github.com/bobs-org/sase-bob/commit/f455b47ad6c05c3407ae3d3a513dcea0c368af90) | feat(standing): make the Bob task for a reviewed run of a standing task | [sase-26h.1.9](sase-26h.1.9.md) | 2026-12-29 17:21:10 EST |
 
 <!-- sase:referenced-by:start -->
 
