@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-26v
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** medium
-**Created:** 2026-12-28 19:18:32 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-26v` · **Size:** medium
+**Created:** 2026-12-28 19:18:32 EST · **Closed:** 2026-12-28 19:36:16 EST
 
 <!-- sase:links:start -->
 
@@ -68,9 +68,25 @@ sase bead return <this-bead-id> -o partial -s '<one line, at most 160 characters
 
 A done close without a return is refused while you are still alive. One without an answer is refused too, and shows as Failed (`no answer`).
 
+## Notes
+
+[2026-12-29T00:36:16Z · sase-26v] Verified: tag expansion, alias conflicts and repo-open lookups run against throwaway copies of the apollo and athena project files; instruction sizes compared by rendering; repo-open counts taken from sase repo log on three machines; the suggested macro's expansion checked, not launched. Both figures rendered from the final report. Report written to the research repo and registered as an artifact, and the answer recorded in Bob. No SASE behavior was changed.
+
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["sase-26v: I figured this would just require that we use aliases for any sase projects that live in bbugyi200/, and then use the `aliases` (wrong name?) field on the dev… [open]"]
+    n0["sase-26v: I figured this would just require that we use aliases for any sase projects that live in bbugyi200/, and then use the `aliases` (wrong name?) field on the dev… [closed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.sase-26v](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-26v/README.md) | [sase-26v](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase--research | [`sase--research@53b7723`](https://github.com/sase-org/sase--research/commit/53b77231a3e4bffd6976e6a0e1de0068f5232bac) | docs(research): compare project aliases with leaf projects | [sase-26v](README.md) | 2026-12-28 19:37:42 EST |
