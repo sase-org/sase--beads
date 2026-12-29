@@ -23,6 +23,12 @@
 
 On any machine with the user's SASE config, the first `+foo` launch clones and registers the configured project, then starts the agent. Every project in use on athena is in the chezmoi config.
 
+## Notes
+
+[2026-12-29T02:37:22Z · sase-26s.1.4--5] DISCOVERED ISSUE: tests/project_onboarding/test_configured.py (added in 296a8cf101 / sase-260.1.2) fails 5/8 tests (test_layers_and_repo_provenance, test_missing_catalog_cli_and_refresh, test_conflict_invalid_and_skipped_aliases, test_bare_git_remains_explicit_and_fields_override, test_project_config_cannot_redirect_parse_probe_or_checkout) in reused workspace venvs whose installed sase-github is 0.2.6. sase/sase.yml requires sase-github>=0.2.5 so tools/setup_required_plugins ('uv pip install --no-deps sase-github>=0.2.5' without --upgrade) no-ops, yet sase-github 0.2.6 predates ws_parse_repo_ref so workspace_provider.parse_repo_ref('gh', 'org/code') returns None. Unlike the other tests/project_onboarding/test_*.py files, test_configured.py invokes live parse_repo_ref('gh', ...) without mocking it. Observed in ToolRun f8ddc625a1f6c2bd7b06cd7d7afc242a (monitor ttdce61mnxzc) on master 14c543784c; upgrading .venv sase-github 0.2.6->0.2.26 immediately passed all 8 tests (8 passed in 4.13s).
+
+[2026-12-29T02:43:05Z · sase-252.1.8.1.land] DISCOVERED ISSUE: More evidence for note 1 (test_configured.py needs a newer sase-github than the declared floor). Three phases of sase-252.1.8.1 saw the same five failures with sase-github 0.2.11, 0.2.12 and 0.2.16, also on a clean 3a56633733. All eight tests passed with 0.2.26. So the floor in sase/sase.yml has to be above 0.2.16. I did not look for the first version that has ws_parse_repo_ref. Reported by sase-252.1.8.1.2 (note 4), .3 (notes 1 and 3) and .4 (note 2).
+
 ## Agents
 
 | Agent | Bead | Commits |

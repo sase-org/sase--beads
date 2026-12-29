@@ -31,3 +31,15 @@ setup: reuse the add engine under its locks, enforce launch-only restrictions, a
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`e0099c3`](https://github.com/sase-org/sase/commit/e0099c3779c0a1e268e26a2afd79533e9c434ef0) | feat(project): make first-launch onboarding safe to retry | [sase-260.1.3](sase-260.1.3.md) | 2026-12-28 08:45:27 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-260.1.3][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-260.1.3/README.md
+
+<!-- sase:referenced-by:end -->

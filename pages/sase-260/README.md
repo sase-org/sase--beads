@@ -73,7 +73,7 @@ flowchart TD
 | [bbugyi200.athena.sase-260.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-260.1.1/README.md) | [sase-260.1.1](sase-260.1.1.md) | 1 |
 | [bbugyi200.athena.sase-260.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-260.1.2/README.md) | [sase-260.1.2](sase-260.1.2.md) | 1 |
 | [bbugyi200.athena.sase-260.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-260.1.3/README.md) | [sase-260.1.3](sase-260.1.3.md) | 1 |
-| [bbugyi200.athena.sase-260.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-260.1.4/README.md) | [sase-260.1.4](sase-260.1.4.md) | 0 |
+| [bbugyi200.athena.sase-260.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-260.1.4/README.md) | [sase-260.1.4](sase-260.1.4.md) | 1 |
 | [bbugyi200.athena.sase-260.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-260.1.5/README.md) | [sase-260.1.5](sase-260.1.5.md) | 0 |
 | [bbugyi200.athena.sase-260.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-260.1.6/README.md) | [sase-260.1.6](sase-260.1.6.md) | 0 |
 | [bbugyi200.athena.sase-260.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-260.1.7/README.md) | [sase-260.1.7](sase-260.1.7.md) | 0 |
@@ -86,3 +86,4 @@ flowchart TD
 | sase-core | [`sase-core@1803e80`](https://github.com/sase-org/sase-core/commit/1803e804f4964265a52da8671d293d70d567295f) | feat(project-onboarding): match configured projects and guard automatic adds | [sase-260.1.1](sase-260.1.1.md) | 2026-12-28 02:30:55 EST |
 | sase | [`296a8cf`](https://github.com/sase-org/sase/commit/296a8cf101139f0e4d5817acff557d613394b219) | feat(project): support configured projects across machines | [sase-260.1.2](sase-260.1.2.md) | 2026-12-28 07:30:44 EST |
 | sase | [`e0099c3`](https://github.com/sase-org/sase/commit/e0099c3779c0a1e268e26a2afd79533e9c434ef0) | feat(project): make first-launch onboarding safe to retry | [sase-260.1.3](sase-260.1.3.md) | 2026-12-28 08:45:27 EST |
+| sase | [`dbf9868`](https://github.com/sase-org/sase/commit/dbf9868f53c57c735428b8ca4ceaed65abb32519) | feat(project): set configured projects up when a launch names them | [sase-260.1.4](sase-260.1.4.md) | 2026-12-29 05:02:11 EST |

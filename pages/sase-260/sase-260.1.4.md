@@ -11,6 +11,18 @@
 
 launch: find every configured workspace in a submission and finish setup before spawning, while keeping previews read-only.
 
+## Notes
+
+[2026-12-28T15:36:49Z · sase-260.1.4] Verified 289 launch, approval, onboarding, process, dispatch and bead tests, including actual workspace keys, a local bare Git checkout and zero spawns on setup failure. Both documentation generator checks pass after just fix. Removed the setup_configured_project exemption and wired the launch preflight to it. The pre-commit close guard sees the removed line only on origin/master. The host should close this phase after the primary commit lands.
+
+[2026-12-28T15:38:59Z · bryanbugyi34@gmail.com] NO COMMIT (unexplained): ended at agent failed (agent sase-260.1.4--plan)
+
+[2026-12-28T17:13:28Z · sase-26o--code] Unlanded work from the first run is saved in ~/.sase/rescue/202612/20261228T153935Z-ws13-lease-checkout-1b9b6369/ (on athena), based on 4622c67d39. `git apply --check` for its worktree.patch passes on 3bf7d2135b when both `Justfile` and `.env` are excluded. Review the `Justfile` change separately and leave out the `.env` deletion. Later runs failed on a stray refs/remotes/pr/327 in the assigned workspace; sase-26o fixes that.
+
+[2026-12-29T10:00:30Z · sase-260.1.4] PROPOSED FOLLOW-UP: TUI import budget is red on clean master bbffb521de — tests/ace/tui/test_app_import_budget.py::test_tui_app_import_stays_under_startup_budget fails because event_refresh/_reboot.py:11 eagerly imports sase/reboot/store.py, which pulls in sase.core.atomic_temp and sase.notification_gates.durability. Not caused by this phase; notes on in-progress sase-252.1.9.1 already mention this test, so corroborate there rather than filing a duplicate.
+
+[2026-12-29T10:00:55Z · sase-260.1.4] Landed the rescued launch-preflight work (without the .env deletion) and fixed one regression it carried: launch_catalog now imports the loader from sase.project_tags.catalog, so TUI launch toasts and counts use the same catalog as every other caller. Final sase tool run -k check (2f5959d97fb842971077fcf38003ae9a): every lint/docs/validation gate passed and 73078 tests passed; the only failure is the KNOWN TUI import budget, reproduced on clean bbffb521de. The setup_configured_project epic symbol is removed. The host closes this phase with the primary commit.
+
 ## Dependencies
 
 - **Depends on:** [sase-260.1.3](sase-260.1.3.md) ✓ · ⧖ 2026-12-27
@@ -21,4 +33,24 @@ launch: find every configured workspace in a submission and finish setup before 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-260.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-260.1.4/README.md) | [sase-260.1.4](sase-260.1.4.md) | 0 |
+| [bbugyi200.athena.sase-260.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-260.1.4/README.md) | [sase-260.1.4](sase-260.1.4.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`dbf9868`](https://github.com/sase-org/sase/commit/dbf9868f53c57c735428b8ca4ceaed65abb32519) | feat(project): set configured projects up when a launch names them | [sase-260.1.4](sase-260.1.4.md) | 2026-12-29 05:02:11 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-260.1.3][1] | Verify the next phase consumes setup_configured_project before adding its temporary Symvision exemption | 1 |
+| read-by | [agent:sase-26o--code][2] | Plan step 3: decide whether to note the rescued work | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-260.1.3/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26o.md
+
+<!-- sase:referenced-by:end -->
