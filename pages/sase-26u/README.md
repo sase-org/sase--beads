@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / sase-26u
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-26u` · **Size:** large
 **Created:** 2026-12-28 18:51:44 EST
 
 ## Bob Task
@@ -42,6 +42,8 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 [image-1.png](https://raw.githubusercontent.com/sase-org/sase--attachments/main/files/objects/sha256/78/7809de867726558f80762fe7cb61982578d69f158093b040dc5cd71f0d01c158.png)
 
+[2026-12-29T17:10:00Z · sase-26u--code] Verified: live header showed 3 queued (2 c5) and later 2 queued (2 c5), matching sase agent load -j. Final check run 70d4f1c99a9ba344b6ebcd08f4216716: every lint gate passed and 73268 tests passed with none failed; it exited 1 only for the known release-cut temp leak (sase-275). Affected PNG goldens inspected.
+
 ## Attachments
 
 - 🌐 [image-1.png](https://raw.githubusercontent.com/sase-org/sase--attachments/main/files/objects/sha256/78/7809de867726558f80762fe7cb61982578d69f158093b040dc5cd71f0d01c158.png) · image/png · 2880×1740 · 496.499 KiB
@@ -51,5 +53,17 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["sase-26u: Make it easier to see, at a glance, how many agents are queued because of explicit capacities (set with the `%q` directive) from the TUI! [open]"]
+    n0["sase-26u: Make it easier to see, at a glance, how many agents are queued because of explicit capacities (set with the `%q` directive) from the TUI! [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-26u](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26u.md) | [sase-26u](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`095228b`](https://github.com/sase-org/sase/commit/095228b070ab7bfa3f1057a3291ad09af555b7ab) | feat(tui): split the queued count by explicit capacity | [sase-26u](README.md) | 2026-12-29 12:16:17 EST |
