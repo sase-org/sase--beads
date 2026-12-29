@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-26y
 
-**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-26y` · **Size:** medium
-**Created:** 2026-12-28 20:36:23 EST
+**Created:** 2026-12-28 20:36:23 EST · **Closed:** 2026-12-28 21:31:17 EST
 
 ## Bob Task
 
@@ -45,18 +45,22 @@ sase bead return <this-bead-id> -o partial -s '<one line, at most 160 characters
 
 A done close without a return is refused while you are still alive. One without an answer is refused too, and shows as Failed (`no answer`).
 
+## Notes
+
+[2026-12-29T02:31:17Z · sase-26y--final] Verified bob-cli project sync/cancel docs and Rust source, sase-bob cancellation bridge, sase-core bead wire/event/unread/search/relation/goal modules, sase TUI preview, live bead store counts and sase-ct history, and synthetic sase-core-rs 0.47.4 probe cases; audited both prior reports, wrote standalone synthesis research:202612/project_beads/project_beads.md with two inspected figures, registered snapshot file:explicit:c5528f5159352a9ac7341fc0, and answered the Bob task.
+
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["sase-26y: I want to implement a new type of \"project bead” (inspired by project notes in my Obsidian vault--see the bob-cli GitHub repo) that serves mainly as a containe… [in_progress]"]
+    n0["sase-26y: I want to implement a new type of \"project bead” (inspired by project notes in my Obsidian vault--see the bob-cli GitHub repo) that serves mainly as a containe… [closed]"]
 ```
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.kellys\_mbp.sase-26y](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.kellys_mbp.sase-26y.md) | [sase-26y](README.md) | 2 |
+| [bbugyi200.kellys\_mbp.sase-26y](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.kellys_mbp.sase-26y.md) | [sase-26y](README.md) | 3 |
 
 ## Commits
 
@@ -64,6 +68,7 @@ flowchart TD
 |---|---|---|---|---|
 | sase--research | [`sase--research@0573342`](https://github.com/sase-org/sase--research/commit/0573342109b1fc33998cba8bc50406360a107f41) | docs(research): assess project beads as a container for task beads | [sase-26y](README.md) | 2026-12-28 21:01:52 EST |
 | sase--research | [`sase--research@63e6905`](https://github.com/sase-org/sase--research/commit/63e690537e50449a0d218b67642b88b4fe7408c8) | docs(research): evaluate project bead membership and migration review | [sase-26y](README.md) | 2026-12-28 21:16:13 EST |
+| sase--research | [`sase--research@54a931d`](https://github.com/sase-org/sase--research/commit/54a931d3a6fa0a90b386dd421c6d82cff707f15b) | docs(research): synthesize project beads report and task group recommendation | [sase-26y](README.md) | 2026-12-28 21:34:51 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -72,6 +77,7 @@ flowchart TD
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-26y][1] | Need the task scope | 1 |
+| read-by | [agent:sase-26y--cdx][1] | Need the task scope | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.kellys_mbp.sase-26y.md
 
