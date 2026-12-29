@@ -35,3 +35,15 @@ PERF (real sase log, 30,127 rows, dev-update build, busy host): today read_memor
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@542a5e4`](https://github.com/sase-org/sase-core/commit/542a5e417c87f9854662791965881be10ff44787) | feat(memory-reads): carry and query the target of a memory read | [sase-27k.1.1](sase-27k.1.1.md) | 2026-12-29 14:07:01 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-27k.1.1][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27k.1.1/README.md
+
+<!-- sase:referenced-by:end -->

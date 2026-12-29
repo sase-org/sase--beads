@@ -48,7 +48,7 @@ flowchart TD
     n0["sase-27k: Make agents use new (or existing?) CLI command to read sase memory of other projects (without duplication) in a way that is audited. 💡 &lt;https://keep.google.com… [in_progress]"]
     n1["sase-27k.1: Audited, visible reads of other projects' memory [in_progress]"]
     n2["sase-27k.1.1: Carry and query the target of a memory read in sase-core [closed]"]
-    n3["sase-27k.1.2: Stop the idle git rechecks in the MEMORY lane (sase-277) [in_progress]"]
+    n3["sase-27k.1.2: Stop the idle git rechecks in the MEMORY lane (sase-277) [closed]"]
     n4["sase-27k.1.3: Resolve which project and checkout `-p` means [in_progress]"]
     n5["sase-27k.1.4: Teach the CLI and shared code to read targeted rows [in_progress]"]
     n6["sase-27k.1.5: Show whose memory was read in the TUI [in_progress]"]
@@ -78,7 +78,7 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-27k.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27k.1.1/README.md) | [sase-27k.1.1](sase-27k.1.1.md) | 1 |
-| [bbugyi200.athena.sase-27k.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27k.1.2/README.md) | [sase-27k.1.2](sase-27k.1.2.md) | 0 |
+| [bbugyi200.athena.sase-27k.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27k.1.2/README.md) | [sase-27k.1.2](sase-27k.1.2.md) | 1 |
 | [bbugyi200.athena.sase-27k.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27k.1.3/README.md) | [sase-27k.1.3](sase-27k.1.3.md) | 0 |
 | [bbugyi200.athena.sase-27k.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27k.1.4/README.md) | [sase-27k.1.4](sase-27k.1.4.md) | 0 |
 | [bbugyi200.athena.sase-27k.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27k.1.5/README.md) | [sase-27k.1.5](sase-27k.1.5.md) | 0 |
@@ -92,6 +92,7 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@542a5e4`](https://github.com/sase-org/sase-core/commit/542a5e417c87f9854662791965881be10ff44787) | feat(memory-reads): carry and query the target of a memory read | [sase-27k.1.1](sase-27k.1.1.md) | 2026-12-29 14:07:01 EST |
+| sase | [`98d53ce`](https://github.com/sase-org/sase/commit/98d53ceaa69c11bb1e46bc5914ba917550424feb) | fix(tui): stop idle git rechecks in the MEMORY lane | [sase-27k.1.2](sase-27k.1.2.md) | 2026-12-29 14:35:46 EST |
 
 <!-- sase:referenced-by:start -->
 
