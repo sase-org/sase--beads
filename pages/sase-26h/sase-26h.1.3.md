@@ -19,7 +19,7 @@ core-jobs: in sase-core, accept the standing and runs job keys, let a job result
 
 ## Dependencies
 
-- **Blocks:** [sase-26h.1.5](sase-26h.1.5.md) ◐ · ⧖ 2026-12-27
+- **Blocks:** [sase-26h.1.5](sase-26h.1.5.md) ✓ · ⧖ 2026-12-27
 
 ## Agents
 

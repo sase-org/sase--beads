@@ -11,10 +11,24 @@
 
 brakes: after the last agent ends, run the check again and settle the run; set items aside, pause after three misses, report stuck runs, and add observe mode.
 
+## Notes
+
+[2026-12-29T10:45:16Z · sase-26h.1.6] Integration for start, bob-review and observe. run_standing_check(routine, chop, axe_config, project=, context_file=, timeout=) in src/sase/axe/standing_check.py runs the check without side effects and returns findings, or None for "cannot tell". standing_settle.tend_open_runs settles runs on every routine tick, also for jobs that are not due. Each started run has a file standing_runs/<run id>.json beside the job history (standing_open_run.OpenRun); a run started another way needs one too, or the next check of the job adopts it. standing_observe.read_observed and observed_differences are what sase standing check --observed should print; three --epic-symbol rows in the Justfile are keyed to sase-26h.1.7 until then. sase-core: the settle request takes missed_items, kept on the run when only some items stay false.
+
+[2026-12-29T10:45:22Z · sase-26h.1.6] FOR observe AND switch: a run waits for its verdict until the primary checkout contains its commits, and nothing fast-forwards the primary of sase on a schedule. On 2026-12-29 it was 11 hours and 13 commits behind. With one open run at a time, that wait can cost most of a night and send the six-hour notice. The comparison will show how often. PROPOSED FOLLOW-UP: Keep the checkout that standing checks read up to date — either fast-forward a clean primary before the recheck or let checks read a host-owned clone; both change more than this phase was asked to.
+
+[2026-12-29T10:45:29Z · sase-26h.1.6] PROPOSED FOLLOW-UP: Show the new value of a fixed item — a check lists only what is still false, so a fixed run says "no longer found, was 715 lines" and not "715 → 402 lines" as the plan sketched. A job result would need an optional list of values for items that are true again.
+
+[2026-12-29T10:45:48Z · sase-26h.1.6] Verified: 19 settle and 4 observe tests on a real bead store with live processes cover each verdict, a partial fix, a lagging checkout, later turns of an agent, a restart during a run, a second interruption, a pause while a run is open, a crash or failed push after the verdict, and notices sent once. The full sase-core check cc809896d1f74d507feb9a1d7f31805b passed. mypy over src, symvision and 475 neighbouring tests pass on 4fe333b22a. The agent lookup was also run read-only on two real toobig_split runs. Unrelated repair: dbf9868f53 put launch_configured on the TUI startup path and broke the import budget on master, so its light scope moved to launch_project_scope.py. The full sase check runs as host completion.
+
+[2026-12-29T12:33:29Z · sase-26h.1.6--1] First host check 8740292098dbea9a356fd9ee0ccfebe9 stopped at the shared-utilities lint: the trim of standing_observe.jsonl used a fixed temp file. It now uses write_text_atomic and has a test. Also fixed before the check could reach them: sase/task_types.json and the built-in field test now include missed_items. Every lint stage passes, as do 4,633 related tests. The full sase check runs again as host completion.
+
+[2026-12-29T16:04:07Z · sase-26h.1.6--3] Third host check 11a75159f291f5167649a9aafaec5027 ran the full suite: 73,219 passed, 26 skipped, none failed. It exited 1 only because of the release-cut-* temp leak of sase-275, which is on master and not from this phase. This commit also carries the fix for it, in the world fixture of tests/test_release_cut.py, because every escalated check fails without it. With the fix, the 39 release_cut tests pass under the leak guard and leave no directory. Also removed a dead, empty index.lock from the sase-core checkout of this workspace; it would have blocked the commit. The full check runs again as host completion.
+
 ## Dependencies
 
 - **Blocks:** [sase-26h.1.10](sase-26h.1.10.md) ◐ · ⧖ 2026-12-27
-- **Depends on:** [sase-26h.1.5](sase-26h.1.5.md) ◐ · ⧖ 2026-12-27
+- **Depends on:** [sase-26h.1.5](sase-26h.1.5.md) ✓ · ⧖ 2026-12-27
 - **Blocks:** [sase-26h.1.7](sase-26h.1.7.md) ◐ · ⧖ 2026-12-27
 - **Blocks:** [sase-26h.1.9](sase-26h.1.9.md) ◐ · ⧖ 2026-12-27
 
@@ -22,7 +36,13 @@ brakes: after the last agent ends, run the check again and settle the run; set i
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-26h.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.6/README.md) | [sase-26h.1.6](sase-26h.1.6.md) | 0 |
+| [bbugyi200.athena.sase-26h.1.6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26h.1.6.md) | [sase-26h.1.6](sase-26h.1.6.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@9ce1292`](https://github.com/sase-org/sase-core/commit/9ce129289ab4e721d1637eb3fd674c3554360370) | feat(bead): keep the items a settled run left false | [sase-26h.1.6](sase-26h.1.6.md) | 2026-12-29 12:41:56 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -30,10 +50,14 @@ brakes: after the last agent ends, run the check again and settle the run; set i
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-26h.1.4][1] | Check sibling landing state for phase 4 | 1 |
-| read-by | [agent:sase-26h.1.8][2] | Sibling landing state for the TUI phase | 1 |
+| read-by | [agent:1pu][1] | Its notes mention the TUI import budget, which fails on the base commit | 1 |
+| read-by | [agent:sase-26h.1.4][2] | Check sibling landing state for phase 4 | 1 |
+| read-by | [agent:sase-26h.1.8][3] | Sibling landing state for the TUI phase | 1 |
+| read-by | [agent:sase-26s.1.land][4] | Landing sase-26s.1: does this phase already own the TUI import budget overrun | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.4/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.8/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1pu/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.4/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.8/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26s.1.land/README.md
 
 <!-- sase:referenced-by:end -->

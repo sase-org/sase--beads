@@ -34,7 +34,7 @@ Prior close: 2026-12-28T08:29:35Z · done.
 ## Dependencies
 
 - **Depends on:** [sase-26h.1.2](sase-26h.1.2.md) ✓ · ⧖ 2026-12-27
-- **Blocks:** [sase-26h.1.5](sase-26h.1.5.md) ◐ · ⧖ 2026-12-27
+- **Blocks:** [sase-26h.1.5](sase-26h.1.5.md) ✓ · ⧖ 2026-12-27
 - **Blocks:** [sase-26h.1.8](sase-26h.1.8.md) ✓ · ⧖ 2026-12-27
 
 ## Agents

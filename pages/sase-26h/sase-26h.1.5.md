@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-26h.1](sase-26h.1.md) / sase-26h.1.5
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-26h.plan](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26h.plan.md) · **Assignee:** `sase-26h.1.5` · **Size:** medium
-**Created:** 2026-12-27 23:42:10 EST
+**Created:** 2026-12-27 23:42:10 EST · **Closed:** 2026-12-29 04:20:35 EST
 **Plan:** [202612/standing\_tasks.md](https://github.com/sase-org/sase--plans/blob/main/202612/standing_tasks.md)
 
 ## Description
@@ -30,6 +30,8 @@ record: make the scheduler record a run before it launches agents, tie every age
 [2026-12-29T05:36:23Z · sase-26h.1.5--5] Landing: the full check 0d83413813444f0b8d3bde1bb1bb0325 passed and sase-core landed as e83db1f5, but the sase commit hit a rebase conflict with 721310ed64 (process_exit trigger) in sase-core-revision.txt and the generated config reference. Pin kept at e83db1f5, which contains upstream's 5fecd133; the reference was regenerated from the merged schema. All other files keep the verified patch. After rebuilding the core, 388 tests around the merge pass. A new full check runs as host completion. PROPOSED FOLLOW-UP: a prepared host completion has no model, so a conflict in generated docs/reference/config pages always costs a recovery turn; regenerating them could be a mechanical conflict resolution like the revision pin.
 
 [2026-12-29T07:41:29Z · sase-26h.1.5--6] Fifth repair: full check 13e31fee2f471df4ce88049feddd5e54 had 1 failure in 73066 tests, not from this phase: test_close_discards_delayed_load, whose fake loader gave up after 3 s on a busy host (same cause as sase-1t6). All ten short limits in that file are now one 60 s constant. sase moved to upstream bbffb521de by fast-forward, no phase file changed. That base is red in the Master Gate: 4456040133 put sase.reboot.store on the TUI startup path and failed the import budget guard. Fixed here with function-level imports in _reboot.py and reboot/summary.py; cap unchanged. On this tree 1000 scheduler tests, 659 reboot and modal tests, the budget tests, mypy, ruff and symvision pass. When a check waits, look for pytest worker tokens held by other agents first: a -n 6 run waited 10 minutes for one without output.
+
+[2026-12-29T09:20:35Z · sase-26h.1.5--mon-6] Closed by explicit `sase stitch create -B close` after create_commit landed 161b54a88c ("feat(axe): record a standing task's run before launching its agents"). The commit author requested bead completion after verifying the bead scope. Reopen with `sase bead open sase-26h.1.5` if more work remains.
 
 ## Dependencies
 
