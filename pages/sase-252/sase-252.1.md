@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/seamless_reboots.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 11 automatic references — see [Referenced By](#referenced-by)._
+_Plus 12 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/seamless_reboots.md
 
@@ -65,7 +65,8 @@ After any restart of a machine, SASE brings back the agents that were cut off wi
 | read-by | [agent:sase-252.1.5.1.land][7] | Need the parent link | 1 |
 | read-by | [agent:sase-252.1.6][8] | See the epic's phase layout and notes before working phase 6 | 1 |
 | read-by | [agent:sase-252.1.7.1.land][9] | Need the containing epic's scope for the parent phase check | 4 |
-| read-by | [agent:toobig-e6.facts.0][10] | Need the epic scope for a flaky reboot replay test | 2 |
+| read-by | [agent:sase-252.1.8.1.land--code][10] | Verify parent epic sase-252.1 remains open while closing child phase sase-252.1.8 | 3 |
+| read-by | [agent:toobig-e6.facts.0][11] | Need the epic scope for a flaky reboot replay test | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-254.cld/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md
@@ -76,6 +77,7 @@ After any restart of a machine, SASE brings back the agents that were cut off wi
 [7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.land/README.md
 [8]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.6/README.md
 [9]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.land/README.md
-[10]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.toobig-e6.facts.0/README.md
+[10]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-252.1.8.1.land.md
+[11]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.toobig-e6.facts.0/README.md
 
 <!-- sase:referenced-by:end -->

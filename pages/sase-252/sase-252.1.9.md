@@ -20,7 +20,7 @@ tui: add Reboot to the Q menu and command palette, the preview and live checklis
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-252.1.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.9/README.md) | [sase-252.1.9](sase-252.1.9.md) | 0 |
+| [bbugyi200.athena.sase-252.1.9](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-252.1.9.md) | [sase-252.1.9](sase-252.1.9.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 

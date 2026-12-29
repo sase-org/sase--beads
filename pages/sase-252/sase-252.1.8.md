@@ -35,7 +35,9 @@ reboot: add the preview, confirmation, password-first step, commit wait, pausing
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-23j.1.3--2][1] | Size up the reboot phases for the release question | 1 |
+| read-by | [agent:sase-252.1.8.1.land--code][2] | Confirm auto-closed status | 3 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-252.1.8.1.land.md
 
 <!-- sase:referenced-by:end -->

@@ -14,4 +14,10 @@ continue: add one key that continues all paused agents, word the recovery panel 
 ## Dependencies
 
 - **Depends on:** [sase-252.1.9.1.1](sase-252.1.9.1.1.md) ◐ · ⧖ 2026-12-28
-- **Depends on:** [sase-252.1.9.1.2](sase-252.1.9.1.2.md) ◐ · ⧖ 2026-12-28
+- **Depends on:** [sase-252.1.9.1.2](sase-252.1.9.1.2.md) ✓ · ⧖ 2026-12-28
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-252.1.9.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.9.1.3/README.md) | [sase-252.1.9.1.3](sase-252.1.9.1.3.md) | 0 |

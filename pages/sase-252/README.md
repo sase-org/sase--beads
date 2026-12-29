@@ -85,6 +85,10 @@ flowchart TD
     n38["sase-252.1.8.1.6: Drive the shared reboot operation from a terminal [closed]"]
     n39["sase-252.1.8.1.7: Prove shutdown ordering and recovery with real agent processes [closed]"]
     n40["sase-252.1.9: Reboot from the TUI [in_progress]"]
+    n41["sase-252.1.9.1: Reboot from the TUI [in_progress]"]
+    n42["sase-252.1.9.1.1: The reboot screen [in_progress]"]
+    n43["sase-252.1.9.1.2: What came back [closed]"]
+    n44["sase-252.1.9.1.3: Continue the paused agents [in_progress]"]
     n0 --> n1
     n1 --> n2
     n1 --> n3
@@ -125,6 +129,10 @@ flowchart TD
     n32 --> n38
     n32 --> n39
     n1 --> n40
+    n40 --> n41
+    n41 --> n42
+    n41 --> n43
+    n41 --> n44
     n2 -.-> n7
     n3 -.-> n4
     n5 -.-> n8
@@ -167,6 +175,8 @@ flowchart TD
     n37 -.-> n38
     n38 -.-> n39
     n40 -.-> n4
+    n42 -.-> n44
+    n43 -.-> n44
 ```
 
 ## Agents
@@ -211,7 +221,11 @@ flowchart TD
 | [bbugyi200.athena.sase-252.1.8.1.6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-252.1.8.1.6.md) | [sase-252.1.8.1.6](sase-252.1.8.1.6.md) | 1 |
 | [bbugyi200.athena.sase-252.1.8.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8.1.7/README.md) | [sase-252.1.8.1.7](sase-252.1.8.1.7.md) | 1 |
 | [bbugyi200.athena.sase-252.1.8.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-252.1.8.1.land.md) | [sase-252.1.8.1](sase-252.1.8.1.md) | 2 |
-| [bbugyi200.athena.sase-252.1.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.9/README.md) | [sase-252.1.9](sase-252.1.9.md) | 0 |
+| [bbugyi200.athena.sase-252.1.9](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-252.1.9.md) | [sase-252.1.9](sase-252.1.9.md) | 0 |
+| [bbugyi200.athena.sase-252.1.9.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.9.1.1/README.md) | [sase-252.1.9.1.1](sase-252.1.9.1.1.md) | 0 |
+| [bbugyi200.athena.sase-252.1.9.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.9.1.2/README.md) | [sase-252.1.9.1.2](sase-252.1.9.1.2.md) | 1 |
+| [bbugyi200.athena.sase-252.1.9.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.9.1.3/README.md) | [sase-252.1.9.1.3](sase-252.1.9.1.3.md) | 0 |
+| [bbugyi200.athena.sase-252.1.9.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.9.1.land/README.md) | [sase-252.1.9.1](sase-252.1.9.1.md) | 0 |
 | [bbugyi200.athena.sase-252.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.land/README.md) | [sase-252.1](sase-252.1.md) | 0 |
 
 ## Commits
@@ -267,6 +281,7 @@ flowchart TD
 | sase | [`f57d80f`](https://github.com/sase-org/sase/commit/f57d80f1ab229a3cc4e221ebf7d425e744aafa33) | fix(reboot): keep typed answers and prove the reboot command end to end | [sase-252.1.8.1.7](sase-252.1.8.1.7.md) | 2026-12-28 21:24:40 EST |
 | sase | [`81c9918`](https://github.com/sase-org/sase/commit/81c991868a17f2efcddc31a783ed20230a834e25) | fix(reboot): wait for settling monitors and exiting runners before ordering | [sase-252.1.8.1](sase-252.1.8.1.md) | 2026-12-28 23:46:15 EST |
 | sase--plans | [`sase--plans@95e3067`](https://github.com/sase-org/sase--plans/commit/95e3067eed4bc2895cfbd11d676e88e5517c9048) | chore(plans): mark planned\_reboot epic plan done | [sase-252.1.8.1](sase-252.1.8.1.md) | 2026-12-28 23:48:30 EST |
+| sase | [`4456040`](https://github.com/sase-org/sase/commit/4456040133a1a0e033c579590429cb6ab453c41f) | feat(tui): show local reboot recovery and jump to affected agent turns | [sase-252.1.9.1.2](sase-252.1.9.1.2.md) | 2026-12-29 01:11:42 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -279,11 +294,13 @@ flowchart TD
 | read-by | [agent:research.sase-252.grk][3] | Read the seamless reboot bead before designing the feature | 1 |
 | read-by | [agent:research.sase-254.final][4] | Check overlap between seamless reboots and the Mac update/restart work | 1 |
 | read-by | [agent:sase-252.1.5.1.land][5] | Need the parent link | 1 |
+| read-by | [agent:sase-252.1.8.1.land--code][6] | Confirm root task sase-252 remains open | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-252.final/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-252.gem/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-252.grk/README.md
 [4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-254.final/README.md
 [5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.land/README.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-252.1.8.1.land.md
 
 <!-- sase:referenced-by:end -->

@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/planned_reboot.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/planned_reboot.md
 
@@ -75,9 +75,11 @@ Integration: reviewed 14c543784c, 4689e11939, 3ac0a510de, ca13106c9f, cfed2bef47
 | read-by | [agent:sase-252.1.8.1.4][1] | Epic decisions | 1 |
 | read-by | [agent:sase-252.1.8.1.5][2] | epic decisions and notes | 1 |
 | read-by | [agent:sase-252.1.8.1.7][3] | Epic decisions | 1 |
+| read-by | [agent:sase-252.1.8.1.land--code][4] | Verify notes and exact state before closing | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8.1.4/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8.1.5/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8.1.7/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-252.1.8.1.land.md
 
 <!-- sase:referenced-by:end -->
