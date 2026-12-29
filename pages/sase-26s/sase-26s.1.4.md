@@ -32,4 +32,10 @@ mac-recipe: add a macOS measurement recipe to the performance runbook and record
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-26s.1.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26s.1.4.md) | [sase-26s.1.4](sase-26s.1.4.md) | 0 |
+| [bbugyi200.athena.sase-26s.1.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26s.1.4.md) | [sase-26s.1.4](sase-26s.1.4.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`f442d7d`](https://github.com/sase-org/sase/commit/f442d7d8fda1a7d414827cb2f480c19176611602) | docs(perf): add macOS idle-host measurement recipe and MacBook baseline | [sase-26s.1.4](sase-26s.1.4.md) | 2026-12-28 22:04:41 EST |
