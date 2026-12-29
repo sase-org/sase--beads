@@ -25,7 +25,7 @@ cleanup-trigger: add a process_exit job trigger so stale_running_cleanup stops s
 
 - **Depends on:** [sase-26s.1.1](sase-26s.1.1.md) ✓ · ⧖ 2026-12-28
 - **Depends on:** [sase-26s.1.2](sase-26s.1.2.md) ✓ · ⧖ 2026-12-28
-- **Blocks:** [sase-26s.1.7](sase-26s.1.7.md) ◐ · ⧖ 2026-12-28
+- **Blocks:** [sase-26s.1.7](sase-26s.1.7.md) ✓ · ⧖ 2026-12-28
 
 ## Agents
 

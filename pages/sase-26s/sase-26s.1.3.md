@@ -17,7 +17,7 @@ check-order: skip workspace lookups for Patches that need no check, and skip a s
 
 ## Dependencies
 
-- **Blocks:** [sase-26s.1.7](sase-26s.1.7.md) ◐ · ⧖ 2026-12-28
+- **Blocks:** [sase-26s.1.7](sase-26s.1.7.md) ✓ · ⧖ 2026-12-28
 
 ## Agents
 

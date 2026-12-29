@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-26s
 
-**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-26s.plan` · **Size:** large
-**Created:** 2026-12-28 14:20:06 EST
+**Created:** 2026-12-28 14:20:06 EST · **Closed:** 2026-12-29 09:24:14 EST
 
 ## Bob Task
 
@@ -58,15 +58,15 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["sase-26s: Reduce the amount of CPU time that SASE needs on my macbook! [in_progress]"]
-    n1["sase-26s.1: Cut SASE's idle CPU use on the MacBook [in_progress]"]
+    n0["sase-26s: Reduce the amount of CPU time that SASE needs on my macbook! [closed]"]
+    n1["sase-26s.1: Cut SASE's idle CPU use on the MacBook [closed]"]
     n2["sase-26s.1.1: Let an old bead cache rebuild itself [closed]"]
     n3["sase-26s.1.2: Check processes on macOS without starting ps [closed]"]
     n4["sase-26s.1.3: Do the cheap check first [closed]"]
     n5["sase-26s.1.4: Measure SASE's CPU and memory on macOS [closed]"]
     n6["sase-26s.1.5: Start the cleanup job only when a process has died [closed]"]
     n7["sase-26s.1.6: Mac settings [closed]"]
-    n8["sase-26s.1.7: Update the Mac, measure and check it [in_progress]"]
+    n8["sase-26s.1.7: Update the Mac, measure and check it [closed]"]
     n0 --> n1
     n1 --> n2
     n1 --> n3
@@ -95,9 +95,9 @@ flowchart TD
 | [bbugyi200.athena.sase-26s.1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26s.1.3.md) | [sase-26s.1.3](sase-26s.1.3.md) | 1 |
 | [bbugyi200.athena.sase-26s.1.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26s.1.4.md) | [sase-26s.1.4](sase-26s.1.4.md) | 1 |
 | [bbugyi200.athena.sase-26s.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26s.1.5/README.md) | [sase-26s.1.5](sase-26s.1.5.md) | 2 |
-| [bbugyi200.athena.sase-26s.1.6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26s.1.6.md) | [sase-26s.1.6](sase-26s.1.6.md) | 0 |
+| [bbugyi200.athena.sase-26s.1.6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26s.1.6.md) | [sase-26s.1.6](sase-26s.1.6.md) | 1 |
 | [bbugyi200.athena.sase-26s.1.7](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26s.1.7.md) | [sase-26s.1.7](sase-26s.1.7.md) | 1 |
-| [bbugyi200.athena.sase-26s.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26s.1.land/README.md) | [sase-26s.1](sase-26s.1.md) | 0 |
+| [bbugyi200.athena.sase-26s.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26s.1.land/README.md) | [sase-26s.1](sase-26s.1.md) | 1 |
 
 ## Commits
 
@@ -108,9 +108,11 @@ flowchart TD
 | sase | [`4689e11`](https://github.com/sase-org/sase/commit/4689e119399586558010ad2e9c29025570f47a4c) | fix(bead): rebuild bead caches left on an older schema | [sase-26s.1.1](sase-26s.1.1.md) | 2026-12-28 18:59:53 EST |
 | sase | [`14c5437`](https://github.com/sase-org/sase/commit/14c543784c983e6ab5607f9af4e8a2f531331fff) | perf(process): check macOS processes without starting ps | [sase-26s.1.2](sase-26s.1.2.md) | 2026-12-28 19:05:54 EST |
 | sase | [`f442d7d`](https://github.com/sase-org/sase/commit/f442d7d8fda1a7d414827cb2f480c19176611602) | docs(perf): add macOS idle-host measurement recipe and MacBook baseline | [sase-26s.1.4](sase-26s.1.4.md) | 2026-12-28 22:04:41 EST |
+| chezmoi | [`chezmoi@f51c221`](https://github.com/bbugyi200/dotfiles/commit/f51c22195e1c93c801bad272ca6b5f8050240042) | perf(mac): trim idle Mac SASE routines and slow macOS tmux refresh | [sase-26s.1.6](sase-26s.1.6.md) | 2026-12-28 22:27:51 EST |
 | sase-core | [`sase-core@5fecd13`](https://github.com/sase-org/sase-core/commit/5fecd1333b5a8ff35641c3f57bbef2e31292d911) | feat(axe-chop): add a process\_exit job trigger | [sase-26s.1.5](sase-26s.1.5.md) | 2026-12-28 22:45:59 EST |
 | sase | [`721310e`](https://github.com/sase-org/sase/commit/721310ed64c6c21b773fd73217f0bd68c0e89606) | perf(axe): start stale\_running\_cleanup only when a process has died | [sase-26s.1.5](sase-26s.1.5.md) | 2026-12-28 22:47:15 EST |
 | sase | [`47a8852`](https://github.com/sase-org/sase/commit/47a8852e9b96170727baee557e8bad5c7e56ea2b) | docs(perf): record MacBook CPU numbers after the diet | [sase-26s.1.7](sase-26s.1.7.md) | 2026-12-29 02:39:35 EST |
+| sase--plans | [`sase--plans@0111033`](https://github.com/sase-org/sase--plans/commit/01110334e61807525ae645b026307c1374e905e7) | chore(plans): mark the MacBook CPU plan done | [sase-26s.1](sase-26s.1.md) | 2026-12-29 09:26:31 EST |
 
 <!-- sase:referenced-by:start -->
 

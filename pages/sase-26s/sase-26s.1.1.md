@@ -22,7 +22,7 @@ cache: make sase-core rebuild a bead cache from an older schema instead of faili
 ## Dependencies
 
 - **Blocks:** [sase-26s.1.5](sase-26s.1.5.md) ✓ · ⧖ 2026-12-28
-- **Blocks:** [sase-26s.1.7](sase-26s.1.7.md) ◐ · ⧖ 2026-12-28
+- **Blocks:** [sase-26s.1.7](sase-26s.1.7.md) ✓ · ⧖ 2026-12-28
 
 ## Agents
 

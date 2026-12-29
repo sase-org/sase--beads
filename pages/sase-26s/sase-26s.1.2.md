@@ -22,7 +22,7 @@ process-checks: read process state, start time and boot time through macOS syste
 ## Dependencies
 
 - **Blocks:** [sase-26s.1.5](sase-26s.1.5.md) ✓ · ⧖ 2026-12-28
-- **Blocks:** [sase-26s.1.7](sase-26s.1.7.md) ◐ · ⧖ 2026-12-28
+- **Blocks:** [sase-26s.1.7](sase-26s.1.7.md) ✓ · ⧖ 2026-12-28
 
 ## Agents
 

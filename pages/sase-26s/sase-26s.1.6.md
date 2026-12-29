@@ -20,10 +20,16 @@ mac-settings: turn off one Linux-only job on the Mac, slow three others, and app
 ## Dependencies
 
 - **Depends on:** [sase-26s.1.4](sase-26s.1.4.md) ✓ · ⧖ 2026-12-28
-- **Blocks:** [sase-26s.1.7](sase-26s.1.7.md) ◐ · ⧖ 2026-12-28
+- **Blocks:** [sase-26s.1.7](sase-26s.1.7.md) ✓ · ⧖ 2026-12-28
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-26s.1.6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26s.1.6.md) | [sase-26s.1.6](sase-26s.1.6.md) | 0 |
+| [bbugyi200.athena.sase-26s.1.6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26s.1.6.md) | [sase-26s.1.6](sase-26s.1.6.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| chezmoi | [`chezmoi@f51c221`](https://github.com/bbugyi200/dotfiles/commit/f51c22195e1c93c801bad272ca6b5f8050240042) | perf(mac): trim idle Mac SASE routines and slow macOS tmux refresh | [sase-26s.1.6](sase-26s.1.6.md) | 2026-12-28 22:27:51 EST |

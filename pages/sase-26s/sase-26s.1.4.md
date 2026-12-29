@@ -26,7 +26,7 @@ mac-recipe: add a macOS measurement recipe to the performance runbook and record
 ## Dependencies
 
 - **Blocks:** [sase-26s.1.6](sase-26s.1.6.md) ✓ · ⧖ 2026-12-28
-- **Blocks:** [sase-26s.1.7](sase-26s.1.7.md) ◐ · ⧖ 2026-12-28
+- **Blocks:** [sase-26s.1.7](sase-26s.1.7.md) ✓ · ⧖ 2026-12-28
 
 ## Agents
 
