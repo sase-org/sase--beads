@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/standing_tasks.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 5 automatic references — see [Referenced By](#referenced-by)._
+_Plus 6 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/standing_tasks.md
 
@@ -44,15 +44,17 @@ A scheduled job starts agents only through an open standing task: a bead whose t
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-264.1.land][1] | Check whether a weekly release standing task is already planned | 1 |
-| read-by | [agent:sase-26h.1.4][2] | See epic phase states and landing evidence | 1 |
-| read-by | [agent:sase-26s.1.1][3] | Check whether cache schema fix is already covered | 1 |
-| read-by | [agent:sase-26s.1.land][4] | Landing sase-26s.1: is the red TUI import budget or the test_configured failure already recorded here | 1 |
-| read-by | [agent:sase-26s.final][5] | Is the epic that introduced read-model schema v4 still in progress? | 2 |
+| read-by | [agent:sase-26h.1.10][2] | Check parent epic status and sibling phases | 1 |
+| read-by | [agent:sase-26h.1.4][3] | See epic phase states and landing evidence | 1 |
+| read-by | [agent:sase-26s.1.1][4] | Check whether cache schema fix is already covered | 1 |
+| read-by | [agent:sase-26s.1.land][5] | Landing sase-26s.1: is the red TUI import budget or the test_configured failure already recorded here | 1 |
+| read-by | [agent:sase-26s.final][6] | Is the epic that introduced read-model schema v4 still in progress? | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-264.1.land/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.4/README.md
-[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26s.1.1/README.md
-[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26s.1.land/README.md
-[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26s.final/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26h.1.10.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.4/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26s.1.1/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26s.1.land/README.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26s.final/README.md
 
 <!-- sase:referenced-by:end -->

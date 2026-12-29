@@ -23,19 +23,13 @@ docs-queue: raise the docs refresh queue limit from 1 to 5 in the athena config,
 
 ## Dependencies
 
-- **Blocks:** [sase-26h.1.10](sase-26h.1.10.md) ◐ · ⧖ 2026-12-27
+- **Blocks:** [sase-26h.1.10](sase-26h.1.10.md) ✓ · ⧖ 2026-12-27
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-26h.1.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26h.1.1.md) | [sase-26h.1.1](sase-26h.1.1.md) | 1 |
-
-## Commits
-
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| chezmoi | [`chezmoi@cd24254`](https://github.com/bbugyi200/dotfiles/commit/cd24254024cb91d5487506134610b43746be8ba4) | fix(athena): raise the docs refresh queue limit from one to five | [sase-26h.1.1](sase-26h.1.1.md) | 2026-12-27 23:59:39 EST |
+| [bbugyi200.athena.sase-26h.1.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26h.1.1.md) | [sase-26h.1.1](sase-26h.1.1.md) | 0 |
 
 <!-- sase:referenced-by:start -->
 
