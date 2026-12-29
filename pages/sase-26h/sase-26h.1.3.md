@@ -41,8 +41,10 @@ core-jobs: in sase-core, accept the standing and runs job keys, let a job result
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-26h.1.3][1] | Need the phase scope and design file | 1 |
 | read-by | [agent:sase-26h.1.4][2] | Check sibling landing state for phase 4 | 1 |
+| read-by | [agent:sase-26h.1.8][3] | Sibling landing state for the TUI phase | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.3/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.4/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.8/README.md
 
 <!-- sase:referenced-by:end -->

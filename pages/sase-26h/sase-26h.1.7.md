@@ -29,7 +29,9 @@ start: add sase standing check and start; a person's start runs now, and an agen
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-26h.1.4][1] | Check sibling landing state for phase 4 | 1 |
+| read-by | [agent:sase-26h.1.8][2] | Sibling landing state for the TUI phase | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.4/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.8/README.md
 
 <!-- sase:referenced-by:end -->

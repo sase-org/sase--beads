@@ -22,3 +22,15 @@ bob-review: add the plugin hook behind review each, implement it in sase-bob wit
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-26h.1.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.9/README.md) | [sase-26h.1.9](sase-26h.1.9.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-26h.1.8][1] | Sibling landing state for the TUI phase | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.8/README.md
+
+<!-- sase:referenced-by:end -->

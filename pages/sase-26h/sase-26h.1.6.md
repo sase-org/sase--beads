@@ -31,7 +31,9 @@ brakes: after the last agent ends, run the check again and settle the run; set i
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-26h.1.4][1] | Check sibling landing state for phase 4 | 1 |
+| read-by | [agent:sase-26h.1.8][2] | Sibling landing state for the TUI phase | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.4/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.8/README.md
 
 <!-- sase:referenced-by:end -->

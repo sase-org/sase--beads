@@ -19,7 +19,7 @@
 | related | [bead:sase-261][5] | sase-261 — mentions → sase-26h |
 | related | [bead:sase-264][6] | sase-26h — mentions → sase-264 |
 
-_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/bobs-org/bob-cli--beads/blob/HEAD/pages/bob-cli-18s/README.md
 [2]: https://github.com/bobs-org/bob-cli--beads/blob/HEAD/pages/bob-cli-18z/README.md
@@ -200,7 +200,7 @@ flowchart TD
 | [bbugyi200.athena.sase-26h.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.2/README.md) | [sase-26h.1.2](sase-26h.1.2.md) | 1 |
 | [bbugyi200.athena.sase-26h.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.3/README.md) | [sase-26h.1.3](sase-26h.1.3.md) | 1 |
 | [bbugyi200.athena.sase-26h.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.4/README.md) | [sase-26h.1.4](sase-26h.1.4.md) | 1 |
-| [bbugyi200.athena.sase-26h.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.5/README.md) | [sase-26h.1.5](sase-26h.1.5.md) | 0 |
+| [bbugyi200.athena.sase-26h.1.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26h.1.5.md) | [sase-26h.1.5](sase-26h.1.5.md) | 1 |
 | [bbugyi200.athena.sase-26h.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.6/README.md) | [sase-26h.1.6](sase-26h.1.6.md) | 0 |
 | [bbugyi200.athena.sase-26h.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.7/README.md) | [sase-26h.1.7](sase-26h.1.7.md) | 0 |
 | [bbugyi200.athena.sase-26h.1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.8/README.md) | [sase-26h.1.8](sase-26h.1.8.md) | 1 |
@@ -215,6 +215,7 @@ flowchart TD
 | sase-core | [`sase-core@0e5a669`](https://github.com/sase-org/sase-core/commit/0e5a6694caad2d88738f8fee5a9daad4cdd89b48) | feat(bead): enforce standing task and run lifecycles | [sase-26h.1.2](sase-26h.1.2.md) | 2026-12-28 01:33:15 EST |
 | sase | [`d8dad2f`](https://github.com/sase-org/sase/commit/d8dad2f9969528c6d6ee53bc6765a8f5cff689c9) | feat(standing): manage standing tasks and display scheduled run history | [sase-26h.1.4](sase-26h.1.4.md) | 2026-12-28 12:32:39 EST |
 | sase | [`9bbfdd4`](https://github.com/sase-org/sase/commit/9bbfdd4b736140571ad6fc3ea85dab3821cb5a04) | feat(tui): show standing tasks and their runs in the Beads pane | [sase-26h.1.8](sase-26h.1.8.md) | 2026-12-28 14:24:21 EST |
+| sase-core | [`sase-core@e83db1f`](https://github.com/sase-org/sase-core/commit/e83db1f5a12f062c96940c61e861e89cce5b8895) | feat(bead): cancel a standing task's runs when a person cancels the task | [sase-26h.1.5](sase-26h.1.5.md) | 2026-12-29 00:12:11 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -226,10 +227,12 @@ flowchart TD
 | read-by | [agent:sase-26h.final][2] | Context for the standing-task consolidated report | 1 |
 | read-by | [agent:sase-26h.gem][3] | Read sase-26h and linked sase beads for recurring task design | 1 |
 | read-by | [agent:sase-26h.grk][4] | Load the recurring-task bead brief, instructions, and links before designing | 1 |
+| read-by | [agent:sase-26s.final][5] | Is the epic that introduced read-model schema v4 still in progress? | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.cld/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.final/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.gem/README.md
 [4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.grk/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26s.final/README.md
 
 <!-- sase:referenced-by:end -->

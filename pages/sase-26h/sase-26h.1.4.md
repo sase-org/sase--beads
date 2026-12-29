@@ -56,7 +56,9 @@ Prior close: 2026-12-28T08:29:35Z · done.
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-26h.1.4][1] | Check all notes for landing evidence | 2 |
+| read-by | [agent:sase-26h.1.8][2] | Sibling phase handoff notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.4/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.8/README.md
 
 <!-- sase:referenced-by:end -->

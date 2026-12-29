@@ -39,8 +39,10 @@ docs-queue: raise the docs refresh queue limit from 1 to 5 in the athena config,
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-26h.1.1][1] | Check the recorded verification and current scope before staging the required docs-pair gate | 2 |
 | read-by | [agent:sase-26h.1.4][2] | Check sibling landing state for phase 4 | 1 |
+| read-by | [agent:sase-26h.1.8][3] | Sibling landing state for the TUI phase | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26h.1.1.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.4/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.8/README.md
 
 <!-- sase:referenced-by:end -->
