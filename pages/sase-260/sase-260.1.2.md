@@ -46,8 +46,10 @@ config: add the projects key, feed it into the tag catalog, and make sase projec
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-252.1.8.1.3][1] | Find any task cited for the five configured-project failures that reproduce on the clean base | 2 |
 | read-by | [agent:sase-260.1.2][2] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-260.1.6][3] | Check earlier phase notes for the API I build on | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8.1.3/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-260.1.2/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-260.1.6/README.md
 
 <!-- sase:referenced-by:end -->

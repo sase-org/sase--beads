@@ -39,7 +39,9 @@ setup: reuse the add engine under its locks, enforce launch-only restrictions, a
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-260.1.3][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-260.1.6][2] | Check earlier phase notes for the API I build on | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-260.1.3/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-260.1.6/README.md
 
 <!-- sase:referenced-by:end -->

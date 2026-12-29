@@ -28,8 +28,8 @@ launch: find every configured workspace in a submission and finish setup before 
 ## Dependencies
 
 - **Depends on:** [sase-260.1.3](sase-260.1.3.md) ✓ · ⧖ 2026-12-27
-- **Blocks:** [sase-260.1.5](sase-260.1.5.md) ◐ · ⧖ 2026-12-27
-- **Blocks:** [sase-260.1.6](sase-260.1.6.md) ◐ · ⧖ 2026-12-27
+- **Blocks:** [sase-260.1.5](sase-260.1.5.md) ✓ · ⧖ 2026-12-27
+- **Blocks:** [sase-260.1.6](sase-260.1.6.md) ✓ · ⧖ 2026-12-27
 
 ## Agents
 
@@ -51,10 +51,12 @@ launch: find every configured workspace in a submission and finish setup before 
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-260.1.3][1] | Verify the next phase consumes setup_configured_project before adding its temporary Symvision exemption | 1 |
 | read-by | [agent:sase-260.1.4][2] | Check for late changes before the final declaration | 2 |
-| read-by | [agent:sase-26o--code][3] | Plan step 3: decide whether to note the rescued work | 2 |
+| read-by | [agent:sase-260.1.6][3] | Check earlier phase notes for the API I build on | 1 |
+| read-by | [agent:sase-26o--code][4] | Plan step 3: decide whether to note the rescued work | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-260.1.3/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-260.1.4/README.md
-[3]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26o.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-260.1.6/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26o.md
 
 <!-- sase:referenced-by:end -->

@@ -13,8 +13,8 @@ rollout: check compatibility, add athena's projects to the shared chezmoi config
 
 ## Dependencies
 
-- **Depends on:** [sase-260.1.5](sase-260.1.5.md) ◐ · ⧖ 2026-12-27
-- **Depends on:** [sase-260.1.6](sase-260.1.6.md) ◐ · ⧖ 2026-12-27
+- **Depends on:** [sase-260.1.5](sase-260.1.5.md) ✓ · ⧖ 2026-12-27
+- **Depends on:** [sase-260.1.6](sase-260.1.6.md) ✓ · ⧖ 2026-12-27
 
 ## Agents
 
