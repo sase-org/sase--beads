@@ -77,7 +77,7 @@ exact install reports the manifest core 0.42.6
 
 ## Dependencies
 
-- **Blocks:** [sase-264.1.2](sase-264.1.2.md) ◐ · ⧖ 2026-12-27
+- **Blocks:** [sase-264.1.2](sase-264.1.2.md) ✓ · ⧖ 2026-12-27
 
 ## Agents
 

@@ -84,6 +84,14 @@ The Bob Task section is the current version.
 
 The Bob Task section is the current version.
 
+[2026-12-29T00:57:26Z · sase-264.1.3--2] PyPI publish proof for sase 0.20.0 (5-point verification from release run 52396583858).
+
+[sase-0.20.0-pypi-proof.md](https://raw.githubusercontent.com/sase-org/sase--attachments/main/files/objects/sha256/7d/7d3b058380b0a218878253464347d9c75441017e72d5e1b228d43f4a46262543.md)
+
+## Attachments
+
+- 🌐 [sase-0.20.0-pypi-proof.md](https://raw.githubusercontent.com/sase-org/sase--attachments/main/files/objects/sha256/7d/7d3b058380b0a218878253464347d9c75441017e72d5e1b228d43f4a46262543.md) · text/markdown · 15.0303 KiB
+
 ## Lineage
 
 ```mermaid
@@ -91,8 +99,8 @@ flowchart TD
     n0["sase-264: Implement the sase release train! [in_progress]"]
     n1["sase-264.1: Ship sase 0.20.0 from a frozen commit, then script the release train [in_progress]"]
     n2["sase-264.1.1: Make the PyPI confirm jobs able to pass [closed]"]
-    n3["sase-264.1.2: Freeze the 0.20.0 candidate and rehearse it [in_progress]"]
-    n4["sase-264.1.3: Tag, publish, and prove 0.20.0 [in_progress]"]
+    n3["sase-264.1.2: Freeze the 0.20.0 candidate and rehearse it [closed]"]
+    n4["sase-264.1.3: Tag, publish, and prove 0.20.0 [closed]"]
     n5["sase-264.1.4: Copy the version bump to master [in_progress]"]
     n6["sase-264.1.5: Script the frozen-commit release [in_progress]"]
     n0 --> n1
@@ -113,8 +121,8 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.sase-264.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-264.1.1/README.md) | [sase-264.1.1](sase-264.1.1.md) | 1 |
 | [bbugyi200.athena.sase-264.1.2](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-264.1.2.md) | [sase-264.1.2](sase-264.1.2.md) | 1 |
-| [bbugyi200.athena.sase-264.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-264.1.3/README.md) | [sase-264.1.3](sase-264.1.3.md) | 0 |
-| [bbugyi200.athena.sase-264.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-264.1.4/README.md) | [sase-264.1.4](sase-264.1.4.md) | 0 |
+| [bbugyi200.athena.sase-264.1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-264.1.3.md) | [sase-264.1.3](sase-264.1.3.md) | 0 |
+| [bbugyi200.athena.sase-264.1.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-264.1.4.md) | [sase-264.1.4](sase-264.1.4.md) | 1 |
 | [bbugyi200.athena.sase-264.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-264.1.5/README.md) | [sase-264.1.5](sase-264.1.5.md) | 0 |
 | [bbugyi200.athena.sase-264.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-264.1.land/README.md) | [sase-264.1](sase-264.1.md) | 0 |
 
@@ -124,6 +132,7 @@ flowchart TD
 |---|---|---|---|---|
 | sase | [`c3bc6d6`](https://github.com/sase-org/sase/commit/c3bc6d61d412d185af52f2585c02620c602fadb3) | fix(release): verify isolated PyPI installs after publish and resume | [sase-264.1.1](sase-264.1.1.md) | 2026-12-27 21:45:58 EST |
 | sase | [`cb5a370`](https://github.com/sase-org/sase/commit/cb5a3708e2961216fbb80388ee4f5a6c1039412e) | fix(ci): allow 150 minutes for Python 3.12 release coverage | [sase-264.1.2](sase-264.1.2.md) | 2026-12-28 09:38:52 EST |
+| sase | [`7c4c9e0`](https://github.com/sase-org/sase/commit/7c4c9e074f2f9626437d5eea3596638d1da16f40) | chore(release): copy v0.20.0 version bump to master | [sase-264.1.4](sase-264.1.4.md) | 2026-12-28 23:45:53 EST |
 
 <!-- sase:referenced-by:start -->
 
