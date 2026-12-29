@@ -27,6 +27,10 @@ record: make the scheduler record a run before it launches agents, tie every age
 
 [2026-12-29T03:34:04Z · sase-26h.1.5--4] Fourth repair: the full check ran the whole suite (73004 passed, 1 failed). The failure was this phase's own: chop_runner_script and chop_runner_script_result imported standing_launch and standing_store at module level, which put 18 modules on the TUI startup path and exceeded its import budget by 5944 bytes. Those imports now happen where a job run uses them, and both modules are on the guard's deferred list; the cap is unchanged. Startup loads the same modules as upstream again (+1862 bytes). sase moved to upstream f442d7d8fd by fast-forward. The budget test, 2291 scheduler tests, mypy, ruff and symvision pass. In the job, reboot and TUI group 1931 passed and two reboot end-to-end tests failed once under parallel load, then passed 3 of 3 alone; one is the Git config lock race sase-270. Later phases: keep imports of the standing modules inside functions in anything the runner loads.
 
+[2026-12-29T05:36:23Z · sase-26h.1.5--5] Landing: the full check 0d83413813444f0b8d3bde1bb1bb0325 passed and sase-core landed as e83db1f5, but the sase commit hit a rebase conflict with 721310ed64 (process_exit trigger) in sase-core-revision.txt and the generated config reference. Pin kept at e83db1f5, which contains upstream's 5fecd133; the reference was regenerated from the merged schema. All other files keep the verified patch. After rebuilding the core, 388 tests around the merge pass. A new full check runs as host completion. PROPOSED FOLLOW-UP: a prepared host completion has no model, so a conflict in generated docs/reference/config pages always costs a recovery turn; regenerating them could be a mechanical conflict resolution like the revision pin.
+
+[2026-12-29T07:41:29Z · sase-26h.1.5--6] Fifth repair: full check 13e31fee2f471df4ce88049feddd5e54 had 1 failure in 73066 tests, not from this phase: test_close_discards_delayed_load, whose fake loader gave up after 3 s on a busy host (same cause as sase-1t6). All ten short limits in that file are now one 60 s constant. sase moved to upstream bbffb521de by fast-forward, no phase file changed. That base is red in the Master Gate: 4456040133 put sase.reboot.store on the TUI startup path and failed the import budget guard. Fixed here with function-level imports in _reboot.py and reboot/summary.py; cap unchanged. On this tree 1000 scheduler tests, 659 reboot and modal tests, the budget tests, mypy, ruff and symvision pass. When a check waits, look for pytest worker tokens held by other agents first: a -n 6 run waited 10 minutes for one without output.
+
 ## Dependencies
 
 - **Depends on:** [sase-26h.1.3](sase-26h.1.3.md) ✓ · ⧖ 2026-12-27
@@ -37,13 +41,14 @@ record: make the scheduler record a run before it launches agents, tie every age
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-26h.1.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26h.1.5.md) | [sase-26h.1.5](sase-26h.1.5.md) | 1 |
+| [bbugyi200.athena.sase-26h.1.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26h.1.5.md) | [sase-26h.1.5](sase-26h.1.5.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@e83db1f`](https://github.com/sase-org/sase-core/commit/e83db1f5a12f062c96940c61e861e89cce5b8895) | feat(bead): cancel a standing task's runs when a person cancels the task | [sase-26h.1.5](sase-26h.1.5.md) | 2026-12-29 00:12:11 EST |
+| sase | [`161b54a`](https://github.com/sase-org/sase/commit/161b54a88c1362bb0c4a7ebb53b6dc96ae7eac81) | feat(axe): record a standing task's run before launching its agents | [sase-26h.1.5](sase-26h.1.5.md) | 2026-12-29 04:19:38 EST |
 
 <!-- sase:referenced-by:start -->
 
