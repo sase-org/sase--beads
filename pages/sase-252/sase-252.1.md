@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/seamless_reboots.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 12 automatic references — see [Referenced By](#referenced-by)._
+_Plus 15 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/seamless_reboots.md
 
@@ -43,6 +43,8 @@ After any restart of a machine, SASE brings back the agents that were cut off wi
 
 [2026-12-29T02:47:12Z · sase-252.1.8.1.land] DISCOVERED ISSUE: More evidence for note 3. tests/test_reboot_replay.py::test_the_launcher_dies[created] failed once more, in the Master Gate on f57d80f1ab (run 52432849207, test (4), job 162196716318). It stopped at the same line, alive == [meta pid] in assert_runs_once. All its cases passed 3 of 3 times locally on the same commit. This keeps turning the gate red, so the fix proposed in note 3 is worth doing soon.
 
+[2026-12-29T14:11:46Z · dev-2z.1.land] DISCOVERED ISSUE: tests/test_reboot_claims_cleanup.py::test_a_pinned_claim_stays_and_stays_pinned (added in 8d62b77739 for sase-252.1.5.1.5) fails every time on Linux. Line 183 gets 1 from cleanup_stale_running_entries() instead of 0, so a pinned claim is released after a restart. dev-2z.1.1 saw it on clean b8077c8fa2 and eeb8468b9c. The dev-2z.1 land agent reproduced it on master b47cc1db1e by running that file alone: 1 failed, 15 passed.
+
 ## Agents
 
 | Agent | Bead | Commits |
@@ -59,25 +61,31 @@ After any restart of a machine, SASE brings back the agents that were cut off wi
 | read-by | [agent:sase-23j.1.3--1][2] | Will this epic land on master during the 0.20.0 rehearsal? | 1 |
 | read-by | [agent:sase-23j.1.3--2][2] | See which reboot phases are landing during the release window | 1 |
 | read-by | [agent:sase-252.1.1][3] | Parent epic notes | 2 |
-| read-by | [agent:sase-252.1.2][4] | Need epic context, other phases and boundaries | 2 |
-| read-by | [agent:sase-252.1.3][5] | Need the epic state and sibling phases | 1 |
-| read-by | [agent:sase-252.1.5.1.1][6] | Need ancestor epic decisions | 1 |
-| read-by | [agent:sase-252.1.5.1.land][7] | Need the parent link | 1 |
-| read-by | [agent:sase-252.1.6][8] | See the epic's phase layout and notes before working phase 6 | 1 |
-| read-by | [agent:sase-252.1.7.1.land][9] | Need the containing epic's scope for the parent phase check | 4 |
-| read-by | [agent:sase-252.1.8.1.land--code][10] | Verify parent epic sase-252.1 remains open while closing child phase sase-252.1.8 | 3 |
-| read-by | [agent:toobig-e6.facts.0][11] | Need the epic scope for a flaky reboot replay test | 2 |
+| read-by | [agent:sase-252.1.10][4] | Remaining epic notes | 2 |
+| read-by | [agent:sase-252.1.2][5] | Need epic context, other phases and boundaries | 2 |
+| read-by | [agent:sase-252.1.3][6] | Need the epic state and sibling phases | 1 |
+| read-by | [agent:sase-252.1.5.1.1][7] | Need ancestor epic decisions | 1 |
+| read-by | [agent:sase-252.1.5.1.land][8] | Need the parent link | 1 |
+| read-by | [agent:sase-252.1.6][9] | See the epic's phase layout and notes before working phase 6 | 1 |
+| read-by | [agent:sase-252.1.7.1.land][10] | Need the containing epic's scope for the parent phase check | 4 |
+| read-by | [agent:sase-252.1.8.1.land--code][11] | Verify parent epic sase-252.1 remains open while closing child phase sase-252.1.8 | 3 |
+| read-by | [agent:sase-264.1.5--2][12] | Check whether it tracks the reboot e2e power-cut failure | 1 |
+| read-by | [agent:sase-26s.1.land][13] | Landing sase-26s.1: is the red TUI import budget or the test_configured failure already recorded here | 1 |
+| read-by | [agent:toobig-e6.facts.0][14] | Need the epic scope for a flaky reboot replay test | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-254.cld/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.1/README.md
-[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.2/README.md
-[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.3/README.md
-[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.1/README.md
-[7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.land/README.md
-[8]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.6/README.md
-[9]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.land/README.md
-[10]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-252.1.8.1.land.md
-[11]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.toobig-e6.facts.0/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.10/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.2/README.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.3/README.md
+[7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.1/README.md
+[8]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.land/README.md
+[9]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.6/README.md
+[10]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.land/README.md
+[11]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-252.1.8.1.land.md
+[12]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-264.1.5.md
+[13]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26s.1.land/README.md
+[14]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.toobig-e6.facts.0/README.md
 
 <!-- sase:referenced-by:end -->

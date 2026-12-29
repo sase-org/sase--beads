@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/tui_reboot.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/tui_reboot.md
 
 <!-- sase:links:end -->
@@ -32,3 +34,17 @@ From the TUI, a person can preview, start and cancel a careful reboot of this ma
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-252.1.9.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.9.1.land/README.md) | [sase-252.1.9.1](sase-252.1.9.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-260.1.4][1] | Confirm the import-budget failure is recorded there | 1 |
+| read-by | [agent:sase-26s.1.land][2] | Landing sase-26s.1: is the red TUI import budget or the test_configured failure already recorded here | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-260.1.4/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26s.1.land/README.md
+
+<!-- sase:referenced-by:end -->
