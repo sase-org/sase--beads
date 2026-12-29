@@ -35,3 +35,15 @@ process-checks: read process state, start time and boot time through macOS syste
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`14c5437`](https://github.com/sase-org/sase/commit/14c543784c983e6ab5607f9af4e8a2f531331fff) | perf(process): check macOS processes without starting ps | [sase-26s.1.2](sase-26s.1.2.md) | 2026-12-28 19:05:54 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-26s.1.2][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26s.1.2/README.md
+
+<!-- sase:referenced-by:end -->
