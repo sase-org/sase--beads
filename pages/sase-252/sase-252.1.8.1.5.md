@@ -30,7 +30,7 @@ Verified: 65 operation tests with the real store, core, pauses, hold and rollbac
 - **Depends on:** [sase-252.1.8.1.2](sase-252.1.8.1.2.md) ✓ · ⧖ 2026-12-28
 - **Depends on:** [sase-252.1.8.1.3](sase-252.1.8.1.3.md) ✓ · ⧖ 2026-12-28
 - **Depends on:** [sase-252.1.8.1.4](sase-252.1.8.1.4.md) ✓ · ⧖ 2026-12-28
-- **Blocks:** [sase-252.1.8.1.6](sase-252.1.8.1.6.md) ◐ · ⧖ 2026-12-28
+- **Blocks:** [sase-252.1.8.1.6](sase-252.1.8.1.6.md) ✓ · ⧖ 2026-12-28
 
 ## Agents
 

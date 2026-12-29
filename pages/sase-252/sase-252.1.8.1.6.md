@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-252.1.8.1](sase-252.1.8.1.md) / sase-252.1.8.1.6
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-252.1.8](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-252.1.8.md) · **Assignee:** `sase-252.1.8.1.6` · **Size:** medium
-**Created:** 2026-12-28 07:58:09 EST
+**Created:** 2026-12-28 07:58:09 EST · **Closed:** 2026-12-28 18:32:34 EST
 **Plan:** [202612/planned\_reboot.md](https://github.com/sase-org/sase--plans/blob/main/202612/planned_reboot.md)
 
 ## Description
@@ -21,10 +21,12 @@ cli: wire the bare command, wait and yes flags, progress, terminal cancellation,
 
 [2026-12-28T23:28:26Z · sase-252.1.8.1.6--1] Verified full just check passed on verify monitor kznze7 (ToolRun 47d995a755aad92cb5429a1373fa84d3, exit 0, VERDICT pass, KNOWN 0, FLAKY 0, all 22 stages). Host completion hit a 1-line rebase conflict in generated src/sase/footprint/catalog.jsonl against ca13106c9f on origin/master (and no-model conflict repair aborted); resolved cleanly on top of origin/master (3ac0a510de), regenerated catalog/docs/completion spec via just fix (3890 -> 3892 entries), and re-verified 184 footprint/completion/reboot CLI+terminal tests, ruff, catalog/spec checks, and docs checks.
 
+[2026-12-28T23:32:34Z · sase-252.1.8.1.6--1] Closed by explicit `sase stitch create -B close` after create_commit landed 7767fedfb5 ("feat(reboot): drive the shared reboot operation from a terminal"). The commit author requested bead completion after verifying the bead scope. Reopen with `sase bead open sase-252.1.8.1.6` if more work remains.
+
 ## Dependencies
 
 - **Depends on:** [sase-252.1.8.1.5](sase-252.1.8.1.5.md) ✓ · ⧖ 2026-12-28
-- **Blocks:** [sase-252.1.8.1.7](sase-252.1.8.1.7.md) ◐ · ⧖ 2026-12-28
+- **Blocks:** [sase-252.1.8.1.7](sase-252.1.8.1.7.md) ✓ · ⧖ 2026-12-28
 
 ## Agents
 
@@ -45,7 +47,9 @@ cli: wire the bare command, wait and yes flags, progress, terminal cancellation,
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-252.1.8.1.5][1] | Coordinate with sibling phases of the reboot operation | 1 |
+| read-by | [agent:sase-252.1.8.1.6--1][2] | Verify bead status, notes, and completion requirements after verify monitor passed | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8.1.5/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-252.1.8.1.6.md
 
 <!-- sase:referenced-by:end -->
