@@ -25,7 +25,7 @@ screen: add Reboot to the Q menu and the command palette, and one screen that pr
 
 ## Dependencies
 
-- **Blocks:** [sase-252.1.9.1.3](sase-252.1.9.1.3.md) ◐ · ⧖ 2026-12-28
+- **Blocks:** [sase-252.1.9.1.3](sase-252.1.9.1.3.md) ✓ · ⧖ 2026-12-28
 
 ## Agents
 
@@ -38,3 +38,15 @@ screen: add Reboot to the Q menu and the command palette, and one screen that pr
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`3c5182b`](https://github.com/sase-org/sase/commit/3c5182b094f359d3793a719832b78b23d5f4d073) | feat(tui): preview and cancel machine reboots from the quit menu and palette | [sase-252.1.9.1.1](sase-252.1.9.1.1.md) | 2026-12-29 11:44:04 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-252.1.9.1.1][1] | Need the phase scope and design file | 4 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.9.1.1/README.md
+
+<!-- sase:referenced-by:end -->
