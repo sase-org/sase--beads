@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-26h.1](sase-26h.1.md) / sase-26h.1.6
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-26h.plan](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26h.plan.md) · **Assignee:** `sase-26h.1.6` · **Size:** medium
-**Created:** 2026-12-27 23:42:10 EST
+**Created:** 2026-12-27 23:42:10 EST · **Closed:** 2026-12-29 14:15:05 EST
 **Plan:** [202612/standing\_tasks.md](https://github.com/sase-org/sase--plans/blob/main/202612/standing_tasks.md)
 
 ## Description
@@ -29,6 +29,8 @@ brakes: after the last agent ends, run the check again and settle the run; set i
 
 [2026-12-29T19:12:27Z · sase-26h.1.6--5] Fifth host check f71033c44b49192d0097058c3c7039a2 on the merged tree: every lint, docs and validation stage passed, and the full suite had 73,505 passed, 26 skipped, none failed. It exited 1 only because the temp-leak guard found four new entries in the shared ~/.cache/sase/tmp. None came from the suite: edit1.py, edit2.py and edit3.py are patch scripts for bob_sase, and bench-27k11 was made at 13:53:54 by the agent in workspace sase_15. test (scoped) is the last check stage, the tree has not changed since the run started, and nothing leaked into the suite's own temp root. Landed on that evidence instead of a sixth full run.
 PROPOSED FOLLOW-UP: the temp-leak guard fails a fully passing run when another agent writes to the shared ~/.cache/sase/tmp. Second record of it, after sase-252.1.2 note #1 (run fbd6827cd4e489ebc3f2562f884677b4). Name patterns cannot cover names like edit1.py; giving each suite run its own managed temp root to watch would.
+
+[2026-12-29T19:15:05Z · sase-26h.1.6--5] Closed by explicit `sase stitch create -B close` after create_commit landed 76f363709a ("feat(axe): recheck a standing run, settle it, and apply the brakes"). The commit author requested bead completion after verifying the bead scope. Reopen with `sase bead open sase-26h.1.6` if more work remains.
 
 ## Dependencies
 
@@ -58,12 +60,14 @@ PROPOSED FOLLOW-UP: the temp-leak guard fails a fully passing run when another a
 | --- | --- | --- | ---: |
 | read-by | [agent:1pu][1] | Its notes mention the TUI import budget, which fails on the base commit | 1 |
 | read-by | [agent:sase-26h.1.4][2] | Check sibling landing state for phase 4 | 1 |
-| read-by | [agent:sase-26h.1.8][3] | Sibling landing state for the TUI phase | 1 |
-| read-by | [agent:sase-26s.1.land][4] | Landing sase-26s.1: does this phase already own the TUI import budget overrun | 1 |
+| read-by | [agent:sase-26h.1.6--5][3] | Confirm scope and notes before landing the phase | 1 |
+| read-by | [agent:sase-26h.1.8][4] | Sibling landing state for the TUI phase | 1 |
+| read-by | [agent:sase-26s.1.land][5] | Landing sase-26s.1: does this phase already own the TUI import budget overrun | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1pu/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.4/README.md
-[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.8/README.md
-[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26s.1.land/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26h.1.6.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.8/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26s.1.land/README.md
 
 <!-- sase:referenced-by:end -->

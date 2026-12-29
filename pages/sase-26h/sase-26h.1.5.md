@@ -37,7 +37,7 @@ record: make the scheduler record a run before it launches agents, tie every age
 
 - **Depends on:** [sase-26h.1.3](sase-26h.1.3.md) ✓ · ⧖ 2026-12-27
 - **Depends on:** [sase-26h.1.4](sase-26h.1.4.md) ✓ · ⧖ 2026-12-27
-- **Blocks:** [sase-26h.1.6](sase-26h.1.6.md) ◐ · ⧖ 2026-12-27
+- **Blocks:** [sase-26h.1.6](sase-26h.1.6.md) ✓ · ⧖ 2026-12-27
 
 ## Agents
 

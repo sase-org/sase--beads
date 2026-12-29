@@ -15,10 +15,16 @@ observe: make toobig_split report every oversized file as a finding, then turn o
 
 - **Depends on:** [sase-26h.1.1](sase-26h.1.1.md) ✓ · ⧖ 2026-12-27
 - **Blocks:** [sase-26h.1.11](sase-26h.1.11.md) ◐ · ⧖ 2026-12-27
-- **Depends on:** [sase-26h.1.6](sase-26h.1.6.md) ◐ · ⧖ 2026-12-27
+- **Depends on:** [sase-26h.1.6](sase-26h.1.6.md) ✓ · ⧖ 2026-12-27
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-26h.1.10](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.10/README.md) | [sase-26h.1.10](sase-26h.1.10.md) | 0 |
+| [bbugyi200.athena.sase-26h.1.10](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.10/README.md) | [sase-26h.1.10](sase-26h.1.10.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| chezmoi | [`chezmoi@3ce6fd9`](https://github.com/bbugyi200/dotfiles/commit/3ce6fd9ceac396d97936f2a5517d39042a61a021) | feat(sase): enable standing observe mode for toobig\_split and refresh\_docs on athena | [sase-26h.1.10](sase-26h.1.10.md) | 2026-12-29 14:51:24 EST |
