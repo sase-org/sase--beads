@@ -2,9 +2,23 @@
 
 [Bead Pages](../README.md) / sase-27g
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ⨯ bug
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ⨯ bug
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-27f](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27f/README.md) · **Size:** small
-**Created:** 2026-12-29 10:51:06 EST
+**Created:** 2026-12-29 10:51:06 EST · **Closed:** 2026-12-29 15:51:50 EST
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:sase-274][1] | The next frozen release will show the same stale label unless this lands first |
+
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-274/README.md
+
+<!-- sase:links:end -->
 
 ## Description
 
@@ -39,5 +53,25 @@ Every dev install shows a release that never shipped in the TUI title, `sase ver
 
 ```mermaid
 flowchart TD
-    n0["sase-27g: Dev version label stays on v0.19.0 because frozen release tags are never on master [open]"]
+    n0["sase-27g: Dev version label stays on v0.19.0 because frozen release tags are never on master [closed]"]
 ```
+
+## Runs
+
+- [sase-27h](../sase-27h/README.md) ✓ done · 2026-12-29
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-27f][1] | Check the filed bead and which links were recorded | 2 |
+| read-by | [agent:sase-27n][2] | Context for the release failure sase-27h fixes | 1 |
+| read-by | [agent:sase-27n--gem][3] | Verify context bead behind sase-27h | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27f/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27n/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-27n.md
+
+<!-- sase:referenced-by:end -->
