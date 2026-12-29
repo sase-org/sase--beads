@@ -14,6 +14,8 @@
 | --- | --- | --- |
 | related | [bead:sase-27h][1] | sase-27n — mentions → sase-27h |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-27h/README.md
 
 <!-- sase:links:end -->
@@ -76,10 +78,23 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.kellys\_mbp.sase-27n](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.kellys_mbp.sase-27n/README.md) | [sase-27n](README.md) | 1 |
+| [bbugyi200.kellys\_mbp.sase-27n](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.kellys_mbp.sase-27n.md) | [sase-27n](README.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase--research | [`sase--research@d350069`](https://github.com/sase-org/sase--research/commit/d35006906323daebde833c2bd67042b5b330bbb7) | docs(research): add cld report on merging release branches back to master | [sase-27n](README.md) | 2026-12-29 13:12:20 EST |
+| sase--research | [`sase--research@8bd7f2b`](https://github.com/sase-org/sase--research/commit/8bd7f2bbbcc50634c0edc0b38b1fcef469f5a538) | docs(research): trace v0.20.0 changes and test release note coverage | [sase-27n](README.md) | 2026-12-29 13:37:02 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-27n][1] | Need the task scope | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.kellys_mbp.sase-27n.md
+
+<!-- sase:referenced-by:end -->
