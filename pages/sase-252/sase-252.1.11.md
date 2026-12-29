@@ -13,7 +13,7 @@ switch: write the rebooting guide in the docs and point the reboot alias on athe
 
 ## Dependencies
 
-- **Depends on:** [sase-252.1.10](sase-252.1.10.md) ◐ · ⧖ 2026-12-26
+- **Depends on:** [sase-252.1.10](sase-252.1.10.md) ✓ · ⧖ 2026-12-26
 - **Depends on:** [sase-252.1.9](sase-252.1.9.md) ◐ · ⧖ 2026-12-26
 
 ## Agents

@@ -23,6 +23,10 @@
 
 From the TUI, a person can preview, start and cancel a careful reboot of this machine. After any restart they can see on the Agents tab what came back, and continue every paused agent with one key.
 
+## Notes
+
+[2026-12-29T07:41:40Z · sase-26h.1.5--6] DISCOVERED ISSUE: 4456040133 (reboot recovery line) made master red. event_refresh/_reboot.py and reboot/summary.py imported sase.reboot.store at module level, which loads sase.core.atomic_temp and sase.notification_gates.durability at TUI startup; tests/ace/tui/test_app_import_budget.py::test_tui_app_import_stays_under_startup_budget fails (Master Gate run 52463494358, also on clean bbffb521de). The fix, function-level imports in both files, lands with the sase commit of sase-26h.1.5. Later phases: keep imports of the store inside functions in anything the TUI loads at startup.
+
 ## Agents
 
 | Agent | Bead | Commits |
