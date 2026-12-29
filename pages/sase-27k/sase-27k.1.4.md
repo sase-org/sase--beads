@@ -2,14 +2,26 @@
 
 [Bead Pages](../README.md) / [sase-27k.1](sase-27k.1.md) / sase-27k.1.4
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-27k.plan](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-27k.plan.md) · **Assignee:** `sase-27k.1.4` · **Size:** medium
-**Created:** 2026-12-29 13:13:45 EST
+**Created:** 2026-12-29 13:13:45 EST · **Closed:** 2026-12-29 18:16:51 EST
 **Plan:** [202612/cross\_project\_memory\_reads.md](https://github.com/sase-org/sase--plans/blob/main/202612/cross_project_memory_reads.md)
 
 ## Description
 
 readers: parse the target fields, credit each read to the memory's owner, and update `sase memory log`, read reports and version lookups before any such row exists.
+
+## Notes
+
+[2026-12-29T23:16:38Z · sase-27k.1.4] HANDOFF to lanes (sase-27k.1.5) and record (sase-27k.1.6):
+- sase.memory.read_log has the light helpers memory_read_owner(event, target), is_foreign_memory_read(event) and HOME_MEMORY_OWNER; use these on first-paint paths. Home notes are owned by home and are not "foreign".
+- sase.memory.target_reads has the query: memory_read_target_for_project(ref), home_memory_read_target(), query_memory_target_reads(target, summary_only=True). Import it at the use site: importing it at module level pulls _read_log_query_facade into TUI startup and fails tests/ace/tui/test_app_import_budget.py.
+- MemoryReadPathSummary now has owner, foreign_read_count, foreign_readers (project key + count, most first), last_reader_project and last_read_is_foreign: all the Memory panel Reads row needs. Values are project KEYS; label them through the display snapshot.
+- scope_for_event takes the target as a third argument, because one batch can mix project and home notes.
+- append_memory_read_event already leaves unset target_* fields out of the row.
+- The old Python summarize_memory_reads_by_path and filter_memory_read_events are gone; sase-core does both. This also covers the PROPOSED FOLLOW-UP in note 2 of sase-27k.1.1.
+
+[2026-12-29T23:16:51Z · sase-27k.1.4] Readers understand targeted rows; nothing writes them yet. sase-core: the target query now names each row's owner, returns the project's own reads of other memory, and returns per-file summaries. sase: the three target fields in both parsers, owner helpers, Memory panel summaries from the target query, sase memory log -p/--project with a Reads of other projects table, read reports and version lookups that use target_root then target_project, and home scope for home notes. Verified: sase tool run check green in sase (31a43f90244490affeb7fb5753e61199) and sase-core (5084610258b2d5a0d75c66678fbdf89c). On the real sase log, sase memory log output is byte-identical to the installed version (plain, --path, --agent, --include glossary) and the JSON only gains keys. Panel summary load, about 30,000 rows: median 479 ms, against 622 ms for the old parse alone. sase-core-revision.txt is at 542a5e41; the host moves it to the new sase-core commit when both repos are committed.
 
 ## Dependencies
 
@@ -20,7 +32,13 @@ readers: parse the target fields, credit each read to the memory's owner, and up
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-27k.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27k.1.4/README.md) | [sase-27k.1.4](sase-27k.1.4.md) | 0 |
+| [bbugyi200.athena.sase-27k.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27k.1.4/README.md) | [sase-27k.1.4](sase-27k.1.4.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@df733e6`](https://github.com/sase-org/sase-core/commit/df733e6b1400b073562e3dc4231d45f9d4b887fd) | feat(memory-reads): summarize target reads and return outgoing ones | [sase-27k.1.4](sase-27k.1.4.md) | 2026-12-29 18:17:56 EST |
 
 <!-- sase:referenced-by:start -->
 

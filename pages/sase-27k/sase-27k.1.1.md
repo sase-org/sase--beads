@@ -22,7 +22,7 @@ PERF (real sase log, 30,127 rows, dev-update build, busy host): today read_memor
 
 ## Dependencies
 
-- **Blocks:** [sase-27k.1.4](sase-27k.1.4.md) ◐ · ⧖ 2026-12-29
+- **Blocks:** [sase-27k.1.4](sase-27k.1.4.md) ✓ · ⧖ 2026-12-29
 
 ## Agents
 

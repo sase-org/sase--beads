@@ -25,10 +25,16 @@ target: make `-p` accept opened checkouts and `+name`, allow foreign core notes,
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-27k.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27k.1.3/README.md) | [sase-27k.1.3](sase-27k.1.3.md) | 1 |
+| [bbugyi200.athena.sase-27k.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27k.1.3/README.md) | [sase-27k.1.3](sase-27k.1.3.md) | 0 |
 
-## Commits
+<!-- sase:referenced-by:start -->
 
-| Repo | Commit | Subject | Bead | Committed |
-|---|---|---|---|---|
-| sase | [`130b6f7`](https://github.com/sase-org/sase/commit/130b6f727a71db10dfb2dc22167c5b00cb0daf2c) | feat(memory): resolve which project and checkout -p reads | [sase-27k.1.3](sase-27k.1.3.md) | 2026-12-29 16:35:04 EST |
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-27k.1.3][1] | Check for changes before closing | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27k.1.3/README.md
+
+<!-- sase:referenced-by:end -->

@@ -13,7 +13,7 @@ lanes: add the `+project` chip to the MEMORY lane, clan view, Memory panel and S
 
 ## Dependencies
 
-- **Depends on:** [sase-27k.1.4](sase-27k.1.4.md) ◐ · ⧖ 2026-12-29
+- **Depends on:** [sase-27k.1.4](sase-27k.1.4.md) ✓ · ⧖ 2026-12-29
 - **Blocks:** [sase-27k.1.6](sase-27k.1.6.md) ◐ · ⧖ 2026-12-29
 
 ## Agents
