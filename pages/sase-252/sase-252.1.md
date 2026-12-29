@@ -37,6 +37,12 @@ After any restart of a machine, SASE brings back the agents that were cut off wi
 
 [2026-12-28T17:33:40Z · toobig-e6.facts.0] Seen again: in one -n 4 run of the reboot tests, tests/test_reboot_replay.py::test_the_launcher_dies[transferred] and ::test_the_machine_goes_down_while_it_launches[created] failed. The same tree then passed that file 5 times in a row (46 tests each). The assertion text was not kept.
 
+[2026-12-29T02:43:11Z · sase-252.1.8.1.land] DISCOVERED ISSUE: Nobody is told when the recovery job calls off a planned restart. If the sase reboot command dies or the machine stays up, the job continues the paused agents, and sase reboot status shows the reason, deferred work and next step. It posts no notification, because post_restart_notice needs a boot time. Whoever closed that terminal may believe that the machine restarted. The plan does not ask for a notice here, so sase-252.1.8.1 did not add one. The TUI phase (sase-252.1.9) could show it in its return line. Proposed by sase-252.1.8.1.4 (note 1).
+
+[2026-12-29T02:43:18Z · sase-252.1.8.1.land] DISCOVERED ISSUE: The simulated boot in tests/fakey/_reboot_harness.py can damage SQLite databases. _rename_boot replaces the boot ID in every file, including the -wal file beside a database. That breaks the checksums of the WAL, and SQLite then drops committed rows. I tested this on a small database: after such a rewrite, 400 to 1200 of 1600 committed rows were left, or none. This is the likely cause of the one failure that sase-252.1.8.1.2 (note 2) saw: test_a_job_that_dies_anywhere_starts_nobody_twice[next-boot] stopped with sqlite3.DatabaseError on agent_artifact_index.sqlite. I did not reproduce that error itself. Likely fix: skip -wal and -shm files, because _rename_in_database already changes the rows through SQLite. The helper is from c626591224, before sase-252.1.8.1.
+
+[2026-12-29T02:47:12Z · sase-252.1.8.1.land] DISCOVERED ISSUE: More evidence for note 3. tests/test_reboot_replay.py::test_the_launcher_dies[created] failed once more, in the Master Gate on f57d80f1ab (run 52432849207, test (4), job 162196716318). It stopped at the same line, alive == [meta pid] in assert_runs_once. All its cases passed 3 of 3 times locally on the same commit. This keeps turning the gate red, so the fix proposed in note 3 is worth doing soon.
+
 ## Agents
 
 | Agent | Bead | Commits |

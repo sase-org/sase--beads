@@ -44,9 +44,11 @@ helper: implement and isolate the fixed sudo helper, its ready and go protocol, 
 | read-by | [agent:sase-252.1.8.1.3][1] | Determine if this rebase run is attached to the reboot phase and should leave proposed follow-up notes on it. | 3 |
 | read-by | [agent:sase-252.1.8.1.4][2] | Its follow-up note mentions pruneExpire; check for a duplicate of a git config lock flake | 2 |
 | read-by | [agent:sase-252.1.8.1.5][3] | Coordinate with sibling phases of the reboot operation | 1 |
+| read-by | [agent:sase-252.1.8.1.7][4] | Prior phase notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8.1.3/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8.1.4/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8.1.5/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8.1.7/README.md
 
 <!-- sase:referenced-by:end -->

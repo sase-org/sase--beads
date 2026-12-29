@@ -34,7 +34,7 @@ An earlier check of this turn (c7d0b82b05b520bc58ce3d0579ac406e) also hit the tr
 ## Dependencies
 
 - **Depends on:** [sase-252.1.5](sase-252.1.5.md) ✓ · ⧖ 2026-12-26
-- **Blocks:** [sase-252.1.8](sase-252.1.8.md) ◐ · ⧖ 2026-12-26
+- **Blocks:** [sase-252.1.8](sase-252.1.8.md) ✓ · ⧖ 2026-12-26
 
 ## Agents
 

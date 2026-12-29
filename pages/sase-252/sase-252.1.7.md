@@ -19,7 +19,7 @@ For sase-252.1.8: call sase.reboot.pause.pause_turn(store, restart_id, turn) for
 ## Dependencies
 
 - **Depends on:** [sase-252.1.5](sase-252.1.5.md) ✓ · ⧖ 2026-12-26
-- **Blocks:** [sase-252.1.8](sase-252.1.8.md) ◐ · ⧖ 2026-12-26
+- **Blocks:** [sase-252.1.8](sase-252.1.8.md) ✓ · ⧖ 2026-12-26
 
 ## Agents
 

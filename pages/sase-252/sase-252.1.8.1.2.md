@@ -48,9 +48,11 @@ preview: build a read-only local inventory, before-restart judgments and boot re
 | read-by | [agent:sase-252.1.8.1.2][1] | Verify the exact phase acceptance criteria against the completed preview and generated CLI files | 2 |
 | read-by | [agent:sase-252.1.8.1.4][2] | Coordinate with sibling phases of the reboot operation | 1 |
 | read-by | [agent:sase-252.1.8.1.5][3] | Coordinate with sibling phases of the reboot operation | 1 |
+| read-by | [agent:sase-252.1.8.1.7][4] | Prior phase notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8.1.2/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8.1.4/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8.1.5/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8.1.7/README.md
 
 <!-- sase:referenced-by:end -->

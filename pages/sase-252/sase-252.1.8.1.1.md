@@ -44,9 +44,11 @@ rules: complete the planned restart rules in sase-core and its bindings, then in
 | read-by | [agent:sase-252.1.8.1.1][1] | Need the phase scope and design file | 1 |
 | read-by | [agent:sase-252.1.8.1.4][2] | Dependency phase notes: what landed | 1 |
 | read-by | [agent:sase-252.1.8.1.5][3] | Coordinate with sibling phases of the reboot operation | 1 |
+| read-by | [agent:sase-252.1.8.1.7][4] | Prior phase notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8.1.1/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8.1.4/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8.1.5/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8.1.7/README.md
 
 <!-- sase:referenced-by:end -->

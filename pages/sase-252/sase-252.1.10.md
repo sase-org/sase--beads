@@ -11,10 +11,14 @@
 
 proof: build a disposable virtual machine test that runs sase reboot, a plain reboot and a forced power-off against an agent in every state, and fix what it finds.
 
+## Notes
+
+[2026-12-29T02:43:25Z · sase-252.1.8.1.land] From landing sase-252.1.8.1, for the virtual machine test: also cancel sase reboot, and let it time out, while sudo is asking for the password. No test may run sudo, so this was never tried. sudo asks as root, so our SIGTERM probably fails with PermissionError. helper.close() allows for that, and a late password only starts a program that finds its pipe closed and exits. But the prompt might keep reading the terminal after the command is gone. Check that the terminal works normally afterwards and that nothing reboots. Proposed by sase-252.1.8.1.5 (note 2).
+
 ## Dependencies
 
 - **Blocks:** [sase-252.1.11](sase-252.1.11.md) ◐ · ⧖ 2026-12-26
-- **Depends on:** [sase-252.1.8](sase-252.1.8.md) ◐ · ⧖ 2026-12-26
+- **Depends on:** [sase-252.1.8](sase-252.1.8.md) ✓ · ⧖ 2026-12-26
 
 ## Agents
 

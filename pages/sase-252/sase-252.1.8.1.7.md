@@ -34,3 +34,15 @@ integration: use the isolated fakey harness and a harmless substitute helper to 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`f57d80f`](https://github.com/sase-org/sase/commit/f57d80f1ab229a3cc4e221ebf7d425e744aafa33) | fix(reboot): keep typed answers and prove the reboot command end to end | [sase-252.1.8.1.7](sase-252.1.8.1.7.md) | 2026-12-28 21:24:40 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-252.1.8.1.7][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8.1.7/README.md
+
+<!-- sase:referenced-by:end -->
