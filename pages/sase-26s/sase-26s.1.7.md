@@ -16,7 +16,7 @@ mac-rollout: put the changes on the Mac after approval, measure again, check tha
 - **Depends on:** [sase-26s.1.1](sase-26s.1.1.md) ✓ · ⧖ 2026-12-28
 - **Depends on:** [sase-26s.1.2](sase-26s.1.2.md) ✓ · ⧖ 2026-12-28
 - **Depends on:** [sase-26s.1.3](sase-26s.1.3.md) ✓ · ⧖ 2026-12-28
-- **Depends on:** [sase-26s.1.4](sase-26s.1.4.md) ◐ · ⧖ 2026-12-28
+- **Depends on:** [sase-26s.1.4](sase-26s.1.4.md) ✓ · ⧖ 2026-12-28
 - **Depends on:** [sase-26s.1.5](sase-26s.1.5.md) ◐ · ⧖ 2026-12-28
 - **Depends on:** [sase-26s.1.6](sase-26s.1.6.md) ◐ · ⧖ 2026-12-28
 

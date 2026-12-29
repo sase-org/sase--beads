@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-26s.1](sase-26s.1.md) / sase-26s.1.4
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-26s.plan](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26s.plan.md) · **Assignee:** `sase-26s.1.4` · **Size:** small
-**Created:** 2026-12-28 15:53:19 EST
+**Created:** 2026-12-28 15:53:19 EST · **Closed:** 2026-12-28 22:05:27 EST
 **Plan:** [202612/mac\_cpu\_diet.md](https://github.com/sase-org/sase--plans/blob/main/202612/mac_cpu_diet.md)
 
 ## Description
@@ -20,6 +20,8 @@ mac-recipe: add a macOS measurement recipe to the performance runbook and record
 [2026-12-29T02:37:28Z · sase-26s.1.4--5] PROPOSED FOLLOW-UP: Serialize or guard configure_primary_for_sharing writes to primary .git/config (size: small, task_type: bug) — src/sase/workspace_provider/_git_objects_git.py:109 (called from _utils_checkout_clone.py:312 and git_objects.py:123,132) unconditionally runs 'git config --local gc.pruneExpire never' and 'sase.gitObjectsSource true' without checking existing values or locking. Concurrent workspace clones (e.g. RebootHarness.launch_prompts spawning two sase run processes in tests/fakey/test_reboot_e2e.py::test_a_cut_off_command_is_handed_over_once[shutdown]) race on <primary>/.git/config.lock and fail with 'error: could not lock config file .git/config: File exists'. Observed in ToolRun f8ddc625a1f6c2bd7b06cd7d7afc242a (monitor ttdce61mnxzc) on 14c543784c; immediate rerun passed (1 passed in 34.98s). Fix by short-circuiting when already configured and/or synchronizing primary config writes.
 
 [2026-12-29T02:37:35Z · sase-26s.1.4--5] PROPOSED FOLLOW-UP: Bump plugins.required sase-github floor (or mock parse_repo_ref in test_configured.py) so reused workspace venvs with sase-github 0.2.6 do not fail 5 tests in tests/project_onboarding/test_configured.py (size: small, task_type: bug) — Also logged as DISCOVERED ISSUE on active epic sase-260.1 (which added test_configured.py in 296a8cf101); land agent should skip creating a task bead if sase-260.1 already resolved it. Observed in ToolRun f8ddc625a1f6c2bd7b06cd7d7afc242a on 14c543784c; upgrading sase-github 0.2.6->0.2.26 cleared all 5 failures.
+
+[2026-12-29T03:05:27Z · sase-26s.1.4--mon-4] Closed by explicit `sase stitch create -B close` after create_commit landed f442d7d8fd ("docs(perf): add macOS idle-host measurement recipe and MacBook baseline"). The commit author requested bead completion after verifying the bead scope. Reopen with `sase bead open sase-26s.1.4` if more work remains.
 
 ## Dependencies
 

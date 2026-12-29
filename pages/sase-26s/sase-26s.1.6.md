@@ -11,13 +11,23 @@
 
 mac-settings: turn off one Linux-only job on the Mac, slow three others, and apply the reviewer's tmux and agent limit choices.
 
+## Notes
+
+[2026-12-29T03:22:59Z · sase-26s.1.6] PROPOSED FOLLOW-UP: Redirect stdin from /dev/null in chezmoi tests/bash/doctl_login_test.sh when USE_INPUT != 1 (size: xsmall, task_type: bug) — run_doctl_login runs bash "$SCRIPT" "$@" without < /dev/null, so running just check / just test-bash from a PTY hangs indefinitely in test_no_token_without_terminal_never_prompts waiting for interactive token input; closing stdin (< /dev/null) lets the suite pass cleanly.
+
 ## Dependencies
 
-- **Depends on:** [sase-26s.1.4](sase-26s.1.4.md) ◐ · ⧖ 2026-12-28
+- **Depends on:** [sase-26s.1.4](sase-26s.1.4.md) ✓ · ⧖ 2026-12-28
 - **Blocks:** [sase-26s.1.7](sase-26s.1.7.md) ◐ · ⧖ 2026-12-28
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-26s.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26s.1.6/README.md) | [sase-26s.1.6](sase-26s.1.6.md) | 0 |
+| [bbugyi200.athena.sase-26s.1.6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26s.1.6.md) | [sase-26s.1.6](sase-26s.1.6.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| chezmoi | [`chezmoi@f51c221`](https://github.com/bbugyi200/dotfiles/commit/f51c22195e1c93c801bad272ca6b5f8050240042) | perf(mac): trim idle Mac SASE routines and slow macOS tmux refresh | [sase-26s.1.6](sase-26s.1.6.md) | 2026-12-28 22:27:51 EST |

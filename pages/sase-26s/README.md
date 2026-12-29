@@ -63,7 +63,7 @@ flowchart TD
     n2["sase-26s.1.1: Let an old bead cache rebuild itself [closed]"]
     n3["sase-26s.1.2: Check processes on macOS without starting ps [closed]"]
     n4["sase-26s.1.3: Do the cheap check first [closed]"]
-    n5["sase-26s.1.4: Measure SASE's CPU and memory on macOS [in_progress]"]
+    n5["sase-26s.1.4: Measure SASE's CPU and memory on macOS [closed]"]
     n6["sase-26s.1.5: Start the cleanup job only when a process has died [in_progress]"]
     n7["sase-26s.1.6: Mac settings [in_progress]"]
     n8["sase-26s.1.7: Update the Mac, measure and check it [in_progress]"]
@@ -95,7 +95,7 @@ flowchart TD
 | [bbugyi200.athena.sase-26s.1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26s.1.3.md) | [sase-26s.1.3](sase-26s.1.3.md) | 1 |
 | [bbugyi200.athena.sase-26s.1.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26s.1.4.md) | [sase-26s.1.4](sase-26s.1.4.md) | 1 |
 | [bbugyi200.athena.sase-26s.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26s.1.5/README.md) | [sase-26s.1.5](sase-26s.1.5.md) | 0 |
-| [bbugyi200.athena.sase-26s.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26s.1.6/README.md) | [sase-26s.1.6](sase-26s.1.6.md) | 0 |
+| [bbugyi200.athena.sase-26s.1.6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26s.1.6.md) | [sase-26s.1.6](sase-26s.1.6.md) | 1 |
 | [bbugyi200.athena.sase-26s.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26s.1.7/README.md) | [sase-26s.1.7](sase-26s.1.7.md) | 0 |
 | [bbugyi200.athena.sase-26s.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26s.1.land/README.md) | [sase-26s.1](sase-26s.1.md) | 0 |
 
@@ -108,6 +108,7 @@ flowchart TD
 | sase | [`4689e11`](https://github.com/sase-org/sase/commit/4689e119399586558010ad2e9c29025570f47a4c) | fix(bead): rebuild bead caches left on an older schema | [sase-26s.1.1](sase-26s.1.1.md) | 2026-12-28 18:59:53 EST |
 | sase | [`14c5437`](https://github.com/sase-org/sase/commit/14c543784c983e6ab5607f9af4e8a2f531331fff) | perf(process): check macOS processes without starting ps | [sase-26s.1.2](sase-26s.1.2.md) | 2026-12-28 19:05:54 EST |
 | sase | [`f442d7d`](https://github.com/sase-org/sase/commit/f442d7d8fda1a7d414827cb2f480c19176611602) | docs(perf): add macOS idle-host measurement recipe and MacBook baseline | [sase-26s.1.4](sase-26s.1.4.md) | 2026-12-28 22:04:41 EST |
+| chezmoi | [`chezmoi@f51c221`](https://github.com/bbugyi200/dotfiles/commit/f51c22195e1c93c801bad272ca6b5f8050240042) | perf(mac): trim idle Mac SASE routines and slow macOS tmux refresh | [sase-26s.1.6](sase-26s.1.6.md) | 2026-12-28 22:27:51 EST |
 
 <!-- sase:referenced-by:start -->
 
