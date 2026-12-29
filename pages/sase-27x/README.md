@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / sase-27x
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-27x` · **Size:** large
 **Created:** 2026-12-29 16:07:08 EST
 
 ## Bob Task
@@ -51,5 +51,29 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["sase-27x: Add support for setting the capacity (using the `%q` directive) for tale plans (i.e. coder agents)! [open]"]
+    n0["sase-27x: Add support for setting the capacity (using the `%q` directive) for tale plans (i.e. coder agents)! [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-27x](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-27x.md) | [sase-27x](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`ffd082e`](https://github.com/sase-org/sase/commit/ffd082e23df1fa8590244558f4d3531dc5ac02b8) | feat(tui): set the coder's capacity when approving a tale | [sase-27x](README.md) | 2026-12-29 18:12:25 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-281][1] | Sibling task: capacity for tale coders overlaps the per-coder weight override | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-281/README.md
+
+<!-- sase:referenced-by:end -->
