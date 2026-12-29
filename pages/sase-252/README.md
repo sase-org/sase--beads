@@ -210,7 +210,7 @@ flowchart TD
 | [bbugyi200.athena.sase-252.1.8.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8.1.5/README.md) | [sase-252.1.8.1.5](sase-252.1.8.1.5.md) | 1 |
 | [bbugyi200.athena.sase-252.1.8.1.6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-252.1.8.1.6.md) | [sase-252.1.8.1.6](sase-252.1.8.1.6.md) | 1 |
 | [bbugyi200.athena.sase-252.1.8.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.8.1.7/README.md) | [sase-252.1.8.1.7](sase-252.1.8.1.7.md) | 1 |
-| [bbugyi200.athena.sase-252.1.8.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-252.1.8.1.land.md) | [sase-252.1.8.1](sase-252.1.8.1.md) | 1 |
+| [bbugyi200.athena.sase-252.1.8.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-252.1.8.1.land.md) | [sase-252.1.8.1](sase-252.1.8.1.md) | 2 |
 | [bbugyi200.athena.sase-252.1.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.9/README.md) | [sase-252.1.9](sase-252.1.9.md) | 0 |
 | [bbugyi200.athena.sase-252.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.land/README.md) | [sase-252.1](sase-252.1.md) | 0 |
 
@@ -266,6 +266,7 @@ flowchart TD
 | sase | [`7767fed`](https://github.com/sase-org/sase/commit/7767fedfb589a00a3bbd3d9ba8121070cf5c28f0) | feat(reboot): drive the shared reboot operation from a terminal | [sase-252.1.8.1.6](sase-252.1.8.1.6.md) | 2026-12-28 18:30:53 EST |
 | sase | [`f57d80f`](https://github.com/sase-org/sase/commit/f57d80f1ab229a3cc4e221ebf7d425e744aafa33) | fix(reboot): keep typed answers and prove the reboot command end to end | [sase-252.1.8.1.7](sase-252.1.8.1.7.md) | 2026-12-28 21:24:40 EST |
 | sase | [`81c9918`](https://github.com/sase-org/sase/commit/81c991868a17f2efcddc31a783ed20230a834e25) | fix(reboot): wait for settling monitors and exiting runners before ordering | [sase-252.1.8.1](sase-252.1.8.1.md) | 2026-12-28 23:46:15 EST |
+| sase--plans | [`sase--plans@95e3067`](https://github.com/sase-org/sase--plans/commit/95e3067eed4bc2895cfbd11d676e88e5517c9048) | chore(plans): mark planned\_reboot epic plan done | [sase-252.1.8.1](sase-252.1.8.1.md) | 2026-12-28 23:48:30 EST |
 
 <!-- sase:referenced-by:start -->
 
