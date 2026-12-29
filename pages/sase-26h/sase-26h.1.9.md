@@ -2,10 +2,18 @@
 
 [Bead Pages](../README.md) / [sase-26h.1](sase-26h.1.md) / sase-26h.1.9
 
-**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-26h.plan](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26h.plan.md) · **Assignee:** `sase-26h.1.9` · **Size:** medium
-**Created:** 2026-12-27 23:42:11 EST · **Closed:** 2026-12-29 17:20:48 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase · **↺ Reopened:** ↺1
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-26h.plan](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26h.plan.md) · **Assignee:** `sase-26h.1.9--1` · **Size:** medium
+**Created:** 2026-12-27 23:42:11 EST · **Closed:** 2026-12-29 17:27:35 EST
 **Plan:** [202612/standing\_tasks.md](https://github.com/sase-org/sase--plans/blob/main/202612/standing_tasks.md)
+
+## Previously Closed
+
+> ↺ Closed 2026-12-29T22:20:48Z · done
+>
+> (none)
+>
+> Reopened 2026-12-29T22:22:20Z by an epic work preclaim
 
 ## Description
 
@@ -22,6 +30,19 @@ bob-review: add the plugin hook behind review each, implement it in sase-bob wit
 [2026-12-29T21:30:36Z · sase-26h.1.9] PROPOSED FOLLOW-UP: Make just install-venv in sase-bob install sase-research-artifacts from source — without it 113 unit tests fail with unknown_macro, and with the published 0.2.0 with missing_required_arg, which looks like a product failure.
 
 [2026-12-29T22:20:48Z · sase-26h.1.9--mon] Closed by explicit `sase stitch create -B close` after create_commit landed d3ffaec571 ("feat(axe): let a person review each run of a standing task"). The commit author requested bead completion after verifying the bead scope. Reopen with `sase bead open sase-26h.1.9` if more work remains.
+
+[2026-12-29T22:22:20Z · sase-26h.1.9--mon] STITCH FAILED: host finalization failed (RuntimeError) for run 20261229163117 (sase-26h.1.9--mon); reopening this run's still-current done closes.
+Repositories without landing proof: bob-cli (/home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_20/sase/repos/external/projects/bob-cli; no landing marker).
+Repositories landed or discharged: main (commit d3ffaec571d7); sase-bob (commit f455b47ad6c0).
+Preserved commit-message paths: /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_20/.sase/finalizers/commit-message-1509815-1798582737476514690.txt; /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_20/sase/repos/external/projects/bob-cli/.sase/finalizers/commit-message-1509815-1798582921825259581.txt; /home/bryan/.local/state/sase/workspaces/sase-org/sase/sase_20/sase/repos/linked/sase-bob/.sase/finalizers/commit-message-1509815-1798582866664644875.txt.
+Failure evidence: no-model host completion must not invoke a provider.
+Evidence locations: /home/bryan/.sase/projects/gh_sase-org__sase/artifacts/ace-run/202612/29/20261229163117; /home/bryan/.sase/projects/gh_sase-org__sase/rescue/202612/20261229T222219Z-ws20-bob-cli-6d7fcb6abacf/manifest.json.
+Bead: sase-26h.1.9
+Close event: sase-26h.1:000136:issue_closed:sase-26h.1.9:a8964ad3b26afba20d6627cc9c9a949bf322f7ffd292af8743be17c53378f3fd
+
+[2026-12-29T22:27:21Z · sase-26h.1.9--1] PROPOSED FOLLOW-UP: Let a recovery agent resume a stitch that conflicted during no-model host completion — the checkpoint stays in the monitor run (commit_state.json), so sase stitch create --resume in the successor says "No commit checkpoint found" although the conflict message tells it to run that. Seen on bob-cli, where only the generated line and token counts of sase/memory/README.md conflicted; those counts will conflict whenever two agents edit memory.
+
+[2026-12-29T22:27:35Z · sase-26h.1.9--1] Full sase just check passed (exit 0). sase d3ffaec571 and sase-bob f455b47ad6c0 are on their remotes. The bob-cli glossary commit had hit a rebase conflict in the generated counts of sase/memory/README.md; regenerated with sase memory init, sase memory init --check is clean, and the host lands it with this turn's declaration.
 
 ## Dependencies
 
