@@ -64,7 +64,7 @@ flowchart TD
     n3["sase-26s.1.2: Check processes on macOS without starting ps [closed]"]
     n4["sase-26s.1.3: Do the cheap check first [closed]"]
     n5["sase-26s.1.4: Measure SASE's CPU and memory on macOS [closed]"]
-    n6["sase-26s.1.5: Start the cleanup job only when a process has died [in_progress]"]
+    n6["sase-26s.1.5: Start the cleanup job only when a process has died [closed]"]
     n7["sase-26s.1.6: Mac settings [closed]"]
     n8["sase-26s.1.7: Update the Mac, measure and check it [in_progress]"]
     n0 --> n1
@@ -96,7 +96,7 @@ flowchart TD
 | [bbugyi200.athena.sase-26s.1.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26s.1.4.md) | [sase-26s.1.4](sase-26s.1.4.md) | 1 |
 | [bbugyi200.athena.sase-26s.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26s.1.5/README.md) | [sase-26s.1.5](sase-26s.1.5.md) | 2 |
 | [bbugyi200.athena.sase-26s.1.6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26s.1.6.md) | [sase-26s.1.6](sase-26s.1.6.md) | 0 |
-| [bbugyi200.athena.sase-26s.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26s.1.7/README.md) | [sase-26s.1.7](sase-26s.1.7.md) | 0 |
+| [bbugyi200.athena.sase-26s.1.7](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26s.1.7.md) | [sase-26s.1.7](sase-26s.1.7.md) | 1 |
 | [bbugyi200.athena.sase-26s.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26s.1.land/README.md) | [sase-26s.1](sase-26s.1.md) | 0 |
 
 ## Commits
@@ -110,6 +110,7 @@ flowchart TD
 | sase | [`f442d7d`](https://github.com/sase-org/sase/commit/f442d7d8fda1a7d414827cb2f480c19176611602) | docs(perf): add macOS idle-host measurement recipe and MacBook baseline | [sase-26s.1.4](sase-26s.1.4.md) | 2026-12-28 22:04:41 EST |
 | sase-core | [`sase-core@5fecd13`](https://github.com/sase-org/sase-core/commit/5fecd1333b5a8ff35641c3f57bbef2e31292d911) | feat(axe-chop): add a process\_exit job trigger | [sase-26s.1.5](sase-26s.1.5.md) | 2026-12-28 22:45:59 EST |
 | sase | [`721310e`](https://github.com/sase-org/sase/commit/721310ed64c6c21b773fd73217f0bd68c0e89606) | perf(axe): start stale\_running\_cleanup only when a process has died | [sase-26s.1.5](sase-26s.1.5.md) | 2026-12-28 22:47:15 EST |
+| sase | [`47a8852`](https://github.com/sase-org/sase/commit/47a8852e9b96170727baee557e8bad5c7e56ea2b) | docs(perf): record MacBook CPU numbers after the diet | [sase-26s.1.7](sase-26s.1.7.md) | 2026-12-29 02:39:35 EST |
 
 <!-- sase:referenced-by:start -->
 
