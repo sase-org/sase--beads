@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-27w
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** medium
-**Created:** 2026-12-29 15:56:42 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-27w` · **Size:** medium
+**Created:** 2026-12-29 15:56:42 EST · **Closed:** 2026-12-29 16:19:42 EST
 
 ## Bob Task
 
@@ -40,9 +40,25 @@ sase bead return <this-bead-id> -o partial -s '<one line, at most 160 characters
 
 A done close without a return is refused while you are still alive. One without an answer is refused too, and shows as Failed (`no answer`).
 
+## Notes
+
+[2026-12-29T21:19:42Z · sase-27w] Report written and registered: research:202612/session_wide_queue_capacity.md. Checked by running the real successor and admission functions in a throwaway home at master 6a93a0a226, scanning 257 saved agent records on one Mac, and rendering both figures with mermaid-cli 12.0.0. No sase code changed. Added a +1 with the evidence to sase-11g, which already tracks the fix.
+
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["sase-27w: Is there any way for me to specify that an entire agent session should use a particular capacity and/or weight configured via the `%queue` directive? If so, ho… [open]"]
+    n0["sase-27w: Is there any way for me to specify that an entire agent session should use a particular capacity and/or weight configured via the `%queue` directive? If so, ho… [closed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.kellys\_mbp.sase-27w](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.kellys_mbp.sase-27w/README.md) | [sase-27w](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase--research | [`sase--research@9c0330f`](https://github.com/sase-org/sase--research/commit/9c0330f8b3fefdc7e986cb91e023a6766a66921a) | docs(research): explain session-wide %queue capacity and weight | [sase-27w](README.md) | 2026-12-29 16:23:28 EST |
