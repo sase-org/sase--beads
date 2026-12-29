@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-264.1](sase-264.1.md) / sase-264.1.5
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-264.plan](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-264.plan.md) · **Assignee:** `sase-264.1.5` · **Size:** medium
-**Created:** 2026-12-27 19:04:22 EST
+**Created:** 2026-12-27 19:04:22 EST · **Closed:** 2026-12-29 04:13:05 EST
 **Plan:** [202612/release\_train\_frozen\_commit.md](https://github.com/sase-org/sase--plans/blob/main/202612/release_train_frozen_commit.md)
 
 ## Description
@@ -29,6 +29,8 @@ release-cut: add tools/release_cut (plan, freeze, tag, copy-back, proof), prove 
 
 [2026-12-29T09:10:51Z · sase-264.1.5--2] Final check 529537ea160e1d75e2468ddd6f7551fa: all 21 earlier stages passed; tests 73067 passed, 2 failed (tests are the last stage, so nothing was skipped). Both failures match open beads by exact error text. test_reboot_e2e.py::test_a_cut_off_command_is_handed_over_once[power-cut] hit the .git/config lock error of sase-270 (+1 recorded). test_refresh_warmup_gc.py::test_auto_refresh_merge_live_hints_and_warmup_release_obsolete_payloads kept 1 Macro and 5 InputArg, the sase-20p signature, not the sase-1zq one triage suggested. Each passed 3 of 3 alone on the same tree. No file changed since that check. release_cut tests 39 of 39 and the manifest guard 3 of 3 pass again. Landing by explicit declaration instead of a third full run.
 
+[2026-12-29T09:13:05Z · sase-264.1.5--2] Closed by explicit `sase stitch create -B close` after create_commit landed c07ab403f0 ("feat(release): script the frozen-commit release with release_cut"). The commit author requested bead completion after verifying the bead scope. Reopen with `sase bead open sase-264.1.5` if more work remains.
+
 ## Dependencies
 
 - **Depends on:** [sase-264.1.4](sase-264.1.4.md) ✓ · ⧖ 2026-12-27
@@ -44,3 +46,15 @@ release-cut: add tools/release_cut (plan, freeze, tag, copy-back, proof), prove 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`c07ab40`](https://github.com/sase-org/sase/commit/c07ab403f07ad8e0b873b080167e1e90780e7d79) | feat(release): script the frozen-commit release with release\_cut | [sase-264.1.5](sase-264.1.5.md) | 2026-12-29 04:12:17 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-264.1.5--2][1] | Confirm phase scope before finishing | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-264.1.5.md
+
+<!-- sase:referenced-by:end -->

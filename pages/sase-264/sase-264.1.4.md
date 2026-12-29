@@ -22,7 +22,7 @@ version-back: apply the six version files to master and set last-release-sha to 
 ## Dependencies
 
 - **Depends on:** [sase-264.1.3](sase-264.1.3.md) ✓ · ⧖ 2026-12-27
-- **Blocks:** [sase-264.1.5](sase-264.1.5.md) ◐ · ⧖ 2026-12-27
+- **Blocks:** [sase-264.1.5](sase-264.1.5.md) ✓ · ⧖ 2026-12-27
 
 ## Agents
 

@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-264
 
-**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-264.plan` · **Size:** large
-**Created:** 2026-12-27 17:43:24 EST
+**Created:** 2026-12-27 17:43:24 EST · **Closed:** 2026-12-29 04:32:00 EST
 
 <!-- sase:links:start -->
 
@@ -13,10 +13,12 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | related | [bead:sase-26h][1] | sase-26h — mentions → sase-264 |
+| related | [bead:sase-274][2] | sase-264 shipped 0.20.0, the first frozen-commit release; its proof file and phase notes show what to expect |
 
 _Plus 9 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-26h/README.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-274/README.md
 
 <!-- sase:links:end -->
 
@@ -96,13 +98,13 @@ The Bob Task section is the current version.
 
 ```mermaid
 flowchart TD
-    n0["sase-264: Implement the sase release train! [in_progress]"]
-    n1["sase-264.1: Ship sase 0.20.0 from a frozen commit, then script the release train [in_progress]"]
+    n0["sase-264: Implement the sase release train! [closed]"]
+    n1["sase-264.1: Ship sase 0.20.0 from a frozen commit, then script the release train [closed]"]
     n2["sase-264.1.1: Make the PyPI confirm jobs able to pass [closed]"]
     n3["sase-264.1.2: Freeze the 0.20.0 candidate and rehearse it [closed]"]
     n4["sase-264.1.3: Tag, publish, and prove 0.20.0 [closed]"]
     n5["sase-264.1.4: Copy the version bump to master [closed]"]
-    n6["sase-264.1.5: Script the frozen-commit release [in_progress]"]
+    n6["sase-264.1.5: Script the frozen-commit release [closed]"]
     n0 --> n1
     n1 --> n2
     n1 --> n3
@@ -124,7 +126,7 @@ flowchart TD
 | [bbugyi200.athena.sase-264.1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-264.1.3.md) | [sase-264.1.3](sase-264.1.3.md) | 0 |
 | [bbugyi200.athena.sase-264.1.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-264.1.4.md) | [sase-264.1.4](sase-264.1.4.md) | 1 |
 | [bbugyi200.athena.sase-264.1.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-264.1.5.md) | [sase-264.1.5](sase-264.1.5.md) | 1 |
-| [bbugyi200.athena.sase-264.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-264.1.land/README.md) | [sase-264.1](sase-264.1.md) | 0 |
+| [bbugyi200.athena.sase-264.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-264.1.land/README.md) | [sase-264.1](sase-264.1.md) | 1 |
 
 ## Commits
 
@@ -134,6 +136,7 @@ flowchart TD
 | sase | [`cb5a370`](https://github.com/sase-org/sase/commit/cb5a3708e2961216fbb80388ee4f5a6c1039412e) | fix(ci): allow 150 minutes for Python 3.12 release coverage | [sase-264.1.2](sase-264.1.2.md) | 2026-12-28 09:38:52 EST |
 | sase | [`7c4c9e0`](https://github.com/sase-org/sase/commit/7c4c9e074f2f9626437d5eea3596638d1da16f40) | chore(release): copy v0.20.0 version bump to master | [sase-264.1.4](sase-264.1.4.md) | 2026-12-28 23:45:53 EST |
 | sase | [`c07ab40`](https://github.com/sase-org/sase/commit/c07ab403f07ad8e0b873b080167e1e90780e7d79) | feat(release): script the frozen-commit release with release\_cut | [sase-264.1.5](sase-264.1.5.md) | 2026-12-29 04:12:17 EST |
+| sase--plans | [`sase--plans@961b0fd`](https://github.com/sase-org/sase--plans/commit/961b0fde99bf36c0afaf8d8b5c17da96f29afe36) | chore(plans): mark the frozen-commit release plan done | [sase-264.1](sase-264.1.md) | 2026-12-29 04:33:58 EST |
 
 <!-- sase:referenced-by:start -->
 
