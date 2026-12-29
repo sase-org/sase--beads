@@ -14,7 +14,7 @@ record: switch the write path so every row lands in the reading agent's log and 
 ## Dependencies
 
 - **Depends on:** [sase-27k.1.2](sase-27k.1.2.md) ✓ · ⧖ 2026-12-29
-- **Depends on:** [sase-27k.1.3](sase-27k.1.3.md) ◐ · ⧖ 2026-12-29
+- **Depends on:** [sase-27k.1.3](sase-27k.1.3.md) ✓ · ⧖ 2026-12-29
 - **Depends on:** [sase-27k.1.5](sase-27k.1.5.md) ◐ · ⧖ 2026-12-29
 - **Blocks:** [sase-27k.1.7](sase-27k.1.7.md) ◐ · ⧖ 2026-12-29
 

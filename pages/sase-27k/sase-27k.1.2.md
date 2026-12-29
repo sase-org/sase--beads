@@ -34,3 +34,15 @@ quiet: recheck a note's history only when HEAD or the note file changed, so rows
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`98d53ce`](https://github.com/sase-org/sase/commit/98d53ceaa69c11bb1e46bc5914ba917550424feb) | fix(tui): stop idle git rechecks in the MEMORY lane | [sase-27k.1.2](sase-27k.1.2.md) | 2026-12-29 14:35:46 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-27k.1.2][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27k.1.2/README.md
+
+<!-- sase:referenced-by:end -->
