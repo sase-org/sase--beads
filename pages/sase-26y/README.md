@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / sase-26y
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** medium
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-26y` · **Size:** medium
 **Created:** 2026-12-28 20:36:23 EST
 
 ## Bob Task
@@ -49,5 +49,17 @@ A done close without a return is refused while you are still alive. One without 
 
 ```mermaid
 flowchart TD
-    n0["sase-26y: I want to implement a new type of \"project bead” (inspired by project notes in my Obsidian vault--see the bob-cli GitHub repo) that serves mainly as a containe… [open]"]
+    n0["sase-26y: I want to implement a new type of \"project bead” (inspired by project notes in my Obsidian vault--see the bob-cli GitHub repo) that serves mainly as a containe… [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.kellys\_mbp.sase-26y](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.kellys_mbp.sase-26y/README.md) | [sase-26y](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase--research | [`sase--research@0573342`](https://github.com/sase-org/sase--research/commit/0573342109b1fc33998cba8bc50406360a107f41) | docs(research): assess project beads as a container for task beads | [sase-26y](README.md) | 2026-12-28 21:01:52 EST |
