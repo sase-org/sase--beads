@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-26w
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** medium
-**Created:** 2026-12-28 19:34:06 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-26w` · **Size:** medium
+**Created:** 2026-12-28 19:34:06 EST · **Closed:** 2026-12-28 19:47:33 EST
 
 ## Bob Task
 
@@ -44,9 +44,25 @@ sase bead return <this-bead-id> -o partial -s '<one line, at most 160 characters
 
 A done close without a return is refused while you are still alive. One without an answer is refused too, and shows as Failed (`no answer`).
 
+## Notes
+
+[2026-12-29T00:47:33Z · sase-26w] Checked the live processes, logs and screen on apollo read-only, tested the relevant exit paths on athena, wrote and registered the research report, posted the answer to the Bob task, filed sase-26x and added evidence to sase-1mb.
+
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["sase-26w: Did my TUI just crash on my apollo machine? If so, why and what would you recommend we do about it? [open]"]
+    n0["sase-26w: Did my TUI just crash on my apollo machine? If so, why and what would you recommend we do about it? [closed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-26w](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26w/README.md) | [sase-26w](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase--research | [`sase--research@92951df`](https://github.com/sase-org/sase--research/commit/92951df46db30067fb3602b4aeb4a542abad27d1) | docs(research): explain the apollo TUI that looked crashed after Ctrl+G | [sase-26w](README.md) | 2026-12-28 19:48:21 EST |
