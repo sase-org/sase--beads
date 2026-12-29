@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-26z
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
-**Created:** 2026-12-28 21:27:47 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-26z` · **Size:** large
+**Created:** 2026-12-28 21:27:47 EST · **Closed:** 2026-12-29 09:33:24 EST
 
 ## Bob Task
 
@@ -36,9 +36,25 @@ sase bead return <this-bead-id> -o done -s '<one line, at most 160 characters>' 
 
 When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcomes are done, partial, or declined.
 
+## Notes
+
+[2026-12-29T14:33:24Z · sase-26z--code] Verified: e2e tests show one and two project mentions reach the model as written and no workspace workflow runs; without the wrapping they fail with the original 'Multiple VCS-tagged workflows' error. Escalations, refusals and agent launch requests are covered too. sase tool run check: every lint gate passed and all 6382 selected tests passed; the test stage exits 1 only for the known release-cut temp leak (sase-275).
+
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["sase-26z: The `sase-26y` sase agent's agy turn failed on my macbook because the hand-off didn’t wrap `+roost` in backticks. [open]"]
+    n0["sase-26z: The `sase-26y` sase agent's agy turn failed on my macbook because the hand-off didn’t wrap `+roost` in backticks. [closed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-26z](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26z.md) | [sase-26z](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`7ede03f`](https://github.com/sase-org/sase/commit/7ede03f5c44be361848132f30bdfda85891c5cfc) | feat(pipe): deliver hand-off prompts as literal text | [sase-26z](README.md) | 2026-12-29 10:36:42 EST |
