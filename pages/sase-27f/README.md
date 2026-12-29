@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-27f
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** medium
-**Created:** 2026-12-29 10:44:05 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-27f` · **Size:** medium
+**Created:** 2026-12-29 10:44:05 EST · **Closed:** 2026-12-29 10:58:15 EST
 
 <!-- sase:links:start -->
 
@@ -71,6 +71,8 @@ A done close without a return is refused while you are still alive. One without 
 
 [image-1.png](https://raw.githubusercontent.com/sase-org/sase--attachments/main/files/objects/sha256/a8/a8ba1b4549a8ba89abc97874c85c27841d39f4d3bf431a1c370686ff2bbd0116.png)
 
+[2026-12-29T15:58:15Z · sase-27f] Answer recorded on the Bob task. Report registered as file:explicit:70dc38d02684d5ec8faf33aa (research:202612/tui_version_after_frozen_release.md). Checked PyPI, tag ancestry, sase version output and the label code; both figures rendered and viewed. Follow-up filed as sase-27g. No sase source files changed.
+
 ## Attachments
 
 - 🌐 [image-1.png](https://raw.githubusercontent.com/sase-org/sase--attachments/main/files/objects/sha256/a8/a8ba1b4549a8ba89abc97874c85c27841d39f4d3bf431a1c370686ff2bbd0116.png) · image/png · 2880×1740 · 543.608 KiB
@@ -80,5 +82,17 @@ A done close without a return is refused while you are still alive. One without 
 
 ```mermaid
 flowchart TD
-    n0["sase-27f: Why is the TUI still showing that the most recent prod version is v0.19.0 if “Implement the sase release train!” (bead:sase-264) is done? Is there something th… [open]"]
+    n0["sase-27f: Why is the TUI still showing that the most recent prod version is v0.19.0 if “Implement the sase release train!” (bead:sase-264) is done? Is there something th… [closed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-27f](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27f/README.md) | [sase-27f](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase--research | [`sase--research@69b21eb`](https://github.com/sase-org/sase--research/commit/69b21eb0434bdf5b670d3893dcf06904e36b6970) | docs(research): explain why the TUI still says v0.19.0 after 0.20.0 | [sase-27f](README.md) | 2026-12-29 10:59:08 EST |
