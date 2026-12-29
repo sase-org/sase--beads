@@ -73,7 +73,7 @@ Verified live GitHub and workspace state:
 ## Dependencies
 
 - **Depends on:** [sase-264.1.2](sase-264.1.2.md) ✓ · ⧖ 2026-12-27
-- **Blocks:** [sase-264.1.4](sase-264.1.4.md) ◐ · ⧖ 2026-12-27
+- **Blocks:** [sase-264.1.4](sase-264.1.4.md) ✓ · ⧖ 2026-12-27
 
 ## Agents
 
