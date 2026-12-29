@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / sase-27n
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** medium
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-27n` · **Size:** medium
 **Created:** 2026-12-29 12:59:07 EST
 
 <!-- sase:links:start -->
@@ -69,5 +69,17 @@ A done close without a return is refused while you are still alive. One without 
 
 ```mermaid
 flowchart TD
-    n0["sase-27n: Shouldn't we be merging the release branch? If not, won't there be some code in the release that is not on master?! [open]"]
+    n0["sase-27n: Shouldn't we be merging the release branch? If not, won't there be some code in the release that is not on master?! [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.kellys\_mbp.sase-27n](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.kellys_mbp.sase-27n/README.md) | [sase-27n](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase--research | [`sase--research@d350069`](https://github.com/sase-org/sase--research/commit/d35006906323daebde833c2bd67042b5b330bbb7) | docs(research): add cld report on merging release branches back to master | [sase-27n](README.md) | 2026-12-29 13:12:20 EST |
