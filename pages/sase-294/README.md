@@ -76,10 +76,11 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-294](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-294.md) | [sase-294](README.md) | 1 |
+| [bbugyi200.athena.sase-294](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-294.md) | [sase-294](README.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`a950633`](https://github.com/sase-org/sase/commit/a950633841aace0e1104b780edc279efa05b88fe) | feat(chops): add with\_coder\_weight helper and weigh refresh\_docs agents | [sase-294](README.md) | 2026-12-30 10:28:36 EST |
+| chezmoi | [`chezmoi@7be747f`](https://github.com/bbugyi200/dotfiles/commit/7be747f33f57f7c9ab72bdcbd0cb3f2813c696ce) | docs(sase): note toobig\_split and refresh\_docs coder weight in sase.yml | [sase-294](README.md) | 2026-12-30 10:29:33 EST |
