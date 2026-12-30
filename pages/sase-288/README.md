@@ -46,10 +46,11 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-288](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-288.md) | [sase-288](README.md) | 1 |
+| [bbugyi200.athena.sase-288](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-288.md) | [sase-288](README.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@56e5246`](https://github.com/sase-org/sase-core/commit/56e5246295c79eea75ec3e0a090669c74277b36f) | fix(auto-restart): allow one held handoff retry for verified call argument errors | [sase-288](README.md) | 2026-12-29 21:39:37 EST |
+| sase | [`002aed6`](https://github.com/sase-org/sase/commit/002aed6d24dc50271bd49d3391e233dc94c537dc) | fix(handoff): reopen held plan and question gates safely after an update | [sase-288](README.md) | 2026-12-29 21:40:40 EST |
