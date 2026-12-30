@@ -11,16 +11,28 @@
 
 roles: add `queue.role_weights`, apply it when a session first becomes a coder, phase agent, or lander, and make later turns keep that weight and claim.
 
+## Notes
+
+[2026-12-30T07:22:30Z · sase-286.1.2] PROPOSED FOLLOW-UP: known flake sase-1ry recurred — tests/ace/tui/test_agent_archive_reader.py::test_files_dispatch_skips_active_and_workspace_fallback was the only failure of 74,082 in the scoped `just check` run 3b28fa0d84f53c57b599037b779e174c; it passed 3 of 3 alone on the same tree.
+
+[2026-12-30T07:22:37Z · sase-286.1.2] Verified: every lint gate in run 3b28fa0d passed; 74,082 scoped tests passed with only the sase-1ry flake failing. After that run only tests/test_queue_role_weight_turns.py changed: it passed 3 of 3, and ruff, mypy, test-waits, fmt-check and symvision were rerun clean. Agents/clans/capacity-inspector screenshots: 36 unchanged. For the panel phase: a Weight field written as %q(w=...) into the coder prompt already wins (own process and in-process); resolve_turn_queue_weight also takes panel_weight. The docs precedence table in runner-slots.md still needs the Weight-field row. The host restart and retry paths now pass the role too (SASE_QUEUE_WEIGHT_ROLE).
+
 ## Dependencies
 
-- **Depends on:** [sase-286.1.1](sase-286.1.1.md) ◐ · ⧖ 2026-12-29
+- **Depends on:** [sase-286.1.1](sase-286.1.1.md) ✓ · ⧖ 2026-12-29
 - **Blocks:** [sase-286.1.3](sase-286.1.3.md) ◐ · ⧖ 2026-12-29
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-286.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-286.1.2/README.md) | [sase-286.1.2](sase-286.1.2.md) | 0 |
+| [bbugyi200.athena.sase-286.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-286.1.2/README.md) | [sase-286.1.2](sase-286.1.2.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`ee7da25`](https://github.com/sase-org/sase/commit/ee7da25fdccae46e080497323ff0dc8b3e1ad8ea) | feat(queue): give coders, phases, and landers their own weight | [sase-286.1.2](sase-286.1.2.md) | 2026-12-30 02:24:12 EST |
 
 <!-- sase:referenced-by:start -->
 

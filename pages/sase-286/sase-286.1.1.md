@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-286.1](sase-286.1.md) / sase-286.1.1
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-286--review](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-286.md) · **Assignee:** `sase-286.1.1` · **Size:** small
-**Created:** 2026-12-29 18:30:47 EST
+**Created:** 2026-12-29 18:30:47 EST · **Closed:** 2026-12-29 23:32:01 EST
 **Plan:** [202612/role\_queue\_weights.md](https://github.com/sase-org/sase--plans/blob/main/202612/role_queue_weights.md)
 
 ## Description
@@ -14,6 +14,8 @@ admission: in sase-core, lift a per-launch budget to the agent's own weight so i
 ## Notes
 
 [2026-12-30T00:51:04Z · sase-286.1.1] PROPOSED FOLLOW-UP: `_lint-symvision` fails in fresh ephemeral `sase_<N>` workspaces unless `sase-bob` is opened — Justfile passes `--external-repo-path sase/repos/linked/sase-bob`, but `sase-bob` has `auto_clone: false`, so symvision falls back to remote/stale checks and reports 6 `https://github.com/bobs-org/sase-bob.git` pragma failures (seen across 9+ runs in `sase tool failures`); opening `sase-bob` via `sase repo open sase-bob` immediately makes `_lint-symvision` pass.
+
+[2026-12-30T04:32:01Z · sase-286.1.1--3] Closed by explicit `sase stitch create -B close` after create_commit landed 96e13c9f02 ("feat(queue): document lifted launch budgets and reserve plan decision id weight"). The commit author requested bead completion after verifying the bead scope. Reopen with `sase bead open sase-286.1.1` if more work remains.
 
 ## Dependencies
 
@@ -38,8 +40,10 @@ admission: in sase-core, lift a per-launch budget to the agent's own weight so i
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-28c][1] | Current status before reporting | 2 |
+| read-by | [agent:sase-286.1.1--3][1] | Check assigned bead scope and acceptance criteria before finalization | 1 |
+| read-by | [agent:sase-28c][2] | Current status before reporting | 2 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-28c/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-286.1.1.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-28c/README.md
 
 <!-- sase:referenced-by:end -->

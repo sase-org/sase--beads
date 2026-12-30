@@ -12,13 +12,15 @@
 
 | Relation | Artifact | Why |
 | --- | --- | --- |
-| related | [bead:sase-281][1] | sase-286 — mentions → sase-281 |
-| related | [bead:sase-28e][2] | sase-28e — mentions → sase-286 |
+| implemented-by | [plan:202612/role_queue_weights.md][1] | approved plan for this task |
+| related | [bead:sase-281][2] | sase-286 — mentions → sase-281 |
+| related | [bead:sase-28e][3] | sase-28e — mentions → sase-286 |
 
 _Plus 1 automatic references — see [Referenced By](#referenced-by)._
 
-[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-281/README.md
-[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-28e/README.md
+[1]: https://github.com/sase-org/sase--plans/blob/main/202612/role_queue_weights.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-281/README.md
+[3]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-28e/README.md
 
 <!-- sase:links:end -->
 
@@ -76,7 +78,7 @@ The Bob Task section is the current version.
 flowchart TD
     n0["sase-286: Can you help me implement the best possible (without overdoing it) version of the solution recommended by “I think I would like to implement these suggestions… [in_progress]"]
     n1["sase-286.1: Let coders, phases, and landers weigh more than planners [in_progress]"]
-    n2["sase-286.1.1: A budget below an agent's weight means \"run alone\" [in_progress]"]
+    n2["sase-286.1.1: A budget below an agent's weight means \"run alone\" [closed]"]
     n3["sase-286.1.2: Role weights from config, kept for the whole session [in_progress]"]
     n4["sase-286.1.3: Weight row in Custom Approval and `sase bead work --weight` [in_progress]"]
     n5["sase-286.1.4: Switch athena, apollo, and the Mac to 4x units [in_progress]"]
@@ -96,7 +98,7 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.sase-286](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-286.md) | [sase-286](README.md) | 0 |
 | [bbugyi200.athena.sase-286.1.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-286.1.1.md) | [sase-286.1.1](sase-286.1.1.md) | 2 |
-| [bbugyi200.athena.sase-286.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-286.1.2/README.md) | [sase-286.1.2](sase-286.1.2.md) | 0 |
+| [bbugyi200.athena.sase-286.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-286.1.2/README.md) | [sase-286.1.2](sase-286.1.2.md) | 1 |
 | [bbugyi200.athena.sase-286.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-286.1.3/README.md) | [sase-286.1.3](sase-286.1.3.md) | 0 |
 | [bbugyi200.athena.sase-286.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-286.1.4/README.md) | [sase-286.1.4](sase-286.1.4.md) | 0 |
 | [bbugyi200.athena.sase-286.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-286.1.land/README.md) | [sase-286.1](sase-286.1.md) | 0 |
@@ -107,6 +109,7 @@ flowchart TD
 |---|---|---|---|---|
 | sase-core | [`sase-core@5307ec6`](https://github.com/sase-org/sase-core/commit/5307ec6b6e25d865977fad8a887bc683807b4a26) | feat(runner-capacity): lift small launch budgets to weight and add role weight resolver | [sase-286.1.1](sase-286.1.1.md) | 2026-12-29 23:30:09 EST |
 | sase | [`96e13c9`](https://github.com/sase-org/sase/commit/96e13c9f02b877c70d37700697d667e5c26e33b2) | feat(queue): document lifted launch budgets and reserve plan decision id weight | [sase-286.1.1](sase-286.1.1.md) | 2026-12-29 23:31:21 EST |
+| sase | [`ee7da25`](https://github.com/sase-org/sase/commit/ee7da25fdccae46e080497323ff0dc8b3e1ad8ea) | feat(queue): give coders, phases, and landers their own weight | [sase-286.1.2](sase-286.1.2.md) | 2026-12-30 02:24:12 EST |
 
 <!-- sase:referenced-by:start -->
 
