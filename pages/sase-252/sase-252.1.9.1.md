@@ -55,13 +55,14 @@ FOLLOW-UPS: narrow detail panels -> new sase-28a. Session and planner PNG flake 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-252.1.9.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.9.1.land/README.md) | [sase-252.1.9.1](sase-252.1.9.1.md) | 1 |
+| [bbugyi200.athena.sase-252.1.9.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.9.1.land/README.md) | [sase-252.1.9.1](sase-252.1.9.1.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`0b69c87`](https://github.com/sase-org/sase/commit/0b69c870062d195855520074371f9b78ac17a64d) | fix(reboot): prove canceling from the TUI and steady the restart line | [sase-252.1.9.1](sase-252.1.9.1.md) | 2026-12-29 23:57:10 EST |
+| sase--plans | [`sase--plans@87c5205`](https://github.com/sase-org/sase--plans/commit/87c52059a6ad4085f5dae7754cee86cb8e5b51d7) | docs(plans): mark the TUI reboot epic done | [sase-252.1.9.1](sase-252.1.9.1.md) | 2026-12-29 23:58:51 EST |
 
 <!-- sase:referenced-by:start -->
 
