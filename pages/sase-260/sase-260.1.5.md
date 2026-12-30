@@ -41,9 +41,13 @@ menu: offer configured projects in the + menu, shell and editor completion, and 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-260.1.4][1] | Check whether sibling phases note anything about this phase's work | 1 |
-| read-by | [agent:sase-260.1.6][2] | Check earlier phase notes for the API I build on | 1 |
+| read-by | [agent:sase-260.1.5][2] | Need the phase scope and design file | 2 |
+| read-by | [agent:sase-260.1.6][3] | Check earlier phase notes for the API I build on | 1 |
+| read-by | [agent:sase-26s.1.land][4] | Landing sase-26s.1: is the red TUI import budget already recorded | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-260.1.4/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-260.1.6/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-260.1.5/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-260.1.6/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26s.1.land/README.md
 
 <!-- sase:referenced-by:end -->

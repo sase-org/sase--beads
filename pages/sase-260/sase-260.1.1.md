@@ -43,10 +43,14 @@ core: expose project matching and automatic add checks through PyO3 and describe
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-260.1.1][1] | Confirm the integration note, phase status and review decisions before final verification | 3 |
 | read-by | [agent:sase-260.1.2][2] | Verify the predecessor phase matching API and landing evidence | 1 |
-| read-by | [agent:sase-260.1.6][3] | Check earlier phase notes for the API I build on | 1 |
+| read-by | [agent:sase-260.1.5][3] | See what earlier phases landed and noted | 1 |
+| read-by | [agent:sase-260.1.6][4] | Check earlier phase notes for the API I build on | 1 |
+| read-by | [agent:sase-26s.1.land][5] | Landing sase-26s.1: is the red TUI import budget already recorded | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-260.1.1/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-260.1.2/README.md
-[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-260.1.6/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-260.1.5/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-260.1.6/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26s.1.land/README.md
 
 <!-- sase:referenced-by:end -->

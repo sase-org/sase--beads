@@ -42,8 +42,10 @@ projects_tab: show configured projects that are not set up here in the TUI Proje
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-260.1.4][1] | Check whether sibling phases note anything about this phase's work | 1 |
 | read-by | [agent:sase-260.1.6][2] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-26s.1.land][3] | Landing sase-26s.1: is the red TUI import budget already recorded | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-260.1.4/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-260.1.6/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26s.1.land/README.md
 
 <!-- sase:referenced-by:end -->

@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/configured_projects.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/configured_projects.md
 
 <!-- sase:links:end -->
@@ -29,8 +31,24 @@ On any machine with the user's SASE config, the first `+foo` launch clones and r
 
 [2026-12-29T02:43:05Z · sase-252.1.8.1.land] DISCOVERED ISSUE: More evidence for note 1 (test_configured.py needs a newer sase-github than the declared floor). Three phases of sase-252.1.8.1 saw the same five failures with sase-github 0.2.11, 0.2.12 and 0.2.16, also on a clean 3a56633733. All eight tests passed with 0.2.26. So the floor in sase/sase.yml has to be above 0.2.16. I did not look for the first version that has ws_parse_repo_ref. Reported by sase-252.1.8.1.2 (note 4), .3 (notes 1 and 3) and .4 (note 2).
 
+[2026-12-29T14:32:46Z · sase-26z--code] DISCOVERED ISSUE: tests/ace/tui/test_app_import_budget.py::test_tui_app_import_stays_under_startup_budget fails on clean master b47cc1db1e: 11,368,981 normalized source bytes against the 11,366,949 cap. It is a fixed byte count, so it fails on every run. `tools/tui_import_closure --diff 161b54a88c` attributes +9,634 bytes since the cap was last set; the largest contributor is sase.agent.launch_configured (+8,127, added to the startup closure by dbf9868f53 / sase-260.1.4). Startup modules import launch_project_scope from it at module level, for example launch_cwd_agents.py:8 and launch_cwd_bead_work.py:11. Moving that small context manager to a light module should defer the rest. Seen in ToolRun cb4476c2f5171af290063b96371dffec.
+
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-260.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-260.1.land/README.md) | [sase-260.1](sase-260.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-26s.1.land][1] | Landing sase-26s.1: is the red TUI import budget or the test_configured failure already recorded here | 1 |
+| read-by | [agent:sase-26z--code][2] | Find the active epic that owns dbf9868f53, which pushed the TUI import footprint over its cap | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26s.1.land/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26z.md
+
+<!-- sase:referenced-by:end -->

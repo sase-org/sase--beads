@@ -6,6 +6,18 @@
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-260` · **Size:** large
 **Created:** 2026-12-27 15:01:16 EST
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/configured_projects.md][1] | approved plan for this task |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202612/configured_projects.md
+
+<!-- sase:links:end -->
+
 ## Bob Task
 
 Projects should be configurable. This way, if we launch an agent with `+foo` and the foo project is configured, it will auto-initialize automatically. 💡 <https://keep.google.com/u/0/#NOTE/1a2b8f89c48.9d5674e4d08ede7d>  
@@ -76,7 +88,7 @@ flowchart TD
 | [bbugyi200.athena.sase-260.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-260.1.4/README.md) | [sase-260.1.4](sase-260.1.4.md) | 1 |
 | [bbugyi200.athena.sase-260.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-260.1.5/README.md) | [sase-260.1.5](sase-260.1.5.md) | 1 |
 | [bbugyi200.athena.sase-260.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-260.1.6/README.md) | [sase-260.1.6](sase-260.1.6.md) | 1 |
-| [bbugyi200.athena.sase-260.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-260.1.7/README.md) | [sase-260.1.7](sase-260.1.7.md) | 0 |
+| [bbugyi200.athena.sase-260.1.7](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-260.1.7.md) | [sase-260.1.7](sase-260.1.7.md) | 1 |
 | [bbugyi200.athena.sase-260.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-260.1.land/README.md) | [sase-260.1](sase-260.1.md) | 0 |
 
 ## Commits
@@ -89,3 +101,4 @@ flowchart TD
 | sase | [`dbf9868`](https://github.com/sase-org/sase/commit/dbf9868f53c57c735428b8ca4ceaed65abb32519) | feat(project): set configured projects up when a launch names them | [sase-260.1.4](sase-260.1.4.md) | 2026-12-29 05:02:11 EST |
 | sase | [`b47cc1d`](https://github.com/sase-org/sase/commit/b47cc1db1efa7b9d687b3d5a22a8e54df9f1b632) | feat(tui): list configured projects that are not set up in the Projects tab | [sase-260.1.6](sase-260.1.6.md) | 2026-12-29 06:16:15 EST |
 | sase | [`6196901`](https://github.com/sase-org/sase/commit/6196901933631f6afe125c1df64a412a1a9d5f5d) | feat(project): offer configured projects in the + menu and completions | [sase-260.1.5](sase-260.1.5.md) | 2026-12-29 07:01:20 EST |
+| sase | [`0e9b1b0`](https://github.com/sase-org/sase/commit/0e9b1b082e3bd3fe61b36f0e975db5ae450f17e4) | docs(glossary): document configured projects in Sase Project and Project Tag | [sase-260.1.7](sase-260.1.7.md) | 2026-12-30 05:40:20 EST |
