@@ -11,6 +11,10 @@
 
 switch: change every number that is written in capacity units, then switch the three machines through one gate after old agents drain.
 
+## Notes
+
+[2026-12-30T09:59:39Z · sase-286.1.4] Repo edits verified. sase-research-artifacts: check run 953433863a84735d606a19a2d8ccc1f9 passed. chezmoi: fmt, lint-py/lua/md and all four test suites pass; lint-keep-sorted fails only on Bryan's q..q4 snippet order, which upstream already fixed in dad093d8. The Mac file is now sase_hypnos.yml. Machines are untouched; the switch waits for the gate turn, whose follow-up closes this bead.
+
 ## Dependencies
 
 - **Depends on:** [sase-286.1.3](sase-286.1.3.md) ✓ · ⧖ 2026-12-29
@@ -19,7 +23,13 @@ switch: change every number that is written in capacity units, then switch the t
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-286.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-286.1.4/README.md) | [sase-286.1.4](sase-286.1.4.md) | 0 |
+| [bbugyi200.athena.sase-286.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-286.1.4/README.md) | [sase-286.1.4](sase-286.1.4.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| chezmoi | [`chezmoi@bcda604`](https://github.com/bbugyi200/dotfiles/commit/bcda604e424dfc2ea39ea85d594dd09c255e2a56) | feat(sase): count capacity in 4x units on athena, apollo, and hypnos | [sase-286.1.4](sase-286.1.4.md) | 2026-12-30 05:00:31 EST |
 
 <!-- sase:referenced-by:start -->
 

@@ -40,8 +40,10 @@ panel: let the reviewer override the weight of a coder or a whole epic, and show
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-28c][1] | Scope and status of the coder role work | 1 |
+| read-by | [agent:sase-286.1.3][1] | Cross-check the panel changes and final verification requirements before closing | 2 |
+| read-by | [agent:sase-28c][2] | Scope and status of the coder role work | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-28c/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-286.1.3/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-28c/README.md
 
 <!-- sase:referenced-by:end -->
