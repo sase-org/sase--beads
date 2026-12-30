@@ -89,7 +89,7 @@ flowchart TD
 | [bbugyi200.athena.sase-260.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-260.1.5/README.md) | [sase-260.1.5](sase-260.1.5.md) | 1 |
 | [bbugyi200.athena.sase-260.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-260.1.6/README.md) | [sase-260.1.6](sase-260.1.6.md) | 1 |
 | [bbugyi200.athena.sase-260.1.7](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-260.1.7.md) | [sase-260.1.7](sase-260.1.7.md) | 2 |
-| [bbugyi200.athena.sase-260.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-260.1.land/README.md) | [sase-260.1](sase-260.1.md) | 1 |
+| [bbugyi200.athena.sase-260.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-260.1.land/README.md) | [sase-260.1](sase-260.1.md) | 2 |
 
 ## Commits
 
@@ -104,3 +104,4 @@ flowchart TD
 | sase | [`0e9b1b0`](https://github.com/sase-org/sase/commit/0e9b1b082e3bd3fe61b36f0e975db5ae450f17e4) | docs(glossary): document configured projects in Sase Project and Project Tag | [sase-260.1.7](sase-260.1.7.md) | 2026-12-30 05:40:20 EST |
 | chezmoi | [`chezmoi@a82faf2`](https://github.com/bbugyi200/dotfiles/commit/a82faf22eacf0a51c0fef46fd8b8dbed86f6ee08) | feat(sase): add athena's configured projects to shared sase.yml | [sase-260.1.7](sase-260.1.7.md) | 2026-12-30 05:41:32 EST |
 | sase | [`c2c000c`](https://github.com/sase-org/sase/commit/c2c000cc61f2a6a8969fa3795cb80a9d7da6f1a2) | fix(project): require a sase-github that parses refs and name projects not set up | [sase-260.1](sase-260.1.md) | 2026-12-30 16:31:24 EST |
+| sase--plans | [`sase--plans@bc66a0f`](https://github.com/sase-org/sase--plans/commit/bc66a0fafe4b2b02345c3e479d9fb8ae961e2fbf) | docs(plans): mark the configured projects plan done | [sase-260.1](sase-260.1.md) | 2026-12-30 16:32:28 EST |
