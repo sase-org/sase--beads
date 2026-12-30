@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/seamless_reboots.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 15 automatic references — see [Referenced By](#referenced-by)._
+_Plus 16 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/seamless_reboots.md
 
@@ -69,9 +69,10 @@ After any restart of a machine, SASE brings back the agents that were cut off wi
 | read-by | [agent:sase-252.1.6][9] | See the epic's phase layout and notes before working phase 6 | 1 |
 | read-by | [agent:sase-252.1.7.1.land][10] | Need the containing epic's scope for the parent phase check | 4 |
 | read-by | [agent:sase-252.1.8.1.land--code][11] | Verify parent epic sase-252.1 remains open while closing child phase sase-252.1.8 | 3 |
-| read-by | [agent:sase-264.1.5--2][12] | Check whether it tracks the reboot e2e power-cut failure | 1 |
-| read-by | [agent:sase-26s.1.land][13] | Landing sase-26s.1: is the red TUI import budget or the test_configured failure already recorded here | 1 |
-| read-by | [agent:toobig-e6.facts.0][14] | Need the epic scope for a flaky reboot replay test | 2 |
+| read-by | [agent:sase-252.1.9.1.3][12] | Decisions that govern bulk continuation | 1 |
+| read-by | [agent:sase-264.1.5--2][13] | Check whether it tracks the reboot e2e power-cut failure | 1 |
+| read-by | [agent:sase-26s.1.land][14] | Landing sase-26s.1: is the red TUI import budget or the test_configured failure already recorded here | 1 |
+| read-by | [agent:toobig-e6.facts.0][15] | Need the epic scope for a flaky reboot replay test | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-254.cld/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md
@@ -84,8 +85,9 @@ After any restart of a machine, SASE brings back the agents that were cut off wi
 [9]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.6/README.md
 [10]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.land/README.md
 [11]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-252.1.8.1.land.md
-[12]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-264.1.5.md
-[13]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26s.1.land/README.md
-[14]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.toobig-e6.facts.0/README.md
+[12]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.9.1.3/README.md
+[13]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-264.1.5.md
+[14]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26s.1.land/README.md
+[15]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.toobig-e6.facts.0/README.md
 
 <!-- sase:referenced-by:end -->

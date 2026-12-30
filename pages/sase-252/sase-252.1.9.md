@@ -2,14 +2,18 @@
 
 [Bead Pages](../README.md) / [sase-252.1](sase-252.1.md) / sase-252.1.9
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.research.sase-252.plan](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.research.sase-252.plan.md) · **Assignee:** `sase-252.1.9` · **Size:** large
-**Created:** 2026-12-26 11:37:12 EST
+**Created:** 2026-12-26 11:37:12 EST · **Closed:** 2026-12-29 20:53:35 EST
 **Plan:** [202612/seamless\_reboots.md](https://github.com/sase-org/sase--plans/blob/main/202612/seamless_reboots.md)
 
 ## Description
 
 tui: add Reboot to the Q menu and command palette, the preview and live checklist, the return line above the agent list, and the one-key continue.
+
+## Notes
+
+[2026-12-30T02:08:42Z · sase-252.1.9.1.land] Closed with its child epic sase-252.1.9.1: entry points, preview, live checklist, return line, Details and one-key continue are in place, and canceling after the password is proven against real sudo (tools/reboot_vm_proof -r tui, 30 of 30). Details are in the close note of sase-252.1.9.1.
 
 ## Dependencies
 

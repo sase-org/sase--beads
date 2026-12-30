@@ -35,3 +35,15 @@ continue: add one key that continues all paused agents, word the recovery panel 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`74d3fff`](https://github.com/sase-org/sase/commit/74d3fffeecdc209578aff61a4f2a7a5142173dbd) | feat(tui): continue every agent a reboot paused with one key | [sase-252.1.9.1.3](sase-252.1.9.1.3.md) | 2026-12-29 15:25:03 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-252.1.9.1.3][1] | Check for changes before closing | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.9.1.3/README.md
+
+<!-- sase:referenced-by:end -->
