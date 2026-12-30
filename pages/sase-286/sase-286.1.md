@@ -50,13 +50,14 @@ Suggested fix: let relaunch_queue_weight_role_env fall back to epic_weight_role(
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-286.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-286.1.land.md) | [sase-286.1](sase-286.1.md) | 1 |
+| [bbugyi200.athena.sase-286.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-286.1.land.md) | [sase-286.1](sase-286.1.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`76796ea`](https://github.com/sase-org/sase/commit/76796ea71f2851cec235dde10c9a9b2551702f0b) | feat(queue): weigh large epic phases as planners and keep roles on relaunch | [sase-286.1](sase-286.1.md) | 2026-12-30 16:14:24 EST |
+| sase--plans | [`sase--plans@2111fcc`](https://github.com/sase-org/sase--plans/commit/2111fccbc8fae707a8533ce463f254654faf6cbc) | chore(plans): mark role\_queue\_weights as done | [sase-286.1](sase-286.1.md) | 2026-12-30 16:20:23 EST |
 
 <!-- sase:referenced-by:start -->
 

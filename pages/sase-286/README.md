@@ -105,7 +105,7 @@ flowchart TD
 | [bbugyi200.athena.sase-286.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-286.1.2/README.md) | [sase-286.1.2](sase-286.1.2.md) | 1 |
 | [bbugyi200.athena.sase-286.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-286.1.3/README.md) | [sase-286.1.3](sase-286.1.3.md) | 1 |
 | [bbugyi200.athena.sase-286.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-286.1.4/README.md) | [sase-286.1.4](sase-286.1.4.md) | 2 |
-| [bbugyi200.athena.sase-286.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-286.1.land.md) | [sase-286.1](sase-286.1.md) | 1 |
+| [bbugyi200.athena.sase-286.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-286.1.land.md) | [sase-286.1](sase-286.1.md) | 2 |
 
 ## Commits
 
@@ -118,6 +118,7 @@ flowchart TD
 | chezmoi | [`chezmoi@bcda604`](https://github.com/bbugyi200/dotfiles/commit/bcda604e424dfc2ea39ea85d594dd09c255e2a56) | feat(sase): count capacity in 4x units on athena, apollo, and hypnos | [sase-286.1.4](sase-286.1.4.md) | 2026-12-30 05:00:31 EST |
 | sase-research-artifacts | [`sase-research-artifacts@65935e8`](https://github.com/sase-org/sase-research-artifacts/commit/65935e83821e11ed5a7f1015619ef59f3034febb) | feat(research-swarm): drop the 1.5x budget and 0.25 weight | [sase-286.1.4](sase-286.1.4.md) | 2026-12-30 05:01:11 EST |
 | sase | [`76796ea`](https://github.com/sase-org/sase/commit/76796ea71f2851cec235dde10c9a9b2551702f0b) | feat(queue): weigh large epic phases as planners and keep roles on relaunch | [sase-286.1](sase-286.1.md) | 2026-12-30 16:14:24 EST |
+| sase--plans | [`sase--plans@2111fcc`](https://github.com/sase-org/sase--plans/commit/2111fccbc8fae707a8533ce463f254654faf6cbc) | chore(plans): mark role\_queue\_weights as done | [sase-286.1](sase-286.1.md) | 2026-12-30 16:20:23 EST |
 
 <!-- sase:referenced-by:start -->
 
