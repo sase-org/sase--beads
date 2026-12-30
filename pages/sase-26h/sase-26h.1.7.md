@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-26h.1](sase-26h.1.md) / sase-26h.1.7
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-26h.plan](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26h.plan.md) · **Assignee:** `sase-26h.1.7` · **Size:** medium
-**Created:** 2026-12-27 23:42:11 EST
+**Created:** 2026-12-27 23:42:11 EST · **Closed:** 2026-12-29 20:15:57 EST
 **Plan:** [202612/standing\_tasks.md](https://github.com/sase-org/sase--plans/blob/main/202612/standing_tasks.md)
 
 ## Description
@@ -26,6 +26,8 @@ start: add sase standing check and start; a person's start runs now, and an agen
 [2026-12-30T01:13:16Z · sase-26h.1.7--1] PROPOSED FOLLOW-UP: Give the two values of sase artifact link adopt-project a completion hint — since 2e0c1fc1a5 tests/completion/test_kind_coverage.py fails on master for artifact/link/adopt-project:apply and :former_key. This phase does not touch that command, and no open bead tracks it.
 
 [2026-12-30T01:13:23Z · sase-26h.1.7--1] PROPOSED FOLLOW-UP: Do not count the check queue against the time budget of a verify monitor — just check waited 41m 13s for a slot, so a 1h budget left 19 minutes for a run that typically takes 35.
+
+[2026-12-30T01:15:57Z · sase-26h.1.7--1] Closed by explicit `sase stitch create -B close` after create_commit landed dce76e1bf6 ("feat(axe): check or start a standing task on request"). The commit author requested bead completion after verifying the bead scope. Reopen with `sase bead open sase-26h.1.7` if more work remains.
 
 ## Dependencies
 
@@ -51,9 +53,13 @@ start: add sase standing check and start; a person's start runs now, and an agen
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-26h.1.4][1] | Check sibling landing state for phase 4 | 1 |
-| read-by | [agent:sase-26h.1.8][2] | Sibling landing state for the TUI phase | 1 |
+| read-by | [agent:sase-26h.1.7--1][2] | Confirm status and notes after the timed-out verification | 1 |
+| read-by | [agent:sase-26h.1.8][3] | Sibling landing state for the TUI phase | 1 |
+| read-by | [agent:sase-288--code][4] | Identify the owner of the pre-existing stale Symvision declarations in the base Justfile. | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.4/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.8/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26h.1.7.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.8/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-288.md
 
 <!-- sase:referenced-by:end -->

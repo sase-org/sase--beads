@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/standing_tasks.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 6 automatic references — see [Referenced By](#referenced-by)._
+_Plus 7 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/standing_tasks.md
 
@@ -49,6 +49,7 @@ A scheduled job starts agents only through an open standing task: a bead whose t
 | read-by | [agent:sase-26s.1.1][4] | Check whether cache schema fix is already covered | 1 |
 | read-by | [agent:sase-26s.1.land][5] | Landing sase-26s.1: is the red TUI import budget or the test_configured failure already recorded here | 1 |
 | read-by | [agent:sase-26s.final][6] | Is the epic that introduced read-model schema v4 still in progress? | 2 |
+| read-by | [agent:sase-27r--code][7] | Attribute preexisting TUI footprint to the applicable ongoing work and check for existing repair evidence | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-264.1.land/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26h.1.10.md
@@ -56,5 +57,6 @@ A scheduled job starts agents only through an open standing task: a bead whose t
 [4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26s.1.1/README.md
 [5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26s.1.land/README.md
 [6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26s.final/README.md
+[7]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-27r.md
 
 <!-- sase:referenced-by:end -->

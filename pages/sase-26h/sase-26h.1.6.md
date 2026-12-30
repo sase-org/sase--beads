@@ -36,7 +36,7 @@ PROPOSED FOLLOW-UP: the temp-leak guard fails a fully passing run when another a
 
 - **Blocks:** [sase-26h.1.10](sase-26h.1.10.md) ✓ · ⧖ 2026-12-27
 - **Depends on:** [sase-26h.1.5](sase-26h.1.5.md) ✓ · ⧖ 2026-12-27
-- **Blocks:** [sase-26h.1.7](sase-26h.1.7.md) ◐ · ⧖ 2026-12-27
+- **Blocks:** [sase-26h.1.7](sase-26h.1.7.md) ✓ · ⧖ 2026-12-27
 - **Blocks:** [sase-26h.1.9](sase-26h.1.9.md) ✓ · ⧖ 2026-12-27
 
 ## Agents
