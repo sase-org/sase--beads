@@ -21,7 +21,7 @@ quiet: recheck a note's history only when HEAD or the note file changed, so rows
 
 ## Dependencies
 
-- **Blocks:** [sase-27k.1.6](sase-27k.1.6.md) ◐ · ⧖ 2026-12-29
+- **Blocks:** [sase-27k.1.6](sase-27k.1.6.md) ✓ · ⧖ 2026-12-29
 
 ## Agents
 

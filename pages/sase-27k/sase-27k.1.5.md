@@ -22,7 +22,7 @@ lanes: add the `+project` chip to the MEMORY lane, clan view, Memory panel and S
 ## Dependencies
 
 - **Depends on:** [sase-27k.1.4](sase-27k.1.4.md) ✓ · ⧖ 2026-12-29
-- **Blocks:** [sase-27k.1.6](sase-27k.1.6.md) ◐ · ⧖ 2026-12-29
+- **Blocks:** [sase-27k.1.6](sase-27k.1.6.md) ✓ · ⧖ 2026-12-29
 
 ## Agents
 
@@ -35,3 +35,15 @@ lanes: add the `+project` chip to the MEMORY lane, clan view, Memory panel and S
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`3b7726b`](https://github.com/sase-org/sase/commit/3b7726b0919695c40f4a00df80969b5118d83f8a) | feat(tui): show project ownership on audited memory reads | [sase-27k.1.5](sase-27k.1.5.md) | 2026-12-29 23:45:44 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-27k.1.5][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27k.1.5/README.md
+
+<!-- sase:referenced-by:end -->

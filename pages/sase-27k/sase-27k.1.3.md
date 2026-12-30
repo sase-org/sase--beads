@@ -19,7 +19,7 @@ target: make `-p` accept opened checkouts and `+name`, allow foreign core notes,
 
 ## Dependencies
 
-- **Blocks:** [sase-27k.1.6](sase-27k.1.6.md) ◐ · ⧖ 2026-12-29
+- **Blocks:** [sase-27k.1.6](sase-27k.1.6.md) ✓ · ⧖ 2026-12-29
 
 ## Agents
 
