@@ -23,13 +23,14 @@ switch: change every number that is written in capacity units, then switch the t
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-286.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-286.1.4/README.md) | [sase-286.1.4](sase-286.1.4.md) | 1 |
+| [bbugyi200.athena.sase-286.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-286.1.4/README.md) | [sase-286.1.4](sase-286.1.4.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | chezmoi | [`chezmoi@bcda604`](https://github.com/bbugyi200/dotfiles/commit/bcda604e424dfc2ea39ea85d594dd09c255e2a56) | feat(sase): count capacity in 4x units on athena, apollo, and hypnos | [sase-286.1.4](sase-286.1.4.md) | 2026-12-30 05:00:31 EST |
+| sase-research-artifacts | [`sase-research-artifacts@65935e8`](https://github.com/sase-org/sase-research-artifacts/commit/65935e83821e11ed5a7f1015619ef59f3034febb) | feat(research-swarm): drop the 1.5x budget and 0.25 weight | [sase-286.1.4](sase-286.1.4.md) | 2026-12-30 05:01:11 EST |
 
 <!-- sase:referenced-by:start -->
 

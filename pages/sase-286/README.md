@@ -100,7 +100,7 @@ flowchart TD
 | [bbugyi200.athena.sase-286.1.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-286.1.1.md) | [sase-286.1.1](sase-286.1.1.md) | 2 |
 | [bbugyi200.athena.sase-286.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-286.1.2/README.md) | [sase-286.1.2](sase-286.1.2.md) | 1 |
 | [bbugyi200.athena.sase-286.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-286.1.3/README.md) | [sase-286.1.3](sase-286.1.3.md) | 1 |
-| [bbugyi200.athena.sase-286.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-286.1.4/README.md) | [sase-286.1.4](sase-286.1.4.md) | 1 |
+| [bbugyi200.athena.sase-286.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-286.1.4/README.md) | [sase-286.1.4](sase-286.1.4.md) | 2 |
 | [bbugyi200.athena.sase-286.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-286.1.land/README.md) | [sase-286.1](sase-286.1.md) | 0 |
 
 ## Commits
@@ -112,6 +112,7 @@ flowchart TD
 | sase | [`ee7da25`](https://github.com/sase-org/sase/commit/ee7da25fdccae46e080497323ff0dc8b3e1ad8ea) | feat(queue): give coders, phases, and landers their own weight | [sase-286.1.2](sase-286.1.2.md) | 2026-12-30 02:24:12 EST |
 | sase | [`ad48547`](https://github.com/sase-org/sase/commit/ad485476b94d3d610508009dd5810849f993bccc) | feat(queue): let reviewers override coder and epic launch weights | [sase-286.1.3](sase-286.1.3.md) | 2026-12-30 03:48:05 EST |
 | chezmoi | [`chezmoi@bcda604`](https://github.com/bbugyi200/dotfiles/commit/bcda604e424dfc2ea39ea85d594dd09c255e2a56) | feat(sase): count capacity in 4x units on athena, apollo, and hypnos | [sase-286.1.4](sase-286.1.4.md) | 2026-12-30 05:00:31 EST |
+| sase-research-artifacts | [`sase-research-artifacts@65935e8`](https://github.com/sase-org/sase-research-artifacts/commit/65935e83821e11ed5a7f1015619ef59f3034febb) | feat(research-swarm): drop the 1.5x budget and 0.25 weight | [sase-286.1.4](sase-286.1.4.md) | 2026-12-30 05:01:11 EST |
 
 <!-- sase:referenced-by:start -->
 
