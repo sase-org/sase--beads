@@ -6,6 +6,20 @@
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-27k.plan` · **Size:** large
 **Created:** 2026-12-29 12:26:25 EST
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/cross_project_memory_reads.md][1] | approved plan for this task |
+
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202612/cross_project_memory_reads.md
+
+<!-- sase:links:end -->
+
 ## Bob Task
 
 Make agents use new (or existing?) CLI command to read sase memory of other projects (without duplication) in a way that is audited. 💡 <https://keep.google.com/u/0/#NOTE/1a2be368570.89364108bf8be57e>  
@@ -51,7 +65,7 @@ flowchart TD
     n3["sase-27k.1.2: Stop the idle git rechecks in the MEMORY lane (sase-277) [closed]"]
     n4["sase-27k.1.3: Resolve which project and checkout `-p` means [closed]"]
     n5["sase-27k.1.4: Teach the CLI and shared code to read targeted rows [closed]"]
-    n6["sase-27k.1.5: Show whose memory was read in the TUI [in_progress]"]
+    n6["sase-27k.1.5: Show whose memory was read in the TUI [closed]"]
     n7["sase-27k.1.6: File each read once, under the reader [in_progress]"]
     n8["sase-27k.1.7: Print another project's rules through an audited, trimmed view [in_progress]"]
     n9["sase-27k.1.8: Ask for the read at the right moment and show misses [in_progress]"]
@@ -81,7 +95,7 @@ flowchart TD
 | [bbugyi200.athena.sase-27k.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27k.1.2/README.md) | [sase-27k.1.2](sase-27k.1.2.md) | 1 |
 | [bbugyi200.athena.sase-27k.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27k.1.3/README.md) | [sase-27k.1.3](sase-27k.1.3.md) | 1 |
 | [bbugyi200.athena.sase-27k.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27k.1.4/README.md) | [sase-27k.1.4](sase-27k.1.4.md) | 2 |
-| [bbugyi200.athena.sase-27k.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27k.1.5/README.md) | [sase-27k.1.5](sase-27k.1.5.md) | 0 |
+| [bbugyi200.athena.sase-27k.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27k.1.5/README.md) | [sase-27k.1.5](sase-27k.1.5.md) | 1 |
 | [bbugyi200.athena.sase-27k.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27k.1.6/README.md) | [sase-27k.1.6](sase-27k.1.6.md) | 0 |
 | [bbugyi200.athena.sase-27k.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27k.1.7/README.md) | [sase-27k.1.7](sase-27k.1.7.md) | 0 |
 | [bbugyi200.athena.sase-27k.1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27k.1.8/README.md) | [sase-27k.1.8](sase-27k.1.8.md) | 0 |
@@ -96,6 +110,7 @@ flowchart TD
 | sase | [`130b6f7`](https://github.com/sase-org/sase/commit/130b6f727a71db10dfb2dc22167c5b00cb0daf2c) | feat(memory): resolve which project and checkout -p reads | [sase-27k.1.3](sase-27k.1.3.md) | 2026-12-29 16:35:04 EST |
 | sase-core | [`sase-core@df733e6`](https://github.com/sase-org/sase-core/commit/df733e6b1400b073562e3dc4231d45f9d4b887fd) | feat(memory-reads): summarize target reads and return outgoing ones | [sase-27k.1.4](sase-27k.1.4.md) | 2026-12-29 18:17:56 EST |
 | sase | [`7febfd4`](https://github.com/sase-org/sase/commit/7febfd49f332e3f157e2318e06aee559d17ca092) | feat(memory): read rows that name another project's memory | [sase-27k.1.4](sase-27k.1.4.md) | 2026-12-29 21:10:44 EST |
+| sase | [`3b7726b`](https://github.com/sase-org/sase/commit/3b7726b0919695c40f4a00df80969b5118d83f8a) | feat(tui): show project ownership on audited memory reads | [sase-27k.1.5](sase-27k.1.5.md) | 2026-12-29 23:45:44 EST |
 
 <!-- sase:referenced-by:start -->
 

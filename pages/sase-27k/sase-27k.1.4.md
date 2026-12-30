@@ -25,10 +25,12 @@ readers: parse the target fields, credit each read to the memory's owner, and up
 
 [2026-12-30T02:09:40Z · sase-27k.1.4] PROPOSED FOLLOW-UP: Give two sase artifact link adopt-project value slots a completion kind or hint — tests/completion/test_kind_coverage.py::test_every_value_slot_is_kinded_choiced_or_hinted fails every time on clean master ffd082e23d with 'uncaptioned completion value slots: artifact/link/adopt-project:apply, artifact/link/adopt-project:former_key'. Commit 2e0c1fc1a5 added the command (src/sase/main/parser_artifact_link.py) without them. Fix: add a kind or value_hint for both slots in src/sase/completion/kinds.py. This is a true failure, not the load flake in sase-1pe, though sase tool run labels it FLAKY and names that bead. Found while repairing a rebase conflict; not caused by sase-27k.
 
+[2026-12-30T02:13:59Z · sase-27k.1.4] PROPOSED FOLLOW-UP: Make test_a_crash_is_undone_with_one_key wait for the reboot line's layout — tests/ace/tui/test_reboot_continue.py::test_a_crash_is_undone_with_one_key is flaky. Running the whole file, it failed 3 of 9 times on a clean export of sase 8d23e6a56c and 6 of 9 on 7febfd49f3, side by side. It asserts '0 of 2 back · 2 paused' in RebootLine.render() but sometimes gets the narrow form '⏻ athena restarted 2027-01-17 03:0…  ,b'; it appears to read the line before its full width is laid out. No open owner in sase tool run triage. Not caused by sase-27k.
+
 ## Dependencies
 
 - **Depends on:** [sase-27k.1.1](sase-27k.1.1.md) ✓ · ⧖ 2026-12-29
-- **Blocks:** [sase-27k.1.5](sase-27k.1.5.md) ◐ · ⧖ 2026-12-29
+- **Blocks:** [sase-27k.1.5](sase-27k.1.5.md) ✓ · ⧖ 2026-12-29
 
 ## Agents
 
@@ -50,7 +52,7 @@ readers: parse the target fields, credit each read to the memory's owner, and up
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-27k.1.1][1] | See what the readers phase will be shown about core | 1 |
-| read-by | [agent:sase-27k.1.4][2] | Need the phase scope and design file | 2 |
+| read-by | [agent:sase-27k.1.4][2] | Need the phase scope and design file | 3 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27k.1.1/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27k.1.4/README.md
