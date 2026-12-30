@@ -95,7 +95,7 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-286](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-286.md) | [sase-286](README.md) | 0 |
-| [bbugyi200.athena.sase-286.1.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-286.1.1.md) | [sase-286.1.1](sase-286.1.1.md) | 1 |
+| [bbugyi200.athena.sase-286.1.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-286.1.1.md) | [sase-286.1.1](sase-286.1.1.md) | 2 |
 | [bbugyi200.athena.sase-286.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-286.1.2/README.md) | [sase-286.1.2](sase-286.1.2.md) | 0 |
 | [bbugyi200.athena.sase-286.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-286.1.3/README.md) | [sase-286.1.3](sase-286.1.3.md) | 0 |
 | [bbugyi200.athena.sase-286.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-286.1.4/README.md) | [sase-286.1.4](sase-286.1.4.md) | 0 |
@@ -106,6 +106,7 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@5307ec6`](https://github.com/sase-org/sase-core/commit/5307ec6b6e25d865977fad8a887bc683807b4a26) | feat(runner-capacity): lift small launch budgets to weight and add role weight resolver | [sase-286.1.1](sase-286.1.1.md) | 2026-12-29 23:30:09 EST |
+| sase | [`96e13c9`](https://github.com/sase-org/sase/commit/96e13c9f02b877c70d37700697d667e5c26e33b2) | feat(queue): document lifted launch budgets and reserve plan decision id weight | [sase-286.1.1](sase-286.1.1.md) | 2026-12-29 23:31:21 EST |
 
 <!-- sase:referenced-by:start -->
 
