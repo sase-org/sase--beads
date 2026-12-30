@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-294
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
-**Created:** 2026-12-30 08:59:31 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-294` · **Size:** large
+**Created:** 2026-12-30 08:59:31 EST · **Closed:** 2026-12-30 10:25:12 EST
 
 <!-- sase:links:start -->
 
@@ -12,9 +12,11 @@
 
 | Relation | Artifact | Why |
 | --- | --- | --- |
-| related | [bead:sase-286][1] | sase-294 — mentions → sase-286 |
+| implemented-by | [plan:202612/routine_agent_weight.md][1] | approved plan for this task |
+| related | [bead:sase-286][2] | sase-294 — mentions → sase-286 |
 
-[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-286/README.md
+[1]: https://github.com/sase-org/sase--plans/blob/main/202612/routine_agent_weight.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-286/README.md
 
 <!-- sase:links:end -->
 
@@ -59,9 +61,25 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 Before you recommend or plan anything that touches a linked task, check for its approved plans with `sase bead read <bead> -r "<why>"`. A row may omit a plan or predate its approval. Open a plan with `sase artifact read -p <project> <plan ref> "<why>"`.
 
+## Notes
+
+[2026-12-30T15:25:12Z · sase-294--code] Implemented plan:202612/routine_agent_weight.md across sase, bugyi-chops, and chezmoi. Verified bugyi-chops just check (168 passed, 91.32% cov, build/twine), cross-repo toobig_split preview (capacity=20, weight=4.0, %if fence), live dry runs for refresh_docs[sase] and toobig_split[sase] showing %queue(weight=4), and sase format/lint/mypy/symvision/docs-lint/docs-check/validate-committed-plans plus 1,516 chop/queue/config pytest tests. Only sase init memory --check failed on unrelated sase/artifact_relations.json skew from sase-core 9c5844c2 (dev-48.1.2) ahead of sase master.
+
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["sase-294: Start using a weight (with the `%q` directive) of 4 for the agents launched by the toobig_split and refresh_docs routines! [open]"]
+    n0["sase-294: Start using a weight (with the `%q` directive) of 4 for the agents launched by the toobig_split and refresh_docs routines! [closed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-294](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-294.md) | [sase-294](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`a950633`](https://github.com/sase-org/sase/commit/a950633841aace0e1104b780edc279efa05b88fe) | feat(chops): add with\_coder\_weight helper and weigh refresh\_docs agents | [sase-294](README.md) | 2026-12-30 10:28:36 EST |
