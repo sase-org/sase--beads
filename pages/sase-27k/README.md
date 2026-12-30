@@ -78,9 +78,9 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-27k.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27k.1.1/README.md) | [sase-27k.1.1](sase-27k.1.1.md) | 1 |
-| [bbugyi200.athena.sase-27k.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27k.1.2/README.md) | [sase-27k.1.2](sase-27k.1.2.md) | 0 |
-| [bbugyi200.athena.sase-27k.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27k.1.3/README.md) | [sase-27k.1.3](sase-27k.1.3.md) | 0 |
-| [bbugyi200.athena.sase-27k.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27k.1.4/README.md) | [sase-27k.1.4](sase-27k.1.4.md) | 1 |
+| [bbugyi200.athena.sase-27k.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27k.1.2/README.md) | [sase-27k.1.2](sase-27k.1.2.md) | 1 |
+| [bbugyi200.athena.sase-27k.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27k.1.3/README.md) | [sase-27k.1.3](sase-27k.1.3.md) | 1 |
+| [bbugyi200.athena.sase-27k.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27k.1.4/README.md) | [sase-27k.1.4](sase-27k.1.4.md) | 2 |
 | [bbugyi200.athena.sase-27k.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27k.1.5/README.md) | [sase-27k.1.5](sase-27k.1.5.md) | 0 |
 | [bbugyi200.athena.sase-27k.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27k.1.6/README.md) | [sase-27k.1.6](sase-27k.1.6.md) | 0 |
 | [bbugyi200.athena.sase-27k.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27k.1.7/README.md) | [sase-27k.1.7](sase-27k.1.7.md) | 0 |
@@ -92,7 +92,10 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@542a5e4`](https://github.com/sase-org/sase-core/commit/542a5e417c87f9854662791965881be10ff44787) | feat(memory-reads): carry and query the target of a memory read | [sase-27k.1.1](sase-27k.1.1.md) | 2026-12-29 14:07:01 EST |
+| sase | [`98d53ce`](https://github.com/sase-org/sase/commit/98d53ceaa69c11bb1e46bc5914ba917550424feb) | fix(tui): stop idle git rechecks in the MEMORY lane | [sase-27k.1.2](sase-27k.1.2.md) | 2026-12-29 14:35:46 EST |
+| sase | [`130b6f7`](https://github.com/sase-org/sase/commit/130b6f727a71db10dfb2dc22167c5b00cb0daf2c) | feat(memory): resolve which project and checkout -p reads | [sase-27k.1.3](sase-27k.1.3.md) | 2026-12-29 16:35:04 EST |
 | sase-core | [`sase-core@df733e6`](https://github.com/sase-org/sase-core/commit/df733e6b1400b073562e3dc4231d45f9d4b887fd) | feat(memory-reads): summarize target reads and return outgoing ones | [sase-27k.1.4](sase-27k.1.4.md) | 2026-12-29 18:17:56 EST |
+| sase | [`7febfd4`](https://github.com/sase-org/sase/commit/7febfd49f332e3f157e2318e06aee559d17ca092) | feat(memory): read rows that name another project's memory | [sase-27k.1.4](sase-27k.1.4.md) | 2026-12-29 21:10:44 EST |
 
 <!-- sase:referenced-by:start -->
 

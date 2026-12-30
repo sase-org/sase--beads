@@ -23,6 +23,8 @@ readers: parse the target fields, credit each read to the memory's owner, and up
 
 [2026-12-29T23:16:51Z · sase-27k.1.4] Readers understand targeted rows; nothing writes them yet. sase-core: the target query now names each row's owner, returns the project's own reads of other memory, and returns per-file summaries. sase: the three target fields in both parsers, owner helpers, Memory panel summaries from the target query, sase memory log -p/--project with a Reads of other projects table, read reports and version lookups that use target_root then target_project, and home scope for home notes. Verified: sase tool run check green in sase (31a43f90244490affeb7fb5753e61199) and sase-core (5084610258b2d5a0d75c66678fbdf89c). On the real sase log, sase memory log output is byte-identical to the installed version (plain, --path, --agent, --include glossary) and the JSON only gains keys. Panel summary load, about 30,000 rows: median 479 ms, against 622 ms for the old parse alone. sase-core-revision.txt is at 542a5e41; the host moves it to the new sase-core commit when both repos are committed.
 
+[2026-12-30T02:09:40Z · sase-27k.1.4] PROPOSED FOLLOW-UP: Give two sase artifact link adopt-project value slots a completion kind or hint — tests/completion/test_kind_coverage.py::test_every_value_slot_is_kinded_choiced_or_hinted fails every time on clean master ffd082e23d with 'uncaptioned completion value slots: artifact/link/adopt-project:apply, artifact/link/adopt-project:former_key'. Commit 2e0c1fc1a5 added the command (src/sase/main/parser_artifact_link.py) without them. Fix: add a kind or value_hint for both slots in src/sase/completion/kinds.py. This is a true failure, not the load flake in sase-1pe, though sase tool run labels it FLAKY and names that bead. Found while repairing a rebase conflict; not caused by sase-27k.
+
 ## Dependencies
 
 - **Depends on:** [sase-27k.1.1](sase-27k.1.1.md) ✓ · ⧖ 2026-12-29
@@ -32,13 +34,14 @@ readers: parse the target fields, credit each read to the memory's owner, and up
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-27k.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27k.1.4/README.md) | [sase-27k.1.4](sase-27k.1.4.md) | 1 |
+| [bbugyi200.athena.sase-27k.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27k.1.4/README.md) | [sase-27k.1.4](sase-27k.1.4.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@df733e6`](https://github.com/sase-org/sase-core/commit/df733e6b1400b073562e3dc4231d45f9d4b887fd) | feat(memory-reads): summarize target reads and return outgoing ones | [sase-27k.1.4](sase-27k.1.4.md) | 2026-12-29 18:17:56 EST |
+| sase | [`7febfd4`](https://github.com/sase-org/sase/commit/7febfd49f332e3f157e2318e06aee559d17ca092) | feat(memory): read rows that name another project's memory | [sase-27k.1.4](sase-27k.1.4.md) | 2026-12-29 21:10:44 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -47,7 +50,9 @@ readers: parse the target fields, credit each read to the memory's owner, and up
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-27k.1.1][1] | See what the readers phase will be shown about core | 1 |
+| read-by | [agent:sase-27k.1.4][2] | Need the phase scope and design file | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27k.1.1/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27k.1.4/README.md
 
 <!-- sase:referenced-by:end -->
