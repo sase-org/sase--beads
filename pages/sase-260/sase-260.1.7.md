@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-260.1](sase-260.1.md) / sase-260.1.7
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-260--review](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-260.md) · **Assignee:** `sase-260.1.7` · **Size:** small
-**Created:** 2026-12-27 15:46:19 EST
+**Created:** 2026-12-27 15:46:19 EST · **Closed:** 2026-12-30 05:41:12 EST
 **Plan:** [202612/configured\_projects.md](https://github.com/sase-org/sase--plans/blob/main/202612/configured_projects.md)
 
 ## Description
@@ -21,6 +21,8 @@ rollout: check compatibility, add athena's projects to the shared chezmoi config
 
 [2026-12-30T10:38:41Z · sase-260.1.7--1] Monitored `just check` (d4207d99962b2b370e0fc320f3b392bb) passed cleanly (exit 0, verdict: pass, KNOWN 0 / FLAKY 0). Prepared host completion fell back solely due to `no_new_incomplete_coverage:chezmoi` from `accept: no-new`; submitting final declaration directly to commit both repositories and close sase-260.1.7.
 
+[2026-12-30T10:41:12Z · sase-260.1.7--1] Closed by explicit `sase stitch create -B close` after create_commit landed 0e9b1b082e ("docs(glossary): document configured projects in Sase Project and Project Tag"). The commit author requested bead completion after verifying the bead scope. Reopen with `sase bead open sase-260.1.7` if more work remains.
+
 ## Dependencies
 
 - **Depends on:** [sase-260.1.5](sase-260.1.5.md) ✓ · ⧖ 2026-12-27
@@ -30,13 +32,14 @@ rollout: check compatibility, add athena's projects to the shared chezmoi config
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-260.1.7](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-260.1.7.md) | [sase-260.1.7](sase-260.1.7.md) | 1 |
+| [bbugyi200.athena.sase-260.1.7](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-260.1.7.md) | [sase-260.1.7](sase-260.1.7.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`0e9b1b0`](https://github.com/sase-org/sase/commit/0e9b1b082e3bd3fe61b36f0e975db5ae450f17e4) | docs(glossary): document configured projects in Sase Project and Project Tag | [sase-260.1.7](sase-260.1.7.md) | 2026-12-30 05:40:20 EST |
+| chezmoi | [`chezmoi@a82faf2`](https://github.com/bbugyi200/dotfiles/commit/a82faf22eacf0a51c0fef46fd8b8dbed86f6ee08) | feat(sase): add athena's configured projects to shared sase.yml | [sase-260.1.7](sase-260.1.7.md) | 2026-12-30 05:41:32 EST |
 
 <!-- sase:referenced-by:start -->
 

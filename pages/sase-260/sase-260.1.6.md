@@ -20,7 +20,7 @@ projects_tab: show configured projects that are not set up here in the TUI Proje
 ## Dependencies
 
 - **Depends on:** [sase-260.1.4](sase-260.1.4.md) ✓ · ⧖ 2026-12-27
-- **Blocks:** [sase-260.1.7](sase-260.1.7.md) ◐ · ⧖ 2026-12-27
+- **Blocks:** [sase-260.1.7](sase-260.1.7.md) ✓ · ⧖ 2026-12-27
 
 ## Agents
 

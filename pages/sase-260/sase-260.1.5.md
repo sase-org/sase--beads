@@ -20,7 +20,7 @@ menu: offer configured projects in the + menu, shell and editor completion, and 
 ## Dependencies
 
 - **Depends on:** [sase-260.1.4](sase-260.1.4.md) ✓ · ⧖ 2026-12-27
-- **Blocks:** [sase-260.1.7](sase-260.1.7.md) ◐ · ⧖ 2026-12-27
+- **Blocks:** [sase-260.1.7](sase-260.1.7.md) ✓ · ⧖ 2026-12-27
 
 ## Agents
 
