@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-29b
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** medium
-**Created:** 2026-12-30 11:54:13 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-29b` · **Size:** medium
+**Created:** 2026-12-30 11:54:13 EST · **Closed:** 2026-12-30 12:42:59 EST
 
 <!-- sase:links:start -->
 
@@ -69,9 +69,27 @@ A done close without a return is refused while you are still alive. One without 
 
 Before you recommend or plan anything that touches a linked task, check for its approved plans with `sase bead read <bead> -r "<why>"`. A row may omit a plan or predate its approval. Open a plan with `sase artifact read -p <project> <plan ref> "<why>"`.
 
+## Notes
+
+[2026-12-30T17:10:26Z · bryanbugyi34@gmail.com] NO COMMIT (unexplained): ended at agent killed (agent sase-29b)
+
+[2026-12-30T17:42:59Z · sase-29b] Report written and registered: research:202612/auto_directive_roles_and_remaining_work.md, with two rendered figures. Checked at sase eebc94df25: every accepted directive spelling, all four gate kinds, a project-config override, the decision log, and prompt history on three machines. Added evidence to sase-1oc and sase-1jh. Answer recorded on the Bob task. No SASE code changed.
+
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["sase-29b: What roles can the `%auto` directive currently configure? I know we made some improvements to this directive the last time I touched it, but I can’t remember w… [open]"]
+    n0["sase-29b: What roles can the `%auto` directive currently configure? I know we made some improvements to this directive the last time I touched it, but I can’t remember w… [closed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-29b](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29b/README.md) | [sase-29b](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase--research | [`sase--research@4ffe9b0`](https://github.com/sase-org/sase--research/commit/4ffe9b0f7d6fd05bc0dbee919b71915ea27c8fe1) | docs(research): answer which roles %auto sets and what work remains | [sase-29b](README.md) | 2026-12-30 12:43:47 EST |
