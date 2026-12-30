@@ -58,10 +58,11 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-27r](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-27r.md) | [sase-27r](README.md) | 1 |
+| [bbugyi200.athena.sase-27r](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-27r.md) | [sase-27r](README.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`f983f5d`](https://github.com/sase-org/sase/commit/f983f5dd80272b902b3b49fad40ffd5b27221af7) | docs(memory): record the Telegram @all read-only command rule and /capacity | [sase-27r](README.md) | 2026-12-30 05:10:41 EST |
+| sase-telegram | [`sase-telegram@9204318`](https://github.com/sase-org/sase-telegram/commit/9204318f3d3c68766022881966a8ec6e9266ba3d) | feat(telegram): add /capacity and allow read-only commands with @all | [sase-27r](README.md) | 2026-12-30 05:13:13 EST |
