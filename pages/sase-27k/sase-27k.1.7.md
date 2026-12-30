@@ -20,7 +20,7 @@ view: let `sase memory read -p` print a project's own rules without the SASE tex
 ## Dependencies
 
 - **Depends on:** [sase-27k.1.6](sase-27k.1.6.md) ✓ · ⧖ 2026-12-29
-- **Blocks:** [sase-27k.1.8](sase-27k.1.8.md) ◐ · ⧖ 2026-12-29
+- **Blocks:** [sase-27k.1.8](sase-27k.1.8.md) ✓ · ⧖ 2026-12-29
 
 ## Agents
 
@@ -33,3 +33,15 @@ view: let `sase memory read -p` print a project's own rules without the SASE tex
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`9c11c0f`](https://github.com/sase-org/sase/commit/9c11c0fed03ec7bd80efdaaed02401638d409f40) | feat(memory): print another project's rules through a trimmed AGENTS.md view | [sase-27k.1.7](sase-27k.1.7.md) | 2026-12-30 01:47:35 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-27k.1.7][1] | Verify all acceptance criteria before closing | 3 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27k.1.7/README.md
+
+<!-- sase:referenced-by:end -->
