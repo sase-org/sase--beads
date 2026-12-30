@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-28c
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** medium
-**Created:** 2026-12-29 19:27:56 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-28c` · **Size:** medium
+**Created:** 2026-12-29 19:27:56 EST · **Closed:** 2026-12-29 19:48:52 EST
 
 ## Bob Task
 
@@ -49,9 +49,25 @@ sase bead return <this-bead-id> -o partial -s '<one line, at most 160 characters
 
 A done close without a return is refused while you are still alive. One without an answer is refused too, and shows as Failed (`no answer`).
 
+## Notes
+
+[2026-12-30T00:48:52Z · sase-28c] Report written and registered: research:202612/generic_agent_roles.md, with a measured chart and a rendered design diagram. Checked against sase at ffd082e23d, the approved sase-286.1 plan, a project-config test, and two weeks of athena agent records. Answer recorded on the Bob task. No SASE code changed.
+
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["sase-28c: I’m thinking about working the “Make new \"coder\" role introduced by sase generic!” task. Wdyt about this? Is this a good idea? If not, how would you approach t… [open]"]
+    n0["sase-28c: I’m thinking about working the “Make new \"coder\" role introduced by sase generic!” task. Wdyt about this? Is this a good idea? If not, how would you approach t… [closed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.kellys\_mbp.sase-28c](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.kellys_mbp.sase-28c/README.md) | [sase-28c](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase--research | [`sase--research@d947e36`](https://github.com/sase-org/sase--research/commit/d947e3637db3136107ac9a553a0de7bf443e16d6) | docs(research): assess making the coder role generic | [sase-28c](README.md) | 2026-12-29 19:52:17 EST |
