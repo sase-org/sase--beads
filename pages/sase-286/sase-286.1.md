@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/role_queue_weights.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/role_queue_weights.md
 
@@ -47,8 +47,10 @@ The Bob Task section of sase-286 is the current version.
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-28c][1] | Confirm phases still open before publishing | 2 |
+| read-by | [agent:sase-286.1.2][1] | Need epic notes | 1 |
+| read-by | [agent:sase-28c][2] | Confirm phases still open before publishing | 2 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-28c/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-286.1.2/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-28c/README.md
 
 <!-- sase:referenced-by:end -->

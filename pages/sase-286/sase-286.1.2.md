@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-286.1](sase-286.1.md) / sase-286.1.2
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-286--review](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-286.md) · **Assignee:** `sase-286.1.2` · **Size:** medium
-**Created:** 2026-12-29 18:30:47 EST
+**Created:** 2026-12-29 18:30:47 EST · **Closed:** 2026-12-30 02:24:58 EST
 **Plan:** [202612/role\_queue\_weights.md](https://github.com/sase-org/sase--plans/blob/main/202612/role_queue_weights.md)
 
 ## Description
@@ -17,10 +17,12 @@ roles: add `queue.role_weights`, apply it when a session first becomes a coder, 
 
 [2026-12-30T07:22:37Z · sase-286.1.2] Verified: every lint gate in run 3b28fa0d passed; 74,082 scoped tests passed with only the sase-1ry flake failing. After that run only tests/test_queue_role_weight_turns.py changed: it passed 3 of 3, and ruff, mypy, test-waits, fmt-check and symvision were rerun clean. Agents/clans/capacity-inspector screenshots: 36 unchanged. For the panel phase: a Weight field written as %q(w=...) into the coder prompt already wins (own process and in-process); resolve_turn_queue_weight also takes panel_weight. The docs precedence table in runner-slots.md still needs the Weight-field row. The host restart and retry paths now pass the role too (SASE_QUEUE_WEIGHT_ROLE).
 
+[2026-12-30T07:24:58Z · sase-286.1.2] Closed by explicit `sase stitch create -B close` after create_commit landed ee7da25fdc ("feat(queue): give coders, phases, and landers their own weight"). The commit author requested bead completion after verifying the bead scope. Reopen with `sase bead open sase-286.1.2` if more work remains.
+
 ## Dependencies
 
 - **Depends on:** [sase-286.1.1](sase-286.1.1.md) ✓ · ⧖ 2026-12-29
-- **Blocks:** [sase-286.1.3](sase-286.1.3.md) ◐ · ⧖ 2026-12-29
+- **Blocks:** [sase-286.1.3](sase-286.1.3.md) ✓ · ⧖ 2026-12-29
 
 ## Agents
 
@@ -40,8 +42,10 @@ roles: add `queue.role_weights`, apply it when a session first becomes a coder, 
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-28c][1] | Current status before reporting | 2 |
+| read-by | [agent:sase-286.1.2][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-28c][2] | Current status before reporting | 2 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-28c/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-286.1.2/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-28c/README.md
 
 <!-- sase:referenced-by:end -->

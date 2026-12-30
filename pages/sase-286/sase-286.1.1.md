@@ -19,7 +19,7 @@ admission: in sase-core, lift a per-launch budget to the agent's own weight so i
 
 ## Dependencies
 
-- **Blocks:** [sase-286.1.2](sase-286.1.2.md) ◐ · ⧖ 2026-12-29
+- **Blocks:** [sase-286.1.2](sase-286.1.2.md) ✓ · ⧖ 2026-12-29
 
 ## Agents
 
@@ -41,9 +41,11 @@ admission: in sase-core, lift a per-launch budget to the agent's own weight so i
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-286.1.1--3][1] | Check assigned bead scope and acceptance criteria before finalization | 1 |
-| read-by | [agent:sase-28c][2] | Current status before reporting | 2 |
+| read-by | [agent:sase-286.1.2][2] | Need upstream phase notes | 2 |
+| read-by | [agent:sase-28c][3] | Current status before reporting | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-286.1.1.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-28c/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-286.1.2/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-28c/README.md
 
 <!-- sase:referenced-by:end -->

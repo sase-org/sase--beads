@@ -13,7 +13,7 @@ switch: change every number that is written in capacity units, then switch the t
 
 ## Dependencies
 
-- **Depends on:** [sase-286.1.3](sase-286.1.3.md) ◐ · ⧖ 2026-12-29
+- **Depends on:** [sase-286.1.3](sase-286.1.3.md) ✓ · ⧖ 2026-12-29
 
 ## Agents
 
