@@ -73,10 +73,11 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-27t](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-27t.md) | [sase-27t](README.md) | 1 |
+| [bbugyi200.athena.sase-27t](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-27t.md) | [sase-27t](README.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@d443648`](https://github.com/sase-org/sase-core/commit/d443648d2145c3396c678cda07f2b4691757c98a) | fix(sase-block): set the model only from macro bodies and settle refused launches | [sase-27t](README.md) | 2026-12-30 08:37:10 EST |
+| sase | [`79aee8b`](https://github.com/sase-org/sase/commit/79aee8b36fb917c0b482a412757d97a0ab8b22ee) | fix(bead): pick the worker's model from macro bodies and record refused launches | [sase-27t](README.md) | 2026-12-30 08:38:31 EST |
