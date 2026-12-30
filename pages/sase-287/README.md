@@ -72,10 +72,11 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-287](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-287.md) | [sase-287](README.md) | 1 |
+| [bbugyi200.athena.sase-287](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-287.md) | [sase-287](README.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`9e4cc61`](https://github.com/sase-org/sase/commit/9e4cc6194dbf8595f97bdd19f4aefc6ff3fa750a) | feat(notifications): record the run's model and effort on agent notices | [sase-287](README.md) | 2026-12-30 07:33:58 EST |
+| sase-telegram | [`sase-telegram@0a36d9b`](https://github.com/sase-org/sase-telegram/commit/0a36d9b7484f13f10ba513805969bcd6e352b642) | feat(formatting): show model@effort in message titles | [sase-287](README.md) | 2026-12-30 07:34:51 EST |
