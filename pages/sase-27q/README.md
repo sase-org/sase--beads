@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-27q
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
-**Created:** 2026-12-29 13:32:49 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-27q` · **Size:** large
+**Created:** 2026-12-29 13:32:49 EST · **Closed:** 2026-12-29 20:51:15 EST
 
 ## Bob Task
 
@@ -42,9 +42,25 @@ sase bead return <this-bead-id> -o done -s '<one line, at most 160 characters>' 
 
 When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcomes are done, partial, or declined.
 
+## Notes
+
+[2026-12-30T01:51:15Z · sase-27q--code] Verified in sase-research-artifacts: sase tool run check (ruff, mypy, 229 passed), just test-wheel (4 passed), expansion audit across default/image/diagrams/both/image+diagrams=false (3/5/5/5/5 agents, guide once only when diagrams=true, linker image/diagram preservation active with pass off), and host real-plugin swarm launch test (4 passed).
+
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["sase-27q: Stop micro-managing the `#research_swarm` macro's diagram creation! [open]"]
+    n0["sase-27q: Stop micro-managing the `#research_swarm` macro's diagram creation! [closed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-27q](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-27q.md) | [sase-27q](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-research-artifacts | [`sase-research-artifacts@476d799`](https://github.com/sase-org/sase-research-artifacts/commit/476d799ecb77277bb0ea49cc35b178365baebbbe) | feat(research-swarm): let the lead choose visuals and make diagrams opt-in | [sase-27q](README.md) | 2026-12-29 20:52:22 EST |
