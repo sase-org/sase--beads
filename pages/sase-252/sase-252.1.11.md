@@ -44,9 +44,11 @@ switch: write the rebooting guide in the docs and point the reboot alias on athe
 | read-by | [agent:sase-23j.1.3--2][1] | Size up the reboot phases for the release question | 1 |
 | read-by | [agent:sase-252.1.5.1.land][2] | Check whether the guide follow-up is already that phase's scope | 1 |
 | read-by | [agent:sase-252.1.9.1.land][3] | Where the follow-ups could go | 1 |
+| read-by | [agent:sase-252.1.land][4] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.land/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.9.1.land/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-252.1.land.md
 
 <!-- sase:referenced-by:end -->

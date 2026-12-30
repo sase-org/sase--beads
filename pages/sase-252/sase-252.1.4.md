@@ -47,9 +47,11 @@ records: when an agent or watched command is told to exit and nobody asked for i
 | read-by | [agent:sase-23j.1.3--2][1] | Size up the reboot phases for the release question | 1 |
 | read-by | [agent:sase-252.1.4][2] | Need the phase scope and design file | 1 |
 | read-by | [agent:sase-252.1.6][3] | Earlier phase notes: what commands phase inherits | 1 |
+| read-by | [agent:sase-252.1.land][4] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.4/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.6/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-252.1.land.md
 
 <!-- sase:referenced-by:end -->

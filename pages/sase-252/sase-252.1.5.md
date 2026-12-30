@@ -40,11 +40,13 @@ waiters: add the startup step and recovery job, and start agents that had not be
 | read-by | [agent:sase-252.1.5.1.2][3] | Need parent phase context | 1 |
 | read-by | [agent:sase-252.1.5.1.land][4] | Need the parent link | 2 |
 | read-by | [agent:sase-252.1.6][5] | What waiters delivered, for commands | 2 |
+| read-by | [agent:sase-252.1.land][6] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.1/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.2/README.md
 [4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.land/README.md
 [5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.6/README.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-252.1.land.md
 
 <!-- sase:referenced-by:end -->

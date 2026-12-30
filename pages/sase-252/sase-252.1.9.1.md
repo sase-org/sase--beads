@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/tui_reboot.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/tui_reboot.md
 
@@ -72,12 +72,14 @@ FOLLOW-UPS: narrow detail panels -> new sase-28a. Session and planner PNG flake 
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-252.1.9.1.3][1] | epic decisions and notes | 1 |
 | read-by | [agent:sase-252.1.9.1.land][2] | Review bead changes | 6 |
-| read-by | [agent:sase-260.1.4][3] | Confirm the import-budget failure is recorded there | 1 |
-| read-by | [agent:sase-26s.1.land][4] | Landing sase-26s.1: is the red TUI import budget or the test_configured failure already recorded here | 1 |
+| read-by | [agent:sase-252.1.land][3] | Need nested epic close notes for landing sase-252.1 | 1 |
+| read-by | [agent:sase-260.1.4][4] | Confirm the import-budget failure is recorded there | 1 |
+| read-by | [agent:sase-26s.1.land][5] | Landing sase-26s.1: is the red TUI import budget or the test_configured failure already recorded here | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.9.1.3/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.9.1.land/README.md
-[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-260.1.4/README.md
-[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26s.1.land/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-252.1.land.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-260.1.4/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26s.1.land/README.md
 
 <!-- sase:referenced-by:end -->

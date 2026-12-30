@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/recover_waiting_agents.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 11 automatic references — see [Referenced By](#referenced-by)._
+_Plus 12 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/recover_waiting_agents.md
 
@@ -73,6 +73,7 @@ FOLLOW-UPS:
 | read-by | [agent:sase-252.1.5.1.8][9] | Parent epic decisions and phase notes | 1 |
 | read-by | [agent:sase-252.1.5.1.land][10] | Need the epic scope, children, and linked plan file | 3 |
 | read-by | [agent:sase-252.1.6][11] | Child epic layout and notes for the recovery record | 1 |
+| read-by | [agent:sase-252.1.land][12] | Need nested epic close notes for landing sase-252.1 | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.1/README.md
@@ -85,5 +86,6 @@ FOLLOW-UPS:
 [9]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.8/README.md
 [10]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.land/README.md
 [11]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.6/README.md
+[12]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-252.1.land.md
 
 <!-- sase:referenced-by:end -->

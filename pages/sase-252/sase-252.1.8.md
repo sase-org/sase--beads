@@ -37,9 +37,11 @@ reboot: add the preview, confirmation, password-first step, commit wait, pausing
 | read-by | [agent:sase-23j.1.3--2][1] | Size up the reboot phases for the release question | 1 |
 | read-by | [agent:sase-252.1.10][2] | See what the reboot command phase left for the VM proof | 1 |
 | read-by | [agent:sase-252.1.8.1.land--code][3] | Confirm auto-closed status | 3 |
+| read-by | [agent:sase-252.1.land][4] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.10/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-252.1.8.1.land.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-252.1.land.md
 
 <!-- sase:referenced-by:end -->
