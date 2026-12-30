@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / sase-286
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-286` · **Size:** large
 **Created:** 2026-12-29 18:00:22 EST
 
 <!-- sase:links:start -->
@@ -13,8 +13,12 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | related | [bead:sase-281][1] | sase-286 — mentions → sase-281 |
+| related | [bead:sase-28e][2] | sase-28e — mentions → sase-286 |
+
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-281/README.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-28e/README.md
 
 <!-- sase:links:end -->
 
@@ -23,6 +27,10 @@
 Can you help me implement the best possible (without overdoing it) version of the solution recommended by “I think I would like to implement these suggestions and then use them to correct a flaw in the way that I model capacity. Wdyt about this? Is this a good idea?…” (bead:sase-281)!  
 Task: sase.md#^queue-4x-cap · in sase ‹ dev ‹ life  
 Created: 2026-12-29
+
+### Notes
+
+- 2026-12-29 18:28 — I forgot to mention that I do not agree with the previous agent's suggestion that large phases in an epic use the same weight of 4 as other phases. They are planner agents, so they should have a weight of 1 (if they propose a tale, the coder agent will use a weight of 4). The epic lander should correct this before landing.
 
 ## Linked Tasks
 
@@ -52,9 +60,61 @@ sase bead return <this-bead-id> -o done -s '<one line, at most 160 characters>' 
 
 When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcomes are done, partial, or declined.
 
+## Notes
+
+[2026-12-29T23:32:23Z · bob-dispatch] Bob task updated
+
+\```text
++ Note: I forgot to mention that I do not agree with the previous agent's suggestion that large phases in an epic use the same weight of 4 as other phases. They are planner agents, so they should have a weight of 1 (if they propose a tale, the coder agent will use a weight of 4). The epic lander should correct this before landing.
+\```
+
+The Bob Task section is the current version.
+
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["sase-286: Can you help me implement the best possible (without overdoing it) version of the solution recommended by “I think I would like to implement these suggestions… [open]"]
+    n0["sase-286: Can you help me implement the best possible (without overdoing it) version of the solution recommended by “I think I would like to implement these suggestions… [in_progress]"]
+    n1["sase-286.1: Let coders, phases, and landers weigh more than planners [in_progress]"]
+    n2["sase-286.1.1: A budget below an agent's weight means \"run alone\" [in_progress]"]
+    n3["sase-286.1.2: Role weights from config, kept for the whole session [in_progress]"]
+    n4["sase-286.1.3: Weight row in Custom Approval and `sase bead work --weight` [in_progress]"]
+    n5["sase-286.1.4: Switch athena, apollo, and the Mac to 4x units [in_progress]"]
+    n0 --> n1
+    n1 --> n2
+    n1 --> n3
+    n1 --> n4
+    n1 --> n5
+    n2 -.-> n3
+    n3 -.-> n4
+    n4 -.-> n5
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-286](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-286.md) | [sase-286](README.md) | 0 |
+| [bbugyi200.athena.sase-286.1.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-286.1.1.md) | [sase-286.1.1](sase-286.1.1.md) | 1 |
+| [bbugyi200.athena.sase-286.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-286.1.2/README.md) | [sase-286.1.2](sase-286.1.2.md) | 0 |
+| [bbugyi200.athena.sase-286.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-286.1.3/README.md) | [sase-286.1.3](sase-286.1.3.md) | 0 |
+| [bbugyi200.athena.sase-286.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-286.1.4/README.md) | [sase-286.1.4](sase-286.1.4.md) | 0 |
+| [bbugyi200.athena.sase-286.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-286.1.land/README.md) | [sase-286.1](sase-286.1.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@5307ec6`](https://github.com/sase-org/sase-core/commit/5307ec6b6e25d865977fad8a887bc683807b4a26) | feat(runner-capacity): lift small launch budgets to weight and add role weight resolver | [sase-286.1.1](sase-286.1.1.md) | 2026-12-29 23:30:09 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-28c][1] | This task introduces the coder role that the question asks about | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-28c/README.md
+
+<!-- sase:referenced-by:end -->

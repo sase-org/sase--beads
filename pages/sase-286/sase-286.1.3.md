@@ -15,3 +15,21 @@ panel: let the reviewer override the weight of a coder or a whole epic, and show
 
 - **Depends on:** [sase-286.1.2](sase-286.1.2.md) ◐ · ⧖ 2026-12-29
 - **Blocks:** [sase-286.1.4](sase-286.1.4.md) ◐ · ⧖ 2026-12-29
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-286.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-286.1.3/README.md) | [sase-286.1.3](sase-286.1.3.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-28c][1] | Scope and status of the coder role work | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-28c/README.md
+
+<!-- sase:referenced-by:end -->

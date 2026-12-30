@@ -15,3 +15,21 @@ roles: add `queue.role_weights`, apply it when a session first becomes a coder, 
 
 - **Depends on:** [sase-286.1.1](sase-286.1.1.md) ◐ · ⧖ 2026-12-29
 - **Blocks:** [sase-286.1.3](sase-286.1.3.md) ◐ · ⧖ 2026-12-29
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-286.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-286.1.2/README.md) | [sase-286.1.2](sase-286.1.2.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-28c][1] | Current status before reporting | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-28c/README.md
+
+<!-- sase:referenced-by:end -->
