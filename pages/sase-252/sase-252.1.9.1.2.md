@@ -43,8 +43,10 @@ return: show one line above the agent list after a restart until it is dealt wit
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-252.1.9.1.2][1] | Review current phase notes, including the narrow layout proposal, before closing | 3 |
 | read-by | [agent:sase-252.1.9.1.3][2] | prior phase notes | 1 |
+| read-by | [agent:sase-252.1.9.1.land][3] | Need the child scope and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.9.1.2/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.9.1.3/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.9.1.land/README.md
 
 <!-- sase:referenced-by:end -->

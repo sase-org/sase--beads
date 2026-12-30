@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/seamless_reboots.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 16 automatic references — see [Referenced By](#referenced-by)._
+_Plus 17 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/seamless_reboots.md
 
@@ -73,11 +73,21 @@ WATCH: the lander of sase-252.1.9.1 closed its bead before its commit landed. It
 
 [2026-12-30T04:55:28Z · sase-252.1.9.1.land] DISCOVERED ISSUE: More evidence for note 9. tests/test_reboot_claims_cleanup.py::test_a_pinned_claim_stays_and_stays_pinned also fails every time on apollo at 94034e7910, and passes in the Master Gate (fleet-4p--2, note 5 on sase-252.1.9.1). The test and its code are from sase-252.1.5.1.5, not from the TUI epic.
 
+[2026-12-30T08:18:33Z · sase-252.1.land] DISCOVERED ISSUE: tests/test_reboot_terminal.py can hang the whole test suite. Its answering threads wait only 5 seconds for the prompt (_read_until). If the preview is slower on a busy
+
+… and 582 more characters
+
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-252.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.land/README.md) | [sase-252.1](sase-252.1.md) | 0 |
+| [bbugyi200.athena.sase-252.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.land/README.md) | [sase-252.1](sase-252.1.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`548d7cf`](https://github.com/sase-org/sase/commit/548d7cfc245300ea55552169348e840a2c16a0c2) | docs(memory): record that a stop needs a request | [sase-252.1](sase-252.1.md) | 2026-12-30 03:23:58 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -98,9 +108,10 @@ WATCH: the lander of sase-252.1.9.1 closed its bead before its commit landed. It
 | read-by | [agent:sase-252.1.7.1.land][10] | Need the containing epic's scope for the parent phase check | 4 |
 | read-by | [agent:sase-252.1.8.1.land--code][11] | Verify parent epic sase-252.1 remains open while closing child phase sase-252.1.8 | 3 |
 | read-by | [agent:sase-252.1.9.1.3][12] | Decisions that govern bulk continuation | 1 |
-| read-by | [agent:sase-264.1.5--2][13] | Check whether it tracks the reboot e2e power-cut failure | 1 |
-| read-by | [agent:sase-26s.1.land][14] | Landing sase-26s.1: is the red TUI import budget or the test_configured failure already recorded here | 1 |
-| read-by | [agent:toobig-e6.facts.0][15] | Need the epic scope for a flaky reboot replay test | 2 |
+| read-by | [agent:sase-252.1.9.1.land][13] | Confirm the containing epic stays open | 2 |
+| read-by | [agent:sase-264.1.5--2][14] | Check whether it tracks the reboot e2e power-cut failure | 1 |
+| read-by | [agent:sase-26s.1.land][15] | Landing sase-26s.1: is the red TUI import budget or the test_configured failure already recorded here | 1 |
+| read-by | [agent:toobig-e6.facts.0][16] | Need the epic scope for a flaky reboot replay test | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.research.sase-254.cld/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md
@@ -114,8 +125,9 @@ WATCH: the lander of sase-252.1.9.1 closed its bead before its commit landed. It
 [10]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.7.1.land/README.md
 [11]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-252.1.8.1.land.md
 [12]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.9.1.3/README.md
-[13]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-264.1.5.md
-[14]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26s.1.land/README.md
-[15]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.toobig-e6.facts.0/README.md
+[13]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.9.1.land/README.md
+[14]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-264.1.5.md
+[15]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26s.1.land/README.md
+[16]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.toobig-e6.facts.0/README.md
 
 <!-- sase:referenced-by:end -->

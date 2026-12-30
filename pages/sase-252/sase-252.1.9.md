@@ -33,7 +33,9 @@ tui: add Reboot to the Q menu and command palette, the preview and live checklis
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-23j.1.3--2][1] | Size up the reboot phases for the release question | 1 |
+| read-by | [agent:sase-252.1.9.1.land][2] | Need the parent link and scope | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.9.1.land/README.md
 
 <!-- sase:referenced-by:end -->

@@ -26,13 +26,14 @@ switch: write the rebooting guide in the docs and point the reboot alias on athe
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-252.1.11](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-252.1.11.md) | [sase-252.1.11](sase-252.1.11.md) | 1 |
+| [bbugyi200.athena.sase-252.1.11](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-252.1.11.md) | [sase-252.1.11](sase-252.1.11.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`cf821f3`](https://github.com/sase-org/sase/commit/cf821f3a8d6942c1fac776b60d1d7e0887ddb3c3) | docs(reboot): add rebooting-a-machine guide and cross-links | [sase-252.1.11](sase-252.1.11.md) | 2026-12-29 22:38:57 EST |
+| chezmoi | [`chezmoi@b577c9f`](https://github.com/bbugyi200/dotfiles/commit/b577c9f7257038408910ed595ac42e9405566596) | feat(shell): route reboot to sase reboot on athena | [sase-252.1.11](sase-252.1.11.md) | 2026-12-29 22:41:04 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -42,8 +43,10 @@ switch: write the rebooting guide in the docs and point the reboot alias on athe
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-23j.1.3--2][1] | Size up the reboot phases for the release question | 1 |
 | read-by | [agent:sase-252.1.5.1.land][2] | Check whether the guide follow-up is already that phase's scope | 1 |
+| read-by | [agent:sase-252.1.9.1.land][3] | Where the follow-ups could go | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-23j.1.3.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.5.1.land/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.9.1.land/README.md
 
 <!-- sase:referenced-by:end -->

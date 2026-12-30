@@ -6,6 +6,20 @@
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `research.sase-252.plan` · **Size:** large
 **Created:** 2026-12-26 10:48:30 EST
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/seamless_reboots.md][1] | approved plan for this task |
+
+_Plus 6 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202612/seamless_reboots.md
+
+<!-- sase:links:end -->
+
 ## Bob Task
 
 Add support for seemless reboots from sase TUI (and command-line)!  
@@ -185,7 +199,7 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.sase-252.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.1/README.md) | [sase-252.1.1](sase-252.1.1.md) | 1 |
 | [bbugyi200.athena.sase-252.1.10](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.10/README.md) | [sase-252.1.10](sase-252.1.10.md) | 1 |
-| [bbugyi200.athena.sase-252.1.11](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-252.1.11.md) | [sase-252.1.11](sase-252.1.11.md) | 1 |
+| [bbugyi200.athena.sase-252.1.11](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-252.1.11.md) | [sase-252.1.11](sase-252.1.11.md) | 2 |
 | [bbugyi200.athena.sase-252.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.2/README.md) | [sase-252.1.2](sase-252.1.2.md) | 2 |
 | [bbugyi200.athena.sase-252.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.3/README.md) | [sase-252.1.3](sase-252.1.3.md) | 1 |
 | [bbugyi200.athena.sase-252.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.4/README.md) | [sase-252.1.4](sase-252.1.4.md) | 1 |
@@ -226,7 +240,7 @@ flowchart TD
 | [bbugyi200.athena.sase-252.1.9.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.9.1.2/README.md) | [sase-252.1.9.1.2](sase-252.1.9.1.2.md) | 1 |
 | [bbugyi200.athena.sase-252.1.9.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.9.1.3/README.md) | [sase-252.1.9.1.3](sase-252.1.9.1.3.md) | 1 |
 | [bbugyi200.athena.sase-252.1.9.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.9.1.land/README.md) | [sase-252.1.9.1](sase-252.1.9.1.md) | 2 |
-| [bbugyi200.athena.sase-252.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.land/README.md) | [sase-252.1](sase-252.1.md) | 0 |
+| [bbugyi200.athena.sase-252.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.land/README.md) | [sase-252.1](sase-252.1.md) | 1 |
 
 ## Commits
 
@@ -283,7 +297,7 @@ flowchart TD
 | sase--plans | [`sase--plans@95e3067`](https://github.com/sase-org/sase--plans/commit/95e3067eed4bc2895cfbd11d676e88e5517c9048) | chore(plans): mark planned\_reboot epic plan done | [sase-252.1.8.1](sase-252.1.8.1.md) | 2026-12-28 23:48:30 EST |
 | sase | [`4456040`](https://github.com/sase-org/sase/commit/4456040133a1a0e033c579590429cb6ab453c41f) | feat(tui): show local reboot recovery and jump to affected agent turns | [sase-252.1.9.1.2](sase-252.1.9.1.2.md) | 2026-12-29 01:11:42 EST |
 
-… and 6 more commits
+… and 8 more commits
 
 <!-- sase:referenced-by:start -->
 
