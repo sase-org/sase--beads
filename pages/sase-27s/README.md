@@ -2,9 +2,23 @@
 
 [Bead Pages](../README.md) / sase-27s
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-27s` · **Size:** large
 **Created:** 2026-12-29 14:11:53 EST
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/strand_recovery_false_alarm.md][1] | approved plan for this task |
+| related | [bead:sase-28x][2] | Same incident; sase-27s made the recovery unneeded and quiet but left this lookup alone |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202612/strand_recovery_false_alarm.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-28x/README.md
+
+<!-- sase:links:end -->
 
 ## Bob Task
 
@@ -50,5 +64,17 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["sase-27s: Fix issue that caused the `dev-3w.1.2` sase agent to fail on my apollo machine! [open]"]
+    n0["sase-27s: Fix issue that caused the `dev-3w.1.2` sase agent to fail on my apollo machine! [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-27s](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-27s.md) | [sase-27s](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@c8f0ed5`](https://github.com/sase-org/sase-core/commit/c8f0ed578ed18debd5ee119d87154f53b1f8f914) | fix(agent-index): sign rows from before the scan and let a late root step aside | [sase-27s](README.md) | 2026-12-30 07:26:59 EST |
