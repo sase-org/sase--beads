@@ -202,9 +202,9 @@ flowchart TD
 | [bbugyi200.athena.sase-26h.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.4/README.md) | [sase-26h.1.4](sase-26h.1.4.md) | 1 |
 | [bbugyi200.athena.sase-26h.1.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26h.1.5.md) | [sase-26h.1.5](sase-26h.1.5.md) | 2 |
 | [bbugyi200.athena.sase-26h.1.6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26h.1.6.md) | [sase-26h.1.6](sase-26h.1.6.md) | 2 |
-| [bbugyi200.athena.sase-26h.1.7](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26h.1.7.md) | [sase-26h.1.7](sase-26h.1.7.md) | 0 |
+| [bbugyi200.athena.sase-26h.1.7](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26h.1.7.md) | [sase-26h.1.7](sase-26h.1.7.md) | 1 |
 | [bbugyi200.athena.sase-26h.1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.8/README.md) | [sase-26h.1.8](sase-26h.1.8.md) | 1 |
-| [bbugyi200.athena.sase-26h.1.9](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26h.1.9.md) | [sase-26h.1.9](sase-26h.1.9.md) | 2 |
+| [bbugyi200.athena.sase-26h.1.9](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26h.1.9.md) | [sase-26h.1.9](sase-26h.1.9.md) | 1 |
 | [bbugyi200.athena.sase-26h.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.land/README.md) | [sase-26h.1](sase-26h.1.md) | 0 |
 
 ## Commits
@@ -220,7 +220,7 @@ flowchart TD
 | sase-core | [`sase-core@9ce1292`](https://github.com/sase-org/sase-core/commit/9ce129289ab4e721d1637eb3fd674c3554360370) | feat(bead): keep the items a settled run left false | [sase-26h.1.6](sase-26h.1.6.md) | 2026-12-29 12:41:56 EST |
 | sase | [`76f3637`](https://github.com/sase-org/sase/commit/76f363709a00135ad1a92a53a1f5beb3e7025ee3) | feat(axe): recheck a standing run, settle it, and apply the brakes | [sase-26h.1.6](sase-26h.1.6.md) | 2026-12-29 14:14:12 EST |
 | sase | [`d3ffaec`](https://github.com/sase-org/sase/commit/d3ffaec571d70fab57dd8ee95fda00242792e614) | feat(axe): let a person review each run of a standing task | [sase-26h.1.9](sase-26h.1.9.md) | 2026-12-29 17:19:39 EST |
-| sase-bob | [`sase-bob@f455b47`](https://github.com/bobs-org/sase-bob/commit/f455b47ad6c05c3407ae3d3a513dcea0c368af90) | feat(standing): make the Bob task for a reviewed run of a standing task | [sase-26h.1.9](sase-26h.1.9.md) | 2026-12-29 17:21:10 EST |
+| sase | [`dce76e1`](https://github.com/sase-org/sase/commit/dce76e1bf6aa2d271b66ccd1e6b9dc30d63e2aa3) | feat(axe): check or start a standing task on request | [sase-26h.1.7](sase-26h.1.7.md) | 2026-12-29 20:15:03 EST |
 
 <!-- sase:referenced-by:start -->
 

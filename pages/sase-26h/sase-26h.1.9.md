@@ -54,14 +54,13 @@ Close event: sase-26h.1:000136:issue_closed:sase-26h.1.9:a8964ad3b26afba20d6627c
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-26h.1.9](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26h.1.9.md) | [sase-26h.1.9](sase-26h.1.9.md) | 2 |
+| [bbugyi200.athena.sase-26h.1.9](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26h.1.9.md) | [sase-26h.1.9](sase-26h.1.9.md) | 1 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`d3ffaec`](https://github.com/sase-org/sase/commit/d3ffaec571d70fab57dd8ee95fda00242792e614) | feat(axe): let a person review each run of a standing task | [sase-26h.1.9](sase-26h.1.9.md) | 2026-12-29 17:19:39 EST |
-| sase-bob | [`sase-bob@f455b47`](https://github.com/bobs-org/sase-bob/commit/f455b47ad6c05c3407ae3d3a513dcea0c368af90) | feat(standing): make the Bob task for a reviewed run of a standing task | [sase-26h.1.9](sase-26h.1.9.md) | 2026-12-29 17:21:10 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -70,7 +69,9 @@ Close event: sase-26h.1:000136:issue_closed:sase-26h.1.9:a8964ad3b26afba20d6627c
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-26h.1.8][1] | Sibling landing state for the TUI phase | 1 |
+| read-by | [agent:sase-26h.1.9--1][2] | Check status and notes after failed host completion | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.8/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26h.1.9.md
 
 <!-- sase:referenced-by:end -->
