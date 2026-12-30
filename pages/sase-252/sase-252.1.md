@@ -81,7 +81,7 @@ WATCH: the lander of sase-252.1.9.1 closed its bead before its commit landed. It
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-252.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-252.1.land.md) | [sase-252.1](sase-252.1.md) | 2 |
+| [bbugyi200.athena.sase-252.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-252.1.land.md) | [sase-252.1](sase-252.1.md) | 3 |
 
 ## Commits
 
@@ -89,6 +89,7 @@ WATCH: the lander of sase-252.1.9.1 closed its bead before its commit landed. It
 |---|---|---|---|---|
 | sase | [`548d7cf`](https://github.com/sase-org/sase/commit/548d7cfc245300ea55552169348e840a2c16a0c2) | docs(memory): record that a stop needs a request | [sase-252.1](sase-252.1.md) | 2026-12-30 03:23:58 EST |
 | sase | [`2432ea3`](https://github.com/sase-org/sase/commit/2432ea3cb2c1d895ddc6417cd8be90f8b9b8aafe) | fix(reboot): report delivered hand-overs and wait for starting agents | [sase-252.1](sase-252.1.md) | 2026-12-30 04:41:38 EST |
+| sase--plans | [`sase--plans@93a2e15`](https://github.com/sase-org/sase--plans/commit/93a2e152e022fc1624d9f5df0e3a9b0ac3f264cf) | docs(plans): mark the seamless reboots epic as done | [sase-252.1](sase-252.1.md) | 2026-12-30 04:43:42 EST |
 
 <!-- sase:referenced-by:start -->
 
