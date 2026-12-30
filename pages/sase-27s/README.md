@@ -71,10 +71,11 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-27s](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-27s.md) | [sase-27s](README.md) | 1 |
+| [bbugyi200.athena.sase-27s](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-27s.md) | [sase-27s](README.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@c8f0ed5`](https://github.com/sase-org/sase-core/commit/c8f0ed578ed18debd5ee119d87154f53b1f8f914) | fix(agent-index): sign rows from before the scan and let a late root step aside | [sase-27s](README.md) | 2026-12-30 07:26:59 EST |
+| sase | [`91db831`](https://github.com/sase-org/sase/commit/91db83179357d801527e872da99e5461bb225279) | fix(strand): end strand recoveries that are no longer needed without failing | [sase-27s](README.md) | 2026-12-30 07:28:10 EST |
