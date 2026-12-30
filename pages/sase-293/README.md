@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-293
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** medium
-**Created:** 2026-12-30 08:41:16 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-293` · **Size:** medium
+**Created:** 2026-12-30 08:41:16 EST · **Closed:** 2026-12-30 10:26:30 EST
 
 <!-- sase:links:start -->
 
@@ -69,9 +69,25 @@ A done close without a return is refused while you are still alive. One without 
 
 Before you recommend or plan anything that touches a linked task, check for its approved plans with `sase bead read <bead> -r "<why>"`. A row may omit a plan or predate its approval. Open a plan with `sase artifact read -p <project> <plan ref> "<why>"`.
 
+## Notes
+
+[2026-12-30T15:26:30Z · sase-293] Verified capacity, weights and queue state on both servers read-only from 08:55 to 09:17 EST; checked relaunch behavior against live agent records and code. Report: research:202612/restart_agents_for_role_weights.md. Relaunch weight gap recorded on sase-286.1. No agents were restarted.
+
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["sase-293: How do I restart all of the agents running on apollo and athena to make sure they are given the proper weights (e.g. 4 for coders and phase workers) so my mach… [open]"]
+    n0["sase-293: How do I restart all of the agents running on apollo and athena to make sure they are given the proper weights (e.g. 4 for coders and phase workers) so my mach… [closed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.hypnos.sase-293](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.hypnos.sase-293/README.md) | [sase-293](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase--research | [`sase--research@8ac3145`](https://github.com/sase-org/sase--research/commit/8ac3145ca9ba43fe4b046cddb5ac5f74a4804cc9) | docs(research): answer which agents need a restart for role weights | [sase-293](README.md) | 2026-12-30 10:30:06 EST |
