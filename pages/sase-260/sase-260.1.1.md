@@ -7,6 +7,20 @@
 **Created:** 2026-12-27 15:46:08 EST · **Closed:** 2026-12-28 02:30:10 EST
 **Plan:** [202612/configured\_projects.md](https://github.com/sase-org/sase--plans/blob/main/202612/configured_projects.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:sase-290][1] | Note 2 there holds the original observation |
+
+_Plus 5 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-290/README.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 core: expose project matching and automatic add checks through PyO3 and describe first launch in editor hovers.

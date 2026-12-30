@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-260
 
-**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-260` · **Size:** large
-**Created:** 2026-12-27 15:01:16 EST
+**Created:** 2026-12-27 15:01:16 EST · **Closed:** 2026-12-30 16:27:46 EST
 
 <!-- sase:links:start -->
 
@@ -51,8 +51,8 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["sase-260: Projects should be configurable. This way, if we launch an agent with `+foo` and the foo project is configured, it will auto-initialize automatically. 💡 &lt;https… [in_progress]"]
-    n1["sase-260.1: Configured projects that set themselves up on first launch [in_progress]"]
+    n0["sase-260: Projects should be configurable. This way, if we launch an agent with `+foo` and the foo project is configured, it will auto-initialize automatically. 💡 &lt;https… [closed]"]
+    n1["sase-260.1: Configured projects that set themselves up on first launch [closed]"]
     n2["sase-260.1.1: Match configured projects to this machine's records [closed]"]
     n3["sase-260.1.2: The projects config key, tag catalog, and project CLI [closed]"]
     n4["sase-260.1.3: Make first-launch onboarding safe to retry [closed]"]
@@ -89,7 +89,7 @@ flowchart TD
 | [bbugyi200.athena.sase-260.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-260.1.5/README.md) | [sase-260.1.5](sase-260.1.5.md) | 1 |
 | [bbugyi200.athena.sase-260.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-260.1.6/README.md) | [sase-260.1.6](sase-260.1.6.md) | 1 |
 | [bbugyi200.athena.sase-260.1.7](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-260.1.7.md) | [sase-260.1.7](sase-260.1.7.md) | 2 |
-| [bbugyi200.athena.sase-260.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-260.1.land/README.md) | [sase-260.1](sase-260.1.md) | 0 |
+| [bbugyi200.athena.sase-260.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-260.1.land/README.md) | [sase-260.1](sase-260.1.md) | 1 |
 
 ## Commits
 
@@ -103,3 +103,4 @@ flowchart TD
 | sase | [`6196901`](https://github.com/sase-org/sase/commit/6196901933631f6afe125c1df64a412a1a9d5f5d) | feat(project): offer configured projects in the + menu and completions | [sase-260.1.5](sase-260.1.5.md) | 2026-12-29 07:01:20 EST |
 | sase | [`0e9b1b0`](https://github.com/sase-org/sase/commit/0e9b1b082e3bd3fe61b36f0e975db5ae450f17e4) | docs(glossary): document configured projects in Sase Project and Project Tag | [sase-260.1.7](sase-260.1.7.md) | 2026-12-30 05:40:20 EST |
 | chezmoi | [`chezmoi@a82faf2`](https://github.com/bbugyi200/dotfiles/commit/a82faf22eacf0a51c0fef46fd8b8dbed86f6ee08) | feat(sase): add athena's configured projects to shared sase.yml | [sase-260.1.7](sase-260.1.7.md) | 2026-12-30 05:41:32 EST |
+| sase | [`c2c000c`](https://github.com/sase-org/sase/commit/c2c000cc61f2a6a8969fa3795cb80a9d7da6f1a2) | fix(project): require a sase-github that parses refs and name projects not set up | [sase-260.1](sase-260.1.md) | 2026-12-30 16:31:24 EST |
