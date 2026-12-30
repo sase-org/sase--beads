@@ -99,7 +99,7 @@ flowchart TD
 | [bbugyi200.athena.sase-27k.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27k.1.6/README.md) | [sase-27k.1.6](sase-27k.1.6.md) | 1 |
 | [bbugyi200.athena.sase-27k.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27k.1.7/README.md) | [sase-27k.1.7](sase-27k.1.7.md) | 1 |
 | [bbugyi200.athena.sase-27k.1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27k.1.8/README.md) | [sase-27k.1.8](sase-27k.1.8.md) | 1 |
-| [bbugyi200.athena.sase-27k.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-27k.1.land.md) | [sase-27k.1](sase-27k.1.md) | 2 |
+| [bbugyi200.athena.sase-27k.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-27k.1.land.md) | [sase-27k.1](sase-27k.1.md) | 3 |
 
 ## Commits
 
@@ -116,6 +116,7 @@ flowchart TD
 | sase | [`f943d8a`](https://github.com/sase-org/sase/commit/f943d8a0486a09ae06fb0e12ebbb994ec1e155c3) | feat(memory): prompt audited AGENTS.md reads on repo open and show misses | [sase-27k.1.8](sase-27k.1.8.md) | 2026-12-30 05:25:27 EST |
 | sase-core | [`sase-core@1dc9c9d`](https://github.com/sase-org/sase-core/commit/1dc9c9d8a7dc1214b8345f0926f82ca9b21c43f5) | fix(history): stop batched git readers from deadlocking on long histories | [sase-27k.1](sase-27k.1.md) | 2026-12-30 08:54:40 EST |
 | sase | [`8483548`](https://github.com/sase-org/sase/commit/84835488191721185663329f0ae8b28760d732f6) | fix(memory): qualify authored commands in another project's AGENTS.md view | [sase-27k.1](sase-27k.1.md) | 2026-12-30 08:56:09 EST |
+| sase--plans | [`sase--plans@5bc24a7`](https://github.com/sase-org/sase--plans/commit/5bc24a78e70abb4c2acb07cecf3ed68134823fc8) | docs(plans): mark the cross-project memory reads epic done | [sase-27k.1](sase-27k.1.md) | 2026-12-30 08:57:29 EST |
 
 <!-- sase:referenced-by:start -->
 
