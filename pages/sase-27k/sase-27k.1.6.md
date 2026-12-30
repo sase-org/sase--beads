@@ -24,7 +24,7 @@ record: switch the write path so every row lands in the reading agent's log and 
 - **Depends on:** [sase-27k.1.2](sase-27k.1.2.md) ✓ · ⧖ 2026-12-29
 - **Depends on:** [sase-27k.1.3](sase-27k.1.3.md) ✓ · ⧖ 2026-12-29
 - **Depends on:** [sase-27k.1.5](sase-27k.1.5.md) ✓ · ⧖ 2026-12-29
-- **Blocks:** [sase-27k.1.7](sase-27k.1.7.md) ◐ · ⧖ 2026-12-29
+- **Blocks:** [sase-27k.1.7](sase-27k.1.7.md) ✓ · ⧖ 2026-12-29
 
 ## Agents
 
@@ -37,3 +37,15 @@ record: switch the write path so every row lands in the reading agent's log and 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`fc8b4aa`](https://github.com/sase-org/sase/commit/fc8b4aaf62f3fc8bab62c1615f4a75c0767641be) | feat(memory): file each audited memory read once under the reader | [sase-27k.1.6](sase-27k.1.6.md) | 2026-12-30 00:35:55 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-27k.1.6][1] | Verify no concurrent bead changes before closing | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27k.1.6/README.md
+
+<!-- sase:referenced-by:end -->

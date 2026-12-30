@@ -13,7 +13,7 @@ prompt: make `sase repo open` suggest one audited command, show "memory not read
 
 ## Dependencies
 
-- **Depends on:** [sase-27k.1.7](sase-27k.1.7.md) ◐ · ⧖ 2026-12-29
+- **Depends on:** [sase-27k.1.7](sase-27k.1.7.md) ✓ · ⧖ 2026-12-29
 
 ## Agents
 
