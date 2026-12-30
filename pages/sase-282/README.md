@@ -2,10 +2,22 @@
 
 [Bead Pages](../README.md) / sase-282
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
 **For:** [sase-279](../sase-279/README.md) · sase-bob: make a dispatch\_tick with nothing to do cheap · closes when done
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
-**Created:** 2026-12-29 17:07:11 EST
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-282` · **Size:** large
+**Created:** 2026-12-29 17:07:11 EST · **Closed:** 2026-12-30 06:50:30 EST
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/idle_dispatch_tick.md][1] | approved plan for this task |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202612/idle_dispatch_tick.md
+
+<!-- sase:links:end -->
 
 ## Bob Task
 
@@ -34,9 +46,29 @@ sase bead return <this-bead-id> -o done -s '<one line, at most 160 characters>' 
 
 When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcomes are done, partial, or declined.
 
+## Notes
+
+[2026-12-30T11:50:30Z · sase-282--code] sase tool run check passed in sase-bob (4666 tests, 92.7% coverage). The e2e suite with a debug bob passed except for two real-SASE proofs that fail the same way on unchanged master (sase-26e, sase-28y). The gateway and research capture cases did not run: they need SASE_GATEWAY_BIN and BOB_E2E_RESEARCH_CAPTURE. Ten looks on the Mac with copies of its ledger and journal: median 0.43 s CPU, target 0.5 s. Not yet measured: the share of a core after the Mac is updated.
+
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["sase-282: Work the sase-279 feature bead! [open]"]
+    n0["sase-282: Work the sase-279 feature bead! [closed]"]
 ```
+
+## Dependencies
+
+- **Blocks:** [sase-279](../sase-279/README.md) ✓ · ⧖ 2026-12-29
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-282](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-282.md) | [sase-282](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-bob | [`sase-bob@951e687`](https://github.com/bobs-org/sase-bob/commit/951e687f59084fd9c4c4f30967dc8bcc50bf797d) | feat(dispatch): let a tick with nothing to do stop after a cheap look | [sase-282](README.md) | 2026-12-30 06:51:17 EST |
