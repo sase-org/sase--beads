@@ -60,13 +60,14 @@ Follow-up triage is in note 2.
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-27k.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-27k.1.land.md) | [sase-27k.1](sase-27k.1.md) | 1 |
+| [bbugyi200.athena.sase-27k.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-27k.1.land.md) | [sase-27k.1](sase-27k.1.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@1dc9c9d`](https://github.com/sase-org/sase-core/commit/1dc9c9d8a7dc1214b8345f0926f82ca9b21c43f5) | fix(history): stop batched git readers from deadlocking on long histories | [sase-27k.1](sase-27k.1.md) | 2026-12-30 08:54:40 EST |
+| sase | [`8483548`](https://github.com/sase-org/sase/commit/84835488191721185663329f0ae8b28760d732f6) | fix(memory): qualify authored commands in another project's AGENTS.md view | [sase-27k.1](sase-27k.1.md) | 2026-12-30 08:56:09 EST |
 
 <!-- sase:referenced-by:start -->
 
