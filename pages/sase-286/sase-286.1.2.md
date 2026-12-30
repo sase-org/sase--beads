@@ -43,9 +43,13 @@ roles: add `queue.role_weights`, apply it when a session first becomes a coder, 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-286.1.2][1] | Need the phase scope and design file | 1 |
-| read-by | [agent:sase-28c][2] | Current status before reporting | 2 |
+| read-by | [agent:sase-286.1.4][2] | Prior phase notes needed before the unit switch | 2 |
+| read-by | [agent:sase-28c][3] | Current status before reporting | 2 |
+| read-by | [agent:sase-293][4] | Phase status for sase-293 | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-286.1.2/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-28c/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-286.1.4.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-28c/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-293/README.md
 
 <!-- sase:referenced-by:end -->

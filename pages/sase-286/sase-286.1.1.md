@@ -42,10 +42,14 @@ admission: in sase-core, lift a per-launch budget to the agent's own weight so i
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-286.1.1--3][1] | Check assigned bead scope and acceptance criteria before finalization | 1 |
 | read-by | [agent:sase-286.1.2][2] | Need upstream phase notes | 2 |
-| read-by | [agent:sase-28c][3] | Current status before reporting | 2 |
+| read-by | [agent:sase-286.1.4][3] | Prior phase notes needed before the unit switch | 2 |
+| read-by | [agent:sase-28c][4] | Current status before reporting | 2 |
+| read-by | [agent:sase-293][5] | Phase status for sase-293 | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-286.1.1.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-286.1.2/README.md
-[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-28c/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-286.1.4.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-28c/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-293/README.md
 
 <!-- sase:referenced-by:end -->
