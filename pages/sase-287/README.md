@@ -2,9 +2,21 @@
 
 [Bead Pages](../README.md) / sase-287
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
-**Created:** 2026-12-29 18:05:00 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-287` · **Size:** large
+**Created:** 2026-12-29 18:05:00 EST · **Closed:** 2026-12-30 07:32:16 EST
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/telegram_model_effort_titles.md][1] | approved plan for this task |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202612/telegram_model_effort_titles.md
+
+<!-- sase:links:end -->
 
 ## Bob Task
 
@@ -42,6 +54,8 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 [image-1.png](https://raw.githubusercontent.com/sase-org/sase--attachments/main/files/objects/sha256/2e/2eb996891baba3a3ac23f350bc3f87f0ceb969f2ad294a56a3589ecc14d3d93b.png)
 
+[2026-12-30T12:32:16Z · sase-287--code] Verified: sase-telegram check passes. In sase every lint gate passes and 74200 tests pass; the one failure is the known flake sase-27z, which passes when rerun. The 200 most recent agent and plan notifications render with no PROVIDER( title. Not verified: that Telegram leaves @high unlinked, which needs the installed bot.
+
 ## Attachments
 
 - 🌐 [image-1.png](https://raw.githubusercontent.com/sase-org/sase--attachments/main/files/objects/sha256/2e/2eb996891baba3a3ac23f350bc3f87f0ceb969f2ad294a56a3589ecc14d3d93b.png) · image/png · 1080×2404 · 616.536 KiB
@@ -51,5 +65,17 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["sase-287: Start showing the model and effort and no provider in the title of Telegram messages. We should replace \"CLAUDE(opus)\" with \"opus@high\", for example. 💡 &lt;https:… [open]"]
+    n0["sase-287: Start showing the model and effort and no provider in the title of Telegram messages. We should replace \"CLAUDE(opus)\" with \"opus@high\", for example. 💡 &lt;https:… [closed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-287](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-287.md) | [sase-287](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`9e4cc61`](https://github.com/sase-org/sase/commit/9e4cc6194dbf8595f97bdd19f4aefc6ff3fa750a) | feat(notifications): record the run's model and effort on agent notices | [sase-287](README.md) | 2026-12-30 07:33:58 EST |
