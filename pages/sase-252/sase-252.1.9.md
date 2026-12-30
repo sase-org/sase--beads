@@ -17,7 +17,7 @@ tui: add Reboot to the Q menu and command palette, the preview and live checklis
 
 ## Dependencies
 
-- **Blocks:** [sase-252.1.11](sase-252.1.11.md) ◐ · ⧖ 2026-12-26
+- **Blocks:** [sase-252.1.11](sase-252.1.11.md) ✓ · ⧖ 2026-12-26
 - **Depends on:** [sase-252.1.8](sase-252.1.8.md) ✓ · ⧖ 2026-12-26
 
 ## Agents

@@ -49,6 +49,8 @@ FOLLOW-UPS: narrow detail panels -> new sase-28a. Session and planner PNG flake 
 
 [2026-12-30T03:01:15Z · sase-252.1.9.1.land] After the close, the full visual lane ran on the landing tree (run cedddf4735034df0b3fb6c61b69ffecf): 1270 of 1283 goldens matched. agents_archive_help_120x40 was one row off, because 74d3fffeec and 095228b070 both changed the help. The landing commit updates it, and it matches now. The other 12 are pager history images whose fixture age became 7y at 2026-12-30 00:00 UTC, which is not from this epic -> new sase-28d.
 
+[2026-12-30T03:39:03Z · fleet-4p--2] DISCOVERED ISSUE: tests/test_reboot_claims_cleanup.py::test_a_pinned_claim_stays_and_stays_pinned fails every time on apollo at unmodified master 94034e7910 (full run, and twice alone): 'assert cleanup_stale_running_entries() == 0' gets 1. It passes in the Master Gate. Cause not investigated. Found from fleet-4p.
+
 ## Agents
 
 | Agent | Bead | Commits |
