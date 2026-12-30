@@ -26,14 +26,13 @@ switch: write the rebooting guide in the docs and point the reboot alias on athe
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-252.1.11](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-252.1.11.md) | [sase-252.1.11](sase-252.1.11.md) | 2 |
+| [bbugyi200.athena.sase-252.1.11](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-252.1.11.md) | [sase-252.1.11](sase-252.1.11.md) | 1 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`cf821f3`](https://github.com/sase-org/sase/commit/cf821f3a8d6942c1fac776b60d1d7e0887ddb3c3) | docs(reboot): add rebooting-a-machine guide and cross-links | [sase-252.1.11](sase-252.1.11.md) | 2026-12-29 22:38:57 EST |
-| chezmoi | [`chezmoi@b577c9f`](https://github.com/bbugyi200/dotfiles/commit/b577c9f7257038408910ed595ac42e9405566596) | feat(shell): route reboot to sase reboot on athena | [sase-252.1.11](sase-252.1.11.md) | 2026-12-29 22:41:04 EST |
 
 <!-- sase:referenced-by:start -->
 

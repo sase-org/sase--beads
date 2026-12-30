@@ -55,7 +55,13 @@ FOLLOW-UPS: narrow detail panels -> new sase-28a. Session and planner PNG flake 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-252.1.9.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.9.1.land/README.md) | [sase-252.1.9.1](sase-252.1.9.1.md) | 0 |
+| [bbugyi200.athena.sase-252.1.9.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-252.1.9.1.land/README.md) | [sase-252.1.9.1](sase-252.1.9.1.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`0b69c87`](https://github.com/sase-org/sase/commit/0b69c870062d195855520074371f9b78ac17a64d) | fix(reboot): prove canceling from the TUI and steady the restart line | [sase-252.1.9.1](sase-252.1.9.1.md) | 2026-12-29 23:57:10 EST |
 
 <!-- sase:referenced-by:start -->
 

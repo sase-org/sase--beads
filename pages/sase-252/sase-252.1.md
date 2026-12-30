@@ -45,6 +45,34 @@ After any restart of a machine, SASE brings back the agents that were cut off wi
 
 [2026-12-29T14:11:46Z · dev-2z.1.land] DISCOVERED ISSUE: tests/test_reboot_claims_cleanup.py::test_a_pinned_claim_stays_and_stays_pinned (added in 8d62b77739 for sase-252.1.5.1.5) fails every time on Linux. Line 183 gets 1 from cleanup_stale_running_entries() instead of 0, so a pinned claim is released after a restart. dev-2z.1.1 saw it on clean b8077c8fa2 and eeb8468b9c. The dev-2z.1 land agent reproduced it on master b47cc1db1e by running that file alone: 1 failed, 15 passed.
 
+[2026-12-30T04:00:52Z · sase-252.1.land] LANDING CHECK on 8f3c9dd594. All 11 phases and the 4 child epics are closed, and I read every note, the epic's commits and the engine, recovery, rollback, hand-over and helper code. No phase has a NO COMMIT note. No epic symbols are left. 595 focused reboot tests pass. The epic is complete except for the fixes below, which a tale plan makes before it closes this bead.
+
+LEFT, all caused by this epic:
+- Note 2: two recovery passes at once record a delivered hand-over as left alone. Reproduced again: 1 launch, final row left_alone (finished). It also failed test_two_recoveries_at_once_start_one_agent in the Master Gate on 8d23e6a56c (run 52659993224).
+- Notes 3, 5 and 8: test_the_launcher_dies does not wait for the refused process to exit.
+- Note 7: the simulated boot rewrites -wal and -shm files.
+- Note 9: cause found. The sweep reads the real boot time of the host, so the test fails on every machine that is up for more than 14 days. With a faked uptime of 13 days 14 of 14 tests pass, with 15 days exactly this one fails. The product is right; the test has to use the boot time of its simulated machine.
+- sase-252.1.10 note 4: sase reboot asks about an agent that is just starting and has no workspace claim yet.
+
+SETTLED: note 1 by note 4. Note 6: the TUI return line shows a called-off restart until it was seen, so nobody has to guess. sase-252.1.10 note 7 (import budget): fixed by sase-26h.1.5, 11 of 11 pass.
+
+INTEGRATION: reviewed what landed since c2f4440d23, most closely what touches dead agents. Taking over a dead agent's bead (de3d81d167) treats a returning agent as recovery in flight. The sweep that starts only when a process died (721310ed64) has a five-minute copy without a trigger, so the warning before a paused workspace expires still goes out. Standing runs (76f363709a) wait for agents that a restart brings back. Reopened plan and question gates (002aed6d24) do not touch the restart record. No change is needed.
+
+DONE while landing: decision record decisions:stop-needs-a-request (stop_record = yes); the glossary correction was in place already. chezmoi b577c9f7 is applied on athena, so reboot runs sase reboot there. The sase_monitor skill is already deployed with the new text for all 7 providers; sase skill init would only rewrap lines. athena runs 480a411ccf, which has every fix that the VM proof found, and its service host was restarted on it.
+
+FOLLOW-UP TRIAGE:
+- .1 note 2 (Symvision needs sase-bob): +1 on sase-20b.
+- .2 note 1 (temp-leak guard blames other agents' files): new sase-28p.
+- .3 note 1 (conftest fixtures lost with mixed file arguments): reproduced, new sase-28q.
+- .4 note 2 (test_output_option_keeps_e15): new sase-28o. .4 note 3 (joined ToolRun reads as stopped): new sase-28l.
+- .6 note 1 (policy branch loses its next step): new sase-28j. .6 note 2 (lines before the JSON): new sase-28k. .6 note 3 (plain sleep): new sase-28n, because the plan left plain sleeps alone.
+- .10 note 5 (other project file writers): new sase-28m. .10 note 8 (git config lock): +1 on sase-270.
+- .10 note 9 (KVM): declined as a task. It is a permission on athena that only a person can give: sudo usermod -aG kvm bryan.
+
+WATCH: the lander of sase-252.1.9.1 closed its bead before its commit landed. Its fix for the flaky test_a_crash_is_undone_with_one_key, the tui run of the VM proof and one help golden are not on master yet, and that test still fails in the Master Gate. The tale checks that they landed.
+
+[2026-12-30T04:55:28Z · sase-252.1.9.1.land] DISCOVERED ISSUE: More evidence for note 9. tests/test_reboot_claims_cleanup.py::test_a_pinned_claim_stays_and_stays_pinned also fails every time on apollo at 94034e7910, and passes in the Master Gate (fleet-4p--2, note 5 on sase-252.1.9.1). The test and its code are from sase-252.1.5.1.5, not from the TUI epic.
+
 ## Agents
 
 | Agent | Bead | Commits |
