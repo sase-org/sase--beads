@@ -205,7 +205,7 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.sase-26h.1.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26h.1.1.md) | [sase-26h.1.1](sase-26h.1.1.md) | 1 |
 | [bbugyi200.athena.sase-26h.1.10](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26h.1.10.md) | [sase-26h.1.10](sase-26h.1.10.md) | 1 |
-| [bbugyi200.athena.sase-26h.1.11](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26h.1.11.md) | [sase-26h.1.11](sase-26h.1.11.md) | 1 |
+| [bbugyi200.athena.sase-26h.1.11](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26h.1.11.md) | [sase-26h.1.11](sase-26h.1.11.md) | 2 |
 | [bbugyi200.athena.sase-26h.1.12](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.12/README.md) | [sase-26h.1.12](sase-26h.1.12.md) | 0 |
 | [bbugyi200.athena.sase-26h.1.13](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.13/README.md) | [sase-26h.1.13](sase-26h.1.13.md) | 0 |
 | [bbugyi200.athena.sase-26h.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.2/README.md) | [sase-26h.1.2](sase-26h.1.2.md) | 1 |
@@ -236,6 +236,7 @@ flowchart TD
 | sase-bob | [`sase-bob@f455b47`](https://github.com/bobs-org/sase-bob/commit/f455b47ad6c05c3407ae3d3a513dcea0c368af90) | feat(standing): make the Bob task for a reviewed run of a standing task | [sase-26h.1.9](sase-26h.1.9.md) | 2026-12-29 17:21:10 EST |
 | sase | [`dce76e1`](https://github.com/sase-org/sase/commit/dce76e1bf6aa2d271b66ccd1e6b9dc30d63e2aa3) | feat(axe): check or start a standing task on request | [sase-26h.1.7](sase-26h.1.7.md) | 2026-12-29 20:15:03 EST |
 | sase | [`0167cd6`](https://github.com/sase-org/sase/commit/0167cd6b7be861cf05665d95d2e0441fd7e37c8a) | fix(axe): judge only launched items for unstarted observe runs | [sase-26h.1.11](sase-26h.1.11.md) | 2026-12-30 18:07:44 EST |
+| chezmoi | [`chezmoi@4bd3a55`](https://github.com/bbugyi200/dotfiles/commit/4bd3a55e2687bf0388d662f86fd397f8b2ae21e0) | feat(sase): switch toobig\_split and refresh\_docs to standing tasks | [sase-26h.1.11](sase-26h.1.11.md) | 2026-12-30 18:24:48 EST |
 
 <!-- sase:referenced-by:start -->
 

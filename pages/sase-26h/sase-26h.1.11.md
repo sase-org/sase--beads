@@ -29,10 +29,11 @@ switch: after one full day of comparison with every difference explained, ask Br
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-26h.1.11](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26h.1.11.md) | [sase-26h.1.11](sase-26h.1.11.md) | 1 |
+| [bbugyi200.athena.sase-26h.1.11](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26h.1.11.md) | [sase-26h.1.11](sase-26h.1.11.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`0167cd6`](https://github.com/sase-org/sase/commit/0167cd6b7be861cf05665d95d2e0441fd7e37c8a) | fix(axe): judge only launched items for unstarted observe runs | [sase-26h.1.11](sase-26h.1.11.md) | 2026-12-30 18:07:44 EST |
+| chezmoi | [`chezmoi@4bd3a55`](https://github.com/bbugyi200/dotfiles/commit/4bd3a55e2687bf0388d662f86fd397f8b2ae21e0) | feat(sase): switch toobig\_split and refresh\_docs to standing tasks | [sase-26h.1.11](sase-26h.1.11.md) | 2026-12-30 18:24:48 EST |
