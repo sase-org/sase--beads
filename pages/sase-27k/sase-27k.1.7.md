@@ -41,7 +41,11 @@ view: let `sase memory read -p` print a project's own rules without the SASE tex
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-27k.1.7][1] | Verify all acceptance criteria before closing | 3 |
+| read-by | [agent:sase-27k.1.8][2] | Check predecessor phase notes on pre-existing bead-sync failures | 1 |
+| read-by | [agent:sase-27r--code][3] | Check the AGENTS.md renderer implementation phase for the measured startup footprint increase | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27k.1.7/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27k.1.8/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-27r.md
 
 <!-- sase:referenced-by:end -->

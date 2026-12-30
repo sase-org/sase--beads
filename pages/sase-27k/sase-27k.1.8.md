@@ -34,3 +34,15 @@ prompt: make `sase repo open` suggest one audited command, show "memory not read
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`f943d8a`](https://github.com/sase-org/sase/commit/f943d8a0486a09ae06fb0e12ebbb994ec1e155c3) | feat(memory): prompt audited AGENTS.md reads on repo open and show misses | [sase-27k.1.8](sase-27k.1.8.md) | 2026-12-30 05:25:27 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-27k.1.8][1] | Verify every single phase deliverable and requirement against implementation | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27k.1.8/README.md
+
+<!-- sase:referenced-by:end -->

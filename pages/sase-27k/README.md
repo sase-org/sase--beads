@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-27k
 
-**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-27k.plan` · **Size:** large
-**Created:** 2026-12-29 12:26:25 EST
+**Created:** 2026-12-29 12:26:25 EST · **Closed:** 2026-12-30 08:52:09 EST
 
 <!-- sase:links:start -->
 
@@ -59,8 +59,8 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["sase-27k: Make agents use new (or existing?) CLI command to read sase memory of other projects (without duplication) in a way that is audited. 💡 &lt;https://keep.google.com… [in_progress]"]
-    n1["sase-27k.1: Audited, visible reads of other projects' memory [in_progress]"]
+    n0["sase-27k: Make agents use new (or existing?) CLI command to read sase memory of other projects (without duplication) in a way that is audited. 💡 &lt;https://keep.google.com… [closed]"]
+    n1["sase-27k.1: Audited, visible reads of other projects' memory [closed]"]
     n2["sase-27k.1.1: Carry and query the target of a memory read in sase-core [closed]"]
     n3["sase-27k.1.2: Stop the idle git rechecks in the MEMORY lane (sase-277) [closed]"]
     n4["sase-27k.1.3: Resolve which project and checkout `-p` means [closed]"]
@@ -99,7 +99,7 @@ flowchart TD
 | [bbugyi200.athena.sase-27k.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27k.1.6/README.md) | [sase-27k.1.6](sase-27k.1.6.md) | 1 |
 | [bbugyi200.athena.sase-27k.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27k.1.7/README.md) | [sase-27k.1.7](sase-27k.1.7.md) | 1 |
 | [bbugyi200.athena.sase-27k.1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27k.1.8/README.md) | [sase-27k.1.8](sase-27k.1.8.md) | 1 |
-| [bbugyi200.athena.sase-27k.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27k.1.land/README.md) | [sase-27k.1](sase-27k.1.md) | 0 |
+| [bbugyi200.athena.sase-27k.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-27k.1.land.md) | [sase-27k.1](sase-27k.1.md) | 1 |
 
 ## Commits
 
@@ -114,6 +114,7 @@ flowchart TD
 | sase | [`fc8b4aa`](https://github.com/sase-org/sase/commit/fc8b4aaf62f3fc8bab62c1615f4a75c0767641be) | feat(memory): file each audited memory read once under the reader | [sase-27k.1.6](sase-27k.1.6.md) | 2026-12-30 00:35:55 EST |
 | sase | [`9c11c0f`](https://github.com/sase-org/sase/commit/9c11c0fed03ec7bd80efdaaed02401638d409f40) | feat(memory): print another project's rules through a trimmed AGENTS.md view | [sase-27k.1.7](sase-27k.1.7.md) | 2026-12-30 01:47:35 EST |
 | sase | [`f943d8a`](https://github.com/sase-org/sase/commit/f943d8a0486a09ae06fb0e12ebbb994ec1e155c3) | feat(memory): prompt audited AGENTS.md reads on repo open and show misses | [sase-27k.1.8](sase-27k.1.8.md) | 2026-12-30 05:25:27 EST |
+| sase-core | [`sase-core@1dc9c9d`](https://github.com/sase-org/sase-core/commit/1dc9c9d8a7dc1214b8345f0926f82ca9b21c43f5) | fix(history): stop batched git readers from deadlocking on long histories | [sase-27k.1](sase-27k.1.md) | 2026-12-30 08:54:40 EST |
 
 <!-- sase:referenced-by:start -->
 
