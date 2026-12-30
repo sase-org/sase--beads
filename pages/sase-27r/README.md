@@ -2,9 +2,21 @@
 
 [Bead Pages](../README.md) / sase-27r
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
-**Created:** 2026-12-29 14:09:23 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-27r` · **Size:** large
+**Created:** 2026-12-29 14:09:23 EST · **Closed:** 2026-12-30 04:49:02 EST
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/telegram_capacity_command.md][1] | approved plan for this task |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202612/telegram_capacity_command.md
+
+<!-- sase:links:end -->
 
 ## Bob Task
 
@@ -31,9 +43,25 @@ sase bead return <this-bead-id> -o done -s '<one line, at most 160 characters>' 
 
 When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcomes are done, partial, or declined.
 
+## Notes
+
+[2026-12-30T09:49:02Z · sase-27r--code] Both sase tool run check invocations passed on the final changes (plugin dd3d5b6a0de0a805eda2a85edadca738, main 49473c70dc52dadd4f4ccf80dca25482). All 1,398 plugin tests also passed on sase 0.20.0. Matched a live local card against the CLI from the same snapshot, including six claims and eight queued agents. No Telegram sends or global installation. Reported an earlier full-suite TUI footprint failure with zero change from base on sase-27k.1.
+
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["sase-27r: Add a sase-telegram `/capacity` command that shows useful information about a machine's capacity! 💡 &lt;https://keep.google.com/u/0/#NOTE/1a2c30335ec.9266cb14fac9… [open]"]
+    n0["sase-27r: Add a sase-telegram `/capacity` command that shows useful information about a machine's capacity! 💡 &lt;https://keep.google.com/u/0/#NOTE/1a2c30335ec.9266cb14fac9… [closed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-27r](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-27r.md) | [sase-27r](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`f983f5d`](https://github.com/sase-org/sase/commit/f983f5dd80272b902b3b49fad40ffd5b27221af7) | docs(memory): record the Telegram @all read-only command rule and /capacity | [sase-27r](README.md) | 2026-12-30 05:10:41 EST |
