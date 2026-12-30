@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-29c
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** medium
-**Created:** 2026-12-30 11:58:46 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-29c` · **Size:** medium
+**Created:** 2026-12-30 11:58:46 EST · **Closed:** 2026-12-30 12:50:12 EST
 
 ## Bob Task
 
@@ -42,9 +42,27 @@ sase bead return <this-bead-id> -o partial -s '<one line, at most 160 characters
 
 A done close without a return is refused while you are still alive. One without an answer is refused too, and shows as Failed (`no answer`).
 
+## Notes
+
+[2026-12-30T17:10:27Z · bryanbugyi34@gmail.com] NO COMMIT (unexplained): ended at agent killed (agent sase-29c)
+
+[2026-12-30T17:50:12Z · sase-29c] Verified from the run's transcript, tool log, build folder and macOS logs. Report: research:202612/dev_4b_slow_mac_run.md, registered as a snapshot; all three figures checked by eye. Filed sase-29g and added evidence to sase-27a. The answer is in Bob.
+
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["sase-29c: Why did the `dev-4b` sase agent (on my macbook) take so long to run? [open]"]
+    n0["sase-29c: Why did the `dev-4b` sase agent (on my macbook) take so long to run? [closed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-29c](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29c/README.md) | [sase-29c](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase--research | [`sase--research@e5aedc5`](https://github.com/sase-org/sase--research/commit/e5aedc56a9b59f2ec87a50b822f592032eaaf97c) | docs(research): explain why dev-4b ran so long on the MacBook | [sase-29c](README.md) | 2026-12-30 12:50:58 EST |
