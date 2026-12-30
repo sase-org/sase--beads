@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-27v
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
 **For:** [sase-27o](../sase-27o/README.md) · release\_cut --commit accepts a repair that is not on master, so a release could ship code master never gets · closes when done
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-27v` · **Size:** large
 **Created:** 2026-12-29 14:42:45 EST
 
 <!-- sase:links:start -->
@@ -13,9 +13,13 @@
 
 | Relation | Artifact | Why |
 | --- | --- | --- |
-| related | [bead:sase-27p][1] | sase-27p — duplicate of → sase-27v · The same work written down twice; the other task is the one to keep. |
+| implemented-by | [plan:202612/release_cut_unlanded_changes.md][1] | approved plan for this task |
+| related | [bead:sase-27p][2] | sase-27p — duplicate of → sase-27v · The same work written down twice; the other task is the one to keep. |
 
-[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-27p/README.md
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202612/release_cut_unlanded_changes.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-27p/README.md
 
 <!-- sase:links:end -->
 
@@ -60,5 +64,33 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["sase-27v: Fix sase-27o! [open]"]
+    n0["sase-27v: Fix sase-27o! [in_progress]"]
 ```
+
+## Dependencies
+
+- **Blocks:** [sase-27o](../sase-27o/README.md) ◇ · ⧖ 2026-12-29
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-27v](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-27v.md) | [sase-27v](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`9366034`](https://github.com/sase-org/sase/commit/9366034afb46ff7783e9bf174797043d4ad28dd2) | fix(release-cut): refuse candidates with changes absent from master | [sase-27v](README.md) | 2026-12-30 06:44:38 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-27y][1] | Check ownership and state of feature-bead context for sase-27y | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-27y/README.md
+
+<!-- sase:referenced-by:end -->
