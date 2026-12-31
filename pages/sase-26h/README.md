@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-26h
 
-**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-26h.plan` · **Size:** large
-**Created:** 2026-12-27 22:47:34 EST
+**Created:** 2026-12-27 22:47:34 EST · **Closed:** 2026-12-31 13:54:21 EST
 
 <!-- sase:links:start -->
 
@@ -153,13 +153,13 @@ Other tasks, for context. They are not part of this one.
 
 ```mermaid
 flowchart TD
-    n0["sase-26h: Agents launched via routines should require a \"recurring task\"! [in_progress]"]
-    n1["sase-26h.1: Standing tasks for every scheduled agent [in_progress]"]
+    n0["sase-26h: Agents launched via routines should require a \"recurring task\"! [closed]"]
+    n1["sase-26h.1: Standing tasks for every scheduled agent [closed]"]
     n2["sase-26h.1.1: Let the docs refresh start again [closed]"]
     n3["sase-26h.1.10: Compare both jobs without changing them [closed]"]
     n4["sase-26h.1.11: Move both jobs to standing tasks [closed]"]
     n5["sase-26h.1.12: Keep bob-cli's daily release landing [closed]"]
-    n6["sase-26h.1.13: Refuse scheduled agents without a standing task [in_progress]"]
+    n6["sase-26h.1.13: Refuse scheduled agents without a standing task [closed]"]
     n7["sase-26h.1.2: Standing task and run rules in the bead store [closed]"]
     n8["sase-26h.1.3: Job config, findings and the start decision [closed]"]
     n9["sase-26h.1.4: Task types and the sase standing command [closed]"]
@@ -206,7 +206,7 @@ flowchart TD
 | [bbugyi200.athena.sase-26h.1.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26h.1.1.md) | [sase-26h.1.1](sase-26h.1.1.md) | 1 |
 | [bbugyi200.athena.sase-26h.1.10](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26h.1.10.md) | [sase-26h.1.10](sase-26h.1.10.md) | 1 |
 | [bbugyi200.athena.sase-26h.1.11](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26h.1.11.md) | [sase-26h.1.11](sase-26h.1.11.md) | 2 |
-| [bbugyi200.athena.sase-26h.1.12](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26h.1.12.md) | [sase-26h.1.12](sase-26h.1.12.md) | 0 |
+| [bbugyi200.athena.sase-26h.1.12](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26h.1.12.md) | [sase-26h.1.12](sase-26h.1.12.md) | 1 |
 | [bbugyi200.athena.sase-26h.1.13](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26h.1.13.md) | [sase-26h.1.13](sase-26h.1.13.md) | 1 |
 | [bbugyi200.athena.sase-26h.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.2/README.md) | [sase-26h.1.2](sase-26h.1.2.md) | 1 |
 | [bbugyi200.athena.sase-26h.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.3/README.md) | [sase-26h.1.3](sase-26h.1.3.md) | 1 |
@@ -216,7 +216,7 @@ flowchart TD
 | [bbugyi200.athena.sase-26h.1.7](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26h.1.7.md) | [sase-26h.1.7](sase-26h.1.7.md) | 1 |
 | [bbugyi200.athena.sase-26h.1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.8/README.md) | [sase-26h.1.8](sase-26h.1.8.md) | 1 |
 | [bbugyi200.athena.sase-26h.1.9](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26h.1.9.md) | [sase-26h.1.9](sase-26h.1.9.md) | 2 |
-| [bbugyi200.athena.sase-26h.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.land/README.md) | [sase-26h.1](sase-26h.1.md) | 0 |
+| [bbugyi200.athena.sase-26h.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26h.1.land.md) | [sase-26h.1](sase-26h.1.md) | 1 |
 
 ## Commits
 
@@ -237,7 +237,9 @@ flowchart TD
 | sase | [`dce76e1`](https://github.com/sase-org/sase/commit/dce76e1bf6aa2d271b66ccd1e6b9dc30d63e2aa3) | feat(axe): check or start a standing task on request | [sase-26h.1.7](sase-26h.1.7.md) | 2026-12-29 20:15:03 EST |
 | sase | [`0167cd6`](https://github.com/sase-org/sase/commit/0167cd6b7be861cf05665d95d2e0441fd7e37c8a) | fix(axe): judge only launched items for unstarted observe runs | [sase-26h.1.11](sase-26h.1.11.md) | 2026-12-30 18:07:44 EST |
 | chezmoi | [`chezmoi@4bd3a55`](https://github.com/bbugyi200/dotfiles/commit/4bd3a55e2687bf0388d662f86fd397f8b2ae21e0) | feat(sase): switch toobig\_split and refresh\_docs to standing tasks | [sase-26h.1.11](sase-26h.1.11.md) | 2026-12-30 18:24:48 EST |
+| chezmoi | [`chezmoi@74e9f8d`](https://github.com/bbugyi200/dotfiles/commit/74e9f8ddd3e3323ee7e2cafff0895fcaf78b78b4) | feat(sase): watch bob-cli's daily release on athena | [sase-26h.1.12](sase-26h.1.12.md) | 2026-12-31 07:34:43 EST |
 | sase | [`3084999`](https://github.com/sase-org/sase/commit/308499974a1c4e780189a2d9d1a26c65324d4f51) | feat(axe): refuse scheduled agent launches without a standing task | [sase-26h.1.13](sase-26h.1.13.md) | 2026-12-31 11:07:05 EST |
+| sase | [`234b2ad`](https://github.com/sase-org/sase/commit/234b2ad03eeffd4200f269749a85e0e85b6f89b7) | fix(axe): load the standing modules before job threads start | [sase-26h.1](sase-26h.1.md) | 2026-12-31 13:57:48 EST |
 
 <!-- sase:referenced-by:start -->
 

@@ -25,7 +25,7 @@ switch: after one full day of comparison with every difference explained, ask Br
 
 - **Depends on:** [sase-26h.1.10](sase-26h.1.10.md) ✓ · ⧖ 2026-12-27
 - **Blocks:** [sase-26h.1.12](sase-26h.1.12.md) ✓ · ⧖ 2026-12-27
-- **Blocks:** [sase-26h.1.13](sase-26h.1.13.md) ◐ · ⧖ 2026-12-27
+- **Blocks:** [sase-26h.1.13](sase-26h.1.13.md) ✓ · ⧖ 2026-12-27
 - **Depends on:** [sase-26h.1.7](sase-26h.1.7.md) ✓ · ⧖ 2026-12-27
 - **Depends on:** [sase-26h.1.9](sase-26h.1.9.md) ✓ · ⧖ 2026-12-27
 
