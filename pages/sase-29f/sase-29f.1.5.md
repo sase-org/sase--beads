@@ -15,3 +15,9 @@ registry: feed registry rebuilds and the forced-reuse wipe catalog from the cach
 
 - **Depends on:** [sase-29f.1.3](sase-29f.1.3.md) ◐ · ⧖ 2026-12-30
 - **Blocks:** [sase-29f.1.6](sase-29f.1.6.md) ◐ · ⧖ 2026-12-30
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-29f.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29f.1.5/README.md) | [sase-29f.1.5](sase-29f.1.5.md) | 0 |

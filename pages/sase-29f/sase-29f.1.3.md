@@ -14,6 +14,12 @@ bridge: own the sase-core revision pin, thin Python adapters, projection freshne
 ## Dependencies
 
 - **Depends on:** [sase-29f.1.1](sase-29f.1.1.md) ◐ · ⧖ 2026-12-30
-- **Depends on:** [sase-29f.1.2](sase-29f.1.2.md) ◐ · ⧖ 2026-12-30
+- **Depends on:** [sase-29f.1.2](sase-29f.1.2.md) ✓ · ⧖ 2026-12-30
 - **Blocks:** [sase-29f.1.4](sase-29f.1.4.md) ◐ · ⧖ 2026-12-30
 - **Blocks:** [sase-29f.1.5](sase-29f.1.5.md) ◐ · ⧖ 2026-12-30
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-29f.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29f.1.3/README.md) | [sase-29f.1.3](sase-29f.1.3.md) | 0 |

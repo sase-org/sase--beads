@@ -15,3 +15,9 @@ prove: test concurrent relaunches in separate processes, add a relaunch benchmar
 
 - **Depends on:** [sase-29f.1.4](sase-29f.1.4.md) ◐ · ⧖ 2026-12-30
 - **Depends on:** [sase-29f.1.5](sase-29f.1.5.md) ◐ · ⧖ 2026-12-30
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-29f.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29f.1.6/README.md) | [sase-29f.1.6](sase-29f.1.6.md) | 0 |

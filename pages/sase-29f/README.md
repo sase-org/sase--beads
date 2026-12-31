@@ -2,9 +2,21 @@
 
 [Bead Pages](../README.md) / sase-29f
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-29f` · **Size:** large
 **Created:** 2026-12-30 12:22:17 EST
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/fast_relaunch.md][1] | approved plan for this task |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202612/fast_relaunch.md
+
+<!-- sase:links:end -->
 
 ## Bob Task
 
@@ -40,5 +52,44 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["sase-29f: Speed up re-launches performed via the `,x` keymap on the \"Agents\" tab! [open]"]
+    n0["sase-29f: Speed up re-launches performed via the `,x` keymap on the \"Agents\" tab! [in_progress]"]
+    n1["sase-29f.1: Make `,x` relaunches fast without rereading the whole agent archive [in_progress]"]
+    n2["sase-29f.1.1: Cache parsed name sources in sase-core [in_progress]"]
+    n3["sase-29f.1.2: Update dismissed identities and affected session members in sase-core [closed]"]
+    n4["sase-29f.1.3: Connect both bindings and protect dismissal updates from stale syncs [in_progress]"]
+    n5["sase-29f.1.4: Stop kills and dismisses from checking the whole archive [in_progress]"]
+    n6["sase-29f.1.5: Rebuild the name registry and the wipe catalog from the cached scan [in_progress]"]
+    n7["sase-29f.1.6: Prove the speed and the safety rules at real archive size [in_progress]"]
+    n0 --> n1
+    n1 --> n2
+    n1 --> n3
+    n1 --> n4
+    n1 --> n5
+    n1 --> n6
+    n1 --> n7
+    n2 -.-> n4
+    n3 -.-> n4
+    n4 -.-> n5
+    n4 -.-> n6
+    n5 -.-> n7
+    n6 -.-> n7
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-29f](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-29f.md) | [sase-29f](README.md) | 0 |
+| [bbugyi200.athena.sase-29f.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29f.1.1/README.md) | [sase-29f.1.1](sase-29f.1.1.md) | 0 |
+| [bbugyi200.athena.sase-29f.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29f.1.2/README.md) | [sase-29f.1.2](sase-29f.1.2.md) | 1 |
+| [bbugyi200.athena.sase-29f.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29f.1.3/README.md) | [sase-29f.1.3](sase-29f.1.3.md) | 0 |
+| [bbugyi200.athena.sase-29f.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29f.1.4/README.md) | [sase-29f.1.4](sase-29f.1.4.md) | 0 |
+| [bbugyi200.athena.sase-29f.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29f.1.5/README.md) | [sase-29f.1.5](sase-29f.1.5.md) | 0 |
+| [bbugyi200.athena.sase-29f.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29f.1.6/README.md) | [sase-29f.1.6](sase-29f.1.6.md) | 0 |
+| [bbugyi200.athena.sase-29f.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29f.1.land/README.md) | [sase-29f.1](sase-29f.1.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@29f37b4`](https://github.com/sase-org/sase-core/commit/29f37b46b65b4ab9627ee00f72e51de2c7a00dba) | feat(agent-scan): reconcile affected dismissals and guard full syncs against stale writes | [sase-29f.1.2](sase-29f.1.2.md) | 2026-12-31 01:02:06 EST |

@@ -7,6 +7,24 @@
 **Created:** 2026-12-30 20:23:33 EST
 **Plan:** [202612/fast\_relaunch.md](https://github.com/sase-org/sase--plans/blob/main/202612/fast_relaunch.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/fast_relaunch.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202612/fast_relaunch.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 On athena, a `,x` cleanup finishes in under 10 s (today 59 to 199 s). The relaunch after it starts in under 30 s alone and under 60 s with four at once (today 188 to 1127 s). Every rule that protects names, running agents and unfinished work stays as it is.
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-29f.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29f.1.land/README.md) | [sase-29f.1](sase-29f.1.md) | 0 |
