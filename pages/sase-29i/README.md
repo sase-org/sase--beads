@@ -72,7 +72,7 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.1pw](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1pw/README.md) | [sase-29i](README.md) | 1 |
+| [bbugyi200.athena.1pw](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1pw/README.md) | [sase-29i](README.md) | 2 |
 | [bbugyi200.athena.sase-29i](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-29i.md) | [sase-29i](README.md) | 0 |
 
 ## Commits
@@ -80,6 +80,7 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@c9c4aca`](https://github.com/sase-org/sase-core/commit/c9c4acac325fd7c2b3fe2cb43b5f81d66c513d71) | feat(queue): resolve fractional capacity against the live limit (sase-29i) | [sase-29i](README.md) | 2026-12-31 03:59:09 EST |
+| sase | [`d2d9e95`](https://github.com/sase-org/sase/commit/d2d9e9580dda80d4c2387750120219edb07cad36) | feat(queue): support fractional capacity in edits and bead work (sase-29i) | [sase-29i](README.md) | 2026-12-31 04:00:13 EST |
 
 <!-- sase:referenced-by:start -->
 
