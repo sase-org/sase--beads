@@ -54,10 +54,11 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.sase-2a6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-2a6.md) | [sase-2a6](README.md) | 1 |
+| [bbugyi200.apollo.sase-2a6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-2a6.md) | [sase-2a6](README.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@363b4b9`](https://github.com/sase-org/sase-core/commit/363b4b9944dd5ec5cc0e0766de39ff9e0705660c) | feat(axe-chop): accept a capacity share in wait\_runners | [sase-2a6](README.md) | 2026-12-31 16:08:34 EST |
+| sase | [`1ab73f4`](https://github.com/sase-org/sase/commit/1ab73f4d58e4974644a8472745ca6f86dc587a5b) | feat(axe): let a routine queue budget be a share of the machine limit | [sase-2a6](README.md) | 2026-12-31 16:09:57 EST |
