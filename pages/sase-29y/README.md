@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-29y
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** medium
-**Created:** 2026-12-31 09:37:34 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-29y` · **Size:** medium
+**Created:** 2026-12-31 09:37:34 EST · **Closed:** 2026-12-31 09:47:55 EST
 
 <!-- sase:links:start -->
 
@@ -65,9 +65,25 @@ A done close without a return is refused while you are still alive. One without 
 
 Before you recommend or plan anything that touches a linked task, check for its approved plans and research with `sase bead read <bead> -r "<why>"`. A row omits a bead's research and may omit a plan or predate its approval. Open a plan or report with `sase artifact read -p <project> <ref> "<why>"`.
 
+## Notes
+
+[2026-12-31T14:47:55Z · sase-29y] Answer recorded on the Bob task. Report registered as research:202612/dev_4w_worker_weight.md (file:explicit:77a76f6f5f6a6c34470b1226). Verified by running the installed weight rule against both versions of the project config, and by reading the clones and configs on all three machines. Follow-up gap noted on sase-29t.1.
+
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["sase-29y: Why is the `dev-4w` sase agent running with a weight of 1 instead of 4? Workers should always use 4, until “Better Agent Roles” (bead:sase-29t) is complete, in… [open]"]
+    n0["sase-29y: Why is the `dev-4w` sase agent running with a weight of 1 instead of 4? Workers should always use 4, until “Better Agent Roles” (bead:sase-29t) is complete, in… [closed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.sase-29y](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-29y/README.md) | [sase-29y](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase--research | [`sase--research@282e001`](https://github.com/sase-org/sase--research/commit/282e0018170e2fd31b61ae7fcc96138eb2744c61) | docs(research): explain why dev-4w runs at weight 1 | [sase-29y](README.md) | 2026-12-31 09:49:05 EST |
