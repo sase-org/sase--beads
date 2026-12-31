@@ -2,9 +2,21 @@
 
 [Bead Pages](../README.md) / sase-299
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
-**Created:** 2026-12-30 10:51:08 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-299` · **Size:** large
+**Created:** 2026-12-30 10:51:08 EST · **Closed:** 2026-12-30 20:36:13 EST
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/queue_header_field.md][1] | approved plan for this task |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202612/queue_header_field.md
+
+<!-- sase:links:end -->
 
 ## Bob Task
 
@@ -42,6 +54,8 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 [image-1.png](https://raw.githubusercontent.com/sase-org/sase--attachments/main/files/objects/sha256/11/11e493e9ded585ca6f7337eef49b8f9b810abf0e26874adcbcafc8d4a1eb6fb4.png)
 
+[2026-12-30T17:26:08Z · bryanbugyi34@gmail.com] Make sure you design this so it is beautiful, intuitive, and reliable.
+
 ## Attachments
 
 - 🌐 [image-1.png](https://raw.githubusercontent.com/sase-org/sase--attachments/main/files/objects/sha256/11/11e493e9ded585ca6f7337eef49b8f9b810abf0e26874adcbcafc8d4a1eb6fb4.png) · image/png · 2880×1740 · 606.745 KiB
@@ -51,5 +65,17 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["sase-299: Improve and consolidate queue information into a single `QUEUE` field in the deck header! [open]"]
+    n0["sase-299: Improve and consolidate queue information into a single `QUEUE` field in the deck header! [closed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-299](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-299.md) | [sase-299](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`91bc534`](https://github.com/sase-org/sase/commit/91bc5342acc5f179737379c1cac5e4a3fcd85ee9) | feat(tui): put all queue information in one clear Queue field | [sase-299](README.md) | 2026-12-30 20:37:52 EST |
