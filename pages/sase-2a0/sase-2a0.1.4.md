@@ -1,0 +1,16 @@
+# Bead: sase-2a0.1.4 — Show the line in the Queue field
+
+[Bead Pages](../README.md) / [sase-2a0.1](sase-2a0.1.md) / sase-2a0.1.4
+
+**Status:** ◐ in_progress · **Type:** ↳ phase
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-2a0.plan](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-2a0.plan.md) · **Assignee:** `sase-2a0.1.4` · **Size:** small
+**Created:** 2026-12-31 11:19:32 EST
+**Plan:** [202612/queue\_role\_kwarg.md](https://github.com/sase-org/sase--plans/blob/main/202612/queue_role_kwarg.md)
+
+## Description
+
+show: add one worker-turns line to the Queue field, hide it while a turn borrows the role, and cover it with snapshots.
+
+## Dependencies
+
+- **Depends on:** [sase-2a0.1.1](sase-2a0.1.1.md) ◐ · ⧖ 2026-12-31
