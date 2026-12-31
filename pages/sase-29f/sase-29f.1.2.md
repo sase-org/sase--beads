@@ -30,3 +30,15 @@ index: implement transactional dismissal changes and session reconciliation in t
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@29f37b4`](https://github.com/sase-org/sase-core/commit/29f37b46b65b4ab9627ee00f72e51de2c7a00dba) | feat(agent-scan): reconcile affected dismissals and guard full syncs against stale writes | [sase-29f.1.2](sase-29f.1.2.md) | 2026-12-31 01:02:06 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-29f.1.2][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29f.1.2/README.md
+
+<!-- sase:referenced-by:end -->
