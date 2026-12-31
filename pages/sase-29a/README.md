@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / sase-29a
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-29a` · **Size:** large
 **Created:** 2026-12-30 11:31:08 EST
 
 <!-- sase:links:start -->
@@ -13,8 +13,10 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | derives-from | [bead:sase-27u][1] | next run on the same Bob task |
+| implemented-by | [plan:202612/queue_whole_unit_pairs.md][2] | approved plan for this task |
 
 [1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-27u/README.md
+[2]: https://github.com/sase-org/sase--plans/blob/main/202612/queue_whole_unit_pairs.md
 
 <!-- sase:links:end -->
 
@@ -65,6 +67,8 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 [image-1.png](https://raw.githubusercontent.com/sase-org/sase--attachments/main/files/objects/sha256/6f/6fff311bc15a46118b3254d6b513473c53bdf2b718ee37f0d9274f8862e0688b.png)
 
+[2026-12-30T23:48:01Z · sase-29a--code] Verified plan:202612/queue_whole_unit_pairs.md: 133 targeted tests passed across test_queue_lanes.py, test_capacity_queue_lanes.py, test_queue_capacity_multiplier_display.py, test_queue_lanes_row.py, and test_capacity_snapshot_parity.py; updated and inspected launch_context_bar_queue_lanes_180x40 and agents_multiplier_capacity_units_180x40 PNG snapshots (status-row-only diffs, folded snapshot unchanged with gold star) and passed --check twice including TZ=UTC with no unstable nodes; passed all lint gates (including symvision after opening sase-bob) and just fix. Live TUI screenshot matched sase agent load -j (4 queued (4 c16) at cap 24/32), with no multipliers in the live queue at capture time, so multiplier conversion relies on the unit tests and PNG snapshots. Final just check handed to prepared host-completion verify monitor.
+
 ## Attachments
 
 - 🌐 [image-1.png](https://raw.githubusercontent.com/sase-org/sase--attachments/main/files/objects/sha256/6f/6fff311bc15a46118b3254d6b513473c53bdf2b718ee37f0d9274f8862e0688b.png) · image/png · 2880×1740 · 511.026 KiB
@@ -74,5 +78,17 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["sase-29a: Start showing `&lt;N&gt; c&lt;C&gt;` where `&lt;C&gt;` is the machine's configured capacity when other `&lt;N&gt; c&lt;M&gt;` parts are shown in the header! [open]"]
+    n0["sase-29a: Start showing `&lt;N&gt; c&lt;C&gt;` where `&lt;C&gt;` is the machine's configured capacity when other `&lt;N&gt; c&lt;M&gt;` parts are shown in the header! [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-29a](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-29a.md) | [sase-29a](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`81e5411`](https://github.com/sase-org/sase/commit/81e5411ce387ceb92d04b7b4c91c89ca03ed585e) | feat(tui): count multiplier capacities as whole units in the queued header | [sase-29a](README.md) | 2026-12-30 22:19:23 EST |
