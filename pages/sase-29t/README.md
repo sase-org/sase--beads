@@ -109,7 +109,7 @@ flowchart TD
     n1["sase-29t.1: Per-project agent roles, and a way for light agents to ask to become a worker [in_progress]"]
     n2["sase-29t.1.1: Role settings per project, with one worker role [closed]"]
     n3["sase-29t.1.2: The %role directive, `sase role list`, and correct defaults on every surface [closed]"]
-    n4["sase-29t.1.3: Ask for a role in the middle of a turn [in_progress]"]
+    n4["sase-29t.1.3: Ask for a role in the middle of a turn [closed]"]
     n5["sase-29t.1.4: Show requests and grants on the Agents tab [in_progress]"]
     n6["sase-29t.1.5: Move Bryan's config and three machines over [in_progress]"]
     n0 --> n1
@@ -131,7 +131,7 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.sase-29t.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.1.1/README.md) | [sase-29t.1.1](sase-29t.1.1.md) | 2 |
 | [bbugyi200.athena.sase-29t.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.1.2/README.md) | [sase-29t.1.2](sase-29t.1.2.md) | 2 |
-| [bbugyi200.athena.sase-29t.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.1.3/README.md) | [sase-29t.1.3](sase-29t.1.3.md) | 0 |
+| [bbugyi200.athena.sase-29t.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.1.3/README.md) | [sase-29t.1.3](sase-29t.1.3.md) | 1 |
 | [bbugyi200.athena.sase-29t.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.1.4/README.md) | [sase-29t.1.4](sase-29t.1.4.md) | 0 |
 | [bbugyi200.athena.sase-29t.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.1.5/README.md) | [sase-29t.1.5](sase-29t.1.5.md) | 0 |
 | [bbugyi200.athena.sase-29t.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.1.land/README.md) | [sase-29t.1](sase-29t.1.md) | 0 |
@@ -144,6 +144,7 @@ flowchart TD
 | sase | [`4ccfd81`](https://github.com/sase-org/sase/commit/4ccfd8195f1e631d6ff28a779c072b854f91ce96) | feat(roles): resolve project roles and apply live capacity limits to workers | [sase-29t.1.1](sase-29t.1.1.md) | 2026-12-31 06:02:19 EST |
 | sase-core | [`sase-core@7e0e25e`](https://github.com/sase-org/sase-core/commit/7e0e25ef3efb47c46a3fb600c3bfcff846fbb648) | feat(directives): parse %role and carry it through typed launch units | [sase-29t.1.2](sase-29t.1.2.md) | 2026-12-31 12:34:44 EST |
 | sase | [`a0d270c`](https://github.com/sase-org/sase/commit/a0d270c2b59cbce7a62cb11cf59b2ec6797019d6) | feat(roles): add %role, \`sase role list\`, and per-project role defaults everywhere | [sase-29t.1.2](sase-29t.1.2.md) | 2026-12-31 12:36:08 EST |
+| sase-core | [`sase-core@642ff75`](https://github.com/sase-org/sase-core/commit/642ff754b6b11b88d01156e238b2d0333fd9e396) | feat(runner-capacity): decide whether a running claim may grow | [sase-29t.1.3](sase-29t.1.3.md) | 2026-12-31 17:47:08 EST |
 
 <!-- sase:referenced-by:start -->
 

@@ -2,25 +2,38 @@
 
 [Bead Pages](../README.md) / [sase-29t.1](sase-29t.1.md) / sase-29t.1.3
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-29t.plan](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-29t.plan.md) · **Assignee:** `sase-29t.1.3` · **Size:** medium
-**Created:** 2026-12-30 23:09:55 EST
+**Created:** 2026-12-30 23:09:55 EST · **Closed:** 2026-12-31 17:45:59 EST
 **Plan:** [202612/worker\_role\_requests.md](https://github.com/sase-org/sase--plans/blob/main/202612/worker_role_requests.md)
 
 ## Description
 
 request: add `sase role request`, which grows the running turn's claim when it fits and otherwise stages a next turn that waits in the queue, and tell light agents to use it.
 
+## Notes
+
+[2026-12-31T22:45:37Z · sase-29t.1.3] PROPOSED FOLLOW-UP: tool-run triage labels a deterministic import-budget failure KNOWN — tests/ace/tui/test_app_import_budget.py::test_tui_app_import_stays_under_startup_budget fails for two reasons: CPU time under load (sase-1ai) and the fixed source-byte cap. Triage matches both to sase-1ai by test name, so a real byte-cap regression got "no_new_failures" during this phase. Base has only 324 bytes of headroom, so phase agents_tab should keep new TUI-startup imports deferred.
+
+[2026-12-31T22:45:59Z · sase-29t.1.3] Added core decide_claim_growth and `sase role request` (Granted, Staged, Already enough, Refused). The grant record lives in agent_meta.json as role_grant and ends with the turn or its monitor. All four release-blocking tests pass with real processes: two agents asking at once, four light agents on a 4-unit machine, a limit below the worker weight, and a stop while queued. An end-to-end test runs the real loop and pipe adopter. sase tool run check passes in sase (a7ff1a7a0b2112d5aadf547b7816c017) and sase-core (12a1dbe6a9aa162c68ff12f77947d3f1). Merged with sase-29t.1.2, which landed during this work.
+
 ## Dependencies
 
 - **Depends on:** [sase-29t.1.1](sase-29t.1.1.md) ✓ · ⧖ 2026-12-30
 - **Blocks:** [sase-29t.1.4](sase-29t.1.4.md) ◐ · ⧖ 2026-12-30
+- **Blocks:** [sase-2a0.1.1](../sase-2a0/sase-2a0.1.1.md) ◐ · ⧖ 2026-12-31
 
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-29t.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.1.3/README.md) | [sase-29t.1.3](sase-29t.1.3.md) | 0 |
+| [bbugyi200.athena.sase-29t.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.1.3/README.md) | [sase-29t.1.3](sase-29t.1.3.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@642ff75`](https://github.com/sase-org/sase-core/commit/642ff754b6b11b88d01156e238b2d0333fd9e396) | feat(runner-capacity): decide whether a running claim may grow | [sase-29t.1.3](sase-29t.1.3.md) | 2026-12-31 17:47:08 EST |
 
 <!-- sase:referenced-by:start -->
 

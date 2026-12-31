@@ -14,7 +14,7 @@ agents_tab: add the `↑worker` row mark and the `Role:` detail field, and show 
 ## Dependencies
 
 - **Depends on:** [sase-29t.1.2](sase-29t.1.2.md) ✓ · ⧖ 2026-12-30
-- **Depends on:** [sase-29t.1.3](sase-29t.1.3.md) ◐ · ⧖ 2026-12-30
+- **Depends on:** [sase-29t.1.3](sase-29t.1.3.md) ✓ · ⧖ 2026-12-30
 - **Blocks:** [sase-29t.1.5](sase-29t.1.5.md) ◐ · ⧖ 2026-12-30
 
 ## Agents

@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/worker_role_requests.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 6 automatic references — see [Referenced By](#referenced-by)._
+_Plus 7 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/worker_role_requests.md
 
@@ -41,18 +41,20 @@ Every project can set the weight and capacity of each agent role, Bryan's own co
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-29y][1] | State of the Better Agent Roles epic phases | 1 |
-| read-by | [agent:sase-2a0.cdx][2] | Verify selected request_limit option and current rollout state in linked worker-role epic | 1 |
-| read-by | [agent:sase-2a0.cld][3] | Status of the roles epic that this feature depends on | 1 |
-| read-by | [agent:sase-2a0.final][4] | Check which phases of the roles epic have landed | 1 |
-| read-by | [agent:sase-2a0.gem][5] | Check implementation progress of Better Agent Roles epic | 1 |
-| read-by | [agent:sase-2a0.grk][6] | See which role phases are in progress before the role-queue design depends on them | 1 |
+| read-by | [agent:sase-29t.1.2][1] | Epic notes | 1 |
+| read-by | [agent:sase-29y][2] | State of the Better Agent Roles epic phases | 1 |
+| read-by | [agent:sase-2a0.cdx][3] | Verify selected request_limit option and current rollout state in linked worker-role epic | 1 |
+| read-by | [agent:sase-2a0.cld][4] | Status of the roles epic that this feature depends on | 1 |
+| read-by | [agent:sase-2a0.final][5] | Check which phases of the roles epic have landed | 1 |
+| read-by | [agent:sase-2a0.gem][6] | Check implementation progress of Better Agent Roles epic | 1 |
+| read-by | [agent:sase-2a0.grk][7] | See which role phases are in progress before the role-queue design depends on them | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29y/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.cdx/README.md
-[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.cld/README.md
-[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.final/README.md
-[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.gem/README.md
-[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.grk/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.1.2/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29y/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.cdx/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.cld/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.final/README.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.gem/README.md
+[7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.grk/README.md
 
 <!-- sase:referenced-by:end -->
