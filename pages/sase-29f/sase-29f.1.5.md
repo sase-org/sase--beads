@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-29f.1](sase-29f.1.md) / sase-29f.1.5
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-29f--review](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-29f.md) · **Assignee:** `sase-29f.1.5` · **Size:** medium
-**Created:** 2026-12-30 20:23:34 EST
+**Created:** 2026-12-30 20:23:34 EST · **Closed:** 2026-12-31 08:52:10 EST
 **Plan:** [202612/fast\_relaunch.md](https://github.com/sase-org/sase--plans/blob/main/202612/fast_relaunch.md)
 
 ## Description
@@ -19,10 +19,12 @@ registry: feed registry rebuilds and the forced-reuse wipe catalog from the cach
 
 [2026-12-31T13:46:46Z · sase-29f.1.5] VERIFIED: sase tool run check 06f80d76b506132b3a09d666393575f8 passed on top of 9da5c0c0bb with core pin db0d2c65. Old and new code gave identical results on the real archive: all 39,889 registry entries and every wipe catalog record, cold and warm. New tests cover damaged and unreadable files, owners appearing between scan and commit, live metadata rewrites, a new reservation during release, a residual retry against a new owner, failed JSON or bundle removal, and one forced reuse with one catalog, at most two rebuilds and no bundle verification. All sase-29f epic-symbol rows are gone from the Justfile.
 
+[2026-12-31T13:52:10Z · sase-29f.1.5] Closed by explicit `sase stitch create -B close` after create_commit landed dcfe340eaf ("perf(agent-names): rebuild the registry and wipe catalog from the cached scan"). The commit author requested bead completion after verifying the bead scope. Reopen with `sase bead open sase-29f.1.5` if more work remains.
+
 ## Dependencies
 
 - **Depends on:** [sase-29f.1.3](sase-29f.1.3.md) ✓ · ⧖ 2026-12-30
-- **Blocks:** [sase-29f.1.6](sase-29f.1.6.md) ◐ · ⧖ 2026-12-30
+- **Blocks:** [sase-29f.1.6](sase-29f.1.6.md) ✓ · ⧖ 2026-12-30
 
 ## Agents
 
@@ -35,3 +37,15 @@ registry: feed registry rebuilds and the forced-reuse wipe catalog from the cach
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`dcfe340`](https://github.com/sase-org/sase/commit/dcfe340eaf5d9657529cb7ce2f49181ecbe19164) | perf(agent-names): rebuild the registry and wipe catalog from the cached scan | [sase-29f.1.5](sase-29f.1.5.md) | 2026-12-31 08:48:23 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-29f.1.5][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29f.1.5/README.md
+
+<!-- sase:referenced-by:end -->

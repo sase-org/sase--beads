@@ -26,7 +26,7 @@ bridge: own the sase-core revision pin, thin Python adapters, projection freshne
 - **Depends on:** [sase-29f.1.1](sase-29f.1.1.md) ✓ · ⧖ 2026-12-30
 - **Depends on:** [sase-29f.1.2](sase-29f.1.2.md) ✓ · ⧖ 2026-12-30
 - **Blocks:** [sase-29f.1.4](sase-29f.1.4.md) ✓ · ⧖ 2026-12-30
-- **Blocks:** [sase-29f.1.5](sase-29f.1.5.md) ◐ · ⧖ 2026-12-30
+- **Blocks:** [sase-29f.1.5](sase-29f.1.5.md) ✓ · ⧖ 2026-12-30
 
 ## Agents
 
@@ -48,8 +48,10 @@ bridge: own the sase-core revision pin, thin Python adapters, projection freshne
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-29f.1.3][1] | Need the phase scope and design file | 2 |
 | read-by | [agent:sase-29f.1.4][2] | Need what the prior phase landed | 1 |
+| read-by | [agent:sase-29f.1.5][3] | Need sibling phase status and notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29f.1.3/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29f.1.4/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29f.1.5/README.md
 
 <!-- sase:referenced-by:end -->
