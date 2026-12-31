@@ -2,9 +2,21 @@
 
 [Bead Pages](../README.md) / sase-2a6
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-2a6` · **Size:** large
 **Created:** 2026-12-31 11:32:26 EST
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/routine_capacity_share.md][1] | approved plan for this task |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202612/routine_capacity_share.md
+
+<!-- sase:links:end -->
 
 ## Bob Task
 
@@ -35,5 +47,17 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["sase-2a6: Make the `toobig_split` and `refresh_docs` routines use a capacity of `0.5x` instead of `20`! [open]"]
+    n0["sase-2a6: Make the `toobig_split` and `refresh_docs` routines use a capacity of `0.5x` instead of `20`! [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.sase-2a6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-2a6.md) | [sase-2a6](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@363b4b9`](https://github.com/sase-org/sase-core/commit/363b4b9944dd5ec5cc0e0766de39ff9e0705660c) | feat(axe-chop): accept a capacity share in wait\_runners | [sase-2a6](README.md) | 2026-12-31 16:08:34 EST |
