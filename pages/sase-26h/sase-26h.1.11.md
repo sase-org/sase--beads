@@ -24,7 +24,7 @@ switch: after one full day of comparison with every difference explained, ask Br
 ## Dependencies
 
 - **Depends on:** [sase-26h.1.10](sase-26h.1.10.md) ✓ · ⧖ 2026-12-27
-- **Blocks:** [sase-26h.1.12](sase-26h.1.12.md) ◐ · ⧖ 2026-12-27
+- **Blocks:** [sase-26h.1.12](sase-26h.1.12.md) ✓ · ⧖ 2026-12-27
 - **Blocks:** [sase-26h.1.13](sase-26h.1.13.md) ◐ · ⧖ 2026-12-27
 - **Depends on:** [sase-26h.1.7](sase-26h.1.7.md) ✓ · ⧖ 2026-12-27
 - **Depends on:** [sase-26h.1.9](sase-26h.1.9.md) ✓ · ⧖ 2026-12-27
@@ -49,7 +49,9 @@ switch: after one full day of comparison with every difference explained, ask Br
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-26h.1.11--4][1] | Verify phase scope, decisions, and existing notes after gate approval | 1 |
+| read-by | [agent:sase-26h.1.12][2] | Need how the prior jobs moved to standing tasks | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26h.1.11.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26h.1.12.md
 
 <!-- sase:referenced-by:end -->

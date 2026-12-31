@@ -47,7 +47,7 @@ Close event: sase-26h.1:000136:issue_closed:sase-26h.1.9:a8964ad3b26afba20d6627c
 ## Dependencies
 
 - **Blocks:** [sase-26h.1.11](sase-26h.1.11.md) ✓ · ⧖ 2026-12-27
-- **Blocks:** [sase-26h.1.12](sase-26h.1.12.md) ◐ · ⧖ 2026-12-27
+- **Blocks:** [sase-26h.1.12](sase-26h.1.12.md) ✓ · ⧖ 2026-12-27
 - **Depends on:** [sase-26h.1.6](sase-26h.1.6.md) ✓ · ⧖ 2026-12-27
 
 ## Agents
@@ -69,12 +69,14 @@ Close event: sase-26h.1:000136:issue_closed:sase-26h.1.9:a8964ad3b26afba20d6627c
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-26h.1.7--1][1] | How reviewed runs and requested starts should combine | 1 |
-| read-by | [agent:sase-26h.1.8][2] | Sibling landing state for the TUI phase | 1 |
-| read-by | [agent:sase-26h.1.9--1][3] | Check status and notes after failed host completion | 2 |
+| read-by | [agent:sase-26h.1.12][1] | Need the Obsidian-reviewed run design | 1 |
+| read-by | [agent:sase-26h.1.7--1][2] | How reviewed runs and requested starts should combine | 1 |
+| read-by | [agent:sase-26h.1.8][3] | Sibling landing state for the TUI phase | 1 |
+| read-by | [agent:sase-26h.1.9--1][4] | Check status and notes after failed host completion | 2 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26h.1.7.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.8/README.md
-[3]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26h.1.9.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26h.1.12.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26h.1.7.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.8/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26h.1.9.md
 
 <!-- sase:referenced-by:end -->

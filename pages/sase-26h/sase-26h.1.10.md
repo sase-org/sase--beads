@@ -42,7 +42,9 @@ observe: make toobig_split report every oversized file as a finding, then turn o
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-26h.1.10][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-26h.1.12][2] | How the bugyi-chops update reached athena | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26h.1.10.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26h.1.12.md
 
 <!-- sase:referenced-by:end -->
