@@ -19,6 +19,8 @@ roles: add the `roles` config with user-over-project precedence, give every turn
 
 [2026-12-31T09:51:08Z · sase-29t.1.1] Implemented per-project role settings and unified workers in SASE and sase-core. Verified precedence, legacy roles, inheritance, typed overrides, live capacity refresh, in-process admission and machine caps at 32/20/4/2. Worker weight 4 validated in sase, bob-cli and dev. Checks passed for sase-core and bob-cli, and 25 TUI snapshots matched locally and in UTC. SASE check 87b7c355b62dae05d4c3652b8be50a4a passed 74,986 tests with 26 skipped and only the known wait.results failure, reproduced on clean bases. Recorded that and dev's missing check as proposed follow-ups. No epic symbols remain.
 
+[2026-12-31T11:05:24Z · sase-29t.1.1] PROPOSED FOLLOW-UP: Existing bug sase-25h reproduced during the roles rebase at 4ccfd8195f. One import check timed out and the next reported Can't open orphan path. Running check_repository against the final tree reproduced the error importing sase.ace.tui.modals.plan_approval_modal. All 837 distinct first-party imports across both commits resolved with the normal Python loader on the verified tree. All 141 post-resume integration tests passed. The pre-resume check 3dfb8ee7f823de6d9a4df9eddabbee6c passed with 75,218 tests and 25 skips. The role patch was unchanged by the final automatic rebase.
+
 ## Dependencies
 
 - **Blocks:** [sase-29t.1.2](sase-29t.1.2.md) ◐ · ⧖ 2026-12-30
