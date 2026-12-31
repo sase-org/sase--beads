@@ -2,9 +2,23 @@
 
 [Bead Pages](../README.md) / sase-29i
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
-**Created:** 2026-12-30 14:43:56 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `1pw` · **Size:** large
+**Created:** 2026-12-30 14:43:56 EST · **Closed:** 2026-12-31 03:57:59 EST
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/fraction_capacity.md][1] | approved plan for this task |
+
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202612/fraction_capacity.md
+
+<!-- sase:links:end -->
 
 ## Bob Task
 
@@ -41,9 +55,42 @@ sase bead return <this-bead-id> -o done -s '<one line, at most 160 characters>' 
 
 When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcomes are done, partial, or declined.
 
+## Notes
+
+[2026-12-31T04:07:07Z · 1pw] BEAD TAKEOVER: 1pw took this bead over from sase-29i (latest turn failed; nothing resumes it). No saved work of that agent was found.
+
+[2026-12-31T08:57:59Z · 1pw] Verified sase-core check 09b28ec39457c0a29faf52851f54ed43 and sase check 0804c4232efbd4bf550d14323ccba37a. Checked every 1–1000 numerator and denominator pair, queue admission at 20 and 32, dry runs, TUI/LSP completion and modal snapshots in New York and UTC.
+
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["sase-29i: Start allowing a fraction like `3/4` as a value provided to the `%queue` directive's `capacity` input! [open]"]
+    n0["sase-29i: Start allowing a fraction like `3/4` as a value provided to the `%queue` directive's `capacity` input! [closed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.1pw](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.1pw/README.md) | [sase-29i](README.md) | 1 |
+| [bbugyi200.athena.sase-29i](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-29i.md) | [sase-29i](README.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@c9c4aca`](https://github.com/sase-org/sase-core/commit/c9c4acac325fd7c2b3fe2cb43b5f81d66c513d71) | feat(queue): resolve fractional capacity against the live limit (sase-29i) | [sase-29i](README.md) | 2026-12-31 03:59:09 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-29t.final][1] | Fraction syntax status for the roles report | 1 |
+| read-by | [agent:sase-29t.grk][2] | See whether hardcoded queue capacity is already being removed before recommending role capacity | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.final/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.grk/README.md
+
+<!-- sase:referenced-by:end -->
