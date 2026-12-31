@@ -28,10 +28,23 @@ roles: add the `roles` config with user-over-project precedence, give every turn
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-29t.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.1.1/README.md) | [sase-29t.1.1](sase-29t.1.1.md) | 1 |
+| [bbugyi200.athena.sase-29t.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.1.1/README.md) | [sase-29t.1.1](sase-29t.1.1.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@db0d2c6`](https://github.com/sase-org/sase-core/commit/db0d2c659cd9ab8f54672f67bb0e6d02593e5f9e) | feat(runner-capacity)!: resolve named roles and bound role budgets by machine capacity | [sase-29t.1.1](sase-29t.1.1.md) | 2026-12-31 04:52:37 EST |
+| sase | [`4ccfd81`](https://github.com/sase-org/sase/commit/4ccfd8195f1e631d6ff28a779c072b854f91ce96) | feat(roles): resolve project roles and apply live capacity limits to workers | [sase-29t.1.1](sase-29t.1.1.md) | 2026-12-31 06:02:19 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-29t.1.1][1] | Verify the phase is unchanged and its follow-ups are recorded before closing | 3 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.1.1/README.md
+
+<!-- sase:referenced-by:end -->
