@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-29n
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** medium
-**Created:** 2026-12-30 19:27:11 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-29n` · **Size:** medium
+**Created:** 2026-12-30 19:27:11 EST · **Closed:** 2026-12-30 19:40:48 EST
 
 ## Bob Task
 
@@ -42,9 +42,25 @@ sase bead return <this-bead-id> -o partial -s '<one line, at most 160 characters
 
 A done close without a return is refused while you are still alive. One without an answer is refused too, and shows as Failed (`no answer`).
 
+## Notes
+
+[2026-12-31T00:40:48Z · sase-29n] Answer recorded on the Bob task with sase bob answer. Report written and registered as research:202612/macro_workflows_vs_sase_workflows.md. Checked the live macro catalog, all 13,114 saved prompts on athena, the marker's git history, and four earlier research reports; rendered and inspected both figures. No source files changed.
+
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["sase-29n: Do you think it would be a good idea to make \"macro workflows” a related, but independent, concept by renaming them to \"sase workflows\" and using a different p… [open]"]
+    n0["sase-29n: Do you think it would be a good idea to make \"macro workflows” a related, but independent, concept by renaming them to \"sase workflows\" and using a different p… [closed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-29n](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29n/README.md) | [sase-29n](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase--research | [`sase--research@b072b56`](https://github.com/sase-org/sase--research/commit/b072b56fe35618c15242cf88c946ff0d147720bf) | docs(research): recommend keeping macro workflows under the macro prefix | [sase-29n](README.md) | 2026-12-30 19:41:35 EST |
