@@ -13,7 +13,7 @@ require: refuse agents proposed by a scheduled job that names no standing task, 
 
 ## Dependencies
 
-- **Depends on:** [sase-26h.1.11](sase-26h.1.11.md) ◐ · ⧖ 2026-12-27
+- **Depends on:** [sase-26h.1.11](sase-26h.1.11.md) ✓ · ⧖ 2026-12-27
 
 ## Agents
 

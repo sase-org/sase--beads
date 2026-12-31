@@ -31,7 +31,7 @@ start: add sase standing check and start; a person's start runs now, and an agen
 
 ## Dependencies
 
-- **Blocks:** [sase-26h.1.11](sase-26h.1.11.md) ◐ · ⧖ 2026-12-27
+- **Blocks:** [sase-26h.1.11](sase-26h.1.11.md) ✓ · ⧖ 2026-12-27
 - **Depends on:** [sase-26h.1.6](sase-26h.1.6.md) ✓ · ⧖ 2026-12-27
 
 ## Agents

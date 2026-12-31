@@ -46,7 +46,7 @@ Close event: sase-26h.1:000136:issue_closed:sase-26h.1.9:a8964ad3b26afba20d6627c
 
 ## Dependencies
 
-- **Blocks:** [sase-26h.1.11](sase-26h.1.11.md) ◐ · ⧖ 2026-12-27
+- **Blocks:** [sase-26h.1.11](sase-26h.1.11.md) ✓ · ⧖ 2026-12-27
 - **Blocks:** [sase-26h.1.12](sase-26h.1.12.md) ◐ · ⧖ 2026-12-27
 - **Depends on:** [sase-26h.1.6](sase-26h.1.6.md) ✓ · ⧖ 2026-12-27
 
