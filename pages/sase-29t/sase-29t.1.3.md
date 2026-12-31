@@ -27,13 +27,14 @@ request: add `sase role request`, which grows the running turn's claim when it f
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-29t.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.1.3/README.md) | [sase-29t.1.3](sase-29t.1.3.md) | 1 |
+| [bbugyi200.athena.sase-29t.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.1.3/README.md) | [sase-29t.1.3](sase-29t.1.3.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@642ff75`](https://github.com/sase-org/sase-core/commit/642ff754b6b11b88d01156e238b2d0333fd9e396) | feat(runner-capacity): decide whether a running claim may grow | [sase-29t.1.3](sase-29t.1.3.md) | 2026-12-31 17:47:08 EST |
+| sase | [`ca6fea1`](https://github.com/sase-org/sase/commit/ca6fea19b41d73f6e698106d33db52ebf0c8cd53) | feat(roles): add \`sase role request\` so a running agent can ask for a heavier role | [sase-29t.1.3](sase-29t.1.3.md) | 2026-12-31 17:48:22 EST |
 
 <!-- sase:referenced-by:start -->
 
