@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/fast_relaunch.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/fast_relaunch.md
 
@@ -38,7 +38,9 @@ On athena, a `,x` cleanup finishes in under 10 s (today 59 to 199 s). The relaun
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-29f.1.3][1] | Need decisions and published core interfaces for the bridge phase | 1 |
+| read-by | [agent:sase-29f.1.4][2] | Need epic decisions and sibling phase notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29f.1.3/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29f.1.4/README.md
 
 <!-- sase:referenced-by:end -->

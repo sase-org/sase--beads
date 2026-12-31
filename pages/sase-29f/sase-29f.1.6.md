@@ -13,7 +13,7 @@ prove: test concurrent relaunches in separate processes, add a relaunch benchmar
 
 ## Dependencies
 
-- **Depends on:** [sase-29f.1.4](sase-29f.1.4.md) ◐ · ⧖ 2026-12-30
+- **Depends on:** [sase-29f.1.4](sase-29f.1.4.md) ✓ · ⧖ 2026-12-30
 - **Depends on:** [sase-29f.1.5](sase-29f.1.5.md) ◐ · ⧖ 2026-12-30
 
 ## Agents
