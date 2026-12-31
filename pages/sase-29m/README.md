@@ -2,9 +2,21 @@
 
 [Bead Pages](../README.md) / sase-29m
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-29m` · **Size:** large
 **Created:** 2026-12-30 19:19:59 EST
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/projected_final_usage.md][1] | approved plan for this task |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202612/projected_final_usage.md
+
+<!-- sase:links:end -->
 
 ## Bob Task
 
@@ -50,5 +62,17 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["sase-29m: Start showing the actual projected final (i.e. at the end of the usage window) usage percentage in the `sase stats usage` command's output after or instead of… [open]"]
+    n0["sase-29m: Start showing the actual projected final (i.e. at the end of the usage window) usage percentage in the `sase stats usage` command's output after or instead of… [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-29m](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-29m.md) | [sase-29m](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`fb12e9b`](https://github.com/sase-org/sase/commit/fb12e9b049f62b05ef9835a0cc8bc27d2d7da71c) | feat(stats): show projected final balance in usage outlook | [sase-29m](README.md) | 2026-12-30 22:14:28 EST |
