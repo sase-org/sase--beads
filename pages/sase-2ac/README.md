@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-2ac
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** medium
-**Created:** 2026-12-31 15:19:40 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-2ac` · **Size:** medium
+**Created:** 2026-12-31 15:19:40 EST · **Closed:** 2026-12-31 15:39:46 EST
 
 ## Bob Task
 
@@ -42,9 +42,25 @@ sase bead return <this-bead-id> -o partial -s '<one line, at most 160 characters
 
 A done close without a return is refused while you are still alive. One without an answer is refused too, and shows as Failed (`no answer`).
 
+## Notes
+
+[2026-12-31T20:39:46Z · sase-2ac] Reviewed all 39 #grill launches from the last week (35 reviewed plans). Retested 3 reviewer claims, traced 10 reviewer edits into landed code, viewed the report's charts, and registered research:202612/grill_usefulness/grill_usefulness.md. Answer is on the Bob task.
+
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["sase-2ac: Can you review the sase agent sessions I've had over the last week where I used the `#grill` macro with the goal of producing an excellent analysis of how usef… [open]"]
+    n0["sase-2ac: Can you review the sase agent sessions I've had over the last week where I used the `#grill` macro with the goal of producing an excellent analysis of how usef… [closed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.sase-2ac](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-2ac/README.md) | [sase-2ac](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase--research | [`sase--research@7c301ba`](https://github.com/sase-org/sase--research/commit/7c301ba045bde101b9a8b918a1bd59996272c9dc) | docs(research): analyze a week of #grill plan reviews (sase-2ac) | [sase-2ac](README.md) | 2026-12-31 15:41:05 EST |
