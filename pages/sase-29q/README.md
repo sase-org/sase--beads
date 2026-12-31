@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / sase-29q
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-29q` · **Size:** large
 **Created:** 2026-12-30 20:03:26 EST
 
 <!-- sase:links:start -->
@@ -12,9 +12,11 @@
 
 | Relation | Artifact | Why |
 | --- | --- | --- |
-| related | [bead:bob-cli-1b6][1] | sase-29q — inspired by → bob-cli-1b6 · The idea came from the other task; neither one waits on the other. |
+| implemented-by | [plan:202612/no_agent_swift_builds_on_macbook.md][1] | approved plan for this task |
+| related | [bead:bob-cli-1b6][2] | sase-29q — inspired by → bob-cli-1b6 · The idea came from the other task; neither one waits on the other. |
 
-[1]: https://github.com/bobs-org/bob-cli--beads/blob/HEAD/pages/bob-cli-1b6/README.md
+[1]: https://github.com/sase-org/sase--plans/blob/main/202612/no_agent_swift_builds_on_macbook.md
+[2]: https://github.com/bobs-org/bob-cli--beads/blob/HEAD/pages/bob-cli-1b6/README.md
 
 <!-- sase:links:end -->
 
@@ -63,5 +65,11 @@ Before you recommend or plan anything that touches a linked task, check for its 
 
 ```mermaid
 flowchart TD
-    n0["sase-29q: Make future agents stop slowing down my macbook by following the previous agent’s recommendation! [open]"]
+    n0["sase-29q: Make future agents stop slowing down my macbook by following the previous agent’s recommendation! [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.sase-29q](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-29q.md) | [sase-29q](README.md) | 0 |
