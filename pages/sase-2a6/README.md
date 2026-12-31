@@ -14,6 +14,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/routine_capacity_share.md][1] | approved plan for this task |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/routine_capacity_share.md
 
 <!-- sase:links:end -->
@@ -54,7 +56,7 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.apollo.sase-2a6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-2a6.md) | [sase-2a6](README.md) | 2 |
+| [bbugyi200.apollo.sase-2a6](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-2a6.md) | [sase-2a6](README.md) | 3 |
 
 ## Commits
 
@@ -62,3 +64,16 @@ flowchart TD
 |---|---|---|---|---|
 | sase-core | [`sase-core@363b4b9`](https://github.com/sase-org/sase-core/commit/363b4b9944dd5ec5cc0e0766de39ff9e0705660c) | feat(axe-chop): accept a capacity share in wait\_runners | [sase-2a6](README.md) | 2026-12-31 16:08:34 EST |
 | sase | [`1ab73f4`](https://github.com/sase-org/sase/commit/1ab73f4d58e4974644a8472745ca6f86dc587a5b) | feat(axe): let a routine queue budget be a share of the machine limit | [sase-2a6](README.md) | 2026-12-31 16:09:57 EST |
+| chezmoi | [`chezmoi@7a8aafc`](https://github.com/bbugyi200/dotfiles/commit/7a8aafc9d2ad9dc04fa9e3829fb9d0909fc040c3) | chore(sase): cap athena maintenance routines at half the machine limit | [sase-2a6](README.md) | 2026-12-31 17:13:11 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-2a6--code][1] | Implement its approved plan | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-2a6.md
+
+<!-- sase:referenced-by:end -->
