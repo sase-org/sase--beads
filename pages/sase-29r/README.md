@@ -1,0 +1,15 @@
+# Bead: sase-29r — src/sase/sdd/plan\_research\_host.py
+
+[Bead Pages](../README.md) / sase-29r
+
+**Status:** ○ open · **Type:** ◆ task · **Task type:** ▶ run
+**For:** [sase-29k](../sase-29k/README.md) · Python files stay within 700 lines · stays open
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** small
+**Created:** 2026-12-30 21:23:44 EST
+
+## Lineage
+
+```mermaid
+flowchart TD
+    n0["sase-29r: src/sase/sdd/plan_research_host.py [open]"]
+```
