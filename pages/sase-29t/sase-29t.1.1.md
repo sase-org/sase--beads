@@ -2,16 +2,36 @@
 
 [Bead Pages](../README.md) / [sase-29t.1](sase-29t.1.md) / sase-29t.1.1
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-29t.plan](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-29t.plan.md) · **Assignee:** `sase-29t.1.1` · **Size:** medium
-**Created:** 2026-12-30 23:09:55 EST
+**Created:** 2026-12-30 23:09:55 EST · **Closed:** 2026-12-31 04:51:08 EST
 **Plan:** [202612/worker\_role\_requests.md](https://github.com/sase-org/sase--plans/blob/main/202612/worker_role_requests.md)
 
 ## Description
 
 roles: add the `roles` config with user-over-project precedence, give every turn a role, and replace the coder, epic_phase and epic_land weights with `worker`, which also carries a capacity.
 
+## Notes
+
+[2026-12-31T04:34:15Z · sase-29t.1.1] PROPOSED FOLLOW-UP: Define a config check for +dev if it should participate in cross-project verification — sase tool run check reports unknown tool, sase tool list has no entries, and HEAD:sase/sase.yml has no tools catalog. Validated the new roles section against the schema and loaded worker weight 4 from the project file directly.
+
+[2026-12-31T07:23:40Z · sase-29t.1.1] PROPOSED FOLLOW-UP: Update test_member_slot_gives_members for wait.results — clean SASE 597d3e9587 with an unmodified build of sase-core 3f08dc0f (dev-4f.1.7) reproduces the identical tests/ace/tui/widgets/test_prompt_jinja_menu.py:186 failure. Completion returns chats, artifacts, results while the test expects only chats, artifacts. No existing matching SASE task found.
+
+[2026-12-31T09:51:08Z · sase-29t.1.1] Implemented per-project role settings and unified workers in SASE and sase-core. Verified precedence, legacy roles, inheritance, typed overrides, live capacity refresh, in-process admission and machine caps at 32/20/4/2. Worker weight 4 validated in sase, bob-cli and dev. Checks passed for sase-core and bob-cli, and 25 TUI snapshots matched locally and in UTC. SASE check 87b7c355b62dae05d4c3652b8be50a4a passed 74,986 tests with 26 skipped and only the known wait.results failure, reproduced on clean bases. Recorded that and dev's missing check as proposed follow-ups. No epic symbols remain.
+
 ## Dependencies
 
 - **Blocks:** [sase-29t.1.2](sase-29t.1.2.md) ◐ · ⧖ 2026-12-30
 - **Blocks:** [sase-29t.1.3](sase-29t.1.3.md) ◐ · ⧖ 2026-12-30
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-29t.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.1.1/README.md) | [sase-29t.1.1](sase-29t.1.1.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@db0d2c6`](https://github.com/sase-org/sase-core/commit/db0d2c659cd9ab8f54672f67bb0e6d02593e5f9e) | feat(runner-capacity)!: resolve named roles and bound role budgets by machine capacity | [sase-29t.1.1](sase-29t.1.1.md) | 2026-12-31 04:52:37 EST |

@@ -13,5 +13,11 @@ declare: let a prompt or macro name its role, list each role's values and source
 
 ## Dependencies
 
-- **Depends on:** [sase-29t.1.1](sase-29t.1.1.md) ◐ · ⧖ 2026-12-30
+- **Depends on:** [sase-29t.1.1](sase-29t.1.1.md) ✓ · ⧖ 2026-12-30
 - **Blocks:** [sase-29t.1.4](sase-29t.1.4.md) ◐ · ⧖ 2026-12-30
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-29t.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.1.2/README.md) | [sase-29t.1.2](sase-29t.1.2.md) | 0 |

@@ -16,3 +16,9 @@ agents_tab: add the `↑worker` row mark and the `Role:` detail field, and show 
 - **Depends on:** [sase-29t.1.2](sase-29t.1.2.md) ◐ · ⧖ 2026-12-30
 - **Depends on:** [sase-29t.1.3](sase-29t.1.3.md) ◐ · ⧖ 2026-12-30
 - **Blocks:** [sase-29t.1.5](sase-29t.1.5.md) ◐ · ⧖ 2026-12-30
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-29t.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.1.4/README.md) | [sase-29t.1.4](sase-29t.1.4.md) | 0 |

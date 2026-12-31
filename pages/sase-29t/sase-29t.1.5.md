@@ -14,3 +14,9 @@ switch: replace `queue.role_weights` in the dotfiles with the worker capacity, t
 ## Dependencies
 
 - **Depends on:** [sase-29t.1.4](sase-29t.1.4.md) ◐ · ⧖ 2026-12-30
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-29t.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.1.5/README.md) | [sase-29t.1.5](sase-29t.1.5.md) | 0 |

@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / sase-29t
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-29t.plan` · **Size:** large
 **Created:** 2026-12-30 22:05:31 EST
 
 <!-- sase:links:start -->
@@ -12,9 +12,13 @@
 
 | Relation | Artifact | Why |
 | --- | --- | --- |
-| related | [bead:sase-28c][1] | sase-28c — links to → sase-29t |
+| implemented-by | [plan:202612/worker_role_requests.md][1] | approved plan for this task |
+| related | [bead:sase-28c][2] | sase-28c — links to → sase-29t |
 
-[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-28c/README.md
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202612/worker_role_requests.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-28c/README.md
 
 <!-- sase:links:end -->
 
@@ -97,5 +101,57 @@ Before you recommend or plan anything that touches a linked task, check for its 
 
 ```mermaid
 flowchart TD
-    n0["sase-29t: Better Agent Roles [open]"]
+    n0["sase-29t: Better Agent Roles [in_progress]"]
+    n1["sase-29t.1: Per-project agent roles, and a way for light agents to ask to become a worker [in_progress]"]
+    n2["sase-29t.1.1: Role settings per project, with one worker role [closed]"]
+    n3["sase-29t.1.2: The %role directive, `sase role list`, and correct defaults on every surface [in_progress]"]
+    n4["sase-29t.1.3: Ask for a role in the middle of a turn [in_progress]"]
+    n5["sase-29t.1.4: Show requests and grants on the Agents tab [in_progress]"]
+    n6["sase-29t.1.5: Move Bryan's config and three machines over [in_progress]"]
+    n0 --> n1
+    n1 --> n2
+    n1 --> n3
+    n1 --> n4
+    n1 --> n5
+    n1 --> n6
+    n2 -.-> n3
+    n2 -.-> n4
+    n3 -.-> n5
+    n4 -.-> n5
+    n5 -.-> n6
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-29t.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.1.1/README.md) | [sase-29t.1.1](sase-29t.1.1.md) | 1 |
+| [bbugyi200.athena.sase-29t.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.1.2/README.md) | [sase-29t.1.2](sase-29t.1.2.md) | 0 |
+| [bbugyi200.athena.sase-29t.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.1.3/README.md) | [sase-29t.1.3](sase-29t.1.3.md) | 0 |
+| [bbugyi200.athena.sase-29t.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.1.4/README.md) | [sase-29t.1.4](sase-29t.1.4.md) | 0 |
+| [bbugyi200.athena.sase-29t.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.1.5/README.md) | [sase-29t.1.5](sase-29t.1.5.md) | 0 |
+| [bbugyi200.athena.sase-29t.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.1.land/README.md) | [sase-29t.1](sase-29t.1.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@db0d2c6`](https://github.com/sase-org/sase-core/commit/db0d2c659cd9ab8f54672f67bb0e6d02593e5f9e) | feat(runner-capacity)!: resolve named roles and bound role budgets by machine capacity | [sase-29t.1.1](sase-29t.1.1.md) | 2026-12-31 04:52:37 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-29t.cld][1] | Research context for role capacity design | 1 |
+| read-by | [agent:sase-29t.final][2] | Check the task brief, linked tasks, and prior decisions for the consolidated report | 1 |
+| read-by | [agent:sase-29t.gem][3] | Inspect full task details and linked snapshots for sase-29t | 1 |
+| read-by | [agent:sase-29t.grk][4] | Load the Better Agent Roles bead, its task text, and linked context | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.cld/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.final/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.gem/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.grk/README.md
+
+<!-- sase:referenced-by:end -->
