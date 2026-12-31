@@ -19,7 +19,7 @@ sources: add the cached scan of artifacts and dismissed bundles, its source chan
 
 ## Dependencies
 
-- **Blocks:** [sase-29f.1.3](sase-29f.1.3.md) ◐ · ⧖ 2026-12-30
+- **Blocks:** [sase-29f.1.3](sase-29f.1.3.md) ✓ · ⧖ 2026-12-30
 
 ## Agents
 
@@ -32,3 +32,15 @@ sources: add the cached scan of artifacts and dismissed bundles, its source chan
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@b486a81`](https://github.com/sase-org/sase-core/commit/b486a813643206eb3ee6bb19fcc46a42ff815e2e) | feat(agent-names): cache parsed artifact and dismissed bundle fields | [sase-29f.1.1](sase-29f.1.1.md) | 2026-12-31 01:21:20 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-29f.1.1][1] | Verify current phase requirements and saved flake evidence before closing after the gate rerun | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29f.1.1/README.md
+
+<!-- sase:referenced-by:end -->

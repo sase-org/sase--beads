@@ -13,7 +13,7 @@ cleanup: make the four kill and dismiss transactions use the small dismissal upd
 
 ## Dependencies
 
-- **Depends on:** [sase-29f.1.3](sase-29f.1.3.md) ◐ · ⧖ 2026-12-30
+- **Depends on:** [sase-29f.1.3](sase-29f.1.3.md) ✓ · ⧖ 2026-12-30
 - **Blocks:** [sase-29f.1.6](sase-29f.1.6.md) ◐ · ⧖ 2026-12-30
 
 ## Agents

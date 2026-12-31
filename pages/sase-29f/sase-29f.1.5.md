@@ -13,7 +13,7 @@ registry: feed registry rebuilds and the forced-reuse wipe catalog from the cach
 
 ## Dependencies
 
-- **Depends on:** [sase-29f.1.3](sase-29f.1.3.md) ◐ · ⧖ 2026-12-30
+- **Depends on:** [sase-29f.1.3](sase-29f.1.3.md) ✓ · ⧖ 2026-12-30
 - **Blocks:** [sase-29f.1.6](sase-29f.1.6.md) ◐ · ⧖ 2026-12-30
 
 ## Agents

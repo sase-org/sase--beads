@@ -17,7 +17,7 @@ index: implement transactional dismissal changes and session reconciliation in t
 
 ## Dependencies
 
-- **Blocks:** [sase-29f.1.3](sase-29f.1.3.md) ◐ · ⧖ 2026-12-30
+- **Blocks:** [sase-29f.1.3](sase-29f.1.3.md) ✓ · ⧖ 2026-12-30
 
 ## Agents
 
