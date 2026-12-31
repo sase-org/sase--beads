@@ -32,13 +32,14 @@ declare: let a prompt or macro name its role, list each role's values and source
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-29t.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.1.2/README.md) | [sase-29t.1.2](sase-29t.1.2.md) | 1 |
+| [bbugyi200.athena.sase-29t.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.1.2/README.md) | [sase-29t.1.2](sase-29t.1.2.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@7e0e25e`](https://github.com/sase-org/sase-core/commit/7e0e25ef3efb47c46a3fb600c3bfcff846fbb648) | feat(directives): parse %role and carry it through typed launch units | [sase-29t.1.2](sase-29t.1.2.md) | 2026-12-31 12:34:44 EST |
+| sase | [`a0d270c`](https://github.com/sase-org/sase/commit/a0d270c2b59cbce7a62cb11cf59b2ec6797019d6) | feat(roles): add %role, \`sase role list\`, and per-project role defaults everywhere | [sase-29t.1.2](sase-29t.1.2.md) | 2026-12-31 12:36:08 EST |
 
 <!-- sase:referenced-by:start -->
 
