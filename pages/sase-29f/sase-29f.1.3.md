@@ -39,3 +39,15 @@ bridge: own the sase-core revision pin, thin Python adapters, projection freshne
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`f6d7380`](https://github.com/sase-org/sase/commit/f6d73807d8634c0765c46fd0e2bd790d8cd92a4c) | feat(agent-index): add small dismissal updates and guard full syncs | [sase-29f.1.3](sase-29f.1.3.md) | 2026-12-31 05:18:33 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-29f.1.3][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29f.1.3/README.md
+
+<!-- sase:referenced-by:end -->

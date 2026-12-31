@@ -38,7 +38,9 @@ index: implement transactional dismissal changes and session reconciliation in t
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-29f.1.2][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-29f.1.3][2] | Need decisions and published core interfaces for the bridge phase | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29f.1.2/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29f.1.3/README.md
 
 <!-- sase:referenced-by:end -->

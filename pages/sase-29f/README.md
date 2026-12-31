@@ -83,7 +83,7 @@ flowchart TD
 | [bbugyi200.athena.sase-29f.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29f.1.1/README.md) | [sase-29f.1.1](sase-29f.1.1.md) | 1 |
 | [bbugyi200.athena.sase-29f.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29f.1.2/README.md) | [sase-29f.1.2](sase-29f.1.2.md) | 1 |
 | [bbugyi200.athena.sase-29f.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29f.1.3/README.md) | [sase-29f.1.3](sase-29f.1.3.md) | 1 |
-| [bbugyi200.athena.sase-29f.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29f.1.4/README.md) | [sase-29f.1.4](sase-29f.1.4.md) | 0 |
+| [bbugyi200.athena.sase-29f.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29f.1.4/README.md) | [sase-29f.1.4](sase-29f.1.4.md) | 1 |
 | [bbugyi200.athena.sase-29f.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29f.1.5/README.md) | [sase-29f.1.5](sase-29f.1.5.md) | 0 |
 | [bbugyi200.athena.sase-29f.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29f.1.6/README.md) | [sase-29f.1.6](sase-29f.1.6.md) | 0 |
 | [bbugyi200.athena.sase-29f.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29f.1.land/README.md) | [sase-29f.1](sase-29f.1.md) | 0 |
@@ -95,3 +95,4 @@ flowchart TD
 | sase-core | [`sase-core@29f37b4`](https://github.com/sase-org/sase-core/commit/29f37b46b65b4ab9627ee00f72e51de2c7a00dba) | feat(agent-scan): reconcile affected dismissals and guard full syncs against stale writes | [sase-29f.1.2](sase-29f.1.2.md) | 2026-12-31 01:02:06 EST |
 | sase-core | [`sase-core@b486a81`](https://github.com/sase-org/sase-core/commit/b486a813643206eb3ee6bb19fcc46a42ff815e2e) | feat(agent-names): cache parsed artifact and dismissed bundle fields | [sase-29f.1.1](sase-29f.1.1.md) | 2026-12-31 01:21:20 EST |
 | sase | [`f6d7380`](https://github.com/sase-org/sase/commit/f6d73807d8634c0765c46fd0e2bd790d8cd92a4c) | feat(agent-index): add small dismissal updates and guard full syncs | [sase-29f.1.3](sase-29f.1.3.md) | 2026-12-31 05:18:33 EST |
+| sase | [`9da5c0c`](https://github.com/sase-org/sase/commit/9da5c0c0bb0ca20bac8accc800469b85b57de615) | perf(agents): stop kills and dismisses from checking the whole archive | [sase-29f.1.4](sase-29f.1.4.md) | 2026-12-31 07:25:23 EST |
