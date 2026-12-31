@@ -69,13 +69,14 @@ Found while landing: Master Gate shards pass the 20-minute limit, new sase-2a5. 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-26h.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26h.1.land.md) | [sase-26h.1](sase-26h.1.md) | 1 |
+| [bbugyi200.athena.sase-26h.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26h.1.land.md) | [sase-26h.1](sase-26h.1.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`234b2ad`](https://github.com/sase-org/sase/commit/234b2ad03eeffd4200f269749a85e0e85b6f89b7) | fix(axe): load the standing modules before job threads start | [sase-26h.1](sase-26h.1.md) | 2026-12-31 13:57:48 EST |
+| sase--plans | [`sase--plans@bb2bea1`](https://github.com/sase-org/sase--plans/commit/bb2bea1c6b3d8be7aa321d69122da12162fac516) | docs(plans): mark the standing tasks epic as done | [sase-26h.1](sase-26h.1.md) | 2026-12-31 13:59:22 EST |
 
 <!-- sase:referenced-by:start -->
 

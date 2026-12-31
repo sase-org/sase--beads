@@ -216,7 +216,7 @@ flowchart TD
 | [bbugyi200.athena.sase-26h.1.7](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26h.1.7.md) | [sase-26h.1.7](sase-26h.1.7.md) | 1 |
 | [bbugyi200.athena.sase-26h.1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-26h.1.8/README.md) | [sase-26h.1.8](sase-26h.1.8.md) | 1 |
 | [bbugyi200.athena.sase-26h.1.9](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26h.1.9.md) | [sase-26h.1.9](sase-26h.1.9.md) | 2 |
-| [bbugyi200.athena.sase-26h.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26h.1.land.md) | [sase-26h.1](sase-26h.1.md) | 1 |
+| [bbugyi200.athena.sase-26h.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-26h.1.land.md) | [sase-26h.1](sase-26h.1.md) | 2 |
 
 ## Commits
 
@@ -240,6 +240,7 @@ flowchart TD
 | chezmoi | [`chezmoi@74e9f8d`](https://github.com/bbugyi200/dotfiles/commit/74e9f8ddd3e3323ee7e2cafff0895fcaf78b78b4) | feat(sase): watch bob-cli's daily release on athena | [sase-26h.1.12](sase-26h.1.12.md) | 2026-12-31 07:34:43 EST |
 | sase | [`3084999`](https://github.com/sase-org/sase/commit/308499974a1c4e780189a2d9d1a26c65324d4f51) | feat(axe): refuse scheduled agent launches without a standing task | [sase-26h.1.13](sase-26h.1.13.md) | 2026-12-31 11:07:05 EST |
 | sase | [`234b2ad`](https://github.com/sase-org/sase/commit/234b2ad03eeffd4200f269749a85e0e85b6f89b7) | fix(axe): load the standing modules before job threads start | [sase-26h.1](sase-26h.1.md) | 2026-12-31 13:57:48 EST |
+| sase--plans | [`sase--plans@bb2bea1`](https://github.com/sase-org/sase--plans/commit/bb2bea1c6b3d8be7aa321d69122da12162fac516) | docs(plans): mark the standing tasks epic as done | [sase-26h.1](sase-26h.1.md) | 2026-12-31 13:59:22 EST |
 
 <!-- sase:referenced-by:start -->
 
