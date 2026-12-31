@@ -14,11 +14,15 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/worker_role_requests.md][1] | approved plan for this task |
 | related | [bead:sase-28c][2] | sase-28c — links to → sase-29t |
+| related | [bead:sase-29y][3] | sase-29y — mentions → sase-29t |
+| related | [bead:sase-2a0][4] | sase-2a0 — mentions → sase-29t |
 
-_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+_Plus 10 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/worker_role_requests.md
 [2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-28c/README.md
+[3]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-29y/README.md
+[4]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-2a0/README.md
 
 <!-- sase:links:end -->
 
@@ -104,7 +108,7 @@ flowchart TD
     n0["sase-29t: Better Agent Roles [in_progress]"]
     n1["sase-29t.1: Per-project agent roles, and a way for light agents to ask to become a worker [in_progress]"]
     n2["sase-29t.1.1: Role settings per project, with one worker role [closed]"]
-    n3["sase-29t.1.2: The %role directive, `sase role list`, and correct defaults on every surface [in_progress]"]
+    n3["sase-29t.1.2: The %role directive, `sase role list`, and correct defaults on every surface [closed]"]
     n4["sase-29t.1.3: Ask for a role in the middle of a turn [in_progress]"]
     n5["sase-29t.1.4: Show requests and grants on the Agents tab [in_progress]"]
     n6["sase-29t.1.5: Move Bryan's config and three machines over [in_progress]"]
@@ -126,7 +130,7 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-29t.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.1.1/README.md) | [sase-29t.1.1](sase-29t.1.1.md) | 2 |
-| [bbugyi200.athena.sase-29t.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.1.2/README.md) | [sase-29t.1.2](sase-29t.1.2.md) | 0 |
+| [bbugyi200.athena.sase-29t.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.1.2/README.md) | [sase-29t.1.2](sase-29t.1.2.md) | 1 |
 | [bbugyi200.athena.sase-29t.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.1.3/README.md) | [sase-29t.1.3](sase-29t.1.3.md) | 0 |
 | [bbugyi200.athena.sase-29t.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.1.4/README.md) | [sase-29t.1.4](sase-29t.1.4.md) | 0 |
 | [bbugyi200.athena.sase-29t.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.1.5/README.md) | [sase-29t.1.5](sase-29t.1.5.md) | 0 |
@@ -138,6 +142,7 @@ flowchart TD
 |---|---|---|---|---|
 | sase-core | [`sase-core@db0d2c6`](https://github.com/sase-org/sase-core/commit/db0d2c659cd9ab8f54672f67bb0e6d02593e5f9e) | feat(runner-capacity)!: resolve named roles and bound role budgets by machine capacity | [sase-29t.1.1](sase-29t.1.1.md) | 2026-12-31 04:52:37 EST |
 | sase | [`4ccfd81`](https://github.com/sase-org/sase/commit/4ccfd8195f1e631d6ff28a779c072b854f91ce96) | feat(roles): resolve project roles and apply live capacity limits to workers | [sase-29t.1.1](sase-29t.1.1.md) | 2026-12-31 06:02:19 EST |
+| sase-core | [`sase-core@7e0e25e`](https://github.com/sase-org/sase-core/commit/7e0e25ef3efb47c46a3fb600c3bfcff846fbb648) | feat(directives): parse %role and carry it through typed launch units | [sase-29t.1.2](sase-29t.1.2.md) | 2026-12-31 12:34:44 EST |
 
 <!-- sase:referenced-by:start -->
 
@@ -149,10 +154,22 @@ flowchart TD
 | read-by | [agent:sase-29t.final][2] | Check the task brief, linked tasks, and prior decisions for the consolidated report | 1 |
 | read-by | [agent:sase-29t.gem][3] | Inspect full task details and linked snapshots for sase-29t | 1 |
 | read-by | [agent:sase-29t.grk][4] | Load the Better Agent Roles bead, its task text, and linked context | 1 |
+| read-by | [agent:sase-29y][5] | Linked Better Agent Roles task governs worker weights | 1 |
+| read-by | [agent:sase-2a0.cdx][6] | Check active Better Agent Roles plan and prior research before recommending queue scope | 1 |
+| read-by | [agent:sase-2a0.cld][7] | Linked Better Agent Roles epic governs role semantics for %queue role kwarg | 1 |
+| read-by | [agent:sase-2a0.final][8] | Linked task: Better Agent Roles plan and status | 1 |
+| read-by | [agent:sase-2a0.gem][9] | Read linked bead sase-29t (Better Agent Roles) and check approved plans and research | 1 |
+| read-by | [agent:sase-2a0.grk][10] | Read Better Agent Roles bead, its approved plan, and research before recommending a %queue role kwarg | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.cld/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.final/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.gem/README.md
 [4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.grk/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29y/README.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.cdx/README.md
+[7]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.cld/README.md
+[8]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.final/README.md
+[9]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.gem/README.md
+[10]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.grk/README.md
 
 <!-- sase:referenced-by:end -->

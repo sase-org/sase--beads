@@ -15,6 +15,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202612/worker_role_requests.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
+_Plus 6 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/worker_role_requests.md
 
 <!-- sase:links:end -->
@@ -23,8 +25,34 @@
 
 Every project can set the weight and capacity of each agent role, Bryan's own config wins over it, and a planner or researcher that needs a heavy command can ask for the worker role and get it in the same turn, or in a next turn that starts by itself.
 
+## Notes
+
+[2026-12-31T14:47:02Z · sase-29y] DISCOVERED ISSUE: role lookup reads a stale primary checkout, so new +dev workers weigh 1 on all three machines. _role_config (src/sase/core/runner_slots/_queue_weight.py) reads the project's primary checkout, and nothing fast-forwards that clone. roles.worker.weight: 4 is on dev main (2d9e78c), but the clones at ~/projects/github/bbugyi200/dev are behind it: apollo at 7752adf (14 commits), athena at 26eb1b4 (5), hypnos at ecbde92 (6). Reproduced on apollo with sase dcfe340eaf: dev-4w--code resolved role=worker, weight=1, source=default; the same rule with 2d9e78c's config gives 4. Impact: phase switch (sase-29t.1.5) checks for weight 4 in dev on each machine but its script never updates the clones, so that check would fail on all three. Suggested: have the switch script run git pull --ff-only on the sase, bob-cli and dev primaries before the check. Also: installed sase already ignores queue.role_weights, so projects without their own roles.worker.weight give workers 1 until the switch lands. If Bryan adds a temporary roles.worker.weight: 4 to the user config, switch must remove it.
+
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-29t.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.1.land/README.md) | [sase-29t.1](sase-29t.1.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-29y][1] | State of the Better Agent Roles epic phases | 1 |
+| read-by | [agent:sase-2a0.cdx][2] | Verify selected request_limit option and current rollout state in linked worker-role epic | 1 |
+| read-by | [agent:sase-2a0.cld][3] | Status of the roles epic that this feature depends on | 1 |
+| read-by | [agent:sase-2a0.final][4] | Check which phases of the roles epic have landed | 1 |
+| read-by | [agent:sase-2a0.gem][5] | Check implementation progress of Better Agent Roles epic | 1 |
+| read-by | [agent:sase-2a0.grk][6] | See which role phases are in progress before the role-queue design depends on them | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29y/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.cdx/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.cld/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.final/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.gem/README.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.grk/README.md
+
+<!-- sase:referenced-by:end -->

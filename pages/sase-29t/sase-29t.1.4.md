@@ -13,7 +13,7 @@ agents_tab: add the `↑worker` row mark and the `Role:` detail field, and show 
 
 ## Dependencies
 
-- **Depends on:** [sase-29t.1.2](sase-29t.1.2.md) ◐ · ⧖ 2026-12-30
+- **Depends on:** [sase-29t.1.2](sase-29t.1.2.md) ✓ · ⧖ 2026-12-30
 - **Depends on:** [sase-29t.1.3](sase-29t.1.3.md) ◐ · ⧖ 2026-12-30
 - **Blocks:** [sase-29t.1.5](sase-29t.1.5.md) ◐ · ⧖ 2026-12-30
 
@@ -22,3 +22,19 @@ agents_tab: add the `↑worker` row mark and the `Role:` detail field, and show 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-29t.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.1.4/README.md) | [sase-29t.1.4](sase-29t.1.4.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-29y][1] | Check phase status, notes, and whether it covers the stale dev checkout | 1 |
+| read-by | [agent:sase-2a0.final][2] | Landed wire names for roles and grants | 1 |
+| read-by | [agent:sase-2a0.grk][3] | See which role phases are in progress before the role-queue design depends on them | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29y/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.final/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.grk/README.md
+
+<!-- sase:referenced-by:end -->

@@ -23,7 +23,7 @@ roles: add the `roles` config with user-over-project precedence, give every turn
 
 ## Dependencies
 
-- **Blocks:** [sase-29t.1.2](sase-29t.1.2.md) ◐ · ⧖ 2026-12-30
+- **Blocks:** [sase-29t.1.2](sase-29t.1.2.md) ✓ · ⧖ 2026-12-30
 - **Blocks:** [sase-29t.1.3](sase-29t.1.3.md) ◐ · ⧖ 2026-12-30
 
 ## Agents
@@ -45,8 +45,12 @@ roles: add the `roles` config with user-over-project precedence, give every turn
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-29t.1.1][1] | Verify the phase is unchanged and its follow-ups are recorded before closing | 3 |
+| read-by | [agent:sase-29t.1.1][1] | Confirm phase status and follow-up routing for the host rebase repair | 5 |
+| read-by | [agent:sase-29y][2] | Check phase status, notes, and whether it covers the stale dev checkout | 1 |
+| read-by | [agent:sase-2a0.grk][3] | See which role phases are in progress before the role-queue design depends on them | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.1.1/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29y/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.grk/README.md
 
 <!-- sase:referenced-by:end -->
