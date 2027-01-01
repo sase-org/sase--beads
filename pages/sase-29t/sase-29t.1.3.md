@@ -20,7 +20,7 @@ request: add `sase role request`, which grows the running turn's claim when it f
 ## Dependencies
 
 - **Depends on:** [sase-29t.1.1](sase-29t.1.1.md) ✓ · ⧖ 2026-12-30
-- **Blocks:** [sase-29t.1.4](sase-29t.1.4.md) ◐ · ⧖ 2026-12-30
+- **Blocks:** [sase-29t.1.4](sase-29t.1.4.md) ✓ · ⧖ 2026-12-30
 - **Blocks:** [sase-2a0.1.1](../sase-2a0/sase-2a0.1.1.md) ◐ · ⧖ 2026-12-31
 
 ## Agents
@@ -42,16 +42,18 @@ request: add `sase role request`, which grows the running turn's claim when it f
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-29y][1] | Check phase status, notes, and whether it covers the stale dev checkout | 1 |
-| read-by | [agent:sase-2a0.cld][2] | State of the request phase that the role line must agree with | 2 |
-| read-by | [agent:sase-2a0.final][3] | Landed wire names for roles and grants | 1 |
-| read-by | [agent:sase-2a0.gem][4] | Check phase 3 (sase role request) notes/status | 1 |
-| read-by | [agent:sase-2a0.grk][5] | See which role phases are in progress before the role-queue design depends on them | 1 |
+| read-by | [agent:sase-29t.1.3][1] | Check for notes or changes before closing | 2 |
+| read-by | [agent:sase-29y][2] | Check phase status, notes, and whether it covers the stale dev checkout | 1 |
+| read-by | [agent:sase-2a0.cld][3] | State of the request phase that the role line must agree with | 2 |
+| read-by | [agent:sase-2a0.final][4] | Landed wire names for roles and grants | 1 |
+| read-by | [agent:sase-2a0.gem][5] | Check phase 3 (sase role request) notes/status | 1 |
+| read-by | [agent:sase-2a0.grk][6] | See which role phases are in progress before the role-queue design depends on them | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29y/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.cld/README.md
-[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.final/README.md
-[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.gem/README.md
-[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.grk/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.1.3/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29y/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.cld/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.final/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.gem/README.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.grk/README.md
 
 <!-- sase:referenced-by:end -->

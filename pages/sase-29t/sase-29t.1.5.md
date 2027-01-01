@@ -13,7 +13,7 @@ switch: replace `queue.role_weights` in the dotfiles with the worker capacity, t
 
 ## Dependencies
 
-- **Depends on:** [sase-29t.1.4](sase-29t.1.4.md) ◐ · ⧖ 2026-12-30
+- **Depends on:** [sase-29t.1.4](sase-29t.1.4.md) ✓ · ⧖ 2026-12-30
 
 ## Agents
 

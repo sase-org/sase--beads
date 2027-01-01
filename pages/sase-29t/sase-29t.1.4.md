@@ -2,14 +2,24 @@
 
 [Bead Pages](../README.md) / [sase-29t.1](sase-29t.1.md) / sase-29t.1.4
 
-**Status:** ◐ in_progress · **Type:** ↳ phase
+**Status:** ✓ closed · **Resolution:** done · **Type:** ↳ phase
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-29t.plan](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-29t.plan.md) · **Assignee:** `sase-29t.1.4` · **Size:** medium
-**Created:** 2026-12-30 23:09:56 EST
+**Created:** 2026-12-30 23:09:56 EST · **Closed:** 2026-12-31 21:31:16 EST
 **Plan:** [202612/worker\_role\_requests.md](https://github.com/sase-org/sase--plans/blob/main/202612/worker_role_requests.md)
 
 ## Description
 
 agents_tab: add the `↑worker` row mark and the `Role:` detail field, and show the real role in `sase agent load` and the capacity inspector.
+
+## Notes
+
+[2027-01-01T02:30:48Z · sase-29t.1.4] PROPOSED FOLLOW-UP: test_a_lost_command_continues_its_agent_in_this_boot is a load flake — tests/fakey/test_reboot_pause_e2e.py failed once in ToolRun 1f70fd4155bdd277b16b1d84d6fe58c1 because `git config --local gc.pruneExpire` found .git/config locked. It passed when run alone. No open bead named it.
+
+[2027-01-01T02:31:01Z · sase-29t.1.4] PROPOSED FOLLOW-UP: a symvision run without the sase-bob checkout fails with 9 misleading errors — sase tool run check said sase-bob "does not reference" symbols it does use, because this workspace had never opened sase-bob. Opening it with sase repo open fixed it. The gate could say that the checkout is missing.
+
+[2027-01-01T02:31:08Z · sase-29t.1.4] For phase switch: until every sase process on a machine is upgraded, sase agent load can show KIND "default" for a worker, because older processes write the shared scan cache without agent_role. sase agent load -r shows the real role. Also, a viewer older than this version rejects a remote row that carries role_grant (only rows with a request), so update all three machines together.
+
+[2027-01-01T02:31:16Z · sase-29t.1.4] Added the ↑role row mark, the Role: field above Queue:, and real roles in sase agent load and the capacity inspector; sase agent list -j gains agent_role and role_grant. sase-core carries both on the scan and list records, and role_grant on fleet rows. Verified: sase-core check passed (33bd82522bcbd1548e07c17bd8119986). sase check 1f70fd4155bdd277b16b1d84d6fe58c1 passed every lint and docs stage; 75,667 tests passed and 3 failed: one old label expectation, fixed and rerun green; one git-lock load flake that passes alone (noted); and sase-2ah, already tracked. The full check was not rerun after that one-line test fix. Seven new PNG goldens pass --check in New York and UTC time. A full visual run changed only the capacity inspector and help goldens; pager history goldens drift on the base too (sase-28d) and were left alone. Live sase agent load -r shows worker for running coders. TUI startup import is back under its budget, which the base exceeded.
 
 ## Dependencies
 
@@ -21,7 +31,13 @@ agents_tab: add the `↑worker` row mark and the `Role:` detail field, and show 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-29t.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.1.4/README.md) | [sase-29t.1.4](sase-29t.1.4.md) | 0 |
+| [bbugyi200.athena.sase-29t.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.1.4/README.md) | [sase-29t.1.4](sase-29t.1.4.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@eac2a3c`](https://github.com/sase-org/sase-core/commit/eac2a3c038181024485704dc18b53efeacc4af53) | feat(agent-scan): carry agent\_role and role\_grant to lists and fleet rows | [sase-29t.1.4](sase-29t.1.4.md) | 2026-12-31 21:32:40 EST |
 
 <!-- sase:referenced-by:start -->
 
