@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / sase-2a0
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-2a0.plan` · **Size:** large
 **Created:** 2026-12-31 10:02:28 EST
 
 <!-- sase:links:start -->
@@ -12,9 +12,19 @@
 
 | Relation | Artifact | Why |
 | --- | --- | --- |
-| related | [bead:sase-29t][1] | sase-2a0 — mentions → sase-29t |
+| derives-from | [research:202612/queue_role_kwarg/queue_role_kwarg__final.md][1] | Sets the given-not-borrowed role rule, reach into nested epics and swarms, lookup order, UI, and the eight risks the build must fix |
+| implemented-by | [plan:202612/queue_role_kwarg.md][2] | approved plan for this task |
+| related | [bead:dev-5p][3] | dev-5p — mentions → sase-2a0 |
+| related | [bead:sase-29t][4] | sase-2a0 — mentions → sase-29t |
+| related | [bead:sase-2af][5] | sase-2af — mentions → sase-2a0 |
 
-[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-29t/README.md
+_Plus 6 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--research/blob/HEAD/202612/queue_role_kwarg/queue_role_kwarg__final.md
+[2]: https://github.com/sase-org/sase--plans/blob/main/202612/queue_role_kwarg.md
+[3]: https://github.com/bugyi-life/dev--beads/blob/HEAD/pages/dev-5p/README.md
+[4]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-29t/README.md
+[5]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-2af/README.md
 
 <!-- sase:links:end -->
 
@@ -64,9 +74,79 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 Before you recommend or plan anything that touches a linked task, check for its approved plans and research with `sase bead read <bead> -r "<why>"`. A row omits a bead's research and may omit a plan or predate its approval. Open a plan or report with `sase artifact read -p <project> <ref> "<why>"`.
 
+## Notes
+
+[2026-12-31T23:18:07Z · bob-dispatch] Linked since dispatch, for context.
+
+\```text
+Other tasks, for context. They are not part of this one.
+
+“Worker Role Requirements 💡 <https://keep.google.com/u/0/#NOTE/1a2c9355f9e.aa71fe6fe2e2a10f>” — superseded by → this task
+  The other task replaces it: same goal, different approach.
+  cancelled · snapshot: linked-worker-role-requirements.md
+\```
+
+[linked-worker-role-requirements.md](https://raw.githubusercontent.com/sase-org/sase--attachments/main/files/objects/sha256/2e/2e23b1ff62008f78f4952aa99837b2104f0fda1664d16fa7f0d90ccd7192a19a.md)
+
+## Attachments
+
+- 🌐 [linked-worker-role-requirements.md](https://raw.githubusercontent.com/sase-org/sase--attachments/main/files/objects/sha256/2e/2e23b1ff62008f78f4952aa99837b2104f0fda1664d16fa7f0d90ccd7192a19a.md) · text/markdown · 337 bytes
+
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["sase-2a0: Add a `role=&lt;role&gt;` kwarg to the `%queue` directive! [open]"]
+    n0["sase-2a0: Add a `role=&lt;role&gt;` kwarg to the `%queue` directive! [in_progress]"]
+    n1["sase-2a0.1: Queue settings for one role, with %queue(role=...) [in_progress]"]
+    n2["sase-2a0.1.1: The role line works in a session [closed]"]
+    n3["sase-2a0.1.2: Swarms, edits and restarts keep the line [in_progress]"]
+    n4["sase-2a0.1.3: The line reaches epics and the approval panel [in_progress]"]
+    n5["sase-2a0.1.4: Show the line in the Queue field [in_progress]"]
+    n0 --> n1
+    n1 --> n2
+    n1 --> n3
+    n1 --> n4
+    n1 --> n5
+    n2 -.-> n3
+    n2 -.-> n4
+    n2 -.-> n5
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-2a0.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.1.1/README.md) | [sase-2a0.1.1](sase-2a0.1.1.md) | 1 |
+| [bbugyi200.athena.sase-2a0.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.1.2/README.md) | [sase-2a0.1.2](sase-2a0.1.2.md) | 0 |
+| [bbugyi200.athena.sase-2a0.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.1.3/README.md) | [sase-2a0.1.3](sase-2a0.1.3.md) | 0 |
+| [bbugyi200.athena.sase-2a0.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.1.4/README.md) | [sase-2a0.1.4](sase-2a0.1.4.md) | 0 |
+| [bbugyi200.athena.sase-2a0.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.1.land/README.md) | [sase-2a0.1](sase-2a0.1.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`6572e70`](https://github.com/sase-org/sase/commit/6572e7020200798de0f2ce9e96a1c127bc91691c) | feat: Attach error details file to error\_digest notifications (sase-2a0) | [sase-2a0](README.md) | 2026-02-23 15:55:53 EST |
+| sase-core | [`sase-core@54d39af`](https://github.com/sase-org/sase-core/commit/54d39afc6abae0fdf093e669ef531e321ace8715) | feat(queue): parse role= on %queue and look it up for each turn | [sase-2a0.1.1](sase-2a0.1.1.md) | 2027-01-01 09:30:59 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-2a0.cdx][1] | Confirm Bob task and any user feedback for independent queue design research | 3 |
+| read-by | [agent:sase-2a0.cld][2] | Research brief for role kwarg on %queue | 1 |
+| read-by | [agent:sase-2a0.final][3] | Lead research: read the sponsoring bead | 1 |
+| read-by | [agent:sase-2a0.gem][4] | Read full bead sase-2a0 details | 1 |
+| read-by | [agent:sase-2a0.grk][5] | Read the role-queue kwarg bead and its linked context | 1 |
+| read-by | [agent:sase-2af][6] | Context for worker role default weight | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.cdx/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.cld/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.final/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.gem/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.grk/README.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2af/README.md
+
+<!-- sase:referenced-by:end -->

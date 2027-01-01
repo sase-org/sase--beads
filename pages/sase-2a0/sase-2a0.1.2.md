@@ -13,4 +13,10 @@ reach: copy role lines to every swarm member, keep them through queue edits, res
 
 ## Dependencies
 
-- **Depends on:** [sase-2a0.1.1](sase-2a0.1.1.md) ◐ · ⧖ 2026-12-31
+- **Depends on:** [sase-2a0.1.1](sase-2a0.1.1.md) ✓ · ⧖ 2026-12-31
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-2a0.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.1.2/README.md) | [sase-2a0.1.2](sase-2a0.1.2.md) | 0 |

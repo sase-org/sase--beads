@@ -13,4 +13,10 @@ show: add one worker-turns line to the Queue field, hide it while a turn borrows
 
 ## Dependencies
 
-- **Depends on:** [sase-2a0.1.1](sase-2a0.1.1.md) ◐ · ⧖ 2026-12-31
+- **Depends on:** [sase-2a0.1.1](sase-2a0.1.1.md) ✓ · ⧖ 2026-12-31
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-2a0.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.1.4/README.md) | [sase-2a0.1.4](sase-2a0.1.4.md) | 0 |

@@ -13,4 +13,10 @@ epics: write the line into every phase and lander prompt, add -q/--queue to sase
 
 ## Dependencies
 
-- **Depends on:** [sase-2a0.1.1](sase-2a0.1.1.md) ◐ · ⧖ 2026-12-31
+- **Depends on:** [sase-2a0.1.1](sase-2a0.1.1.md) ✓ · ⧖ 2026-12-31
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-2a0.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.1.3/README.md) | [sase-2a0.1.3](sase-2a0.1.3.md) | 0 |
