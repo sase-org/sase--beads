@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-2ay
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** medium
-**Created:** 2027-01-01 14:07:39 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-2ay` · **Size:** medium
+**Created:** 2027-01-01 14:07:39 EST · **Closed:** 2027-01-01 14:20:53 EST
 
 ## Bob Task
 
@@ -57,6 +57,8 @@ A done close without a return is refused while you are still alive. One without 
 
 [linked-cpan-vim-mode.md](https://raw.githubusercontent.com/sase-org/sase--attachments/main/files/objects/sha256/e3/e3b42d9252f77832e19671615ec10d9c8132c1f97690f785a10e1b4b5cbc86ab.md)
 
+[2027-01-01T19:20:53Z · sase-2ay] Verified the composer key audit by reading the key-handling code and driving the real widget with about 210 key sequences; read the capture panel's code and keyboard docs. Report written and registered as an artifact; answer recorded on the Bob task. Filed sase-2b1 for a composer bug found on the way.
+
 ## Attachments
 
 - 🌐 [linked-cpan-vim-mode.md](https://raw.githubusercontent.com/sase-org/sase--attachments/main/files/objects/sha256/e3/e3b42d9252f77832e19671615ec10d9c8132c1f97690f785a10e1b4b5cbc86ab.md) · text/markdown · 200 bytes
@@ -65,5 +67,17 @@ A done close without a return is refused while you are still alive. One without 
 
 ```mermaid
 flowchart TD
-    n0["sase-2ay: Can you perform an audit of all of the vim-like functionality that is supported by the prompt composer in preparation for designing the “Capture Panel Vim Mode… [open]"]
+    n0["sase-2ay: Can you perform an audit of all of the vim-like functionality that is supported by the prompt composer in preparation for designing the “Capture Panel Vim Mode… [closed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-2ay](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2ay/README.md) | [sase-2ay](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase--research | [`sase--research@919efa3`](https://github.com/sase-org/sase--research/commit/919efa3088a58415ecd997ef35e36c5c00128722) | docs(research): audit composer Vim keys for the capture panel | [sase-2ay](README.md) | 2027-01-01 14:21:48 EST |
