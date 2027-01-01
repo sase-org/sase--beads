@@ -2,9 +2,21 @@
 
 [Bead Pages](../README.md) / sase-2at
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-2at` · **Size:** large
 **Created:** 2027-01-01 08:53:45 EST
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202701/role_capacity_indicator.md][1] | approved plan for this task |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202701/role_capacity_indicator.md
+
+<!-- sase:links:end -->
 
 ## Bob Task
 
@@ -43,6 +55,8 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 [image-1.png](https://raw.githubusercontent.com/sase-org/sase--attachments/main/files/objects/sha256/43/4364c5bace26f18b259d60df4eed5905c3661e7f3b1d86bcfe4da17050603bbb.png)
 
+[2027-01-01T19:23:41Z · sase-2at--code] Verified: sase tool run check passes in sase and sase-core. The new PNG snapshot shows ▰4 c24* on a running coder and its session, with the Queue field naming the worker role, and it is stable in New York time and UTC. A live capture also draws cleanly, but every coder running then started before this change, so none has a role record. The mark itself is proven by the snapshot and tests, not by a live coder.
+
 ## Attachments
 
 - 🌐 [image-1.png](https://raw.githubusercontent.com/sase-org/sase--attachments/main/files/objects/sha256/43/4364c5bace26f18b259d60df4eed5905c3661e7f3b1d86bcfe4da17050603bbb.png) · image/png · 2880×1740 · 447.443 KiB
@@ -52,5 +66,17 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["sase-2at: Start adding `c&lt;capacity&gt;` indicators to agent nodes! [open]"]
+    n0["sase-2at: Start adding `c&lt;capacity&gt;` indicators to agent nodes! [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-2at](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-2at.md) | [sase-2at](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@2b62fa2`](https://github.com/sase-org/sase-core/commit/2b62fa2b19e9dd49775132eb3c09f2759a1f4a22) | feat(agent-scan): carry a turn's role capacity to lists and fleet rows | [sase-2at](README.md) | 2027-01-01 14:37:18 EST |
