@@ -6,6 +6,18 @@
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-2av` · **Size:** large
 **Created:** 2027-01-01 09:16:31 EST
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202701/undecided_job_result.md][1] | approved plan for this task |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202701/undecided_job_result.md
+
+<!-- sase:links:end -->
+
 ## Bob Task
 
 Fix issues related to ~/.sase/axe/error_digests/digest_20270101_080736_780ee9a5.txt on on my athena machine!  
@@ -37,3 +49,15 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 flowchart TD
     n0["sase-2av: Fix issues related to ~/.sase/axe/error_digests/digest_20270101_080736_780ee9a5.txt on on my athena machine! [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-2av](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-2av.md) | [sase-2av](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@3e1fb94`](https://github.com/sase-org/sase-core/commit/3e1fb94a5bbd8c7d26ae7c8ffc285bccb99ad451) | feat(axe\_chop)!: accept undecided job results | [sase-2av](README.md) | 2027-01-01 11:50:09 EST |
