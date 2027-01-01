@@ -134,7 +134,7 @@ flowchart TD
 | [bbugyi200.athena.sase-29t.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.1.3/README.md) | [sase-29t.1.3](sase-29t.1.3.md) | 2 |
 | [bbugyi200.athena.sase-29t.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.1.4/README.md) | [sase-29t.1.4](sase-29t.1.4.md) | 2 |
 | [bbugyi200.athena.sase-29t.1.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-29t.1.5.md) | [sase-29t.1.5](sase-29t.1.5.md) | 1 |
-| [bbugyi200.athena.sase-29t.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.1.land/README.md) | [sase-29t.1](sase-29t.1.md) | 2 |
+| [bbugyi200.athena.sase-29t.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.1.land/README.md) | [sase-29t.1](sase-29t.1.md) | 3 |
 
 ## Commits
 
@@ -151,6 +151,7 @@ flowchart TD
 | chezmoi | [`chezmoi@75863ff`](https://github.com/bbugyi200/dotfiles/commit/75863ff3a3150c9117a518fa0d1146c75926a09a) | feat(sase): limit workers to 0.75x of each machine | [sase-29t.1.5](sase-29t.1.5.md) | 2026-12-31 23:30:11 EST |
 | sase | [`8c1a78c`](https://github.com/sase-org/sase/commit/8c1a78cfc3f6e08f68a7aa8f041cdf92e7d83faa) | test(roles): give role request runners time to start on a busy host | [sase-29t.1](sase-29t.1.md) | 2027-01-01 07:38:16 EST |
 | sase-research-artifacts | [`sase-research-artifacts@ad656da`](https://github.com/sase-org/sase-research-artifacts/commit/ad656da1497d7eb0936e177fc1a5f18a82f5d284) | docs: name roles.worker as the setting for a planned coder | [sase-29t.1](sase-29t.1.md) | 2027-01-01 07:39:11 EST |
+| sase--plans | [`sase--plans@7377c6a`](https://github.com/sase-org/sase--plans/commit/7377c6a125b904228b4a84774179ce4020d32179) | chore(plans): mark the agent roles epic plan done | [sase-29t.1](sase-29t.1.md) | 2027-01-01 07:39:50 EST |
 
 <!-- sase:referenced-by:start -->
 
