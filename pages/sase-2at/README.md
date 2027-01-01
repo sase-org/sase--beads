@@ -14,6 +14,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202701/role_capacity_indicator.md][1] | approved plan for this task |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/sase-org/sase--plans/blob/main/202701/role_capacity_indicator.md
 
 <!-- sase:links:end -->
@@ -73,10 +75,23 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-2at](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-2at.md) | [sase-2at](README.md) | 1 |
+| [bbugyi200.athena.sase-2at](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-2at.md) | [sase-2at](README.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@2b62fa2`](https://github.com/sase-org/sase-core/commit/2b62fa2b19e9dd49775132eb3c09f2759a1f4a22) | feat(agent-scan): carry a turn's role capacity to lists and fleet rows | [sase-2at](README.md) | 2027-01-01 14:37:18 EST |
+| sase | [`2d92de7`](https://github.com/sase-org/sase/commit/2d92de7087f51a1766102bb17284ac0fcb53b159) | feat(tui): show a role's capacity limit on running agents and explain it | [sase-2at](README.md) | 2027-01-01 16:05:43 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-2at--code][1] | Implementing its approved plan | 3 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-2at.md
+
+<!-- sase:referenced-by:end -->
