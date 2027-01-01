@@ -14,6 +14,8 @@
 | --- | --- | --- |
 | implemented-by | [plan:202701/undecided_job_result.md][1] | approved plan for this task |
 
+_Plus 1 automatic references — see [Referenced By](#referenced-by)._
+
 [1]: https://github.com/sase-org/sase--plans/blob/main/202701/undecided_job_result.md
 
 <!-- sase:links:end -->
@@ -67,3 +69,15 @@ flowchart TD
 | sase-core | [`sase-core@3e1fb94`](https://github.com/sase-org/sase-core/commit/3e1fb94a5bbd8c7d26ae7c8ffc285bccb99ad451) | feat(axe\_chop)!: accept undecided job results | [sase-2av](README.md) | 2027-01-01 11:50:09 EST |
 | sase | [`6d55ff6`](https://github.com/sase-org/sase/commit/6d55ff62a2f9849edae64883427f6e1adaf53ef4) | feat(axe): let a job report that it is too early to tell | [sase-2av](README.md) | 2027-01-01 11:51:14 EST |
 | chezmoi | [`chezmoi@0076d9c`](https://github.com/bbugyi200/dotfiles/commit/0076d9c92c7a2801dba7d640ae662d3b24cc14f6) | docs(sase): say that release\_watch reports undecided after a repair | [sase-2av](README.md) | 2027-01-01 11:52:09 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-2av--code][1] | Implementing its approved plan | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-2av.md
+
+<!-- sase:referenced-by:end -->
