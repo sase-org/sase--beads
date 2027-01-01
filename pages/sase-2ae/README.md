@@ -2,9 +2,21 @@
 
 [Bead Pages](../README.md) / sase-2ae
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
-**Created:** 2026-12-31 18:33:34 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-2ae` · **Size:** large
+**Created:** 2026-12-31 18:33:34 EST · **Closed:** 2026-12-31 23:48:35 EST
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/queue_share_ceiling.md][1] | approved plan for this task |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202612/queue_share_ceiling.md
+
+<!-- sase:links:end -->
 
 ## Bob Task
 
@@ -36,9 +48,25 @@ sase bead return <this-bead-id> -o done -s '<one line, at most 160 characters>' 
 
 When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcomes are done, partial, or declined.
 
+## Notes
+
+[2027-01-01T04:48:35Z · sase-2ae--code] Verified: sase-core check passed (ToolRun 9a5407aeba1293a40dd239f74f69aa8b). Agents-tab visual snapshots unchanged. Full-lane sase check (ToolRun d98bfdd3ac40dfba2d06525f7b174962) had 75,748 passes and 3 failures: two tests pinned old rounding and were fixed and rerun (59 passed); the third is the import-footprint guard already tracked in sase-29j (+0 bytes from this change).
+
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["sase-2ae: Use a ceiling for non-integer capacities instead of a floor! [open]"]
+    n0["sase-2ae: Use a ceiling for non-integer capacities instead of a floor! [closed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-2ae](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-2ae.md) | [sase-2ae](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@eae3349`](https://github.com/sase-org/sase-core/commit/eae3349cc83a01b04df77b9c4e55be0ac065b081) | feat(queue): round capacity shares up to a whole unit | [sase-2ae](README.md) | 2026-12-31 23:49:51 EST |
