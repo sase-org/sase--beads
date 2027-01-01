@@ -86,7 +86,7 @@ flowchart TD
 | [bbugyi200.athena.sase-29f.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29f.1.4/README.md) | [sase-29f.1.4](sase-29f.1.4.md) | 1 |
 | [bbugyi200.athena.sase-29f.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29f.1.5/README.md) | [sase-29f.1.5](sase-29f.1.5.md) | 1 |
 | [bbugyi200.athena.sase-29f.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29f.1.6/README.md) | [sase-29f.1.6](sase-29f.1.6.md) | 1 |
-| [bbugyi200.athena.sase-29f.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-29f.1.land.md) | [sase-29f.1](sase-29f.1.md) | 1 |
+| [bbugyi200.athena.sase-29f.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-29f.1.land.md) | [sase-29f.1](sase-29f.1.md) | 2 |
 
 ## Commits
 
@@ -99,3 +99,4 @@ flowchart TD
 | sase | [`dcfe340`](https://github.com/sase-org/sase/commit/dcfe340eaf5d9657529cb7ce2f49181ecbe19164) | perf(agent-names): rebuild the registry and wipe catalog from the cached scan | [sase-29f.1.5](sase-29f.1.5.md) | 2026-12-31 08:48:23 EST |
 | sase | [`8897c55`](https://github.com/sase-org/sase/commit/8897c5522ba1e8cc32a3cbdb27504d1803671136) | perf(agent-names): relaunch from one scan and prove it at real archive size | [sase-29f.1.6](sase-29f.1.6.md) | 2026-12-31 17:40:28 EST |
 | sase | [`8d18d79`](https://github.com/sase-org/sase/commit/8d18d79d2050f22bca69f74e20647964c8c567e5) | perf(agents): stop cleanups from indexing a whole project per deleted agent | [sase-29f.1](sase-29f.1.md) | 2026-12-31 22:28:59 EST |
+| sase--plans | [`sase--plans@6812a7d`](https://github.com/sase-org/sase--plans/commit/6812a7da3ea3b13a3e9f8c1a3d2c7b13acbd4c3f) | docs(plans): mark the fast relaunch epic as done | [sase-29f.1](sase-29f.1.md) | 2026-12-31 22:30:24 EST |
