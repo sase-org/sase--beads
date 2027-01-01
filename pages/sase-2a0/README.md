@@ -116,7 +116,7 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-2a0.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.1.1/README.md) | [sase-2a0.1.1](sase-2a0.1.1.md) | 1 |
+| [bbugyi200.athena.sase-2a0.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.1.1/README.md) | [sase-2a0.1.1](sase-2a0.1.1.md) | 2 |
 | [bbugyi200.athena.sase-2a0.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.1.2/README.md) | [sase-2a0.1.2](sase-2a0.1.2.md) | 0 |
 | [bbugyi200.athena.sase-2a0.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.1.3/README.md) | [sase-2a0.1.3](sase-2a0.1.3.md) | 0 |
 | [bbugyi200.athena.sase-2a0.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.1.4/README.md) | [sase-2a0.1.4](sase-2a0.1.4.md) | 0 |
@@ -128,6 +128,7 @@ flowchart TD
 |---|---|---|---|---|
 | sase | [`6572e70`](https://github.com/sase-org/sase/commit/6572e7020200798de0f2ce9e96a1c127bc91691c) | feat: Attach error details file to error\_digest notifications (sase-2a0) | [sase-2a0](README.md) | 2026-02-23 15:55:53 EST |
 | sase-core | [`sase-core@54d39af`](https://github.com/sase-org/sase-core/commit/54d39afc6abae0fdf093e669ef531e321ace8715) | feat(queue): parse role= on %queue and look it up for each turn | [sase-2a0.1.1](sase-2a0.1.1.md) | 2027-01-01 09:30:59 EST |
+| sase | [`9821c26`](https://github.com/sase-org/sase/commit/9821c2697316ad70a4ef1bfa49be6057652bc69b) | feat(queue): keep queue settings for one role with %queue(role=...) | [sase-2a0.1.1](sase-2a0.1.1.md) | 2027-01-01 09:32:14 EST |
 
 <!-- sase:referenced-by:start -->
 

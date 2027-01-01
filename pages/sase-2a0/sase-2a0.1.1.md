@@ -34,13 +34,14 @@ line: parse role= in sase-core, look it up for each turn between the prompt and 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-2a0.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.1.1/README.md) | [sase-2a0.1.1](sase-2a0.1.1.md) | 1 |
+| [bbugyi200.athena.sase-2a0.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.1.1/README.md) | [sase-2a0.1.1](sase-2a0.1.1.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@54d39af`](https://github.com/sase-org/sase-core/commit/54d39afc6abae0fdf093e669ef531e321ace8715) | feat(queue): parse role= on %queue and look it up for each turn | [sase-2a0.1.1](sase-2a0.1.1.md) | 2027-01-01 09:30:59 EST |
+| sase | [`9821c26`](https://github.com/sase-org/sase/commit/9821c2697316ad70a4ef1bfa49be6057652bc69b) | feat(queue): keep queue settings for one role with %queue(role=...) | [sase-2a0.1.1](sase-2a0.1.1.md) | 2027-01-01 09:32:14 EST |
 
 <!-- sase:referenced-by:start -->
 
