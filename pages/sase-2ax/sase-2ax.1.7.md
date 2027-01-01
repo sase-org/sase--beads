@@ -14,3 +14,9 @@ tui-log: replace a standing task's property table with its log, and show the age
 ## Dependencies
 
 - **Depends on:** [sase-2ax.1.6](sase-2ax.1.6.md) ◐ · ⧖ 2027-01-01
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-2ax.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2ax.1.7/README.md) | [sase-2ax.1.7](sase-2ax.1.7.md) | 0 |

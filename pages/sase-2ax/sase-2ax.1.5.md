@@ -17,3 +17,9 @@ cli: add sase standing log in text and JSON, shorten sase standing, and show an 
 - **Depends on:** [sase-2ax.1.4](sase-2ax.1.4.md) ◐ · ⧖ 2027-01-01
 - **Blocks:** [sase-2ax.1.6](sase-2ax.1.6.md) ◐ · ⧖ 2027-01-01
 - **Blocks:** [sase-2ax.1.8](sase-2ax.1.8.md) ◐ · ⧖ 2027-01-01
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-2ax.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2ax.1.5/README.md) | [sase-2ax.1.5](sase-2ax.1.5.md) | 0 |

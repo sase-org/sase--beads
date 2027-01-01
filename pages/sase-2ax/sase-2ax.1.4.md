@@ -13,5 +13,11 @@ core-log: add standing_log, which returns each task's state and what needs a per
 
 ## Dependencies
 
-- **Depends on:** [sase-2ax.1.1](sase-2ax.1.1.md) ◐ · ⧖ 2027-01-01
+- **Depends on:** [sase-2ax.1.1](sase-2ax.1.1.md) ✓ · ⧖ 2027-01-01
 - **Blocks:** [sase-2ax.1.5](sase-2ax.1.5.md) ◐ · ⧖ 2027-01-01
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-2ax.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2ax.1.4/README.md) | [sase-2ax.1.4](sase-2ax.1.4.md) | 0 |

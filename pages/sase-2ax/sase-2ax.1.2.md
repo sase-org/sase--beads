@@ -13,5 +13,11 @@ endings: save every run agent's ending as a contribution when it ends, keep a sm
 
 ## Dependencies
 
-- **Depends on:** [sase-2ax.1.1](sase-2ax.1.1.md) ◐ · ⧖ 2027-01-01
+- **Depends on:** [sase-2ax.1.1](sase-2ax.1.1.md) ✓ · ⧖ 2027-01-01
 - **Blocks:** [sase-2ax.1.3](sase-2ax.1.3.md) ◐ · ⧖ 2027-01-01
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-2ax.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2ax.1.2/README.md) | [sase-2ax.1.2](sase-2ax.1.2.md) | 0 |
