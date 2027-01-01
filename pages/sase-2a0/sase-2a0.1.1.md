@@ -50,7 +50,9 @@ line: parse role= in sase-core, look it up for each turn between the prompt and 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-29t.1.4][1] | Overlapping role line work | 1 |
+| read-by | [agent:sase-2a0.1.1][2] | Need the phase scope and design file | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.1.4/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.1.1/README.md
 
 <!-- sase:referenced-by:end -->

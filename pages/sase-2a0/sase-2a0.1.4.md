@@ -19,4 +19,10 @@ show: add one worker-turns line to the Queue field, hide it while a turn borrows
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-2a0.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.1.4/README.md) | [sase-2a0.1.4](sase-2a0.1.4.md) | 0 |
+| [bbugyi200.athena.sase-2a0.1.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-2a0.1.4.md) | [sase-2a0.1.4](sase-2a0.1.4.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`d019cee`](https://github.com/sase-org/sase/commit/d019cee01ddfe219e60e853d8753cf8667f8b183) | feat(tui): show %queue(role=...) settings in the Queue field | [sase-2a0.1.4](sase-2a0.1.4.md) | 2027-01-01 10:54:17 EST |
