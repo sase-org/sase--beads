@@ -132,7 +132,7 @@ flowchart TD
 | [bbugyi200.athena.sase-29t.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.1.1/README.md) | [sase-29t.1.1](sase-29t.1.1.md) | 2 |
 | [bbugyi200.athena.sase-29t.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.1.2/README.md) | [sase-29t.1.2](sase-29t.1.2.md) | 2 |
 | [bbugyi200.athena.sase-29t.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.1.3/README.md) | [sase-29t.1.3](sase-29t.1.3.md) | 2 |
-| [bbugyi200.athena.sase-29t.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.1.4/README.md) | [sase-29t.1.4](sase-29t.1.4.md) | 1 |
+| [bbugyi200.athena.sase-29t.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.1.4/README.md) | [sase-29t.1.4](sase-29t.1.4.md) | 2 |
 | [bbugyi200.athena.sase-29t.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.1.5/README.md) | [sase-29t.1.5](sase-29t.1.5.md) | 0 |
 | [bbugyi200.athena.sase-29t.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.1.land/README.md) | [sase-29t.1](sase-29t.1.md) | 0 |
 | [bbugyi200.athena.sase-29t.gem](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.gem/README.md) | [sase-29t](README.md) | 1 |
@@ -149,6 +149,7 @@ flowchart TD
 | sase-core | [`sase-core@642ff75`](https://github.com/sase-org/sase-core/commit/642ff754b6b11b88d01156e238b2d0333fd9e396) | feat(runner-capacity): decide whether a running claim may grow | [sase-29t.1.3](sase-29t.1.3.md) | 2026-12-31 17:47:08 EST |
 | sase | [`ca6fea1`](https://github.com/sase-org/sase/commit/ca6fea19b41d73f6e698106d33db52ebf0c8cd53) | feat(roles): add \`sase role request\` so a running agent can ask for a heavier role | [sase-29t.1.3](sase-29t.1.3.md) | 2026-12-31 17:48:22 EST |
 | sase-core | [`sase-core@eac2a3c`](https://github.com/sase-org/sase-core/commit/eac2a3c038181024485704dc18b53efeacc4af53) | feat(agent-scan): carry agent\_role and role\_grant to lists and fleet rows | [sase-29t.1.4](sase-29t.1.4.md) | 2026-12-31 21:32:40 EST |
+| sase | [`7cb1bc9`](https://github.com/sase-org/sase/commit/7cb1bc9c2877b8c15047e2d32f27e4528b67ffee) | feat(tui): show role requests and grants on the Agents tab | [sase-29t.1.4](sase-29t.1.4.md) | 2026-12-31 23:09:07 EST |
 
 <!-- sase:referenced-by:start -->
 
