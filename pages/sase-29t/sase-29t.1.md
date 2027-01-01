@@ -29,6 +29,8 @@ Every project can set the weight and capacity of each agent role, Bryan's own co
 
 [2026-12-31T14:47:02Z · sase-29y] DISCOVERED ISSUE: role lookup reads a stale primary checkout, so new +dev workers weigh 1 on all three machines. _role_config (src/sase/core/runner_slots/_queue_weight.py) reads the project's primary checkout, and nothing fast-forwards that clone. roles.worker.weight: 4 is on dev main (2d9e78c), but the clones at ~/projects/github/bbugyi200/dev are behind it: apollo at 7752adf (14 commits), athena at 26eb1b4 (5), hypnos at ecbde92 (6). Reproduced on apollo with sase dcfe340eaf: dev-4w--code resolved role=worker, weight=1, source=default; the same rule with 2d9e78c's config gives 4. Impact: phase switch (sase-29t.1.5) checks for weight 4 in dev on each machine but its script never updates the clones, so that check would fail on all three. Suggested: have the switch script run git pull --ff-only on the sase, bob-cli and dev primaries before the check. Also: installed sase already ignores queue.role_weights, so projects without their own roles.worker.weight give workers 1 until the switch lands. If Bryan adds a temporary roles.worker.weight: 4 to the user config, switch must remove it.
 
+[2027-01-01T03:40:19Z · dev-4s.1.land] DISCOVERED ISSUE: tests/test_role_request.py can time out on a busy host. test_two_requests_at_once_never_share_the_same_units and test_four_light_agents_on_a_small_machine_all_get_their_turn raised queue.Empty with ten test processes running, and passed alone on the same tree. The file came with ca6fea19b4 (sase-29t.1.3). Reported by dev-4s.1.7 (#5), forwarded by the land agent of dev-4s.1.
+
 ## Agents
 
 | Agent | Bead | Commits |

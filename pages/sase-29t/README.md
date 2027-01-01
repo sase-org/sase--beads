@@ -133,15 +133,13 @@ flowchart TD
 | [bbugyi200.athena.sase-29t.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.1.2/README.md) | [sase-29t.1.2](sase-29t.1.2.md) | 2 |
 | [bbugyi200.athena.sase-29t.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.1.3/README.md) | [sase-29t.1.3](sase-29t.1.3.md) | 2 |
 | [bbugyi200.athena.sase-29t.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.1.4/README.md) | [sase-29t.1.4](sase-29t.1.4.md) | 2 |
-| [bbugyi200.athena.sase-29t.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.1.5/README.md) | [sase-29t.1.5](sase-29t.1.5.md) | 0 |
+| [bbugyi200.athena.sase-29t.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.1.5/README.md) | [sase-29t.1.5](sase-29t.1.5.md) | 1 |
 | [bbugyi200.athena.sase-29t.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.1.land/README.md) | [sase-29t.1](sase-29t.1.md) | 0 |
-| [bbugyi200.athena.sase-29t.gem](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.gem/README.md) | [sase-29t](README.md) | 1 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| sase--research | [`sase--research@1841698`](https://github.com/sase-org/sase--research/commit/1841698101c44e24d8ce08f707d2b767b40d9482) | docs(research): add gem research report on Better Agent Roles (sase-29t) | [sase-29t](README.md) | 2026-12-30 22:23:16 EST |
 | sase-core | [`sase-core@db0d2c6`](https://github.com/sase-org/sase-core/commit/db0d2c659cd9ab8f54672f67bb0e6d02593e5f9e) | feat(runner-capacity)!: resolve named roles and bound role budgets by machine capacity | [sase-29t.1.1](sase-29t.1.1.md) | 2026-12-31 04:52:37 EST |
 | sase | [`4ccfd81`](https://github.com/sase-org/sase/commit/4ccfd8195f1e631d6ff28a779c072b854f91ce96) | feat(roles): resolve project roles and apply live capacity limits to workers | [sase-29t.1.1](sase-29t.1.1.md) | 2026-12-31 06:02:19 EST |
 | sase-core | [`sase-core@7e0e25e`](https://github.com/sase-org/sase-core/commit/7e0e25ef3efb47c46a3fb600c3bfcff846fbb648) | feat(directives): parse %role and carry it through typed launch units | [sase-29t.1.2](sase-29t.1.2.md) | 2026-12-31 12:34:44 EST |
@@ -150,6 +148,7 @@ flowchart TD
 | sase | [`ca6fea1`](https://github.com/sase-org/sase/commit/ca6fea19b41d73f6e698106d33db52ebf0c8cd53) | feat(roles): add \`sase role request\` so a running agent can ask for a heavier role | [sase-29t.1.3](sase-29t.1.3.md) | 2026-12-31 17:48:22 EST |
 | sase-core | [`sase-core@eac2a3c`](https://github.com/sase-org/sase-core/commit/eac2a3c038181024485704dc18b53efeacc4af53) | feat(agent-scan): carry agent\_role and role\_grant to lists and fleet rows | [sase-29t.1.4](sase-29t.1.4.md) | 2026-12-31 21:32:40 EST |
 | sase | [`7cb1bc9`](https://github.com/sase-org/sase/commit/7cb1bc9c2877b8c15047e2d32f27e4528b67ffee) | feat(tui): show role requests and grants on the Agents tab | [sase-29t.1.4](sase-29t.1.4.md) | 2026-12-31 23:09:07 EST |
+| chezmoi | [`chezmoi@75863ff`](https://github.com/bbugyi200/dotfiles/commit/75863ff3a3150c9117a518fa0d1146c75926a09a) | feat(sase): limit workers to 0.75x of each machine | [sase-29t.1.5](sase-29t.1.5.md) | 2026-12-31 23:30:11 EST |
 
 <!-- sase:referenced-by:start -->
 
