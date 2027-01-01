@@ -45,7 +45,11 @@ registry: feed registry rebuilds and the forced-reuse wipe catalog from the cach
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-29f.1.5][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-29f.1.6][2] | Prior phase notes | 1 |
+| read-by | [agent:sase-29t.1.3][3] | Its epic-symbol entries fail symvision on my tree | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29f.1.5/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29f.1.6/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.1.3/README.md
 
 <!-- sase:referenced-by:end -->

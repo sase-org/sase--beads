@@ -46,8 +46,10 @@ cleanup: make the four kill and dismiss transactions use the small dismissal upd
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-29f.1.4][1] | Confirm the close | 2 |
 | read-by | [agent:sase-29f.1.5][2] | Need sibling phase status and notes | 1 |
+| read-by | [agent:sase-29f.1.6][3] | Prior phase notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29f.1.4/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29f.1.5/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29f.1.6/README.md
 
 <!-- sase:referenced-by:end -->

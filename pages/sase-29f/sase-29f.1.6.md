@@ -53,7 +53,9 @@ prove: test concurrent relaunches in separate processes, add a relaunch benchmar
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-29f.1.5][1] | Need sibling phase status and notes | 1 |
+| read-by | [agent:sase-29f.1.6][2] | Need the phase scope and design file | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29f.1.5/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29f.1.6/README.md
 
 <!-- sase:referenced-by:end -->

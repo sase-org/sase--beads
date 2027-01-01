@@ -42,9 +42,11 @@ sources: add the cached scan of artifacts and dismissed bundles, its source chan
 | read-by | [agent:sase-29f.1.1][1] | Verify current phase requirements and saved flake evidence before closing after the gate rerun | 2 |
 | read-by | [agent:sase-29f.1.3][2] | Need decisions and published core interfaces for the bridge phase | 1 |
 | read-by | [agent:sase-29f.1.5][3] | Need sibling phase status and notes | 1 |
+| read-by | [agent:sase-29f.1.6][4] | Prior phase notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29f.1.1/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29f.1.3/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29f.1.5/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29f.1.6/README.md
 
 <!-- sase:referenced-by:end -->

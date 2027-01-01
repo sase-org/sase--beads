@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-29f
 
-**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-29f` · **Size:** large
-**Created:** 2026-12-30 12:22:17 EST
+**Created:** 2026-12-30 12:22:17 EST · **Closed:** 2026-12-31 22:25:26 EST
 
 <!-- sase:links:start -->
 
@@ -52,8 +52,8 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["sase-29f: Speed up re-launches performed via the `,x` keymap on the \"Agents\" tab! [in_progress]"]
-    n1["sase-29f.1: Make `,x` relaunches fast without rereading the whole agent archive [in_progress]"]
+    n0["sase-29f: Speed up re-launches performed via the `,x` keymap on the \"Agents\" tab! [closed]"]
+    n1["sase-29f.1: Make `,x` relaunches fast without rereading the whole agent archive [closed]"]
     n2["sase-29f.1.1: Cache parsed name sources in sase-core [closed]"]
     n3["sase-29f.1.2: Update dismissed identities and affected session members in sase-core [closed]"]
     n4["sase-29f.1.3: Connect both bindings and protect dismissal updates from stale syncs [closed]"]
@@ -86,7 +86,7 @@ flowchart TD
 | [bbugyi200.athena.sase-29f.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29f.1.4/README.md) | [sase-29f.1.4](sase-29f.1.4.md) | 1 |
 | [bbugyi200.athena.sase-29f.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29f.1.5/README.md) | [sase-29f.1.5](sase-29f.1.5.md) | 1 |
 | [bbugyi200.athena.sase-29f.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29f.1.6/README.md) | [sase-29f.1.6](sase-29f.1.6.md) | 1 |
-| [bbugyi200.athena.sase-29f.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29f.1.land/README.md) | [sase-29f.1](sase-29f.1.md) | 0 |
+| [bbugyi200.athena.sase-29f.1.land](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-29f.1.land.md) | [sase-29f.1](sase-29f.1.md) | 1 |
 
 ## Commits
 
@@ -98,3 +98,4 @@ flowchart TD
 | sase | [`9da5c0c`](https://github.com/sase-org/sase/commit/9da5c0c0bb0ca20bac8accc800469b85b57de615) | perf(agents): stop kills and dismisses from checking the whole archive | [sase-29f.1.4](sase-29f.1.4.md) | 2026-12-31 07:25:23 EST |
 | sase | [`dcfe340`](https://github.com/sase-org/sase/commit/dcfe340eaf5d9657529cb7ce2f49181ecbe19164) | perf(agent-names): rebuild the registry and wipe catalog from the cached scan | [sase-29f.1.5](sase-29f.1.5.md) | 2026-12-31 08:48:23 EST |
 | sase | [`8897c55`](https://github.com/sase-org/sase/commit/8897c5522ba1e8cc32a3cbdb27504d1803671136) | perf(agent-names): relaunch from one scan and prove it at real archive size | [sase-29f.1.6](sase-29f.1.6.md) | 2026-12-31 17:40:28 EST |
+| sase | [`8d18d79`](https://github.com/sase-org/sase/commit/8d18d79d2050f22bca69f74e20647964c8c567e5) | perf(agents): stop cleanups from indexing a whole project per deleted agent | [sase-29f.1](sase-29f.1.md) | 2026-12-31 22:28:59 EST |
