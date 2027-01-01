@@ -34,3 +34,15 @@ epics: write the line into every phase and lander prompt, add -q/--queue to sase
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`7590e75`](https://github.com/sase-org/sase/commit/7590e75557ed4c7cc7c9018332d7162004f8f05e) | feat(bead): carry %queue role lines into epics and the approval panel | [sase-2a0.1.3](sase-2a0.1.3.md) | 2027-01-01 14:33:23 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-2a0.1.3][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.1.3/README.md
+
+<!-- sase:referenced-by:end -->

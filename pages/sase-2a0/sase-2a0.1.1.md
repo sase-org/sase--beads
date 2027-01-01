@@ -7,6 +7,20 @@
 **Created:** 2026-12-31 11:19:31 EST · **Closed:** 2027-01-01 09:29:43 EST
 **Plan:** [202612/queue\_role\_kwarg.md](https://github.com/sase-org/sase--plans/blob/main/202612/queue_role_kwarg.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:sase-2b6][1] | Phase notes 3 and 4 hold the original report |
+
+_Plus 4 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-2b6/README.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 line: parse role= in sase-core, look it up for each turn between the prompt and the roles config, save it for every later turn, and obey it wherever a turn asks for units.
@@ -52,9 +66,11 @@ line: parse role= in sase-core, look it up for each turn between the prompt and 
 | read-by | [agent:sase-29t.1.4][1] | Overlapping role line work | 1 |
 | read-by | [agent:sase-2a0.1.1][2] | Need the phase scope and design file | 2 |
 | read-by | [agent:sase-2a0.1.2][3] | notes 1-2 | 2 |
+| read-by | [agent:sase-2a0.1.3][4] | What phase 1 landed and its notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.1.4/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.1.1/README.md
 [3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.1.2/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.1.3/README.md
 
 <!-- sase:referenced-by:end -->

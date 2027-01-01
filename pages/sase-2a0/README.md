@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-2a0
 
-**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-2a0.plan` · **Size:** large
-**Created:** 2026-12-31 10:02:28 EST
+**Created:** 2026-12-31 10:02:28 EST · **Closed:** 2027-01-01 17:34:49 EST
 
 <!-- sase:links:start -->
 
@@ -15,16 +15,18 @@
 | derives-from | [research:202612/queue_role_kwarg/queue_role_kwarg__final.md][1] | Sets the given-not-borrowed role rule, reach into nested epics and swarms, lookup order, UI, and the eight risks the build must fix |
 | implemented-by | [plan:202612/queue_role_kwarg.md][2] | approved plan for this task |
 | related | [bead:dev-5p][3] | dev-5p — mentions → sase-2a0 |
-| related | [bead:sase-29t][4] | sase-2a0 — mentions → sase-29t |
-| related | [bead:sase-2af][5] | sase-2af — mentions → sase-2a0 |
+| related | [bead:dev-66][4] | dev-66 — mentions → sase-2a0 |
+| related | [bead:sase-29t][5] | sase-2a0 — mentions → sase-29t |
+| related | [bead:sase-2af][6] | sase-2af — mentions → sase-2a0 |
 
 _Plus 6 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--research/blob/HEAD/202612/queue_role_kwarg/queue_role_kwarg__final.md
 [2]: https://github.com/sase-org/sase--plans/blob/main/202612/queue_role_kwarg.md
 [3]: https://github.com/bugyi-life/dev--beads/blob/HEAD/pages/dev-5p/README.md
-[4]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-29t/README.md
-[5]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-2af/README.md
+[4]: https://github.com/bugyi-life/dev--beads/blob/HEAD/pages/dev-66/README.md
+[5]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-29t/README.md
+[6]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-2af/README.md
 
 <!-- sase:links:end -->
 
@@ -96,8 +98,8 @@ Other tasks, for context. They are not part of this one.
 
 ```mermaid
 flowchart TD
-    n0["sase-2a0: Add a `role=&lt;role&gt;` kwarg to the `%queue` directive! [in_progress]"]
-    n1["sase-2a0.1: Queue settings for one role, with %queue(role=...) [in_progress]"]
+    n0["sase-2a0: Add a `role=&lt;role&gt;` kwarg to the `%queue` directive! [closed]"]
+    n1["sase-2a0.1: Queue settings for one role, with %queue(role=...) [closed]"]
     n2["sase-2a0.1.1: The role line works in a session [closed]"]
     n3["sase-2a0.1.2: Swarms, edits and restarts keep the line [closed]"]
     n4["sase-2a0.1.3: The line reaches epics and the approval panel [closed]"]
@@ -120,7 +122,7 @@ flowchart TD
 | [bbugyi200.athena.sase-2a0.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.1.2/README.md) | [sase-2a0.1.2](sase-2a0.1.2.md) | 1 |
 | [bbugyi200.athena.sase-2a0.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.1.3/README.md) | [sase-2a0.1.3](sase-2a0.1.3.md) | 1 |
 | [bbugyi200.athena.sase-2a0.1.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-2a0.1.4.md) | [sase-2a0.1.4](sase-2a0.1.4.md) | 1 |
-| [bbugyi200.athena.sase-2a0.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.1.land/README.md) | [sase-2a0.1](sase-2a0.1.md) | 0 |
+| [bbugyi200.athena.sase-2a0.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.1.land/README.md) | [sase-2a0.1](sase-2a0.1.md) | 1 |
 
 ## Commits
 
@@ -132,6 +134,7 @@ flowchart TD
 | sase | [`d019cee`](https://github.com/sase-org/sase/commit/d019cee01ddfe219e60e853d8753cf8667f8b183) | feat(tui): show %queue(role=...) settings in the Queue field | [sase-2a0.1.4](sase-2a0.1.4.md) | 2027-01-01 10:54:17 EST |
 | sase | [`d88eac3`](https://github.com/sase-org/sase/commit/d88eac3e812535beb0c7cd9fcb6dd53559e1c220) | feat(queue): keep role lines through swarms, edits and restarts | [sase-2a0.1.2](sase-2a0.1.2.md) | 2027-01-01 11:53:27 EST |
 | sase | [`7590e75`](https://github.com/sase-org/sase/commit/7590e75557ed4c7cc7c9018332d7162004f8f05e) | feat(bead): carry %queue role lines into epics and the approval panel | [sase-2a0.1.3](sase-2a0.1.3.md) | 2027-01-01 14:33:23 EST |
+| sase | [`2bde492`](https://github.com/sase-org/sase/commit/2bde492fe3ede5ff05666b2d4067f11f1137b76c) | fix(tui): mark a running coder's role line limit and load the prompt editor on use | [sase-2a0.1](sase-2a0.1.md) | 2027-01-01 17:38:51 EST |
 
 <!-- sase:referenced-by:start -->
 
