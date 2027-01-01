@@ -2,9 +2,21 @@
 
 [Bead Pages](../README.md) / sase-2aa
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
-**Created:** 2026-12-31 14:42:30 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-2aa` · **Size:** large
+**Created:** 2026-12-31 14:42:30 EST · **Closed:** 2026-12-31 22:30:03 EST
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202612/telegram_session_runtime.md][1] | approved plan for this task |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202612/telegram_session_runtime.md
+
+<!-- sase:links:end -->
 
 ## Bob Task
 
@@ -41,6 +53,8 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 [image-1.png](https://raw.githubusercontent.com/sase-org/sase--attachments/main/files/objects/sha256/cb/cb2e239fc10515b0422920dea57e264b826743cb49cee6631dcbefc79872b520.png)
 
+[2027-01-01T03:30:03Z · sase-2aa--code] Verified: new and updated tests pass; read-only runs on athena give 4h23m for sase-29a and 4h01m for sase-29d, as the plan expected. sase tool run check (run 34425e1f8d2a2f57924de457fafa2f8f): all lints pass, 75663 tests pass, 2 fail and both also fail without this change (sase-29j, sase-2ah).
+
 ## Attachments
 
 - 🌐 [image-1.png](https://raw.githubusercontent.com/sase-org/sase--attachments/main/files/objects/sha256/cb/cb2e239fc10515b0422920dea57e264b826743cb49cee6631dcbefc79872b520.png) · image/png · 1080×2404 · 611.465 KiB
@@ -50,5 +64,17 @@ When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcom
 
 ```mermaid
 flowchart TD
-    n0["sase-2aa: Correct runtime shown in Telegram so it reflects the actual runtime of the agent session! 💡 &lt;https://keep.google.com/u/0/#NOTE/1a2cd979cbe.9da0d9c4469d672c&gt; [open]"]
+    n0["sase-2aa: Correct runtime shown in Telegram so it reflects the actual runtime of the agent session! 💡 &lt;https://keep.google.com/u/0/#NOTE/1a2cd979cbe.9da0d9c4469d672c&gt; [closed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-2aa](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-2aa.md) | [sase-2aa](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`d356fff`](https://github.com/sase-org/sase/commit/d356fff3fab8176c63f033e69f7bd9a000c994e5) | fix(notifications): show the whole session's runtime in completion and plan review messages | [sase-2aa](README.md) | 2026-12-31 22:31:38 EST |
