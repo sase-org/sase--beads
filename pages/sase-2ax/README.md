@@ -103,7 +103,7 @@ flowchart TD
     n2["sase-2ax.1.1: Room in the bead store for causes and reviewed verdicts [closed]"]
     n3["sase-2ax.1.2: Save how each agent ended on its run [in_progress]"]
     n4["sase-2ax.1.3: Say why a run was not fixed [in_progress]"]
-    n5["sase-2ax.1.4: One log function in sase-core [in_progress]"]
+    n5["sase-2ax.1.4: One log function in sase-core [closed]"]
     n6["sase-2ax.1.5: sase standing log [in_progress]"]
     n7["sase-2ax.1.6: A Standing section in the Beads pane [in_progress]"]
     n8["sase-2ax.1.7: The log in the TUI details [in_progress]"]
@@ -134,7 +134,7 @@ flowchart TD
 | [bbugyi200.athena.sase-2ax.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2ax.1.1/README.md) | [sase-2ax.1.1](sase-2ax.1.1.md) | 1 |
 | [bbugyi200.athena.sase-2ax.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2ax.1.2/README.md) | [sase-2ax.1.2](sase-2ax.1.2.md) | 0 |
 | [bbugyi200.athena.sase-2ax.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2ax.1.3/README.md) | [sase-2ax.1.3](sase-2ax.1.3.md) | 0 |
-| [bbugyi200.athena.sase-2ax.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2ax.1.4/README.md) | [sase-2ax.1.4](sase-2ax.1.4.md) | 0 |
+| [bbugyi200.athena.sase-2ax.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2ax.1.4/README.md) | [sase-2ax.1.4](sase-2ax.1.4.md) | 1 |
 | [bbugyi200.athena.sase-2ax.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2ax.1.5/README.md) | [sase-2ax.1.5](sase-2ax.1.5.md) | 0 |
 | [bbugyi200.athena.sase-2ax.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2ax.1.6/README.md) | [sase-2ax.1.6](sase-2ax.1.6.md) | 0 |
 | [bbugyi200.athena.sase-2ax.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2ax.1.7/README.md) | [sase-2ax.1.7](sase-2ax.1.7.md) | 0 |
@@ -146,6 +146,7 @@ flowchart TD
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@63aa51d`](https://github.com/sase-org/sase-core/commit/63aa51d059fbc5bd966a380e6c886cdb08cd83c4) | feat(bead): store causes and the verdicts of reviewed runs | [sase-2ax.1.1](sase-2ax.1.1.md) | 2027-01-01 16:19:04 EST |
+| sase-core | [`sase-core@6fed72d`](https://github.com/sase-org/sase-core/commit/6fed72dd1fe5be30e916af211a685669d1783788) | feat(bead): add one log of a standing task's runs | [sase-2ax.1.4](sase-2ax.1.4.md) | 2027-01-01 17:48:06 EST |
 
 <!-- sase:referenced-by:start -->
 

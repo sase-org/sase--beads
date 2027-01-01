@@ -29,7 +29,7 @@ API for the next phases:
 ## Dependencies
 
 - **Blocks:** [sase-2ax.1.2](sase-2ax.1.2.md) ◐ · ⧖ 2027-01-01
-- **Blocks:** [sase-2ax.1.4](sase-2ax.1.4.md) ◐ · ⧖ 2027-01-01
+- **Blocks:** [sase-2ax.1.4](sase-2ax.1.4.md) ✓ · ⧖ 2027-01-01
 
 ## Agents
 
@@ -42,3 +42,15 @@ API for the next phases:
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@63aa51d`](https://github.com/sase-org/sase-core/commit/63aa51d059fbc5bd966a380e6c886cdb08cd83c4) | feat(bead): store causes and the verdicts of reviewed runs | [sase-2ax.1.1](sase-2ax.1.1.md) | 2027-01-01 16:19:04 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-2ax.1.1][1] | Need the phase scope and design file | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2ax.1.1/README.md
+
+<!-- sase:referenced-by:end -->
