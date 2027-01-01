@@ -36,3 +36,15 @@ reach: copy role lines to every swarm member, keep them through queue edits, res
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`d88eac3`](https://github.com/sase-org/sase/commit/d88eac3e812535beb0c7cd9fcb6dd53559e1c220) | feat(queue): keep role lines through swarms, edits and restarts | [sase-2a0.1.2](sase-2a0.1.2.md) | 2027-01-01 11:53:27 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-2a0.1.2][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.1.2/README.md
+
+<!-- sase:referenced-by:end -->

@@ -100,7 +100,7 @@ flowchart TD
     n1["sase-2a0.1: Queue settings for one role, with %queue(role=...) [in_progress]"]
     n2["sase-2a0.1.1: The role line works in a session [closed]"]
     n3["sase-2a0.1.2: Swarms, edits and restarts keep the line [closed]"]
-    n4["sase-2a0.1.3: The line reaches epics and the approval panel [in_progress]"]
+    n4["sase-2a0.1.3: The line reaches epics and the approval panel [closed]"]
     n5["sase-2a0.1.4: Show the line in the Queue field [closed]"]
     n0 --> n1
     n1 --> n2
@@ -118,7 +118,7 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.sase-2a0.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.1.1/README.md) | [sase-2a0.1.1](sase-2a0.1.1.md) | 2 |
 | [bbugyi200.athena.sase-2a0.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.1.2/README.md) | [sase-2a0.1.2](sase-2a0.1.2.md) | 1 |
-| [bbugyi200.athena.sase-2a0.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.1.3/README.md) | [sase-2a0.1.3](sase-2a0.1.3.md) | 0 |
+| [bbugyi200.athena.sase-2a0.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.1.3/README.md) | [sase-2a0.1.3](sase-2a0.1.3.md) | 1 |
 | [bbugyi200.athena.sase-2a0.1.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-2a0.1.4.md) | [sase-2a0.1.4](sase-2a0.1.4.md) | 1 |
 | [bbugyi200.athena.sase-2a0.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.1.land/README.md) | [sase-2a0.1](sase-2a0.1.md) | 0 |
 
@@ -131,6 +131,7 @@ flowchart TD
 | sase | [`9821c26`](https://github.com/sase-org/sase/commit/9821c2697316ad70a4ef1bfa49be6057652bc69b) | feat(queue): keep queue settings for one role with %queue(role=...) | [sase-2a0.1.1](sase-2a0.1.1.md) | 2027-01-01 09:32:14 EST |
 | sase | [`d019cee`](https://github.com/sase-org/sase/commit/d019cee01ddfe219e60e853d8753cf8667f8b183) | feat(tui): show %queue(role=...) settings in the Queue field | [sase-2a0.1.4](sase-2a0.1.4.md) | 2027-01-01 10:54:17 EST |
 | sase | [`d88eac3`](https://github.com/sase-org/sase/commit/d88eac3e812535beb0c7cd9fcb6dd53559e1c220) | feat(queue): keep role lines through swarms, edits and restarts | [sase-2a0.1.2](sase-2a0.1.2.md) | 2027-01-01 11:53:27 EST |
+| sase | [`7590e75`](https://github.com/sase-org/sase/commit/7590e75557ed4c7cc7c9018332d7162004f8f05e) | feat(bead): carry %queue role lines into epics and the approval panel | [sase-2a0.1.3](sase-2a0.1.3.md) | 2027-01-01 14:33:23 EST |
 
 <!-- sase:referenced-by:start -->
 

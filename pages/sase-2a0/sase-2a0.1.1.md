@@ -27,7 +27,7 @@ line: parse role= in sase-core, look it up for each turn between the prompt and 
 
 - **Depends on:** [sase-29t.1.3](../sase-29t/sase-29t.1.3.md) ✓ · ⧖ 2026-12-30
 - **Blocks:** [sase-2a0.1.2](sase-2a0.1.2.md) ✓ · ⧖ 2026-12-31
-- **Blocks:** [sase-2a0.1.3](sase-2a0.1.3.md) ◐ · ⧖ 2026-12-31
+- **Blocks:** [sase-2a0.1.3](sase-2a0.1.3.md) ✓ · ⧖ 2026-12-31
 - **Blocks:** [sase-2a0.1.4](sase-2a0.1.4.md) ✓ · ⧖ 2026-12-31
 
 ## Agents
@@ -51,8 +51,10 @@ line: parse role= in sase-core, look it up for each turn between the prompt and 
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-29t.1.4][1] | Overlapping role line work | 1 |
 | read-by | [agent:sase-2a0.1.1][2] | Need the phase scope and design file | 2 |
+| read-by | [agent:sase-2a0.1.2][3] | notes 1-2 | 2 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.1.4/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.1.1/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.1.2/README.md
 
 <!-- sase:referenced-by:end -->
