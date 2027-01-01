@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-29t
 
-**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-29t.plan` · **Size:** large
-**Created:** 2026-12-30 22:05:31 EST
+**Created:** 2026-12-30 22:05:31 EST · **Closed:** 2027-01-01 07:34:43 EST
 
 <!-- sase:links:start -->
 
@@ -105,13 +105,13 @@ Before you recommend or plan anything that touches a linked task, check for its 
 
 ```mermaid
 flowchart TD
-    n0["sase-29t: Better Agent Roles [in_progress]"]
-    n1["sase-29t.1: Per-project agent roles, and a way for light agents to ask to become a worker [in_progress]"]
+    n0["sase-29t: Better Agent Roles [closed]"]
+    n1["sase-29t.1: Per-project agent roles, and a way for light agents to ask to become a worker [closed]"]
     n2["sase-29t.1.1: Role settings per project, with one worker role [closed]"]
     n3["sase-29t.1.2: The %role directive, `sase role list`, and correct defaults on every surface [closed]"]
     n4["sase-29t.1.3: Ask for a role in the middle of a turn [closed]"]
     n5["sase-29t.1.4: Show requests and grants on the Agents tab [closed]"]
-    n6["sase-29t.1.5: Move Bryan's config and three machines over [in_progress]"]
+    n6["sase-29t.1.5: Move Bryan's config and three machines over [closed]"]
     n0 --> n1
     n1 --> n2
     n1 --> n3
@@ -133,8 +133,8 @@ flowchart TD
 | [bbugyi200.athena.sase-29t.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.1.2/README.md) | [sase-29t.1.2](sase-29t.1.2.md) | 2 |
 | [bbugyi200.athena.sase-29t.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.1.3/README.md) | [sase-29t.1.3](sase-29t.1.3.md) | 2 |
 | [bbugyi200.athena.sase-29t.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.1.4/README.md) | [sase-29t.1.4](sase-29t.1.4.md) | 2 |
-| [bbugyi200.athena.sase-29t.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.1.5/README.md) | [sase-29t.1.5](sase-29t.1.5.md) | 1 |
-| [bbugyi200.athena.sase-29t.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.1.land/README.md) | [sase-29t.1](sase-29t.1.md) | 0 |
+| [bbugyi200.athena.sase-29t.1.5](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-29t.1.5.md) | [sase-29t.1.5](sase-29t.1.5.md) | 1 |
+| [bbugyi200.athena.sase-29t.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.1.land/README.md) | [sase-29t.1](sase-29t.1.md) | 1 |
 
 ## Commits
 
@@ -149,6 +149,7 @@ flowchart TD
 | sase-core | [`sase-core@eac2a3c`](https://github.com/sase-org/sase-core/commit/eac2a3c038181024485704dc18b53efeacc4af53) | feat(agent-scan): carry agent\_role and role\_grant to lists and fleet rows | [sase-29t.1.4](sase-29t.1.4.md) | 2026-12-31 21:32:40 EST |
 | sase | [`7cb1bc9`](https://github.com/sase-org/sase/commit/7cb1bc9c2877b8c15047e2d32f27e4528b67ffee) | feat(tui): show role requests and grants on the Agents tab | [sase-29t.1.4](sase-29t.1.4.md) | 2026-12-31 23:09:07 EST |
 | chezmoi | [`chezmoi@75863ff`](https://github.com/bbugyi200/dotfiles/commit/75863ff3a3150c9117a518fa0d1146c75926a09a) | feat(sase): limit workers to 0.75x of each machine | [sase-29t.1.5](sase-29t.1.5.md) | 2026-12-31 23:30:11 EST |
+| sase | [`8c1a78c`](https://github.com/sase-org/sase/commit/8c1a78cfc3f6e08f68a7aa8f041cdf92e7d83faa) | test(roles): give role request runners time to start on a busy host | [sase-29t.1](sase-29t.1.md) | 2027-01-01 07:38:16 EST |
 
 <!-- sase:referenced-by:start -->
 

@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / [sase-29t](README.md) / sase-29t.1
 
-**Status:** ◐ in_progress · **Type:** ▸ plan · **Tier:** epic
+**Status:** ✓ closed · **Resolution:** done · **Type:** ▸ plan · **Tier:** epic
 **Owner:** `bryanbugyi34@gmail.com` · **Created by:** [bbugyi200.athena.sase-29t.plan](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-29t.plan.md) · **Assignee:** `sase-29t.1.land`
-**Created:** 2026-12-30 23:09:54 EST
+**Created:** 2026-12-30 23:09:54 EST · **Closed:** 2027-01-01 07:34:43 EST
 **Plan:** [202612/worker\_role\_requests.md](https://github.com/sase-org/sase--plans/blob/main/202612/worker_role_requests.md)
 
 <!-- sase:links:start -->
@@ -14,10 +14,14 @@
 | Relation | Artifact | Why |
 | --- | --- | --- |
 | implemented-by | [plan:202612/worker_role_requests.md][1] | derived from the plan's `bead_id:` frontmatter field |
+| related | [bead:sase-2am][2] | The epic's agent_role and role_grant fields are where this was found |
+| related | [bead:sase-2ap][3] | Planned follow-up of this epic |
 
 _Plus 7 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202612/worker_role_requests.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-2am/README.md
+[3]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-2ap/README.md
 
 <!-- sase:links:end -->
 
@@ -31,11 +35,32 @@ Every project can set the weight and capacity of each agent role, Bryan's own co
 
 [2027-01-01T03:40:19Z · dev-4s.1.land] DISCOVERED ISSUE: tests/test_role_request.py can time out on a busy host. test_two_requests_at_once_never_share_the_same_units and test_four_light_agents_on_a_small_machine_all_get_their_turn raised queue.Empty with ten test processes running, and passed alone on the same tree. The file came with ca6fea19b4 (sase-29t.1.3). Reported by dev-4s.1.7 (#5), forwarded by the land agent of dev-4s.1.
 
+[2027-01-01T12:34:43Z · sase-29t.1.land] Verified: read the plan, both epic notes and every phase note, the four sase commits, and the sase-core, chezmoi and bugyi-chops changes. The reviewer decisions were followed: requests use the whole machine limit, workers stop at 0.75x, and only sase, bob-cli and dev set worker weight 4 (read from each project on athena). The plan's commands and reply table match the real output. No phase had a NO COMMIT note. sase tool run check passed (fa13a6d3adc59abcd501130b2a63e8e8).
+
+Integrated: checked every sase commit since 4ccfd8195f. The worker default of 2, round-up shares, tale coders and daily capacity records all work with roles and needed no change. sase-research-artifacts docs still named queue.role_weights.coder and now name roles.worker.
+
+Epic note 1 (stale checkouts): fixed by the switch; the three projects resolve to weight 4. Epic note 2 (test_role_request.py timeouts): fixed. The test gave each runner 60 s to start. A runner that started 65 s late reproduced queue.Empty; the new test passes that case and reports a dead runner at once.
+
+Follow-ups:
+- Null agent_role and role_grant in sase agent list -j: not a fault in this epic's code. Old processes write index rows without the new fields. Filed sase-2am.
+- Wrong KNOWN label for a second cause in one test: filed sase-2an.
+- Researcher role in the research plugin, after a release has %role: filed sase-2ap.
+- bob query and sase blocks: filed sase-2aq.
+- Found while checking: a red test in sase-research-artifacts, filed sase-2ao.
+- Added +1 to sase-1im (probe test), sase-270 (git config lock), sase-25h (import gate) and sase-20b (symvision without sase-bob).
+- Declined: wait.results menu test and import budget, both pass on 383e8c0eca (the budget is tracked by sase-29j); prettier test, already sase-1ui; a check tool for +dev, optional and nothing is broken; stale checkouts, done by the switch.
+
 ## Agents
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-29t.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.1.land/README.md) | [sase-29t.1](sase-29t.1.md) | 0 |
+| [bbugyi200.athena.sase-29t.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.1.land/README.md) | [sase-29t.1](sase-29t.1.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase | [`8c1a78c`](https://github.com/sase-org/sase/commit/8c1a78cfc3f6e08f68a7aa8f041cdf92e7d83faa) | test(roles): give role request runners time to start on a busy host | [sase-29t.1](sase-29t.1.md) | 2027-01-01 07:38:16 EST |
 
 <!-- sase:referenced-by:start -->
 
