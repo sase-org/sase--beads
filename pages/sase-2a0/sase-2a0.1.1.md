@@ -26,9 +26,9 @@ line: parse role= in sase-core, look it up for each turn between the prompt and 
 ## Dependencies
 
 - **Depends on:** [sase-29t.1.3](../sase-29t/sase-29t.1.3.md) ✓ · ⧖ 2026-12-30
-- **Blocks:** [sase-2a0.1.2](sase-2a0.1.2.md) ◐ · ⧖ 2026-12-31
+- **Blocks:** [sase-2a0.1.2](sase-2a0.1.2.md) ✓ · ⧖ 2026-12-31
 - **Blocks:** [sase-2a0.1.3](sase-2a0.1.3.md) ◐ · ⧖ 2026-12-31
-- **Blocks:** [sase-2a0.1.4](sase-2a0.1.4.md) ◐ · ⧖ 2026-12-31
+- **Blocks:** [sase-2a0.1.4](sase-2a0.1.4.md) ✓ · ⧖ 2026-12-31
 
 ## Agents
 

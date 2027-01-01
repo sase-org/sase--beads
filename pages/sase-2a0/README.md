@@ -99,9 +99,9 @@ flowchart TD
     n0["sase-2a0: Add a `role=&lt;role&gt;` kwarg to the `%queue` directive! [in_progress]"]
     n1["sase-2a0.1: Queue settings for one role, with %queue(role=...) [in_progress]"]
     n2["sase-2a0.1.1: The role line works in a session [closed]"]
-    n3["sase-2a0.1.2: Swarms, edits and restarts keep the line [in_progress]"]
+    n3["sase-2a0.1.2: Swarms, edits and restarts keep the line [closed]"]
     n4["sase-2a0.1.3: The line reaches epics and the approval panel [in_progress]"]
-    n5["sase-2a0.1.4: Show the line in the Queue field [in_progress]"]
+    n5["sase-2a0.1.4: Show the line in the Queue field [closed]"]
     n0 --> n1
     n1 --> n2
     n1 --> n3
@@ -117,27 +117,20 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-2a0.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.1.1/README.md) | [sase-2a0.1.1](sase-2a0.1.1.md) | 2 |
-| [bbugyi200.athena.sase-2a0.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.1.2/README.md) | [sase-2a0.1.2](sase-2a0.1.2.md) | 0 |
+| [bbugyi200.athena.sase-2a0.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.1.2/README.md) | [sase-2a0.1.2](sase-2a0.1.2.md) | 1 |
 | [bbugyi200.athena.sase-2a0.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.1.3/README.md) | [sase-2a0.1.3](sase-2a0.1.3.md) | 0 |
 | [bbugyi200.athena.sase-2a0.1.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-2a0.1.4.md) | [sase-2a0.1.4](sase-2a0.1.4.md) | 1 |
 | [bbugyi200.athena.sase-2a0.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.1.land/README.md) | [sase-2a0.1](sase-2a0.1.md) | 0 |
-| [bbugyi200.athena.sase-2a0.cdx](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.cdx/README.md) | [sase-2a0](README.md) | 1 |
-| [bbugyi200.athena.sase-2a0.final](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.final/README.md) | [sase-2a0](README.md) | 1 |
-| [bbugyi200.athena.sase-2a0.gem](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.gem/README.md) | [sase-2a0](README.md) | 1 |
-| [bbugyi200.athena.sase-2a0.linker](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.linker/README.md) | [sase-2a0](README.md) | 1 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`6572e70`](https://github.com/sase-org/sase/commit/6572e7020200798de0f2ce9e96a1c127bc91691c) | feat: Attach error details file to error\_digest notifications (sase-2a0) | [sase-2a0](README.md) | 2026-02-23 15:55:53 EST |
-| sase--research | [`sase--research@a82ec7c`](https://github.com/sase-org/sase--research/commit/a82ec7c8e5e93501b0e81aeded907a157c128e60) | docs(research): design worker queue rules for sessions and epics (sase-2a0) | [sase-2a0](README.md) | 2026-12-31 10:17:05 EST |
-| sase--research | [`sase--research@2d62cb3`](https://github.com/sase-org/sase--research/commit/2d62cb376ad52384d8c73e7bd336a1aa29ce83e5) | docs(research): add gem research report on %queue role=\<role\> kwarg (sase-2a0) | [sase-2a0](README.md) | 2026-12-31 10:33:26 EST |
-| sase--research | [`sase--research@9ebc288`](https://github.com/sase-org/sase--research/commit/9ebc288ee3c9093fd38df80012d0700f263b3293) | docs(research): consolidate the %queue role= kwarg research (sase-2a0) | [sase-2a0](README.md) | 2026-12-31 11:04:19 EST |
-| sase--research | [`sase--research@ecf176b`](https://github.com/sase-org/sase--research/commit/ecf176b9a76123bd727172f74fff03ac383377a7) | docs(research): publish the canonical %queue role= kwarg report (sase-2a0) | [sase-2a0](README.md) | 2026-12-31 11:14:48 EST |
 | sase-core | [`sase-core@54d39af`](https://github.com/sase-org/sase-core/commit/54d39afc6abae0fdf093e669ef531e321ace8715) | feat(queue): parse role= on %queue and look it up for each turn | [sase-2a0.1.1](sase-2a0.1.1.md) | 2027-01-01 09:30:59 EST |
 | sase | [`9821c26`](https://github.com/sase-org/sase/commit/9821c2697316ad70a4ef1bfa49be6057652bc69b) | feat(queue): keep queue settings for one role with %queue(role=...) | [sase-2a0.1.1](sase-2a0.1.1.md) | 2027-01-01 09:32:14 EST |
 | sase | [`d019cee`](https://github.com/sase-org/sase/commit/d019cee01ddfe219e60e853d8753cf8667f8b183) | feat(tui): show %queue(role=...) settings in the Queue field | [sase-2a0.1.4](sase-2a0.1.4.md) | 2027-01-01 10:54:17 EST |
+| sase | [`d88eac3`](https://github.com/sase-org/sase/commit/d88eac3e812535beb0c7cd9fcb6dd53559e1c220) | feat(queue): keep role lines through swarms, edits and restarts | [sase-2a0.1.2](sase-2a0.1.2.md) | 2027-01-01 11:53:27 EST |
 
 <!-- sase:referenced-by:start -->
 
