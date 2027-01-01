@@ -54,13 +54,14 @@ Follow-ups:
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-29t.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.1.land/README.md) | [sase-29t.1](sase-29t.1.md) | 1 |
+| [bbugyi200.athena.sase-29t.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-29t.1.land/README.md) | [sase-29t.1](sase-29t.1.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`8c1a78c`](https://github.com/sase-org/sase/commit/8c1a78cfc3f6e08f68a7aa8f041cdf92e7d83faa) | test(roles): give role request runners time to start on a busy host | [sase-29t.1](sase-29t.1.md) | 2027-01-01 07:38:16 EST |
+| sase-research-artifacts | [`sase-research-artifacts@ad656da`](https://github.com/sase-org/sase-research-artifacts/commit/ad656da1497d7eb0936e177fc1a5f18a82f5d284) | docs: name roles.worker as the setting for a planned coder | [sase-29t.1](sase-29t.1.md) | 2027-01-01 07:39:11 EST |
 
 <!-- sase:referenced-by:start -->
 
