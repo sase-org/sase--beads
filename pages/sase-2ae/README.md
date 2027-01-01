@@ -63,10 +63,11 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-2ae](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-2ae.md) | [sase-2ae](README.md) | 1 |
+| [bbugyi200.athena.sase-2ae](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-2ae.md) | [sase-2ae](README.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@eae3349`](https://github.com/sase-org/sase-core/commit/eae3349cc83a01b04df77b9c4e55be0ac065b081) | feat(queue): round capacity shares up to a whole unit | [sase-2ae](README.md) | 2026-12-31 23:49:51 EST |
+| sase | [`8d44dfd`](https://github.com/sase-org/sase/commit/8d44dfd933cc8ed3f341ae1a6f2240c44b944537) | feat(queue): show capacity shares rounded up to a whole unit | [sase-2ae](README.md) | 2026-12-31 23:50:59 EST |
