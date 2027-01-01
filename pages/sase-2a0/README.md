@@ -122,7 +122,7 @@ flowchart TD
 | [bbugyi200.athena.sase-2a0.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.1.2/README.md) | [sase-2a0.1.2](sase-2a0.1.2.md) | 1 |
 | [bbugyi200.athena.sase-2a0.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.1.3/README.md) | [sase-2a0.1.3](sase-2a0.1.3.md) | 1 |
 | [bbugyi200.athena.sase-2a0.1.4](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-2a0.1.4.md) | [sase-2a0.1.4](sase-2a0.1.4.md) | 1 |
-| [bbugyi200.athena.sase-2a0.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.1.land/README.md) | [sase-2a0.1](sase-2a0.1.md) | 1 |
+| [bbugyi200.athena.sase-2a0.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2a0.1.land/README.md) | [sase-2a0.1](sase-2a0.1.md) | 2 |
 
 ## Commits
 
@@ -135,6 +135,7 @@ flowchart TD
 | sase | [`d88eac3`](https://github.com/sase-org/sase/commit/d88eac3e812535beb0c7cd9fcb6dd53559e1c220) | feat(queue): keep role lines through swarms, edits and restarts | [sase-2a0.1.2](sase-2a0.1.2.md) | 2027-01-01 11:53:27 EST |
 | sase | [`7590e75`](https://github.com/sase-org/sase/commit/7590e75557ed4c7cc7c9018332d7162004f8f05e) | feat(bead): carry %queue role lines into epics and the approval panel | [sase-2a0.1.3](sase-2a0.1.3.md) | 2027-01-01 14:33:23 EST |
 | sase | [`2bde492`](https://github.com/sase-org/sase/commit/2bde492fe3ede5ff05666b2d4067f11f1137b76c) | fix(tui): mark a running coder's role line limit and load the prompt editor on use | [sase-2a0.1](sase-2a0.1.md) | 2027-01-01 17:38:51 EST |
+| sase--plans | [`sase--plans@e3ab752`](https://github.com/sase-org/sase--plans/commit/e3ab752af805b72ef4d13f06f97b0cb87bb8aa2b) | docs(plans): mark the %queue(role=...) epic plan done | [sase-2a0.1](sase-2a0.1.md) | 2027-01-01 17:39:54 EST |
 
 <!-- sase:referenced-by:start -->
 
