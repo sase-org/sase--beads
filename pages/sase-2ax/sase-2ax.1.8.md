@@ -13,7 +13,7 @@ pages: refresh a run's page and its standing task's page whenever the run change
 
 ## Dependencies
 
-- **Depends on:** [sase-2ax.1.5](sase-2ax.1.5.md) ◐ · ⧖ 2027-01-01
+- **Depends on:** [sase-2ax.1.5](sase-2ax.1.5.md) ✓ · ⧖ 2027-01-01
 
 ## Agents
 

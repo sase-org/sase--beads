@@ -51,7 +51,9 @@ endings: save every run agent's ending as a contribution when it ends, keep a sm
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-2ax.1.2][1] | Check for changes before closing | 2 |
+| read-by | [agent:sase-2ax.1.3][2] | Need what the previous phase landed | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2ax.1.2/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2ax.1.3/README.md
 
 <!-- sase:referenced-by:end -->

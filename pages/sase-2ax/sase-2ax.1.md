@@ -15,7 +15,7 @@
 | --- | --- | --- |
 | implemented-by | [plan:202701/standing_run_log.md][1] | derived from the plan's `bead_id:` frontmatter field |
 
-_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+_Plus 3 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--plans/blob/main/202701/standing_run_log.md
 
@@ -38,9 +38,11 @@ Every standing task has one log of its runs. It says what each run worked on, wh
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-2ax.1.2][1] | Epic notes | 1 |
-| read-by | [agent:sase-2ax.1.4][2] | epic notes | 1 |
+| read-by | [agent:sase-2ax.1.3][2] | Epic notes | 1 |
+| read-by | [agent:sase-2ax.1.4][3] | epic notes | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2ax.1.2/README.md
-[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2ax.1.4/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2ax.1.3/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2ax.1.4/README.md
 
 <!-- sase:referenced-by:end -->

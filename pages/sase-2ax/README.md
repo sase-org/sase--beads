@@ -15,12 +15,14 @@
 | derives-from | [research:202701/standing_task_run_log/standing_task_run_log__final.md][1] | Makes the log a list of runs, saves each agent's ending on its run first, and sets the surfaces and their order |
 | implemented-by | [plan:202701/standing_run_log.md][2] | approved plan for this task |
 | related | [bead:dev-5u][3] | sase-2ax — depends on → dev-5u |
+| related | [bead:dev-6a][4] | dev-6a — mentions → sase-2ax |
 
 _Plus 4 automatic references — see [Referenced By](#referenced-by)._
 
 [1]: https://github.com/sase-org/sase--research/blob/HEAD/202701/standing_task_run_log/standing_task_run_log__final.md
 [2]: https://github.com/sase-org/sase--plans/blob/main/202701/standing_run_log.md
 [3]: https://github.com/bugyi-life/dev--beads/blob/HEAD/pages/dev-5u/README.md
+[4]: https://github.com/bugyi-life/dev--beads/blob/HEAD/pages/dev-6a/README.md
 
 <!-- sase:links:end -->
 
@@ -104,7 +106,7 @@ flowchart TD
     n3["sase-2ax.1.2: Save how each agent ended on its run [closed]"]
     n4["sase-2ax.1.3: Say why a run was not fixed [closed]"]
     n5["sase-2ax.1.4: One log function in sase-core [closed]"]
-    n6["sase-2ax.1.5: sase standing log [in_progress]"]
+    n6["sase-2ax.1.5: sase standing log [closed]"]
     n7["sase-2ax.1.6: A Standing section in the Beads pane [in_progress]"]
     n8["sase-2ax.1.7: The log in the TUI details [in_progress]"]
     n9["sase-2ax.1.8: Published pages that stay true [in_progress]"]
@@ -135,7 +137,7 @@ flowchart TD
 | [bbugyi200.athena.sase-2ax.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2ax.1.2/README.md) | [sase-2ax.1.2](sase-2ax.1.2.md) | 2 |
 | [bbugyi200.athena.sase-2ax.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2ax.1.3/README.md) | [sase-2ax.1.3](sase-2ax.1.3.md) | 1 |
 | [bbugyi200.athena.sase-2ax.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2ax.1.4/README.md) | [sase-2ax.1.4](sase-2ax.1.4.md) | 1 |
-| [bbugyi200.athena.sase-2ax.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2ax.1.5/README.md) | [sase-2ax.1.5](sase-2ax.1.5.md) | 0 |
+| [bbugyi200.athena.sase-2ax.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2ax.1.5/README.md) | [sase-2ax.1.5](sase-2ax.1.5.md) | 1 |
 | [bbugyi200.athena.sase-2ax.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2ax.1.6/README.md) | [sase-2ax.1.6](sase-2ax.1.6.md) | 0 |
 | [bbugyi200.athena.sase-2ax.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2ax.1.7/README.md) | [sase-2ax.1.7](sase-2ax.1.7.md) | 0 |
 | [bbugyi200.athena.sase-2ax.1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2ax.1.8/README.md) | [sase-2ax.1.8](sase-2ax.1.8.md) | 0 |
@@ -150,6 +152,7 @@ flowchart TD
 | sase | [`b941cbe`](https://github.com/sase-org/sase/commit/b941cbebc31944e84c723b38c4fea5968d6d1c87) | feat(axe): save how each agent of a standing run ended | [sase-2ax.1.2](sase-2ax.1.2.md) | 2027-01-01 19:14:11 EST |
 | sase-bob | [`sase-bob@64cb95a`](https://github.com/bobs-org/sase-bob/commit/64cb95af234cc36174e945f244191d99d3ed27be) | fix(sase-api): accept a bead on which only the owner's work is saved | [sase-2ax.1.2](sase-2ax.1.2.md) | 2027-01-01 19:15:06 EST |
 | sase | [`562d3bf`](https://github.com/sase-org/sase/commit/562d3bf5658ad41dd41bbda25109667ae45a7476) | feat(axe): say why a standing run was not fixed | [sase-2ax.1.3](sase-2ax.1.3.md) | 2027-01-01 21:09:30 EST |
+| sase | [`3a65632`](https://github.com/sase-org/sase/commit/3a656327ee5fe15a3c7c0ab5773a2a2c1aa8b4f4) | feat(standing): add a log of every standing task's runs | [sase-2ax.1.5](sase-2ax.1.5.md) | 2027-01-02 00:08:08 EST |
 
 <!-- sase:referenced-by:start -->
 

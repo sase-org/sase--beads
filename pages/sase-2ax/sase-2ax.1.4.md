@@ -31,7 +31,7 @@ Measured: 5,000 runs, warm, 20 calls each, on athena under load: median 151-184 
 ## Dependencies
 
 - **Depends on:** [sase-2ax.1.1](sase-2ax.1.1.md) ✓ · ⧖ 2027-01-01
-- **Blocks:** [sase-2ax.1.5](sase-2ax.1.5.md) ◐ · ⧖ 2027-01-01
+- **Blocks:** [sase-2ax.1.5](sase-2ax.1.5.md) ✓ · ⧖ 2027-01-01
 
 ## Agents
 
@@ -51,8 +51,10 @@ Measured: 5,000 runs, warm, 20 calls each, on athena under load: median 151-184 
 
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
-| read-by | [agent:sase-2ax.1.4][1] | Need the phase scope and design file | 1 |
+| read-by | [agent:sase-2ax.1.3][1] | API notes of the log function | 1 |
+| read-by | [agent:sase-2ax.1.4][2] | Need the phase scope and design file | 1 |
 
-[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2ax.1.4/README.md
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2ax.1.3/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2ax.1.4/README.md
 
 <!-- sase:referenced-by:end -->

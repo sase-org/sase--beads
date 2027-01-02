@@ -30,7 +30,7 @@ causes: name the cause of every ending that is not done, give a crash before the
 ## Dependencies
 
 - **Depends on:** [sase-2ax.1.2](sase-2ax.1.2.md) ✓ · ⧖ 2027-01-01
-- **Blocks:** [sase-2ax.1.5](sase-2ax.1.5.md) ◐ · ⧖ 2027-01-01
+- **Blocks:** [sase-2ax.1.5](sase-2ax.1.5.md) ✓ · ⧖ 2027-01-01
 
 ## Agents
 
@@ -43,3 +43,15 @@ causes: name the cause of every ending that is not done, give a crash before the
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase | [`562d3bf`](https://github.com/sase-org/sase/commit/562d3bf5658ad41dd41bbda25109667ae45a7476) | feat(axe): say why a standing run was not fixed | [sase-2ax.1.3](sase-2ax.1.3.md) | 2027-01-01 21:09:30 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-2ax.1.3][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2ax.1.3/README.md
+
+<!-- sase:referenced-by:end -->

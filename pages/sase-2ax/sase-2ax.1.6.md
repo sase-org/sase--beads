@@ -13,7 +13,7 @@ tui-section: list standing tasks first, with a state, a reason and marks for the
 
 ## Dependencies
 
-- **Depends on:** [sase-2ax.1.5](sase-2ax.1.5.md) ◐ · ⧖ 2027-01-01
+- **Depends on:** [sase-2ax.1.5](sase-2ax.1.5.md) ✓ · ⧖ 2027-01-01
 - **Blocks:** [sase-2ax.1.7](sase-2ax.1.7.md) ◐ · ⧖ 2027-01-01
 
 ## Agents

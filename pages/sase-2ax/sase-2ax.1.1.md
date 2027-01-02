@@ -51,10 +51,12 @@ API for the next phases:
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-2ax.1.1][1] | Need the phase scope and design file | 2 |
 | read-by | [agent:sase-2ax.1.2][2] | See what the dependency phase delivered | 1 |
-| read-by | [agent:sase-2ax.1.4][3] | see what storage phase landed | 1 |
+| read-by | [agent:sase-2ax.1.3][3] | API notes for causes and verdicts | 1 |
+| read-by | [agent:sase-2ax.1.4][4] | see what storage phase landed | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2ax.1.1/README.md
 [2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2ax.1.2/README.md
-[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2ax.1.4/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2ax.1.3/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2ax.1.4/README.md
 
 <!-- sase:referenced-by:end -->
