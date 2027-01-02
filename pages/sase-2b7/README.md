@@ -194,7 +194,7 @@ flowchart TD
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-2b7.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2b7.1.1/README.md) | [sase-2b7.1.1](sase-2b7.1.1.md) | 2 |
+| [bbugyi200.athena.sase-2b7.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2b7.1.1/README.md) | [sase-2b7.1.1](sase-2b7.1.1.md) | 3 |
 | [bbugyi200.athena.sase-2b7.1.10](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2b7.1.10/README.md) | [sase-2b7.1.10](sase-2b7.1.10.md) | 0 |
 | [bbugyi200.athena.sase-2b7.1.11](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2b7.1.11/README.md) | [sase-2b7.1.11](sase-2b7.1.11.md) | 0 |
 | [bbugyi200.athena.sase-2b7.1.12](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2b7.1.12/README.md) | [sase-2b7.1.12](sase-2b7.1.12.md) | 0 |
@@ -214,6 +214,7 @@ flowchart TD
 |---|---|---|---|---|
 | sase-core | [`sase-core@1a6921f`](https://github.com/sase-org/sase-core/commit/1a6921ff4d03cd4775354ec93690614a296587d9) | feat(onboarding): name repo\_type in the management step | [sase-2b7.1.1](sase-2b7.1.1.md) | 2027-01-01 21:06:53 EST |
 | sase | [`16af29d`](https://github.com/sase-org/sase/commit/16af29d65cc235f94d5d49ad4cb4c41f6c9f01aa) | feat(config): let repo\_type mark and describe a managed repo | [sase-2b7.1.1](sase-2b7.1.1.md) | 2027-01-01 21:08:55 EST |
+| sase-github | [`sase-github@d7a248b`](https://github.com/sase-org/sase-github/commit/d7a248bc48ab35cc94c838886ff2c848d7b458f6) | feat(onboarding): treat repo\_type as a managed marker | [sase-2b7.1.1](sase-2b7.1.1.md) | 2027-01-01 21:09:57 EST |
 
 <!-- sase:referenced-by:start -->
 
