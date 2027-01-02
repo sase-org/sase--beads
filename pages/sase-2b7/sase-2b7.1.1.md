@@ -28,10 +28,11 @@ fields: add the project-only settings that describe a repo, and let `repo_type` 
 
 | Agent | Bead | Commits |
 |---|---|---:|
-| [bbugyi200.athena.sase-2b7.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2b7.1.1/README.md) | [sase-2b7.1.1](sase-2b7.1.1.md) | 1 |
+| [bbugyi200.athena.sase-2b7.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2b7.1.1/README.md) | [sase-2b7.1.1](sase-2b7.1.1.md) | 2 |
 
 ## Commits
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@1a6921f`](https://github.com/sase-org/sase-core/commit/1a6921ff4d03cd4775354ec93690614a296587d9) | feat(onboarding): name repo\_type in the management step | [sase-2b7.1.1](sase-2b7.1.1.md) | 2027-01-01 21:06:53 EST |
+| sase | [`16af29d`](https://github.com/sase-org/sase/commit/16af29d65cc235f94d5d49ad4cb4c41f6c9f01aa) | feat(config): let repo\_type mark and describe a managed repo | [sase-2b7.1.1](sase-2b7.1.1.md) | 2027-01-01 21:08:55 EST |
