@@ -13,7 +13,7 @@ cli: add sase standing log in text and JSON, shorten sase standing, and show an 
 
 ## Dependencies
 
-- **Depends on:** [sase-2ax.1.3](sase-2ax.1.3.md) ◐ · ⧖ 2027-01-01
+- **Depends on:** [sase-2ax.1.3](sase-2ax.1.3.md) ✓ · ⧖ 2027-01-01
 - **Depends on:** [sase-2ax.1.4](sase-2ax.1.4.md) ✓ · ⧖ 2027-01-01
 - **Blocks:** [sase-2ax.1.6](sase-2ax.1.6.md) ◐ · ⧖ 2027-01-01
 - **Blocks:** [sase-2ax.1.8](sase-2ax.1.8.md) ◐ · ⧖ 2027-01-01

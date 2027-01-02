@@ -102,7 +102,7 @@ flowchart TD
     n1["sase-2ax.1: A log for standing tasks [in_progress]"]
     n2["sase-2ax.1.1: Room in the bead store for causes and reviewed verdicts [closed]"]
     n3["sase-2ax.1.2: Save how each agent ended on its run [closed]"]
-    n4["sase-2ax.1.3: Say why a run was not fixed [in_progress]"]
+    n4["sase-2ax.1.3: Say why a run was not fixed [closed]"]
     n5["sase-2ax.1.4: One log function in sase-core [closed]"]
     n6["sase-2ax.1.5: sase standing log [in_progress]"]
     n7["sase-2ax.1.6: A Standing section in the Beads pane [in_progress]"]
@@ -133,7 +133,7 @@ flowchart TD
 |---|---|---:|
 | [bbugyi200.athena.sase-2ax.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2ax.1.1/README.md) | [sase-2ax.1.1](sase-2ax.1.1.md) | 1 |
 | [bbugyi200.athena.sase-2ax.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2ax.1.2/README.md) | [sase-2ax.1.2](sase-2ax.1.2.md) | 2 |
-| [bbugyi200.athena.sase-2ax.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2ax.1.3/README.md) | [sase-2ax.1.3](sase-2ax.1.3.md) | 0 |
+| [bbugyi200.athena.sase-2ax.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2ax.1.3/README.md) | [sase-2ax.1.3](sase-2ax.1.3.md) | 1 |
 | [bbugyi200.athena.sase-2ax.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2ax.1.4/README.md) | [sase-2ax.1.4](sase-2ax.1.4.md) | 1 |
 | [bbugyi200.athena.sase-2ax.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2ax.1.5/README.md) | [sase-2ax.1.5](sase-2ax.1.5.md) | 0 |
 | [bbugyi200.athena.sase-2ax.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2ax.1.6/README.md) | [sase-2ax.1.6](sase-2ax.1.6.md) | 0 |
@@ -149,6 +149,7 @@ flowchart TD
 | sase-core | [`sase-core@6fed72d`](https://github.com/sase-org/sase-core/commit/6fed72dd1fe5be30e916af211a685669d1783788) | feat(bead): add one log of a standing task's runs | [sase-2ax.1.4](sase-2ax.1.4.md) | 2027-01-01 17:48:06 EST |
 | sase | [`b941cbe`](https://github.com/sase-org/sase/commit/b941cbebc31944e84c723b38c4fea5968d6d1c87) | feat(axe): save how each agent of a standing run ended | [sase-2ax.1.2](sase-2ax.1.2.md) | 2027-01-01 19:14:11 EST |
 | sase-bob | [`sase-bob@64cb95a`](https://github.com/bobs-org/sase-bob/commit/64cb95af234cc36174e945f244191d99d3ed27be) | fix(sase-api): accept a bead on which only the owner's work is saved | [sase-2ax.1.2](sase-2ax.1.2.md) | 2027-01-01 19:15:06 EST |
+| sase | [`562d3bf`](https://github.com/sase-org/sase/commit/562d3bf5658ad41dd41bbda25109667ae45a7476) | feat(axe): say why a standing run was not fixed | [sase-2ax.1.3](sase-2ax.1.3.md) | 2027-01-01 21:09:30 EST |
 
 <!-- sase:referenced-by:start -->
 

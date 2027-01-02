@@ -29,7 +29,7 @@ endings: save every run agent's ending as a contribution when it ends, keep a sm
 ## Dependencies
 
 - **Depends on:** [sase-2ax.1.1](sase-2ax.1.1.md) ✓ · ⧖ 2027-01-01
-- **Blocks:** [sase-2ax.1.3](sase-2ax.1.3.md) ◐ · ⧖ 2027-01-01
+- **Blocks:** [sase-2ax.1.3](sase-2ax.1.3.md) ✓ · ⧖ 2027-01-01
 
 ## Agents
 
@@ -43,3 +43,15 @@ endings: save every run agent's ending as a contribution when it ends, keep a sm
 |---|---|---|---|---|
 | sase | [`b941cbe`](https://github.com/sase-org/sase/commit/b941cbebc31944e84c723b38c4fea5968d6d1c87) | feat(axe): save how each agent of a standing run ended | [sase-2ax.1.2](sase-2ax.1.2.md) | 2027-01-01 19:14:11 EST |
 | sase-bob | [`sase-bob@64cb95a`](https://github.com/bobs-org/sase-bob/commit/64cb95af234cc36174e945f244191d99d3ed27be) | fix(sase-api): accept a bead on which only the owner's work is saved | [sase-2ax.1.2](sase-2ax.1.2.md) | 2027-01-01 19:15:06 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-2ax.1.2][1] | Check for changes before closing | 2 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2ax.1.2/README.md
+
+<!-- sase:referenced-by:end -->
