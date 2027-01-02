@@ -153,7 +153,7 @@ flowchart TD
     n3["sase-2b7.1.10: Copy shared memory at init [in_progress]"]
     n4["sase-2b7.1.11: Show where copied memory came from, and protect it [in_progress]"]
     n5["sase-2b7.1.12: Share the Decisions and Glossary rules from dev [in_progress]"]
-    n6["sase-2b7.1.2: Tree rules in sase-core, and `sase project tree` [in_progress]"]
+    n6["sase-2b7.1.2: Tree rules in sase-core, and `sase project tree` [closed]"]
     n7["sase-2b7.1.3: The init step that records each repo's children [in_progress]"]
     n8["sase-2b7.1.4: The project map in sase.md and in READMEs [in_progress]"]
     n9["sase-2b7.1.5: Set up dev, the other areas and dev's projects [in_progress]"]
@@ -198,7 +198,7 @@ flowchart TD
 | [bbugyi200.athena.sase-2b7.1.10](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2b7.1.10/README.md) | [sase-2b7.1.10](sase-2b7.1.10.md) | 0 |
 | [bbugyi200.athena.sase-2b7.1.11](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2b7.1.11/README.md) | [sase-2b7.1.11](sase-2b7.1.11.md) | 0 |
 | [bbugyi200.athena.sase-2b7.1.12](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2b7.1.12/README.md) | [sase-2b7.1.12](sase-2b7.1.12.md) | 0 |
-| [bbugyi200.athena.sase-2b7.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2b7.1.2/README.md) | [sase-2b7.1.2](sase-2b7.1.2.md) | 0 |
+| [bbugyi200.athena.sase-2b7.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2b7.1.2/README.md) | [sase-2b7.1.2](sase-2b7.1.2.md) | 1 |
 | [bbugyi200.athena.sase-2b7.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2b7.1.3/README.md) | [sase-2b7.1.3](sase-2b7.1.3.md) | 0 |
 | [bbugyi200.athena.sase-2b7.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2b7.1.4/README.md) | [sase-2b7.1.4](sase-2b7.1.4.md) | 0 |
 | [bbugyi200.athena.sase-2b7.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2b7.1.5/README.md) | [sase-2b7.1.5](sase-2b7.1.5.md) | 0 |
@@ -215,6 +215,7 @@ flowchart TD
 | sase-core | [`sase-core@1a6921f`](https://github.com/sase-org/sase-core/commit/1a6921ff4d03cd4775354ec93690614a296587d9) | feat(onboarding): name repo\_type in the management step | [sase-2b7.1.1](sase-2b7.1.1.md) | 2027-01-01 21:06:53 EST |
 | sase | [`16af29d`](https://github.com/sase-org/sase/commit/16af29d65cc235f94d5d49ad4cb4c41f6c9f01aa) | feat(config): let repo\_type mark and describe a managed repo | [sase-2b7.1.1](sase-2b7.1.1.md) | 2027-01-01 21:08:55 EST |
 | sase-github | [`sase-github@d7a248b`](https://github.com/sase-org/sase-github/commit/d7a248bc48ab35cc94c838886ff2c848d7b458f6) | feat(onboarding): treat repo\_type as a managed marker | [sase-2b7.1.1](sase-2b7.1.1.md) | 2027-01-01 21:09:57 EST |
+| sase-core | [`sase-core@95937f5`](https://github.com/sase-org/sase-core/commit/95937f521bdab1ad92a85ded996652b9913bacd5) | feat(project-tree): build the project tree and its problems | [sase-2b7.1.2](sase-2b7.1.2.md) | 2027-01-02 03:54:02 EST |
 
 <!-- sase:referenced-by:start -->
 
