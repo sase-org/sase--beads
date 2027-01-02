@@ -28,7 +28,7 @@ API for the next phases:
 
 ## Dependencies
 
-- **Blocks:** [sase-2ax.1.2](sase-2ax.1.2.md) ◐ · ⧖ 2027-01-01
+- **Blocks:** [sase-2ax.1.2](sase-2ax.1.2.md) ✓ · ⧖ 2027-01-01
 - **Blocks:** [sase-2ax.1.4](sase-2ax.1.4.md) ✓ · ⧖ 2027-01-01
 
 ## Agents
@@ -50,7 +50,9 @@ API for the next phases:
 | Relation | Artifact | Why | Uses |
 | --- | --- | --- | ---: |
 | read-by | [agent:sase-2ax.1.1][1] | Need the phase scope and design file | 2 |
+| read-by | [agent:sase-2ax.1.4][2] | see what storage phase landed | 1 |
 
 [1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2ax.1.1/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2ax.1.4/README.md
 
 <!-- sase:referenced-by:end -->

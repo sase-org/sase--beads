@@ -23,3 +23,15 @@ cli: add sase standing log in text and JSON, shorten sase standing, and show an 
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-2ax.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2ax.1.5/README.md) | [sase-2ax.1.5](sase-2ax.1.5.md) | 0 |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-2ax.1.4][1] | consumer of my API; see why in progress | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2ax.1.4/README.md
+
+<!-- sase:referenced-by:end -->

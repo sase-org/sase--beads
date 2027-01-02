@@ -13,7 +13,7 @@ causes: name the cause of every ending that is not done, give a crash before the
 
 ## Dependencies
 
-- **Depends on:** [sase-2ax.1.2](sase-2ax.1.2.md) ◐ · ⧖ 2027-01-01
+- **Depends on:** [sase-2ax.1.2](sase-2ax.1.2.md) ✓ · ⧖ 2027-01-01
 - **Blocks:** [sase-2ax.1.5](sase-2ax.1.5.md) ◐ · ⧖ 2027-01-01
 
 ## Agents

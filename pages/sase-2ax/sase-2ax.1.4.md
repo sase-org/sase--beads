@@ -44,3 +44,15 @@ Measured: 5,000 runs, warm, 20 calls each, on athena under load: median 151-184 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
 | sase-core | [`sase-core@6fed72d`](https://github.com/sase-org/sase-core/commit/6fed72dd1fe5be30e916af211a685669d1783788) | feat(bead): add one log of a standing task's runs | [sase-2ax.1.4](sase-2ax.1.4.md) | 2027-01-01 17:48:06 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-2ax.1.4][1] | Need the phase scope and design file | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2ax.1.4/README.md
+
+<!-- sase:referenced-by:end -->
