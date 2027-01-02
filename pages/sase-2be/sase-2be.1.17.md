@@ -17,7 +17,7 @@ evidence: verify the results and publish the illustrated report with git counts.
 - **Depends on:** [sase-2be.1.14](sase-2be.1.14.md) ◐ · ⧖ 2027-01-01
 - **Depends on:** [sase-2be.1.15](sase-2be.1.15.md) ◐ · ⧖ 2027-01-01
 - **Depends on:** [sase-2be.1.16](sase-2be.1.16.md) ◐ · ⧖ 2027-01-01
-- **Depends on:** [sase-2be.1.3](sase-2be.1.3.md) ◐ · ⧖ 2027-01-01
+- **Depends on:** [sase-2be.1.3](sase-2be.1.3.md) ✓ · ⧖ 2027-01-01
 
 ## Agents
 

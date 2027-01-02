@@ -13,7 +13,7 @@ repeat: remove %repeat, STOP handling and both eval macros in sase and sase-core
 
 ## Dependencies
 
-- **Depends on:** [sase-2be.1.1](sase-2be.1.1.md) ◐ · ⧖ 2027-01-01
+- **Depends on:** [sase-2be.1.1](sase-2be.1.1.md) ✓ · ⧖ 2027-01-01
 - **Blocks:** [sase-2be.1.4](sase-2be.1.4.md) ◐ · ⧖ 2027-01-01
 - **Blocks:** [sase-2be.1.5](sase-2be.1.5.md) ◐ · ⧖ 2027-01-01
 - **Blocks:** [sase-2be.1.6](sase-2be.1.6.md) ◐ · ⧖ 2027-01-01

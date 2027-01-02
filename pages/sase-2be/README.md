@@ -66,7 +66,7 @@ Before you recommend or plan anything that touches a linked task, check for its 
 flowchart TD
     n0["sase-2be: Make all of the deletions recommended by the report associated with “Can you do some research with the goal of helping me critique and flesh out the sase_delet… [in_progress]"]
     n1["sase-2be.1: Delete the unused features the critique named [in_progress]"]
-    n2["sase-2be.1.1: Make Telegram launches independent of the repeat helper [in_progress]"]
+    n2["sase-2be.1.1: Make Telegram launches independent of the repeat helper [closed]"]
     n3["sase-2be.1.10: Delete the Snippets panel [in_progress]"]
     n4["sase-2be.1.11: Delete agent revert, Patch revert and restore [in_progress]"]
     n5["sase-2be.1.12: Delete the routine and bead editors in the TUI [in_progress]"]
@@ -76,7 +76,7 @@ flowchart TD
     n9["sase-2be.1.16: Delete the `:` console [in_progress]"]
     n10["sase-2be.1.17: Publish the deletion report [in_progress]"]
     n11["sase-2be.1.2: Delete `%repeat` and the two eval macros [in_progress]"]
-    n12["sase-2be.1.3: Delete 20 personal macros [in_progress]"]
+    n12["sase-2be.1.3: Delete 20 personal macros [closed]"]
     n13["sase-2be.1.4: Delete the goals ledger [in_progress]"]
     n14["sase-2be.1.5: Delete the Files and Agent panes [in_progress]"]
     n15["sase-2be.1.6: Delete automatic Patch review [in_progress]"]
@@ -127,7 +127,7 @@ flowchart TD
 | Agent | Bead | Commits |
 |---|---|---:|
 | [bbugyi200.athena.sase-2be](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-2be.md) | [sase-2be](README.md) | 0 |
-| [bbugyi200.athena.sase-2be.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2be.1.1/README.md) | [sase-2be.1.1](sase-2be.1.1.md) | 0 |
+| [bbugyi200.athena.sase-2be.1.1](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-2be.1.1.md) | [sase-2be.1.1](sase-2be.1.1.md) | 1 |
 | [bbugyi200.athena.sase-2be.1.10](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2be.1.10/README.md) | [sase-2be.1.10](sase-2be.1.10.md) | 0 |
 | [bbugyi200.athena.sase-2be.1.11](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2be.1.11/README.md) | [sase-2be.1.11](sase-2be.1.11.md) | 0 |
 | [bbugyi200.athena.sase-2be.1.12](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2be.1.12/README.md) | [sase-2be.1.12](sase-2be.1.12.md) | 0 |
@@ -137,7 +137,7 @@ flowchart TD
 | [bbugyi200.athena.sase-2be.1.16](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2be.1.16/README.md) | [sase-2be.1.16](sase-2be.1.16.md) | 0 |
 | [bbugyi200.athena.sase-2be.1.17](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2be.1.17/README.md) | [sase-2be.1.17](sase-2be.1.17.md) | 0 |
 | [bbugyi200.athena.sase-2be.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2be.1.2/README.md) | [sase-2be.1.2](sase-2be.1.2.md) | 0 |
-| [bbugyi200.athena.sase-2be.1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-2be.1.3.md) | [sase-2be.1.3](sase-2be.1.3.md) | 1 |
+| [bbugyi200.athena.sase-2be.1.3](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-2be.1.3.md) | [sase-2be.1.3](sase-2be.1.3.md) | 0 |
 | [bbugyi200.athena.sase-2be.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2be.1.4/README.md) | [sase-2be.1.4](sase-2be.1.4.md) | 0 |
 | [bbugyi200.athena.sase-2be.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2be.1.5/README.md) | [sase-2be.1.5](sase-2be.1.5.md) | 0 |
 | [bbugyi200.athena.sase-2be.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2be.1.6/README.md) | [sase-2be.1.6](sase-2be.1.6.md) | 0 |
@@ -150,4 +150,4 @@ flowchart TD
 
 | Repo | Commit | Subject | Bead | Committed |
 |---|---|---|---|---|
-| chezmoi | [`chezmoi@279b58b`](https://github.com/bbugyi200/dotfiles/commit/279b58bfbe7dfcafc2d093c7ec874c7136989d56) | chore(sase): delete 20 unused personal macros from sase.yml | [sase-2be.1.3](sase-2be.1.3.md) | 2027-01-01 21:28:46 EST |
+| sase-telegram | [`sase-telegram@bd25df7`](https://github.com/sase-org/sase-telegram/commit/bd25df7687bcd959d4cff650e2daad4b24881921) | refactor(launch): decouple Telegram launches from repeat\_launcher | [sase-2be.1.1](sase-2be.1.1.md) | 2027-01-02 02:51:32 EST |
