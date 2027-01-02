@@ -2,9 +2,25 @@
 
 [Bead Pages](../README.md) / sase-2bb
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** medium
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-2bb.final` · **Size:** medium
 **Created:** 2027-01-01 18:09:04 EST
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| related | [bead:dev-67][1] | dev-67 — mentions → sase-2bb |
+| related | [bead:sase-2bd][2] | sase-2bd — mentions → sase-2bb |
+
+_Plus 2 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/bugyi-life/dev--beads/blob/HEAD/pages/dev-67/README.md
+[2]: https://github.com/sase-org/sase--beads/blob/main/pages/sase-2bd/README.md
+
+<!-- sase:links:end -->
 
 ## Bob Task
 
@@ -47,9 +63,48 @@ sase bead return <this-bead-id> -o partial -s '<one line, at most 160 characters
 
 A done close without a return is refused while you are still alive. One without an answer is refused too, and shows as Failed (`no answer`).
 
+## Contributions
+
+- `bbugyi200.apollo.sase-2bb.cdx` · done · gpt-6.3-astra · no summary
+  - [research:202701/sase\_delete\_things\_user\_workflows\_\_cdx.md](https://github.com/sase-org/sase--research/blob/HEAD/202701/sase_delete_things_user_workflows__cdx.md)
+- `bbugyi200.apollo.sase-2bb.grk` · done · grok-4.7 · no summary
+  - [research:202701/sase\_delete\_things\_critique\_\_grk.md](https://github.com/sase-org/sase--research/blob/HEAD/202701/sase_delete_things_critique__grk.md)
+- `bbugyi200.apollo.sase-2bb.cld` · done · opus · no summary
+  - [research:202701/sase\_delete\_things\_critique\_\_cld.md](https://github.com/sase-org/sase--research/blob/HEAD/202701/sase_delete_things_critique__cld.md)
+- `bbugyi200.apollo.sase-2bb.gem` · done · gemini-4-neon-xhigh · no summary
+  - [research:202701/critique\_sase\_delete\_things\_\_gem.md](https://github.com/sase-org/sase--research/blob/HEAD/202701/critique_sase_delete_things__gem.md)
+
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["sase-2bb: Can you do some research with the goal of helping me critique and flesh out the sase_delete_things project? Namely, what do you agree with? What do you disagre… [open]"]
+    n0["sase-2bb: Can you do some research with the goal of helping me critique and flesh out the sase_delete_things project? Namely, what do you agree with? What do you disagre… [in_progress]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.apollo.sase-2bb.final](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-2bb.final/README.md) | [sase-2bb](README.md) | 1 |
+| [bbugyi200.apollo.sase-2bb.gem](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.apollo.sase-2bb.gem.md) | [sase-2bb](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase--research | [`sase--research@0fbcf06`](https://github.com/sase-org/sase--research/commit/0fbcf06b8316aab1a606f5ef198fb5bb42488cca) | docs(research): add gem critique of sase\_delete\_things (sase-2bb) | [sase-2bb](README.md) | 2027-01-01 19:47:26 EST |
+| sase--research | [`sase--research@ef5df58`](https://github.com/sase-org/sase--research/commit/ef5df581bbf24f4db7e839c5c34a29c1c08d0b05) | docs(research): consolidate the sase\_delete\_things critique (sase-2bb) | [sase-2bb](README.md) | 2027-01-01 20:08:13 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-2bb.grk][1] | Read the Bob task that asks for a critique of sase_delete_things | 1 |
+| read-by | [agent:sase-2bd][2] | Check whether gem/final finished | 3 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-2bb.grk/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.apollo.sase-2bd/README.md
+
+<!-- sase:referenced-by:end -->
