@@ -16,3 +16,9 @@ panes: drop both panes and flags. Keep links and Archive working.
 - **Blocks:** [sase-2be.1.10](sase-2be.1.10.md) ◐ · ⧖ 2027-01-01
 - **Depends on:** [sase-2be.1.2](sase-2be.1.2.md) ◐ · ⧖ 2027-01-01
 - **Blocks:** [sase-2be.1.9](sase-2be.1.9.md) ◐ · ⧖ 2027-01-01
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-2be.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2be.1.5/README.md) | [sase-2be.1.5](sase-2be.1.5.md) | 0 |

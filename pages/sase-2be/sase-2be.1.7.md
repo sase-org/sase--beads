@@ -15,3 +15,9 @@ tmux_agent: remove the command, dialogs, config and provider hook. Keep doctor w
 
 - **Depends on:** [sase-2be.1.4](sase-2be.1.4.md) ◐ · ⧖ 2027-01-01
 - **Blocks:** [sase-2be.1.8](sase-2be.1.8.md) ◐ · ⧖ 2027-01-01
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-2be.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2be.1.7/README.md) | [sase-2be.1.7](sase-2be.1.7.md) | 0 |

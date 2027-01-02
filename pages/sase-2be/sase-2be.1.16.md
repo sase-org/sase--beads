@@ -15,3 +15,9 @@ console: retire the console once Show Bead works independently.
 
 - **Depends on:** [sase-2be.1.12](sase-2be.1.12.md) ◐ · ⧖ 2027-01-01
 - **Blocks:** [sase-2be.1.17](sase-2be.1.17.md) ◐ · ⧖ 2027-01-01
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-2be.1.16](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2be.1.16/README.md) | [sase-2be.1.16](sase-2be.1.16.md) | 0 |

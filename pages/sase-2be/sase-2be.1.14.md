@@ -15,3 +15,9 @@ memory_panel: plan and remove the panel. Keep shared readers and previews.
 
 - **Depends on:** [sase-2be.1.10](sase-2be.1.10.md) ◐ · ⧖ 2027-01-01
 - **Blocks:** [sase-2be.1.17](sase-2be.1.17.md) ◐ · ⧖ 2027-01-01
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-2be.1.14](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2be.1.14/README.md) | [sase-2be.1.14](sase-2be.1.14.md) | 0 |

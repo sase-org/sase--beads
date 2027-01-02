@@ -14,3 +14,9 @@ telegram: free sase-telegram from repeat_launcher before its removal.
 ## Dependencies
 
 - **Blocks:** [sase-2be.1.2](sase-2be.1.2.md) ◐ · ⧖ 2027-01-01
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-2be.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2be.1.1/README.md) | [sase-2be.1.1](sase-2be.1.1.md) | 0 |

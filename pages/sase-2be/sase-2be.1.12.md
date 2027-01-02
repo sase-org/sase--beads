@@ -15,3 +15,9 @@ editors: remove routine, job and bead editors. Keep notes and shared actions.
 
 - **Blocks:** [sase-2be.1.16](sase-2be.1.16.md) ◐ · ⧖ 2027-01-01
 - **Depends on:** [sase-2be.1.9](sase-2be.1.9.md) ◐ · ⧖ 2027-01-01
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-2be.1.12](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2be.1.12/README.md) | [sase-2be.1.12](sase-2be.1.12.md) | 0 |

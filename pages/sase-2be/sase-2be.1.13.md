@@ -15,3 +15,9 @@ remote: plan and land the selected child epic scope. Preserve mobile and SSH.
 
 - **Blocks:** [sase-2be.1.15](sase-2be.1.15.md) ◐ · ⧖ 2027-01-01
 - **Depends on:** [sase-2be.1.8](sase-2be.1.8.md) ◐ · ⧖ 2027-01-01
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-2be.1.13](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2be.1.13/README.md) | [sase-2be.1.13](sase-2be.1.13.md) | 0 |

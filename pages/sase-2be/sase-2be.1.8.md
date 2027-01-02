@@ -15,3 +15,9 @@ repro: remove the command and keys without changing agent loading.
 
 - **Blocks:** [sase-2be.1.13](sase-2be.1.13.md) ◐ · ⧖ 2027-01-01
 - **Depends on:** [sase-2be.1.7](sase-2be.1.7.md) ◐ · ⧖ 2027-01-01
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-2be.1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2be.1.8/README.md) | [sase-2be.1.8](sase-2be.1.8.md) | 0 |

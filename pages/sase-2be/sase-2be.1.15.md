@@ -15,3 +15,9 @@ launch_syntax: plan and retire both directives and the dialog. Preserve agent ta
 
 - **Depends on:** [sase-2be.1.13](sase-2be.1.13.md) ◐ · ⧖ 2027-01-01
 - **Blocks:** [sase-2be.1.17](sase-2be.1.17.md) ◐ · ⧖ 2027-01-01
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-2be.1.15](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2be.1.15/README.md) | [sase-2be.1.15](sase-2be.1.15.md) | 0 |

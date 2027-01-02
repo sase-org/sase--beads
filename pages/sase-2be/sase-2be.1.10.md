@@ -15,3 +15,9 @@ snippets_panel: drop the panel. Keep saving, expansion and the CLI.
 
 - **Blocks:** [sase-2be.1.14](sase-2be.1.14.md) ◐ · ⧖ 2027-01-01
 - **Depends on:** [sase-2be.1.5](sase-2be.1.5.md) ◐ · ⧖ 2027-01-01
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-2be.1.10](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2be.1.10/README.md) | [sase-2be.1.10](sase-2be.1.10.md) | 0 |

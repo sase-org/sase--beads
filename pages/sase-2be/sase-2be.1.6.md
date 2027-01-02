@@ -15,3 +15,9 @@ patch_review: plan and land the child epic. Preserve PR detection and cleanup jo
 
 - **Blocks:** [sase-2be.1.11](sase-2be.1.11.md) ◐ · ⧖ 2027-01-01
 - **Depends on:** [sase-2be.1.2](sase-2be.1.2.md) ◐ · ⧖ 2027-01-01
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-2be.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2be.1.6/README.md) | [sase-2be.1.6](sase-2be.1.6.md) | 0 |

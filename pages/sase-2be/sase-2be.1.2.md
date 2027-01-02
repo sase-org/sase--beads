@@ -17,3 +17,9 @@ repeat: remove %repeat, STOP handling and both eval macros in sase and sase-core
 - **Blocks:** [sase-2be.1.4](sase-2be.1.4.md) ◐ · ⧖ 2027-01-01
 - **Blocks:** [sase-2be.1.5](sase-2be.1.5.md) ◐ · ⧖ 2027-01-01
 - **Blocks:** [sase-2be.1.6](sase-2be.1.6.md) ◐ · ⧖ 2027-01-01
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-2be.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2be.1.2/README.md) | [sase-2be.1.2](sase-2be.1.2.md) | 0 |

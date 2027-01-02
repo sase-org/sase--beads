@@ -15,3 +15,9 @@ saved_views: drop saved slots and manual groups. Keep history and recent revival
 
 - **Blocks:** [sase-2be.1.12](sase-2be.1.12.md) ◐ · ⧖ 2027-01-01
 - **Depends on:** [sase-2be.1.5](sase-2be.1.5.md) ◐ · ⧖ 2027-01-01
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-2be.1.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2be.1.9/README.md) | [sase-2be.1.9](sase-2be.1.9.md) | 0 |
