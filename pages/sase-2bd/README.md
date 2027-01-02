@@ -2,9 +2,9 @@
 
 [Bead Pages](../README.md) / sase-2bd
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** medium
-**Created:** 2027-01-01 19:42:11 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-2bd` · **Size:** medium
+**Created:** 2027-01-01 19:42:11 EST · **Closed:** 2027-01-01 19:57:27 EST
 
 <!-- sase:links:start -->
 
@@ -65,9 +65,25 @@ A done close without a return is refused while you are still alive. One without 
 
 Before you recommend or plan anything that touches a linked task, check for its approved plans and research with `sase bead read <bead> -r "<why>"`. A row omits a bead's research and may omit a plan or predate its approval. Open a plan or report with `sase artifact read -p <project> <ref> "<why>"`.
 
+## Notes
+
+[2027-01-02T00:57:27Z · sase-2bd] Consolidated the four finished sase-2bb swarm reports into research:202701/sase_delete_things_highlights.md and registered it as file:explicit:a865766fcd963363113797c4. Verified usage in the Footprint ledgers on all three machines (read-only), line counts, the code dependencies, and that all three figures render. Answer recorded on the Bob task. No product code changed.
+
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["sase-2bd: While I'm waiting for “Can you do some research with the goal of helping me critique and flesh out the sase_delete_things project? Namely, what do you agree wi… [open]"]
+    n0["sase-2bd: While I'm waiting for “Can you do some research with the goal of helping me critique and flesh out the sase_delete_things project? Namely, what do you agree wi… [closed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-2bd](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2bd/README.md) | [sase-2bd](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase--research | [`sase--research@c6c822b`](https://github.com/sase-org/sase--research/commit/c6c822b446449b8e96c597ea9355136e48e79eff) | docs(research): highlight the most useful sase\_delete\_things points | [sase-2bd](README.md) | 2027-01-01 19:58:16 EST |
