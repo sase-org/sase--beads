@@ -13,5 +13,11 @@ tree: build the tree, its order and its problems in sase-core, then show it with
 
 ## Dependencies
 
-- **Depends on:** [sase-2b7.1.1](sase-2b7.1.1.md) ◐ · ⧖ 2027-01-01
+- **Depends on:** [sase-2b7.1.1](sase-2b7.1.1.md) ✓ · ⧖ 2027-01-01
 - **Blocks:** [sase-2b7.1.3](sase-2b7.1.3.md) ◐ · ⧖ 2027-01-01
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-2b7.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2b7.1.2/README.md) | [sase-2b7.1.2](sase-2b7.1.2.md) | 0 |

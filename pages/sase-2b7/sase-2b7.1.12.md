@@ -15,3 +15,9 @@ share_webs: move the common rules of the two webs to dev, trim what sase and bob
 
 - **Depends on:** [sase-2b7.1.11](sase-2b7.1.11.md) ◐ · ⧖ 2027-01-01
 - **Depends on:** [sase-2b7.1.9](sase-2b7.1.9.md) ◐ · ⧖ 2027-01-01
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-2b7.1.12](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2b7.1.12/README.md) | [sase-2b7.1.12](sase-2b7.1.12.md) | 0 |

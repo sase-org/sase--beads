@@ -7,6 +7,24 @@
 **Created:** 2027-01-01 17:17:19 EST
 **Plan:** [202701/area\_project\_tree.md](https://github.com/sase-org/sase--plans/blob/main/202701/area_project_tree.md)
 
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202701/area_project_tree.md][1] | derived from the plan's `bead_id:` frontmatter field |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202701/area_project_tree.md
+
+<!-- sase:links:end -->
+
 ## Description
 
 Every managed repo can name its type and its parent, `sase init` copies what a parent shares into each child with its source on show, and agents and people see one generated project map.
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-2b7.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2b7.1.land/README.md) | [sase-2b7.1](sase-2b7.1.md) | 0 |

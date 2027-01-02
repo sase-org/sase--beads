@@ -15,3 +15,9 @@ cleanup: once every machine is current, add the sunset flag that stops reading `
 
 - **Blocks:** [sase-2b7.1.12](sase-2b7.1.12.md) ◐ · ⧖ 2027-01-01
 - **Depends on:** [sase-2b7.1.8](sase-2b7.1.8.md) ◐ · ⧖ 2027-01-01
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-2b7.1.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2b7.1.9/README.md) | [sase-2b7.1.9](sase-2b7.1.9.md) | 0 |

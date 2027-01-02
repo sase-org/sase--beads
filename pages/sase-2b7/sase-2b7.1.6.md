@@ -13,5 +13,11 @@ layer: load `sase/inherited.yml` between machine and project settings, keep your
 
 ## Dependencies
 
-- **Depends on:** [sase-2b7.1.1](sase-2b7.1.1.md) ◐ · ⧖ 2027-01-01
+- **Depends on:** [sase-2b7.1.1](sase-2b7.1.1.md) ✓ · ⧖ 2027-01-01
 - **Blocks:** [sase-2b7.1.7](sase-2b7.1.7.md) ◐ · ⧖ 2027-01-01
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-2b7.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2b7.1.6/README.md) | [sase-2b7.1.6](sase-2b7.1.6.md) | 0 |

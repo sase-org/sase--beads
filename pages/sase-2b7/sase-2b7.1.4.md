@@ -15,3 +15,9 @@ map: replace the repo list in the generated `sase.md` with the project map, and 
 
 - **Depends on:** [sase-2b7.1.3](sase-2b7.1.3.md) ◐ · ⧖ 2027-01-01
 - **Blocks:** [sase-2b7.1.5](sase-2b7.1.5.md) ◐ · ⧖ 2027-01-01
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-2b7.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2b7.1.4/README.md) | [sase-2b7.1.4](sase-2b7.1.4.md) | 0 |

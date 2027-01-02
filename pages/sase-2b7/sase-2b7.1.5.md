@@ -15,3 +15,9 @@ plant: update the three machines through one gate, give all 13 managed repos a t
 
 - **Depends on:** [sase-2b7.1.4](sase-2b7.1.4.md) ◐ · ⧖ 2027-01-01
 - **Blocks:** [sase-2b7.1.8](sase-2b7.1.8.md) ◐ · ⧖ 2027-01-01
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-2b7.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2b7.1.5/README.md) | [sase-2b7.1.5](sase-2b7.1.5.md) | 0 |

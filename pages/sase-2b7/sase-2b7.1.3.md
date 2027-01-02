@@ -16,3 +16,9 @@ children: add the `tree` step to `sase init`, run parents before children, and k
 - **Depends on:** [sase-2b7.1.2](sase-2b7.1.2.md) ◐ · ⧖ 2027-01-01
 - **Blocks:** [sase-2b7.1.4](sase-2b7.1.4.md) ◐ · ⧖ 2027-01-01
 - **Blocks:** [sase-2b7.1.7](sase-2b7.1.7.md) ◐ · ⧖ 2027-01-01
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-2b7.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2b7.1.3/README.md) | [sase-2b7.1.3](sase-2b7.1.3.md) | 0 |

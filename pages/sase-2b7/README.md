@@ -2,8 +2,8 @@
 
 [Bead Pages](../README.md) / sase-2b7
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
+**Status:** ◐ in_progress · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-2b7.plan` · **Size:** large
 **Created:** 2027-01-01 16:18:57 EST
 
 <!-- sase:links:start -->
@@ -12,11 +12,15 @@
 
 | Relation | Artifact | Why |
 | --- | --- | --- |
-| related | [bead:bob-cli-19u][1] | bob-cli-19u — links to → sase-2b7 |
-| related | [bead:bob-cli-19x][2] | bob-cli-19x — links to → sase-2b7 |
+| implemented-by | [plan:202701/area_project_tree.md][1] | approved plan for this task |
+| related | [bead:bob-cli-19u][2] | bob-cli-19u — links to → sase-2b7 |
+| related | [bead:bob-cli-19x][3] | bob-cli-19x — links to → sase-2b7 |
 
-[1]: https://github.com/bobs-org/bob-cli--beads/blob/HEAD/pages/bob-cli-19u/README.md
-[2]: https://github.com/bobs-org/bob-cli--beads/blob/HEAD/pages/bob-cli-19x/README.md
+_Plus 6 automatic references — see [Referenced By](#referenced-by)._
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202701/area_project_tree.md
+[2]: https://github.com/bobs-org/bob-cli--beads/blob/HEAD/pages/bob-cli-19u/README.md
+[3]: https://github.com/bobs-org/bob-cli--beads/blob/HEAD/pages/bob-cli-19x/README.md
 
 <!-- sase:links:end -->
 
@@ -122,9 +126,112 @@ Before you recommend or plan anything that touches a linked task, check for its 
 - 🌐 [linked-re-parent-sase-and-bob-cli.md](https://raw.githubusercontent.com/sase-org/sase--attachments/main/files/objects/sha256/6e/6eba6a8aaddc15292a20ce0c0950426005046f9ddcbd9e9e232f3bf0945d7dfe.md) · text/markdown · 375 bytes
 - 🌐 [linked-sidecar-repo-badges.md](https://raw.githubusercontent.com/sase-org/sase--attachments/main/files/objects/sha256/52/526afdb7e4acac18bd2196eb4baa7710a076316fad5f7d02746cca1eecc47374.md) · text/markdown · 464 bytes
 
+## Contributions
+
+- `bbugyi200.athena.sase-2b7.gem` · done · gemini-4-neon-xhigh · Wrote and registered area/project hierarchy critique and design report (research:202701/area\_project\_hierarchy\_design\_\_gem.md).
+  - [research:202701/area\_project\_hierarchy\_design\_\_gem.md](https://github.com/sase-org/sase--research/blob/HEAD/202701/area_project_hierarchy_design__gem.md)
+- `bbugyi200.athena.sase-2b7.cld` · done · opus · no summary
+  - [research:202701/area\_project\_repo\_tree\_\_cld.md](https://github.com/sase-org/sase--research/blob/HEAD/202701/area_project_repo_tree__cld.md)
+- `bbugyi200.athena.sase-2b7.cdx` · done · gpt-6.3-astra · no summary
+  - [research:202701/area\_project\_inheritance\_and\_lineage\_\_cdx.md](https://github.com/sase-org/sase--research/blob/HEAD/202701/area_project_inheritance_and_lineage__cdx.md)
+- `bbugyi200.athena.sase-2b7.grk` · done · grok-4.7 · no summary
+  - [research:202701/area\_project\_inheritance\_\_grk.md](https://github.com/sase-org/sase--research/blob/HEAD/202701/area_project_inheritance__grk.md)
+- `bbugyi200.athena.sase-2b7.final` · done · opus · no summary
+  - [research:202701/area\_project\_tree/area\_project\_tree\_\_final.md](https://github.com/sase-org/sase--research/blob/HEAD/202701/area_project_tree/area_project_tree__final.md)
+- `bbugyi200.athena.sase-2b7.image` · done · gpt-6.3-astra · no summary
+  - file:explicit:1430a32c56f088e091eccb0f
+- `bbugyi200.athena.sase-2b7.linker` · done · opus · no summary
+  - [research:202701/area\_project\_tree/area\_project\_tree.md](https://github.com/sase-org/sase--research/blob/HEAD/202701/area_project_tree/area_project_tree.md)
+
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["sase-2b7: Implement new area/prj/sub-prj concept! [open]"]
+    n0["sase-2b7: Implement new area/prj/sub-prj concept! [in_progress]"]
+    n1["sase-2b7.1: Area and project repos, with a project map and copied inheritance [in_progress]"]
+    n2["sase-2b7.1.1: The repo_type, parent and summary settings [closed]"]
+    n3["sase-2b7.1.10: Copy shared memory at init [in_progress]"]
+    n4["sase-2b7.1.11: Show where copied memory came from, and protect it [in_progress]"]
+    n5["sase-2b7.1.12: Share the Decisions and Glossary rules from dev [in_progress]"]
+    n6["sase-2b7.1.2: Tree rules in sase-core, and `sase project tree` [in_progress]"]
+    n7["sase-2b7.1.3: The init step that records each repo's children [in_progress]"]
+    n8["sase-2b7.1.4: The project map in sase.md and in READMEs [in_progress]"]
+    n9["sase-2b7.1.5: Set up dev, the other areas and dev's projects [in_progress]"]
+    n10["sase-2b7.1.6: Read inherited settings as their own config layer [in_progress]"]
+    n11["sase-2b7.1.7: Copy shared settings at init and explain them [in_progress]"]
+    n12["sase-2b7.1.8: Share dev's worker weight of 4 [in_progress]"]
+    n13["sase-2b7.1.9: Retire is_sase_managed and the repeated weights [in_progress]"]
+    n0 --> n1
+    n1 --> n2
+    n1 --> n3
+    n1 --> n4
+    n1 --> n5
+    n1 --> n6
+    n1 --> n7
+    n1 --> n8
+    n1 --> n9
+    n1 --> n10
+    n1 --> n11
+    n1 --> n12
+    n1 --> n13
+    n2 -.-> n6
+    n2 -.-> n10
+    n3 -.-> n4
+    n4 -.-> n5
+    n6 -.-> n7
+    n7 -.-> n8
+    n7 -.-> n11
+    n8 -.-> n9
+    n9 -.-> n12
+    n10 -.-> n11
+    n11 -.-> n3
+    n11 -.-> n12
+    n12 -.-> n13
+    n13 -.-> n5
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-2b7.1.1](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2b7.1.1/README.md) | [sase-2b7.1.1](sase-2b7.1.1.md) | 1 |
+| [bbugyi200.athena.sase-2b7.1.10](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2b7.1.10/README.md) | [sase-2b7.1.10](sase-2b7.1.10.md) | 0 |
+| [bbugyi200.athena.sase-2b7.1.11](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2b7.1.11/README.md) | [sase-2b7.1.11](sase-2b7.1.11.md) | 0 |
+| [bbugyi200.athena.sase-2b7.1.12](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2b7.1.12/README.md) | [sase-2b7.1.12](sase-2b7.1.12.md) | 0 |
+| [bbugyi200.athena.sase-2b7.1.2](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2b7.1.2/README.md) | [sase-2b7.1.2](sase-2b7.1.2.md) | 0 |
+| [bbugyi200.athena.sase-2b7.1.3](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2b7.1.3/README.md) | [sase-2b7.1.3](sase-2b7.1.3.md) | 0 |
+| [bbugyi200.athena.sase-2b7.1.4](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2b7.1.4/README.md) | [sase-2b7.1.4](sase-2b7.1.4.md) | 0 |
+| [bbugyi200.athena.sase-2b7.1.5](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2b7.1.5/README.md) | [sase-2b7.1.5](sase-2b7.1.5.md) | 0 |
+| [bbugyi200.athena.sase-2b7.1.6](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2b7.1.6/README.md) | [sase-2b7.1.6](sase-2b7.1.6.md) | 0 |
+| [bbugyi200.athena.sase-2b7.1.7](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2b7.1.7/README.md) | [sase-2b7.1.7](sase-2b7.1.7.md) | 0 |
+| [bbugyi200.athena.sase-2b7.1.8](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2b7.1.8/README.md) | [sase-2b7.1.8](sase-2b7.1.8.md) | 0 |
+| [bbugyi200.athena.sase-2b7.1.9](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2b7.1.9/README.md) | [sase-2b7.1.9](sase-2b7.1.9.md) | 0 |
+| [bbugyi200.athena.sase-2b7.1.land](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2b7.1.land/README.md) | [sase-2b7.1](sase-2b7.1.md) | 0 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-core | [`sase-core@1a6921f`](https://github.com/sase-org/sase-core/commit/1a6921ff4d03cd4775354ec93690614a296587d9) | feat(onboarding): name repo\_type in the management step | [sase-2b7.1.1](sase-2b7.1.1.md) | 2027-01-01 21:06:53 EST |
+
+<!-- sase:referenced-by:start -->
+
+## Referenced By
+
+| Relation | Artifact | Why | Uses |
+| --- | --- | --- | ---: |
+| read-by | [agent:sase-2b7.cdx][1] | Check attachment metadata for the three linked snapshots supplied with the task | 2 |
+| read-by | [agent:sase-2b7.cld][2] | Find attachment snapshot paths | 3 |
+| read-by | [agent:sase-2b7.final][3] | Lead research on area/project tree | 1 |
+| read-by | [agent:sase-2b7.gem][4] | Inspect full bead details and linked snapshot refs for sase-2b7 | 1 |
+| read-by | [agent:sase-2b7.grk][5] | Load the area/project task, its links, and any existing research before designing | 1 |
+| read-by | [agent:sase-2bd][6] | Is in-flight work related to the delete-things list | 1 |
+
+[1]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2b7.cdx/README.md
+[2]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2b7.cld/README.md
+[3]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2b7.final/README.md
+[4]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2b7.gem/README.md
+[5]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2b7.grk/README.md
+[6]: https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2bd/README.md
+
+<!-- sase:referenced-by:end -->

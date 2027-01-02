@@ -15,3 +15,9 @@ memory_labels: name the source in AGENTS.md, in `sase memory read` and in the co
 
 - **Depends on:** [sase-2b7.1.10](sase-2b7.1.10.md) ◐ · ⧖ 2027-01-01
 - **Blocks:** [sase-2b7.1.12](sase-2b7.1.12.md) ◐ · ⧖ 2027-01-01
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-2b7.1.11](https://github.com/sase-org/sase--agents/blob/main/agents/bbugyi200.athena.sase-2b7.1.11/README.md) | [sase-2b7.1.11](sase-2b7.1.11.md) | 0 |
