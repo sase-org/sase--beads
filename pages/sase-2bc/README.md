@@ -2,9 +2,21 @@
 
 [Bead Pages](../README.md) / sase-2bc
 
-**Status:** ○ open · **Type:** ◆ task · **Task type:** ◈ bob
-**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Size:** large
-**Created:** 2027-01-01 19:33:35 EST
+**Status:** ✓ closed · **Resolution:** done · **Type:** ◆ task · **Task type:** ◈ bob
+**Owner:** `bryanbugyi34@gmail.com` · **Created by:** `bryanbugyi34@gmail.com` · **Assignee:** `sase-2bc` · **Size:** large
+**Created:** 2027-01-01 19:33:35 EST · **Closed:** 2027-01-01 21:16:13 EST
+
+<!-- sase:links:start -->
+
+## Links
+
+| Relation | Artifact | Why |
+| --- | --- | --- |
+| implemented-by | [plan:202701/dispatch_tick_timeouts.md][1] | approved plan for this task |
+
+[1]: https://github.com/sase-org/sase--plans/blob/main/202701/dispatch_tick_timeouts.md
+
+<!-- sase:links:end -->
 
 ## Bob Task
 
@@ -31,9 +43,25 @@ sase bead return <this-bead-id> -o done -s '<one line, at most 160 characters>' 
 
 When there is nothing to point at, replace `-e …` with `-n '<reason>'`. Outcomes are done, partial, or declined.
 
+## Notes
+
+[2027-01-02T02:16:13Z · sase-2bc--code] All steps of plan:202701/dispatch_tick_timeouts.md are in sase-bob. sase tool run check passed (5255 tests, 93% coverage). The regression test needs 4 store openings and 6 index reads on the old code, 2 and 1 on the new. Lane and harvest e2e files: 98 passed; 3 capture cases need BOB_E2E_RESEARCH_CAPTURE and 1 privacy case fails for a moved SASE function (sase-2bg).
+
 ## Lineage
 
 ```mermaid
 flowchart TD
-    n0["sase-2bc: Fix any issues related to the errors in the ~/.sase/axe/error_digests/digest_20270101_192541_dddfe884.txt file on my athena machine! [open]"]
+    n0["sase-2bc: Fix any issues related to the errors in the ~/.sase/axe/error_digests/digest_20270101_192541_dddfe884.txt file on my athena machine! [closed]"]
 ```
+
+## Agents
+
+| Agent | Bead | Commits |
+|---|---|---:|
+| [bbugyi200.athena.sase-2bc](https://github.com/sase-org/sase--agents/blob/main/sessions/bbugyi200.athena.sase-2bc.md) | [sase-2bc](README.md) | 1 |
+
+## Commits
+
+| Repo | Commit | Subject | Bead | Committed |
+|---|---|---|---|---|
+| sase-bob | [`sase-bob@7fdd9ee`](https://github.com/bobs-org/sase-bob/commit/7fdd9ee975c345889306fee55916148503e464f3) | fix(dispatch): keep the tick clear of its 3-minute limit | [sase-2bc](README.md) | 2027-01-01 21:16:51 EST |
